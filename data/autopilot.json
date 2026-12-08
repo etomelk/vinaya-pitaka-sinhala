@@ -18,5 +18,7 @@
  ],
  "status": "running",
  "note": "2026-12-08: pct hand-written parts done: all 12 pages have title, lede, summary and band (pages 7–12: 59 quotes, 253 in sources.json), reviewed by four fresh agents (20 changes, the lead 2 more); check_site BAD 0, plant_test 22 of 22; CST-054 logged. Next: the guides (divisions for all 12 pages, then pages 1–3).",
- "lock": null
+ "lock": {
+  "since": "2026-12-08T13:11:57Z"
+ }
 }
