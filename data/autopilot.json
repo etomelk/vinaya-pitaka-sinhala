@@ -17,5 +17,7 @@
  ],
  "status": "running",
  "note": "2026-12-08: guides, part 3 done: 30 guides for pages 7-9 (independent review; reviewed true; one part name changed; check_site BAD 0; plant_test 33 of 33; CST-025-027). 86 of 125 guides. Next: guides, part 4: pages 10-11 (23 guides; bd_vin.py dpd bhi first); then 12-15 (16); then the maps (gen_maps.py bhi stops since page 2 was built: maps_bhi.WHO covers page 1 only; the first maps run also ports the mind map).",
- "lock": null
+ "lock": {
+  "since": "2026-12-08T08:42:07Z"
+ }
 }
