@@ -1393,6 +1393,295 @@
    "status": "waiting",
    "found": "2026-12-08",
    "reported": null
+  },
+  {
+   "id": "CST-083",
+   "cst": "269",
+   "file": "vin01m.mul.xml",
+   "where": "Kāyasaṃsaggasikkhāpada §269 (page 7)",
+   "given": "Assosuṃ kho bhikkhu tassa",
+   "expected": "“bhikkhū” (plural with assosuṃ).",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "Assosuṃ kho bhikkhu tassa"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-084",
+   "cst": "297",
+   "file": "vin01m.mul.xml",
+   "where": "Sañcarittasikkhāpada §297 (page 10)",
+   "given": "bhujjittha",
+   "expected": "“bhuñjittha”.",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "bhujjittha"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-085",
+   "cst": "308",
+   "file": "vin01m.mul.xml",
+   "where": "Sañcarittasikkhāpada §308 (page 10)",
+   "given": "saparidaṇḍañca pituraakhatañca",
+   "expected": "“piturakkhitañca” (as CST-067).",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "saparidaṇḍañca pituraakhatañca"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-086",
+   "cst": "338",
+   "file": "vin01m.mul.xml",
+   "where": "Sañcarittasikkhāpada §338 (page 10)",
+   "given": "itthannāmaṃ itthi vimaṃsā",
+   "expected": "“itthiṃ vīmaṃsā”, as in the cases before it.",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "itthi vimaṃsā"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-087",
+   "cst": "360",
+   "file": "vin01m.mul.xml",
+   "where": "Kuṭikārasikkhāpada §360 (page 11)",
+   "given": "dukkāṭanaṃ",
+   "expected": "“dukkaṭānaṃ”.",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "dukkāṭanaṃ"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-088",
+   "cst": "362",
+   "file": "vin01m.mul.xml",
+   "where": "Kuṭikārasikkhāpada §362 (page 11)",
+   "given": "dukkāṭānaṃ",
+   "expected": "“dukkaṭānaṃ”.",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "dukkāṭānaṃ"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-089",
+   "cst": "269",
+   "file": "vin01a.att.xml",
+   "where": "Samantapāsādikā, Kāyasaṃsaggasikkhāpadavaṇṇanā §269 (page 7)",
+   "given": "uṭṭhārattatā",
+   "expected": "“uḷārattatā”.",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "uṭṭhārattatā"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-090",
+   "cst": "269",
+   "file": "vin01a.att.xml",
+   "where": "Samantapāsādikā, Kāyasaṃsaggasikkhāpadavaṇṇanā §269 (page 7)",
+   "given": "soṃ ekakiccampi",
+   "expected": "“so ekakiccampi”.",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "soṃ ekakiccampi"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-091",
+   "cst": "271",
+   "file": "vin01a.att.xml",
+   "where": "Samantapāsādikā, Kāyasaṃsaggasikkhāpadavaṇṇanā §271 (page 7)",
+   "given": "saṅkhepana atthaṃ",
+   "expected": "“saṅkhepena atthaṃ”.",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "saṅkhepana atthaṃ"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-092",
+   "cst": "271",
+   "file": "vin01a.att.xml",
+   "where": "Samantapāsādikā, Kāyasaṃsaggasikkhāpadavaṇṇanā §271 (page 7)",
+   "given": "avasesasasarīrassa",
+   "expected": "“avasesasarīrassa”.",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "avasesasasarīrassa"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-093",
+   "cst": "273",
+   "file": "vin01a.att.xml",
+   "where": "Samantapāsādikā, Kāyasaṃsaggasikkhāpadavaṇṇanā §273 (page 7)",
+   "given": "Kāyappaṭibaddhenakaāyappaṭibaddhavāre",
+   "expected": "“Kāyappaṭibaddhena kāyappaṭibaddhavāre”.",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "Kāyappaṭibaddhenakaāyappaṭibaddhavāre"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-094",
+   "cst": "287",
+   "file": "vin01a.att.xml",
+   "where": "Samantapāsādikā, Duṭṭhullavācāsikkhāpadavaṇṇanā §287 (page 8)",
+   "given": "ubhattobyañjanāsi",
+   "expected": "“ubhatobyañjanāsi”.",
+   "note": "Inside SPR8_04; it does not touch the claim.",
+   "check": {
+    "count": 1,
+    "text": "ubhattobyañjanāsi"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-095",
+   "cst": "291",
+   "file": "vin01a.att.xml",
+   "where": "Samantapāsādikā, Attakāmapāricariyasikkhāpadavaṇṇanā §291 (page 9)",
+   "given": "Idhāni yasmā",
+   "expected": "“Idāni yasmā”.",
+   "note": "Inside SPR9_02; it does not touch the claim.",
+   "check": {
+    "count": 1,
+    "text": "Idhāni yasmā"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-096",
+   "cst": "340",
+   "file": "vin01a.att.xml",
+   "where": "Samantapāsādikā, Sañcarittasikkhāpadavaṇṇanā §340 (page 10)",
+   "given": "uṃpāsikā",
+   "expected": "“upāsikā”.",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "uṃpāsikā"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-097",
+   "cst": "348-9",
+   "file": "vin01a.att.xml",
+   "where": "Samantapāsādikā, Kuṭikārasikkhāpadavaṇṇanā §348–349 (page 11)",
+   "given": "alapo",
+   "expected": "“alepo”.",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "alapo"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-098",
+   "cst": "353",
+   "file": "vin01a.att.xml",
+   "where": "Samantapāsādikā, Kuṭikārasikkhāpadavaṇṇanā §353 (page 11)",
+   "given": "lempantassa",
+   "expected": "“limpantassa”.",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "lempantassa"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-099",
+   "cst": "364",
+   "file": "vin01a.att.xml",
+   "where": "Samantapāsādikā, Kuṭikārasikkhāpadavaṇṇanā §364 (page 11)",
+   "given": "ānāpattiyeva",
+   "expected": "“anāpattiyeva”.",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "ānāpattiyeva"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
   }
  ]
 }

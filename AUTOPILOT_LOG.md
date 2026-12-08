@@ -1883,3 +1883,67 @@ px: no horizontal overflow, four blocks and 8–11 quotes on each.
 Pārājikapāḷi's 22 pages (pages 1–6 with their English parts), for your merge into `main` when you wish.
 
 **Next.** `prj`, step `parts`, part 2: pages 7–12 (Kāyasaṃsagga … Vihārakāra).
+
+## 2026-12-08 — Pārājikapāḷi (`prj`): hand-written parts, part 2 (pages 7–12, the Kāyasaṃsagga … Vihārakāra)
+
+**Sources.** tipitaka-xml a397b37, tipitaka.lk ff1c05c, pitaka.lk-archive 59271ad; the data of bhi 1–15, pct 1–12 and
+prj 1–22 regenerated at the start: no change.
+
+**Built.** For pages 7–12 the English title, lede and summary (`src/prj/vagga-7.json` … `vagga-12.json`) and the notes
+band (`src/prj/band-7.html` … `band-12.html`: four blocks each, all **close**; page 12's last block says one sentence
+is our reading), with 50 quotes copied by `tools/add_sources_vin.py` from `tools/q/prj7.py` … `prj12.py` (360 in
+`sources.json`). Titles: “The Second Saṅghādisesa: Bodily Contact (Kāyasaṃsaggasikkhāpada)”, “The Third Saṅghādisesa:
+Lewd Speech (Duṭṭhullavācāsikkhāpada)”, “The Fourth Saṅghādisesa: Ministering to One’s Own Desire
+(Attakāmapāricariyasikkhāpada)”, “The Fifth Saṅghādisesa: Acting as a Go-between (Sañcarittasikkhāpada)”, “The Sixth
+Saṅghādisesa: Building a Hut (Kuṭikārasikkhāpada)”, “The Seventh Saṅghādisesa: Building a Dwelling
+(Vihārakārasikkhāpada)”. Ledes 135–150 words, summaries 29–30. Drafted by four agents (pages 7+8, 9+12, 10, 11), each
+reading its pages' whole Pāli and every commentary label it used. The bands' points: page 7 hand and braid, counting
+by effort and many women held at once, the woman who touches the bhikkhu (§279), the mother (§281); page 8 a woman able
+to understand, when the words “reach the head” and the six terms offences on their own, collarbone and knee (§286),
+speaking for the meaning and its limit (§287); page 9 attakāma read two ways, only words bearing on intercourse, the
+requisite of medicine, Udāyī as the first offender; page 10 accepting, investigating, reporting back, a message told
+to someone else (Mahāpaduma's and Mahāsuma's views, the commentary's verdict quoted), many offences at once,
+nālaṃvacanīyā; page 11 the measure and the Sugata span, sārambha and aparikkamana (the Kurundī's view attributed), the
+last lump of plaster, the grass hut (the other commentaries' view attributed); page 12 vihāra as one dwelling, the
+shrine tree and “one-faculty”, why “large”, how the rule differs from the hut rule.
+
+**Independent reviews** (four fresh agents, `docs/REVIEW_BRIEF.md`; every change read by the lead):
+- Pages 7–8, 2 changes: page 7 block 3 gives all three verbs (feels the contact, consents to it and experiences it);
+  block 4 “should bring up a boat” (upasaṃharitabbo). Page 8 unchanged.
+- Pages 9 and 12, 3 changes: band 9 medicine “as the physician’s work, allowed by him, whatever suits the sick”; band
+  12 “largeness of size” (pamāṇamahattaṃ); band 12's last block word by word (“the mere having of an owner, the absence
+  of origination from doing (kiriyato) and of a fixed measure … a loss of tetrads”), the link to §372 said to be our
+  reading.
+- Page 10, 2 changes: block 1 “by speaking in any way (… ) or by a nod of the head or the like”; intro “a message told
+  to someone other than the woman” (not “the wrong person”). Mahāsuma's view as the one called well spoken: confirmed.
+- Page 11, 7 changes: lede names the two acts (§350–352) and the grades (§353); block 1 the §353 sentence whole (site
+  not marked out or over the measure, the offence rising at the last lumps); block 2 the text's own places with the
+  Pāli beside them, the clearing allowed only for the first six creatures, elephants' feeding grounds barred.
+- The lead, 3 more: lede 12's cases sentence now says what §372–378 assign (a site not marked out the saṅghādisesa,
+  disturbance and no room to go round a dukkaṭa each; the reviewer had noted the rule's wording might mislead); lede 9
+  “She and other women complain, and the bhikkhus censure him” (§290); lede 10 §338 and §339 told apart (§339 keeping
+  the message going and coming), three phrases cut to stay at 150.
+- Left as they are: page 7 SPR7_03 cited under the commentary's own label §273 though on §277's words; page 8's three
+  terms of abuse kept in Pāli; page 11 “seven places of danger” not listed (whether the last item is inside the seven
+  is not certain); page 12 anārambha/sārambha as “free of disturbance / with disturbance” (§371 defines sārambha by
+  creatures and dangerous places; a closer English could be chosen later).
+
+**Checks.** `check_site` BAD 0 (60 pages; it re-copies every quote); every key of `tools/q/prj7–12.py` used in its
+band and no other; `plant_test --pages=prj:7,prj:10` 20 of 20 planted errors caught; Playwright, pages 7–12 at 1280 and
+390 px: no horizontal overflow, four blocks and 8–9 quotes on each.
+
+**New source errors** (logged, not fixed, not reported; each counted once in the XML): in `vin01m` CST-083 (§269
+“Assosuṃ kho bhikkhu tassa”), CST-084 (§297 “bhujjittha”), CST-085 (§308 “pituraakhatañca”, as CST-067), CST-086 (§338
+“itthi vimaṃsā”), CST-087 (§360 “dukkāṭanaṃ”), CST-088 (§362 “dukkāṭānaṃ”); in `vin01a` CST-089 (on §269
+“uṭṭhārattatā”), CST-090 (on §269 “soṃ ekakiccampi”), CST-091 (on §271 “saṅkhepana”), CST-092 (on §271
+“avasesasasarīrassa”), CST-093 (on §273 “Kāyappaṭibaddhenakaāyappaṭibaddhavāre”), CST-094 (on §287 “ubhattobyañjanāsi”,
+inside SPR8_04), CST-095 (on §291 “Idhāni”, inside SPR9_02), CST-096 (on §340 “uṃpāsikā”), CST-097 (on §348–349
+“alapo”), CST-098 (on §353 “lempantassa”), CST-099 (on §364 “ānāpattiyeva”). None touches a quoted claim. Noticed and
+not logged (spacing or doubtful): the commentary's “āpattibheda dassanatthaṃ” (§338), “Rajjavatthusmiṃ” (§282),
+“Ubbhajāṇumaṇḍala” without “nti” (§286), “cha ṭhānānisattānuddayāya” and “Kurundiyaṃpana” (§353, §363), and a broken
+line before “Akāsi” (§341); `vin01m` §300 “taṃ vasiṃ” (perhaps for vesiṃ; not certain).
+
+**For the owner.** Nothing to decide. `autopilot` holds the whole Bhikkhunīvibhaṅga and Pācittiyapāḷi, and the
+Pārājikapāḷi's 22 pages (pages 1–12 with their English parts), for your merge into `main` when you wish.
+
+**Next.** `prj`, step `parts`, part 3: pages 13–18 (Duṭṭhadosa … Kuladūsaka).

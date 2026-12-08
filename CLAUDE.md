@@ -316,6 +316,11 @@ below).
   Semen (Sukkavissaṭṭhisikkhāpada)”), ledes, summaries and bands (`src/prj/`, quotes `tools/q/prj1.py` … `prj6.py`, 57
   quotes; four blocks a page, all **close**), drafted by four agents and reviewed by four fresh ones (20 changes; the
   lead 2 more). CST-068–082 logged. Next: pages 7–12.
+- **Pārājikapāḷi (`prj`): hand-written parts, pages 7–12 done 2026-12-08** (autopilot): titles (“The Second
+  Saṅghādisesa: Bodily Contact (Kāyasaṃsaggasikkhāpada)” … “The Seventh Saṅghādisesa: Building a Dwelling
+  (Vihārakārasikkhāpada)”), ledes, summaries and bands (quotes `tools/q/prj7.py` … `prj12.py`, 50 quotes, 107 in the
+  book; four blocks a page, all **close**, page 12's last with one sentence said to be our reading), drafted by four
+  agents and reviewed by four fresh ones (14 changes; the lead 3 more). CST-083–099 logged. Next: pages 13–18.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -487,4 +492,4 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
    ready: 15 pages, 125 guides, three maps; so is the Pācittiyapāḷi's bhikkhus' part: 12 pages, 109 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
    all 12 pages with guides and maps (finished 2026-12-08); next the Pārājikapāḷi (`prj`), then on through the sets.
-3. Source errors waiting: CST-001–082, TLK-001–009.
+3. Source errors waiting: CST-001–099, TLK-001–009.

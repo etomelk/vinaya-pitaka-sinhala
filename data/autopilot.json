@@ -10,18 +10,16 @@
  ],
  "book": "prj",
  "step": "parts",
- "part": 2,
+ "part": 3,
  "next_pages": [
-  7,
-  8,
-  9,
-  10,
-  11,
-  12
+  13,
+  14,
+  15,
+  16,
+  17,
+  18
  ],
  "status": "running",
- "note": "2026-12-08: prj hand-written parts, pages 1–6 done (titles, ledes, summaries, bands; quotes tools/q/prj1–6.py, 57 quotes; four blocks a page, all close); drafted by four agents, reviewed by four fresh ones (20 changes, the lead 2 more); CST-068–082 logged; check_site BAD 0 (60 pages), plant_test 22 of 22. Next: the hand-written parts, pages 7–12.",
- "lock": {
-  "since": "2026-12-08T19:42:23Z"
- }
+ "note": "2026-12-08: prj hand-written parts, pages 7–12 done (quotes tools/q/prj7–12.py, 50 quotes; four blocks a page, all close); drafted by four agents, reviewed by four fresh ones (14 changes, the lead 3 more); CST-083–099 logged; check_site BAD 0 (60 pages), plant_test 20 of 20. Next: the hand-written parts, pages 13–18.",
+ "lock": null
 }
