@@ -46,7 +46,7 @@ BOOKS = {
                    + [('chapter', 5), ('chapter', 6), ('chapter', 7)],
               bjt_plan=[(1, None), (2, None), (3, None)] + [(4, j) for j in range(1, 10)]
                        + [(5, None), (6, None), (7, None)],
-              built=[1]),
+              built=[1], maps=[('master-map.html', 'master map'), ('abhidhamma-map.html', 'map of the notes')]),
     # 12 pages: a khandhaka each, the Mahākhandhaka in three at CST's headings 1–14, 15–24, 25–67
     'mv': _b(4, 5, 'Mahāvagga', 'Mahāvaggapāḷi', 'vin02m2',
              ['vp-mv.json', 'vp-mv-2.json', 'vp-mv-4.json', 'vp-mv-6.json', 'vp-mv-7.json', 'vp-mv-9.json'], 12,

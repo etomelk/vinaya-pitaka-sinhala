@@ -15,7 +15,7 @@ import sys, os, json, re
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from books import BOOKS, ORDER
 from tr_spec import SPEC
-import render, credit_link, ux_nav, cst_vin
+import render, credit_link, ux_nav, cst_vin, bd_vin
 from translit import translit
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -93,6 +93,24 @@ def names(book, n):
         return translit(vn), vn, kn
     sys.exit(f'{book} {n}: no name for a page of kind {p[0]}')
 
+def guides_html(data, guides):
+    """The study guide(s) of a page, each before the first row of its unit: {row id: html}."""
+    anc = bd_vin.anchors(data)
+    out = {}
+    for u in bd_vin.units(data):
+        if u['id'] not in guides:
+            continue
+        bd = guides[u['id']]
+        if u['name']:
+            rng = render.label_range(u['labels'])
+            head = (f'<p class="bd0"><span class="bd0-h">{esc(u["name"])} · §{rng}</span> <span class="ourdiv" '
+                    f'title="Our division of the text, each part with its study guide.">'
+                    f'our division</span>{bd_vin.chip(u["id"])}</p>')
+        else:
+            head = f'<p class="bd0">{bd_vin.chip(u["id"])}</p>'
+        out[render.row_id({'labels': u['labels']})] = head + bd_vin.panel(bd, anc, draft=not bd.get('reviewed'))
+    return out
+
 def rules(data):
     """[(row id, CST heading)] of the units that open a rule."""
     return [(render.row_id(r), u['title']) for r in data['rows'] for u in r['cst'] if u.get('title')]
@@ -134,7 +152,8 @@ def text_page(book, n):
     rng = render.label_range(data['labels'])
     title, pa, group = names(book, n)
     lede = c.get('lede') or computed_lede(cfg, data)
-    text = render.text_html(data, SPEC.get((book, n), {}))
+    guides = bd_vin.load(book, n, DRAFTS)
+    text = render.text_html(data, SPEC.get((book, n), {}), guides_html(data, guides))
     band = band_of(book, n)
     rl = rules(data)
     rules_nav = ('<nav aria-label="Rules on this page"><ol class="rules">' + ''.join(
@@ -156,7 +175,7 @@ def text_page(book, n):
     <p class="lede">{esc(lede)}</p>
   </div>
   <nav class="tools" aria-label="Page">
-    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button>
+    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button>{bd_vin.TOGGLE if guides else ''}
   </nav>
   {rules_nav}
 </header>
@@ -177,7 +196,7 @@ def text_page(book, n):
 <footer>{esc(translit(plain_name(cst_vin.plain(data["end"]["pali"][-1])))) if data["end"]["pali"] else esc(title)}</footer>
 </div>
 {SCRIPT}'''
-    out = page(f'{title} · {cfg["si"]} {n}', body, ONE_CSS)
+    out = page(f'{title} · {cfg["si"]} {n}', body + ('\n' + bd_vin.JS if guides else ''), ONE_CSS + (bd_vin.CSS if guides else ''))
     os.makedirs(os.path.join(ROOT, 'site', book), exist_ok=True)
     fn = f'{stem}-{n}.html'
     open(os.path.join(ROOT, 'site', book, fn), 'w', encoding='utf-8').write(ux_nav.apply(out, fn))
@@ -289,6 +308,8 @@ def home():
     open(os.path.join(ROOT, 'site', 'index.html'), 'w', encoding='utf-8').write(
         ux_nav.apply(page(f'{HOME_SI} · Vinaya Piṭaka', body, HOME_CSS, root=''), ''))
     print('wrote site/index.html')
+
+DRAFTS = '--drafts' in sys.argv
 
 if __name__ == '__main__':
     args = [a for a in sys.argv[1:] if not a.startswith('--')]

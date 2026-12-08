@@ -20,7 +20,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from books import BOOKS, ORDER
 from tr_spec import SPEC
 from translit import translit
-import cst_vin, cstq_lines
+import cst_vin, cstq_lines, bd_vin, add_sources_vin
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SISTER = re.compile(r'Khuddaka|Dīgha|Digha|Majjhima|Saṃyutta|Samyutta|Aṅguttara|Anguttara|Nikāya|නිකාය|Zoysa|සොයිසා')
@@ -239,6 +239,31 @@ def check_all(site, bjt_dir):
         for n in cfg['built']:
             if f'href="{cfg["page"]}-{n}.html"' not in pages.get(os.path.join(book, 'index.html'), ''):
                 bad(f'{book} {n}: the contents page does not link the page')
+    # --- the bands: every quote block as sources.json has it, every note labelled; the quotes re-copied from CST
+    SRCF = os.path.join(ROOT, 'sources.json')
+    S = json.load(open(SRCF, encoding='utf-8')) if os.path.exists(SRCF) else {}
+    for rel, t in sorted(pages.items()):
+        for m in re.finditer(r'<blockquote class="q" data-src="([^"]+)"><p>(.*?)</p><cite>(.*?)</cite></blockquote>', t, re.S):
+            k = m.group(1)
+            if k not in S: bad(f'{rel}: a quote with a key that is not in sources.json ({k})')
+            elif H.unescape(m.group(2)) != S[k]['disp'] or H.unescape(m.group(3)) != S[k]['cite']:
+                bad(f'{rel}: the quote {k} is not as sources.json has it')
+        if '<!--Q:' in re.sub(r'<!--Q:[A-Za-z0-9_,]+--><blockquote', '', t): bad(f'{rel}: a quote marker that is not filled')
+        band = re.search(r'<section class="band".*?</section>', t, re.S)
+        if band:
+            for b in re.findall(r'<div class="block">(.*?)</div>', band.group(0), re.S):
+                for note in re.findall(r'<p class="note">(.*?)</p>', b, re.S):
+                    if 'class="strength st-' not in note: bad(f'{rel}: a note in the band without a strength label')
+                if '<blockquote class="q"' not in b: bad(f'{rel}: a block of the band without a quotation')
+    for x in add_sources_vin.check(): bad(f'quotes: {x}')
+    # --- the study guides
+    for x in bd_vin.check_all(): bad(f'guides: {x}')
+    for book in ORDER:
+        for n in BOOKS[book]['built']:
+            t = pages.get(os.path.join(book, f'{BOOKS[book]["page"]}-{n}.html'), '')
+            for gid in bd_vin.load(book, n):
+                if t.count(f'id="bd-{gid}"') + t.count(f'aria-controls="bd-{gid}"') == 0 and gid not in t:
+                    bad(f'{book} {n}: the guide {gid} is not on the page')
     return BAD, len(pages)
 
 if __name__ == '__main__':
