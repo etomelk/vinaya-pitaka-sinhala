@@ -19,5 +19,7 @@
  ],
  "status": "running",
  "note": "2026-12-08: prj text part 3 done (pages 13–18, Duṭṭhadosa … Kuladūsaka; every row's ends read, every flagged row read in both Pāli texts, tools/tr_spec.py). Next: text part 4, pages 19–22 (the Aniyatakaṇḍa and the Nissaggiya's three vaggas; none above 8,000 words): read every row's first and last entries and every flagged row (python3 tools/align_view.py prj <n> --bjt=…), record them in tools/tr_spec.py, add the pages to built; then the hand-written parts.",
- "lock": null
+ "lock": {
+  "since": "2026-12-08T18:42:30Z"
+ }
 }
