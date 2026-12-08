@@ -1087,6 +1087,23 @@
    "status": "waiting",
    "found": "2026-12-08",
    "reported": null
+  },
+  {
+   "id": "CST-065",
+   "cst": "568",
+   "file": "vin02m1.mul.xml",
+   "where": "Pācittiyapāḷi, Pāṭidesanīyakaṇḍa §568 (page 10), the cases of the Tatiyapāṭidesanīyasikkhāpada",
+   "given": "khādanīyaṃ vā bhojanīyaṃva sahatthā",
+   "expected": "“khādanīyaṃ vā bhojanīyaṃ vā sahatthā”, two words, as the same phrase stands elsewhere in the kaṇḍa.",
+   "note": "Shown on the page as given; the guide does not quote it.",
+   "check": {
+    "count": 1,
+    "text": "bhojanīyaṃva sahatthā"
+   },
+   "book": "pct",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
   }
  ]
 }

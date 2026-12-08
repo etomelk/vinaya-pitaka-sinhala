@@ -1436,3 +1436,51 @@ BAD 0 (34 pages); `plant_test --pages=pct:8,pct:9` 22 of 22 planted errors caugh
 **For the owner.** Nothing to decide. The Bhikkhunīvibhaṅga still waits for your merge into `main`.
 
 **Next.** `pct`, step `guides`, part 5: pages 10–12 (13 guides); then the maps.
+
+## 2026-12-08 — Pācittiyapāḷi (`pct`): guides, part 5 (13 guides, pages 10–12; the book's guides done)
+
+**Sources.** tipitaka-xml a397b37, tipitaka.lk ff1c05c, pitaka.lk-archive 59271ad; the data of bhi 1–15 and pct 1–12
+regenerated at the start: no change.
+
+**Built.** 13 study guides, `reviewed: true`: page 10 (`data/breakdowns/pct/10/g1`–`g4.json`, the Pāṭidesanīyakaṇḍa,
+§552–575), page 11 (`11/g1`–`g8`, the Sekhiyakaṇḍa, one per CST vagga, the Pādukavagga in two at §646) and page 12
+(`12/g.json`, the Adhikaraṇasamathā, §655). Pages 10–11 drafted by four agents from `docs/GUIDE_BRIEF.md` (private
+scratch directories), each reading the whole Pāli of its units; page 12 adapted by the lead from the Bhikkhunīvibhaṅga's
+page 15 guide to §655's own words (āyasmanto). Each file passed `bd_vin.py checkfile`. No compare tables, no readings.
+**107 guides in the book**; `BOOKS['pct']['guides_in_progress']` removed.
+
+**Independent reviews** (four fresh agents, given the drafters' doubtful points; every change read by the lead):
+- Page 10, about 10 changes: g2 §558 “If it should not occur (na paṭibhāseyya) to even one bhikkhu to dismiss her”
+  (paṭibhāti with the dative); apasādetabba/anapasādita glossed “here: should be sent away” (the rule's “apasakka
+  tāva”); g2 inShort as §561; g4 §573 “what is announced of five (pañcannaṃ; the text does not say five of what)”,
+  “it is to be said that it is risky” (impersonal ācikkhitabbaṃ), parivāro singular; g1 §555 “the three kinds of
+  medicine for the sake of food” (āhāratthāya).
+- Page 11 g1–g3, 2 changes: §584–585 ukkhittakāya kept in Pāli, “the text does not say what is lifted”; §603
+  “they are not aware of it even when it is being poured in, even when it has gone past”.
+- Page 11 g4–g6, 7 changes: a remark on what §611's non-offences lack removed; g4's flow step “Pressing down and
+  covering” (greed is named only in §611); g6 “makes fun of the Saṅgha” (saṅghaṃ ārabbha), §631 “rebukes them”, §632
+  “after lifting out, after breaking up, into a receptacle, after carrying out” (no object named).
+- Page 11 g7–g8, page 12, 8 changes (page 12 none): §638–639 the genitives describe the one taught (“whether that one
+  has stepped onto the footwear, has it fastened on or has it loosened”); §646 the group of six questioned; §647 the
+  outcast's thought (not speech) ends “Sabbamidaṃ carimaṃ kataṃ”, kept in Pāli; the second verse in the first person
+  as printed (“therefore I do not keep to the Dhamma”, no speaker named); “kimaṅga pana … na amanāpā bhavissati”
+  “how much more … displeasing” (the draft read it backwards); §652 spitting added to the flow.
+- **Lead's changes:** two **part names** (`data/divisions/pct.json`) to the rules' own words, as the reviewers
+  advised: page 11 g1 “… eyes down, not lifted up (ukkhittakāya)” (the text names no robe), g3 “… crouching, clasping
+  the knees; …” (§601's own analysis: hatthapallatthikā, dussapallatthikā), not “lolling”.
+- Left as readings, for the owner if he wishes: §600 ukkuṭikāya kept in Pāli (“crouching” in the part name); §636
+  sattha “knife”; §637 cāpa “bow”, kodaṇḍa “crossbow” (DPD); §609 rasarase “with soups”, sapadānaṃ “in order”;
+  §573 “pañcadhanusatikaṃ pacchimaṃ” “of five hundred bow-lengths at the least”; §647 “pacantaññepi pāṇino” “other
+  beings too cook”; §611, §614 the clauses after a comma given as separate non-offences.
+
+**Checks.** `bd_vin.py check` 0 problems (pct: 107 guides, none pending); `check_site` BAD 0 (34 pages);
+`plant_test --pages=pct:10,pct:11,pct:12` 29 of 29 planted errors caught; Playwright, pages 10–12 at 1280 and 390 px
+with every guide shown: no horizontal overflow.
+
+**New source errors** (logged, not fixed, not reported): CST-065 (§568 “bhojanīyaṃva”). Already logged: §618, §639
+“sikkhākaraṇīyā” (CST-030), §594 “anāthapiṇḍakassa”. Not logged (punctuation only): §554 a full stop after “mātito
+vā”, §566 two closing quotation marks for three, §621 “khajjake phalāphale” without a comma.
+
+**For the owner.** Nothing to decide. The Bhikkhunīvibhaṅga still waits for your merge into `main`.
+
+**Next.** `pct`, step `maps` (master map, mind map and map of the notes; `tools/maps_pct.py`).

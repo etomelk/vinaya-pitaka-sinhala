@@ -239,6 +239,13 @@ below).
   changes). In the guides dhammakamme is “valid act” throughout, antevāsī (§504) “assistant”, paṭikkamana “dining
   hall”; §472 and §487 (a pācittiya for all three perceptions) are given as printed. Page 9's measure rules keep each
   rule's own penalty (bhedanaka, uddālanaka, chedanaka). No new source errors. Next: pages 10–12.
+- **Pācittiyapāḷi (`pct`): guides done 2026-12-08** (autopilot): pages 10–12, 13 guides (the Pāṭidesanīya's four; the
+  Sekhiya's eight, one per CST vagga, the Pādukavagga in two at §646; the Adhikaraṇasamathā's one, `g`), drafted by four
+  agents (page 12 by the lead from the Bhikkhunīvibhaṅga's parallel) and reviewed by four fresh ones (about 27
+  changes); **107 guides in all**, `guides_in_progress` removed. Two part names changed to the rules' own words (page
+  11 g1 “… not lifted up (ukkhittakāya)”, the text names no robe; g3 “clasping the knees”, §601's own analysis). In
+  the guides paṭibhāseyya with the dative is “should occur to”, “kimaṅga pana … na … bhavissati” “how much more”.
+  CST-065 logged. Next: the maps.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -409,5 +416,5 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
 1. The owner merges `autopilot` into `main` when he wants its pages published (the whole Bhikkhunīvibhaṅga is
    ready: 15 pages, 125 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
-   its text setup, the text and the hand-written parts of all 12 pages (2026-12-08) and the guides of pages 1–9, next the guides of pages 10–12, then its maps, then on through the sets.
-3. Source errors waiting: CST-001–064, TLK-001–007.
+   its text setup, the text and the hand-written parts of all 12 pages (2026-12-08) and the guides of all 12 pages (2026-12-08), next its maps, then on through the sets.
+3. Source errors waiting: CST-001–065, TLK-001–007.

@@ -9,16 +9,10 @@
   "pv"
  ],
  "book": "pct",
- "step": "guides",
- "part": 5,
- "next_pages": [
-  10,
-  11,
-  12
- ],
+ "step": "maps",
+ "part": 1,
+ "next_pages": [],
  "status": "running",
- "note": "2026-12-08: pct guides part 4 done: 22 guides (pages 8–9) reviewed by five fresh agents; check_site BAD 0, plant_test 22 of 22; no new source errors. Next: guides of pages 10–12 (13).",
- "lock": {
-  "since": "2026-12-08T15:12:07Z"
- }
+ "note": "2026-12-08: pct guides done: 13 guides (pages 10–12) reviewed by four fresh agents, 107 in the book; check_site BAD 0, plant_test 29 of 29; CST-065 logged. Next: the maps (tools/maps_pct.py).",
+ "lock": null
 }
