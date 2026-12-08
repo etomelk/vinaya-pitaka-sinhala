@@ -1210,3 +1210,73 @@ the Bhikkhunīvibhaṅga is still waiting for your merge into `main`.
 
 **Next.** `pct`, step `guides`, part 1: draw `data/divisions/pct.json` for all 12 pages and the first guides (pages 1–3,
 up to 30 guides).
+
+## 2026-12-08 — Pācittiyapāḷi (`pct`): guides, part 1 (divisions for all 12 pages; 24 guides, pages 1–2)
+
+**Sources.** tipitaka-xml a397b37, tipitaka.lk 8961e64, pitaka.lk-archive 59271ad (unchanged); the data of bhi 1–15
+and pct 1–12 regenerated at the start: no change.
+
+**Divisions.** `data/divisions/pct.json` drawn for all 12 pages (107 guides to come): one part per CST rule heading on
+pages 1–10 (10, 10, 10, 10, 10, 10, 10, 12, 10, 4), every name read against the rule's own sentence (a script printed
+each rule's bold sentence). Two rules of page 1 are above 1,200 words of Pāli and are divided at their own turns: the
+Omasavāda (§12–35, 2,418 words) at §16 (insulting a bhikkhu outright, ground by ground) and §26 (in other words, to
+one not ordained, in jest); the Bhūtārocana (§67–77, 2,198) at §71 (announcing the attainments) and §74 (saying one
+for another, and “the bhikkhu who …”). Page 11 (the Sekhiyakaṇḍa) one part per CST vagga heading, its Pādukavagga
+(§638–654, 1,252 words) in two at §646, where its ninth rule with its story begins (a reading of “about 1,200”; the
+other vaggas 439–874 words). Page 12 one guide `g`. `BOOKS['pct']['guides_in_progress']` set.
+**Checker change:** `bd_vin.check_file` now gives a unit the CST heading of the rule it stands in, so the later parts
+of a divided rule carry the rule's heading (“2. Omasavādasikkhāpadaṃ”), not the page's (before, only a unit that
+began at a rule took its heading); the Bhikkhunīvibhaṅga's 125 guides check unchanged (0 problems).
+
+**Built.** 24 study guides, `reviewed: true`: page 1 (`data/breakdowns/pct/1/g1`–`g14.json`, the Musāvādavagga,
+§1–88) and page 2 (`2/g1`–`g10.json`, the Bhūtagāmavagga, §89–143). Drafted by four agents from `docs/GUIDE_BRIEF.md`
+(private scratch directories), each reading the whole Pāli of its units and the dictionary lists; each file passed
+`bd_vin.py checkfile`. 8–12 items, 5–7 flow steps, 12–15 glossary words; no compare tables; readings only in page 2
+g2 (āropite “not yet laid”, §100) and page 1 g12 (below).
+
+**Independent reviews** (four fresh agents, `docs/REVIEW_BRIEF.md`, each given the drafter's doubtful points; none
+found an offence assigned to the wrong act; every change read by the lead):
+- Page 1 g1–g6, 4 changes: g1 davā's glossary keeps only “rashly” (§11 defines it as sahasā bhaṇati); g2 the bull's
+  verse without a supplied subject, “called good one (bhadra)” for “spoken to kindly” (§13); g6 anvakkhara “recites
+  ‘ru’ along with it (opāteti)” (§46).
+- Page 1 g7–g12, 11 changes: g8 “does not want to accept her and all her property” (§55); g9 “have an unknowing man
+  sit nearby”, “a question is asked” (no subject, §66), inShort “except with a knowing man”; g10 both halves of
+  “knowing the time they ask, knowing the time they do not ask” (§68); g11, g12 “mūlaṃ saṃkhittaṃ” “the root is given
+  in short”; g12 §77's non-offences as printed. The lead then wrote g12's item as “to one ordained (upasampannassa),
+  he announces what is true (bhūtaṃ āroceti)” with one `readings` entry (we read the two together: announcing what is
+  true to one ordained is no offence, since the rule's offence is telling one not ordained, §69), and an inShort to
+  match (the reviewer's inShort had listed “announcing what is true” alone as a non-offence).
+- Page 1 g13–g14, page 2 g1–g4, about 8 changes: g14 “unburnt ground … also called natural ground” (§86, a further
+  case, not a condition); page 2 g2 “because one thinks there will be strife …” (no “fear”, §102); g3 “making others
+  find fault with, or complaining about” (§107); g4 “carry the lodgings in early”, “put down” (§110), “sunning
+  (otāpento)” without an object, personal property graded as §112 does. §82's “Anupasampannassa … ajjhācāraṃ” kept
+  as the genitive (the misconduct of one not ordained; the telling of a bhikkhu's grave offence to one not ordained
+  is the pācittiya in the same paragraph).
+- Page 2 g5–g10, about 15 changes: inShorts of g5–g7 narrowed to the text's places and conditions (the crossing of
+  enclosure or precinct belongs only to going without asking leave, §116; “what is personal but not one's own” for
+  “another's personal property”); g7 mahallaka “large” (“Mahallako, āvuso, vihāro. Tumhepi vasatha …”, §124), the
+  speakers of the exchange no longer named (the text does not mark them), “when the repair is done” dropped; g8
+  “‘stands having pierced into the body’ (aṅge vijjhitvā ṭhito)” (§131), §133's “avehāsakuṭiyā sīsaghaṭṭāya” one
+  item; g9 kārayamāna “making it or having it made” (§136); g10 “he sprinkles it himself” (§141).
+- Left as readings, for the owner if he wishes: §13 kūṭa/bhadra and the verse; §29, §31, §33–34 “ye nūna” as
+  “surely those who are …”; §36 “imassa bhedāya” “for this one's division”; words kept in Pāli (koṭṭhaka,
+  pupphachaḍḍaka, vena, nesāda, rathakāra, pukkusa, kuṭṭha, kilāsa, kāṭakoṭacikā, ullitta, avalitta, makaradantaka,
+  pañcapaṭika); §49 vikūjamānā “making noises”; §65 tiracchānagatamanussaviggahitthī “a female animal in human form”;
+  §67 the famine terms left out; §74 paṭivijānantassa left neutral; §80 the “neither” authorisation without the
+  repeated formula; §111 “tassa palibodho” “his own”; §121 the precinct “of one entering or going out”; §133
+  sīsaghaṭṭāya taken with avehāsakuṭiyā; the doubt cases given only in short (§112, §132) left without an offence.
+
+**Checks.** `bd_vin.py check` 0 problems (pct: 24 guides, 83 units pending under `guides_in_progress`); `check_site`
+BAD 0 (34 pages); `plant_test --pages=pct:1,pct:2` 22 of 22 planted errors caught; Playwright, pages 1 and 2 at 1280
+and 390 px with every guide opened: no horizontal overflow.
+
+**New source errors** (logged, not fixed, not reported): CST-055 (§122 “abhinippajjati”), CST-056 (§129 “viharanti?.”),
+CST-057 (§89 “yaṃnnūnāhaṃ”), CST-058 (§25 “medhāvi bahussutaṃ”). The agents' other finds were already logged
+(“2.0251”, “2.0262”, §17, §61, §71, §75, §97, §111, §13). Noticed and not logged (quotation marks and punctuation only):
+§4, §5, §41, §96 marks that do not pair; §93 “assatiyā” beside §88's “asatiyā”; §80 the “neither” definition repeating
+the formula of the specified kinds.
+
+**For the owner.** Nothing to decide. The Bhikkhunīvibhaṅga still waits for your merge into `main`.
+
+**Next.** `pct`, step `guides`, part 2: pages 3–5 (30 guides); then 6–8 (32: one run may take 30, so pages 6–7 and
+8 with 9), 9–12; then the maps.

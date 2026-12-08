@@ -917,6 +917,74 @@
    "status": "waiting",
    "found": "2026-12-08",
    "reported": null
+  },
+  {
+   "id": "CST-055",
+   "cst": "122",
+   "file": "vin02m1.mul.xml",
+   "where": "Pācittiyapāḷi §122 (page 2, Anupakhajjasikkhāpada, the cases)",
+   "given": "abhinisīdati vā abhinippajjati vā",
+   "expected": "“abhinipajjati”, as in the same paragraph and §121 (abhinipajjati 12 times in the file).",
+   "note": "Shown on the page as given; not quoted in the guides.",
+   "check": {
+    "count": 1,
+    "text": "Abhinisīdati vā abhinippajjati vā"
+   },
+   "book": "pct",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-056",
+   "cst": "129",
+   "file": "vin02m1.mul.xml",
+   "where": "Pācittiyapāḷi §129 (page 2, Vehāsakuṭisikkhāpada, the occasion)",
+   "given": "uparivehāsakuṭiyā viharanti?.",
+   "expected": "“uparivehāsakuṭiyā viharanti.”, without the question mark (the sentence is a statement). A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; not quoted in the guides.",
+   "check": {
+    "count": 1,
+    "text": "uparivehāsakuṭiyā viharanti?."
+   },
+   "book": "pct",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-057",
+   "cst": "89",
+   "file": "vin02m1.mul.xml",
+   "where": "Pācittiyapāḷi §89 (page 2, Bhūtagāmasikkhāpada, the occasion)",
+   "given": "yaṃnnūnāhaṃ",
+   "expected": "“yaṃnūnāhaṃ” (or “yannūnāhaṃ”, as the same passage has a little later).",
+   "note": "Shown on the page as given; not quoted in the guides.",
+   "check": {
+    "count": 1,
+    "text": "yaṃnnūnāhaṃ imaṃ bhikkhuṃ"
+   },
+   "book": "pct",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-058",
+   "cst": "25",
+   "file": "vin02m1.mul.xml",
+   "where": "Pācittiyapāḷi §25 (page 1, Omasavādasikkhāpada, the cases)",
+   "given": "paṇḍitaṃ byattaṃ medhāvi bahussutaṃ",
+   "expected": "“medhāviṃ”, the accusative, as in the paragraph's fourth case.",
+   "note": "Shown on the page as given; not quoted in the guides.",
+   "check": {
+    "count": 1,
+    "text": "byattaṃ medhāvi bahussutaṃ"
+   },
+   "book": "pct",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
   }
  ]
 }

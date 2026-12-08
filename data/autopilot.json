@@ -10,15 +10,13 @@
  ],
  "book": "pct",
  "step": "guides",
- "part": 1,
+ "part": 2,
  "next_pages": [
-  1,
-  2,
-  3
+  3,
+  4,
+  5
  ],
  "status": "running",
- "note": "2026-12-08: pct guides, part 1 in progress: data/divisions/pct.json drawn for all 12 pages (107 parts; page 1's Omasavāda and Bhūtārocana in three each, page 11 one part per vagga, its Pādukavagga in two; page 12 one guide g), guides_in_progress set.",
- "lock": {
-  "since": "2026-12-08T13:11:57Z"
- }
+ "note": "2026-12-08: pct guides part 1 done: divisions for all 12 pages (107 guides), 24 guides (pages 1–2) reviewed by four fresh agents; check_site BAD 0, plant_test 22 of 22; CST-055–058 logged. Next: guides of pages 3–5 (30).",
+ "lock": null
 }

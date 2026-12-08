@@ -217,6 +217,12 @@ below).
   A quote from another Vinaya book carries its own citation (`PRJ_658_PCT8`: `vin01m` §658, “Pārājikapāḷi,
   Nissaggiyakaṇḍa, Pattavagga §658”). Page 12's second block is a **reading** (the sekhiyas the closing summary leaves
   unnumbered: 75 by the commentary's sorting and by the rules' closing ordinals). CST-054 logged. Next: the guides.
+- **Pācittiyapāḷi (`pct`): guides, pages 1–2 done 2026-12-08** (autopilot): `data/divisions/pct.json` drawn for all
+  12 pages (one part per CST rule heading on pages 1–10; the Omasavāda and Bhūtārocana, above 2,000 words each, in
+  three parts at their own turns; page 11 one part per CST vagga heading, the Pādukavagga in two at §646; page 12 one
+  guide `g`; 107 guides in the book), `BOOKS['pct']['guides_in_progress']` until all are done. 24 guides (the
+  Musāvāda- and Bhūtagāmavagga), drafted by four agents, reviewed by four fresh ones (about 38 changes). `bd_vin`
+  gives a later part of a divided rule the rule's own CST heading. CST-055–058 logged. Next: pages 3–5.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -387,5 +393,5 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
 1. The owner merges `autopilot` into `main` when he wants its pages published (the whole Bhikkhunīvibhaṅga is
    ready: 15 pages, 125 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
-   its text setup, the text and the hand-written parts of all 12 pages (2026-12-08), next its guides, then its maps, then on through the sets.
-3. Source errors waiting: CST-001–054, TLK-001–007.
+   its text setup, the text and the hand-written parts of all 12 pages (2026-12-08) and the guides of pages 1–2, next the guides of pages 3–12, then its maps, then on through the sets.
+3. Source errors waiting: CST-001–058, TLK-001–007.

@@ -302,9 +302,15 @@ def check_file(path):
     u = U[hid]
     want = [u['labels'][0], u['labels'][-1]] if u['labels'] != [''] else []
     if bd['paras'] != want: err.append(f'paras {bd["paras"]} should be {want}')
-    # the Vinaya: a unit that begins at a rule takes that rule's CST heading; any other unit the page's heading
-    rule = {x['label']: x['title'] for r in data['rows'] for x in r['cst'] if x.get('title')}
-    head = rule.get(u['labels'][0], data['cst_head'])
+    # the Vinaya: a unit takes the CST heading of the rule it stands in (a unit that begins at a rule, that rule's;
+    # a later part of a divided rule, the same rule's: pct page 1, 2026-12-08); a unit before any rule heading the
+    # page's heading
+    head = data['cst_head']
+    for x in (x for r in data['rows'] for x in r['cst']):
+        if x.get('title'): head = x['title']
+        if x['label'] == u['labels'][0]: break
+    else:
+        head = data['cst_head']
     if bd['title'] != head: err.append(f'title should be CST’s heading “{head}”')
     page_labels = [l for l in data['labels'] if l]
     nums = [int(re.match(r'\d+', x).group()) for x in page_labels]
