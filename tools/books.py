@@ -18,7 +18,12 @@ BOOKS[key]:
              been read from the sources is listed; the rest is added at each book's text setup.
   bjt_plan   for each page, where it stands in Buddha Jayanthi: (k, j): the k-th heading of level 3 after the book's
              own heading (bjt_start: that heading's level and its number among the files' headings of that level),
-             and j the vagga (heading of level 2) inside it, or None
+             and j the vagga (heading of level 2) inside it, or None; a third member where the page is not the whole
+             of what (k, j) names (the bhikkhus' Sekhiyakaṇḍa and Adhikaraṇasamathā, which Buddha Jayanthi gives under
+             one heading of level 3): {'upto': t} the entries up to and with the one centred entry whose Pāli is t,
+             {'after': t} those after it; 'inner': the page has vagga headings (level 2) inside it, shown as the
+             headings of the units they stand before, and its headings of level 1 stand after each rule and are
+             its closing line ("පඨමසික්ඛාපදං."), shown centred as the other closing lines are
   built      the pages built so far; maps: the book's maps, when made
 """
 from translit import translit
@@ -38,7 +43,10 @@ BOOKS = {
               cst_a='vin01a'),
     # 12 pages: the Pācittiya's nine vaggas, the Pāṭidesanīya-, Sekhiyakaṇḍa and the Adhikaraṇasamathā a page each
     'pct': _b(2, 2, 'Pācittiya', 'Pācittiyapāḷi', 'vin02m1',
-              ['vp-pct.json', 'vp-pct-1-1-5.json', 'vp-pct-1-2.json'], 12, cst_a='vin02a1'),
+              ['vp-pct.json', 'vp-pct-1-1-5.json', 'vp-pct-1-2.json'], 12, cst_a='vin02a1', bjt_start=(4, 0),
+              plan=[('title', 1, j) for j in range(1, 10)] + [('chapter', 2), ('chapter', 3), ('chapter', 4)],
+              bjt_plan=[(1, j) for j in range(1, 10)] + [(2, None), (3, None, {'upto': 'සෙඛියා.', 'inner': True}),
+                                                         (3, None, {'after': 'සෙඛියා.'})]),
     # 15 pages: kaṇḍas 1–3, the Pācittiya's nine vaggas (pages 4–12), kaṇḍas 5–7
     'bhi': _b(3, 1, 'Bhikkhunīvibhaṅga', 'Bhikkhunīvibhaṅgo', 'vin02m1', ['vp-pct-2.json', 'vp-pct-2-4.json'], 15,
               cst_a='vin02a1', bjt_start=(4, 0),

@@ -95,6 +95,12 @@ def prose_align(chapter, text):
         ct, bt = [], []             # the Paṭisambhidāmagga (2026-11-25): where CST's sections and BJT's headings are not
                                     # one to one (the Diṭṭhikathā's 13 and 15), nothing is anchored; BJT's headings are
                                     # still shown on the units they open
+    lead = 0
+    if ct and bt and ct[0] == 0 and bt[0] > 0:
+        # the bhikkhus' Pācittiya, Pāṭidesanīya and Sekhiya (2026-12-08): Buddha Jayanthi gives the kaṇḍa's opening
+        # line ("ඉමෙ ඛො පනායස්මන්තො …") before the first heading, CST after it, in the first rule's first paragraph:
+        # those units open the first group, whose heading is then its second (or later) unit
+        lead = bt[0]; bt = [0] + bt[1:]
     cuts = list(zip([0] + ct, [0] + bt)) + [(len(cu), len(bu))]
     g = []
     for (c0, b0), (c1, b1) in zip(cuts, cuts[1:]):
@@ -112,7 +118,7 @@ def prose_align(chapter, text):
         A = ''.join(full[x] for x in a[0]); Bt = ''.join(full[x] for x in b[0])
         ca = ''.join(lab[l] for l in a[1]); cb = ''.join(lab[l] for l in b[1])
         return ratio(A[-H:], ca[-H:]) + ratio(Bt[:H], cb[:H])
-    titled = {k for k in bt}
+    titled = {k for k in bt} | set(range(lead + 1))
     for i in range(len(g) - 1):
         best = edge(g[i], g[i + 1]); moved = True
         while moved:

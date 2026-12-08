@@ -30,7 +30,8 @@ SRC = os.path.join(ROOT, 'sources.json')
 NOTE = re.compile(r'\s*\((?:[^()]|\([^()]*\))*\)')
 COMM_NAME = {'vin01a': 'Samantapāsādikā', 'vin02a1': 'Samantapāsādikā', 'vin02a2': 'Samantapāsādikā',
              'vin02a3': 'Samantapāsādikā', 'vin02a4': 'Samantapāsādikā'}
-COMM_BOOK = {'bhi': 'Bhikkhunīvibhaṅgavaṇṇanā'}
+COMM_BOOK = {'bhi': 'Bhikkhunīvibhaṅgavaṇṇanā',
+             'pct': 'Bhikkhuvibhaṅgavaṇṇanā'}      # its own closing line: "Bhikkhuvibhaṅgavaṇṇanā niṭṭhitā." (vin02a1)
 _c = {}
 
 def flat(s):

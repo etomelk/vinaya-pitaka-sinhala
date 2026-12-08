@@ -30,6 +30,10 @@ def comm_head(book, head):
     """The commentary's chapter heading for a mūla chapter heading."""
     if book == 'bhi':
         return head.replace('(bhikkhunīvibhaṅgo)', '(bhikkhunīvibhaṅgavaṇṇanā)')
+    if book == 'pct':
+        # read 2026-12-08: the Pācittiya-aṭṭhakathā's chapter headings are the mūla's ("5. Pācittiyakaṇḍaṃ" …), but the
+        # last is "8. Sattādhikaraṇasamathā" for the mūla's "8. Adhikaraṇasamathā"
+        return {'8. Adhikaraṇasamathā': MAHA_ADHI}.get(head, head)
     sys.exit(f'{book}: the commentary\'s chapter headings have not been read yet (tools/vin_text.py comm_head)')
 
 # The Bhikkhunīvibhaṅgavaṇṇanā (read 2026-12-08) has chapter headings for kaṇḍas 1–5 only. After the Pāṭidesanīya's
@@ -109,6 +113,14 @@ def comm_part(book, n):
         P = {'parts': {'intro': '\n'.join(x for x in L[a + 1:b] if x.strip())}, 'rule': {}, 'order': ['intro'], 'head': None,
              'cite': {'intro': 'Samantapāsādikā, Bhikkhunīvibhaṅgavaṇṇanā, after the Pāṭidesanīyakaṇḍa'}}
         return maha_part(L, k, P)
+    if book == 'pct' and k in (3, 4):
+        # the bhikkhus' own Sekhiyakaṇḍa and Adhikaraṇasamathā (2026-12-08): the parts maha_part reads for the
+        # bhikkhunīs' pages 14 and 15, here under their plain labels ('intro', '576' … '653', 'end'; '655'); the
+        # Sekhiya's 'rule' is the commentary's vagga heading, which stands in the citation
+        P = maha_part(L, 6 if k == 3 else 7, {'parts': {}, 'rule': {}, 'order': [], 'cite': {}})
+        un = lambda x: x[1:]
+        return {'parts': {un(x): v for x, v in P['parts'].items()}, 'rule': {}, 'order': [un(x) for x in P['order']],
+                'cite': {un(x): v for x, v in P['cite'].items()}, 'head': comm_head(book, C[k - 1][0])}
     h = comm_head(book, C[k - 1][0])
     hs = [i for i, x in enumerate(L) if x == h]
     if len(hs) != 1:

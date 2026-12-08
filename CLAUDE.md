@@ -162,6 +162,29 @@ below).
   `gen_maps.MAPS` and the book's `maps`. `tools/mx_fullscreen.py` is copied but unused. Independent review: no
   number wrong, nine wordings narrowed. `check_site` BAD 0 (21 pages), `plant_test` 22 of 22. Next: the
   Pācittiyapāḷi's bhikkhus' part (`pct`), text setup.
+- **Pācittiyapāḷi, the bhikkhus' part (`pct`): text setup done 2026-12-08** (autopilot): the book heading
+  "Pācittiyapāḷi" confirmed in `vin02m1` (four chapters, §1–655; Buddha Jayanthi's own heading "භික්ඛුවිභඞ්ගො",
+  level 4, `bjt_start` (4, 0)). **12 pages**: the Pācittiya's nine vaggas (`plan` ('title', 1, j); 8,719, 3,518,
+  4,211, 4,505, 3,816, 3,113, 3,946, 3,226, 3,675 words of Pāli; **page 1 counts as two in the text runs**), the
+  Pāṭidesanīyakaṇḍa (2,007; its four rules are titles in CST), the Sekhiyakaṇḍa (4,808; 79 numbered paragraphs
+  under seven vagga titles, which are the units' headings; a rule has only its closing line) and the
+  Adhikaraṇasamathā (23). New in the readers: a vagga page may end with CST's "Tassuddānaṃ –" and summary verse
+  (`cst_vin`); the Namo line before the next book's heading is left out; a bold run holding only a space (§420) is
+  a space. Buddha Jayanthi: vagga headings without numbers, taken by place (vaggas 3 and 9 named otherwise than
+  CST's: the titles are CST's); the kaṇḍa's opening line "ඉමෙ ඛො පනායස්මන්තො …" stands before the first heading
+  and opens the first row's Sinhala pane (`bjt_vin.OPENING`, `align_vin.prose_align`); **in the Sekhiya the
+  headings of level 1 stand after each rule and are its closing line**, shown centred, and the vagga headings
+  (level 2) are the units' headings (`bjt_plan`'s third member `{'inner': True}`); **the Adhikaraṇasamathā has no
+  heading** and follows the centred "සෙඛියා." (`{'upto': …}` / `{'after': …}`, `bjt_vin.cut`,
+  `check_site.bjt_expected`). Rule headings one to one with CST's on every page; no footnote in the book's Sinhala.
+  `check_site.cst_chapter` ends a book's last chapter before the next book's heading in the file.
+  `vin_text.comm_head`/`comm_part` read all 12 pages' commentary (the Sekhiya and Adhikaraṇasamathā through
+  `maha_part`, plain labels; page 3's first label "141-144"; the commentary calls vaggas 2, 3 and 9 Senāsana-,
+  Bhikkhuni- and Rājavagga); `add_sources_vin.COMM_BOOK['pct']` "Bhikkhuvibhaṅgavaṇṇanā". A trial build of all 12
+  pages (not committed) gave `check_site` BAD 0, 62 of 62 planted errors caught on pages 1, 8, 9, 10, 11, 12, no
+  overflow at 1280 and 390 px; the Bhikkhunīvibhaṅga's data and pages unchanged. The aligner's flags and its nine
+  rows of two CST paragraphs are listed in `AUTOPILOT_LOG.md` (2026-12-08), to be read in the text runs.
+  CST-028–031 logged. Next: the text of pages 1–5.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -274,7 +297,8 @@ above all):
 
 - `books.py`: the six books (`BOOKS[key]`: CST file and book heading, BJT files, `plan`, `bjt_plan`, `built`,
   `maps`). Names in Sinhala script are CST's own, turned by `translit` (none is typed); the site's name is
-  “විනය පිටකය”. Only the Bhikkhunīvibhaṅga's plan is written; each other book's is added at its text setup.
+  “විනය පිටකය”. The Bhikkhunīvibhaṅga's and the bhikkhus' Pācittiya's (`pct`) plans are written; each other book's is added at
+  its text setup.
 - `cst_vin.py <book> [page]`: reads the XML itself. A unit is one CST paragraph number with every unnumbered
   paragraph up to the next; a rule's subhead is the `title` of its first unit; a rule's own closing line stays in its
   last unit; the lines after the last rule's closing line (the kaṇḍa's recitation formula and closing line) are the
@@ -330,6 +354,6 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
 
 1. The owner merges `autopilot` into `main` when he wants its pages published (the whole Bhikkhunīvibhaṅga is
    ready: 15 pages, 125 guides, three maps).
-2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); next the Pācittiyapāḷi's bhikkhus' part (`pct`,
-   text setup), then on through the sets.
-3. Source errors waiting: CST-001–027, TLK-001–003.
+2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
+   its text setup (2026-12-08), next its text, pages 1–5, then on through the sets.
+3. Source errors waiting: CST-001–031, TLK-001–003.

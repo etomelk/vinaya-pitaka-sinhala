@@ -458,6 +458,74 @@
    "status": "waiting",
    "found": "2026-12-08",
    "reported": null
+  },
+  {
+   "id": "CST-028",
+   "book": "pct",
+   "cst": "268",
+   "file": "vin02m1.mul.xml",
+   "where": "Pācittiyapāḷi, Pācittiyakaṇḍa, Bhojanavagga, the summary verse after “Bhojanavaggo catuttho.” (after §268)",
+   "given": "Both lines of the two-line verse are marked rend=\"gatha1\": “Piṇḍo gaṇaṃ paraṃ pūvaṃ, dve ca vuttā pavāraṇā;” and “Vikāle sannidhī khīraṃ, dantaponena te dasāti.”",
+   "expected": "The second, last line marked rend=\"gathalast\", as in the other vaggas’ summary verses. Markup only; the words are whole.",
+   "note": "Shown on the page as two lines of the closing block; nothing depends on the mark.",
+   "check": {
+    "count": 1,
+    "text": "<p rend=\"gatha1\">Vikāle sannidhī khīraṃ, dantaponena te dasāti.</p>"
+   },
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-029",
+   "book": "pct",
+   "cst": "432",
+   "file": "vin02m1.mul.xml",
+   "where": "Pācittiyapāḷi, Pācittiyakaṇḍa, Sappāṇakavagga, the summary verse after “Sappāṇakavaggo sattamo.” (after §432)",
+   "given": "The second of the verse’s three lines is marked rend=\"gatha1\": “Ūnavīsati satthañca, saṃvidhānaṃ ariṭṭhakaṃ;” (the lines are marked gatha1, gatha1, gathalast).",
+   "expected": "The middle line marked rend=\"gatha2\", as in the Sahadhammikavagga’s three-line summary verse (gatha1, gatha2, gathalast). Markup only.",
+   "note": "Shown on the page as three lines of the closing block; nothing depends on the mark.",
+   "check": {
+    "count": 1,
+    "text": "<p rend=\"gatha1\">Ūnavīsati satthañca, saṃvidhānaṃ ariṭṭhakaṃ;</p>"
+   },
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-030",
+   "book": "pct",
+   "cst": "618, 639",
+   "file": "vin02m1.mul.xml",
+   "where": "Pācittiyapāḷi, Sekhiyakaṇḍa, the rules of §618 (Kabaḷavagga) and §639 (Pādukavagga)",
+   "given": "“… pakkhipissāmīti sikkhākaraṇīyā’’ti” (§618) and “… desessāmīti sikkhākaraṇīyā’’ti” (§639): “sikkhākaraṇīyā” as one word.",
+   "expected": "“sikkhā karaṇīyā”, two words, as in the other Sekhiya rules of the file (78 times). A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given.",
+   "check": {
+    "count": 2,
+    "text": "sikkhākaraṇīyā"
+   },
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-031",
+   "book": "pct",
+   "cst": "576–578, 580–584, 601, 605, 606",
+   "file": "vin02m1.mul.xml",
+   "where": "Pācittiyapāḷi, Sekhiyakaṇḍa, the non-offence clauses (“Anāpatti asañcicca …”) of eleven rules in the Parimaṇḍala-, Khambhakata- and Sakkaccavagga",
+   "given": "Eleven non-offence clauses are marked as centred lines (rend=\"centre\"); eight of them (§576–578, 582–584, 601, 606) are also broken in two paragraphs, the clause’s end standing as a body-text paragraph of its own with a capital letter: “Anāpatti asañcicca, assatiyā, ajānantassa, gilānassa, āpadāsu, ummattakassa,” / “Ādikammikassāti.” (§601: “… vāsūpagatassa, āpadāsu,” / “Ummattakassa, ādikammikassāti.”).",
+   "expected": "One body-text paragraph each, as the same clause is given in the other Sekhiya rules (“Anāpatti asañcicca, assatiyā, ajānantassa, gilānassa, vāsūpagatassa, āpadāsu, ummattakassa, ādikammikassāti.”, §579). Markup only; the words are whole.",
+   "note": "Shown on the page as the file gives it: the first part centred, the rest a paragraph.",
+   "check": {
+    "count": 11,
+    "text": "<p rend=\"centre\">Anāpatti"
+   },
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
   }
  ]
 }

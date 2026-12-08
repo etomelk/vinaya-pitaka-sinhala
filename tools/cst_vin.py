@@ -32,6 +32,7 @@ B0, B1 = '⟦', '⟧'
 CLOSE_RULE = re.compile(r'(samattaṃ|niṭṭhitaṃ|niṭṭhito|niṭṭhitā)\b')
 CLOSE_VAGGA = re.compile(r'^\S+vaggo \S+\.$')           # "Lasuṇavaggo paṭhamo.": a vagga's own closing line
 RECITE = re.compile(r'^Uddiṭṭh')                         # "Uddiṭṭhā kho, ayyāyo, …": a kaṇḍa's recitation formula
+UDDANA = 'Tassuddānaṃ –'                                 # opens a vagga's summary verse (the bhikkhus' Pācittiya vaggas)
 
 def romn():
     d = os.environ.get('CST_ROMN')
@@ -62,6 +63,8 @@ def _text(body):
         sys.exit(f'CST: a <hi> this reader does not know: {body[:120]}')
     body = html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', body))).strip()
     body = body.replace(B0 + B1, '')
+    # a bold run that holds only a space ("yathā<hi rend="bold"> </hi>yeme", §420, read 2026-12-08) is a space of the text
+    body = re.sub(B0 + r'\s+' + B1, ' ', body)
     # a space on both sides of a bold mark (CST's markup sometimes breaks one bold passage into several runs, with
     # the space inside the next run: "…paṭhamāpattikaṃ</hi> <hi rend="bold"> dhammaṃ…", §691) is one space of the text
     body = re.sub(' ' + B0 + ' ', ' ' + B0, body)
@@ -91,6 +94,8 @@ def book_lines(book):
     if i is None:
         sys.exit(f'CST {cfg["cst"]}: no book heading "{cfg["cst_book"]}" (headings: {[L[i][3] for i in heads]})')
     j = next((k for k in heads if k > i), len(L))
+    if j < len(L) and L[j - 1][1] == 'centre' and L[j - 1][3].startswith('Namo tassa'):
+        j -= 1          # the Namo line that opens the next book of the file (before "Bhikkhunīvibhaṅgo", 2026-12-08)
     return L[i + 1:j]
 
 def chapters(book):
@@ -114,7 +119,11 @@ def _units(book, n, L):
     first rule's subhead (the Nissaggiyakaṇḍa's "1. Pattavaggo") is kept as the unit's 'over' (a heading shown above
     the rule's); a vagga title inside a page that is a whole kaṇḍa (the Sekhiyakaṇḍa's "1. Parimaṇḍalavaggo",
     "7. Pādukavaggo") is the title of the unit it stands before, as a subhead is; a page may have no heading at all
-    (the Adhikaraṇasamathā)."""
+    (the Adhikaraṇasamathā).
+    Read at the bhikkhus' Pācittiya's text setup (2026-12-08): the Pāṭidesanīyakaṇḍa's rules are titles, read as rule
+    headings; the Sekhiyakaṇḍa's seven vagga titles are the titles of the units they stand before, its 79 numbered
+    paragraphs the units, each rule's and vagga's closing line a line of its unit; a vagga of the Pācittiyakaṇḍa
+    closes with "Tassuddānaṃ –" and a summary verse (below)."""
     units, title, lead, over = [], None, [], []
     for tag, rend, label, text, pts in L:
         if rend in ('subhead', 'title'):
@@ -159,7 +168,13 @@ def _units(book, n, L):
         sys.exit(f'CST {book} {n}: the last unit (§{last["label"]}) has no closing line of the kind this reader knows')
     close = last['lines'][k + 1:]
     last['lines'] = last['lines'][:k + 1]
-    if close and not (close[-1][0] == 'centre' and (CLOSE_RULE.search(plain(close[-1][1])) or CLOSE_VAGGA.match(plain(close[-1][1])))):
+    # a vagga of the bhikkhus' Pācittiyakaṇḍa (read 2026-12-08) closes with its closing line, the centred line
+    # "Tassuddānaṃ –" and its summary verse (verse lines), so such a page may end with a verse line
+    ud = [i for i, (r, t) in enumerate(close) if r == 'centre' and plain(t) == UDDANA]
+    verse_end = bool(close) and close[-1][0].startswith('gatha') and len(ud) == 1 and \
+        all(r.startswith('gatha') for r, _ in close[ud[0] + 1:]) and \
+        (ud[0] == 0 or CLOSE_VAGGA.match(re.sub(r' \((?:[^()]|\([^()]*\))*\)', '', plain(close[ud[0] - 1][1]))))
+    if close and not verse_end and not (close[-1][0] == 'centre' and (CLOSE_RULE.search(plain(close[-1][1])) or CLOSE_VAGGA.match(plain(close[-1][1])))):
         sys.exit(f'CST {book} {n}: the page does not end with a closing line: "{close[-1][1][:60]}"')
     for u in units:
         del u['lead']

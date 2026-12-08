@@ -26,6 +26,18 @@ MARK = re.compile(r'\{([^}]+)\}')
 NUM = re.compile(r'^\s*(\d+(?:\s*-\s*\d+)?)\s*\.')
 ID = re.compile(r'^\d+\.(\s*\d+\.)*(\s*\d+\s*-\s*\d+\.)?$')   # also "4. 9. 8-10.": one id over three rules (bhi page 12)
 BODY = ('paragraph', 'unindented', 'gatha')
+OPENING = 'ඉමෙ ඛො පනා'      # "ඉමෙ ඛො පනායස්මන්තො … ධම්මා උද්දෙසං ආගච්ඡන්ති.": the line that opens a kaṇḍa's recitation
+
+def cut(book, n, pr, opts):
+    """books.py bjt_plan's third member: the part of a kaṇḍa's entries a page takes ('upto' / 'after' the one centred
+    entry whose Pāli is the text given: the bhikkhus' Sekhiyakaṇḍa and Adhikaraṇasamathā stand under one heading)."""
+    t = opts.get('upto') or opts.get('after')
+    if not t:
+        return pr
+    ks = [i for i, (a, _) in enumerate(pr) if a['type'] == 'centered' and a['text'].strip() == t]
+    if len(ks) != 1:
+        sys.exit(f'BJT {book} {n}: the centred entry "{t}" stands {len(ks)} times in the kaṇḍa')
+    return pr[:ks[0] + 1] if 'upto' in opts else pr[ks[0] + 1:]
 
 def _notes(text, page, lang):
     out = []
@@ -84,29 +96,47 @@ def _notes_of(entries):
 
 def page(bjt_dir, book, n):
     cfg = BOOKS[book]
-    k, j = cfg['bjt_plan'][n - 1]
+    k, j = cfg['bjt_plan'][n - 1][:2]
+    opts = cfg['bjt_plan'][n - 1][2] if len(cfg['bjt_plan'][n - 1]) > 2 else {}
+    inner = opts.get('inner', False)
     S = sections(bjt_dir, book)
     (ha, hb), pr = S[k - 1]
+    pr = cut(book, n, pr, opts)
     group = None
     if j is not None:
         # a vagga of a kaṇḍa (2026-12-08): from its heading of level 2 to the next; the kaṇḍa's heading is the 'group'
         vs = [i for i, (a, _) in enumerate(pr) if a['type'] == 'heading' and a['level'] == 2]
-        if not vs or vs[0] != 0:
+        # the bhikkhus' Pācittiyakaṇḍa (2026-12-08) has the kaṇḍa's opening line ("ඉමෙ ඛො පනායස්මන්තො ද්වෙනවුති
+        # පාචිත්තියා ධම්මා උද්දෙසං ආගච්ඡන්ති.") before its first vagga heading: it opens the first vagga's page; its
+        # vagga headings carry no number ("මුසාවාදවග්ගො"), so they are taken by their place
+        lead = pr[:vs[0]] if vs else []
+        if not vs or any(not (a['type'] in ('centered', 'paragraph') and a['text'].strip().startswith(OPENING)) for a, _ in lead):
             sys.exit(f'BJT {book} {n}: the kaṇḍa "{ha["text"]}" does not open with a vagga heading')
         if j > len(vs):
             sys.exit(f'BJT {book} {n}: the kaṇḍa has {len(vs)} vagga headings, not {j}')
-        if not pr[vs[j - 1]][0]['text'].strip().startswith(f'{j}. '):
-            sys.exit(f'BJT {book} {n}: the vagga heading "{pr[vs[j - 1]][0]["text"]}" is not number {j}')
+        vt = pr[vs[j - 1]][0]['text'].strip()
+        if re.match(r'^\d', vt) and not vt.startswith(f'{j}. '):
+            sys.exit(f'BJT {book} {n}: the vagga heading "{vt}" is not number {j}')
+        if not re.match(r'^\d', vt) and any(re.match(r'^\d', pr[i][0]['text'].strip()) for i in vs):
+            sys.exit(f'BJT {book} {n}: some of the kaṇḍa\'s vagga headings are numbered and some are not')
         group = (ha, hb)
         (ha, hb) = pr[vs[j - 1]]
-        pr = pr[vs[j - 1] + 1:vs[j] if j < len(vs) else len(pr)]
+        pr = (lead if j == 1 else []) + pr[vs[j - 1] + 1:vs[j] if j < len(vs) else len(pr)]
     # a page with no rule heading at all (the bhikkhunīs' Sekhiyakaṇḍa and Adhikaraṇasamathā): the text begins at once
     bare = not any(a['type'] == 'heading' for a, _ in pr)
     body, title, started = [], None, bare
     for a, b in pr:
         at = a['text'].strip()
+        if inner and a['type'] == 'heading' and a['level'] == 1:
+            # the bhikkhus' Sekhiyakaṇḍa (2026-12-08): the headings of level 1 stand after each rule's text and are
+            # its closing line ("පඨමසික්ඛාපදං." / "ප්‍රථම ශික්ෂාපද යි."), where CST has "Paṭhamasikkhāpadaṃ
+            # niṭṭhitaṃ."; they are kept as centred entries of the text, marked 'closer'
+            if title is not None or not body:
+                sys.exit(f'BJT {book} {n}: a rule\'s closing heading with no text before it ("{at}")')
+            body.append((dict(a, type='centered', closer=True), dict(b, type='centered')))
+            continue
         if a['type'] == 'heading':
-            if a['level'] != 1:
+            if a['level'] != (2 if inner else 1):
                 sys.exit(f'BJT {book} {n}: a heading of level {a["level"]} inside the page: not read yet ("{at}")')
             if title is not None:
                 sys.exit(f'BJT {book} {n}: two headings with no text between: {title[0]["text"]}')
@@ -116,6 +146,9 @@ def page(bjt_dir, book, n):
             continue                                    # "1. 1." …: BJT's id of the rule, not shown
         if not started and a['type'] == 'centered' and at.startswith('නමො තස්ස'):
             continue                                    # the Namo line, not shown
+        if not started and not body and a['type'] in ('centered', 'paragraph') and at.startswith(OPENING):
+            body.append((a, b))                         # the kaṇḍa's opening line, before the first heading
+            continue
         if not started:
             sys.exit(f'BJT {book} {n}: text before the first rule heading: not read yet ("{at[:40]}")')
         if title is not None:
@@ -126,7 +159,13 @@ def page(bjt_dir, book, n):
     # the page's closing lines: what follows the last rule's own closing line (the first centred entry after the last
     # rule heading), as tools/cst_vin.py cuts CST
     first = lambda e: NUM.sub('', e['text']).strip()
-    if not bare:
+    if inner:
+        # the last rule's closing line is the last heading of level 1 (see above)
+        kc = max((i for i, (a, _) in enumerate(body) if a.get('closer')), default=None)
+        if kc is None:
+            sys.exit(f'BJT {book} {n}: no rule\'s closing heading on the page')
+        body, end = body[:kc + 1], body[kc + 1:]
+    elif not bare:
         lt = max(i for i, (a, _) in enumerate(body) if 'title' in a)
         kc = next((i for i in range(lt, len(body)) if body[i][0]['type'] == 'centered'), None)
         if kc is None:
@@ -163,6 +202,9 @@ def page(bjt_dir, book, n):
             u[lang] = [{'type': e['type'], 'text': e['text'], 'notes': e['notes']} for e in u[lang]]
         u['si_notes'] = _notes_of(u['si'])
     strip = lambda es: [{'type': e['type'], 'text': e['text'], 'notes': e['notes']} for e in es]
+    if 'after' in opts:
+        # the part after the cut has no heading of its own in Buddha Jayanthi (the bhikkhus' Adhikaraṇasamathā)
+        ha, hb = dict(ha, text='', pg=pr[0][0]['pg']), dict(hb, text='')
     return {'pali_title': ha['text'].strip(), 'si_title': hb['text'].strip(), 'page': ha['pg'],
             **({'group_pali': group[0]['text'].strip(), 'group_si': group[1]['text'].strip()} if group else {}),
             'file': sorted({a['file'] for a, _ in pr}, key=cfg['bjt'].index), 'units': units,

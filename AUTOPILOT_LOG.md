@@ -869,3 +869,110 @@ waiting. The master map no longer has page 1's “Occasion” and “Simile” c
 four pārājikas.
 
 **Next.** `pct` (the bhikkhus' part of the Pācittiyapāḷi, 12 pages), step `text-setup`.
+
+## 2026-12-08 — Pācittiyapāḷi, the bhikkhus' part (`pct`): text setup (all 12 pages read by the tools; nothing published)
+
+**Sources.** tipitaka-xml a397b37, tipitaka.lk 8961e64 (unchanged since the last run). The data of the
+Bhikkhunīvibhaṅga's 15 pages regenerated before and after every change to the readers: no change (`git status` shows
+no data file). The book heading "Pācittiyapāḷi" stands in `vin02m1` (`<head rend="book">`), four chapter headings
+after it, "5. Pācittiyakaṇḍaṃ", "6. Pāṭidesanīyakaṇḍaṃ", "7. Sekhiyakaṇḍaṃ", "8. Adhikaraṇasamathā", §1–655, then
+the Namo line and the second book heading "Bhikkhunīvibhaṅgo". In Buddha Jayanthi the book's own heading is
+"භික්ඛුවිභඞ්ගො" (level 4, the first of that level in `vp-pct.json`; `bjt_start` (4, 0)).
+
+**What the sources give, and how the tools now read it.**
+- CST. The Pācittiyakaṇḍa's nine vaggas are titles with the rules as subheads (pages 1–9, `plan` ('title', 1, j)),
+  as in the Bhikkhunīvibhaṅga; **new**: each vagga closes with its closing line, the centred line "Tassuddānaṃ –" and
+  a summary verse (verse lines), so a vagga page may end with a verse line (`cst_vin._units`, `UDDANA`); page 9's
+  closing block also has the recitation formula, "Khuddakaṃ samattaṃ." and "Pācittiyakaṇḍaṃ niṭṭhitaṃ.". The
+  Pāṭidesanīyakaṇḍa (page 10) gives its four rules as titles, not subheads (read as rule headings without a change).
+  The Sekhiyakaṇḍa (page 11) is 79 numbered paragraphs, §576–654, under seven vagga titles, which are the headings
+  of the units they stand before (as on the bhikkhunīs' page 14); a rule has no heading of its own, only its closing
+  line "Paṭhamasikkhāpadaṃ niṭṭhitaṃ." (75 such closing lines, counted; four rules are two paragraphs each,
+  §612–613, 633–634, 646–647, 653–654: 79 paragraphs); the vaggas' own closing lines stay in the text. The Adhikaraṇasamathā (page 12) is
+  one paragraph, §655; its closing block has the recitation formula, "Adhikaraṇasamathā niṭṭhitā.", the summary of
+  the whole recitation and "Mahāvibhaṅgo niṭṭhito.". `book_lines` now leaves out the Namo line that opens the next
+  book of the file. A bold run that holds only a space (§420, "yathā<hi rend="bold"> </hi>yeme") is a space of the
+  text (the checker's count of bold runs found it; not logged as an error, as §691's broken run was not).
+- Buddha Jayanthi (`vp-pct.json`, `vp-pct-1-1-5.json`, `vp-pct-1-2.json`; 2,436 entry pairs). Three headings of
+  level 3 only: the Pācittiya-, Pāṭidesanīya- and Sekhiyakaṇḍa. **The Adhikaraṇasamathā has no heading**: it follows
+  the Sekhiya's closing line "සෙඛියා." under the same heading, so `bjt_plan` takes a third member (`{'upto':
+  'සෙඛියා.', 'inner': True}` for page 11, `{'after': 'සෙඛියා.'}` for page 12; `bjt_vin.cut`, and the same cut made
+  afresh in `check_site.bjt_expected`). The Pācittiya's vagga headings carry no number ("මුසාවාදවග්ගො") and are
+  taken by their place; two are named otherwise than CST's (vagga 3 "භික්ඛුනොවාද වග්ගො" for Ovādavaggo, vagga 9
+  "රාජවග්ගො" for Ratanavaggo, which CST gives as a variant in its closing line): the page titles are CST's. The
+  kaṇḍa's opening line ("ඉමෙ ඛො පනායස්මන්තො ද්වෙනවුති පාචිත්තියා ධම්මා උද්දෙසං ආගච්ඡන්ති.") stands **before** the
+  first vagga's and rule's heading in the Pācittiya, Pāṭidesanīya and Sekhiya, where CST has it after the first
+  rule's heading: it opens the first row's Sinhala pane, above the rule's heading, as Buddha Jayanthi has it
+  (`bjt_vin` `OPENING`; `align_vin.prose_align` lets such units open the first group). In the Sekhiyakaṇḍa the
+  vagga headings (level 2) are the headings of the units they stand before, and **the headings of level 1 stand
+  after each rule's text and are its closing line** ("පඨමසික්ඛාපදං." / "ප්‍රථම ශික්ෂාපද යි."): they are shown as
+  centred lines of the text, as CST's closing lines are (`inner`). Each vagga of the Pācittiya ends with its closing
+  line and summary verse, as CST's does; page 9 has a "වග්ගුද්දානං" as well, page 10 a summary verse, page 11 two
+  (CST has none on pages 10 and 11): shown in the closing blocks as given. **The rule headings are one to one with
+  CST's on every page** (10 × 7, 12, 10; 4; the Sekhiya's 7 vagga headings), and on page 11 every row's Buddha
+  Jayanthi units end with the closing heading of the rule CST closes there (79 of 79 rows, checked by script).
+  The Sinhala of the whole book has no footnote.
+- `check_site`: `cst_chapter` ends a book's last chapter before the next book's heading in the same file;
+  `bjt_expected` reads the opening line before the first vagga heading as the first vagga's, the Sekhiya's inner
+  headings and the cut. `vin_text.comm_head` and `comm_part` read the commentary of all 12 pages (below).
+  `add_sources_vin.COMM_BOOK`: "Bhikkhuvibhaṅgavaṇṇanā" (the commentary's own closing line).
+- `books.py`: `plan`, `bjt_plan`, `bjt_start` of `pct` (nothing in `built`). The home page now lists the book's
+  twelve page names, unlinked, under "to come" (CST's names, by script).
+
+**Words of Pāli per page** (CST, the rows only, variant notes left out; 45,567 in all, against the survey's 45,855,
+which counted headings and closing lines too): 1 Musāvādavagga 8,719 (§1–88) · 2 Bhūtagāmavagga 3,518 (§89–143) ·
+3 Ovādavagga 4,211 (§144–202) · 4 Bhojanavagga 4,505 (§203–268) · 5 Acelakavagga 3,816 (§269–325) · 6 Surāpānavagga
+3,113 (§326–381) · 7 Sappāṇakavagga 3,946 (§382–432) · 8 Sahadhammikavagga 3,226 (§433–493) · 9 Ratanavagga 3,675
+(§494–551) · 10 Pāṭidesanīyakaṇḍa 2,007 (§552–575) · 11 Sekhiyakaṇḍa 4,808 (§576–654) · 12 Adhikaraṇasamathā 23
+(§655). **Page 1 is above 8,000 words and counts as two**, so the text runs take pages 1–5, 6–11, 12.
+
+**Trial build of all 12 pages (not committed; the flagged rows passed unread only for the trial).** `check_site`
+BAD 0 (34 pages; a first run gave BAD 1, the space-only bold run of §420, see above). `plant_test` on trial pages 1,
+8, 9, 10, 11 and 12: 62 of 62 planted errors caught (the footnote plant skipped on all; four more with no place on
+page 12's one row). Playwright, pages 1, 8, 9, 10, 11, 12 and the contents page at 1280 and 390 px: no horizontal
+overflow; pages 1 and 11 looked at. Afterwards the trial files were removed and the committed site rebuilt:
+`git status` shows the tools, the source-error log and the home page only; `check_site` BAD 0 (21 pages),
+`plant_test --pages=bhi:1,bhi:4,bhi:14,bhi:15` 39 of 39, `add_sources_vin.py --check` exact, `bd_vin.py check` 0
+problems, `gen_maps.py bhi` with every assertion, the Bhikkhunīvibhaṅga's commentary labels unchanged (compared
+before and after for six pages).
+
+**The aligner's flags, to be read in both Pāli texts in the text runs** (`python3 tools/align_view.py pct <n> --bjt=…`).
+Far fewer than in the Bhikkhunīvibhaṅga: Buddha Jayanthi writes the frame out here in the Pācittiyas.
+- Rows the aligner made of two CST paragraphs (not flagged by likeness, but each must be read; a `bjt_split` or a
+  `bjt_join` is likely): page 1 §2–3, §36–37; page 2 §98–99, §104–105; page 6 §331–332, §335–336, §340–341,
+  §345–346; page 9 §495–496.
+- Flagged: page 1 §1 (0.79), §7 (0.19), §9 (ending 0.45), §67 (ending 0.2), §68 (opening), §77 (0.74); page 2 §90
+  (0.0: a one-line rule, likely a centred entry as on the bhikkhunīs' page 4), §143 (0.79); page 3 §189 (0.74,
+  ending 0.55), §190 (0.5); page 4 §218 (ending 0.25), §219 (opening 0.5); page 5 §319 (0.73), §320 (0.55); page 6
+  §327 (0.0), §333 (0.56), §334 (0.76), §375 (0.61, opening 0.23); page 7 §391 (0.78), §422 (0.71); page 8 §478
+  (0.79), §491 (ending 0.55), §492 (0.79, opening 0.47). Pages 9, 10 and 12: nothing flagged (lowest likeness 0.84,
+  0.89, 1.0).
+- Page 11 (Sekhiya): 52 rows flagged at the opening only (§587–595, 597–605, 607–612, 614–616, 618–624, 629, 630,
+  633, 635, 636, 639–646, 648–652) and §625, 626, 628, 637 (0.77–0.79, opening 0.2). Buddha Jayanthi has
+  "සාවත්ථිනිදානං" 56 times on the page (counted), where CST writes the frame out (seen at 8. 7. 11.–14.); each
+  row still has to be read.
+
+**Commentary** (`python3 tools/vin_text.py comm pct <n>`): the Pācittiya-aṭṭhakathā's chapter headings are the
+mūla's, but "8. Sattādhikaraṇasamathā". Pages 1–10 are read as the Bhikkhunīvibhaṅga's (labels the mūla's paragraph
+numbers; 36, 37, 28, 37, 23, 21, 20, 22, 21, 12 labels with 'intro' and 'end'); page 3's first label is "141-144"
+(the commentary's own range; the page begins at §144); page 5 has comment under 8 rule headings for 10 rules; the
+commentary calls vagga 2 "Senāsanavagga", vagga 3 "Bhikkhunivagga" and vagga 9 "Rājavagga" in its first sentences.
+Pages 11 and 12 take the parts `maha_part` already read for the bhikkhunīs' pages 14 and 15, here under their plain
+labels ('intro', '576' … '653', 'end'; '655'), cited "Samantapāsādikā, Bhikkhuvibhaṅgavaṇṇanā, Sekhiyakaṇḍa,
+Parimaṇḍalavaggavaṇṇanā §576".
+
+**New source errors** (logged, not fixed, not reported): CST-028 (the Bhojanavagga's summary verse: both lines
+marked gatha1), CST-029 (the Sappāṇakavagga's: gatha1, gatha1, gathalast), CST-030 ("sikkhākaraṇīyā" as one word in
+§618 and §639, against 78 "sikkhā karaṇīyā"), CST-031 (eleven non-offence clauses of the Sekhiyas marked as centred
+lines, eight of them broken in two paragraphs, "… ummattakassa," / "Ādikammikassāti."). All are shown as given.
+
+**Readings taken (logged, as `AUTOPILOT.md` asks).** The Sekhiya's level-1 headings in Buddha Jayanthi are shown as
+closing lines, not as rule headings, since they stand after each rule and say "is the first training rule" in the
+Sinhala. The kaṇḍa's opening line keeps Buddha Jayanthi's place (before the rule's heading) in the Sinhala pane and
+CST's (after it) in the Pāli pane. The book's folder name and short name stay `pct` / "Pācittiya", its title CST's
+"Pācittiyapāḷi", as `books.py` had them.
+
+**For the owner.** Nothing to decide and nothing new on the site but the home page's list of the twelve page names.
+The Bhikkhunīvibhaṅga is still waiting on `autopilot` for your merge into `main`.
+
+**Next.** `pct`, step `text`, part 1: pages 1–5 (page 1 counts as two).

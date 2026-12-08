@@ -100,6 +100,15 @@ def cst_chapter(book, n):
         j = js[0]
     raw = cst_vin.raw(cfg['cst'])
     a = raw.index('>' + H.escape(head, quote=False) + '</head>'); b = raw.index('>' + H.escape(nxt, quote=False) + '</head>', a) if nxt else len(raw)
+    if nxt is None:
+        # the book's last chapter: where another book follows in the same file (the Bhikkhunīvibhaṅgo after the
+        # bhikkhus' Adhikaraṇasamathā), the chapter ends before that book's heading and the Namo line that opens it
+        later = [i for o in BOOKS.values() if o['cst'] == cfg['cst'] and o is not cfg
+                 for i, x in enumerate(L) if x == o['cst_book'] and i > i0]
+        if later:
+            j = min(later); bk = L[j]
+            if L[j - 1].startswith('Namo tassa'): j -= 1
+            b = raw.index('>' + H.escape(bk, quote=False) + '</head>', a)
     if plan[0] == 'title':
         # a vagga page: from the vagga's title (a line of its own in cstall, <p rend="title"> in the XML) to the next
         # vagga's title or the kaṇḍa's end; the first vagga's title must be the kaṇḍa's first line
@@ -130,7 +139,12 @@ ID = re.compile(r'^\d+\.(\s*\d+\.)*(\s*\d+\s*-\s*\d+\.)?$')   # also "4. 9. 8-10
 def bjt_expected(bjt_dir, book, n):
     """The page's Sinhala entries as tipitaka.lk gives them, read afresh: [(kind, text, [footnotes])], and a count."""
     cfg = BOOKS[book]
-    lv, idx = cfg['bjt_start']; k, j = cfg['bjt_plan'][n - 1]
+    lv, idx = cfg['bjt_start']; k, j = cfg['bjt_plan'][n - 1][:2]
+    # books.py bjt_plan's third member (the bhikkhus' Sekhiyakaṇḍa and Adhikaraṇasamathā under one heading): 'upto' /
+    # 'after' the one centred entry with that Pāli; 'inner': the vagga headings (level 2) are headings inside the
+    # page, and the headings of level 1, which stand after each rule there, are shown as lines of the text
+    opts = cfg['bjt_plan'][n - 1][2] if len(cfg['bjt_plan'][n - 1]) > 2 else {}
+    inner, cutat, passed = opts.get('inner', False), opts.get('upto') or opts.get('after'), False
     seq = []
     for fn in cfg['bjt']:
         d = json.load(open(os.path.join(bjt_dir, fn), encoding='utf-8'))
@@ -144,17 +158,22 @@ def bjt_expected(bjt_dir, book, n):
         if a['type'] == 'heading' and a.get('level') == 3:
             kk += 1; jj = 0; continue
         if kk != k: continue
-        if a['type'] == 'heading' and a.get('level') == 2:      # a vagga's heading: the page's own name, not in a row
-            jj += 1; continue
-        if j is not None and jj != j: continue
         at, bt = a.get('text', '').strip(), b.get('text', '')
+        if cutat:
+            here = a['type'] == 'centered' and at == cutat
+            if ('upto' in opts and passed) or ('after' in opts and not passed):
+                passed = passed or here; continue
+            passed = passed or here
+        if a['type'] == 'heading' and a.get('level') == 2 and not inner:    # a vagga's heading: the page's own name, not in a row
+            jj += 1; continue
+        if j is not None and (jj or 1) != j: continue           # what stands before the first vagga heading opens vagga 1
         if a['type'] == 'centered' and ID.match(at): continue
         if not started and a['type'] == 'centered' and at.startswith('නමො තස්ස'): continue
         started = True
         if not bt.strip(): continue
         notes = [f['text'] for lab in re.findall(r'\{([^}]+)\}', bt) for f in fns
                  if f.get('text', '').startswith(lab + '.') or f.get('text', '').startswith(lab + ' ')]
-        out.append(('h4' if a['type'] == 'heading' else 'p', bt.replace('\r\n', '\n'), notes))
+        out.append(('h4' if a['type'] == 'heading' and a.get('level') == (2 if inner else 1) else 'p', bt.replace('\r\n', '\n'), notes))
     return out
 
 def check_text_page(book, n, site, bjt_dir, bad):
