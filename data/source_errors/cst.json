@@ -560,6 +560,40 @@
    "status": "waiting",
    "found": "2026-12-08",
    "reported": null
+  },
+  {
+   "id": "CST-034",
+   "cst": "375",
+   "file": "vin02m1.mul.xml",
+   "where": "Pācittiyapāḷi, Pācittiyakaṇḍa, Surāpānavagga §375 (page 6), the Vikappanasikkhāpada, the three perceptions of the pācittiya",
+   "given": "Appaccuddhāraṇe appaccuddhāraṇasaññī paribhuñjati, āpatti pācittiyassa. Appaccuddhāraṇe vematiko paribhuñjati, āpatti pācittiyassa. Appaccuddhāraṇe appaccuddhāraṇasaññī paribhuñjati, āpatti pācittiyassa.",
+   "expected": "The third sentence “Appaccuddhāraṇe paccuddhāraṇasaññī paribhuñjati, āpatti pācittiyassa”: as printed the first sentence stands twice, and the three perceptions of every other rule run perceiving-so, doubtful, perceiving-not-so (Buddha Jayanthi’s Pāli has “apaccuddhārake paccuddhārakasaññī” here). A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given.",
+   "check": {
+    "count": 1,
+    "text": "Appaccuddhāraṇe vematiko paribhuñjati, āpatti pācittiyassa. Appaccuddhāraṇe appaccuddhāraṇasaññī"
+   },
+   "book": "pct",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-035",
+   "cst": "594",
+   "file": "vin02m1.mul.xml",
+   "where": "Pācittiyapāḷi, Sekhiyakaṇḍa §594 (page 11), the opening frame",
+   "given": "Tena samayena buddho bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍakassa ārāme",
+   "expected": "“anāthapiṇḍikassa”, as the frame is printed 258 times in the file. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given.",
+   "check": {
+    "count": 1,
+    "text": "jetavane anāthapiṇḍakassa ārāme"
+   },
+   "book": "pct",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
   }
  ]
 }

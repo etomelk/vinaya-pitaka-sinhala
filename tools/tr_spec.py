@@ -13,6 +13,7 @@ SPEC[(book, page)] may hold
 Every entry says what was read and when.
 """
 SN = 'Opening only: Buddha Jayanthi opens the rule with “සාවත්ථිනිදානං –” where CST writes the frame out (“Tena samayena buddho bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme”); the same story from “Tena kho pana samayena …” to “… imaṃ sikkhāpadaṃ uddisantu”; the row before ends with the rule’s closing line in both. Read 2026-12-08.'
+SK = 'Opening and ending only: Buddha Jayanthi opens the sekhiya with “සාවත්ථිනිදානං –” where CST writes the frame out (“Tena samayena buddho bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme.”), and its closing line has no “niṭṭhitaṃ”. With the frame and that word set aside the row’s opening and ending are 0.9–1.0 and the whole 0.9–1.0 (computed); the story, rule, explanation and non-offence clause read in both. Read 2026-12-08.'
 SPEC = {
     # read 2026-12-08 (autopilot, text part 1) with tools/align_view.py, each row in both Pāli texts
     ('bhi', 2): {
@@ -231,5 +232,68 @@ SPEC = {
             '319': 'Joined with §320 (bjt_join): Buddha Jayanthi’s unit 133 holds §319’s last line (“Tato ce uttari vaseyyāti … āpatti pācittiyassa”) and §320’s first paragraph (“Atirekatiratte atirekasaññī … ūnakasaññī senāya vasati, āpatti pācittiyassa”); its paragraph 4 (unit 134) is §320’s second (“Ūnakatiratte …”). Read 2026-12-08.',
             '320': 'See §319.',
         },
+    },
+    # read 2026-12-08 (autopilot, pct text part 2) with tools/align_view.py and unit by unit, each row in both Pāli texts
+    ('pct', 6): {
+        # §331–332, §335–336, §340–341, §345–346: the one-line rule is Buddha Jayanthi's centred entry (as page 1's
+        # §2–3): §331 the rule, §332 its two entries; §335 the story in two entries, §336 the rule; §340 and §345 the
+        # story in one entry, §341 and §346 the rule
+        'bjt_split': {'331': [1, 2], '335': [2, 1], '340': [1, 1], '345': [1, 1]},
+        'bjt_join': [['374', '375']],
+        'notes': {
+            '333': {'cst': 'CST’s six sentences after the first here (“kāyena kāyapaṭibaddhaṃ āmasati … nissaggiyena nissaggiyaṃ āmasati, āpatti dukkaṭassa”) are not in Buddha Jayanthi’s text: it gives them in its footnote, as found in the Burmese Chaṭṭhasaṅgīti edition.'},
+            '374': {'bjt': 'Buddha Jayanthi’s paragraph that begins with §374’s last sentence (“Appaccuddhāraṇaṃ nāma …”) goes on into §375’s first three sentences (“Appaccuddhāraṇe appaccuddhāraṇasaññī …”), so the two paragraphs are shown together.'},
+        },
+        'read': {
+            '327': 'The rule alone (“Surāmerayapāne pācittiya”nti), a centred entry in Buddha Jayanthi, which the aligner does not measure (likeness 0.0); the same words. The rows before and after end and begin alike in both. Read 2026-12-08.',
+            '331': 'Divided from §332 (bjt_split): the rule alone (“Aṅgulipatodake pācittiya”nti), Buddha Jayanthi’s centred entry; §332 its two entries (the definition with the cases of a pācittiya; the dukkaṭas of body and things attached), the same text. Read 2026-12-08.',
+            '333': 'Buddha Jayanthi’s one entry has CST’s first sentence (“Anupasampannaṃ kāyena kāyaṃ āmasati …”) and the three perceptions; CST’s six sentences between (“kāyena kāyapaṭibaddhaṃ … nissaggiyena nissaggiyaṃ āmasati …”) stand only in Buddha Jayanthi’s footnote {3}, “– මඡසං” (opening 0.9, ending 1.0). Rightly lined up; a note on the row. Read 2026-12-08.',
+            '334': 'The same non-offence clause (Buddha Jayanthi “hassādhippāyo” for “hasādhippāyo”) and closing line, which in Buddha Jayanthi has no “niṭṭhitaṃ”. A short row. Read 2026-12-08.',
+            '335': 'Divided from §336 (bjt_split): the story in Buddha Jayanthi’s paragraphs 1–2; §336 the rule alone, its centred entry. Read 2026-12-08.',
+            '340': 'Divided from §341 (bjt_split): the story, Buddha Jayanthi’s paragraph 1; §341 the rule alone, its centred entry. Read 2026-12-08.',
+            '345': 'Divided from §346 (bjt_split): the story, Buddha Jayanthi’s paragraph 1; §346 the rule alone, its centred entry. Read 2026-12-08.',
+            '374': 'Joined with §375 (bjt_join; the aligner’s opening of §375 0.23): Buddha Jayanthi’s unit 138 holds §374’s last sentence (“Appaccuddhāraṇaṃ nāma tassa vā adinnaṃ …”, its “apaccuddhārakaṃ nāma”) and §375’s first line, the three perceptions (its third “apaccuddhārake paccuddhārakasaññī”, where CST prints “appaccuddhāraṇasaññī” again: CST-034); its unit 139 is §375’s second line (“Adhiṭṭheti vā vissajjeti vā …”). Read 2026-12-08.',
+            '375': 'See §374.',
+        },
+    },
+    ('pct', 7): {
+        'notes': {'391': {'cst': 'CST’s first case of non-offence here (“‘sappāṇaka’nti ajānanto”) is not in Buddha Jayanthi’s text: it gives it in its footnote, as found in the Burmese Chaṭṭhasaṅgīti edition.'}},
+        'read': {
+            '391': 'The same non-offence clause but for CST’s first case, “‘sappāṇaka’nti ajānanto”, which Buddha Jayanthi gives only in its footnote {1} (“– මඡසං”); its closing line has no “niṭṭhitaṃ”. A short row. A note on the row. Read 2026-12-08.',
+            '422': 'The same non-offence clause; Buddha Jayanthi adds “ādikammikassāti” with a footnote that the word is not in the Burmese edition, and its closing line has no “niṭṭhitaṃ”. A short row. Read 2026-12-08.',
+        },
+    },
+    ('pct', 8): {
+        'bjt_join': [['491', '492']],
+        'notes': {'491': {'bjt': 'Buddha Jayanthi’s paragraph on “pariṇataṃ nāma” (§491’s last line) goes on into §492’s first three sentences (“Pariṇate pariṇatasaññī …”), so the two paragraphs are shown together.'}},
+        'read': {
+            '478': 'The same non-offence clause (Buddha Jayanthi “kata”nti without “kammaṃ”, “khīyati” for “khiyyati”) and closing line, which in Buddha Jayanthi has no “niṭṭhitaṃ”. A short row. Read 2026-12-08.',
+            '491': 'Joined with §492 (bjt_join; the aligner’s ending of §491 0.55, opening of §492 0.47): Buddha Jayanthi’s unit 149 holds §491’s last line (“Pariṇataṃ nāma … āpatti pācittiyassa”) and §492’s first three sentences (the three perceptions); its unit 150 is the rest of §492 (to another saṅgha or a shrine …; Buddha Jayanthi adds “gaṇassa vā”, with a footnote). Its units 145–148 are §491’s definitions, in order. Read 2026-12-08.',
+            '492': 'See §491.',
+        },
+    },
+    ('pct', 9): {
+        'bjt_join': [['495', '496']],
+        'notes': {'495': {'bjt': 'Buddha Jayanthi’s paragraph 5 begins in §495 (“Atha kho bhagavā āyasmantaṃ ānandaṃ āmantesi …”) and goes on into §496 (“… mallikāya deviyā saddhiṃ sayanagato … ārocesi”), so the two paragraphs are shown together.'}},
+        'read': {
+            '495': 'Joined with §496 (bjt_join; the aligner had already made them one row, likeness 0.99): Buddha Jayanthi’s paragraph 4 (unit 4) is §495 to “… padakkhiṇaṃ katvā pakkāmi”, its paragraph 5 (unit 5) runs from §495’s “Atha kho bhagavā āyasmantaṃ ānandaṃ āmantesi” to the end of §496’s story, its paragraph 6 (unit 6) is §496’s rebuke to “… bhikkhū āmantesi”. Read 2026-12-08.',
+            '496': 'See §495.',
+        },
+    },
+    # Page 10: nothing flagged (lowest likeness 0.89, every edge 0.6 or more); no row of two CST paragraphs.
+    ('pct', 10): {'read': {}},
+    ('pct', 11): {
+        'read': dict({l: SK for l in '587 588 589 590 591 592 593 595 597 598 599 601 602 603 604 605 607 608 609 610 611 614 615 616 618 619 620 621 622 623 624 629 630 635 636 639 640 641 642 643 644 645 648 649 650 651 652'.split()}, **{
+            '594': SK + ' CST’s frame here spells “anāthapiṇḍakassa” (CST-035).',
+            '600': SK + ' Buddha Jayanthi “gacchanti” for CST’s “gacchati” in the analysis, and “ādikammikassa” without “ti”.',
+            '615': SK + ' Buddha Jayanthi’s Pāli has “agilānassa” in the non-offence clause where CST has “gilānassa” (TLK-006; its Sinhala has “ගිලනහුට”).',
+            '612': 'The rule’s first row (its first story and rule; no closing line, ending 1.0). Opening as the other sekhiyas’ (“සාවත්ථිනිදානං –”); the same story, but Buddha Jayanthi’s Pāli passes from the question’s “sūpampi odanampi attano atthāya viññāpetvā” to the same words in the rebuke (“… bhuñjissatha. Netaṃ, moghapurisā …”), without CST’s “bhuñjathāti? Saccaṃ, bhagavāti. Vigarahi buddho bhagavā…pe… kathañhi nāma tumhe, moghapurisā, sūpampi odanampi attano atthāya viññāpetvā” (TLK-005; its Sinhala has the whole passage); likeness without the frame 0.92. Read 2026-12-08.',
+            '625': SK + ' CST gives the non-offence clause in short (“asañcicca…pe…”), Buddha Jayanthi writes it out (“asatiyā ajānantassa gilānassa āpadāsu ummattakassa”).',
+            '626': SK + ' The non-offence clause in short in CST, written out in Buddha Jayanthi (as §625).',
+            '628': SK + ' The non-offence clause in short in CST, written out in Buddha Jayanthi (as §625).',
+            '633': 'The rule’s first row (its story and rule; no closing line, ending 1.0). Opening as the other sekhiyas’ (“සාවත්ථිනිදානං –”); then the same story and rule (likeness without the frame 0.99). Read 2026-12-08.',
+            '637': SK + ' The non-offence clause in short in CST, written out in Buddha Jayanthi (as §625); Buddha Jayanthi “āyudha-” for CST’s “āvudha-” throughout.',
+            '646': 'The rule’s first row (its story and rule; no closing line, ending 1.0). Opening as the other sekhiyas’ (“සාවත්ථිනිදානං –”); then the same story and rule (likeness without the frame 0.99). Read 2026-12-08.',
+        }),
     },
 }

@@ -1021,3 +1021,52 @@ CST-033 (§5: "‘‘musā mayā bhaṇitanti" without its closing quotation mar
 **Next.** `pct`, step `text`, part 2: pages 6–11 (the flags and the rows of two paragraphs are listed in the setup
 entry above: page 6 §327, 331–336, 340–341, 345–346, 375; page 7 §391, 422; page 8 §478, 491, 492; page 9 §495–496;
 page 11's 56 rows), then page 12.
+
+## 2026-12-08 — Pācittiyapāḷi (`pct`): text, part 2 (pages 6–11, the Surāpāna- to Ratanavagga, the Pāṭidesanīya- and Sekhiyakaṇḍa, §326–654)
+
+**Sources.** tipitaka-xml, tipitaka.lk 8961e64 and pitaka.lk-archive 59271ad, unchanged; the built pages' data
+(bhi 1–15, pct 1–5) regenerated at the start: no change.
+
+**Built.** `site/pct/vagga-6.html` … `vagga-11.html` (56, 51, 61, 58, 24, 79 CST paragraphs in 55, 51, 60, 57, 24, 79
+rows; 159, 126, 152, 148, 83, 412 Buddha Jayanthi units), the contents page and the home page's links. Computed ledes
+until the hand-written parts. Page 12 (the Adhikaraṇasamathā, 23 words) is left for the next run: this run took six
+pages, the most a text run takes.
+
+**Read by hand in both Pāli texts** (every row the aligner flagged and every row of two CST paragraphs; recorded in
+`tools/tr_spec.py`):
+- Page 6. §327 (0.0): the rule alone, a centred entry, the same words. §331–332, §335–336, §340–341, §345–346: the
+  one-line rule is Buddha Jayanthi's centred entry, so each paragraph has its own row (`bjt_split`). §333 (0.56): CST's
+  six sentences “kāyena kāyapaṭibaddhaṃ … nissaggiyena nissaggiyaṃ …” stand only in Buddha Jayanthi's footnote (as of
+  the Burmese edition): **a note on the row** (`cst`), as the bhikkhunīs' §1040. §334: non-offence clause, closing
+  line without “niṭṭhitaṃ”. **§374–375 one row** (`bjt_join`, note): Buddha Jayanthi's unit 138 holds §374's last
+  sentence and §375's three perceptions.
+- Page 7. §391: CST's first non-offence case “‘sappāṇaka’nti ajānanto” only in Buddha Jayanthi's footnote: **a note on
+  the row**. §422: Buddha Jayanthi adds “ādikammikassāti” (its footnote says the word is not in the Burmese edition);
+  no note (as the bhikkhunīs' §726).
+- Page 8. §478: a short non-offence clause. **§491–492 one row** (`bjt_join`, note): Buddha Jayanthi's unit 149 holds
+  §491's last line and §492's three perceptions.
+- Page 9. **§495–496 one row** (`bjt_join`, note; the aligner had already put them together): Buddha Jayanthi's
+  paragraph 5 runs from §495's “Atha kho bhagavā āyasmantaṃ ānandaṃ āmantesi” into §496's story.
+- Page 10: nothing flagged.
+- Page 11 (Sekhiya): the 56 flagged rows are flagged at the opening (Buddha Jayanthi's “සාවත්ථිනිදානං –” for CST's
+  frame) and most at the ending (its closing line without “niṭṭhitaṃ”). Checked by script with the frame and that word
+  set aside (opening and ending 0.9–1.0, the whole 0.9–1.0), and every row's word-by-word difference listed and read:
+  besides the frame and “niṭṭhitaṃ” only spellings (assatiyā/asatiyā 25, desessāmīti/desissāmīti 12, āvudha/āyudha,
+  thūpakato/thūpato …), CST's “asañcicca…pe…” written out by Buddha Jayanthi (§625, 626, 628, 637), §612 (see
+  TLK-005) and §615 (TLK-006). `tr_spec.SK` for the plain rows, a reading of its own for the others.
+
+**Checked.** `check_site` BAD 0 (33 pages). `plant_test --pages=pct:6,pct:10,pct:11`: 33 of 33 planted errors caught
+(no footnote plant: the book's Sinhala has none). Playwright at 1280 and 390 px, pages 6–11: no horizontal overflow;
+page 6's joined row §374–375 looked at on a phone.
+
+**New source errors** (logged, not fixed, not reported): CST-034 (§375: the first perception printed twice, for
+“appaccuddhāraṇe paccuddhāraṇasaññī”), CST-035 (§594 “anāthapiṇḍakassa”, against 258 “anāthapiṇḍikassa”), TLK-005
+(§612: Buddha Jayanthi's Pāli skips from the question's “sūpampi odanampi … viññāpetvā” to the rebuke's; its Sinhala
+has the whole), TLK-006 (§615: Buddha Jayanthi's Pāli “agilānassa” for “gilānassa”; its Sinhala “ගිලනහුට”). The two
+TLK entries are in Buddha Jayanthi's Pāli, which the pages do not show.
+
+**For the owner.** Nothing to decide. The two notes on pages 6 and 7 say where CST's Pāli has sentences that Buddha
+Jayanthi gives only in a footnote.
+
+**Next.** `pct`, step `text`, part 3: page 12 (the Adhikaraṇasamathā; nothing flagged in the setup's trial), then the
+hand-written parts.
