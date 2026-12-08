@@ -37,8 +37,8 @@ below).
   reviews by fresh agents (lede and band: 6 changes; guides: 9 changes; maps: 2 errors and 4 wordings changed), every
   changed or flagged point read by the lead (`AUTOPILOT_LOG.md`). CST-002, CST-003 logged (misprints in the commentary).
 - **The rest is built by the autopilot** (`AUTOPILOT.md`, `data/autopilot.json`, `AUTOPILOT_LOG.md`; branch
-  `autopilot`, created by its first run from `bhikkhunivibhanga`). The scheduled tasks are created by the owner from
-  the prompt in the log's first entry. Next step: the Bhikkhunīvibhaṅga's text setup (pages 2–15).
+  `autopilot`, created 2026-12-07 from `main`; it never pushes to `main`, the owner merges). Two scheduled tasks run it (owner, 2026-12-07: "do auto
+  pilot the rest of the build"): “Vinaya Piṭaka: autopilot” (hourly at :41) and “… (second, :11)”, sharing one lock. Next step: the Bhikkhunīvibhaṅga's text setup (pages 2–15).
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -203,7 +203,6 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
 
 ## Next
 
-1. The owner creates the scheduled autopilot tasks from the prompt in `AUTOPILOT_LOG.md` (2026-12-07), and merges
-   `autopilot` into `main` when he wants its pages published.
+1. The owner merges `autopilot` into `main` when he wants its pages published.
 2. The autopilot: the Bhikkhunīvibhaṅga's text setup, then its pages 2–15, and on through the sets.
 3. Source errors waiting: CST-001–003.
