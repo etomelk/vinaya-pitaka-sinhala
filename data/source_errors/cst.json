@@ -1954,6 +1954,261 @@
    "status": "waiting",
    "found": "2026-12-08",
    "reported": null
+  },
+  {
+   "id": "CST-116",
+   "cst": "459",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Cīvaravagga, Paṭhamakathinasikkhāpada §459 (page 20)",
+   "given": "Tene <pb",
+   "expected": "“Tena”: “Tene” before the page break.",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "Tene <pb"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-117",
+   "cst": "517",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Cīvaravagga, Aññātakaviññattisikkhāpada §517 (page 20)",
+   "given": "/>2 addhāna",
+   "expected": "A stray “2” after the page break, before “addhānamaggappaṭipannā”.",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "/>2 addhāna"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-118",
+   "cst": "527",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Cīvaravagga, Paṭhamaupakkhaṭasikkhāpada §527 (page 20)",
+   "given": "ujjhāyyanti",
+   "expected": "“ujjhāyanti”.",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "ujjhāyyanti"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-119",
+   "cst": "534",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Cīvaravagga, Dutiyaupakkhaṭasikkhāpada §534 (page 20)",
+   "given": "agāra ajjhāvasanti",
+   "expected": "“agāraṃ ajjhāvasanti”.",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "agāra ajjhāvasanti"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-120",
+   "cst": "538",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Cīvaravagga, Rājasikkhāpada §538 (page 20)",
+   "given": "taṃ cīvara abhinipphādeyya",
+   "expected": "“taṃ cīvaraṃ abhinipphādeyya”.",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "taṃ cīvara abhinipphādeyya"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-121",
+   "cst": "539",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Cīvaravagga, Rājasikkhāpada §539 (page 20)",
+   "given": "Pañcakkhatuṃ",
+   "expected": "“Pañcakkhattuṃ”.",
+   "note": "Inside PRJ20_539_PRJ20; it does not touch the claim.",
+   "check": {
+    "count": 1,
+    "text": "Pañcakkhatuṃ"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-122",
+   "cst": "572",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Kosiyavagga, Eḷakalomasikkhāpada §572 (page 21), the rule",
+   "given": "uppajjayyuṃ",
+   "expected": "“uppajjeyyuṃ”, as in the word-analysis §573.",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "uppajjayyuṃ"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-123",
+   "cst": "451",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Aniyatakaṇḍa, Paṭhamaaniyatasikkhāpada §451 (page 19)",
+   "given": "āpattiyā</p>",
+   "expected": "One sentence of the second tetrad, “Gamanaṃ na paṭijānāti, nisajjaṃ paṭijānāti, āpattiṃ paṭijānāti, āpattiyā kāretabbo.”, is marked as a centred line and broken before its last word, which opens the next body-text paragraph (“Kāretabbo.”).",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "āpattiyā</p>"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-124",
+   "cst": "462-3",
+   "file": "vin01a.att.xml",
+   "where": "Samantapāsādikā, Paṭhamakathinasikkhāpadavaṇṇanā §462–463 (page 20)",
+   "given": "cīvaruppādadivasaena",
+   "expected": "“cīvaruppādadivasena”.",
+   "note": "Inside SPR20_01; it does not touch the claim.",
+   "check": {
+    "count": 1,
+    "text": "cīvaruppādadivasaena"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-125",
+   "cst": "608",
+   "file": "vin01a.att.xml",
+   "where": "Samantapāsādikā, Pattasikkhāpadavaṇṇanā §608 (page 22)",
+   "given": "Ettāvattā",
+   "expected": "“Ettāvatā”.",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "Ettāvattā"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-126",
+   "cst": "622",
+   "file": "vin01a.att.xml",
+   "where": "Samantapāsādikā, Bhesajjasikkhāpadavaṇṇanā §622 (page 22)",
+   "given": "katanavavīte",
+   "expected": "“katanavanīte”.",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "katanavavīte"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-127",
+   "cst": "622",
+   "file": "vin01a.att.xml",
+   "where": "Samantapāsādikā, Bhesajjasikkhāpadavaṇṇanā §622 (page 22)",
+   "given": "chaṭṭhasattāmadivase",
+   "expected": "“…chaṭṭhasattamadivase”.",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "chaṭṭhasattāmadivase"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-128",
+   "cst": "623",
+   "file": "vin01a.att.xml",
+   "where": "Samantapāsādikā, Bhesajjasikkhāpadavaṇṇanā §623 (page 22)",
+   "given": "dasamanaussa",
+   "expected": "“dasa manussa-” (manussa).",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "dasamanaussa"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-129",
+   "cst": "625",
+   "file": "vin01a.att.xml",
+   "where": "Samantapāsādikā, Bhesajjasikkhāpadavaṇṇanā §625 (page 22)",
+   "given": "vuccatti",
+   "expected": "“vuccati”.",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "vuccatti"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-130",
+   "cst": "627",
+   "file": "vin01a.att.xml",
+   "where": "Samantapāsādikā, Vassikasāṭikasikkhāpadavaṇṇanā §627 (page 22)",
+   "given": "Viññatiṃ katvā",
+   "expected": "“Viññattiṃ”, as elsewhere in the paragraph.",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "Viññatiṃ katvā"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
   }
  ]
 }

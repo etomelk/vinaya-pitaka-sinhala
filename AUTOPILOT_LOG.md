@@ -2018,3 +2018,63 @@ stray ‘‘; `vin01a` “kattā dhāsi” (§384), “ehīti” (§385–6), �
 Pārājikapāḷi's 22 pages (pages 1–18 with their English parts), for your merge into `main` when you wish.
 
 **Next.** `prj`, step `parts`, part 4: pages 19–22 (the Aniyatakaṇḍa and the Nissaggiya's three vaggas).
+
+## 2026-12-08 — Pārājikapāḷi (`prj`): hand-written parts, part 4 (pages 19–22, the Aniyatakaṇḍa and the Nissaggiya's three vaggas); the book's hand-written parts done
+
+**Sources.** tipitaka-xml a397b37, tipitaka.lk ff1c05c, pitaka.lk-archive 59271ad; the data of bhi 1–15, pct 1–12 and
+prj 1–22 regenerated at the start: no change.
+
+**Built.** For pages 19–22 the English title, lede and summary (`src/prj/vagga-19.json` … `vagga-22.json`) and the
+notes band (`src/prj/band-19.html` … `band-22.html`: four blocks each, all **close**), with 38 quotes copied by
+`tools/add_sources_vin.py` from `tools/q/prj19.py` … `prj22.py` (450 in `sources.json`). Titles: “The Chapter on the
+Aniyatas (Aniyatakaṇḍa)”, “The Chapter on Robes (Cīvaravagga)”, “The Chapter on Silk (Kosiyavagga)”, “The Chapter on
+Bowls (Pattavagga)” (CST's vagga names; page 20's closing line calls it “Kathinavaggo”, the heading and the commentary
+Cīvaravagga). Ledes 148–150 words, summaries 28–30. Drafted by four agents, one a page, each reading its page's whole
+Pāli and every commentary label it used (the first agent was sent a brief with unfilled placeholders and wrote
+nothing; it was sent again filled). The bands' points: page 19 privacy to the eye (who makes the sitting no offence:
+a discerning man within twelve cubits), the trustworthy lay woman (a stream-enterer) and the acknowledgement, being
+dealt with for the sitting (the pācittiya), the not-concealed seat (the Mahāpaccarī reported); page 20 the eleventh
+dawn and counting robes, a hand's reach and the abbhantara, “at most an inner and an upper robe”, one reminder for two
+standings; page 21 the black, white and tawny parts, wool thrown beyond three yojanas (the Kurundī's contrary view
+reported), what gold and silver are, trading and an allowable exchange; page 22 the three sizes of bowl and the nine
+bowls, cracks and mends, the use of the medicines over seven days, a gain dedicated to the Saṅgha.
+
+**Independent reviews** (four fresh agents, `docs/REVIEW_BRIEF.md`; every change read by the lead):
+- Page 19, 3 changes in the band: intro “whose presence makes such a sitting no offence”; block 1 “not only at the
+  door, but also one sitting within twelve cubits” (the commentary's own words; “anywhere” dropped); block 4 the
+  Mahāpaccarī's view reported, not stated.
+- Page 20, 5 changes in the lede: the kathina condition only over rules 1–3 (§462, 475, 499); rule 7 “offered many
+  robes” (§523); trims.
+- Page 21, 3 changes: lede “various kinds of buying and selling” (§594); summary “having it washed” (§577); band
+  “makes it fall outside” (bahi pāteti).
+- Page 22, 7 changes in the lede: Pilindavaccha's following (§621) stores the medicines; rule 7 “and reward them”
+  (§642); trims; and “exchange a bowl … for a new one” for cetāpeyya.
+- The lead, 1 more: page 22's rule 2 back to the word-analysis's own sense, “ask for (cetāpeyya) a new bowl while his
+  has fewer than five mends” (§613 “Cetāpeyyāti viññāpeti”), “at Sāvatthī” cut to stay within 150.
+- Left as they are: page 19 Visākhā's first words to Udāyī compressed (§443, §452); page 20 “stipulate a finer robe”
+  (§528, §533); page 21 “saussāhattā” left untranslated in the band, “carry … beyond three yojanas” without “even if
+  there is no one to carry it” (§572); page 22 “a quarter as much other food” (§602, a reading of catubhāgaṃ in the
+  commentary's sense, inside the note only).
+
+**Checks.** `check_site` BAD 0 (60 pages; it re-copies every quote); every key of `tools/q/prj19–22.py` used in its
+band and no other, seven strength spans a band (intro's three and one a block); `plant_test --pages=prj:19,prj:22` 22
+of 22 planted errors caught; Playwright, pages 19–22 at 1280 and 390 px: no horizontal overflow, four blocks and 8–11
+quotes on each.
+
+**New source errors** (logged, not fixed, not reported; each counted once in the XML): in `vin01m` CST-116 (§459
+“Tene”), CST-117 (§517 a stray “2”), CST-118 (§527 “ujjhāyyanti”), CST-119 (§534 “agāra ajjhāvasanti”), CST-120 (§538
+“taṃ cīvara abhinipphādeyya”), CST-121 (§539 “Pañcakkhatuṃ”, inside PRJ20_539_PRJ20), CST-122 (§572 “uppajjayyuṃ”),
+CST-123 (§451 a sentence of the second tetrad marked centred and broken before “Kāretabbo.”); in `vin01a` CST-124 (§462–3
+“cīvaruppādadivasaena”, inside SPR20_01), CST-125 (§608 “Ettāvattā”), CST-126 (§622 “katanavavīte”), CST-127 (§622
+“chaṭṭhasattāmadivase”), CST-128 (§623 “dasamanaussa”), CST-129 (§625 “vuccatti”), CST-130 (§627 “Viññatiṃ”). None
+touches a quoted claim. Noticed and not logged (spacing, markup or uncertain): `vin01m` §445 “raho</hi>nāma” twice,
+§534 “cetāpannehi</hi>ti”, §517 “bhumattharaṇaṃ”, §593 “Nāha dassāmī”, §591's first tetrad of cases (a nissaggiya
+also for arūpiya; perhaps the edition's reading); `vin01a` “idaṃsikkhāpadaṃ” (§453), “Sattabbhantarā</hi>tiettha”
+(§489), “bhikkhū … uṭṭhāpeti” (§477–8), “akappiyamaṃsāna vasā” (§623).
+
+**For the owner.** Nothing to decide. `autopilot` holds the whole Bhikkhunīvibhaṅga and Pācittiyapāḷi, and the
+Pārājikapāḷi's 22 pages, all now with their English parts (guides and maps to come), for your merge into `main` when
+you wish.
+
+**Next.** `prj`, step `guides`, part 1: draw `data/divisions/prj.json` for all 22 pages, then up to 30 guides from
+page 1.
