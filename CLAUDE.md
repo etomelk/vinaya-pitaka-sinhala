@@ -67,7 +67,14 @@ below).
   page and the aligner's flags are in `AUTOPILOT_LOG.md` (2026-12-08): on pages 2–12 the first paragraph of nearly
   every rule after a page's first is flagged at its opening only, because Buddha Jayanthi opens with
   "සාවත්ථිනිදානං –" where CST writes the frame out; 12 other rows are flagged. All are to be read in the text runs.
-  Next: the text of pages 2–7.
+- **Bhikkhunīvibhaṅga: text, pages 2–7 done 2026-12-08** (autopilot): the Saṅghādisesa- and Nissaggiyakaṇḍa and the
+  Pācittiya's first four vaggas (§678–976), every flagged row read in both Pāli texts (`tools/tr_spec.py`). The first
+  row of 52 rules is flagged at its opening only (Buddha Jayanthi's "සාවත්ථිනිදානං –" for CST's written-out frame:
+  `tr_spec.SN`). §701–702 (page 2) and §952–953 (page 7) one row each (`bjt_join`, notes: a Buddha Jayanthi entry
+  runs across CST's paragraph break). **`bjt_split`** (new, `align_vin.page_align`): a one-line rule that Buddha
+  Jayanthi gives as a centred entry is left by the aligner in the row before it (centred entries are not measured);
+  read, it gets its own row (page 4 §802–803, §806–807). `check_site` BAD 0 (12 pages), `plant_test` 44 of 44 on
+  pages 2, 3, 4, 7; no overflow at 1280 and 390 px. No new source errors. Next: the text of pages 8–13.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -195,7 +202,8 @@ above all):
   after the last rule's closing line are the page's closing entries.
 - `align_vin.py <book> [page] --bjt=…`: the Khuddaka site's prose line-up (`prose_align`): the rule headings anchor
   the page, the rest is lined up by the likeness of the two Pāli texts.
-- `tr_spec.py`: what is read by hand (`bjt_shift`, `bjt_join`, `bjt_groups`, `bjt_patch`, `notes`, `read`).
+- `tr_spec.py`: what is read by hand (`bjt_shift`, `bjt_split`, `bjt_join`, `bjt_groups`, `bjt_patch`, `notes`,
+  `read`).
 - `gen_text.py <book> [n…] --bjt=…` writes `data/<book>/vagga-<n>.json`; it stops unless every CST paragraph and
   every BJT unit is used once, in order, and unless every flagged row (likeness below 0.8, or an opening or ending
   below 0.6) is listed in `tr_spec` `read`.
@@ -233,5 +241,5 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
 ## Next
 
 1. The owner merges `autopilot` into `main` when he wants its pages published.
-2. The autopilot: the Bhikkhunīvibhaṅga's text, pages 2–15 (its text setup is done), and on through the sets.
+2. The autopilot: the Bhikkhunīvibhaṅga's text, pages 8–15 (pages 1–7 are built), and on through the sets.
 3. Source errors waiting: CST-001–003.

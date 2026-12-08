@@ -132,7 +132,7 @@ def prose_align(chapter, text):
         return round(ratio(''.join(bjt_text(bu[k]) for k in us), ''.join(cst_text(next(u for u in cu if u['label'] == l)) for l in labs)), 2)
     return [(us, labs, score(us, labs)) for us, labs, _ in g]
 
-def page_align(chapter, text, fix=None, patch=None, prose=False, shift=None):
+def page_align(chapter, text, fix=None, patch=None, prose=False, shift=None, split=None):
     """chapter: a CST chapter (tools/cst_kn.py); text: the BJT text (tools/bjt_kn.py); fix: tr_spec's 'bjt_groups' for
     the page, [(BJT unit indexes, CST labels)] given in full by hand, which replaces the computed line-up; patch:
     tr_spec's 'bjt_patch', [(BJT unit numbers as BJT prints them, CST labels)] read by hand for part of the page: the
@@ -151,6 +151,22 @@ def page_align(chapter, text, fix=None, patch=None, prose=False, shift=None):
         # belong to the row before it
         # (a negative k: the last -k BJT units of the row before go to that label's row: a heading and the opening of
         # a section the aligner left in the row before, where no title anchors it)
+        # tr_spec 'bjt_split' (the Bhikkhunīvibhaṅga's page 4, 2026-12-08): {first CST label: [k1, k2, …]}: a group in
+        # which the aligner put several CST paragraphs (a one-line rule, "Talaghātake pācittiya"nti, with the paragraph
+        # before it) although Buddha Jayanthi has entries for each; read in both Pāli texts, the group is divided, the
+        # first k1 BJT units to the first paragraph, the next k2 to the second …
+        for l, ks in (split or {}).items():
+            i = next(i for i, x in enumerate(g) if x[1][0] == l)
+            us, labs, _ = g[i]
+            assert len(ks) == len(labs) and sum(ks) == len(us) and min(ks) > 0, f'bjt_split: {l} does not fit its group'
+            new, at = [], 0
+            for lb, k in zip(labs, ks):
+                part = us[at:at + k]; at += k
+                # a part that is only centred entries (the one-line rule) has no text for score(): compare all of it
+                r = score(part, [lb]) if any(bp[x] for x in part) else \
+                    round(ratio(''.join(_full(text['units'][x]) for x in part), lab[lb]), 2)
+                new.append((part, [lb], r))
+            g[i:i + 1] = new
         for l, k in (shift or {}).items():
             i = next(i for i, x in enumerate(g) if x[1][0] == l)
             if k > 0:
@@ -199,7 +215,7 @@ if __name__ == '__main__':
     for k in ([int(args[1])] if len(args) > 1 else cfg['built']):
         C = cst_vin.page(args[0], k); B = bjt_vin.page(bjt, args[0], k)
         sp = tr_spec.SPEC.get((args[0], k), {})
-        g = page_align(C, B, sp.get('bjt_groups'), sp.get('bjt_patch'), True, sp.get('bjt_shift'))
+        g = page_align(C, B, sp.get('bjt_groups'), sp.get('bjt_patch'), True, sp.get('bjt_shift'), sp.get('bjt_split'))
         print(f'— {k}. {C["name"]}')
         for us, labs, r in g:
             flag = '' if r >= 0.8 else '   <-- read'

@@ -29,7 +29,7 @@ def generate(book, n, bjt_dir):
     ch, bt = cst_vin.page(book, n), bjt_vin.page(bjt_dir, book, n)
     spec = SPEC.get((book, n), {})
     labels = [u['label'] for u in ch['units']]
-    groups = align_vin.page_align(ch, bt, spec.get('bjt_groups'), spec.get('bjt_patch'), True, spec.get('bjt_shift'))
+    groups = align_vin.page_align(ch, bt, spec.get('bjt_groups'), spec.get('bjt_patch'), True, spec.get('bjt_shift'), spec.get('bjt_split'))
     if [l for us, labs, r in groups for l in labs] != labels:
         sys.exit(f'{book} {n}: the BJT groups do not cover CST\'s paragraphs once each')
     if [u for us, labs, r in groups for u in us] != list(range(len(bt['units']))):

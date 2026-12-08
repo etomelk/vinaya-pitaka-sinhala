@@ -131,3 +131,40 @@ is not logged as an error.)
 **For the owner.** Nothing to decide. Nothing new is on the site yet: the pages come with the next runs.
 
 **Next.** `bhi`, step `text`, part 1: pages 2–7.
+
+## 2026-12-08 — Bhikkhunīvibhaṅga: text, part 1 (pages 2–7 built)
+
+**Sources.** tipitaka-xml 6e7f625, tipitaka.lk 8961e64 (unchanged). Page 1's data regenerated: no change.
+
+**Built.** `site/bhi/vagga-2.html` … `vagga-7.html`: the Saṅghādisesakaṇḍa (§678–732, 55 paragraphs in 54 rows), the
+Nissaggiyakaṇḍa (§733–792, 60 rows), and the Pācittiya's Lasuṇa-, Andhakāra-, Nagga- and Tuvaṭṭavagga (§793–837, 45
+rows; §838–882, 45; §883–931, 49; §932–976, 45 paragraphs in 44 rows), with the computed ledes; contents and home page.
+
+**Every flagged row read in both Pāli texts** (`tools/align_view.py`; recorded in `tools/tr_spec.py`):
+- 52 first rows of a rule flagged at the opening only (pages 3–7): Buddha Jayanthi opens "සාවත්ථිනිදානං –" where CST
+  writes the frame out; the story is the same from "Tena kho pana samayena …"; the row before ends with the rule's
+  closing line in both (`tr_spec.SN`).
+- Page 2: §701–702 one row (`bjt_join`, note): a Buddha Jayanthi entry holds §701's last sentence and §702's first
+  two. §726: Buddha Jayanthi's non-offence clause has two more terms, its closing line is shorter. §727: CST gives in
+  short what Buddha Jayanthi writes out. (The setup's guess of a `bjt_shift` at §702 was wrong: the entry cannot be
+  moved whole.)
+- Page 4: §801, 809, 832 (the non-offence clauses: "-pe-" in Buddha Jayanthi, closing lines without "niṭṭhitaṃ";
+  §832 CST has a further case). §802–803 and §806–807: the aligner had put the one-line rule ("Talaghātake
+  pācittiya"nti, "Jatumaṭṭhake pācittiya"nti) in the row of the story before it, because Buddha Jayanthi gives the
+  rule as a centred entry, which the likeness measure leaves out; each paragraph now has its own row (**new:**
+  `tr_spec` `bjt_split`, `align_vin.page_align`).
+- Page 5: §873 (as §801). Page 7: §952–953 one row (`bjt_join`, note): a Buddha Jayanthi entry holds §952's last line
+  ("nikkaḍḍhāpeyyāti …") and the opening of §953.
+- Also looked at, though not flagged: page 2's rows whose ending is 0.62–0.7 (the rules' closing lines,
+  "…saṅghādiseso" for CST's "…sikkhāpadaṃ niṭṭhitaṃ"; §684 Buddha Jayanthi writes the definition of saṅghādisesa out).
+
+**Checks.** `check_site` BAD 0 (12 pages). `plant_test --pages=bhi:2,bhi:3,bhi:4,bhi:7`: 44 of 44 planted errors
+caught. Playwright, pages 2, 3, 4, 7 at 1280 and 390 px: no horizontal overflow; the joined row of page 2 and the
+divided rows of page 4 looked at. Page 1's data unchanged by the tool change.
+
+**New source errors.** None.
+
+**For the owner.** Nothing to decide. Pages 2–7 are on `autopilot` with their texts only (no English introductions,
+notes or guides yet); merging can wait until the book is finished.
+
+**Next.** `bhi`, step `text`, part 2: pages 8–13.

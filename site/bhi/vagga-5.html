@@ -1,0 +1,606 @@
+<!doctype html>
+<html lang="si">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>අන්ධකාරවග්ගො · භික්ඛුනීවිභඞ්ගො 5</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+Sinhala:wght@400;600;700&family=Spectral:ital,wght@0,400;0,600;1,400&display=swap">
+<style>
+/* Shared theme; the Dīgha text rows follow at the end */
+/* Palette: the five colours of the Buddhist flag on a white-robe ground, saffron-rust robe as the text accent; light only */
+:root{
+  color-scheme:light;
+  --bg:#FFFBF2; --surface:#FFFFFF; --ink:#2A1A12; --muted:#5E4A3C; --faint:#7A6656; --rule:#E6D7BE;
+  --accent:#9A3412; --accent-soft:#FBE8D2; --gold:#C98A12; --gold-soft:#F8EFD9; --good:#1B4F9C; --good-soft:#E3ECF8;
+  --flag-blue:#0052A5; --flag-yellow:#FFC72C; --flag-red:#DA291C; --flag-white:#FFFFFF; --flag-orange:#FF8F1C;
+  --f-si:'Noto Serif Sinhala','Iskoola Pota','Nirmala UI',serif;
+  --f-latin:Spectral,Georgia,'Times New Roman',serif;
+}
+.flag{display:grid;grid-template-columns:repeat(6,1fr);height:14px;border-radius:2px;overflow:hidden;border:1px solid var(--rule)}
+.flag span:nth-child(1){background:var(--flag-blue)} .flag span:nth-child(2){background:var(--flag-yellow)}
+.flag span:nth-child(3){background:var(--flag-red)} .flag span:nth-child(4){background:var(--flag-white)}
+.flag span:nth-child(5){background:var(--flag-orange)}
+.flag span:nth-child(6){background:linear-gradient(var(--flag-blue) 0 20%,var(--flag-yellow) 20% 40%,var(--flag-red) 40% 60%,var(--flag-white) 60% 80%,var(--flag-orange) 80%)}
+.flag.thin{height:6px;max-width:240px;width:100%;margin:0 auto}
+
+body{background:var(--bg);color:var(--ink);font-family:var(--f-si);font-size:16px;line-height:1.6}
+.page{padding-inline:20px;padding-block:56px 96px;display:flex;flex-direction:column;gap:64px}
+.col{max-width:1120px;width:100%;margin:0 auto;display:flex;flex-direction:column;gap:40px}
+.eyebrow{font-family:var(--f-latin);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 14px}
+.eyebrow .dot{color:var(--gold)}
+h1{margin:0;font-size:clamp(40px,8vw,72px);line-height:1.15;font-weight:700;text-wrap:balance;color:var(--accent)}
+h2{margin:0;font-size:clamp(24px,3.6vw,32px);font-weight:600;text-wrap:balance;color:var(--accent)}
+h3{margin:0;font-size:21px;font-weight:600}
+.sub{margin:0;font-size:20px;color:var(--muted)}
+.lede{margin:0;flex:1 1 340px;max-width:62ch;font-family:var(--f-latin);font-style:italic;font-size:19px;line-height:1.55;color:var(--muted)}
+header.top{display:flex;flex-direction:column;gap:24px;border-bottom:1px solid var(--rule);padding-bottom:40px}
+.titlerow{display:flex;flex-wrap:wrap;gap:24px 56px;align-items:flex-start;justify-content:space-between}
+.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.tools a,.tools button{font-family:var(--f-latin);font-size:15px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;cursor:pointer}
+.tools button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent)}
+.tools a:hover,.tools button:hover{border-color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.tag{font-family:var(--f-latin);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.lang{font-family:var(--f-latin);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);display:block;margin-bottom:6px}
+body.no-pali .pali{display:none}
+
+/* At a glance: the five pairs of the vagga */
+.glance{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.glance a{background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:12px 14px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:2px;min-height:44px}
+.glance a:hover{border-color:var(--accent)}
+.glance .r{font-family:var(--f-latin);font-size:13px;color:var(--faint);font-variant-numeric:tabular-nums}
+.glance b{font-size:17px}
+.glance span.en{font-family:var(--f-latin);font-size:15px;color:var(--muted)}
+
+/* Text */
+.nidana{background:var(--surface);border:1px solid var(--rule);border-top:4px solid var(--gold);border-radius:4px;padding:32px;display:flex;flex-wrap:wrap;gap:24px 48px}
+.nidana .head{flex:1 1 100%;display:flex;gap:14px;align-items:baseline;flex-wrap:wrap}
+.nid-si{font-size:17px;color:var(--muted)}
+.pane{flex:1 1 380px;min-width:0}
+.pane p{margin:0;font-size:18px;line-height:1.9;overflow-wrap:anywhere}
+.pane p + p{margin-top:12px}
+.pali p{color:var(--muted)}
+.textlist{display:flex;flex-direction:column}
+article.sutta{display:flex;flex-wrap:wrap;gap:16px 48px;padding:32px 0;border-bottom:1px solid var(--rule);scroll-margin-top:72px}
+article.sutta:target{background:var(--gold-soft);box-shadow:0 0 0 12px var(--gold-soft)}
+article .meta{flex:1 1 100%;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline}
+article .num{font-family:var(--f-latin);font-size:40px;line-height:1;color:var(--accent);min-width:48px;font-variant-numeric:tabular-nums;text-decoration:none}
+article .num:hover{text-decoration:underline}
+article .pt{font-size:15px;color:var(--faint)}
+.vend{display:flex;flex-wrap:wrap;gap:16px 48px;padding:28px 32px;background:var(--surface);border:1px solid var(--rule);border-radius:4px}
+.vend p{font-size:17px}
+.vend p.ud{font-size:16px;color:var(--faint)}
+.vend p.ud:first-of-type{margin-top:14px}
+.sih{margin:0 0 6px;font-size:17px;font-weight:600;color:var(--muted)}
+.pane p + .sih{margin-top:18px}
+.joinnote{flex:1 1 100%;margin:0;font-family:var(--f-latin);font-size:15px;line-height:1.6;color:#8A5E08;background:var(--gold-soft);border-left:3px solid var(--gold);padding:8px 14px;border-radius:0 4px 4px 0}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media (max-width:900px){.three{grid-template-columns:minmax(0,1fr)}}
+.three > div{background:var(--surface);border:1px solid var(--good);border-radius:8px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.three .s{font-family:var(--f-latin);font-size:14px;color:var(--faint)}
+.three .s a{color:inherit}
+.three b{font-size:19px;color:var(--good)}
+.three p{margin:0;font-family:var(--f-latin);font-size:16px;line-height:1.6;color:var(--muted)}
+.flow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (max-width:720px){.flow{grid-template-columns:minmax(0,1fr)}}
+.flow .row{grid-column:1 / -1;font-family:var(--f-latin);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);padding-top:6px;border-top:1px dashed var(--rule)}
+.flow .row:first-child{border-top:none;padding-top:0}
+.cell{background:var(--surface);border:1px solid var(--good);border-radius:8px;padding:14px 16px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cell.cut{border-color:var(--accent);background:var(--accent-soft)}
+.cell b{font-size:18px;color:var(--good)} .cell.cut b{color:var(--accent)}
+.cell p{margin:0;font-family:var(--f-latin);font-size:16px;line-height:1.6;color:var(--muted)}
+.cell.span{grid-column:1 / -1}
+.arrow{font-family:var(--f-latin);font-size:15px;color:var(--faint);text-align:center}
+.srcnote{margin:0;font-family:var(--f-latin);font-size:15px;line-height:1.6;color:var(--faint);max-width:80ch}
+
+/* Abhidhamma */
+.band{max-width:1120px;width:100%;margin:0 auto;display:flex;flex-direction:column;gap:32px}
+.band .intro{display:flex;flex-direction:column;gap:12px}
+.band p.note{margin:0;max-width:none;font-family:var(--f-latin);font-size:18px;line-height:1.6;color:var(--muted)}
+.block{display:flex;flex-direction:column;gap:14px}
+.strength{display:inline-block;font-family:var(--f-latin);font-size:12px;letter-spacing:.1em;text-transform:uppercase;border:1px solid currentColor;border-radius:999px;padding:0 8px;vertical-align:2px}
+.st-same{color:var(--good)} .st-close{color:#8A5E08} .st-reading{color:var(--accent)}
+.fork{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (max-width:720px){.fork{grid-template-columns:minmax(0,1fr)}}
+.side{border-radius:10px;padding:20px 22px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.side.neg{background:var(--accent-soft);border:2px solid var(--accent)}
+.side.pos{background:var(--good-soft);border:2px solid var(--good)}
+.side .k{font-family:var(--f-latin);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+.side h4{margin:0;font-size:21px}
+.side.neg h4{color:var(--accent)} .side.pos h4{color:var(--good)}
+.side p{margin:0;font-family:var(--f-latin),var(--f-si);font-size:16px;line-height:1.6}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:15px;border-radius:999px;padding:1px 12px;background:var(--surface);border:1px solid var(--rule);color:var(--muted)}
+.neg .chips span.on{border:2px solid var(--accent);color:var(--accent);font-weight:600}
+.pos .chips span.on{border:2px solid var(--good);color:var(--good);font-weight:600}
+.chips span.more{border-style:dashed}
+.step{border-top:1px dashed var(--rule);padding-top:12px;display:flex;flex-direction:column;gap:8px}
+.step .s{font-family:var(--f-latin);font-size:14px;color:var(--faint)}
+.step a{color:inherit}
+.twin{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (max-width:720px){.twin{grid-template-columns:minmax(0,1fr)}}
+.twin > div{background:var(--surface);border:1px solid var(--rule);border-top:4px solid var(--good);border-radius:6px;padding:20px 22px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.twin h4{margin:0;font-size:21px;color:var(--good)}
+.twin p{margin:0;font-family:var(--f-latin);font-size:16px;line-height:1.6;color:var(--muted)}
+blockquote.q{margin:0;padding:10px 14px;border-left:3px solid var(--gold);background:var(--surface);border-radius:0 4px 4px 0}
+blockquote.q p{margin:0;font-family:var(--f-si);font-size:16px;line-height:1.8;color:var(--ink)}
+blockquote.q cite{display:block;margin-top:4px;font-family:var(--f-latin);font-style:italic;font-size:14px;color:var(--faint)}
+.tablewrap{overflow-x:auto;border:1px solid var(--rule);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:760px;font-size:16px}
+th,td{text-align:left;padding:12px 16px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-family:var(--f-latin);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);font-weight:400;background:var(--gold-soft)}
+td{font-family:var(--f-latin),var(--f-si);line-height:1.6}
+td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+td.n a{color:var(--accent)}
+td .en{display:block;font-style:italic;color:var(--muted);font-size:15px}
+td blockquote.q{margin-top:8px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.cards div{background:var(--surface);border:1px solid var(--rule);border-radius:4px;padding:20px;font-family:var(--f-latin),var(--f-si);font-size:16px;line-height:1.6}
+.cards b{display:block;margin-bottom:6px;font-family:var(--f-si);color:var(--accent)}
+footer{font-family:var(--f-latin);font-size:15px;color:var(--muted);text-align:center}
+td.shed{font-family:var(--f-latin);font-size:15px}
+td.shed b{display:block;font-family:var(--f-si);font-size:16px;color:var(--accent)}
+td.shed.free b{color:var(--good)}
+.grid2{display:grid;grid-template-columns:minmax(0,.7fr) repeat(2,minmax(0,1fr));gap:10px;align-items:stretch}
+@media (max-width:760px){.grid2{grid-template-columns:minmax(0,1fr)}.grid2 .gh.c{display:none}}
+.grid2 .gh{font-family:var(--f-latin);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);align-self:end}
+.grid2 .rh{font-size:18px;font-weight:600;color:var(--accent);align-self:center}
+.grid2 .rh span{display:block;font-family:var(--f-latin);font-weight:400;font-size:14px;color:var(--muted)}
+.path{background:var(--surface);border:1px solid var(--good);border-radius:8px;padding:12px 14px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.path .when{font-family:var(--f-latin);font-size:12px;color:var(--faint)}
+.path ol{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:4px}
+.path li{display:flex;flex-wrap:wrap;gap:2px 8px;align-items:baseline;font-size:17px}
+.path li b{color:var(--good)}
+.path li span{font-family:var(--f-latin);font-size:14px;color:var(--muted)}
+.path .tagc{font-family:var(--f-latin);font-size:13px;color:var(--faint)}
+td.y{color:var(--good);font-weight:600;text-align:center}
+td.nn{color:var(--faint);text-align:center}
+td.fore{color:var(--good)}
+.sinote{font-family:var(--f-latin);font-size:15px;font-style:italic;color:var(--faint)}
+.band p,.band li,.band td,.band th,.band h4,.band .q p{overflow-wrap:anywhere}
+
+/* ---- Dīgha text: one row per group of CST paragraphs (anchor #p<CST number>), Pāli | Sinhala ---- */
+.textlist{display:flex;flex-direction:column}
+.row{display:grid;grid-template-columns:64px minmax(0,1fr) minmax(0,1fr);gap:8px 40px;padding:22px 0;border-bottom:1px solid var(--rule)}
+body.no-pali .row{grid-template-columns:64px minmax(0,1fr)}
+.row .gut{display:flex;flex-direction:column;gap:2px;padding-top:4px}
+.row .gut a.pn{font-family:var(--f-latin);font-size:22px;line-height:1.2;color:var(--accent);text-decoration:none;font-variant-numeric:tabular-nums}
+.row .gut a.pn:hover{text-decoration:underline}
+.row .gut .anc{display:block;height:0;scroll-margin-top:72px}
+.row{scroll-margin-top:72px}
+.row:target,.row.hit{background:var(--gold-soft);box-shadow:0 0 0 10px var(--gold-soft)}
+.row .pane p{font-size:18px;line-height:1.9}
+.row .pane p.g{margin-left:1.4em;line-height:1.75}
+.row .pane p.g + p.g{margin-top:2px}
+.pane p.ctr{text-align:center;color:var(--muted)}
+.row .pane .pl{font-family:var(--f-latin);font-size:13px;color:var(--faint);margin-right:6px;font-variant-numeric:tabular-nums}
+.row .pane .sih{margin:0 0 6px;font-size:16px;font-weight:600;color:var(--muted)}
+.row .pane * + .sih{margin-top:16px}
+.row .pane h4.isec{margin:16px 0 8px;font-size:17px;color:var(--accent)}
+.row .pane .bjn{font-family:var(--f-latin);font-size:13px;color:var(--faint);display:block;margin-bottom:6px}
+h2.sec{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline;margin:40px 0 0;padding:0 0 10px;border-bottom:2px solid var(--accent);font-size:24px;scroll-margin-top:72px}
+h2.sec .en{font-family:var(--f-latin);font-size:16px;font-weight:400;color:var(--muted)}
+h2.sec .r{font-family:var(--f-latin);font-size:14px;font-weight:400;color:var(--faint);margin-left:auto}
+h2.sec:target{background:var(--gold-soft)}
+h2.sec span[lang=pi]{min-width:0;overflow-wrap:anywhere}
+.glance{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+.vend{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 40px;padding:24px 28px;margin:28px 0 0;background:var(--surface);border:1px solid var(--rule);border-radius:4px}
+body.no-pali .vend{grid-template-columns:minmax(0,1fr)}
+.vend p{margin:0;font-size:17px;line-height:1.8}
+.vend p + p{margin-top:6px}
+.vend p.ud{font-size:16px;color:var(--faint)}
+@media (max-width:760px){
+  .row,body.no-pali .row{grid-template-columns:minmax(0,1fr);gap:10px}
+  .row .gut{flex-direction:row;gap:8px}
+  .vend{grid-template-columns:minmax(0,1fr)}
+}
+.pane.bjt{display:none}
+body.tr-bjt .pane.bjt{display:block}
+body.tr-bjt .pane.apz{display:none}
+.pane p.fn{font-size:15px;line-height:1.7;color:var(--faint)}
+.pane p.fn:first-of-type{margin-top:14px}
+.pane p.fn:first-of-type::before{content:"";display:block;width:56px;border-top:1px solid var(--rule);margin-bottom:8px}
+.pane sup{font-size:12px;color:var(--faint)}
+.trsw{display:inline-flex;align-items:center;gap:0;border:1px solid var(--rule);border-radius:999px;overflow:hidden;background:var(--surface)}
+.trsw span{font-family:var(--f-latin);font-size:13px;color:var(--faint);padding:0 4px 0 16px}
+.tools .trsw button{border:0;border-radius:0;min-height:44px;font-family:var(--f-si);font-size:16px}
+.tools .trsw button[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent)}
+.site-bar{position:sticky;top:0;z-index:10;background:var(--surface);border-bottom:1px solid var(--rule);padding-inline:20px}
+.site-bar .in{max-width:1120px;margin:0 auto;min-height:52px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;font-family:var(--f-latin);font-size:15px}
+.site-bar a{color:var(--accent);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.site-bar a:hover{text-decoration:underline}
+.site-bar .home{font-family:var(--f-si);font-weight:600;color:var(--ink)}
+.site-bar .pn{display:flex;gap:16px;flex-wrap:wrap}
+.site-bar .off{color:var(--faint)}
+.pager{max-width:1120px;width:100%;margin:0 auto;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+.pager a,.pager span{font-family:var(--f-si);font-size:17px;min-height:44px;padding:8px 18px;border-radius:999px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);text-decoration:none;display:inline-flex;align-items:center}
+.pager a:hover{border-color:var(--accent);color:var(--accent)}
+.pager span{color:var(--faint)}
+.credsrc a{color:inherit}
+body{margin:0}
+.row .joinnote{grid-column:1 / -1;margin:0;font-family:var(--f-latin);font-size:15px;line-height:1.6;color:#8A5E08;background:var(--gold-soft);border-left:3px solid var(--gold);padding:8px 14px;border-radius:0 4px 4px 0}
+.joinnote.bjt{display:none} body.tr-bjt .joinnote.bjt{display:block} body.tr-bjt .joinnote.apz{display:none}
+.pane .sinote{font-family:var(--f-latin);font-size:15px;font-style:italic;color:var(--faint)}
+.bd0{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:18px 0 0}
+.bd0-h{font-size:17px;color:var(--accent);min-width:0;overflow-wrap:anywhere}
+/* our division of a long sutta into parts, each with its study guide (data/divisions) */
+.bdd{gap:4px 12px;margin:22px 0 0}
+.bdd-n{font-family:var(--f-latin);font-size:17px;font-weight:600;color:var(--accent)}
+.bdd-r{font-family:var(--f-latin);font-size:14px;color:var(--faint)}
+.bdd-tag{font-family:var(--f-latin);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);border:1px solid var(--rule);border-radius:999px;padding:0 8px}
+body.bd-off .bdd{display:none}
+/* Khuddaka: a new stanza inside a verse unit (CST gives several stanzas under one number, BJT one entry per verse) */
+.row .pane p.g + p.g.gs{margin-top:12px}
+.row.nonum .gut{min-height:1px}
+/* Vinaya site (2026-12-07): the first paragraph of a training rule, the list of a page's rules, CST's bold */
+.row.rule{border-top:2px solid var(--gold);margin-top:10px}
+.row.rule .pane .sih{font-size:19px;color:var(--accent)}
+.pane.pali b{font-weight:700}
+.rules{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.rules a{display:inline-flex;gap:6px;align-items:baseline;min-height:40px;padding:6px 14px;border:1px solid var(--rule);border-radius:999px;font-size:16px;text-decoration:none;color:var(--ink);background:var(--surface)}
+.rules a:hover{border-color:var(--accent);color:var(--accent)}
+.rules a i{font-style:normal;font-family:var(--f-latin);font-size:13px;color:var(--faint)}
+
+.pane.bjt{display:block}.joinnote.bjt{display:block}
+h1,.sub{overflow-wrap:anywhere}
+</style>
+<style id="ux-nav">
+.site-bar .srch{gap:6px}
+.site-bar .srch .ic{flex:0 0 auto}
+.site-bar{padding-inline:20px}
+.site-bar .in{flex-wrap:nowrap;gap:8px 18px}
+.site-bar .l{display:flex;align-items:center;gap:4px 16px;min-width:0;flex-wrap:wrap}
+.site-bar .toc{font-family:var(--f-si);font-weight:600}
+.site-bar .toc .ic,.site-bar .home .ic{font-family:var(--f-latin);margin-right:6px}
+.site-bar .toc .pw{margin-left:.35em}
+.site-bar .mapsx{display:flex;gap:4px 16px;flex-wrap:wrap}
+.site-bar details.maps{position:relative;display:none}
+.site-bar details.maps summary{list-style:none;cursor:pointer;color:var(--accent);min-height:44px;display:inline-flex;align-items:center;gap:4px;padding:0 4px}
+.site-bar details.maps summary::-webkit-details-marker{display:none}
+.site-bar details.maps .menu{position:absolute;left:0;top:100%;z-index:20;display:flex;flex-direction:column;min-width:200px;background:var(--surface);border:1px solid var(--rule);border-radius:6px;box-shadow:0 6px 18px rgba(42,26,18,.12);padding:4px 0}
+.site-bar details.maps .menu a{padding:0 16px}
+.site-bar .pn{flex-wrap:nowrap;flex:0 0 auto;margin-left:auto}
+.site-bar .pn a{white-space:nowrap}
+.site-bar .pn .ar{font-family:var(--f-latin)}
+.site-bar .pn .prev .ar{margin-right:6px}.site-bar .pn .next .ar{margin-left:6px}
+.eyebrow a{color:inherit;text-decoration:none;border-bottom:1px solid var(--rule)}
+.eyebrow a:hover{color:var(--accent);border-color:var(--accent)}
+@media (max-width:899px){
+  .site-bar .mapsx{display:none}
+  .site-bar details.maps{display:block}
+  .site-bar .pn .t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .site-bar .pn{gap:8px}
+  .site-bar .pn a{width:44px;height:44px;justify-content:center;border:1px solid var(--rule);border-radius:50%;padding:0}
+  .site-bar .pn .ar{margin:0 !important}
+}
+@media (max-width:560px){
+  .site-bar{padding-inline:12px}
+  .site-bar .l{flex-wrap:nowrap;gap:4px 12px}
+  .site-bar .toc .pw{margin-left:0}
+  .site-bar .home .t,.site-bar .toc .bk,.site-bar .srch .t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .site-bar .home{min-width:32px;justify-content:center;font-size:20px}
+  .site-bar .home .ic{margin:0}
+  .site-bar details.maps summary{font-size:14px}
+}
+.totop{position:fixed;left:max(16px,env(safe-area-inset-left));bottom:max(20px,calc(env(safe-area-inset-bottom) + 12px));z-index:15;width:48px;height:48px;border-radius:50%;border:1px solid var(--rule);background:var(--surface);color:var(--accent);font-family:var(--f-latin);font-size:22px;line-height:1;cursor:pointer;box-shadow:0 4px 14px rgba(42,26,18,.14);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s,transform .2s,visibility .2s}
+.totop.on{opacity:1;visibility:visible;transform:none}
+.totop:hover{border-color:var(--accent)}
+@media (prefers-reduced-motion:reduce){.totop{transition:none}}
+@media print{.totop{display:none}}
+</style>
+</head>
+<body>
+<nav class="site-bar" aria-label="Site" data-ux="1"><div class="in"><div class="l"><a class="home" href="../index.html" aria-label="Home · විනය පිටකය"><span class="ic" aria-hidden="true">⌂</span><span class="t">විනය පිටකය</span></a><a class="toc" href="index.html" title="Contents of භික්ඛුනීවිභඞ්ගො"><span class="ic" aria-hidden="true">☰</span><span class="bk">භික්ඛුනීවිභඞ්ගො</span><span class="pw">පටුන</span></a><span class="mapsx"><a href="master-map.html">Master map</a><a href="abhidhamma-map.html">Map of the notes</a></span><details class="maps"><summary>Maps <span aria-hidden="true">▾</span></summary><div class="menu"><a href="master-map.html">Master map</a><a href="abhidhamma-map.html">Map of the notes</a></div></details></div><div class="pn"><a class="prev" href="vagga-4.html" aria-label="Previous: 4. ලසුණවග්ගො" title="4. ලසුණවග්ගො"><span class="ar" aria-hidden="true">←</span><span class="t">4. ලසුණවග්ගො</span></a><a class="next" href="vagga-6.html" aria-label="Next: 6. නග්ගවග්ගො" title="6. නග්ගවග්ගො"><span class="t">6. නග්ගවග්ගො</span><span class="ar" aria-hidden="true">→</span></a></div></div></nav>
+<div class="page">
+<div class="col">
+
+<header class="top">
+  <div class="flag" role="img" aria-label="Buddhist flag colours"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  <div class="eyebrow"><a href="../index.html">Vinaya Piṭaka</a><span class="dot">·</span><a href="index.html">Bhikkhunīvibhaṅga</a><span class="dot">·</span><span>Pācittiyakaṇḍaṃ</span><span class="dot">·</span><span>Page 5 of 15</span><span class="dot">·</span><span>CST §838–882</span></div>
+  <div class="titlerow">
+    <div style="display:flex;flex-direction:column;gap:8px">
+      <h1>අන්ධකාරවග්ගො</h1>
+      <p class="sub"><span lang="pi">2. අන්ධකාරවග්ගො</span> · භික්ඛුනීවිභඞ්ගො</p>
+      
+    </div>
+    <p class="lede">The Andhakāravaggo of the Bhikkhunīvibhaṅga’s Pācittiyakaṇḍaṃ: ten headings of CST’s (Paṭhamasikkhāpadaṃ … Dasamasikkhāpadaṃ). CST §838–882: 45 numbered paragraphs, about 2,190 words of Pāli. Each row is one numbered paragraph of CST; the bold in the Pāli is CST’s own.</p>
+  </div>
+  <nav class="tools" aria-label="Page">
+    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button>
+  </nav>
+  <nav aria-label="Rules on this page"><ol class="rules"><li><a href="#p838"><i>§838</i><span lang="pi">1. පඨමසික්ඛාපදං</span></a></li><li><a href="#p842"><i>§842</i><span lang="pi">2. දුතියසික්ඛාපදං</span></a></li><li><a href="#p846"><i>§846</i><span lang="pi">3. තතියසික්ඛාපදං</span></a></li><li><a href="#p850"><i>§850</i><span lang="pi">4. චතුත්ථසික්ඛාපදං</span></a></li><li><a href="#p854"><i>§854</i><span lang="pi">5. පඤ්චමසික්ඛාපදං</span></a></li><li><a href="#p859"><i>§859</i><span lang="pi">6. ඡට්ඨසික්ඛාපදං</span></a></li><li><a href="#p864"><i>§864</i><span lang="pi">7. සත්තමසික්ඛාපදං</span></a></li><li><a href="#p869"><i>§869</i><span lang="pi">8. අට්ඨමසික්ඛාපදං</span></a></li><li><a href="#p874"><i>§874</i><span lang="pi">9. නවමසික්ඛාපදං</span></a></li><li><a href="#p879"><i>§879</i><span lang="pi">10. දසමසික්ඛාපදං</span></a></li></ol></nav>
+</header>
+
+<div class="textlist" id="text">
+<!-- BEGIN TEXT -->
+<div class="row rule" id="p838">
+  <div class="gut"><a class="pn" href="#p838" aria-label="Paragraph 838">838</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">1. පඨමසික්ඛාපදං</h4><p>තෙන සමයෙන බුද්ධො භගවා සාවත්ථියං විහරති ජෙතවනෙ අනාථපිණ්ඩිකස්ස ආරාමෙ. තෙන ඛො පන සමයෙන භද්දාය කාපිලානියා අන්තෙවාසිනියා භික්ඛුනියා ඤාතකො පුරිසො ගාමකා සාවත්ථිං අගමාසි කෙනචිදෙව කරණීයෙන. අථ ඛො සා භික්ඛුනී තෙන පුරිසෙන සද්ධිං රත්තන්ධකාරෙ අප්පදීපෙ එකෙනෙකා සන්තිට්ඨතිපි සල්ලපතිපි. යා තා භික්ඛුනියො අප්පිච්ඡා…පෙ… තා උජ්ඣායන්ති ඛිය්‍යන්ති විපාචෙන්ති – ‘‘කථඤ්හි නාම භික්ඛුනී රත්තන්ධකාරෙ අප්පදීපෙ පුරිසෙන සද්ධිං එකෙනෙකා සන්තිට්ඨිස්සතිපි සල්ලපිස්සතිපී’’ති…පෙ… සච්චං කිර, භික්ඛවෙ, භික්ඛුනී රත්තන්ධකාරෙ අප්පදීපෙ පුරිසෙන සද්ධිං එකෙනෙකා සන්තිට්ඨතිපි සල්ලපතිපීති? ‘‘සච්චං, භගවා’’ති. විගරහි බුද්ධො භගවා…පෙ… කථඤ්හි නාම, භික්ඛවෙ, භික්ඛුනී රත්තන්ධකාරෙ අප්පදීපෙ පුරිසෙන සද්ධිං එකෙනෙකා සන්තිට්ඨිස්සතිපි සල්ලපිස්සතිපි! නෙතං, භික්ඛවෙ, අප්පසන්නානං වා පසාදාය…පෙ… එවඤ්ච පන, භික්ඛවෙ, භික්ඛුනියො ඉමං සික්ඛාපදං උද්දිසන්තු –</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><h4 class="sih">පළමුවන සිකපදය</h4><p>1. එ සමයෙහි භාග්‍යවත් බුදුහු <b>සැවැතැ</b> <b>ජේතවන</b> නම් අනේපිඬු සිටුහුගේ අරම්හි වැඩැ වෙසෙති. එසමයෙහි වනාහි <b>භද්‍රාකාපිලානිය</b>ගේ අතැවැසි මෙහෙණකගේ ඥාති පුරුෂයෙක් තෙමේ කිසියම් ඇවැසි කටයුත්තක් පිණිස ගමින් සැවැතට පැමිණියේ යැ. එකල්හි ඒ මෙහෙණ තොමෝ හුදෙකලා වූ ඒ පිරිම්නියා සමග පහනක් නැති රෑ අඳුරෙහි හුදෙකලා වූවා වෙතැ සිටීම ද කෙරෙයි. සල්ලාප ද කෙරෙයි.</p><p>2. යම් ඒ මෙහෙණ කෙනෙක් අපිස්වූවෝ ... ඔහු ලමු කොට සිතති, නුගුණ පවසති, දොස් පතුරුවත්, “කෙසේ නම් මෙහෙණක් තොමෝ පහනක් නැති රෑ අඳුරෙහි හුදෙකලා වූවා හුදෙකලා වූ පිරිම්නියක්හු සමග වෙතැ සිටීමත් කළා ද? සල්ලාපත් කළා දැ”යි ... සැබෑද මහණෙනි, මෙහෙණක් තොමෝ හුදෙකලා වූවා පහනක් නැති රෑ අඳුරෙහි හුදෙකලා වූ පිරිම්නියක්හු සමග වෙතැ සිටීමත් කෙරේද? සල්ලාපත් කෙරේ දැයි සැබැවැ භාග්‍යවතුන් වහන්ස, භාග්‍යවත් බුදුහු ගැරහූ ... කෙසේ නම් මහණෙනි මෙහෙණක් තොමෝ හුදෙකලා වූවා පහනක් නැති රෑ අඳුරෙහි හුදෙකලා වූ පිරිම්නියක්හු සමග වෙතැ සිටීමත් කළාද? සල්ලාපත් කළාද? මහණෙනි, මෙය අප්‍රසන්නයන්ගේ ප්‍රසාදය පිණිස හෝ නො වෙයි ... මෙසේ ද මහණෙනි මෙහෙණෝ මේ සිකපදය උදෙසත්වා:</p></div>
+</div>
+<div class="row" id="p839">
+  <div class="gut"><a class="pn" href="#p839" aria-label="Paragraph 839">839</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p><b>‘‘යා පන භික්ඛුනී රත්තන්ධකාරෙ අප්පදීපෙ පුරිසෙන සද්ධිං එකෙනෙකා සන්තිට්ඨෙය්‍ය වා සල්ලපෙය්‍ය වා, පාචිත්තිය’’</b>න්ති.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p><b>“යම් මෙහෙණක් හුදෙකලාවූවා පහනක් නැති රෑ අඳුරෙහි හුදෙකලා වූ පිරිම්නියක්හු සමග වෙතැ සිටී නම් හෝ සල්ලාප කෙරේ නම් හෝ පචිති වේ” යයි.</b></p></div>
+</div>
+<div class="row" id="p840">
+  <div class="gut"><a class="pn" href="#p840" aria-label="Paragraph 840">840</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p><b>යා පනා</b>ති යා යාදිසා…පෙ… <b>භික්ඛුනී</b>ති…පෙ… අයං ඉමස්මිං අත්ථෙ අධිප්පෙතා භික්ඛුනීති.</p><p><b>රත්තන්ධකාරෙ</b>ති ඔග්ගතෙ සූරියෙ. අප්පදීපෙති අනාලොකෙ.</p><p><b>පුරිසො</b> නාම මනුස්සපුරිසො න යක්ඛො න පෙතො න තිරච්ඡානගතො විඤ්ඤූ පටිබලො සන්තිට්ඨිතුං සල්ලපිතුං.</p><p><b>සද්ධි</b>න්ති එකතො. <b>එකෙනෙකා</b>ති පුරිසො චෙව හොති භික්ඛුනී ච.</p><p><b>සන්තිට්ඨෙය්‍ය වා</b>ති පුරිසස්ස හත්ථපාසෙ තිට්ඨති, ආපත්ති පාචිත්තියස්ස.</p><p><b>සල්ලපෙය්‍ය</b> <b>වා</b>ති පුරිසස්ස හත්ථපාසෙ ඨිතා සල්ලපති, ආපත්ති පාචිත්තියස්ස.</p><p>හත්ථපාසං විජහිත්වා සන්තිට්ඨති වා සල්ලපති වා, ආපත්ති දුක්කටස්ස. යක්ඛෙන වා පෙතෙන වා පණ්ඩකෙන වා තිරච්ඡානගතමනුස්සවිග්ගහෙන වා සද්ධිං සන්තිට්ඨති වා සල්ලපති වා, ආපත්ති දුක්කටස්ස.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>3. <b>යා පන</b>: යම්, යම්බඳු ... <b>භික්ඛුනී</b> ... මෝතොමෝ මේ අර්‍ත්‍ථයෙහි ලා අදහස් කරන ලද භික්‍ෂුණි යි.</p><p><b>රත්තන්‍ධකාරෙ</b>: හිරු අවරට ගිය කල්හි.</p><p><b>අප්පදීපෙ</b>: එළියක් නැති.</p><p><b>පුරිස</b> නම්: මිනිස් පිරිම්නියෙකි. යකෙක් නොවෙයි. ප්‍රේතයෙක් නොවෙයි. තිරිසන් ගියෙක් නොවෙයි. වෙතැ සිටින්නට සල්ලාප කරන්නට දැනුමැති ප්‍රතිබලයෙකි.</p><p><b>සද්ධිං</b>: එක්වැ.</p><p><b>එකෙනෙකා</b>: පුරුෂයෙක් ද වෙයි. මෙහෙණක් ද වෙයි.</p><p><b>සන්තිට්ඨෙය්‍ය වා</b>: පිරිම්නියක්හුගේ අත්පසැ සිටී නම් පචිති ඇවැත් වේ.</p><p><b>සල්ලපෙය්‍ය වා</b>: පිරිම්නියක්හුගේ අත්පසැ සිටියා සල්ලාප කෙරේ නම් පචිති ඇවැත් වේ.</p><p>අත්පස හැරපියා වෙතැ සිටී නම් හෝ සල්ලාප කෙරේ නම් හෝ දුකුළා ඇවැත් වෙයි. යක්‍ෂයකු හෝ ප්‍රේතයකු හෝ පණ්ඩකයකු හෝ තිරිසන් ගිය මිනිස් සිරිරි ඇතියක්හු හෝ සමග වෙතැ සිටී නම් හෝ සල්ලාප කෙරේ නම් හෝ දුකුළා ඇවැත් වේ.</p></div>
+</div>
+<div class="row" id="p841">
+  <div class="gut"><a class="pn" href="#p841" aria-label="Paragraph 841">841</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>අනාපත්ති යො කොචි විඤ්ඤූ දුතියො (යා කාචි විඤ්ඤූ දුතියා (ස්‍යා.)) හොති, අරහොපෙක්ඛා, අඤ්ඤවිහිතා සන්තිට්ඨති වා සල්ලපති වා, උම්මත්තිකාය, ආදිකම්මිකායාති.</p><p class="ctr">පඨමසික්ඛාපදං නිට්ඨිතං.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>යම් කිසි දැනුමැති දෙවැන්නෙක් වේ නම්, නොරඹුරෙහි රිසි නැතියා, අන්‍යවිහිත වූවා වෙතැ සිටී නම් හෝ සල්ලාප කෙරේ නම් හෝ ඇවැත් නොවේ. උම්මත්තිකාවට ... ආදිකම්මිකාවට ඇවැත් නැති.</p><p class="ctr">පළමුවන සිකපද යි.</p></div>
+</div>
+<div class="row rule" id="p842">
+  <div class="gut"><a class="pn" href="#p842" aria-label="Paragraph 842">842</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">2. දුතියසික්ඛාපදං</h4><p>තෙන සමයෙන බුද්ධො භගවා සාවත්ථියං විහරති ජෙතවනෙ අනාථපිණ්ඩිකස්ස ආරාමෙ. තෙන ඛො පන සමයෙන භද්දාය කාපිලානියා අන්තෙවාසිනියා භික්ඛුනියා ඤාතකො පුරිසො ගාමකා සාවත්ථිං අගමාසි කෙනචිදෙව කරණීයෙන. අථ ඛො සා භික්ඛුනී – ‘‘භගවතා පටික්ඛිත්තං රත්තන්ධකාරෙ අප්පදීපෙ පුරිසෙන සද්ධිං එකෙනෙකා සන්තිට්ඨිතුං සල්ලපිතු’’න්ති තෙනෙව පුරිසෙන සද්ධිං පටිච්ඡන්නෙ ඔකාසෙ <b>එකෙනෙකා සන්තිට්ඨතිපි සල්ලපතිපි. යා තා භික්ඛුනියො අප්පිච්ඡා…පෙ… තා</b> උජ්ඣායන්ති ඛිය්‍යන්ති විපාචෙන්ති – ‘‘කථඤ්හි නාම භික්ඛුනී පටිච්ඡන්නෙ ඔකාසෙ පුරිසෙන සද්ධිං එකෙනෙකා සන්තිට්ඨිස්සතිපි සල්ලපිස්සතිපී’’ති…පෙ… සච්චං කිර, භික්ඛවෙ, භික්ඛුනී පටිච්ඡන්නෙ ඔකාසෙ පුරිසෙන සද්ධිං එකෙනෙකා සන්තිට්ඨතිපි සල්ලපතිපීති? ‘‘සච්චං, භගවා’’ති. විගරහි බුද්ධො භගවා…පෙ… කථඤ්හි නාම, භික්ඛවෙ, භික්ඛුනී පටිච්ඡන්නෙ ඔකාසෙ පුරිසෙන සද්ධිං එකෙනෙකා සන්තිට්ඨිස්සතිපි සල්ලපිස්සතිපි! නෙතං, භික්ඛවෙ, අප්පසන්නානං වා පසාදාය…පෙ… එවඤ්ච පන, භික්ඛවෙ, භික්ඛුනියො ඉමං සික්ඛාපදං උද්දිසන්තු –</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><h4 class="sih">දෙවන සිකපදය</h4><p>1. එසමයෙහි භාග්‍යවත් බුදුහු <b>සැවැතැ</b> <b>ජේතවන</b> නම් අනේපිඬු සිටුහුගේ අරම්හි වැඩැ වෙසෙති. එසමයෙහි වනාහි භද්‍රාකාපිලානියගේ අතැවැසි මෙහෙණකගේ ඥාති පුරුෂයෙක් තෙමේ කිසියම් ඇවැසි කටයුත්තක් පිණිස ගමින් සැවැතට පැමිණියේ යැ. එකල්හි ඒ මෙහෙණ තොමෝ හුදෙකලා වූවා පහනක් නැති රෑ අඳුරෙහි හුදෙකලා වූ පිරිම්නියක්හු සමග වෙතැ සිටින්නට සල්ලාප කරන්නට භාග්‍යවතුන් විසින් ප්‍රතික්‍ෂේප කරන ලදැයි එම පිරිම්නියා සමග පිළිසන් පියෙසෙක්හි හුදෙකලා වූවා වෙතැ සිටීම ද කෙරෙයි. සල්ලාපද කෙරෙයි.</p><p>2. යම් ඒ මෙහෙණ කෙනෙක් අපිස් වූවෝ ... ඔහු ලමු කොට සිතති. නුගුණ පවසති. දොස් පතුරුවත්: “කෙසේ නම් හුදෙකලා වූ මෙහෙණක් තොමෝ පිළිසන් පියෙසෙක්හි හුදෙකලා වූ පිරිම්නියක්හු සමග වෙතැ සිටීමත් කළාද සල්ලාපත් කළාදැ”යි ... සැබෑ ද මහණෙනි, හුදෙකලා වූ මෙහෙණක් තොමෝ පිළිසන් පියෙසෙක්හි හුදෙකලා වූ පිරිම්නියක්හු සමග වෙතැ සිටීමත් කළාද සල්ලාපත් කළාදැයි. සැබැව භාග්‍යවතුන් වහන්ස, භාග්‍යවත් බුදුහු ගැරහූ ... කෙසේ නම් මහණෙනි, මෙහෙණක් පිළිසන් තැනක පිරිමියකු සමග එකලා ව සිටින්නී ද, සල්ලාපත් කරන්නී ද? මහණෙනි, මෙය අප්‍රසන්නයන්ගේ ප්‍රසාදය පිණිස හෝ නො වෙයි ... මෙසේ ද මහණෙනි මෙහෙණෝ මේ සිකපදය උදෙසත්වා:</p></div>
+</div>
+<div class="row" id="p843">
+  <div class="gut"><a class="pn" href="#p843" aria-label="Paragraph 843">843</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p><b>‘‘යා පන භික්ඛුනී පටිච්ඡන්නෙ ඔකාසෙ පුරිසෙන සද්ධිං එකෙනෙකා සන්තිට්ඨෙය්‍ය වා සල්ලපෙය්‍ය වා, පාචිත්තිය’’</b>න්ති.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p><b>“යම් මෙහෙණක් තොමෝ පිළිසන් පියසෙක්හි හුදෙකලා වූ පිරිම්නියක්හු සමග හුදෙකලා වූවා වෙතැ සිටී නම් හෝ සල්ලාප කෙරේ නම් හෝ පචිති වේ” යයි.</b></p></div>
+</div>
+<div class="row" id="p844">
+  <div class="gut"><a class="pn" href="#p844" aria-label="Paragraph 844">844</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p><b>යා</b> <b>පනා</b>ති යා යාදිසා…පෙ… <b>භික්ඛුනී</b>ති…පෙ… අයං ඉමස්මිං අත්ථෙ අධිප්පෙතා භික්ඛුනීති.</p><p><b>පටිච්ඡන්නො</b> නාම ඔකාසො කුට්ටෙන වා කවාටෙන වා කිලඤ්ජෙන වා සාණිපාකාරෙන වා රුක්ඛෙන වා <b>ථම්භෙන වා කොත්ථළියා</b> වා යෙන කෙනචි පටිච්ඡන්නො හොති.</p><p><b>පුරිසො</b> නාම මනුස්සපුරිසො න යක්ඛො න පෙතො න තිරච්ඡානගතො විඤ්ඤූ පටිබලො සන්තිට්ඨිතුං සල්ලපිතුං.</p><p><b>සද්ධි</b>න්ති එකතො. <b>එකෙනෙකා</b>ති පුරිසො චෙව හොති භික්ඛුනී ච.</p><p><b>සන්තිට්ඨෙය්‍ය වා</b>ති පුරිසස්ස හත්ථපාසෙ තිට්ඨති, ආපත්ති පාචිත්තියස්ස.</p><p><b>සල්ලපෙය්‍ය වා</b>ති පුරිසස්ස හත්ථපාසෙ ඨිතා සල්ලපති, ආපත්ති පාචිත්තියස්ස.</p><p>හත්ථපාසං විජහිත්වා සන්තිට්ඨති වා සල්ලපති වා, ආපත්ති දුක්කටස්ස. යක්ඛෙන වා පෙතෙන වා පණ්ඩකෙන වා තිරච්ඡානගතමනුස්සවිග්ගහෙන වා සද්ධිං සන්තිට්ඨති වා සල්ලපති වා, ආපත්ති දුක්කටස්ස.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>3. <b>යා පන</b>: යම් යම්බඳු ... <b>භික්ඛුනී</b> ... මෝතොමෝ මේ අර්‍ත්‍ථයෙහි ලා අදහස් කරන ලද භික්‍ෂුණි යි.</p><p><b>පටිච්ඡන්න</b> නම්: බිතුයෙන් හෝ කවුළුයෙන් හෝ කළාලින් හෝ කඩතුරා පවුරෙන් හෝ රුකින් හෝ ටැඹින් කොතැල්ලකින් හෝ යම් කිසිවෙකින් පිළිසන් වූ පියෙසෙක් වෙයි.</p><p><b>පුරිස</b> නම්: මිනිස් පිරිම්නියෙකි, යක්‍ෂයෙක් නො වෙයි. ප්‍රේතයෙක් නො වෙයි. තිරිසන්ගියෙක් නො වෙයි. වෙතැ සිටින්නට සල්ලාප කරන්නට දැනුමැති ප්‍රතිබලයෙකි.</p><p><b>සද්ධිං</b>: එක් වැ.</p><p><b>එකෙනෙකා</b>: පිරිම්නියෙක් ද වෙයි. මෙහෙණක් ද වෙයි.</p><p><b>සන්තිට්ඨෙය්‍ය වා</b>: පිරිම්නියක්හුගේ අත්පසැ සිටී නම් පචිත් ඇවැත් වෙයි.</p><p><b>සල්ලපෙය්‍ය වා</b>: පිරිම්නියක්හුගේ අත්පසැ සිටියා සල්ලාප කෙරේ නම් පචිති ඇවැත් වෙයි.</p><p>අත්පස හැරැපියා වෙතැ සිටී නම් හෝ සල්ලාප කෙරේ නම් හෝ දුකුළා ඇවැත් වෙයි. යක්‍ෂයකු හෝ ප්‍රේතයකු හෝ පණ්ඩකයකු හෝ තිරිසන් ගිය මිනිස් සිරිරි ඇතියක්හු හෝ සමඟ වෙතැ සිටී නම් හෝ සල්ලාප කෙරේ නම් හෝ දුකුළා ඇවැත් වේ.</p></div>
+</div>
+<div class="row" id="p845">
+  <div class="gut"><a class="pn" href="#p845" aria-label="Paragraph 845">845</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>අනාපත්ති යො කොචි විඤ්ඤූ දුතියො හොති, අරහොපෙක්ඛා, අඤ්ඤවිහිතා සන්තිට්ඨති වා සල්ලපති වා, උම්මත්තිකාය, ආදිකම්මිකායාති.</p><p class="ctr">දුතියසික්ඛාපදං නිට්ඨිතං.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>යම් කිසි දැනුමැති දෙවැන්නෙක් වේ නම්, නොරඹුරෙහි රිසි ඇතියා අන්‍යවිහිත වැ වෙතැ සිටී නම් හෝ සල්ලාප කෙරේ නම් හෝ ඇවැත් නො වේ. උම්මත්තිකාවට ... ආදිකම්මිකාවට ඇවැත් නැති.</p><p class="ctr">දෙවන සිකපද යි.</p></div>
+</div>
+<div class="row rule" id="p846">
+  <div class="gut"><a class="pn" href="#p846" aria-label="Paragraph 846">846</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">3. තතියසික්ඛාපදං</h4><p>තෙන සමයෙන බුද්ධො භගවා සාවත්ථියං විහරති ජෙතවනෙ අනාථපිණ්ඩිකස්ස ආරාමෙ. තෙන ඛො පන සමයෙන භද්දාය කාපිලානියා අන්තෙවාසිනියා භික්ඛුනියා ඤාතකො පුරිසො ගාමකා සාවත්ථිං අගමාසි කෙනචිදෙව කරණීයෙන. අථ ඛො සා භික්ඛුනී – ‘‘භගවතා පටික්ඛිත්තං පටිච්ඡන්නෙ ඔකාසෙ පුරිසෙන සද්ධිං එකෙනෙකා සන්තිට්ඨිතුං සල්ලපිතු’’න්ති තෙනෙව පුරිසෙන සද්ධිං අජ්ඣොකාසෙ එකෙනෙකා සන්තිට්ඨතිපි සල්ලපතිපි. යා තා භික්ඛුනියො අප්පිච්ඡා…පෙ… තා උජ්ඣායන්ති ඛිය්‍යන්ති විපාචෙන්ති – ‘‘කථඤ්හි නාම භික්ඛුනී අජ්ඣොකාසෙ පුරිසෙන සද්ධිං එකෙනෙකා සන්තිට්ඨිස්සතිපි සල්ලපිස්සතිපී’’ති…පෙ… සච්චං කිර, භික්ඛවෙ, භික්ඛුනී අජ්ඣොකාසෙ පුරිසෙන සද්ධිං එකෙනෙකා සන්තිට්ඨතිපි සල්ලපතිපීති? ‘‘සච්චං, භගවා’’ති. විගරහි බුද්ධො භගවා…පෙ… කථඤ්හි නාම, භික්ඛවෙ, භික්ඛුනී අජ්ඣොකාසෙ පුරිසෙන සද්ධිං එකෙනෙකා සන්තිට්ඨිස්සතිපි සල්ලපිස්සතිපි! නෙතං, භික්ඛවෙ, අප්පසන්නානං වා පසාදාය…පෙ… එවඤ්ච පන, භික්ඛවෙ, භික්ඛුනියො ඉමං සික්ඛාපදං උද්දිසන්තු –</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><h4 class="sih">තෙවන සිකපදය</h4><p>1. <b>ශ්‍රාවස්තිනිදාන යි</b> – එසමයෙහි වනාහි භද්‍රාකාපිලානියගේ අතැවැසි මෙහෙණකගේ ඥාති පුරුෂයෙක් කිසියම් ඇවැසි කටයුත්තක් පිණිස ගමින් සැවැතට පැමිණියේ යැ. එකල්හි ඒ මෙහෙණ හුදෙකලා වූවා පිළිසන් පියසෙක්හි හුදෙකලා වූ පිරිම්නියක්හු සමග වෙතැ සිටීමත් සල්ලාප කිරීමත් භාග්‍යවතුන් විසින් ප්‍රතික්‍ෂේප කරන ලදැ යි හුදෙකලා වූවා හුදෙකලා වූ ඒ පිරිම්නියා සමග මැ එළිමහන්හි වෙතැ සිටීම ද කෙරෙයි. සල්ලාප ද කෙරෙයි.</p><p>2. යම් ඒ මෙහෙණ කෙනෙක් අපිස් වූවෝ ... ඔහු ලමු කොට සිතති, නුගුණ පවසති, දොස් පතුරුවත්, “කෙසේ නම් මෙහෙණක් තොමෝ එළිමහන්හි හුදෙකලා වූවා හුදෙකලා වූ පිරිම්නියක්හු සමග වෙතැ සිටීමත් කළා ද සල්ලාපත් කළා දැයි ... සැබෑද මහණෙනි, මෙහෙණක් එළිමහන්හි හුදෙකලා වූවා හුදෙකලා වූ පිරිම්නියක්හු සමග වෙතැ සිටීමත් කෙරේද සල්ලාපත් කෙරේ දැයි. සැබැවැ භාග්‍යවතුන් වහන්ස භාග්‍යවත් බුදුහු ගැරහූ ... කෙසේ නම් මහණෙනි, මෙහෙණක් තොමෝ එළිමහන්හි හුදෙකලා වූවා හුදෙකලා වූ පිරිම්නියක්හු සමග වෙතැ සිටීමත් කළාද සල්ලාපත් කළා දැ යි ... මහණෙනි මෙය අප්‍රසන්නයන්ගේ ප්‍රසාදය පිණිස හෝ නො වෙයි ... මෙසේ ද මහණෙනි මෙහෙණෝ මේ සිකපදය උදෙසත්වා:</p></div>
+</div>
+<div class="row" id="p847">
+  <div class="gut"><a class="pn" href="#p847" aria-label="Paragraph 847">847</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p><b>‘‘යා පන භික්ඛුනී අජ්ඣොකාසෙ පුරිසෙන සද්ධිං එකෙනෙකා සන්තිට්ඨෙය්‍ය වා සල්ලපෙය්‍ය වා, පාචිත්තිය’’</b>න්ති.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p><b>“යම් මෙහෙණක් එළිමහන්හි හුදෙකලා වූවා හුදෙකලා වූ පිරිම්නියක්හු සමග වෙතැ සිටී නම් හෝ සල්ලාප කෙරේ නම් හෝ පචිති වේ” යයි.</b></p></div>
+</div>
+<div class="row" id="p848">
+  <div class="gut"><a class="pn" href="#p848" aria-label="Paragraph 848">848</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p><b>යා පනා</b>ති යා යාදිසා…පෙ… <b>භික්ඛුනී</b>ති…පෙ… අයං ඉමස්මිං අත්ථෙ අධිප්පෙතා භික්ඛුනීති.</p><p><b>අජ්ඣොකාසො</b> නාම අප්පටිච්ඡන්නො හොති කුට්ටෙන වා කවාටෙන වා කිලඤ්ජෙන වා සාණිපාකාරෙන වා රුක්ඛෙන වා ථම්භෙන වා කොත්ථළියා වා, යෙන කෙනචි අප්පටිච්ඡන්නො හොති.</p><p><b>පුරිසො</b> නාම මනුස්සපුරිසො, න යක්ඛො න පෙතො න තිරච්ඡානගතො, විඤ්ඤූ පටිබලො සන්තිට්ඨිතුං සල්ලපිතුං.</p><p><b>සද්ධි</b>න්ති එකතො. <b>එකෙනෙකා</b>ති පුරිසො චෙව හොති භික්ඛුනී ච.</p><p><b>සන්තිට්ඨෙය්‍ය වා</b>ති පුරිසස්ස හත්ථපාසෙ තිට්ඨති, ආපත්ති පාචිත්තියස්ස.</p><p><b>සල්ලපෙය්‍ය වා</b>ති පුරිසස්ස හත්ථපාසෙ ඨිතා සල්ලපති, ආපත්ති පාචිත්තියස්ස.</p><p>හත්ථපාසං විජහිත්වා සන්තිට්ඨති වා සල්ලපති වා, ආපත්ති දුක්කටස්ස. යක්ඛෙන වා පෙතෙන වා පණ්ඩකෙන වා තිරච්ඡාගතමනුස්සවිග්ගහෙන වා සද්ධිං සන්තිට්ඨති වා සල්ලපති වා, ආපත්ති දුක්කටස්ස.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>3. <b>යා පන</b>: යම්, යම්බඳු ... <b>භික්ඛුනී</b> ... මෝතොමෝ මේ අර්‍ත්‍ථයෙහි ලා අදහස් කරන ලද භික්‍ෂුණි යි.</p><p><b>අජ්ඣොකාස</b> නම්: බිතුයෙන් හෝ කවුළුවෙන් හෝ කළාලින් හෝ කඩතුරා පවුරෙන් හෝ රුකින් හෝ ටැඹින් හෝ කොතැලියෙන් හෝ යම් කිසිවකින් නො පිළිසන් වූ පියසෙක් වෙයි.</p><p><b>පුරිස</b> නම්: මිනිස් පිරිම්නියෙකි, යක්‍ෂයෙක් නො වෙයි, ප්‍රේතයෙක් නො වෙයි. තිරිසන්ගියෙක් නො වෙයි. වෙතැ සිටින්නට සල්ලාප කරන්නට දැනුමැති ප්‍රතිබලයෙකි.</p><p><b>සද්ධිං</b>: එක්වැ;</p><p><b>එකෙනෙකා</b>: පිරිම්නියෙක් ද වෙයි. මෙහෙණක් ද වෙයි.</p><p><b>සන්තිට්ඨෙය්‍ය වා</b>: පිරිම්නියක්හුගේ අත්පසැ සිටීනම් පචිත් ඇවැත් වෙයි.</p><p><b>සල්ලපෙය්‍ය වා</b>: පිරිම්නියක්හුගේ අත්පසෙහි සිටියා සල්ලාප කෙරේ නම් පචිති ඇවැත් වෙයි.</p><p>අත්පස හැරැපියා වෙතැ සිටී නම් හෝ සල්ලාප කෙරේ නම් හෝ දුකුළා ඇවැත් වෙයි. යක්‍ෂයකු හෝ ප්‍රේතයකු හෝ පණ්ඩකයකු හෝ තිරිසන්ගිය මිනිස් සිරිරි ඇතියක්හු හෝ සමඟ වෙතැ සිටී නම් හෝ සල්ලාප කෙරේ නම් හෝ දුකුළා ඇවැත් වේ.</p></div>
+</div>
+<div class="row" id="p849">
+  <div class="gut"><a class="pn" href="#p849" aria-label="Paragraph 849">849</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>අනාපත්ති යො කොචි විඤ්ඤූ දුතියො හොති, අරහොපෙක්ඛා, අඤ්ඤවිහිතා සන්තිට්ඨති වා සල්ලපති වා, උම්මත්තිකාය, ආදිකම්මිකායාති.</p><p class="ctr">තතියසික්ඛාපදං නිට්ඨිතං.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>යම් කිසි දැනුමැති දෙවැන්නෙක් වේ නම්, නො රඹුරෙහි රිසි ඇතියා, අන්‍යවිහිත වැ වෙතැ සිටී නම් හෝ සල්ලාප කෙරේ නම් හෝ ඇවැත් නො වේ. උම්මත්තිකාවට ... ආදිකම්මිකාවට ඇවැත් නැති.</p><p class="ctr">තෙවන සිකපද යි.</p></div>
+</div>
+<div class="row rule" id="p850">
+  <div class="gut"><a class="pn" href="#p850" aria-label="Paragraph 850">850</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">4. චතුත්ථසික්ඛාපදං</h4><p>තෙන සමයෙන බුද්ධො භගවා සාවත්ථියං විහරති ජෙතවනෙ අනාථපිණ්ඩිකස්ස ආරාමෙ. තෙන ඛො පන සමයෙන ථුල්ලනන්දා භික්ඛුනී රථිකායපි බ්‍යූහෙපි සිඞ්ඝාටකෙපි පුරිසෙන සද්ධිං එකෙනෙකා සන්තිට්ඨතිපි සල්ලපතිපි නිකණ්ණිකම්පි ජප්පෙති දුතියිකම්පි භික්ඛුනිං උය්‍යොජෙති. යා තා භික්ඛුනියො අප්පිච්ඡා…පෙ… තා උජ්ඣායන්ති ඛිය්‍යන්ති විපාචෙන්ති – ‘‘කථඤ්හි නාම අය්‍යා ථුල්ලනන්දා රථිකායපි බ්‍යූහෙපි සිඞ්ඝාටකෙපි පුරිසෙන සද්ධිං එකෙනෙකා සන්තිට්ඨිස්සතිපි සල්ලපිස්සතිපි නිකණ්ණිකම්පි ජප්පිස්සති දුතියිකම්පි භික්ඛුනිං උය්‍යොජෙස්සතී’’ති…පෙ… සච්චං කිර, භික්ඛවෙ, ථුල්ලනන්දා භික්ඛුනී රථිකායපි බ්‍යූහෙපි සිඞ්ඝාටකෙපි පුරිසෙන සද්ධිං එකෙනෙකා සන්තිට්ඨතිපි සල්ලපතිපි නිකණ්ණිකම්පි ජප්පෙති දුතියිකම්පි භික්ඛුනිං උය්‍යොජෙතීති? ‘‘සච්චං, භගවා’’ති. විගරහි බුද්ධො භගවා…පෙ… කථඤ්හි නාම, භික්ඛවෙ, ථුල්ලනන්දා භික්ඛුනී රථිකායපි බ්‍යූහෙපි සිඞ්ඝාටකෙපි පුරිසෙන සද්ධිං එකෙනෙකා සන්තිට්ඨිස්සතිපි සල්ලපිස්සතිපි නිකණ්ණිකම්පි ජප්පිස්සති දුතියිකම්පි භික්ඛුනිං උය්‍යොජෙස්සති! නෙතං, භික්ඛවෙ, අප්පසන්නානං වා පසාදාය…පෙ… එවඤ්ච පන, භික්ඛවෙ, භික්ඛුනියො ඉමං සික්ඛාපදං උද්දිසන්තු –</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><h4 class="sih">සතරවන සිකපදය</h4><p>1. <b>ශ්‍රාවස්තිනිදාන යි</b> – එසමයෙහි වනාහි ථුල්ලනන්‍දා භික්‍ෂුණී තොමෝ මාවේහි ද කොවේහි ද සිවුමංසලෙහි ද හුදෙකලා වූවා හුදෙකලා වූ පිරිම්නියක්හු සමග වෙතැ සිටීමත් කෙරෙයි. සල්ලාපත් කෙරෙයි. කන්මුලැ කෙඳිරීමත් කෙරෙයි. දෙවන මෙහෙණක නඟා යැවීමත් කෙරෙයි.</p><p>2. යම් ඒ මෙහෙණ කෙනෙක් අපිස් වූවෝ ... ඔහු ලමු කොට සිතති, නුගුණ පවසති, දොස් පතුරුවත්, “කෙසේ නම් ආර්‍ය ථුල්ලනන්‍දා මාවේහි දු කොවේහි දු සිවුමංසලෙහි දු හුදෙකලා වූවා හුදෙකලා වූ පිරිම්නියක්හු සමග වෙතැ සිටීමත් කළා ද? සල්ලාපත් කළා ද? කන්මුලැ කෙඳිරීමත් කළා ද? දෙවන මෙහෙණක නඟා යැවීමත් කළා දැයි ... සැබෑද මහණෙනි, ථුල්ලනන්‍දා භික්‍ෂුණී මාවේහි දු කොවේහි දු සිවුමංසලෙහි දු හුදෙකලා වූවා හුදෙකලා වූ පිරිම්නියක්හු සමග වෙතැ සිටීමත් කෙරේ ද, සල්ලාපත් කෙරේ ද, කන්මුලැ කෙඳිරීමත් කෙරේ ද, දෙවන මෙහෙණක නගා යැවීමත් කෙරේ දැ යි. සැබැවැ භාග්‍යවතුන් වහන්ස, භාග්‍යවත් බුදුහු ගැරහූ ... කෙසේ නම් මහණෙනි, ථුල්ලනන්‍දා භික්‍ෂුණී මාවේහි දු කොවේහි දු සිව්මංසලෙහි දු හුදෙකලා වූවා හුදෙකලා වූ පිරිම්නියක්හු සමග වෙතැ සිටීමත් කළාද? සල්ලාපත් කළා ද? කන්මුලැ කෙඳිරීමත් කළා ද? දෙවන මෙහෙණක නඟා යැවීමත් කළා ද? මහණෙනි, මෙය අප්‍රසන්නයන්ගේ ප්‍රසාදය පිණිස හෝ නො වෙයි ... මෙසේ ද මහණෙනි මෙහෙණෝ මේ සිකපදය උදෙසත්වා.</p></div>
+</div>
+<div class="row" id="p851">
+  <div class="gut"><a class="pn" href="#p851" aria-label="Paragraph 851">851</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p><b>‘‘යා</b> <b>පන භික්ඛුනී රථිකාය වා බ්‍යූහෙ වා සිඞ්ඝාටකෙ වා පුරිසෙන සද්ධිං එකෙනෙකා සන්තිට්ඨෙය්‍ය වා සල්ලපෙය්‍ය වා නිකණ්ණිකං වා ජප්පෙය්‍ය දුතියිකං වා භික්ඛුනිං උය්‍යොජෙය්‍ය, පාචිත්තිය’’</b>න්ති.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p><b>“යම් මෙහෙණක් මාවේහි හෝ කොවේහි හෝ සිවුමංසලෙහි හෝ හුදෙකලා වූවා හුදෙකලා වූ පිරිම්නියක්හු සමග වෙතැ සිටී නම් හෝ සල්ලාප කෙරේ නම් හෝ කන්මුලැ කොඳුරා නම් හෝ දෙවන මෙහෙණක නඟා යවා නම් හෝ පචිති වේ” යයි.</b></p></div>
+</div>
+<div class="row" id="p852">
+  <div class="gut"><a class="pn" href="#p852" aria-label="Paragraph 852">852</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p><b>යා පනා</b>ති යා යාදිසා…පෙ… <b>භික්ඛුනී</b>ති…පෙ… අයං ඉමස්මිං අත්ථෙ අධිප්පෙතා භික්ඛුනීති.</p><p><b>රථිකා</b> නාම රච්ඡා වුච්චති. <b>බ්‍යූහං</b> නාම යෙනෙව පවිසන්ති තෙනෙව නික්ඛමන්ති. <b>සිඞ්ඝාටකො</b> නාම චච්චරං වුච්චති.</p><p><b>පුරිසො</b> නාම මනුස්සපුරිසො න යක්ඛො න පෙතො න තිරච්ඡානගතො විඤ්ඤූ පටිබලො සන්තිට්ඨිතුං සල්ලපිතුං.</p><p><b>සද්ධි</b>න්ති එකතො. <b>එකෙනෙකා</b>ති පුරිසො චෙව හොති භික්ඛුනී ච.</p><p><b>සන්තිට්ඨෙය්‍ය වා</b>ති පුරිසස්ස හත්ථපාසෙ තිට්ඨති, ආපත්ති පාචිත්තියස්ස.</p><p><b>සල්ලපෙය්‍ය වා</b>ති පුරිසස්ස හත්ථපාසෙ ඨිතා සල්ලපති, ආපත්ති පාචිත්තියස්ස.</p><p><b>නිකණ්ණිකං වා ජප්පෙය්‍යා</b>ති පුරිසස්ස උපකණ්ණකෙ ආරොචෙති, ආපත්ති පාචිත්තියස්ස.</p><p><b>දුතියිකං වා භික්ඛුනිං උය්‍යොජෙය්‍යා</b>ති අනාචාරං ආචරිතුකාමා දුතියිකම්පි භික්ඛුනිං උය්‍යොජෙති, ආපත්ති දුක්කටස්ස. දස්සනූපචාරං වා සවනූපචාරං වා විජහන්තියා ආපත්ති දුක්කටස්ස. විජහිතෙ ආපත්ති පාචිත්තියස්ස.</p><p>හත්ථපාසං විජහිත්වා සන්තිට්ඨති වා සල්ලපති වා ආපත්ති දුක්කටස්ස. යක්ඛෙන වා පෙතෙන වා පණ්ඩකෙන වා තිරච්ඡානගතමනුස්සවිග්ගහෙන වා සද්ධිං සන්තිට්ඨති වා සල්ලපති වා, ආපත්ති දුක්කටස්ස.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>3. <b>යා පන</b>: යම්, යම්බඳු ... <b>භික්ඛුනී</b> ... මෝ තොමෝ මේ අර්‍ත්‍ථයෙහි ලා අදහස් කරන ලද භික්‍ෂුණි යි.</p><p><b>රථියා</b> නම්: වීථිය කියනු ලැබෙයි.</p><p><b>බ්‍යුහ</b> නම්: යම් මඟකින් මැ පිවිසෙත් ද ඒ මඟින් මැ නික්මෙත්.</p><p><b>සිඞ්ඝාටක</b> නම්: සිවුමංසල කියනු ලැබෙයි.</p><p><b>පුරිස</b> නම්: මිනිස් පිරිම්නියෙකි. යක්‍ෂයෙක් නො වෙයි. ප්‍රේතයෙක් නො වෙයි. තිරිසන්ගියෙක් නො වෙයි. වෙතැ සිටින්නට සල්ලාප කරන්නට දැනුමැති ප්‍රතිබලයෙකි.</p><p><b>සද්ධිං</b>: එක්වැ:</p><p><b>එකෙනෙකා</b>: පිරිම්නියෙක් ද වෙයි. මෙහෙණක් ද වෙයි.</p><p><b>සන්තිට්ඨෙය්‍ය වා</b>: පිරිම්නියක්හුගේ අත්පසැ සිටී නම් පචිති ඇවැත් වෙයි.</p><p><b>සල්ලපෙය්‍ය වා</b>: පිරිම්නියක්හුගේ අත්පසැ සිටියා සල්ලාප කෙරේ නම් පචිති ඇවැත් වෙයි.</p><p><b>නිකණ්ණිකං වා ජප්පෙය්‍ය</b>: පිරිම්නියක්හුගේ කන්මුලැ අරොජා නම් පචිති ඇවැත් වෙයි.</p><p><b>දුතියිකං වා භික්ඛුනිං උය්‍යෝජෙය්‍ය</b>: අනාචාරයෙහි හැසිරෙනු කැමැත්තී දෙවන මෙහෙණකුදු නඟා යවා නම් දුකුළා ඇවැත් වෙයි. දසුන් උවසර හෝ සවන් උවසර හෝ හැරැපියන කල්හි දුකුළා ඇවැත් වෙයි. හැරැපූ කල්හි පචිති ඇවැත් වෙයි. අත්පස හැරැපියා වෙතැ සිටී නම් හෝ සල්ලාප කෙරේ නම් හෝ දුකුළා ඇවැත් වෙයි. යක්‍ෂයකු හෝ ප්‍රේතයකු හෝ පණ්ඩකයකු හෝ තිරිසන් ගිය මිනිස් සිරිරි ඇතියක්හු හෝ සමඟ වෙතැ සිටී නම් හෝ සල්ලාප කෙරේ නම් හෝ දුකුළා ඇවැත් වේ.</p></div>
+</div>
+<div class="row" id="p853">
+  <div class="gut"><a class="pn" href="#p853" aria-label="Paragraph 853">853</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>අනාපත්ති යො කොචි විඤ්ඤූ දුතියො හොති, අරහොපෙක්ඛා, අඤ්ඤවිහිතා සන්තිට්ඨති වා සල්ලපති වා, න අනාචාරං ආචරිතුකාමා, සති කරණීයෙ දුතියිකං භික්ඛුනිං උය්‍යොජෙති, උම්මත්තිකාය, ආදිකම්මිකායාති.</p><p class="ctr">චතුත්ථසික්ඛාපදං නිට්ඨිතං.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>යම් කිසි දැනුමැති දෙවැන්නෙක් වේ නම්, නො රඹුරෙහි රිසි ඇතියා අන්‍යවිහිත වැ වෙතැ සිටී නම් හෝ සල්ලාප කෙරේ නම් හෝ අනාචාරයෙහි නො හැසිරෙනු කැමැතියා ඇවැසි කටයුත්තක් ඇති කල්හි දෙවන මෙහෙණක නඟා යවා නම්, ඇවැත් නැත. උම්මත්තිකාවහට ... ආදිකම්මිකාවහට ඇවැත් නැති.</p><p class="ctr">සතරවන සිකපදය යි.</p></div>
+</div>
+<div class="row rule" id="p854">
+  <div class="gut"><a class="pn" href="#p854" aria-label="Paragraph 854">854</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">5. පඤ්චමසික්ඛාපදං</h4><p>තෙන සමයෙන බුද්ධො භගවා සාවත්ථියං විහරති ජෙතවනෙ අනාථපිණ්ඩිකස්ස ආරාමෙ. තෙන ඛො පන සමයෙන අඤ්ඤතරා භික්ඛුනී අඤ්ඤතරස්ස කුලස්ස කුලූපිකා හොති නිච්චභත්තිකා. අථ ඛො සා භික්ඛුනී පුබ්බණ්හසමයං නිවාසෙත්වා පත්තචීවරමාදාය යෙන තං කුලං තෙනුපසඞ්කමි; උපසඞ්කමිත්වා ආසනෙ නිසීදිත්වා සාමිකෙ අනාපුච්ඡා පක්කාමි. තස්ස කුලස්ස දාසී ඝරං සම්මජ්ජන්තී තං ආසනං භාජනන්තරිකාය පක්ඛිපි. මනුස්සා තං ආසනං අපස්සන්තා තං භික්ඛුනිං එතදවොචුං – ‘‘කහං තං, අය්‍යෙ, ආසන’’න්ති? ‘‘නාහං තං, ආවුසො, ආසනං පස්සාමී’’ති. ‘‘දෙථාය්‍යෙ, තං ආසන’’න්ති පරිභාසිත්වා නිච්චභත්තං පච්ඡින්දිංසු. අථ ඛො තෙ මනුස්සා ඝරං සොධෙන්තා තං ආසනං භාජනන්තරිකාය පස්සිත්වා තං භික්ඛුනිං ඛමාපෙත්වා නිච්චභත්තං පට්ඨපෙසුං. අථ ඛො සා භික්ඛුනී භික්ඛුනීනං එතමත්ථං ආරොචෙසි. යා තා භික්ඛුනියො අප්පිච්ඡා…පෙ… තා උජ්ඣායන්ති ඛිය්‍යන්ති විපාචෙන්ති – ‘‘කථඤ්හි නාම භික්ඛුනී පුරෙභත්තං කුලානි උපසඞ්කමිත්වා ආසනෙ නිසීදිත්වා සාමිකෙ අනාපුච්ඡා පක්කමිස්සතී’’ති…පෙ… සච්චං කිර, භික්ඛවෙ, භික්ඛුනී පුරෙභත්තං කුලානි උපසඞ්කමිත්වා ආසනෙ නිසීදිත්වා සාමිකෙ අනාපුච්ඡා පක්කමතීති (පක්කමීති (ක.))? ‘‘සච්චං, භගවා’’ති. විගරහි බුද්ධො භගවා…පෙ… කථඤ්හි නාම, භික්ඛවෙ භික්ඛුනී පුරෙභත්තං කුලානි උපසඞ්කමිත්වා ආසනෙ නිසීදිත්වා සාමිකෙ අනාපුච්ඡා පක්කමිස්සති! නෙතං, භික්ඛවෙ, අප්පසන්නානං වා පසාදාය…පෙ… එවඤ්ච පන, භික්ඛවෙ, භික්ඛුනියො ඉමං සික්ඛාපදං උද්දිසන්තු –</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><h4 class="sih">පස්වන සිකපදය</h4><p>1. <b>ශ්‍රාවස්තිනිදාන යි</b> – එසමයෙහි වනාහි එක්තරා මෙහෙණක් තොමෝ එක්තරා කුලයක්හුගේ නිතිබත් වළඳන කුලූපිකාවක් වෙයි. එකල්හි ඒ මෙහෙණ තොමෝ පෙරවරුයෙහි හැඳ පෙරවැ පාසිවුරු ගෙන ඒ කුලය වෙතැ එළඹියා යැ. එළැඹැ අස්නෙහි හිඳ හිමියන් නො පිළිවිසැ බැහැර ගියා යැ. ඒ කුලයෙහි දාසී තොමෝ හමදින්නී ඒ අසුන බඳුන් අතුරෙයි බහාලූ යැ. මිනිස්සු ඒ අසුන නො දක්නාහු එ මෙහෙණහට “ආර්‍ය්‍යාවෙනි, ඒ අසුන කොහිදැ” යි කීහු. ඇවැත්නි, මම ඒ අසුන නොදකිමියි. ‘ආර්‍ය්‍යාවෙනි, ඒ අසුන දෙව’යි තැතිගන්වා නිතිබත සිඳැලූහ. එකල්හි ඒ මිනිස්සු ගෙය ශුද්ධකරන්නාහු ඒ අසුන බඳුන් අතුරෙහි දැක එ මෙහෙණ කමාකරවා නිතිබත (යළි) තැබූහු.</p><p>2. ඉක්බිති ඒ මෙහෙණ තොමෝ මෙහෙණන්ට තෙල කරුණ ඇරොජූහ. යම් ඒ මෙහෙණ කෙනෙක් අපිස් වූවෝ ... ඔහු ලමු කොට සිතති, නුගුණ පවසති. දොස් පතුරුවත්, “කෙසේ නම් මෙහෙණක් පෙරබත්හි කුලයන් වෙත එළඹැ අසුනෙක්හි හිඳ හිමියන් නො පිළිවිසැ බැහැර ගියා දැ”යි ... සැබෑද මහණෙනි මෙහෙණක් පෙරබත්හි කුලයන් වෙතැ එළඹැ අසුනෙක්හි හිඳ හිමියන් නො පිළිවිසැ බැහැර ගියා දැ යි, සැබැවැ භාග්‍යවතුන් වහන්ස, භාග්‍යවත් බුදුහු ගැරහූ ... කෙසේ නම් මහණෙනි මෙහෙණක් පෙරබත්හි කුලයන් වෙතැ එළඹැ අසුනෙක්හි හිඳ හිමියන් නො පිළිවිසැ බැහැර ගියා ද? මහණෙනි, මෙය අප්‍රසන්නයන්ගේ ප්‍රසාදය පිණිස හෝ නො වෙයි ... මෙසේ ද මහණෙනි, මෙහෙණෝ මේ සිකපදය උදෙසත්වා:</p></div>
+</div>
+<div class="row" id="p855">
+  <div class="gut"><a class="pn" href="#p855" aria-label="Paragraph 855">855</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p><b>‘‘යා පන භික්ඛුනී පුරෙභත්තං කුලානි උපසඞ්කමිත්වා ආසනෙ නිසීදිත්වා සාමිකෙ අනාපුච්ඡා පක්කමෙය්‍ය, පාචිත්තිය’’</b>න්ති.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p><b>“යම් මෙහෙණක් පෙරබත්හි කුලයන් වෙතැ එළැඹැ අසුනෙක්හි හිඳ හිමියන් නො පිළිවිසැ බැහැර යා නම් පචිති වේ” යයි.</b></p></div>
+</div>
+<div class="row" id="p856">
+  <div class="gut"><a class="pn" href="#p856" aria-label="Paragraph 856">856</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p><b>යා පනා</b>ති යා යාදිසා…පෙ… <b>භික්ඛුනී</b>ති…පෙ… අයං ඉමස්මිං අත්ථෙ අධිප්පෙතා භික්ඛුනීති.</p><p><b>පුරෙභත්තං</b> නාම අරුණුග්ගමනං උපාදාය යාව මජ්ඣන්හිකා.</p><p><b>කුලං</b> නාම චත්තාරි කුලානි – ඛත්තියකුලං, බ්‍රාහ්මණකුලං, වෙස්සකුලං, සුද්දකුලං. <b>උපසඞ්කමිත්වා</b>ති තත්ථ ගන්ත්වා.</p><p><b>ආසනං</b> නාම පල්ලඞ්කස්ස ඔකාසො වුච්චති. <b>නිසීදිත්වා</b>ති තස්මිං නිසීදිත්වා.</p><p><b>සාමිකෙ අනාපුච්ඡා පක්කමෙය්‍යා</b>ති යො තස්මිං කුලෙ මනුස්සො විඤ්ඤූ තං අනාපුච්ඡා අනොවස්සකං අතික්කාමෙන්තියා ආපත්ති පාචිත්තියස්ස. අජ්ඣොකාසෙ උපචාරං අතික්කාමෙන්තියා ආපත්ති පාචිත්තියස්ස.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>3. <b>යා ප</b>න: යම්, යම්බඳු ... <b>භික්ඛුනී</b> ... මෝ තොමෝ මේ අර්‍ත්‍ථයෙහි ලා අදහස් කරන ලද භික්‍ෂුණි යි.</p><p><b>පුරේභත්ත</b> නම්: අරුණ නැඟීම පටන් මද්දහන තෙක්.</p><p><b>කුල</b> නම්: ක්‍ෂත්‍රිය කුල යැ බ්‍රාහ්මණ කුල යැ වෛශ්‍ය කුලයැ ශුද්‍ර කුල යැ යි කුල සතරෙකි.</p><p><b>උපසඞ්කමිත්‍වා</b>: එහි ගොස්.</p><p><b>ආසන</b> නම්: පලඟෙක්හි අවකාශය කියනු ලැබෙයි.</p><p><b>නිසීදිත්‍වා</b>: එහි හිඳ.</p><p><b>සාමිකෙ අනාපුච්ඡා පක්කමෙය්‍ය</b>: ඒ කුලයෙහි දැනුමැති යම් මිනිසෙක් වේ නම් ඔහු නො පිළිවිසැ නිසවත ඉක්මවන්නියට පචිති ඇවැත් වෙයි. එළිමහනෙහි උවසර ඉන්මවන්නියට පචිති ඇවැත්වේ.</p></div>
+</div>
+<div class="row" id="p857">
+  <div class="gut"><a class="pn" href="#p857" aria-label="Paragraph 857">857</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>අනාපුච්ඡිතෙ අනාපුච්ඡිතසඤ්ඤා පක්කමති, ආපත්ති පාචිත්තියස්ස. අනාපුච්ඡිතෙ වෙමතිකා පක්කමති, ආපත්ති පාචිත්තියස්ස. අනාපුච්ඡිතෙ ආපුච්ඡිතසඤ්ඤා පක්කමති, ආපත්ති පාචිත්තියස්ස.</p><p>පල්ලඞ්කස්ස අනොකාසෙ ආපත්ති දුක්කටස්ස. ආපුච්ඡිතෙ අනාපුච්ඡිතසඤ්ඤා, ආපත්ති දුක්කටස්ස. ආපුච්ඡිතෙ වෙමතිකා, ආපත්ති දුක්කටස්ස. ආපුච්ඡිතෙ ආපුච්ඡිතසඤ්ඤා, අනාපත්ති.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>නො පිළිවිසියෙහි නො පිළිවිසි සන් ඇතියා බැහැරැ යේ නම් පචිති ඇවැත් වෙයි. නො පිළිවිසියෙහි විමති ඇතියා බැහැරැ යේ නම් පචිති ඇවැත් වෙයි. නො පිළිවිසියෙහි පිළිවිසි සන් ඇතියා බැහැර යේ නම් පචිති ඇවැත් වේ.</p><p>පලඟෙක අනවකාශයෙහි දුකුළා ඇවැත් වෙයි. පිළිවිසියෙහි නො පිළිවිසිසන් ඇතියා නම් දුකුළා ඇවැත් වෙයි. පිළිවිසියෙහි විමති ඇතියා නම් දුකුළා ඇවැත් වෙයි. පිළිවිසියෙහි පිළිවිසි සන් ඇතියා නම් ඇවැත් නැති.</p></div>
+</div>
+<div class="row" id="p858">
+  <div class="gut"><a class="pn" href="#p858" aria-label="Paragraph 858">858</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>අනාපත්ති ආපුච්ඡා ගච්ඡති, අසංහාරිමෙ, ගිලානාය, ආපදාසු, උම්මත්තිකාය, ආදිකම්මිකායාති.</p><p class="ctr">පඤ්චමසික්ඛාපදං නිට්ඨිතං.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>පිළිවිසැ යා නම්, නො ගෙනැ යා හැකි අස්නෙහි නම්, ඇවැත් නැත. ගිලන් වූවාට, ආපදායෙහි, උම්මත්තිකාවට ආදිකම්මිකාවට ඇවැත් නැති.</p><p class="ctr">පස්වන සිකපදය යි.</p></div>
+</div>
+<div class="row rule" id="p859">
+  <div class="gut"><a class="pn" href="#p859" aria-label="Paragraph 859">859</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">6. ඡට්ඨසික්ඛාපදං</h4><p>තෙන සමයෙන බුද්ධො භගවා සාවත්ථියං විහරති ජෙතවනෙ අනාථපිණ්ඩිකස්ස ආරාමෙ. තෙන ඛො පන සමයෙන ථුල්ලනන්දා භික්ඛුනී පච්ඡාභත්තං කුලානි උපසඞ්කමිත්වා සාමිකෙ අනාපුච්ඡා ආසනෙ අභිනිසීදතිපි අභිනිපජ්ජතිපි. මනුස්සා ථුල්ලනන්දං භික්ඛුනිං හිරීයමානා ආසනෙ නෙව අභිනිසීදන්ති න අභිනිපජ්ජන්ති. මනුස්සා උජ්ඣායන්ති ඛිය්‍යන්ති විපාචෙන්ති – ‘‘කථඤ්හි නාම අය්‍යා ථුල්ලනන්දා පච්ඡාභත්තං කුලානි උපසඞ්කමිත්වා සාමිකෙ අනාපුච්ඡා ආසනෙ අභිනිසීදිස්සතිපි අභිනිපජ්ජිස්සතිපී’’ති! අස්සොසුං ඛො භික්ඛුනියො තෙසං මනුස්සානං උජ්ඣායන්තානං ඛිය්‍යන්තානං විපාචෙන්තානං. යා තා භික්ඛුනියො අප්පිච්ඡා…පෙ… තා උජ්ඣායන්ති ඛිය්‍යන්ති විපාචෙන්ති – ‘‘කථඤ්හි නාම අය්‍යා ථුල්ලනන්දා පච්ඡාභත්තං කුලානි උපසඞ්කමිත්වා සාමිකෙ අනාපුච්ඡා ආසනෙ අභිනිසීදිස්සතිපි අභිනිපජ්ජිස්සතිපී’’ති…පෙ… සච්චං කිර, භික්ඛවෙ, ථුල්ලනන්දා භික්ඛුනී පච්ඡාභත්තං කුලානි උපසඞ්කමිත්වා සාමිකෙ අනාපුච්ඡා ආසනෙ අභිනිසීදතිපි අභිනිපජ්ජතිපීති? ‘‘සච්චං, භගවා’’ති. විගරහි බුද්ධො භගවා…පෙ… කථඤ්හි නාම, භික්ඛවෙ, ථුල්ලනන්දා භික්ඛුනී පච්ඡාභත්තං කුලානි උපසඞ්කමිත්වා සාමිකෙ අනාපුච්ඡා ආසනෙ අභිනිසීදිස්සතිපි අභිනිපජ්ජිස්සතිපි! නෙතං, භික්ඛවෙ, අප්පසන්නානං වා පසාදාය…පෙ… එවඤ්ච පන, භික්ඛවෙ, භික්ඛුනියො ඉමං සික්ඛාපදං උද්දිසන්තු –</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><h4 class="sih">සවන සිකපදය</h4><p>1. <b>ශ්‍රාවස්ති නිදානයි</b> – එසමයෙහි වනාහි <b>ථුල්ලනන්‍දා</b> භික්‍ෂුණී තොමෝ පසුබතැ කුලයන් වෙතැ එළැඹැ හිමියන් නො පිළිවිසැ අසුනෙහි හිඳීම ද කෙරෙයි. වැදහොවීම ද කෙරෙයි. මිනිස්සු ථුල්ලනන්‍දා භික්‍ෂුණියගෙන් ලජ්ජිත වෙන්නාහු අසුනෙහි නොමැ හිඳිත්. නොමැ හොවිත්. මිනිස්සු ලමු කොට සිතති, නුගුණ පවසති, දොස් පතුරුවත්: “කෙසේ නම් ආර්‍ය්‍යා ථුල්ලනන්‍දා තොමෝ පසුබතැ කුලයන් වෙතැ එළැඹැ හිමියන් නො පිළිවිසැ අසුනෙහි හිඳීම කළා ද? වැදහොවීම කළා දැ යි.</p><p>2. භික්‍ෂුණීහු ලමු කොට සිතන නුගුණ පවසන දොස් පතුරුවන ඒ මිනිසුන්ගේ (අකීර්ත්ති ශබ්දය) ඇසූහු යම් ඒ මෙහෙණ කෙනෙක් අපිස්වූවෝ ... ඔහු ලමු කොට සිතති, නුගුණ පවසති, දොස් පතුරුවත්: “කෙසේ නම් ආර්‍ය්‍යා ථුල්ලනන්‍දා තොමෝ පසුබතැ කුලයන් වෙතැ එළැඹැ හිමියන් නො පිළිවිසැ අසුනෙහි හිඳීමත් කළා ද? වැදහොවීමත් කළා දැ යි ... සැබෑද මහණෙනි, ථුල්ලනන්‍දා භික්‍ෂුණී තොමෝ පසුබතැ කුලයන් වෙතැ එළැඹැ හිමියන් නො පිළිවිසැ අසුනෙහි හිඳීමත් කෙරේද? වැද හොවීමත් කෙරේ දැ යි. සැබැවැ භාග්‍යවතුන් වහන්ස. භාග්‍යවත් බුදුහු ගැරහූ ... “කෙසේ නම් මහණෙනි ථුල්ලනන්‍දා භික්‍ෂුණී තොමෝ පසුබතැ කුලයන් වෙතැ එළඹැ හිමියන් නො පිළිවිසැ අසුනෙහි හිඳීමත් කළාද? වැද හොවීමත් කළා දැ යි. මහණෙනි මෙය අප්‍රසන්නයන්ගේ ප්‍රසාදය පිණිස හෝ නො වෙයි ... මෙසේ ද මහණෙනි, මෙහෙණෝ මේ සිකපදය උදෙසත්වා:</p></div>
+</div>
+<div class="row" id="p860">
+  <div class="gut"><a class="pn" href="#p860" aria-label="Paragraph 860">860</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p><b>‘‘යා පන භික්ඛුනී පච්ඡාභත්තං කුලානි උපසඞ්කමිත්වා සාමිකෙ අනාපුච්ඡා ආසනෙ අභිනිසීදෙය්‍ය වා අභිනිපජ්ජෙය්‍ය වා, පාචිත්තිය’’</b>න්ති.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p><b>“යම් මෙහෙණක් පසුබතැ කුලයන් වෙතැ එළැඹැ හිමියන් නො පිළිවිසැ අසුනෙහි හිඳීනම් හෝ වැද හොවී නම් හෝ පචිති වේ”යයි.</b></p></div>
+</div>
+<div class="row" id="p861">
+  <div class="gut"><a class="pn" href="#p861" aria-label="Paragraph 861">861</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p><b>යා පනා</b>ති යා යාදිසා…පෙ… <b>භික්ඛුනී</b>ති…පෙ… අයං ඉමස්මිං අත්ථෙ අධිප්පෙතා භික්ඛුනීති.</p><p><b>පච්ඡාභත්තං</b> නාම මජ්ඣන්හිකෙ වීතිවත්තෙ යාව අත්ථඞ්ගතෙ සූරියෙ.</p><p><b>කුලං</b> නාම චත්තාරි කුලානි – ඛත්තියකුලං, බ්‍රාහ්මණකුලං, වෙස්සකුලං, සුද්දකුලං. <b>උපසඞ්කමිත්වා</b>ති තත්ථ ගන්ත්වා.</p><p><b>සාමිකෙ අනාපුච්ඡා</b>ති යො තස්මිං කුලෙ මනුස්සො සාමිකො දාතුං, තං අනාපුච්ඡා.</p><p><b>ආසනං</b> නාම පල්ලඞ්කස්ස ඔකාසො වුච්චති.</p><p><b>අභිනිසීදෙය්‍යා</b>ති තස්මිං අභිනිසීදති, ආපත්ති පාචිත්තියස්ස.</p><p><b>අභිනිපජ්ජෙය්‍යා</b>ති තස්මිං අභිනිපජ්ජති, ආපත්ති පාචිත්තියස්ස.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>3. <b>යා පන</b>: යම්, යම්බඳු ... <b>භික්ඛුනී</b> ... මෝ තොමෝ මේ අර්‍ත්‍ථයෙහි ලා අදහස් කරන ලද භික්‍ෂුණි යි.</p><p><b>පච්ඡාභත්ත</b> නම්, මද්දහන ඉක්මගිය කල්හි හිරු අවරට යන තෙක්.</p><p><b>කුල</b> නම්: ක්‍ෂත්‍රියකුල යැ බ්‍රාහ්මණකුල යැ වෛශ්‍යකුල යැ ශුද්‍රකුල යැ යි කුල සතරෙකි.</p><p><b>උපසඞ්කමිත්‍වා</b>: එහි ගොස්.</p><p><b>සාමිකෙ අනාපුච්ඡා</b>: ඒ කුලයෙහි දෙන්නට හිමි යම් මිනිසෙක් වේ නම් ඔහු නො පිළිවිසැ.</p><p><b>ආසන</b> නම්: පලඟෙක්හි අවකාශය කියනු ලැබෙයි.</p><p><b>අභිනිසීදෙය්‍ය</b>: එහි හිඳී නම් පචිති ඇවැත් වෙයි.</p><p>[need trans?]</p></div>
+</div>
+<div class="row" id="p862">
+  <div class="gut"><a class="pn" href="#p862" aria-label="Paragraph 862">862</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>අනාපුච්ඡිතෙ අනාපුච්ඡිතසඤ්ඤා ආසනෙ අභිනිසීදති වා අභිනිපජ්ජති වා, ආපත්ති පාචිත්තියස්ස. අනාපුච්ඡිතෙ වෙමතිකා ආසනෙ අභිනිසීදති වා අභිනිපජ්ජති වා, ආපත්ති පාචිත්තියස්ස. අනාපුච්ඡිතෙ ආපුච්ඡිතසඤ්ඤා ආසනෙ අභිනිසීදති වා අභිනිපජ්ජති වා, ආපත්ති පාචිත්තියස්ස.</p><p>පල්ලඞ්කස්ස අනොකාසෙ ආපත්ති දුක්කටස්ස. ආපුච්ඡිතෙ අනාපුච්ඡිතසඤ්ඤා, ආපත්ති දුක්කටස්ස. ආපුච්ඡිතෙ වෙමතිකා, ආපත්ති දුක්කටස්ස. ආපුච්ඡිතෙ ආපුච්ඡිතසඤ්ඤා, අනාපත්ති.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>නො පිළිවිසියෙහි නො පිළිවිසි සන් ඇතියා අසුනෙහි හිඳී නම් හෝ වැද හොවී නම් පචිති ඇවැත් වෙයි. නො පිළිවිසියෙහි විමති ඇතියා අසුනෙහි හිඳී නම් හෝ වැද හොවී නම් හෝ පචිති ඇවැත් වෙයි. නො පිළිවිසියෙහි පිළිවිසි සන් ඇතියා අසුනෙහි හිඳී නම් හෝ වැද හොවී නම් හෝ පචිති ඇවැත් වේ.</p><p>පලඟෙක අවකාශයෙහි දුකුළා ඇවැත් වෙයි. පිළිවිසියෙහි නො පිළිවිසි සන් ඇතියා නම් දුකුළා ඇවැත් වෙයි. පිළිවිසියෙහි විමති ඇතියා නම් දුකුළා ඇවැත් වෙයි. පිළිවිසියෙහි පිළිවිසි සන් ඇතියා නම් ඇවැත් නැති.</p></div>
+</div>
+<div class="row" id="p863">
+  <div class="gut"><a class="pn" href="#p863" aria-label="Paragraph 863">863</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>අනාපත්ති ආපුච්ඡා ආසනෙ අභිනිසීදති වා අභිනිපජ්ජති වා, ධුවපඤ්ඤත්තෙ, ගිලානාය, ආපදාසු, උම්මත්තිකාය, ආදිකම්මිකායාති.</p><p class="ctr">ඡට්ඨසික්ඛාපදං නිට්ඨිතං.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>පිළිවිසි අසුනෙහි හිඳී නම් හෝ වැද හොවී නම් හෝ ඇවැත් නැති. නිති පැනවූයෙහි, ගිලන් වූවාට, ආපදායෙහි, උම්මත්තිකාවට ... ආදිකම්මිකාවට ඇවැත් නැති.</p><p class="ctr">සවන සිකපද යි.</p></div>
+</div>
+<div class="row rule" id="p864">
+  <div class="gut"><a class="pn" href="#p864" aria-label="Paragraph 864">864</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">7. සත්තමසික්ඛාපදං</h4><p>තෙන සමයෙන බුද්ධො භගවා සාවත්ථියං විහරති ජෙතවනෙ අනාථපිණ්ඩිකස්ස ආරාමෙ. තෙන ඛො පන සමයෙන සම්බහුලා භික්ඛුනියො කොසලෙසු ජනපදෙ සාවත්ථිං ගච්ඡන්තියො සායං අඤ්ඤතරං ගාමං උපගන්ත්වා අඤ්ඤතරං බ්‍රාහ්මණකුලං උපසඞ්කමිත්වා ඔකාසං යාචිංසු. අථ ඛො සා බ්‍රාහ්මණී තා භික්ඛුනියො එතදවොච – ‘‘ආගමෙථ, අය්‍යෙ, යාව බ්‍රාහ්මණො ආගච්ඡතී’’ති. භික්ඛුනියො – ‘‘යාව බ්‍රාහ්මණො ආගච්ඡතී’’ති සෙය්‍යං සන්ථරිත්වා එකච්චා නිසීදිංසු එකච්චා නිපජ්ජිංසු. අථ ඛො සො බ්‍රාහ්මණො රත්තිං ආගන්ත්වා තං බ්‍රාහ්මණිං එතදවොච – ‘‘කා ඉමා’’ති? ‘‘භික්ඛුනියො, අය්‍යා’’ති. ‘‘නික්කඩ්ඪථ ඉමා මුණ්ඩා බන්ධකිනියො’’ති, ඝරතො නික්කඩ්ඪාපෙසි. අථ ඛො තා භික්ඛුනියො සාවත්ථිං ගන්ත්වා භික්ඛුනීනං එතමත්ථං ආරොචෙසුං. යා තා භික්ඛුනියො අප්පිච්ඡා…පෙ… තා උජ්ඣායන්ති ඛිය්‍යන්ති විපාචෙන්ති – ‘‘කථඤ්හි නාම භික්ඛුනියො විකාලෙ කුලානි උපසඞ්කමිත්වා සාමිකෙ අනාපුච්ඡා සෙය්‍යං සන්ථරිත්වා අභිනිසීදිස්සන්තිපි අභිනිපජ්ජිස්සන්තිපී’’ති…පෙ… සච්චං කිර, භික්ඛවෙ, භික්ඛුනියො විකාලෙ කුලානි උපසඞ්කමිත්වා සාමිකෙ අනාපුච්ඡා සෙය්‍යං සන්ථරිත්වා අභිනිසීදන්තිපි අභිනිපජ්ජන්තිපීති? ‘‘සච්චං, භගවා’’ති. විගරහි බුද්ධො භගවා…පෙ… කථඤ්හි නාම, භික්ඛවෙ, භික්ඛුනියො විකාලෙ කුලානි උපසඞ්කමිත්වා සාමිකෙ අනාපුච්ඡා සෙය්‍යං සන්ථරිත්වා අභිනිසීදිස්සන්තිපි අභිනිපජ්ජිස්සන්තිපි! නෙතං, භික්ඛවෙ, අප්පසන්නානං වා පසාදාය…පෙ… එවඤ්ච පන, භික්ඛවෙ, භික්ඛුනියො ඉමං සික්ඛාපදං උද්දිසන්තු –</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><h4 class="sih">සත්වන සිකපදය</h4><p>1. <b>ශ්‍රාවස්තිනිදාන යි</b> – එසමයෙහි වනාහි බොහෝ මෙහෙණෝ <b>කොසොල් දනව්වෙහි</b> සිට සැවැතට යන්නාහු සවස එක්තරා ගමකට පැමිණ එක්තරා බමුණු කුලයක් වෙතැ එළැඹැ ඉඩක් ඉල්ලූහ. එකල්හි ඒ බැමිණි ඒ මෙහෙණන්ට “ආර්‍ය්‍යාවෙනි බමුණා එන තෙක් ඉවසවයි කිවු යැ. මෙහෙණෝ බමුණා එන තෙක් ශයනය අතුරා ඇතැම්හු හුන්හ. ඇතැම්හු හොත්හ. එකල්හි ඒ බමුණු රෑ අවුත් එබැමිණිට මොහු කවුරුදැ යි කී යැ. ආර්‍ය්‍යය, මෙහෙණෝ යැ. මේ මුඩු වඳලියන් ඇදදමවයි ගෙයින් ඇදදැමවී යැ.</p><p>2. ඉක්බිති ඒ මෙහෙණෝ සැවැතට ගොස් මෙහෙණන්ට තෙල කරුණ ඇරොජූහ. යම් ඒ මෙහෙණ කෙනෙක් අපිස් වූවෝ ... ඔහු ලමු කොට සිතති. නුගුණ පවසති, දොස් පතුරුවත්: “කෙසේ නම් මෙහෙණෝ විකාලයෙහි කුලයන් වෙතැ එළැඹැ හිමියන් නො පිළිවිසැ ශය්‍යාව අතුරා හිඳීමත් කළෝ ද? වැද හොවීමත් කළෝ දැ යි ... සැබෑද මහණෙනි, මෙහෙණෝ විකාලයෙහි කුලයන් වෙතැ එළැඹැ හිමියන් නො පිළිවිසැ ශය්‍යාව අතුරා හිඳීමත් කෙරෙත් ද? වැද හොවීමත් කෙරෙත් දැ යි. සැබැවැ භාග්‍යවතුන් වහන්ස. භාග්‍යවත් බුදුහු ගැරහූ ... කෙසේ නම් මහණෙනි මෙහෙණෝ විකාලයෙහි කුලයන් වෙතැ එළැඹැ හිමියන් නො පිළිවිසැ ශය්‍යාව අතුරා හිඳීමත් කළෝ ද? වැද හොවීමත් කළෝ ද? මහණෙනි මෙය අප්‍රසන්නයන්ගේ ප්‍රසාදය පිණිස හෝ නො වෙයි ... මෙසේ ද මහණෙනි මෙහෙණෝ මේ සිකපදය උදෙසත්වා.</p></div>
+</div>
+<div class="row" id="p865">
+  <div class="gut"><a class="pn" href="#p865" aria-label="Paragraph 865">865</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p><b>‘‘යා</b> <b>පන භික්ඛුනී විකාලෙ කුලානි උපසඞ්කමිත්වා සාමිකෙ අනාපුච්ඡා සෙය්‍යං සන්ථරිත්වා වා සන්ථරාපෙත්වා වා අභිනිසීදෙය්‍ය වා අභිනිපජ්ජෙය්‍ය වා, පාචිත්තිය’’</b>න්ති.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p><b>“යම් මෙහෙණක් විකාලයෙහි කුලයන් වෙතැ එළැඹැ හිමියන් නො පිළිවිසැ ශය්‍යාව අතුරා හෝ අතුරුවා හෝ හිඳී නම් හෝ වැද හොවී නම් හෝ පචිති ඇවැත් වේ” යයි.</b></p></div>
+</div>
+<div class="row" id="p866">
+  <div class="gut"><a class="pn" href="#p866" aria-label="Paragraph 866">866</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p><b>යා</b> <b>පනා</b>ති යා යාදිසා…පෙ… <b>භික්ඛුනී</b>ති…පෙ… අයං ඉමස්මිං අත්ථෙ අධිප්පෙතා භික්ඛුනීති.</p><p><b>විකාලො</b> නාම අත්ථඞ්ගතෙ සූරියෙ යාව අරුණුග්ගමනා.</p><p><b>කුලං</b> නාම චත්තාරි කුලානි – ඛත්තියකුලං, බ්‍රාහ්මණකුලං, වෙස්සකුලං සුද්දකුලං. <b>උපසඞ්කමිත්වා</b>ති තත්ථ ගන්ත්වා.</p><p><b>සාමිකෙ අනාපුච්ඡා</b>ති යො තස්මිං කුලෙ මනුස්සො සාමිකො දාතුං, තං අනාපුච්ඡා.</p><p><b>සෙය්‍යං</b> නාම අන්තමසො පණ්ණසන්ථාරොපි. <b>සන්ථරිත්වා</b>ති සයං සන්ථරිත්වා. <b>සන්ථරාපෙත්වා</b>ති අඤ්ඤං සන්ථරාපෙත්වා. <b>අභිනිසීදෙය්‍යා</b>ති තස්මිං අභිනිසීදති, ආපත්ති පාචිත්තියස්ස. <b>අභිනිපජ්ජෙය්‍යා</b>ති තස්මිං අභිනිපජ්ජති, ආපත්ති පාචිත්තියස්ස.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>3. <b>යා පන</b>: යම්, යම්බඳු ... <b>භික්ඛුනී</b> ... මෝ තොමෝ මේ අර්‍ත්‍ථයෙහි ලා අදහස් කරන ලද භික්‍ෂුණි යි.</p><p><b>විකාල</b> නම්: හිරු අවරට ගිය කල්හි අරුණ නැඟීම තෙක්.</p><p><b>කුල</b> නම්: ක්‍ෂත්‍රියකුල යැ බ්‍රාහ්මණකුල යැ වෛශ්‍යකුල යැ ශුද්‍රකුල යැ යි කුල සතරෙකි.</p><p><b>උපසඞ්කමිත්‍වා</b>: එහි ගොස්.</p><p><b>සාමිකෙ අනාපුච්ඡා</b>: ඒ කුලයෙහි දෙන්නට හිමි යම් මිනිසෙක් වේ නම් ඔහු නො පිළිවිසැ.</p><p><b>සෙය්‍ය</b> නම්: යටත් පිරිසෙයින් කොළ ඇතිරියකුත්.</p><p><b>සන්‍ථරිත්‍වා</b>: තොමෝ අතුරා.</p><p><b>සන්‍ථරාපෙත්‍වා</b>: මෙරමා ලවා අතුරුවා.</p><p><b>අභිනිසීදෙය්‍ය</b>: එහි හිඳී නම් පචිති ඇවැත් වෙයි.</p><p><b>අභිනිපජ්ජෙය්‍ය</b>: එහි වැද හොවී නම් පචිති ඇවැත් වෙයි.</p></div>
+</div>
+<div class="row" id="p867">
+  <div class="gut"><a class="pn" href="#p867" aria-label="Paragraph 867">867</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>අනාපුච්ඡිතෙ අනාපුච්ඡිතසඤ්ඤා සෙය්‍යං සන්ථරිත්වා වා සන්ථරාපෙත්වා වා අභිනිසීදති වා අභිනිපජ්ජති වා, ආපත්ති පාචිත්තියස්ස. අනාපුච්ඡිතෙ වෙමතිකා සෙය්‍යං සන්ථරිත්වා වා සන්ථරාපෙත්වා වා අභිනිසීදති වා අභිනිපජ්ජති වා, ආපත්ති පාචිත්තියස්ස. අනාපුච්ඡිතෙ ආපුච්ඡිතසඤ්ඤා සෙය්‍යං සන්ථරිත්වා වා සන්ථරාපෙත්වා වා අභිනිසීදති වා අභිනිපජ්ජති වා, ආපත්ති පාචිත්තියස්ස.</p><p>ආපුච්ඡිතෙ අනාපුච්ඡිතසඤ්ඤා, ආපත්ති දුක්කටස්ස. ආපුච්ඡිතෙ වෙමතිකා, ආපත්ති දුක්කටස්ස. ආපුච්ඡිතෙ ආපුච්ඡිතසඤ්ඤා, අනාපත්ති.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>නො පිළිවිසියෙහි නො පිළිවිසිසන් ඇතියා ශය්‍යාව අතුරා හෝ අතුරුවා හෝ හිඳී නම් හෝ වැද හොවී නම් හෝ පචිති ඇවැත් වෙයි. නො පිළිවිසියෙහි විමති ඇතියා ශය්‍යාව අතුරා හෝ අතුරුවා හෝ හිඳී නම් හෝ වැද හොවී නම් හෝ පචිති ඇවැත් වෙයි. නො පිළිවිසියෙහි පිළිවිසිසන් ඇතියා ශය්‍යාව අතුරා හෝ අතුරුවා හෝ හිඳී නම් හෝ වැද හොවී නම් හෝ පචිති ඇවැත් වේ.</p><p>පිළිවිසියෙහි නො පිළිවිසිසන් ඇතියා නම් දුකුළා ඇවැත් වෙයි. පිළිවිසියෙහි විමති ඇතියා නම් දුකුළා ඇවැත් වෙයි. පිළිවිසියෙහි පිළිවිසියන් ඇතියා නම් ඇවැත් නැති.</p></div>
+</div>
+<div class="row" id="p868">
+  <div class="gut"><a class="pn" href="#p868" aria-label="Paragraph 868">868</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>අනාපත්ති ආපුච්ඡා සෙය්‍යං සන්ථරිත්වා වා සන්ථරාපෙත්වා වා අභිනිසීදති වා අභිනිපජ්ජති වා, ගිලානාය, ආපදාසු, උම්මත්තිකාය, ආදිකම්මිකායාති.</p><p class="ctr">සත්තමසික්ඛාපදං නිට්ඨිතං.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>පිළිවිසැ ශය්‍යාව අතුරා හෝ අතුරුවා හෝ හිඳී නම් හෝ වැද හොවී නම් හෝ, ඇවැත් නැත. ගිලන්වූවාට, ආපදායෙහි, උම්මත්තිකාවට ... ආදිකම්මිකාවට ඇවැත් නැති.</p><p class="ctr">සත්වන සිකපදයි.</p></div>
+</div>
+<div class="row rule" id="p869">
+  <div class="gut"><a class="pn" href="#p869" aria-label="Paragraph 869">869</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">8. අට්ඨමසික්ඛාපදං</h4><p>තෙන සමයෙන බුද්ධො භගවා සාවත්ථියං විහරති ජෙතවනෙ අනාථපිණ්ඩිකස්ස ආරාමෙ. තෙන ඛො පන සමයෙන භද්දාය කාපිලානියා අන්තෙවාසිනී භික්ඛුනී භද්දං කාපිලානිං සක්කච්චං උපට්ඨෙති. භද්දා කාපිලානී භික්ඛුනියො එතදවොච – ‘‘අයං මං, අය්‍යෙ, භික්ඛුනී සක්කචං උපට්ඨෙති, ඉමිස්සාහං චීවරං දස්සාමී’’ති. අථ ඛො සා භික්ඛුනී දුග්ගහිතෙන දූපධාරිතෙන පරං උජ්ඣාපෙසි – ‘‘අහං කිරාය්‍යෙ, අය්‍යං න සක්කච්චං උපට්ඨෙමි, න කිර මෙ අය්‍යා චීවරං දස්සතී’’ති. යා තා භික්ඛුනියො අප්පිච්ඡා…පෙ… තා උජ්ඣායන්ති ඛිය්‍යන්ති විපාචෙන්ති – ‘‘කථඤ්හි නාම භික්ඛුනී දුග්ගහිතෙන දූපධාරිතෙන පරං උජ්ඣාපෙස්සතී’’ති…පෙ… සච්චං කිර, භික්ඛවෙ, භික්ඛුනී දුග්ගහිතෙන දූපධාරිතෙන පරං උජ්ඣාපෙතීති (උජ්ඣාපෙසීති (ක.))? ‘‘සච්චං, භගවා’’ති. විගරහි බුද්ධො භගවා…පෙ… කථඤ්හි නාම, භික්ඛවෙ, භික්ඛුනී දුග්ගහිතෙන දූපධාරිතෙන පරං උජ්ඣාපෙස්සති! නෙතං, භික්ඛවෙ, අප්පසන්නානං වා පසාදාය…පෙ… එවඤ්ච පන, භික්ඛවෙ, භික්ඛුනියො ඉමං සික්ඛාපදං උද්දිසන්තු –</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><h4 class="sih">අටවන සිකපදය</h4><p>1. <b>ශ්‍රාවස්තිනිදාන යි</b> – එසමයෙහි වනාහි භද්‍රා කාපිලානියගේ අතැවැසි මෙහෙණක් තොමෝ භද්‍රා කාපිලානියට සකසා උවටැන් කෙරෙයි. භද්‍රා කාපිලානී තොමෝ මෙහෙණන්ට “ආර්‍ය්‍යාවෙනි, මේ මෙහෙණ මට සකසා උවටැන් කෙරෙයි. මැයට මම සිවුරක් දෙන්නෙමි”යි මෙය කිවු යැ. එකල්හි ඒ මෙහෙණ වරදවා ගන්නා ලදුයෙන් වරදවා දරන ලදුයෙන් මෙරමා ලමු කොට සිතවු යැ. ආර්‍ය්‍යාවෙනි, මම වනාහි ආර්‍ය්‍යාවහට සකසා උවටැන් නො කෙරෙම් ල, ආර්‍ය්‍යා තොමෝ මට සිවුරක් නො දෙන්නී ලැ යි.</p><p>2. යම් ඒ මෙහෙණ කෙනෙක් අපිස් වූවෝ ... ඔහු ලමු කොට සිතති, නුගුණ පවසති, දොස් පතුරුවත්: “කෙසේ නම් මෙහෙණක් තොමෝ වරදවා ගන්නා ලදුයෙන් වරදවා දරන ලදුයෙන් මෙරමා ලමු කොට සිතවු”දැ යි ... සැබෑද මහණෙනි, මෙහෙණක් තොමෝ වරදවා ගන්නා ලදුයෙන් මෙරමා ලමු කොට සිතවු දැ යි. සැබැවැ භාග්‍යවතුන් වහන්ස. භාග්‍යවත් බුදුහු ගැරහූ ... කෙසේ නම් මහණෙනි, මෙහෙණක් තොමෝ වරදවා ගන්නා ලදුයෙන් වරදවා දරන ලදුයෙන් මෙරමා ලමු කොට සිතවු ද? මහණෙනි, මෙය අප්‍රසන්නයන්ගේ ප්‍රසාදය පිණිස හෝ නො වෙයි ... මහණෙනි, මෙහෙණහු මේ සිකපදය මෙසේ උදෙසත්වා:</p></div>
+</div>
+<div class="row" id="p870">
+  <div class="gut"><a class="pn" href="#p870" aria-label="Paragraph 870">870</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p><b>‘‘යා පන භික්ඛුනී දුග්ගහිතෙන දූපධාරිතෙන පරං උජ්ඣාපෙය්‍ය, පාචිත්තිය’’</b>න්ති.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p><b>“යම් මෙහෙණක් වරදවා ගන්නා ලදුයෙන් වරදවා දරන ලදුයෙන් මෙරමා ලමු කොට සිතවා නම් පචිති වේ” යයි.</b></p></div>
+</div>
+<div class="row" id="p871">
+  <div class="gut"><a class="pn" href="#p871" aria-label="Paragraph 871">871</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p><b>යා</b> <b>පනා</b>ති යා යාදිසා…පෙ… <b>භික්ඛුනී</b>ති…පෙ… අයං ඉමස්මිං අත්ථෙ අධිප්පෙතා භික්ඛුනීති.</p><p><b>දුග්ගහිතෙනා</b>ති අඤ්ඤථා ගහිතෙන (උග්ගහිතෙන (ක.)).</p><p><b>දූපධාරිතෙනා</b>ති අඤ්ඤථා උපධාරිතෙන.</p><p><b>පර</b>න්ති උපසම්පන්නං උජ්ඣාපෙති, ආපත්ති පාචිත්තියස්ස.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>3. <b>යා පන</b>: යම්, යම්බඳු ... <b>භික්ඛුණී</b> ... මෝ තොමෝ මේ අර්‍ත්‍ථයෙහි ලා අදහස් කරන ලද භික්‍ෂුණි යි.</p><p><b>දුග්ගහිතෙන</b>: අන් පරිද්දෙකින් ගන්නා ලදුයෙන්,</p><p><b>දූපධාරිතෙන</b>: අන් පරිද්දෙකින් දරන ලදුයෙන්.</p><p><b>පරං</b>: උපසපනක ලමුකොට සිතවා නම් පචිති ඇවැත් වෙයි.</p></div>
+</div>
+<div class="row" id="p872">
+  <div class="gut"><a class="pn" href="#p872" aria-label="Paragraph 872">872</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>උපසම්පන්නාය උපසම්පන්නසඤ්ඤා උජ්ඣාපෙති, ආපත්ති පාචිත්තියස්ස. උපසම්පන්නාය වෙමතිකා උජ්ඣාපෙති, ආපත්ති පාචිත්තියස්ස. උපසම්පන්නාය අනුපසම්පන්නසඤ්ඤා උජ්ඣාපෙති, ආපත්ති පාචිත්තියස්ස.</p><p>අනුපසම්පන්නං උජ්ඣාපෙති, ආපත්ති දුක්කටස්ස. අනුපසම්පන්නාය උපසම්පන්නසඤ්ඤා, ආපත්ති දුක්කටස්ස. අනුපසම්පන්නාය වෙමතිකා, ආපත්ති දුක්කටස්ස. අනුපසම්පන්නාය අනුපසම්පන්නසඤ්ඤා, ආපත්ති දුක්කටස්ස.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>උපසපනක කෙරෙහි උපසපන්සන් ඇතියා ලමු කොට සිතවා නම් පචිති ඇවැත් වෙයි. උපසපනක කෙරෙහි විමති ඇතියා ලමු කොට සිතවා නම් පචිති ඇවැත් වෙයි. උපසපනක කෙරෙහි අනුපසපන්සන් ඇතියා ලමු කොට සිතවා නම් පචිති ඇවැත් වේ.</p><p>අනුපසපනක ලමු කොට සිතවා නම් දුකුළා ඇවැත් වෙයි. අනුපසපනක කෙරෙහි උපසපන්සන් ඇතියා නම් දුකුළා ඇවැත් වෙයි. අනුපසපනක කෙරෙහි විමති ඇතියා නම් දුකුළා ඇවැත් වෙයි. අනුපසපනක කෙරෙහි අනුපසපන්සන් ඇතියා නම් දුකුළා ඇවැත් වේ.</p></div>
+</div>
+<div class="row" id="p873">
+  <div class="gut"><a class="pn" href="#p873" aria-label="Paragraph 873">873</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>අනාපත්ති උම්මත්තිකාය, ආදිකම්මිකායාති.</p><p class="ctr">අට්ඨමසික්ඛාපදං නිට්ඨිතං.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>උම්මත්තිකාවට ... ආදිකම්මිකාවට ඇවැත් නැති.</p><p class="ctr">අටවන සිකපද යි.</p></div>
+</div>
+<div class="row rule" id="p874">
+  <div class="gut"><a class="pn" href="#p874" aria-label="Paragraph 874">874</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">9. නවමසික්ඛාපදං</h4><p>තෙන සමයෙන බුද්ධො භගවා සාවත්ථියං විහරති ජෙතවනෙ අනාථපිණ්ඩිකස්ස ආරාමෙ. තෙන ඛො පන සමයෙන භික්ඛුනියො අත්තනො භණ්ඩකං අපස්සන්තියො චණ්ඩකාළිං භික්ඛුනිං එතදවොචුං – ‘‘අපාය්‍යෙ, අම්හාකං, භණ්ඩකං පස්සෙය්‍යාසී’’ති? චණ්ඩකාළී භික්ඛුනී උජ්ඣායති ඛිය්‍යති විපාචෙති – ‘‘අහමෙව නූන චොරී, අහමෙව නූන අලජ්ජිනී, යා අය්‍යායො අත්තනො භණ්ඩකං අපස්සන්තියො තා මං එවමාහංසු – ‘අපාය්‍යෙ, අම්හාකං භණ්ඩකං පස්සෙය්‍යාසී’ති? සචාහං, අය්‍යෙ, තුම්හාකං භණ්ඩකං ගණ්හාමි, අස්සමණී හොමි, බ්‍රහ්මචරියා චවාමි, නිරයං උපපජ්ජාමි; යා පන මං අභූතෙන එවමාහ සාපි අස්සමණී හොතු, බ්‍රහ්මචරියා චවතු, නිරයං උපපජ්ජතූ’’ති. යා තා භික්ඛුනියො අප්පිච්ඡා…පෙ… තා උජ්ඣායන්ති ඛිය්‍යන්ති විපාචෙන්ති – ‘‘කථඤ්හි නාම අය්‍යා චණ්ඩකාළී අත්තානම්පි පරම්පි නිරයෙනපි බ්‍රහ්මචරියෙනපි අභිසපිස්සතී’’ති…පෙ… සච්චං කිර, භික්ඛවෙ, චණ්ඩකාළී භික්ඛුනී අත්තානම්පි පරම්පි නිරයෙනපි බ්‍රහ්මචරියෙනපි අභිසපතීති? ‘‘සච්චං, භගවා’’ති. විගරහි බුද්ධො භගවා…පෙ… කථඤ්හි නාම, භික්ඛවෙ, චණ්ඩකාළී භික්ඛුනී අත්තානම්පි පරම්පි නිරයෙනපි බ්‍රහ්මචරියෙනපි අභිසපිස්සති! නෙතං, භික්ඛවෙ, අප්පසන්නානං වා පසාදාය…පෙ… එවඤ්ච පන, භික්ඛවෙ, භික්ඛුනියො ඉමං සික්ඛාපදං උද්දිසන්තු –</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><h4 class="sih">නවවන සිකපදය</h4><p>1. <b>ශ්‍රාවස්තිනිදාන යි</b> – එසමයෙහි වනාහි මෙහෙණෝ තමාගේ බඩු නො දක්නාහු චණ්ඩකාලී මෙහෙණට “ආර්‍ය්‍යාවෙනි, අපගේ බඩු දක්නෙහි”දැ යි මෙය කීහු. චණ්ඩකාළී මෙහෙණ ලමු කොට සිතයි, නුගුණ පවසයි, දොස් පතුරුවයි: යම් ආර්‍ය්‍යා කෙනෙක් තමාගේ බඩු නො දක්නාහු ද, ඔහු මට “ආර්‍ය්‍යාවෙනි, අපගේ බඩු දක්නෙහි” දැ යි මෙසේ කීහු යැ. මම් මැ ඒකාන්තයෙන් සෙරකිම් වෙම් ද, මම් මැ ඒකාන්තයෙන් ලජ්ජා නැතියකිම් වෙම් ද, ඉදින් ආර්‍ය්‍යාවෙනි, තොපගේ බඩු ගනිම් නම් නො මෙහෙණකිම් වෙමි. බඹසරින් ගිලිහෙමි, නිරයෙහි උපදිමි. යමක් වනාහි අභූතයෙන් මා හට මෙසේ කිවු ද, ඕ තොමෝත් නො මෙහෙණක් වේවා, බඹසරින් ගිලිහේවා, නිරයෙහි උපදීවා යි.</p><p>2. යම් ඒ මෙහෙණ කෙනෙක් අපිස් වූවෝ ... ඔහු ලමු කොට සිතති, නුගුණ පවසති, දොස් පතුරුවත්: “කෙසේ නම් ආර්‍ය්‍ය චණ්ඩකාළී තොමෝ තමාට ද මෙරමාට ද නිරයෙනුදු බඹසරිනුදු හැවූ”දැ යි ... සැබෑද මහණෙනි, චණ්ඩකාළී මෙහෙණ තමාට ද මෙරමාට ද නිරයෙනුදු බඹසරිනුදු හවා දැ යි. සැබැවැ භාග්‍යවතුන් වහන්ස. භාග්‍යවත් බුදුහු ගැරහූ ... කෙසේ නම් මහණෙනි, චණ්ඩකාළී මෙහෙණ තමාට ද මෙරමාට ද නිරයෙනුදු බඹසරිනුදු හැවූ ද? මහණෙනි, මෙය අප්‍රසන්නයන්ගේ ප්‍රසාදය පිණිස හෝ නො වෙයි ... මෙසේ මහණෙනි, මෙහෙණෝ මේ සිකපදය මෙසේ උදෙසත්වා:</p></div>
+</div>
+<div class="row" id="p875">
+  <div class="gut"><a class="pn" href="#p875" aria-label="Paragraph 875">875</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p><b>‘‘යා පන භික්ඛුනී අත්තානං වා පරං වා නිරයෙන වා බ්‍රහ්මචරියෙන වා අභිසපෙය්‍ය, පාචිත්තිය්‍ය’’</b>න්ති.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p><b>“යම් මෙහෙණක් තමාහට හෝ මෙරමා හට හෝ නිරයයෙන් හෝ බඹසරින් හෝ හවා නම් පචිති වේ” යයි.</b></p></div>
+</div>
+<div class="row" id="p876">
+  <div class="gut"><a class="pn" href="#p876" aria-label="Paragraph 876">876</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p><b>යා පනා</b>ති යා යාදිසා…පෙ… <b>භික්ඛුනී</b>ති…පෙ… අයං ඉමස්මිං අත්ථෙ අධිප්පෙතා භික්ඛුනීති.</p><p><b>අත්තාන</b>න්ති පච්චත්තං. <b>පර</b>න්ති උපසම්පන්නං. නිරයෙන වා බ්‍රහ්මචරියෙන වා අභිසපති, ආපත්ති පාචිත්තියස්ස.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>3. <b>යා පන</b>: යම්, යම්බඳු ... භික්ඛුනී ... මෝ තොමෝ මේ අර්‍ත්‍ථයෙහි ලා අදහස් කරන ලද භික්‍ෂුණි යි.</p><p><b>අත්තානං</b>: තමා කෙරෙහි.</p><p><b>පරං</b>: උපසපනකට නිරයයෙන් හෝ බඹසරින් හෝ හවා නම් පචිති ඇවැත් වේ.</p></div>
+</div>
+<div class="row" id="p877">
+  <div class="gut"><a class="pn" href="#p877" aria-label="Paragraph 877">877</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>උපසම්පන්නාය උපසම්පන්නසඤ්ඤා නිරයෙන වා බ්‍රහ්මචරියෙන වා අභිසපති, ආපත්ති පාචිත්තියස්ස. උපසම්පන්නාය වෙමතිකා නිරයෙන වා බ්‍රහ්මචරියෙන වා අභිසපති, ආපත්ති පාචිත්තියස්ස. උපසම්පන්නාය අනුපසම්පන්නසඤ්ඤා නිරයෙන වා බ්‍රහ්මචරියෙන වා අභිසපති, ආපත්ති පාචිත්තියස්ස.</p><p>තිරච්ඡානයොනියා වා පෙත්තිවිසයෙන වා මනුස්සදොභග්ගෙන වා අභිසපති, ආපත්ති දුක්කටස්ස. අනුපසම්පන්නං අභිසපති, ආපත්ති දුක්කටස්ස. අනුපසම්පන්නාය උපසම්පන්නසඤ්ඤා, ආපත්ති දුක්කටස්ස. අනුපසම්පන්නාය වෙමතිකා, ආපත්ති දුක්කටස්ස. අනුපසම්පන්නාය අනුපසම්පන්නසඤ්ඤා, ආපත්ති දුක්කටස්ස.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>උපසපනක කෙරෙහි උපසපන්සන් ඇතියා නිරයයෙන් හෝ බඹසරින් හෝ හවා නම් පචිති ඇවැත් වෙයි. උපසපනක කෙරෙහි විමති ඇතියා නිරයයෙන් හෝ බඹසරින් හෝ හවා නම් පචිති ඇවැත් වෙයි. උපසපනක කෙරෙහි අනුපසපන්සන් ඇතියා නිරයයෙන් හෝ බඹසරින් හෝ හවා නම් පචිති ඇවැත් වේ.</p><p>තිරශ්චීන යෝනියෙන් හෝ ප්‍රේතවිෂයයෙන් හෝ මනුෂ්‍ය දෞර්‍භාග්‍යයෙන් හෝ හවා නම් දුකුළා ඇවැත් වෙයි. අනුපසපනකට හවා නම් දුකුළා ඇවැත් වෙයි. අනුපසපනක කෙරෙහි උපසපන්සන් ඇතියා නම් දුකුළා ඇවැත් වෙයි. අනුපසපනක කෙරෙහි විමති ඇතියා නම් දුකුළා ඇවැත් වෙයි. අනුපසපනක කෙරෙහි අනුපසපන්සන් ඇතියා නම් දුකුළා ඇවැත් වේ.</p></div>
+</div>
+<div class="row" id="p878">
+  <div class="gut"><a class="pn" href="#p878" aria-label="Paragraph 878">878</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>අනාපත්ති අත්ථපුරෙක්ඛාරාය, ධම්මපුරෙක්ඛාරාය, අනුසාසනිපුරෙක්ඛාරාය, උම්මත්තිකාය, ආදිකම්මිකායාති.</p><p class="ctr">නවමසික්ඛාපදං නිට්ඨිතං.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>අර්‍ත්‍ථය පෙරටු කොට කියන්නියට, ධර්‍මය පෙරටු කොට කියන්නියට, අනුශාසනය පෙරටු කොට කියන්නියට, උම්මත්තිකාවට ... ආදිකම්මිකාවට ඇවැත් නැති.</p><p class="ctr">නවවන සිකපද යි.</p></div>
+</div>
+<div class="row rule" id="p879">
+  <div class="gut"><a class="pn" href="#p879" aria-label="Paragraph 879">879</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">10. දසමසික්ඛාපදං</h4><p>තෙන සමයෙන බුද්ධො භගවා සාවත්ථියං විහරති ජෙතවනෙ අනාථපිණ්ඩිකස්ස ආරාමෙ. තෙන ඛො පන සමයෙන චණ්ඩකාළී භික්ඛුනී භික්ඛුනීහි සද්ධිං භණ්ඩිත්වා අත්තානං වධිත්වා වධිත්වා රොදති. යා තා භික්ඛුනියො අප්පිච්ඡා…පෙ… තා උජ්ඣායන්ති ඛිය්‍යන්ති විපාචෙන්ති – ‘‘කථඤ්හි නාම අය්‍යා චණ්ඩකාළී අත්තානං වධිත්වා වධිත්වා රොදිස්සතී’’ති…පෙ… සච්චං කිර, භික්ඛවෙ, චණ්ඩකාළී භික්ඛුනී අත්තානං වධිත්වා වධිත්වා රොදතීති? ‘‘සච්චං, භගවා’’ති. විගරහි බුද්ධො භගවා…පෙ… කථඤ්හි නාම, භික්ඛවෙ, චණ්ඩකාළී භික්ඛුනී අත්තානං වධිත්වා වධිත්වා රොදිස්සති! නෙතං, භික්ඛවෙ, අප්පසන්නානං වා පසාදාය…පෙ… එවඤ්ච පන, භික්ඛවෙ, භික්ඛුනියො ඉමං සික්ඛාපදං උද්දිසන්තු –</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><h4 class="sih">දසවන සිකපදය</h4><p>1. <b>ශ්‍රාවස්තිනිදාන යි</b> – එසමයෙහි වනාහි <b>චණ්ඩකාළී</b> මෙහෙණ මෙහෙණන් සමග කලහ කොට තමාට පැහැරැ පැහැරැ හඬයි. යම් ඒ මෙහෙණ කෙනෙක් අපිස් වූවෝ ... ඔහු ලමු කොට සිතති, නුගුණ පවසති, දොස් පතුරුවත්: කෙසේ නම් ආර්‍ය්‍ය චණ්ඩකාළී තමාට පැහැරැ පැහැරැ හැඬූ”දැ යි. ... සැබෑද මහණෙනි, චණ්ඩකාළී මෙහෙණ තමාට පැහැරැ පැහැර හැඬූ දැ යි. සැබැවැ භාග්‍යවතුන් වහන්ස. භාග්‍යවත් බුදුහු ගැරහූ ... කෙසේ නම් මහණෙනි, චණ්ඩකාළී මෙහෙණ තමාට පැහැරැ පැහැරැ හැඬූ ද? මහණෙනි, මෙය අප්‍රසන්නයන්ගේ ප්‍රසාදය පිණිස හෝ නො වෙයි ... මෙසේ ද මහණෙනි, මෙහෙණෝ මේ සිකපදය උදෙසත්වා:</p></div>
+</div>
+<div class="row" id="p880">
+  <div class="gut"><a class="pn" href="#p880" aria-label="Paragraph 880">880</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p><b>‘‘යා</b> <b>පන භික්ඛුනී අත්තානං වධිත්වා වධිත්වා රොදෙය්‍ය, පාචිත්තිය’’</b>න්ති.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p><b>“යම් මෙහෙණක් තමාට පැහැරැ පැහැරැ හඬා නම් පචිති වේ” යයි.</b></p></div>
+</div>
+<div class="row" id="p881">
+  <div class="gut"><a class="pn" href="#p881" aria-label="Paragraph 881">881</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p><b>යා පනා</b>ති යා යාදිසා…පෙ… <b>භික්ඛුනී</b>ති…පෙ… අයං ඉමස්මිං අත්ථෙ අධිප්පෙතා භික්ඛුනීති.</p><p><b>අත්තාන</b>න්ති පච්චත්තං. වධිත්වා වධිත්වා රොදති, ආපත්ති පාචිත්තියස්ස. වධති න රොදති, ආපත්ති දුක්කටස්ස. රොදති න වධති, ආපත්ති දුක්කටස්ස.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>2. <b>යා පන</b>: යම්, යම්බඳු ... <b>භික්ඛුනී</b> ... මෝ තොමෝ මේ අර්‍ත්‍ථයෙහි ලා අදහස් කරන ලද භික්‍ෂුණි යි.</p><p><b>අත්තානං</b>: තමා කෙරෙහි.</p><p>පහරා නම් හඬා නම් පචිති ඇවැත් වෙයි. පහරා නො හඬා නම් දුකුළා ඇවැත් වෙයි. හඬා නම් නො පහරා නම් දුකුළා ඇවැත් වෙයි.</p></div>
+</div>
+<div class="row" id="p882">
+  <div class="gut"><a class="pn" href="#p882" aria-label="Paragraph 882">882</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>අනාපත්ති ඤාතිබ්‍යසනෙන වා භොගබ්‍යසනෙන වා රොගබ්‍යසනෙන වා ඵුට්ඨා රොදති න වධති, උම්මත්තිකාය, ආදිකම්මිකායාති.</p><p class="ctr">දසමසික්ඛාපදං නිට්ඨිතං.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>ඥාතිව්‍යසනයෙන් හෝ භෝගව්‍යසනයෙන් හෝ රොගව්‍යසනයෙන් හෝ පහස්නා ලද්දී හඬා නම් නො පහරා නම්, උම්මත්තිකාවට ... ආදිකම්මිකාවට ඇවැත් නැති.</p><p class="ctr">දසවන සිකපද යි.</p></div>
+</div>
+<section class="vend" aria-label="End of the text">
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>අන්ධකාරවග්ගො දුතියො.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p class="ctr">ද්විතීය අන්‍ධකාර වර්‍ග යි.</p><p><b>එහි උද්දානය:</b></p><p>රත්තන්‍ධකාර යැ පටිච්ඡන්න යැ අජ්ඣොකාස යැ සිඞ්ඝාටක යැ අනාපුච්ඡා දෙක යැ විකාල යැ දුග්ගහිත යැ නිරය යැ වධ යැ යි.</p></div>
+</section>
+<!-- END TEXT -->
+</div>
+
+<p class="srcnote">Pāli: Chaṭṭha Saṅgāyana (VRI), Bhikkhunīvibhaṅgo, 2. Andhakāravaggo, §838–882, in Sinhala script; notes in brackets are its variant readings, and the bold is the edition’s. Sinhala: the Buddha Jayanthi translation, as published on tipitaka.lk, with its own paragraph numbers and footnotes (it is the only Sinhala translation of the Vinaya Piṭaka among this site’s sources). Each row holds one numbered paragraph of CST and the Buddha Jayanthi paragraphs that cover the same text, found by comparing the two editions’ Pāli and read by hand where they divide it differently. All texts are shown as given.</p>
+
+</div>
+
+
+<nav class="pager" aria-label="Pages"><a href="vagga-4.html">← 4. ලසුණවග්ගො</a><a href="index.html">All pages</a><a href="vagga-6.html">6. නග්ගවග්ගො →</a></nav>
+<div class="flag thin" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+<footer>අන්ධකාරවග්ගො දුතියො.</footer><!--credline--><p class="credline" style="margin:10px 0 0;text-align:center;font-family:var(--f-latin);font-size:14px;color:var(--faint)"><a href="../credits.html" style="color:var(--accent)">Sources &amp; credits · මූලාශ්‍ර</a></p>
+</div>
+<script>
+(function(){
+  var btn=document.getElementById("pali-toggle");
+  if(btn)btn.addEventListener("click",function(){
+    var on=btn.getAttribute("data-on")!=="true";
+    btn.setAttribute("data-on",String(on));btn.textContent=on?"Hide Pāli":"Show Pāli";
+    document.body.classList.toggle("no-pali",!on);
+  });
+  /* a link to a paragraph that sits inside a row (#p11 in the row of §10–11): mark the row */
+  function hit(){document.querySelectorAll(".row.hit").forEach(function(r){r.classList.remove("hit");});
+    var id=location.hash.slice(1);if(!id)return;var el=document.getElementById(id);
+    if(el&&el.classList.contains("anc")){var r=el.closest(".row");if(r)r.classList.add("hit");}}
+  window.addEventListener("hashchange",hit);hit();
+})();
+</script>
+<script id="ux-nav-js">
+(function(){
+  /* back to top: shown once the reader is more than a screen and a half down */
+  var b=document.createElement("button");b.type="button";b.className="totop";b.textContent="\u2191";
+  b.setAttribute("aria-label","Back to top \u00b7 \u0d89\u0dc4\u0dc5\u0da7");b.title="Back to top";
+  document.body.appendChild(b);
+  var rm=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+  b.addEventListener("click",function(){window.scrollTo({top:0,behavior:rm?"auto":"smooth"});
+    var h=document.querySelector(".site-bar a, h1");if(h&&h.focus)h.focus({preventScroll:true});});
+  var tick=false;
+  function upd(){tick=false;b.classList.toggle("on",window.scrollY>window.innerHeight*1.5);}
+  window.addEventListener("scroll",function(){if(!tick){tick=true;requestAnimationFrame(upd);}},{passive:true});upd();
+  /* the maps menu closes on a click elsewhere or Esc */
+  var d=document.querySelector(".site-bar details.maps");
+  if(d){document.addEventListener("click",function(e){if(d.open&&!d.contains(e.target))d.open=false;});
+    document.addEventListener("keydown",function(e){if(e.key==="Escape"&&d.open){d.open=false;d.querySelector("summary").focus();}});}
+  /* a sutta page remembers where the reader is (the paragraph row at the top of the screen) */
+  var m=/([a-z]+)\/((?:text|vagga|sutta)-\d+\.html)$/.exec(location.pathname);
+  if(m){
+    var K="vp-last-read",arts=document.querySelectorAll(".row[id^='p']"),h1=document.querySelector("h1"),
+        bk=document.querySelector(".site-bar .toc .bk"),t=null;
+    function save(){t=null;var id="",y=document.querySelector(".site-bar");y=y?y.getBoundingClientRect().bottom+8:60;
+      for(var i=0;i<arts.length;i++){var r=arts[i].getBoundingClientRect();if(r.bottom>y){id=arts[i].id;break;}}
+      var rec={href:m[1]+"/"+m[2]+(id&&window.scrollY>200?"#"+id:""),book:bk?bk.textContent.trim():"",
+               vagga:h1?h1.textContent.trim():"",sutta:id?id.replace(/^p/,""):"",at:Date.now()};
+      try{localStorage.setItem(K,JSON.stringify(rec));}catch(e){}}
+    window.addEventListener("scroll",function(){if(!t)t=setTimeout(save,800);},{passive:true});
+    window.addEventListener("pagehide",save);save();
+  }
+})();
+</script>
+</body>
+</html>

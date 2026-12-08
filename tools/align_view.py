@@ -23,7 +23,7 @@ if __name__ == '__main__':
     book, n, want = args[0], int(args[1]), args[2:]
     ch, bt = cst_vin.page(book, n), bjt_vin.page(bjt, book, n)
     sp = SPEC.get((book, n), {})
-    g = align_vin.page_align(ch, bt, sp.get('bjt_groups'), sp.get('bjt_patch'), True, sp.get('bjt_shift'))
+    g = align_vin.page_align(ch, bt, sp.get('bjt_groups'), sp.get('bjt_patch'), True, sp.get('bjt_shift'), sp.get('bjt_split'))
     unit = {u['label']: u for u in ch['units']}
     def one(us, labs):
         c = ' / '.join(translit(cst_vin.plain(t)) for l in labs for _, t in unit[l]['lines'])
