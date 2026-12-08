@@ -976,3 +976,48 @@ CST's (after it) in the Pāli pane. The book's folder name and short name stay `
 The Bhikkhunīvibhaṅga is still waiting on `autopilot` for your merge into `main`.
 
 **Next.** `pct`, step `text`, part 1: pages 1–5 (page 1 counts as two).
+
+## 2026-12-08 — Pācittiyapāḷi (`pct`): text, part 1 (pages 1–5, the Musāvāda- to Acelakavagga, §1–325)
+
+**Sources.** tipitaka-xml and tipitaka.lk 8961e64, unchanged; the Bhikkhunīvibhaṅga's data regenerated at the start:
+no change.
+
+**Built.** `site/pct/vagga-1.html` … `vagga-5.html` (Musāvāda-, Bhūtagāma-, Ovāda-, Bhojana-, Acelakavagga; 88, 55,
+59, 66, 57 CST paragraphs in 87, 55, 58, 65, 56 rows; 306, 143, 231, 181, 148 Buddha Jayanthi units), the book's
+contents page, the home page's links. The ledes are the computed ones until the hand-written parts.
+
+**Read by hand in both Pāli texts** (every row the aligner flagged and every row it made of two CST paragraphs,
+unit by unit; all recorded in `tools/tr_spec.py`):
+- Page 1. §1 (0.79): CST gives the reproof's end in short, Buddha Jayanthi writes out the ten reasons. §2–3 and
+  §36–37: the one-line rule is Buddha Jayanthi's centred entry, each paragraph now a row of its own (`bjt_split`).
+  §7–8: the aligner had left Buddha Jayanthi's entry "Tīhākārehi diṭṭhaṃ sutaṃ meti -pe- …" at the end of §7's row;
+  it is §8's first paragraph (`bjt_shift` {'8': -1}); §8 is then four entries for four paragraphs (1.0), and §7
+  (0.24) is CST's one abbreviated sentence against two entries that write it out. §9 (ending 0.45): Buddha Jayanthi
+  writes out more, lacks one of CST's six statements and ends with the three stages again. **§67–68 one row**
+  (`bjt_join`, a note on the row): Buddha Jayanthi's paragraph 8 holds §67's last sentence and §68's first three.
+  §77 (0.74): a short non-offence clause; the closing line without "niṭṭhitaṃ".
+- Page 2. §90 (0.0): the rule alone, a centred entry (not measured), the same words. §98–99, §104–105: the rule a
+  centred entry, each paragraph its own row (`bjt_split`). §143 (0.79): a short non-offence clause and closing line.
+- Page 3. **§189–190 one row** (`bjt_join`, note): a Buddha Jayanthi entry holds §189's last paragraph and §190's
+  first.
+- Page 4. **§218–219 one row** (`bjt_join`, note): a Buddha Jayanthi entry holds §218's last paragraph and all of
+  §219.
+- Page 5. **§319–320 one row** (`bjt_join`, note): a Buddha Jayanthi entry holds §319's last line and §320's first
+  paragraph.
+The words quoted in the four notes were searched in `cstall/vin02m1.txt` by script (each found).
+
+**Checked.** `check_site` BAD 0 (27 pages). `plant_test --pages=pct:1,pct:3,pct:5`: 33 of 33 planted errors caught
+(the footnote plant has no place: the book's Sinhala has no footnote). Playwright at 1280 and 390 px, pages 1–5,
+the book's contents page and the home page: no horizontal overflow; page 1's joined row §67–68 looked at in both
+widths.
+
+**New source errors** (logged, not fixed, not reported): CST-032 (§191 "ādikammissāti" for "ādikammikassāti"),
+CST-033 (§5: "‘‘musā mayā bhaṇitanti" without its closing quotation mark), TLK-004 (Buddha Jayanthi's Pāli has
+"ආදිකම්මිස්සාති" at the same place as CST-032; not shown on the page).
+
+**For the owner.** Nothing to decide. The Bhikkhunīvibhaṅga is still waiting on `autopilot` for your merge into
+`main`; these five pages have only computed ledes so far.
+
+**Next.** `pct`, step `text`, part 2: pages 6–11 (the flags and the rows of two paragraphs are listed in the setup
+entry above: page 6 §327, 331–336, 340–341, 345–346, 375; page 7 §391, 422; page 8 §478, 491, 492; page 9 §495–496;
+page 11's 56 rows), then page 12.

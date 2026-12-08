@@ -526,6 +526,40 @@
    "status": "waiting",
    "found": "2026-12-08",
    "reported": null
+  },
+  {
+   "id": "CST-032",
+   "book": "pct",
+   "cst": "191",
+   "file": "vin02m1.mul.xml",
+   "where": "Pācittiyapāḷi, Pācittiyakaṇḍa, Ovādavagga §191 (page 3), the non-offence clause of the Nāvābhiruhanasikkhāpada",
+   "given": "hikkhu na saṃvidahati, visaṅketena abhiruhanti, āpadāsu ummattakassa, ādikammissāti.",
+   "expected": "“ādikammikassāti”, as every other non-offence clause of the file ends. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given. Buddha Jayanthi’s Pāli has the same form here (TLK-004).",
+   "check": {
+    "count": 1,
+    "text": "ādikammissāti"
+   },
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-033",
+   "book": "pct",
+   "cst": "5",
+   "file": "vin02m1.mul.xml",
+   "where": "Pācittiyapāḷi, Pācittiyakaṇḍa, Musāvādavagga §5 (page 1), the end of its second paragraph",
+   "given": "i ‘‘musā bhaṇāmī’’ti, bhaṇitassa hoti ‘‘musā mayā bhaṇitanti, vinidhāya diṭṭhiṃ, vinidhāya khantiṃ, vinidhāya r",
+   "expected": "“‘‘musā mayā bhaṇita’’nti, vinidhāya diṭṭhiṃ”, with the closing quotation mark before “nti”, as the same sentence is printed in §10 and four other places of the vagga (“bhaṇita’’nti, vinidhāya”, 5 times). A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given.",
+   "check": {
+    "count": 1,
+    "text": "musā mayā bhaṇitanti, vinidhāya"
+   },
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
   }
  ]
 }

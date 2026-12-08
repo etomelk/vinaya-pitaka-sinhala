@@ -50,6 +50,23 @@
    "status": "waiting",
    "found": "2026-12-08",
    "reported": null
+  },
+  {
+   "id": "TLK-004",
+   "book": "pct",
+   "cst": "191",
+   "file": "public/static/text/vp-pct.json",
+   "where": "Pācittiyapāḷi, Pācittiyakaṇḍa, the third vagga, the eighth rule (Nāvābhirūhanasikkhāpada), its non-offence clause, Buddha Jayanthi’s Pāli",
+   "given": "**අනාපත්ති:** තිරියං තරණාය අසංවිදහිත්වා අභිරූහන්ති භික්ඛුනී සංවිදහති භික්ඛු න සංවිදහති විසංකෙතෙන අභිරූහන්ති ආපදාසු උම්මත්තකස්ස ආදිකම්මිස්සාති.",
+   "expected": "“ආදිකම්මිකස්සාති”, as the other non-offence clauses end. CST’s file has the same form at the same place (CST-032). A reading: the printed edition was not seen.",
+   "note": "Not shown on the page (the page shows Buddha Jayanthi’s Sinhala).",
+   "check": {
+    "count": 1,
+    "text": "ආදිකම්මිස්සාති"
+   },
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
   }
  ]
 }

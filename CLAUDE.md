@@ -185,6 +185,14 @@ below).
   overflow at 1280 and 390 px; the Bhikkhunīvibhaṅga's data and pages unchanged. The aligner's flags and its nine
   rows of two CST paragraphs are listed in `AUTOPILOT_LOG.md` (2026-12-08), to be read in the text runs.
   CST-028–031 logged. Next: the text of pages 1–5.
+- **Pācittiyapāḷi (`pct`): text, pages 1–5 done 2026-12-08** (autopilot): the Musāvāda-, Bhūtagāma-, Ovāda-,
+  Bhojana- and Acelakavagga (§1–325), every flagged row and every row of two CST paragraphs read in both Pāli texts
+  (`tools/tr_spec.py`). A one-line rule that Buddha Jayanthi gives as a centred entry gets its own row (`bjt_split`:
+  page 1 §2–3, §36–37; page 2 §98–99, §104–105); page 1 §8 takes the entry the aligner had left in §7's row
+  (`bjt_shift`); **four rows hold two CST paragraphs**, a Buddha Jayanthi entry running across CST's paragraph break
+  (`bjt_join`, a note on each: page 1 §67–68, page 3 §189–190, page 4 §218–219, page 5 §319–320). `check_site` BAD 0
+  (27 pages), `plant_test` 33 of 33 on pages 1, 3, 5; no overflow at 1280 and 390 px. CST-032, CST-033, TLK-004
+  logged. Next: the text of pages 6–11.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -355,5 +363,5 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
 1. The owner merges `autopilot` into `main` when he wants its pages published (the whole Bhikkhunīvibhaṅga is
    ready: 15 pages, 125 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
-   its text setup (2026-12-08), next its text, pages 1–5, then on through the sets.
-3. Source errors waiting: CST-001–031, TLK-001–003.
+   its text setup and the text of pages 1–5 (2026-12-08), next the text of pages 6–11, then on through the sets.
+3. Source errors waiting: CST-001–033, TLK-001–004.

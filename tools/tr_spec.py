@@ -174,4 +174,62 @@ SPEC = {
     # page 15 the same five lines in both. No join, shift or note.
     ('bhi', 14): {'read': {}},
     ('bhi', 15): {'read': {}},
+    # The Pācittiyapāḷi's bhikkhus' part. Read 2026-12-08 (autopilot, pct text part 1) with tools/align_view.py and
+    # unit by unit, each row in both Pāli texts
+    ('pct', 1): {
+        # §8: Buddha Jayanthi's entry "Tīhākārehi diṭṭhaṃ sutaṃ meti -pe- …" (its unit 22) is CST §8's first
+        # paragraph; the aligner had left it at the end of §7's row. With it §8's four paragraphs stand against four
+        # Buddha Jayanthi entries, one to one (likeness 1.0).
+        'bjt_shift': {'8': -1},
+        # §2–3 and §36–37: the one-line rule (“Sampajānamusāvāde pācittiya”nti, “Bhikkhupesuññe pācittiya”nti) is a
+        # centred entry of its own in Buddha Jayanthi, which the aligner does not measure; each paragraph gets its row
+        'bjt_split': {'2': [1, 2], '36': [2, 1]},
+        'bjt_join': [['67', '68']],
+        'notes': {'67': {'bjt': 'Buddha Jayanthi’s paragraph 8 begins with §67’s last sentence (“Atha kho te bhikkhū vaṇṇavā ahesuṃ …”) and goes on into §68 (“Āciṇṇaṃ kho panetaṃ … ekamantaṃ nisīdiṃsu”), so the two paragraphs are shown together.'}},
+        'read': {
+            '1': 'The same opening line and story, opening and ending alike; CST gives the reproof’s end in short (“appasannānaṃ vā pasādāya…pe…”) where Buddha Jayanthi writes out the rest of the reproof and the ten reasons for laying down a rule (“saṅghasuṭṭhutāya … vinayānuggahāya”). Read 2026-12-08.',
+            '2': 'Divided from §3 (bjt_split): the rule alone, Buddha Jayanthi’s centred entry. Read 2026-12-08.',
+            '7': 'Two Buddha Jayanthi entries (units 20–21) after the shift of §8. CST gives the four reversed statements in one sentence in short (“diṭṭhaṃ ‘adiṭṭhaṃ me’ti…pe… sutaṃ … mutaṃ … viññātaṃ ‘aviññātaṃ me’ti … āpatti pācittiyassa…pe…”); Buddha Jayanthi writes out the first with its three stages and the four- to sevenfold repetition (“pubbevassa hoti … vinidhāya bhāvaṃ”), then the other three together the same way. The same passage in order; the low likeness (0.24) and ending are the writing-out. Read 2026-12-08.',
+            '8': 'After bjt_shift: CST’s four paragraphs (diṭṭhaṃ, sutaṃ, mutaṃ, viññātaṃ, each with six statements) against Buddha Jayanthi’s four entries, one to one. Read 2026-12-08.',
+            '9': 'One entry for one paragraph, the same passage (the doubtful, not trusting, not remembering, forgetting). Buddha Jayanthi writes out the first statement’s two endings (“diṭṭhaṃ me sutañcāti … diṭṭhaṃ me sutañca mutañca viññātañcāti …”) where CST has “…pe…”, repeats “tīhākārehi” before “viññāte vematiko”, lacks CST’s fifth statement (“viññātañca me diṭṭhañca mutañcāti”) and ends with the three stages (“pubbevassa hoti musā bhaṇissanti … bhaṇitanti”), which CST does not repeat here (ending 0.45). Read 2026-12-08.',
+            '36': 'Divided from §37 (bjt_split): the story in Buddha Jayanthi’s paragraphs 1–2; §37 the rule alone, its centred entry. Read 2026-12-08.',
+            '67': 'Joined with §68 (bjt_join): Buddha Jayanthi’s unit 220 (its paragraph 8) holds §67’s last sentence (“Atha kho te bhikkhū vaṇṇavā ahesuṃ pīṇindriyā …”) and §68’s first three (“Āciṇṇaṃ kho panetaṃ vassaṃvuṭṭhānaṃ … ekamantaṃ nisīdiṃsu”). The rest in order: its paragraphs 1–7 are §67, 9–11 are §68 from “Tena kho pana samayena disāsu …”. Read 2026-12-08.',
+            '68': 'See §67.',
+            '77': 'The same non-offence clause (three terms); Buddha Jayanthi’s closing line is “Bhūtārocanasikkhāpadaṃ aṭṭhamaṃ” without “niṭṭhitaṃ”. A short row, so the two words weigh on the measure. Read 2026-12-08.',
+        },
+    },
+    ('pct', 2): {
+        # §98–99 and §104–105: as page 1's §2–3 and §36–37, the one-line rule is Buddha Jayanthi's centred entry
+        'bjt_split': {'98': [1, 2], '104': [1, 1]},
+        'read': {
+            '90': 'The rule alone (“Bhūtagāmapātabyatāya pācittiya”nti), a centred entry in Buddha Jayanthi, which the aligner does not measure (likeness 0.0); the same words (“bhūtagāma pātabyatāya” in two words). The rows before and after end and begin alike in both. Read 2026-12-08.',
+            '98': 'Divided from §99 (bjt_split): the rule alone (“Aññavādake vihesake pācittiya”nti), Buddha Jayanthi’s centred entry; §99 its two entries on aññavādako and vihesako. Read 2026-12-08.',
+            '104': 'Divided from §105 (bjt_split): the second story, Buddha Jayanthi’s paragraph 2; §105 the rule alone (“Ujjhāpanake khiyyanake pācittiya”nti; Buddha Jayanthi “khīyanake”), its centred entry. Read 2026-12-08.',
+            '143': 'The same non-offence clause (five terms; Buddha Jayanthi “asatiyā” for “assatiyā”) and closing line, which in Buddha Jayanthi has no “niṭṭhitaṃ”. A short row. Read 2026-12-08.',
+        },
+    },
+    ('pct', 3): {
+        'bjt_join': [['189', '190']],
+        'notes': {'189': {'bjt': 'Buddha Jayanthi’s paragraph that begins with §189’s last sentences (“Kukkuṭasampāte gāme …”) goes on into §190 (“Saṃvidahite saṃvidahitasaññī …”, the three cases of a pācittiya), so the two paragraphs are shown together.'}},
+        'read': {
+            '189': 'Joined with §190 (bjt_join): Buddha Jayanthi’s unit 189 holds §189’s last paragraph (“Kukkuṭasampāte gāme … aḍḍhayojane aḍḍhayojane āpatti pācittiyassa”) and §190’s first (“Saṃvidahite saṃvidahitasaññī … āpatti pācittiyassa”, three cases); its unit 190 is §190’s second paragraph (“Bhikkhu saṃvidahati …”). Before that the word-analysis entry for entry (Buddha Jayanthi gives “saṃvidhāyāti …” and “bhikkhuniyā abhiruḷhe …” as one entry). Read 2026-12-08.',
+            '190': 'See §189.',
+        },
+    },
+    ('pct', 4): {
+        'bjt_join': [['218', '219']],
+        'notes': {'218': {'bjt': 'Buddha Jayanthi’s paragraph that begins with §218’s last sentences (“‘Aññatra samayā bhuñjissāmī’ti paṭiggaṇhāti …”) goes on through the whole of §219 (“Gaṇabhojane gaṇabhojanasaññī …”), so the two paragraphs are shown together.'}},
+        'read': {
+            '218': 'Joined with §219 (bjt_join; the aligner’s ending of §218 0.25 and opening of §219 0.5): Buddha Jayanthi’s unit 43 holds §218’s last paragraph (“‘Aññatra samayā bhuñjissāmī’ti paṭiggaṇhāti, āpatti dukkaṭassa. Ajjhohāre ajjhohāre āpatti pācittiyassa”) and all of §219 (the six cases of perception). Its units 39–42 are §218’s definitions of gaṇabhojana and the seven occasions, in order. Read 2026-12-08.',
+            '219': 'See §218.',
+        },
+    },
+    ('pct', 5): {
+        'bjt_join': [['319', '320']],
+        'notes': {'319': {'bjt': 'Buddha Jayanthi’s paragraph on “Tato ce uttari vaseyyā”ti (§319’s last line) goes on into §320’s first three sentences (“Atirekatiratte atirekasaññī …”), so the two paragraphs are shown together.'}},
+        'read': {
+            '319': 'Joined with §320 (bjt_join): Buddha Jayanthi’s unit 133 holds §319’s last line (“Tato ce uttari vaseyyāti … āpatti pācittiyassa”) and §320’s first paragraph (“Atirekatiratte atirekasaññī … ūnakasaññī senāya vasati, āpatti pācittiyassa”); its paragraph 4 (unit 134) is §320’s second (“Ūnakatiratte …”). Read 2026-12-08.',
+            '320': 'See §319.',
+        },
+    },
 }
