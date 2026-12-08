@@ -17,7 +17,7 @@
   3
  ],
  "status": "running",
- "note": "2026-12-08: pct hand-written parts done: all 12 pages have title, lede, summary and band (pages 7–12: 59 quotes, 253 in sources.json), reviewed by four fresh agents (20 changes, the lead 2 more); check_site BAD 0, plant_test 22 of 22; CST-054 logged. Next: the guides (divisions for all 12 pages, then pages 1–3).",
+ "note": "2026-12-08: pct guides, part 1 in progress: data/divisions/pct.json drawn for all 12 pages (107 parts; page 1's Omasavāda and Bhūtārocana in three each, page 11 one part per vagga, its Pādukavagga in two; page 12 one guide g), guides_in_progress set.",
  "lock": {
   "since": "2026-12-08T13:11:57Z"
  }
