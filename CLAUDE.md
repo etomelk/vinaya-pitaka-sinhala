@@ -15,9 +15,8 @@ cannot be checked against the sources below, say so on the page (as a reading) o
 ## Status
 
 **2026-12-07, the repository was started** (in conversation with the owner). Push access works (the Claude GitHub App
-is on the repository). There is no `main` yet: the first branches are `setup` (the source setup and the counting
-scripts) and `bhikkhunivibhanga` (everything below). Netlify is not connected: the owner connects it (publish
-directory `site`, no build command) when there are pages on `main`.
+is on the repository). The first branches were `setup` (the source setup and the counting scripts) and `bhikkhunivibhanga` (everything
+below).
 
 - **Sources read and counted** (see Sources; the counts can be run again with `tools/survey/`).
 - **Tools ported** (see "How a page is made").
@@ -40,8 +39,9 @@ directory `site`, no build command) when there are pages on `main`.
 - **The rest is built by the autopilot** (`AUTOPILOT.md`, `data/autopilot.json`, `AUTOPILOT_LOG.md`; branch
   `autopilot`, created by its first run from `bhikkhunivibhanga`). The scheduled tasks are created by the owner from
   the prompt in the log's first entry. Next step: the Bhikkhunīvibhaṅga's text setup (pages 2–15).
-- **Netlify** (vinaya-pitaka.netlify.app) is connected to the repository with production branch `main`, which does
-  not exist yet, so it shows "Page not found" until the owner sets its production branch or has `main` created.
+- **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
+  (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
+  changes only when the owner merges or says so.
 
 ## Owner's decisions
 
@@ -203,7 +203,7 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
 
 ## Next
 
-1. The owner creates the scheduled autopilot tasks from the prompt in `AUTOPILOT_LOG.md` (2026-12-07), and decides
-   how Netlify gets its pages (production branch, or `main`).
+1. The owner creates the scheduled autopilot tasks from the prompt in `AUTOPILOT_LOG.md` (2026-12-07), and merges
+   `autopilot` into `main` when he wants its pages published.
 2. The autopilot: the Bhikkhunīvibhaṅga's text setup, then its pages 2–15, and on through the sets.
 3. Source errors waiting: CST-001–003.
