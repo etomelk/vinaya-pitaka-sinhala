@@ -21,5 +21,7 @@
  ],
  "status": "running",
  "note": "2026-12-08: prj text setup part 2 done: the Pārājikakaṇḍa-aṭṭhakathā (vin01a) read by vin_text.prj_part for all 22 pages (labels the mūla's numbers, each within its page's range; page 1 also 'gantha' and 'nidana'; every line of the file but its headings and front matter in exactly one page's part); add_sources_vin.COMM_BOOK['prj']; bhi and pct quotes unchanged. Next: text part 1, pages 1–6 (none above 8,000 words): read every flagged row listed in AUTOPILOT_LOG.md (prj text setup part 1) in both Pāli texts, record them in tools/tr_spec.py, add the pages to built.",
- "lock": null
+ "lock": {
+  "since": "2026-12-08T17:12:05Z"
+ }
 }
