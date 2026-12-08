@@ -21,5 +21,7 @@
  ],
  "status": "running",
  "note": "2026-12-08: prj text done: all 22 pages built (part 4: pages 19–22, the Aniyatakaṇḍa and the Nissaggiya's three vaggas; every row's ends read, every flagged row read in both Pāli texts, tools/tr_spec.py; §585–586 one row, bjt_join); check_site BAD 0 (60 pages), plant_test 33 of 33; TLK-008, TLK-009 logged. Next: the hand-written parts, pages 1–6 (keys SPR<n>_<k>, PRJ<n>_<§>_PRJ<n>; commentary by vin_text.prj_part).",
- "lock": null
+ "lock": {
+  "since": "2026-12-08T19:12:01Z"
+ }
 }
