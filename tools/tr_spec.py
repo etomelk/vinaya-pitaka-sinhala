@@ -450,4 +450,28 @@ SPEC = {
         'read': {
             '441': 'The same non-offence clause; the closing line “Kuladūsakasikkhāpadaṃ niṭṭhitaṃ” without CST’s ordinal “terasamaṃ”. Read 2026-12-08.',
         }},
+    # read 2026-12-08 (autopilot, prj text part 4) with tools/align_view.py and a script printing every row's first and
+    # last entries in both Pāli texts (the lesson of part 2): on pages 19–22 every row's first and last Buddha Jayanthi
+    # entries are CST's first and last lines but at §585–586 (joined below); Buddha Jayanthi's bracketed marks
+    # “[Mūlapaññatti.]”, “[Dutiyapaññatti.]” stay where it puts them, as on pages 4–10. Page 20 (§459–541) has no flagged row.
+    ('prj', 19): {
+        'read': {
+            '447': 'The same statements (seen lying down …), opening and ending alike; CST writes out the second and third statements (“Sā ce evaṃ vadeyya – ‘ayyo mayā diṭṭho nipanno … paṭisevanto’ti, so ce evaṃ vadeyya …”) where Buddha Jayanthi gives them in short (“-පෙ-”). Read 2026-12-08.',
+        }},
+    ('prj', 21): {
+        # §585–586: Buddha Jayanthi's paragraph 5 begins with §585's last sentence (“Tena sammatena bhikkhunā animittaṃ
+        # katvā pātetabbaṃ …”) and goes on into §586's grades (“Rūpiye rūpiyasaññī …”), so the two share one row.
+        'bjt_join': [['585', '586']],
+        'notes': {'585': {'bjt': 'Buddha Jayanthi’s paragraph 5 begins with §585’s last sentence (“Tena sammatena bhikkhunā animittaṃ katvā pātetabbaṃ …”) and goes on into §586 (“Rūpiye rūpiyasaññī rūpiyaṃ paṭiggaṇhāti …”), so the two paragraphs are shown together.'}},
+        'read': {
+            '555': 'The same statements (attanā vippakataṃ … aññassatthāya karoti vā kārāpeti vā, āpatti dukkaṭassa); CST ends with one more, “Aññena kataṃ paṭilabhitvā paribhuñjati, āpatti dukkaṭassa.”, which Buddha Jayanthi’s Pāli lacks and its Sinhala translates (TLK-008). Hence the ending. Read 2026-12-08.',
+            '585': 'Joined with §586 (bjt_join): Buddha Jayanthi’s units 107–109 are the motion and announcements of §585, its unit 110 (paragraph 5) holds §585’s last sentence and §586’s grades of perception, unit 111 (paragraph 6) §586’s non-offence clause, unit 112 the closing line “Rūpiyasikkhāpadaṃ niṭṭhitaṃ” (without CST’s ordinal “aṭṭhamaṃ”). Read 2026-12-08.',
+            '586': 'See §585.',
+            '592': 'A short paragraph: the same non-offence clause (“Anāpatti ummattakassa, ādikammikassāti.”) and closing line, without CST’s ordinal “navamaṃ”. Read 2026-12-08.',
+        }},
+    ('prj', 22): {
+        'read': {
+            '635': 'A short paragraph: the same non-offence clause; the closing line “Cīvaraacchindana sikkhāpadaṃ niṭṭhitaṃ” without CST’s ordinal “pañcamaṃ”. Read 2026-12-08.',
+            '662': 'The same recitation formula (“Uddiṭṭhā kho āyasmanto tiṃsa nissaggiyā pācittiyā dhammā …”); Buddha Jayanthi then gives a bracketed summary verse of the thirty rules (“[Atirekakarattañca akālaporāṇadhovanaṃ …]”, not in CST; its “රුජිය්ඤචෙව” TLK-009) and the closing line “Tiṃsakaṃ niṭṭhitaṃ” for CST’s “Nissaggiyakaṇḍaṃ niṭṭhitaṃ”. Hence the likeness and the ending. Read 2026-12-08.',
+        }},
 }

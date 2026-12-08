@@ -30,7 +30,8 @@ PLANTS = [
     ('two rows in the other order', swap_rows),
     ('a footnote dropped', lambda t: sub1(r'<p class="fn">(?:(?!</p>).)*</p>', '', t)),
     ('CST\'s bold dropped from a word', lambda t: sub1(r'(<div class="pane pali"[^>]*>(?:(?!</div>).)*?)<b>((?:(?!</b>).)*)</b>', r'\1\2', t)),
-    ('a rule heading changed', lambda t: sub1(r'(<h4 class="sih">[^<]{3})[^<]', r'\1ක', t)),
+    # the letter planted is ක, or ග where the heading already has ක there (a heading such as “… පඨමඅනියතසික්ඛාපදං”)
+    ('a rule heading changed', lambda t: sub1(r'(<h4 class="sih">[^<]{3})([^<])', lambda m: m.group(1) + ('ග' if m.group(2) == 'ක' else 'ක'), t)),
     ('a closing line dropped', lambda t: sub1(r'(<section class="vend".*?<div class="pane bjt">(?:(?!</div>).)*)<p[^>]*>(?:(?!</p>).)*</p>(</div>)', r'\1\2', t)),
     ('a link to a page that is not there', lambda t: sub1(r'<a href="index\.html">All pages</a>', '<a href="indexx.html">All pages</a>', t)),
     ('a sister site named in the lede', lambda t: sub1(r'(<p class="lede">)', r'\1Khuddaka ', t)),

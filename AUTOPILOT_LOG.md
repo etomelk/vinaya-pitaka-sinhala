@@ -1776,3 +1776,48 @@ Pārājikapāḷi's first eighteen pages (text only), for your merge into `main`
 
 **Next.** `prj`, step `text`, part 4: pages 19–22 (the Aniyatakaṇḍa and the Nissaggiya's three vaggas, §443–662; none
 above 8,000 words), reading every row's ends, not only the flagged rows; then the hand-written parts.
+
+## 2026-12-08 — Pārājikapāḷi (`prj`): text, part 4 (pages 19–22); the book's text done
+
+**Sources.** tipitaka-xml a397b37, tipitaka.lk ff1c05c, pitaka.lk-archive 59271ad; the data of bhi 1–15, pct 1–12 and
+prj 1–18 regenerated at the start: no change.
+
+**Built.** Pages 19–22 (`site/prj/vagga-19.html` … `-22.html`, `data/prj/`): the Aniyatakaṇḍa (§443–458, with its
+recitation formula) and the Nissaggiyakaṇḍa's Cīvara-, Kosiya- and Pattavagga (§459–662, with the kaṇḍa's recitation
+formula and closing line); `books.py` `built` [1–22], so **all 22 pages of the Pārājikapāḷi are built**; the contents
+and home pages; page 18 now links on to page 19. Computed ledes until the hand-written parts.
+
+**Every row read by its ends** (the lesson of part 2): a script printed each row's first and last CST lines beside its
+first and last Buddha Jayanthi entries, and compared their first and last words, on all four pages; every row's ends
+are the same passage in both but at §585–586. Buddha Jayanthi's bracketed marks “[මූලපඤ්ඤත්ති.]” and
+“[දුතියපඤ්ඤත්ති.]” stay where it puts them (at the end of the rule's row and the head of the next), as on pages 4–10.
+**Every flagged row read in both Pāli texts** (`tools/align_view.py` and a word-level difflib listing; recorded in
+`tools/tr_spec.py`):
+- Page 19 §447 (0.79): CST writes out the second and third statements (“Sā ce evaṃ vadeyya …”) that Buddha Jayanthi
+  gives in short (“-පෙ-”).
+- Page 21 §555 (ending 0.50): CST's last sentence “Aññena kataṃ paṭilabhitvā paribhuñjati, āpatti dukkaṭassa.” is not
+  in Buddha Jayanthi's Pāli; its Sinhala translates it (TLK-008).
+- Page 21 **§585–586 one row** (`bjt_join`, a note under the row): Buddha Jayanthi's paragraph 5 begins with §585's
+  last sentence (“Tena sammatena bhikkhunā animittaṃ katvā pātetabbaṃ …”) and goes on into §586's grades of
+  perception; the aligner had left §586 only the closing line.
+- Page 21 §592, page 22 §635 (0.64, 0.78): short paragraphs; the closing line without CST's ordinal.
+- Page 22 §662 (0.57, ending 0.50): the same recitation formula; Buddha Jayanthi adds a bracketed summary verse of the
+  thirty rules (not in CST) and closes “Tiṃsakaṃ niṭṭhitaṃ” for CST's “Nissaggiyakaṇḍaṃ niṭṭhitaṃ”.
+- Page 20: nothing flagged.
+
+**Tool change.** `plant_test.py`'s rule-heading plant puts “ක” in place of a heading's fourth letter; on page 19 that letter is already “ක”, so the plant changed nothing and the test stopped on its own assert. It now plants “ග” in that case. No other plant changed.
+
+**Checked.** `gen_text` (every CST paragraph and Buddha Jayanthi unit used once, every flagged row read);
+`check_site` BAD 0 (60 pages); `plant_test --pages=prj:19,prj:21,prj:22` 33 of 33 planted errors caught (the
+footnote plant skipped: these pages' Sinhala has no footnote); Playwright, pages 21, 22 and the contents page at 1280
+and 390 px: no horizontal overflow; page 21 looked at.
+
+**New source errors** (logged, not fixed, not reported): TLK-008 (§555: Buddha Jayanthi's Pāli lacks the sentence its
+Sinhala translates), TLK-009 (§662: “රුජිය්ඤචෙව” for “රූපියඤ්චෙව” in its bracketed summary verse). Both in Buddha
+Jayanthi's Pāli, which the pages do not show.
+
+**For the owner.** Nothing to decide. `autopilot` holds the whole Bhikkhunīvibhaṅga and Pācittiyapāḷi, and all 22
+pages of the Pārājikapāḷi (text only), for your merge into `main` when you wish.
+
+**Next.** `prj`, step `parts`, part 1: the hand-written parts of pages 1–6 (the Verañjakaṇḍa, the four pārājikas and
+the Sukkavissaṭṭhi; quotes `tools/q/prj<n>.py`, keys `SPR<n>_<k>` and `PRJ<n>_<§>_PRJ<n>`).

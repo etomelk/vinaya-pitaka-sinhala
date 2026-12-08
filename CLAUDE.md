@@ -304,6 +304,13 @@ below).
   `tools/tr_spec.py` (§406, 410: CST writes out what Buddha Jayanthi gives in short; §408, 416, 430, 441: the non-offence
   clause or the closing line). `check_site` BAD 0 (56 pages), `plant_test` 28 of 28 on pages 13, 15, 18; no overflow
   at 1280 and 390 px. No new source errors. Next: the text of pages 19–22.
+- **Pārājikapāḷi (`prj`): text done 2026-12-08** (autopilot, part 4): pages 19–22, the Aniyatakaṇḍa and the
+  Nissaggiya's Cīvara-, Kosiya- and Pattavagga (§443–662, with the kaṇḍa's recitation formula and closing line), so all
+  22 pages are built. Every row's ends and every flagged row read in both Pāli texts (`tools/tr_spec.py`): **page 21
+  §585–586 one row** (`bjt_join`, a note); §555 Buddha Jayanthi's Pāli lacks CST's last sentence (its Sinhala has it);
+  §662 Buddha Jayanthi adds a bracketed summary verse. `plant_test`'s rule-heading plant now plants “ග” where the
+  heading already has “ක”. `check_site` BAD 0 (60 pages), `plant_test` 33 of 33 on pages 19, 21, 22; no overflow.
+  TLK-008, TLK-009 logged. Next: the hand-written parts, pages 1–6.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -475,4 +482,4 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
    ready: 15 pages, 125 guides, three maps; so is the Pācittiyapāḷi's bhikkhus' part: 12 pages, 109 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
    all 12 pages with guides and maps (finished 2026-12-08); next the Pārājikapāḷi (`prj`), then on through the sets.
-3. Source errors waiting: CST-001–067, TLK-001–007.
+3. Source errors waiting: CST-001–067, TLK-001–009.

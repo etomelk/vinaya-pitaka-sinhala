@@ -118,6 +118,40 @@
    "status": "waiting",
    "found": "2026-12-08",
    "reported": null
+  },
+  {
+   "id": "TLK-008",
+   "book": "prj",
+   "cst": "555",
+   "file": "public/static/text/vp-prj-4.json",
+   "where": "Pārājikapāḷi, Nissaggiyakaṇḍa, Kosiyavagga, the third rule (Dvebhāgasikkhāpada), its statements on finishing a rug, Buddha Jayanthi’s Pāli (paragraph 3)",
+   "given": "3. අත්තනා විප්පකතං අත්තනා පරියොසාපෙති, නිස්සග්ගියං පාචිත්තියං. අත්තනා විප්පකතං පරෙහි පරියොසාපෙති, නිස්සග්ගියං පාචිත්තියං. පරෙහි විප්පකතං අත්තනා පරියොසාපෙති, නිස්සග්ගියං පාචිත්තියං. පරෙහි විප්පකතං පරෙහි පරියොසාපෙති, නිස්සග්ගියං පාචිත්තියං. අඤ්ඤස්සත්ථාය කරොති වා කාරාපෙති වා, ආපත්ති දුක්කටස්ස.",
+   "expected": "The paragraph ends with one more sentence, “අඤ්ඤෙන කතං පටිලභිත්වා පරිභුඤ්ජති, ආපත්ති දුක්කටස්ස.”, as CST’s §555 and Buddha Jayanthi’s own Sinhala beside it (“අනෙකකු විසින් කරණ ලද්ද ලැබ පරිභෝග කෙරේ නම් දුකුළාඇවැත් වේ.”) have it, and as the Pāli of the parallel rules (§545, §550) ends. A reading: the printed edition was not seen.",
+   "note": "Not shown on the page (the page shows Buddha Jayanthi’s Sinhala).",
+   "check": {
+    "count": 1,
+    "text": "3. අත්තනා විප්පකතං අත්තනා පරියොසාපෙති, නිස්සග්ගියං පාචිත්තියං. අත්තනා විප්පකතං පරෙහි පරියොසාපෙති, නිස්සග්ගියං පාචිත්තියං. පරෙහි විප්පකතං අත්තනා පරියොසාපෙති, නිස්සග්ගියං පාචිත්තියං. පරෙහි විප්පකතං පරෙහි පරියොසාපෙති, නිස්සග්ගියං පාචිත්තියං. අඤ්ඤස්සත්ථාය කරොති වා කාරාපෙති වා, ආපත්ති දුක්කටස්ස.\""
+   },
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "TLK-009",
+   "book": "prj",
+   "cst": "662",
+   "file": "public/static/text/vp-prj-4.json",
+   "where": "Pārājikapāḷi, Nissaggiyakaṇḍa (page 22), Buddha Jayanthi’s bracketed summary verse of the thirty rules after the recitation formula, its Pāli",
+   "given": "ධොවනං රුජිය්ඤචෙව ද්වෙ ච නානප්පකාරකාති.",
+   "expected": "“රූපියඤ්චෙව”: the verse names the rules on gold and silver (rūpiya), the eighteenth and nineteenth. A reading: the printed edition was not seen.",
+   "note": "Not shown on the page (the page shows Buddha Jayanthi’s Sinhala).",
+   "check": {
+    "count": 1,
+    "text": "රුජිය්ඤචෙව"
+   },
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
   }
  ]
 }
