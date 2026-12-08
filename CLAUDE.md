@@ -209,6 +209,14 @@ below).
   quotes `tools/q/pct1.py` … `pct6.py`, 58 quotes; four blocks a page, all **close**), drafted by four agents and
   reviewed by four fresh ones (6 changes). **This book's keys:** the commentary `SPC<page>_<k>` (not `SP…`, which are
   the Bhikkhunīvibhaṅga's), the text `PCT<page>_<§>_PCT<page>`. CST-036–053 logged. Next: pages 7–12.
+- **Pācittiyapāḷi (`pct`): hand-written parts done 2026-12-08** (autopilot): pages 7–12 (“The Chapter on Water with
+  Living Beings (Sappāṇakavagga)”, “… on Being Corrected by a Rule (Sahadhammikavagga)”, “… on Treasure (Ratanavagga)”,
+  “The Chapter on the Pāṭidesanīyas (Pāṭidesanīyakaṇḍa)”, “The Chapter on the Sekhiyas (Sekhiyakaṇḍa)”, “The Seven
+  Adhikaraṇasamathas (Adhikaraṇasamathā)”; quotes `tools/q/pct7.py` … `pct12.py`, 59 quotes, 117 in the book), so all
+  12 pages have their title, lede, summary and band; drafted by four agents, reviewed by four fresh ones (20 changes).
+  A quote from another Vinaya book carries its own citation (`PRJ_658_PCT8`: `vin01m` §658, “Pārājikapāḷi,
+  Nissaggiyakaṇḍa, Pattavagga §658”). Page 12's second block is a **reading** (the sekhiyas the closing summary leaves
+  unnumbered: 75 by the commentary's sorting and by the rules' closing ordinals). CST-054 logged. Next: the guides.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -379,5 +387,5 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
 1. The owner merges `autopilot` into `main` when he wants its pages published (the whole Bhikkhunīvibhaṅga is
    ready: 15 pages, 125 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
-   its text setup and the text of all 12 pages and the hand-written parts of pages 1–6 (2026-12-08), next those of pages 7–12, then its guides and maps, then on through the sets.
-3. Source errors waiting: CST-001–053, TLK-001–007.
+   its text setup, the text and the hand-written parts of all 12 pages (2026-12-08), next its guides, then its maps, then on through the sets.
+3. Source errors waiting: CST-001–054, TLK-001–007.

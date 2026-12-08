@@ -900,6 +900,23 @@
    "status": "waiting",
    "found": "2026-12-08",
    "reported": null
+  },
+  {
+   "id": "CST-054",
+   "cst": "385",
+   "file": "vin02m1.mul.xml",
+   "where": "Pācittiyapāḷi §385 (page 7, Sappāṇakavagga, the first rule's cases)",
+   "given": "Appāṇe vemitako",
+   "expected": "“Appāṇe vematiko”, as in the rest of the page (vematiko 161 times in the file).",
+   "note": "Shown on the page as given; not quoted in the band.",
+   "check": {
+    "count": 1,
+    "text": "Appāṇe vemitako"
+   },
+   "book": "pct",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
   }
  ]
 }

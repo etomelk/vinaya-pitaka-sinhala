@@ -9,19 +9,14 @@
   "pv"
  ],
  "book": "pct",
- "step": "parts",
- "part": 2,
+ "step": "guides",
+ "part": 1,
  "next_pages": [
-  7,
-  8,
-  9,
-  10,
-  11,
-  12
+  1,
+  2,
+  3
  ],
  "status": "running",
- "note": "2026-12-08: pct hand-written parts part 1 done: pages 1–6 have title, lede, summary and band (58 quotes, keys SPC<n>_<k> and PCT<n>_<§>_PCT<n>), reviewed by four fresh agents (6 changes); check_site BAD 0, plant_test 22 of 22; CST-036–053 logged. Next: the hand-written parts, pages 7–12.",
- "lock": {
-  "since": "2026-12-08T12:42:09Z"
- }
+ "note": "2026-12-08: pct hand-written parts done: all 12 pages have title, lede, summary and band (pages 7–12: 59 quotes, 253 in sources.json), reviewed by four fresh agents (20 changes, the lead 2 more); check_site BAD 0, plant_test 22 of 22; CST-054 logged. Next: the guides (divisions for all 12 pages, then pages 1–3).",
+ "lock": null
 }

@@ -1155,3 +1155,58 @@ variants (§122 “abhinippajjati”, §150 “bhikkhunīsaṅghaṃ”, §183 �
 
 **Next.** `pct`, step `parts`, part 2: pages 7–12 (the Sappāṇaka-, Sahadhammika- and Ratanavagga, the Pāṭidesanīya-
 and Sekhiyakaṇḍa, the Adhikaraṇasamathā).
+
+## 2026-12-08 — Pācittiyapāḷi (`pct`): hand-written parts, part 2 (pages 7–12, the Sappāṇaka- to Ratanavagga, the Pāṭidesanīya- and Sekhiyakaṇḍa, the Adhikaraṇasamathā); all 12 pages have their parts
+
+**Sources.** tipitaka-xml a397b37, tipitaka.lk 8961e64 and pitaka.lk-archive 59271ad, unchanged; the built pages' data
+(bhi 1–15, pct 1–12) regenerated at the start: no change.
+
+**Built.** For pages 7–12 the English title, lede and summary (`src/pct/vagga-7.json` … `vagga-12.json`) and the notes
+band (`src/pct/band-7.html` … `band-12.html`), with 59 quotes copied by `tools/add_sources_vin.py` from `tools/q/pct7.py`
+… `pct12.py` (253 in `sources.json`). Titles: “The Chapter on Water with Living Beings (Sappāṇakavagga)”, “… on Being
+Corrected by a Rule (Sahadhammikavagga)”, “… on Treasure (Ratanavagga)” (CST's names; the commentary calls vagga 9 the
+Rājavagga), “The Chapter on the Pāṭidesanīyas (Pāṭidesanīyakaṇḍa)”, “The Chapter on the Sekhiyas (Sekhiyakaṇḍa)”, “The
+Seven Adhikaraṇasamathas (Adhikaraṇasamathā)”. Ledes 146–150 words, summaries 25–30. Drafted by four agents from
+`docs/BRIEF.md` (pages 7, 8, 9, and 10–12). Bands: page 7 a living being small or large, which grave offence is meant
+and when it is concealed, twenty years counted from conception, Kaṇṭaka's expulsion one of three kinds; page 8 the
+Vilekhana (when the Pātimokkha is “being recited”, yāvadeva), no release through ignorance, the blow and the raised
+palm, the Pariṇāmana beside its nissaggiya pair (quoting the Pārājikapāḷi's Pattavagga §658, `PRJ_658_PCT8`, its own
+citation, read in `cstall/vin01m.txt`); page 9 the jewel that has not gone out is the queen, which treasure and which
+offence, asking leave at the wrong time and what an emergency is, the sitting cloth's fringe; page 10 where she stands
+decides, her own meal and others', food brought out of the house, what counts as announced; page 11 how quiet is quiet,
+level not heaped, three rules where illness is no excuse (§605, 611, 614, checked by script: the only written-out
+non-offence clauses without “gilānassa”), the umbrella in hand; page 12 the name and where the detail is told
+(close), and a **reading**: the closing summary numbers every class but the sekhiyas; the commentary's sorting of
+them (10 + 1 + 11 + 53) comes to 75, the count of the rules' own ordinal closing lines. Points other than the
+Bhikkhunīvibhaṅga's pages 13–15 were chosen.
+
+**Independent reviews** (four fresh agents, `docs/REVIEW_BRIEF.md`; every change read by the lead against the Pāli or
+the quote):
+- Page 7, 6 changes: rules 9–10 “share” for sambhuñjeyya (§425, §430 define it as material things and the Dhamma) and
+  “a suspended bhikkhu” (§425); “knowingly” no longer carried over to the woman rule (§413 has no jānaṃ); “things the
+  Blessed One called obstructive”; rule 5's tag “Upāli and his companions”; band 3's Pavāraṇā sentence given as the
+  commentary's own, not our deduction. The lead: rule 4's tag “Upananda’s offence” (the concealer is another bhikkhu),
+  and “rule,” dropped from the opening list to stay at 150 words.
+- Page 8, 4 changes: Mohana “delusion may be imposed” (§444's condition); summary “pleading ignorance”; band 3 “does not
+  look well” (na virocati) and the raised-palm case rendered without “missing his aim” (viraddho).
+- Page 9, 8 changes: the robe rule “of the Sugata's robe measure or more” (§547–548); “to keep for its owner”; “new”
+  only for the bed legs; summary “measures for three cloths and robes”; band 4 marks Udāyī's story as cited, not quoted;
+  band 2 “taken for oneself”; band 3 closer to §515, “rain cloud” (megho).
+- Pages 10–12, 2 changes: page 10 “a seṭṭhi householder’s chariot” (§552); page 12 block 2, the count of 75 credited to
+  the rules' closing ordinals, not to the vagga closing lines.
+- Left as they are: block 1 of page 9 types the rule's two words with §498 while its quote is §499's word-analysis; page
+  8's reading of “ācariyaṃ yācitvā antevāsikena uddisāpente” (label 439-40); “maṅgulabījaka” (page 7) left in Pāli,
+  the commentary does not explain it.
+
+**Checks.** `check_site` BAD 0 (34 pages; it re-copies every quote); `plant_test --pages=pct:7,pct:11` 22 of 22 planted
+errors caught; Playwright, pages 7–12 at 1280 and 390 px: no horizontal overflow, 4, 4, 4, 4, 4 and 2 blocks with 8,
+15, 11, 9, 12 and 4 quotes.
+
+**New source errors** (logged, not fixed, not reported): CST-054 (`vin02m1` §385 “Appāṇe vemitako” for “vematiko”).
+Noticed and not logged: §618 and §639 print “sikkhākaraṇīyā” as one word (perhaps only spacing).
+
+**For the owner.** Nothing to decide. All 12 pages of the Pācittiyapāḷi's bhikkhus' part now have their English parts;
+the Bhikkhunīvibhaṅga is still waiting for your merge into `main`.
+
+**Next.** `pct`, step `guides`, part 1: draw `data/divisions/pct.json` for all 12 pages and the first guides (pages 1–3,
+up to 30 guides).
