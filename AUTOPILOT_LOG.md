@@ -311,3 +311,65 @@ commentary's “aṭṭakārikā” beside “aḍḍakārikā”, which may be 
 
 **Next.** `bhi`, step `parts`, part 2: pages 8–13; then pages 14–15 (first teach `vin_text.comm_part` the
 Mahāvibhaṅga commentary's Sekhiya and Adhikaraṇasamatha parts).
+
+## 2026-12-08 — Bhikkhunīvibhaṅga: hand-written parts, part 2 (pages 8–13)
+
+**Sources.** tipitaka-xml 6e7f625, tipitaka.lk 8961e64 (unchanged). The data of all 15 pages regenerated: no change.
+
+**Built.** For pages 8–13 the English title, lede and summary (`src/bhi/vagga-8.json` … `vagga-13.json`) and the notes
+band (`src/bhi/band-8.html` … `band-13.html`), with 59 quotes copied by `tools/add_sources_vin.py` from
+`tools/q/bhi8.py` … `bhi13.py` (123 in `sources.json`). Titles: “The Chapter on the Picture Gallery (Cittāgāravagga)”,
+“… on the Monastery (Ārāmavagga)”, “… on the Pregnant Woman (Gabbhinīvagga)”, “… on the Maiden (Kumārībhūtavagga)”,
+“… on Sunshade and Sandals (Chattupāhanavagga)” (CST's own heading and closing line; only the commentary says
+“Chattavagga”), “The Chapter on the Pāṭidesanīyas (Pāṭidesanīyakaṇḍa)”. Ledes 148–150 words, summaries 25–30.
+Drafted by three agents from `docs/BRIEF.md`, each reading the whole page's Pāli and commentary. Pages 8–12 have
+four blocks each, all **close**; page 13, whose commentary is three sentences and an opening verse, has two (one
+**close**, one **reading**). The bands' points: page 8 seeing five places from one spot, one offence of spinning,
+how household work is counted, what tiracchānavijjā is and which protection is allowed; page 9 the first and second
+foot, dispraise of a family and of bhikkhunīs, exhortation and communion, six orders and twelve offences; page 10
+why the six rules and for whom, the agreement to ordain given late, under twelve years (no offence, no ordination),
+attending on the preceptor and taking the co-resident away; page 11 the Saṅgha examines her, two derivations of
+sokāvāsā, leave asked twice, the pārivāsika giving of consent; page 12 sunshade and sandals counted by efforts,
+leave for a question, entering the village, why 166 pācittiyas (the commentary's 96 + 92 − 22; the text's sentence
+is quoted from page 4 §793, key `BHI4_793_BHI12`, since the copier takes numbered paragraphs and the closing formula
+has no number); page 13 only what the text names, eight rules in brief.
+
+**Independent reviews** (three fresh agents, `docs/REVIEW_BRIEF.md`, each reading the whole Pāli of its two pages and
+every quoted commentary part with the sentence after it; every changed or doubtful point read by the lead):
+- Pages 8–9, 6 changes: band 8 block 4, the commentary's long compound on tiracchānavijjā is given as “kinds such
+  as …”, manta kept in Pāli, and its division said to be ours; band 9 block 1 says the commentary speaks of both the
+  crossing and the entering; lede 9 rule 10 “between navel and knees” with the text's six verbs (“lower body” was the
+  commentary's word, “treated” hid the verbs); rule 4 “after a brahmin’s meal”; two shortenings to stay at 150 words.
+- Pages 10–11, 4 changes: band 10 block 1 “one gone forth who is of sixty years (saṭṭhivassā)” (the Pāli does not
+  say years of what); block 3 “the full twelve years” for “full age”; summary 10 now covers the fifth rule; summary
+  11 “the ordainer’s years and authorisation” for “standing”.
+- Pages 12–13, 3 changes: lede 13's formula opens “Lady, …” (the text's “ayye”), with one shortening for room; band
+  12 block 2 “I ask, ayya” (the quote's long ā is before “ti”).
+- The lead, 6 wordings: band 10 block 2 “at the place of ordination (upasampadamāḷaka)” for “ordination hall”;
+  summary 11 rewritten to take in the sixth rule (30 words); band 13 block 2 no longer speaks of “marks of
+  abbreviation”; and “the Khuddaka” (the commentary's name for the Pācittiyas), which `check_site` refuses as a
+  sister site's name, is “the minor rules (khuddaka)” in bands 12 and 13 (three places). Spot-read against the Pāli:
+  §977, 1008, 1037–1038, 1115, 1146, 1158, 1220, 1230.
+- Left as readings, for the owner if he wishes: the division of the compound in the commentary on §1015 (labelled
+  close, said to be ours); lede 9 rule 4 gives only the rule's bare words “eat when invited or pavāritā” (§1038) and
+  rule 3 “the group” (§1035 defines it as the bhikkhunī-Saṅgha); “fierce” for caṇḍī (§1158; the word-analysis says
+  kodhanā); “taken into the collection” for “saṅgahaṃ āruḷhā” (page 13's verse); band 11 block 4 names the four kinds
+  of pārivāsiya without the commentary's account of which of them still allow an act; the commentary on §1119 (three
+  kinds of sikkhamānā and their ages) is not used: its series of ages was not construed with confidence.
+
+**Checks.** `check_site` BAD 0 (20 pages); `plant_test --pages=bhi:8,bhi:13` 22 of 22 planted errors caught;
+`add_sources_vin.py --check` exact (123 quotes); Playwright, pages 8–13 at 1280 and 390 px: no horizontal overflow,
+the band and its quotes present on each.
+
+**New source errors.** CST-017–019, all in `vin02m1`, each counted once in the file and none inside a quote: §980
+“pacittiyassa”, §1087 “dinnāhoti”, §1101 “asammattaṃ”. Noticed and not logged (quotation marks without a partner
+or out of place at §994, 1022, 1052, 1077, 1146, 1190, 1210 and in the agreement formulas of §1077–1140; a stray
+full stop in “…pe. …” at §1184 and §1190; a space before a comma at §1236 and a comma after “chabbaggiyā” at §1228;
+the vagga names' spellings: the heading “Gabbhinīvaggo” against its closing line “Gabbhinivaggo sattamo.”, and the
+commentary's “Kumāribhūtavaggo”; the commentary's lemma “chasaṭṭhisataṃ” for the text's “chasaṭṭhisatā”, which may
+be a form; §1022, where the bhikkhunīs are said to speak the bhikkhus' question, which may be the edition's reading).
+
+**For the owner.** Nothing to decide. The maps are still page 1's (as the last entry says).
+
+**Next.** `bhi`, step `parts`, part 3: pages 14–15 (first teach `vin_text.comm_part` the Mahāvibhaṅga commentary's
+Sekhiya and Adhikaraṇasamatha parts in `vin02a1`); then the guides.

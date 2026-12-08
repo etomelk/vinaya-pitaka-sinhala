@@ -271,6 +271,57 @@
    "status": "waiting",
    "found": "2026-12-08",
    "reported": null
+  },
+  {
+   "id": "CST-017",
+   "book": "bhi",
+   "cst": "980",
+   "file": "vin02m1.mul.xml",
+   "where": "Bhikkhunīvibhaṅga, Cittāgāravaggo §980 (page 8)",
+   "given": "gacchati, āpatti dukkaṭassa. Yattha ṭhitā passati, āpatti pacittiyassa. Dassanūpacāraṃ vijahitvā punappunaṃ passati, āpatti",
+   "expected": "“pācittiyassa”, with a long ā, as in the first run of the same paragraph and everywhere else. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; not quoted in the notes.",
+   "check": {
+    "count": 1,
+    "text": "pacittiyassa"
+   },
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-018",
+   "book": "bhi",
+   "cst": "1087",
+   "file": "vin02m1.mul.xml",
+   "where": "Bhikkhunīvibhaṅga, Gabbhinīvaggo §1087 (page 10)",
+   "given": "Asammatā nāma ñattidutiyena kammena vuṭṭhānasammuti na dinnāhoti. Vuṭṭhāpeyyāti upasampādeyya. ‘‘Vuṭṭhāpessāmī’’ti gaṇaṃ vā",
+   "expected": "“na dinnā hoti”, two words, as in §1104. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; not quoted in the notes.",
+   "check": {
+    "count": 1,
+    "text": "dinnāhoti"
+   },
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-019",
+   "book": "bhi",
+   "cst": "1101",
+   "file": "vin02m1.mul.xml",
+   "where": "Bhikkhunīvibhaṅga, Gabbhinīvaggo §1101 (page 10)",
+   "given": "dve vassāni chasu dhammesu sikkhitasikkhaṃ saṅghena asammattaṃ vuṭṭhāpentīti? ‘‘Saccaṃ, bhagavā’’ti. Vigarahi buddho",
+   "expected": "“asammataṃ”, as elsewhere in the same paragraph. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; not quoted in the notes.",
+   "check": {
+    "count": 1,
+    "text": "asammattaṃ"
+   },
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
   }
  ]
 }

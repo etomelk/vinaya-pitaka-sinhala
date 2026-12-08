@@ -10,18 +10,12 @@
  ],
  "book": "bhi",
  "step": "parts",
- "part": 2,
+ "part": 3,
  "next_pages": [
-  8,
-  9,
-  10,
-  11,
-  12,
-  13
+  14,
+  15
  ],
  "status": "running",
- "note": "2026-12-08: hand-written parts, part 1 done: pages 2-7 have title, lede, summary and notes band (55 quotes; independent review; check_site BAD 0). Next: hand-written parts, part 2, pages 8-13. Then part 3, pages 14-15, which have no commentary part of their own: vin_text.comm_part must first be taught the Mahāvibhaṅga commentary's Sekhiya and Adhikaraṇasamatha parts in vin02a1. gen_maps.py bhi stops since page 2 was built (maps_bhi.WHO covers page 1 only): for the maps run.",
- "lock": {
-  "since": "2026-12-08T06:11:55Z"
- }
+ "note": "2026-12-08: hand-written parts, part 2 done: pages 8-13 have title, lede, summary and notes band (59 quotes, 123 in all; independent review; check_site BAD 0). Next: hand-written parts, part 3, pages 14-15, which have no commentary part of their own: vin_text.comm_part must first be taught the Mahāvibhaṅga commentary's Sekhiya and Adhikaraṇasamatha parts in vin02a1. Then the guides. gen_maps.py bhi stops since page 2 was built (maps_bhi.WHO covers page 1 only): for the maps run.",
+ "lock": null
 }

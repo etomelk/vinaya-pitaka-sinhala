@@ -93,6 +93,13 @@ below).
   Garlic (Lasuṇavagga)” …; a vagga page's own text is cited “Bhikkhunīvibhaṅga, Lasuṇavagga §795”
   (`add_sources_vin.py`). CST-004–016 logged (misprints in `vin02m1`). `gen_maps.py bhi` stops since page 2 was built
   (`maps_bhi.WHO` is page 1's): the maps stay page 1's until the book's maps run. Next: pages 8–13.
+- **Bhikkhunīvibhaṅga: hand-written parts, pages 8–13 done 2026-12-08** (autopilot): titles, ledes, summaries and
+  bands (quotes `tools/q/bhi8.py` … `bhi13.py`, 59 quotes, 123 in all; four blocks a page, all **close**, page 13
+  two, one a **reading**), drafted by three agents and reviewed by three fresh ones (13 changes; the lead 6 more).
+  Page 12 is titled by CST's own heading, “The Chapter on Sunshade and Sandals (Chattupāhanavagga)”; its band quotes
+  page 4's §793 (`BHI4_793_BHI12`) for the kaṇḍa's count of 166. The commentary's “khuddaka” (its name for the
+  Pācittiyas) is “the minor rules (khuddaka)” in the bands: `check_site` refuses the capitalised word. CST-017–019
+  logged. Next: pages 14–15.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -259,6 +266,6 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
 ## Next
 
 1. The owner merges `autopilot` into `main` when he wants its pages published.
-2. The autopilot: the Bhikkhunīvibhaṅga's hand-written parts (pages 2–7 done; 8–13, then 14–15), then its guides
+2. The autopilot: the Bhikkhunīvibhaṅga's hand-written parts (pages 2–13 done; then 14–15), then its guides
    and maps, and on through the sets.
-3. Source errors waiting: CST-001–016, TLK-001–003.
+3. Source errors waiting: CST-001–019, TLK-001–003.
