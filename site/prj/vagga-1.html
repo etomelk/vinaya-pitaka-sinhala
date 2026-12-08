@@ -245,6 +245,59 @@ body.bd-off .bdd{display:none}
 
 .pane.bjt{display:block}.joinnote.bjt{display:block}
 h1,.sub{overflow-wrap:anywhere}
+
+h2.sec .bd-chip{font-size:11px;padding:4px 10px;min-height:26px;font-weight:400}
+.bd-chip{margin-left:auto;align-self:center;font-family:var(--f-latin);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);background:var(--surface);border:1px solid var(--accent);border-radius:999px;padding:5px 12px;min-height:30px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.bd-chip:hover{background:var(--accent-soft)}
+.bd-chip span{font:inherit;color:inherit;letter-spacing:inherit}
+.bd-chip .bd-arr::before{content:"▾"}
+.bd-chip[aria-expanded="true"] .bd-arr::before{content:"▴"}
+.bd{width:100%;box-sizing:border-box;margin:16px 0 4px;padding:22px 26px 14px;background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:0 4px 4px 0;font-family:var(--f-latin);color:var(--ink);font-size:16px;line-height:1.6}
+.bd[hidden]{display:none}
+.bd-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin-bottom:6px}
+.bd-kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.bd-title{font-size:20px;font-weight:600}
+.bd-draft{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8A5E08;background:var(--gold-soft);border:1px solid var(--gold);border-radius:999px;padding:0 9px}
+.bd h4{margin:18px 0 6px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:500}
+.bd h5{margin:0 0 6px;font-size:15px;font-weight:600;color:var(--accent)}
+.bd .bd-p,.bd-short p{margin:0}
+.bd-pali{font-family:var(--f-si);color:var(--muted);overflow-wrap:anywhere;display:inline-block;max-width:100%}
+.bd-items,.bd-readings{list-style:none;margin:0;padding:0}
+.bd-items li{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:0 10px;align-items:baseline;padding:4px 0;border-bottom:1px dotted var(--rule)}
+.bd-items li:last-child{border-bottom:0}
+.bd-n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.bd-n a{color:var(--accent);text-decoration:none;font-weight:600}
+.bd-n a:hover{text-decoration:underline}
+.bd-body{min-width:0}
+.bd-items .bd-t{margin-right:4px}
+.bd-flow{margin:0;padding-left:1.4em}
+.bd-flow li{padding:3px 0}
+.bd-flow li b{font-weight:600;margin-right:8px}
+.bd-flow .bd-t{margin-right:6px}
+.bd-gloss{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 32px}
+/* a meaning always starts in the meanings column: beside its key word when the word fits the word column, otherwise
+   on the next line (hanging indent). The script marks a row "wrap" when its word is wider than the column, measured on
+   the reader's screen (owner, 2026-10-25); a word breaks only if wider than the panel */
+.bd-gloss div{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;padding:3px 0 3px calc(7em + 10px);border-bottom:1px dotted var(--rule)}
+.bd-gloss dt{flex:0 0 auto;min-width:7em;max-width:calc(100% + 7em + 10px);margin-left:calc(-7em - 10px);overflow-wrap:anywhere;font-weight:600}
+.bd-gloss dd{flex:1 1 9em;margin:0;color:var(--muted)}
+.bd-gloss div.wrap dd{flex-basis:100%}
+.bd-short{background:var(--bg);border:1px solid var(--rule);border-radius:4px;padding:12px 16px}
+.bd-readings li{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;padding:3px 0}
+.bd .xb-type{font-family:var(--f-latin);font-size:12px;letter-spacing:.1em;text-transform:uppercase;border:1px solid currentColor;border-radius:999px;padding:0 8px}
+.bd .xb-reading{color:var(--accent)}
+.bd-cmp{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:0 20px}
+.bd-col{display:grid;grid-template-rows:subgrid;grid-row:span var(--r)}
+.bd-cell{padding:6px 0;border-top:1px dotted var(--rule)}
+.bd-cell .bd-lab{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+.bd-cell.bd-hl{color:var(--good)}
+.bd-cell.bd-hl .bd-t{font-weight:600}
+.bd-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;margin:18px 0 0;padding-top:10px;border-top:1px solid var(--rule);font-size:13px;font-style:italic;color:var(--faint)}
+.bd-close{font-family:var(--f-latin);font-style:normal;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);background:none;border:1px solid var(--rule);border-radius:999px;padding:4px 12px;min-height:30px;cursor:pointer}
+.bd-close:hover{border-color:var(--accent)}
+.row .bdwrap{grid-column:1 / -1}
+body.bd-off .bd-chip,body.bd-off .bd{display:none}
+@media (max-width:480px){.bd-en{display:none}.bd{padding:16px 14px 10px}.bd-items li{grid-template-columns:4.4em minmax(0,1fr)}.bd-gloss{grid-template-columns:1fr}.bd-cmp{display:block}.bd-col{display:block;margin-top:14px;padding:10px 14px;background:var(--bg);border:1px solid var(--rule);border-radius:4px}}
 </style>
 <style id="ux-nav">
 .site-bar .srch{gap:6px}
@@ -308,13 +361,54 @@ h1,.sub{overflow-wrap:anywhere}
     <p class="lede">The Buddha dwells at Verañjā with some five hundred bhikkhus (§1). The brahmin Verañja reproaches him for not greeting aged brahmins; the Buddha answers that if the Tathāgata greeted anyone, that one’s head would split, and takes each of eight charges, from “arasarūpa” to “apagabbha”, in a sense of his own (§2–10); likening himself to the chick that first breaks its shell, he tells of the four jhānas and the three knowledges (§11–14). Verañja goes for refuge and invites him for the rains (§15). In famine the bhikkhus live on a pattha of pulaka each from horse-dealers (§16); the Buddha declines Mahāmoggallāna’s offers to overturn the earth or to let the Saṅgha go to Uttarakuru for alms (§17). He tells Sāriputta why the holy life of some earlier Buddhas lasted long and others’ not, and when training rules are laid down (§18–21). After the rains he travels to Vesālī (§22–23).</p>
   </div>
   <nav class="tools" aria-label="Page">
-    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button>
+    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button><button type="button" id="bd-toggle" data-on="true">Hide English guides</button>
   </nav>
   
 </header>
 
 <div class="textlist" id="text">
 <!-- BEGIN TEXT -->
+<p class="bd0"><span class="bd0-h">The brahmin Verañja’s charges and the Blessed One’s answers · §1–10</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g1">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g1" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">The brahmin Verañja’s charges and the Blessed One’s answers</strong></div>
+<h4>The main idea</h4><p class="bd-p">The Blessed One is staying at Verañjā with five hundred bhikkhus, and the brahmin Verañja hears of his good report (§1). He comes and charges him with not paying respect to aged brahmins; the Blessed One answers that he sees no one in the world to whom he should (§2). Then the brahmin puts eight further charges to him, each as a question, and to each the Blessed One answers that there is a way in which it may rightly be said of him, but not the one the brahmin means (§3–10).</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p1">§1</a></span><span class="bd-body"><span class="bd-t">At that time the Blessed One is staying at Verañjā, at the foot of the Naḷeru neem tree, with a great Saṅgha of bhikkhus, some five hundred. The brahmin Verañja hears that the ascetic Gotama, the Sakyan son gone forth from the Sakyan clan, is staying there, with the good report that he is an arahant, fully awakened, and so on; that he teaches a Dhamma good in the beginning, middle and end; and that it is good to see such arahants.</span> <span class="bd-pali" lang="pi">තං ඛො පන භවන්තං ගොතමං එවං කල්‍යාණො කිත්තිසද්දො අබ්භුග්ගතො</span></span></li>
+<li><span class="bd-n"><a href="#p2">§2</a></span><span class="bd-body"><span class="bd-t">He goes to the Blessed One, exchanges greetings and sits to one side. He has heard that the ascetic Gotama does not bow to, rise for or offer a seat to brahmins who are old, aged, elderly, advanced in years; if that is so, he says, it is not proper.</span> <span class="bd-pali" lang="pi">තයිදං, භො ගොතම, න සම්පන්නමෙවා</span></span></li>
+<li><span class="bd-n"><a href="#p2">§2</a></span><span class="bd-body"><span class="bd-t">The Blessed One: he does not see anyone in the world with its gods, Māra and Brahmā, among ascetics, brahmins, gods and humans, whom he should bow to, rise for or offer a seat to; if the Tathāgata did so to anyone, that one’s head would split apart.</span> <span class="bd-pali" lang="pi">මුද්ධාපි තස්ස විපතෙය්‍යා</span></span></li>
+<li><span class="bd-n"><a href="#p3">§3</a></span><span class="bd-body"><span class="bd-t">The pattern of each answer: “There is a way in which one speaking rightly might say this of me … but not the one you mean.”</span> <span class="bd-pali" lang="pi">නො ච ඛො යං ත්වං සන්ධාය වදෙසී</span></span></li>
+<li><span class="bd-n"><a href="#p3">§3</a>–4</span><span class="bd-body"><span class="bd-t">“Without taste” (arasarūpa): the tastes of forms, sounds, smells, tastes and touches are abandoned by the Tathāgata, cut off at the root, made like a palm stump, made non-existent, not to arise in the future. “Without enjoyment” (nibbhoga): in the same words, the enjoyments of forms, sounds, smells, tastes and touches.</span> <span class="bd-pali" lang="pi">රූපරසා සද්දරසා ගන්ධරසා රසරසා ඵොට්ඨබ්බරසා</span></span></li>
+<li><span class="bd-n"><a href="#p5">§5</a>–6</span><span class="bd-body"><span class="bd-t">“A teacher of non-doing” (akiriyavāda): he teaches the non-doing of misconduct by body, speech and mind, and of many kinds of evil unwholesome states. “A teacher of annihilation” (ucchedavāda): he teaches the annihilation of lust, hatred and delusion, and of many kinds of evil unwholesome states.</span> <span class="bd-pali" lang="pi">උච්ඡෙදං වදාමි රාගස්ස දොසස්ස මොහස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p7">§7</a>–8</span><span class="bd-body"><span class="bd-t">“Disgusted” (jegucchī): he is disgusted with misconduct by body, speech and mind, and with entering on many kinds of evil unwholesome states. “A remover” (venayika): he teaches the Dhamma for the removal of lust, hatred and delusion, and of many kinds of evil unwholesome states.</span> <span class="bd-pali" lang="pi">විනයාය ධම්මං දෙසෙමි රාගස්ස දොසස්ස මොහස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p9">§9</a></span><span class="bd-body"><span class="bd-t">“An ascetic” (tapassī): he calls evil unwholesome states, misconduct by body, speech and mind, “to be burned” (tapanīya); one in whom they are abandoned he calls tapassī, and in the Tathāgata they are abandoned.</span> <span class="bd-pali" lang="pi">තපනීයාහං, බ්‍රාහ්මණ, පාපකෙ අකුසලෙ ධම්මෙ වදාමි</span></span></li>
+<li><span class="bd-n"><a href="#p10">§10</a></span><span class="bd-body"><span class="bd-t">“Free of the womb” (apagabbha): one for whom future lying in a womb, the coming to be of renewed existence, is abandoned he calls apagabbha, and for the Tathāgata it is abandoned.</span> <span class="bd-pali" lang="pi">ආයතිං ගබ්භසෙය්‍යා පුනබ්භවාභිනිබ්බත්ති පහීනා</span></span></li>
+</ul>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>At Verañjā</b><span class="bd-t">The Blessed One with five hundred bhikkhus; the brahmin hears his good report (§1).</span> <span class="bd-pali" lang="pi">වෙරඤ්ජායං විහරති නළෙරුපුචිමන්දමූලෙ</span></li>
+<li><b>The first charge</b><span class="bd-t">He does not pay respect to aged brahmins (§2).</span> <span class="bd-pali" lang="pi">අභිවාදෙති වා පච්චුට්ඨෙති වා</span></li>
+<li><b>The answer</b><span class="bd-t">No one in the world is to be so honoured by the Tathāgata (§2).</span> <span class="bd-pali" lang="pi">මුද්ධාපි තස්ස විපතෙය්‍යා</span></li>
+<li><b>Eight further charges</b><span class="bd-t">Without taste, without enjoyment, teacher of non-doing, of annihilation, disgusted, remover, ascetic, free of the womb (§3–10).</span> <span class="bd-pali" lang="pi">අරසරූපො භවං ගොතමො</span></li>
+<li><b>Each turned</b><span class="bd-t">Each is true in another sense: the tastes and enjoyments of the five sense objects abandoned; the non-doing, annihilation and removal of evil states taught; misconduct recoiled from; evil states and future rebirth abandoned (§3–10).</span> <span class="bd-pali" lang="pi">අත්ථි ඛ්වෙස, බ්‍රාහ්මණ, පරියායො</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">කිත්තිසද්ද</span></dt><dd>reputation; renown (lit. sound of fame)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අභිවාදෙති</span></dt><dd>bows down; pays high respect (to)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පච්චුට්ඨෙති</span></dt><dd>rises from seat (out of respect)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">මහල්ලක</span></dt><dd>old; aged</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පරියාය</span></dt><dd>way; means; method</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අරසරූප</span></dt><dd>tasteless; lacking in taste</dd></div>
+<div><dt><span class="bd-pali" lang="pi">නිබ්භොග</span></dt><dd>who does not enjoy (lit. with no enjoyment)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">තාලාවත්ථුකත</span></dt><dd>uprooted like a palm tree (lit. palm made groundless)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අනභාවංකත</span></dt><dd>utterly obliterated (lit. made nonexistent)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අකිරියවාද</span></dt><dd>adhering to the doctrine of non-action</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උච්ඡෙදවාද</span></dt><dd>(proponent of the) doctrine of annihilation</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ජෙගුච්ඡී</span></dt><dd>who is disgusted; recoiling (from)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">වෙනයික</span></dt><dd>remover; expert in removal</dd></div>
+<div><dt><span class="bd-pali" lang="pi">තපනීය</span></dt><dd>tormenting; causing remorse (lit. to be burned)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ගබ්භසෙය්‍යා</span></dt><dd>conception in a womb (lit. lying in a womb)</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>The brahmin blames the Blessed One for not honouring the aged and puts eight further charges to him; the Blessed One accepts each in another sense: what he has abandoned, what he teaches the ending of, what he is disgusted with, and the rebirth that is abandoned for him.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g1">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row" id="p1">
   <div class="gut"><a class="pn" href="#p1" aria-label="Paragraph 1">1</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>තෙන සමයෙන බුද්ධො භගවා වෙරඤ්ජායං විහරති නළෙරුපුචිමන්දමූලෙ මහතා භික්ඛුසඞ්ඝෙන සද්ධිං පඤ්චමත්තෙහි භික්ඛුසතෙහි. අස්සොසි ඛො වෙරඤ්ජො බ්‍රාහ්මණො – ‘‘සමණො ඛලු, භො, ගොතමො සක්‍යපුත්තො සක්‍යකුලා පබ්බජිතො වෙරඤ්ජායං විහරති නළෙරුපුචිමන්දමූලෙ මහතා භික්ඛුසඞ්ඝෙන සද්ධිං පඤ්චමත්තෙහි භික්ඛුසතෙහි. තං ඛො පන භවන්තං ගොතමං එවං කල්‍යාණො කිත්තිසද්දො අබ්භුග්ගතො – ‘ඉතිපි සො භගවා අරහං සම්මාසම්බුද්ධො විජ්ජාචරණසම්පන්නො සුගතො ලොකවිදූ අනුත්තරො පුරිසදම්මසාරථි සත්ථා දෙවමනුස්සානං බුද්ධො භගවා (භගවාති (ස්‍යා.), දී. නි. 1.157, අබ්භුග්ගතාකාරෙන පන සමෙති). සො ඉමං ලොකං සදෙවකං සමාරකං සබ්‍රහ්මකං සස්සමණබ්‍රාහ්මණිං පජං සදෙවමනුස්සං සයං අභිඤ්ඤා සච්ඡිකත්වා පවෙදෙති. සො ධම්මං දෙසෙති ආදිකල්‍යාණං මජ්ඣෙකල්‍යාණං පරියොසානකල්‍යාණං සාත්ථං සබ්‍යඤ්ජනං; කෙවලපරිපුණ්ණං පරිසුද්ධං බ්‍රහ්මචරියං පකාසෙති; සාධු ඛො පන තථාරූපානං අරහතං දස්සනං හොතී’’’ති.</p></div>
@@ -365,6 +459,44 @@ h1,.sub{overflow-wrap:anywhere}
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>‘‘අපගබ්භො භවං ගොතමො’’ති? ‘‘අත්ථි ඛ්වෙස, බ්‍රාහ්මණ, පරියායො යෙන මං පරියායෙන සම්මා වදමානො වදෙය්‍ය – ‘අපගබ්භො සමණො ගොතමො’ති. යස්ස ඛො, බ්‍රාහ්මණ, ආයතිං ගබ්භසෙය්‍යා පුනබ්භවාභිනිබ්බත්ති පහීනා උච්ඡින්නමූලා තාලාවත්ථුකතා අනභාවංකතා ආයතිං අනුප්පාදධම්මා තමහං අපගබ්භොති වදාමි. තථාගතස්ස ඛො, බ්‍රාහ්මණ, ආයතිං ගබ්භසෙය්‍යා පුනබ්භවාභිනිබ්බත්ති පහීනා උච්ඡින්නමූලා තාලාවත්ථුකතා අනභාවංකතා ආයතිං අනුප්පාදධම්මා. අයං ඛො, බ්‍රාහ්මණ, පරියායො යෙන මං පරියායෙන සම්මා වදමානො වදෙය්‍ය – ‘අපගබ්භො සමණො ගොතමො’ති, නො ච ඛො යං ත්වං සන්ධාය වදෙසි’’.</p></div>
   <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>11. “භවත් ගෞතමයෝ අපගර්‍භයෝය”යි. “බ්‍රාහ්මණය, යම් කරුණෙකින් ‘ශ්‍රමණ ගෞතම තෙමේ අපගර්‍භයෝය’යි මොනොවට කියන තෙනැත්තේ මට කියන්නේ නම්, ඒ මේ කරුණ ඇත් ම ය. බ්‍රාහ්මණය, යමකුගේ මතු මවු ගැබ හෝනාබව, නැවත භවයෙහි ඉපදීම ප්‍රහීණ ද, උදුරණ ලද මුල් ඇත්තේ ද, සුන් මුදුන ඇති තල්ගසක් මෙන් කරණ ලද ද, නැවත නො හට ගන්නා පරිද්දෙන් කරණ ලද ද, මත්තෙහි නූපදනා ස්වභාවය ඇත් ද, ඔහුට මම් ‘අපගර්‍භ’ය යි කියමි. බ්‍රාහ්මණය, තථාගතයන්ගේ මතු මවුගැබ ශයනය, නැවත භවයෙහි ඉපදීම ප්‍රහීණ ය. උදුරණ ලද මුල් ඇත්තේ ය. සුන් මුදුන ඇති තල්ගසක් මෙන් කරණ ලද ය. නැවත නො හට ගන්නා පරිද්දෙන් කරණ ලද ය. මත්තෙහි නූපදනා ස්වභාවය ඇත්තේ ය. යම් කරුණෙකින් ‘ශ්‍රමණ ගෞතමයෝ අපගර්‍භ හ’යි මොනවට කියන තෙනැත්තේ මට කියන්නේ නම්, බ්‍රාහ්මණය, මේ ඒ කරුණ ය. එහෙත් තෝ යමක් සඳහා කියයි නම්, ඒ කාරණය නො වේ.”</p></div>
 </div>
+<p class="bd0"><span class="bd0-h">The hen’s eggs: the jhānas, the three knowledges, and the brahmin goes for refuge · §11–15</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g2">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g2" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">The hen’s eggs: the jhānas, the three knowledges, and the brahmin goes for refuge</strong></div>
+<h4>The main idea</h4><p class="bd-p">The Blessed One goes on: as the chick that first breaks out of the eggshell is called the eldest, so he, having broken the eggshell of ignorance, alone in the world awoke to full awakening and is the eldest and best in the world (§11). He tells of his energy, mindfulness, calm and concentration and the four jhānas (§11), then of the three knowledges won in the three watches of the night, each a breaking out like a chick’s from the eggshell (§12–14). The brahmin praises him, goes for refuge, and invites him and the Saṅgha to spend the rains at Verañjā; the Blessed One consents by silence (§15).</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p11">§11</a></span><span class="bd-body"><span class="bd-t">The simile: a hen’s eight, ten or twelve eggs, rightly sat on, warmed and tended. The chick that first breaks the eggshell with its claw or beak and comes out safely is to be called the eldest, the brahmin agrees.</span> <span class="bd-pali" lang="pi">ජෙට්ඨොතිස්ස, භො ගොතම, වචනීයො</span></span></li>
+<li><span class="bd-n"><a href="#p11">§11</a></span><span class="bd-body"><span class="bd-t">So he, among a people gone into ignorance, become like eggs, enclosed, broke the eggshell of ignorance and alone in the world awoke to the unsurpassed full awakening; he is the eldest and best in the world.</span> <span class="bd-pali" lang="pi">අවිජ්ජණ්ඩකොසං පදාලෙත්වා එකොව ලොකෙ අනුත්තරං සම්මාසම්බොධිං අභිසම්බුද්ධො</span></span></li>
+<li><span class="bd-n"><a href="#p11">§11</a></span><span class="bd-body"><span class="bd-t">His energy was aroused and not slack, mindfulness established and not lost, the body calm and untroubled, the mind concentrated and one-pointed. He entered and dwelt in the first, second, third and fourth jhāna, each described in the stock words.</span> <span class="bd-pali" lang="pi">චතුත්ථං ඣානං උපසම්පජ්ජ විහාසිං</span></span></li>
+<li><span class="bd-n"><a href="#p12">§12</a></span><span class="bd-body"><span class="bd-t">With the mind so concentrated, pure, bright, without blemish, rid of defilement, pliant, workable, steady and imperturbable, he turned it to the knowledge of recollecting past lives and recollected many past lives, with their details. This was the first knowledge, won in the first watch of the night, the first breaking out, like a chick’s from the eggshell.</span> <span class="bd-pali" lang="pi">රත්තියා පඨමෙ යාමෙ පඨමා විජ්ජා අධිගතා</span></span></li>
+<li><span class="bd-n"><a href="#p13">§13</a></span><span class="bd-body"><span class="bd-t">He turned it to the knowledge of the passing away and arising of beings: with the divine eye he saw beings passing away and arising, faring according to their deeds, by misconduct or good conduct of body, speech and mind. This was the second knowledge, in the middle watch, the second breaking out.</span> <span class="bd-pali" lang="pi">රත්තියා මජ්ඣිමෙ යාමෙ දුතියා විජ්ජා අධිගතා</span></span></li>
+<li><span class="bd-n"><a href="#p14">§14</a></span><span class="bd-body"><span class="bd-t">He turned it to the knowledge of the destruction of the āsavas: he knew as it is suffering, its origin, its cessation and the way to its cessation, and the same of the āsavas. His mind was freed from the āsava of sensuality, of existence and of ignorance; he knew “birth is ended …”. This was the third knowledge, in the last watch, the third breaking out.</span> <span class="bd-pali" lang="pi">රත්තියා පච්ඡිමෙ යාමෙ තතියා විජ්ජා අධිගතා</span></span></li>
+<li><span class="bd-n"><a href="#p15">§15</a></span><span class="bd-body"><span class="bd-t">The brahmin: “Master Gotama is the eldest, Master Gotama is the best!” He praises the teaching with the similes of setting upright what was overturned, revealing what was hidden, showing the way to one lost, holding a lamp in the dark; goes for refuge to Master Gotama, the Dhamma and the Saṅgha of bhikkhus as a lay follower for life.</span> <span class="bd-pali" lang="pi">එසාහං භවන්තං ගොතමං සරණං ගච්ඡාමි ධම්මඤ්ච භික්ඛුසඞ්ඝඤ්ච</span></span></li>
+<li><span class="bd-n"><a href="#p15">§15</a></span><span class="bd-body"><span class="bd-t">He asks Master Gotama to consent to spending the rains at Verañjā with the Saṅgha of bhikkhus. The Blessed One consents by silence; the brahmin bows, keeps him on his right and leaves.</span> <span class="bd-pali" lang="pi">අධිවාසෙසි භගවා තුණ්හීභාවෙන</span></span></li>
+</ul>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>The hen’s eggs</b><span class="bd-t">The first chick out of the shell is the eldest (§11).</span> <span class="bd-pali" lang="pi">කුක්කුටියා අණ්ඩානි</span></li>
+<li><b>The eldest in the world</b><span class="bd-t">He broke the eggshell of ignorance and alone in the world awoke (§11).</span> <span class="bd-pali" lang="pi">අවිජ්ජණ්ඩකොසං පදාලෙත්වා</span></li>
+<li><b>Four jhānas</b><span class="bd-t">With energy aroused and the mind concentrated (§11).</span> <span class="bd-pali" lang="pi">පඨමං ඣානං උපසම්පජ්ජ විහාසිං</span></li>
+<li><b>Three knowledges</b><span class="bd-t">Past lives, the passing and arising of beings, the destruction of the āsavas, in the three watches (§12–14).</span> <span class="bd-pali" lang="pi">තතියාභිනිබ්භිදා අහොසි</span></li>
+<li><b>Refuge</b><span class="bd-t">The brahmin goes for refuge and invites the Saṅgha for the rains (§15).</span> <span class="bd-pali" lang="pi">උපාසකං මං භවං ගොතමො ධාරෙතු</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">කුක්කුටී</span></dt><dd>hen; chicken</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අණ්ඩකොස</span></dt><dd>eggshell</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කුක්කුටච්ඡාපක</span></dt><dd>young chick; chicklet</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ජෙට්ඨ</span></dt><dd>first; elder; eldest; foremost</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අවිජ්ජණ්ඩකොස</span></dt><dd>eggshell of ignorance</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ආනෙඤ්ජප්පත්ත</span></dt><dd>reached the imperturbable state</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පුබ්බෙනිවාසානුස්සතිඤාණ</span></dt><dd>knowledge from the recollection of previous lives</dd></div>
+<div><dt><span class="bd-pali" lang="pi">චුතූපපාතඤාණ</span></dt><dd>knowledge of death and rebirth (lit. of falling and arising)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අබ්භඤ්ඤාසි</span></dt><dd>directly knew; realized</dd></div>
+<div><dt><span class="bd-pali" lang="pi">නික්කුජ්ජිත</span></dt><dd>turned upside down; inverted</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උපාසක</span></dt><dd>lay disciple; lay devotee (lit. who sits near)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">වස්සාවාස</span></dt><dd>residence for the rainy season</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අධිවාසෙති</span></dt><dd>agrees; consents (to)</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>As the first chick out of the shell is the eldest, so the Blessed One, who broke the shell of ignorance, is the eldest in the world; he tells of the jhānas and the three knowledges, each a breaking out; the brahmin goes for refuge and invites him for the rains.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g2">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row" id="p11">
   <div class="gut"><a class="pn" href="#p11" aria-label="Paragraph 11">11</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>‘‘සෙය්‍යථාපි, බ්‍රාහ්මණ, කුක්කුටියා අණ්ඩානි අට්ඨ වා දස වා ද්වාදස වා. තානස්සු කුක්කුටියා සම්මා අධිසයිතානි සම්මා පරිසෙදිතානි සම්මා පරිභාවිතානි. යො නු ඛො තෙසං කුක්කුටච්ඡාපකානං පඨමතරං පාදනඛසිඛාය වා මුඛතුණ්ඩකෙන වා අණ්ඩකොසං පදාලෙත්වා සොත්ථිනා අභිනිබ්භිජ්ජෙය්‍ය, කින්ති ස්වාස්ස වචනීයො – ‘‘ජෙට්ඨො වා කනිට්ඨො වා’’ති? ‘‘ජෙට්ඨොතිස්ස, භො ගොතම, වචනීයො. සො හි නෙසං ජෙට්ඨො හොතී’’ති. ‘‘එවමෙව ඛො අහං, බ්‍රාහ්මණ, අවිජ්ජාගතාය පජාය අණ්ඩභූතාය පරියොනද්ධාය අවිජ්ජණ්ඩකොසං පදාලෙත්වා එකොව ලොකෙ අනුත්තරං සම්මාසම්බොධිං අභිසම්බුද්ධො. ස්වාහං, බ්‍රාහ්මණ, ජෙට්ඨො සෙට්ඨො ලොකස්ස’’.</p><p>‘‘ආරද්ධං ඛො පන මෙ, බ්‍රාහ්මණ, වීරියං (විරියං (සී. ස්‍යා.)) අහොසි අසල්ලීනං, උපට්ඨිතා සති අසම්මුට්ඨා (අප්පමුට්ඨා (සී. ස්‍යා.)), පස්සද්ධො කායො අසාරද්ධො, සමාහිතං චිත්තං එකග්ගං. සො ඛො අහං, බ්‍රාහ්මණ, විවිච්චෙව කාමෙහි විවිච්ච අකුසලෙහි ධම්මෙහි සවිතක්කං සවිචාරං විවෙකජං පීතිසුඛං පඨමං ඣානං උපසම්පජ්ජ විහාසිං. විතක්කවිචාරානං වූපසමා අජ්ඣත්තං සම්පසාදනං චෙතසො එකොදිභාවං අවිතක්කං අවිචාරං සමාධිජං පීතිසුඛං දුතියං ඣානං උපසම්පජ්ජ විහාසිං. පීතියා ච විරාගා උපෙක්ඛකො ච විහාසිං සතො ච සම්පජානො, සුඛඤ්ච කායෙන පටිසංවෙදෙසිං, යං තං අරියා ආචික්ඛන්ති – ‘උපෙක්ඛකො සතිමා සුඛවිහාරී’ති තතියං ඣානං උපසම්පජ්ජ විහාසිං. සුඛස්ස ච පහානා දුක්ඛස්ස ච පහානා පුබ්බෙව සොමනස්සදොමනස්සානං අත්ථඞ්ගමා අදුක්ඛමසුඛං උපෙක්ඛාසතිපාරිසුද්ධිං චතුත්ථං ඣානං උපසම්පජ්ජ විහාසිං.</p></div>
@@ -390,6 +522,48 @@ h1,.sub{overflow-wrap:anywhere}
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>එවං වුත්තෙ, වෙරඤ්ජො බ්‍රාහ්මණො භගවන්තං එතදවොච – ‘‘ජෙට්ඨො භවං ගොතමො, සෙට්ඨො භවං ගොතමො! අභික්කන්තං, භො ගොතම, අභික්කන්තං, භො ගොතම!! සෙය්‍යථාපි, භො ගොතම, නික්කුජ්ජිතං වා උක්කුජ්ජෙය්‍ය, පටිච්ඡන්නං වා විවරෙය්‍ය, මූළ්හස්ස වා මග්ගං ආචික්ඛෙය්‍ය, අන්ධකාරෙ වා තෙලපජ්ජොතං ධාරෙය්‍ය – චක්ඛුමන්තො රූපානි දක්ඛන්තීති, එවමෙවං භොතා ගොතමෙන අනෙකපරියායෙන ධම්මො පකාසිතො. එසාහං භවන්තං ගොතමං සරණං ගච්ඡාමි ධම්මඤ්ච භික්ඛුසඞ්ඝඤ්ච. උපාසකං මං භවං ගොතමො ධාරෙතු අජ්ජතග්ගෙ පාණුපෙතං සරණං ගතං. අධිවාසෙතු ච මෙ භවං ගොතමො වෙරඤ්ජායං වස්සාවාසං සද්ධිං භික්ඛුසඞ්ඝෙනා’’ති. අධිවාසෙසි භගවා තුණ්හීභාවෙන. අථ ඛො වෙරඤ්ජො බ්‍රාහ්මණො භගවතො අධිවාසනං විදිත්වා උට්ඨායාසනා භගවන්තං අභිවාදෙත්වා පදක්ඛිණං කත්වා පක්කාමි.</p></div>
   <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>17. මෙසේ වදාළ කල්හි ඒ <b>වේරඤ්ජ</b> බමුණු තෙමේ භාග්‍යවතුන් වහන්සේට මේ කාරණය සැළ කෙළේ ය: “භවත් ගෞතමයෝ ජ්‍යේෂ්ඨයහ. ශ්‍රේෂ්ඨයහ. භවත් ගෞතමයෙනි, ඉතා මැනැවි. භවත් ගෞතමයෙනි, ඉතා මැනැවි. භවත් ගෞතමයෙනි, යම්සේ යටිකුරු කරණ ලද්දක් උඩුකුරු කරන්නේ ද, වසන ලද්දක් විවෘත කරන්නේ ද, මං මුළා වූවකුට මග කියන්නේ ද, ඇස් ඇත්තෝ රූ දකිත්වා යි අඳුරෙහි තෙල්පහනක් දල්වන්නේ ද, මෙපරිද්දෙන් ම භවත් ගෞතමයන් විසින් නන් අයුරින් දහම් දෙසන ලදී. මම් භවත් ගෞතමයන් වහන්සේ ද ධර්‍මය ද භික්‍ෂු සංඞ්ඝයා ද සරණ යමි. භවත් ගෞතමයෝ අද පටන් දිවිහිමියෙන් සරණ ගියා වූ උවසුවකු කොට මා සලකත්වා. භවත් ගෞතමයෝ භික්‍ෂුසඞ්ඝයා සමග මට අනුග්‍රහය පිණිස වේරඤ්ජා නුවර වස් විසීම ද ඉවසත්වා”යි.</p><p>18. භාග්‍යවතුන් වහන්සේ තූෂ්ණීම්භාවයෙන් එය ඉවසූසේක. ඉක්බිති වේරඤ්ජ බමුණු තෙමේ බුදුරජානන් වහන්සේගේ ඒ ඉවසීම දැන හුනස්නෙන් නැගිට භාග්‍යවතුන් වහන්සේ වැඳ පැදුකුණු කොට ගියේය.</p></div>
 </div>
+<p class="bd0"><span class="bd0-h">The famine at Verañjā and Mahāmoggallāna’s proposals · §16–17</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g3">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g3" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">The famine at Verañjā and Mahāmoggallāna’s proposals</strong></div>
+<h4>The main idea</h4><p class="bd-p">Verañjā is in famine; horse dealers from the north, spending the rains there, set out measures of pulaka for the bhikkhus, who pound and eat it, and Ānanda grinds some for the Blessed One. Hearing the sound of the mortar, the Blessed One asks, is told, and praises them (§16). Mahāmoggallāna proposes to turn the earth over for its nutriment, or to take the whole Saṅgha to Uttarakuru for alms; the Blessed One refuses both (§17).</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p16">§16</a></span><span class="bd-body"><span class="bd-t">At that time Verañjā has a famine: hard to live in, white with bones, with crops gone to mere stalks, not easy to keep going on gleanings or by effort.</span> <span class="bd-pali" lang="pi">වෙරඤ්ජා දුබ්භික්ඛා හොති ද්වීහිතිකා සෙතට්ඨිකා සලාකාවුත්තා</span></span></li>
+<li><span class="bd-n"><a href="#p16">§16</a></span><span class="bd-body"><span class="bd-t">Horse dealers from the northern route have come to spend the rains at Verañjā with some five hundred horses; in the horse pens they have set out measures of pulaka for the bhikkhus.</span> <span class="bd-pali" lang="pi">තෙහි අස්සමණ්ඩලිකාසු භික්ඛූනං පත්ථපත්ථපුලකං</span></span></li>
+<li><span class="bd-n"><a href="#p16">§16</a></span><span class="bd-body"><span class="bd-t">The bhikkhus, getting no alms in Verañjā, walk for alms in the horse pens, bring the pulaka to the monastery, pound it in mortars and eat it. Venerable Ānanda grinds the pulaka on a stone and offers it to the Blessed One, who eats it.</span> <span class="bd-pali" lang="pi">උදුක්ඛලෙ කොට්ටෙත්වා කොට්ටෙත්වා පරිභුඤ්ජන්ති</span></span></li>
+<li><span class="bd-n"><a href="#p16">§16</a></span><span class="bd-body"><span class="bd-t">The Blessed One hears the sound of the mortar. The text says: Tathāgatas ask though knowing, or do not ask; they ask knowing the time; they ask what is beneficial, not what is not, and for what is not beneficial the Tathāgatas cut the bridge; and Buddhas question the bhikkhus for two reasons, to teach the Dhamma or to lay down a training rule for disciples.</span> <span class="bd-pali" lang="pi">ද්වීහි ආකාරෙහි බුද්ධා භගවන්තො භික්ඛූ පටිපුච්ඡන්ති</span></span></li>
+<li><span class="bd-n"><a href="#p16">§16</a></span><span class="bd-body"><span class="bd-t">He asks Ānanda what that sound of the mortar is, and Ānanda tells him. “Good, good, Ānanda! You good men have won. Later people will look down on rice and meat.”</span> <span class="bd-pali" lang="pi">පච්ඡිමා ජනතා සාලිමංසොදනං අතිමඤ්ඤිස්සතී</span></span></li>
+<li><span class="bd-n"><a href="#p17">§17</a></span><span class="bd-body"><span class="bd-t">Mahāmoggallāna: the lowest layer of the great earth is rich, with a taste like pure small-bee honey; he would turn the earth over and the bhikkhus would eat its nutriment. Asked what he would do with the creatures living on the earth, he says he would create one hand like the great earth, move them onto it, and turn the earth over with the other hand.</span> <span class="bd-pali" lang="pi">එකෙන හත්ථෙන පථවිං පරිවත්තෙස්සාමී</span></span></li>
+<li><span class="bd-n"><a href="#p17">§17</a></span><span class="bd-body"><span class="bd-t">The Blessed One: “Enough, Moggallāna, do not choose to turn the earth over: beings might come to confusion.” Moggallāna then asks that the whole Saṅgha of bhikkhus go to Uttarakuru for alms; this too the Blessed One refuses.</span> <span class="bd-pali" lang="pi">විපල්ලාසම්පි සත්තා</span></span></li>
+</ul>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>The famine</b><span class="bd-t">Verañjā hard to live in, white with bones (§16).</span> <span class="bd-pali" lang="pi">දුබ්භික්ඛා</span></li>
+<li><b>The horse dealers’ grain</b><span class="bd-t">Pulaka set out in the horse pens, pounded and eaten (§16).</span> <span class="bd-pali" lang="pi">පත්ථපත්ථපුලකං</span></li>
+<li><b>The mortar’s sound</b><span class="bd-t">The Blessed One asks and praises the bhikkhus (§16).</span> <span class="bd-pali" lang="pi">කිං නු ඛො සො, ආනන්ද, උදුක්ඛලසද්දො</span></li>
+<li><b>Turning the earth</b><span class="bd-t">Moggallāna’s first proposal, refused (§17).</span> <span class="bd-pali" lang="pi">පථවිං පරිවත්තෙය්‍යං</span></li>
+<li><b>Uttarakuru</b><span class="bd-t">His second proposal, refused (§17).</span> <span class="bd-pali" lang="pi">උත්තරකුරුං පිණ්ඩාය ගච්ඡෙය්‍යා</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">දුබ්භික්ඛ</span></dt><dd>famine; scarcity of alms-food</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ද්වීහිතික</span></dt><dd>hard to survive in; difficult to live in</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සෙතට්ඨික</span></dt><dd>strewn with bleached bones (lit. with white bones)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සලාකාවුත්ත</span></dt><dd>with withered crops (lit. straw sown)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උඤ්ඡ</span></dt><dd>gleanings; food gathered for subsistence</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අස්සවාණිජ</span></dt><dd>horse dealer; horse trader</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අස්සමණ්ඩලිකා</span></dt><dd>horse-pen; exercise-ring</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පත්ථපත්ථපුලක</span></dt><dd>portion by portion of barley</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උදුක්ඛල</span></dt><dd>mortar</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අත්ථසංහිත</span></dt><dd>beneficial (lit. connected with benefit)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සෙතුඝාත</span></dt><dd>destruction of the bridge; demolishing the connection (to)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඛුද්දමධු</span></dt><dd>honey from small bees</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පරිවත්තෙති</span></dt><dd>turns upside down; rolls over</dd></div>
+<div><dt><span class="bd-pali" lang="pi">විපල්ලාස</span></dt><dd>distortion; inverted perception; utter confusion</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උත්තරකුරු</span></dt><dd>name of the northern continent in Buddhist cosmology</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>In the famine at Verañjā the bhikkhus live on the horse dealers’ pulaka and the Blessed One praises them; he turns down Mahāmoggallāna’s offers to turn the earth over or take the Saṅgha to Uttarakuru.</p></div>
+<h4>Reading</h4><ul class="bd-readings">
+<li><span class="xb-type xb-reading" title="our interpretation">reading</span><span class="bd-t">pulaka: a kind of grain; DPD glosses patthapatthapulaka as “portion by portion of barley”.</span></li>
+</ul>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g3">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row" id="p16">
   <div class="gut"><a class="pn" href="#p16" aria-label="Paragraph 16">16</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>තෙන ඛො පන සමයෙන වෙරඤ්ජා දුබ්භික්ඛා හොති ද්වීහිතිකා සෙතට්ඨිකා සලාකාවුත්තා න සුකරා උඤ්ඡෙන පග්ගහෙන යාපෙතුං. තෙන ඛො පන සමයෙන උත්තරාපථකා (උත්තරාහකා (සී.)) අස්සවාණිජා (අස්සවණිජා (ක.)) පඤ්චමත්තෙහි අස්සසතෙහි වෙරඤ්ජං වස්සාවාසං උපගතා හොන්ති. තෙහි අස්සමණ්ඩලිකාසු භික්ඛූනං පත්ථපත්ථපුලකං (පත්ථපත්ථමූලකං (ක.)) පඤ්ඤත්තං හොති. භික්ඛූ පුබ්බණ්හසමයං නිවාසෙත්වා පත්තචීවරමාදාය වෙරඤ්ජං පිණ්ඩාය පවිසිත්වා පිණ්ඩං අලභමානා අස්සමණ්ඩලිකාසු පිණ්ඩාය චරිත්වා පත්ථපත්ථපුලකං ආරාමං ආහරිත්වා උදුක්ඛලෙ කොට්ටෙත්වා කොට්ටෙත්වා පරිභුඤ්ජන්ති. ආයස්මා පනානන්දො පත්ථපුලකං සිලායං පිසිත්වා භගවතො උපනාමෙති. තං භගවා පරිභුඤ්ජති.</p><p>අස්සොසි ඛො භගවා උදුක්ඛලසද්දං. ජානන්තාපි තථාගතා පුච්ඡන්ති, ජානන්තාපි න පුච්ඡන්ති; කාලං විදිත්වා පුච්ඡන්ති, කාලං විදිත්වා න පුච්ඡන්ති; අත්ථසංහිතං තථාගතා පුච්ඡන්ති, නො අනත්ථසංහිතං. අනත්ථසංහිතෙ සෙතුඝාතො තථාගතානං. ද්වීහි ආකාරෙහි බුද්ධා භගවන්තො භික්ඛූ පටිපුච්ඡන්ති – ධම්මං වා දෙසෙස්සාම, සාවකානං වා සික්ඛාපදං පඤ්ඤපෙස්සාමාති (පඤ්ඤාපෙස්සාමාති (සී. ස්‍යා.)). අථ ඛො භගවා ආයස්මන්තං ආනන්දං ආමන්තෙසි – ‘‘කිං නු ඛො සො, ආනන්ද, උදුක්ඛලසද්දො’’ති? අථ ඛො ආයස්මා ආනන්දො භගවතො එතමත්ථං ආරොචෙසි. ‘‘සාධු සාධු, ආනන්ද! තුම්හෙහි, ආනන්ද සප්පුරිසෙහි විජිතං. පච්ඡිමා ජනතා සාලිමංසොදනං අතිමඤ්ඤිස්සතී’’ති.</p></div>
@@ -400,6 +574,48 @@ h1,.sub{overflow-wrap:anywhere}
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>අථ ඛො ආයස්මා මහාමොග්ගල්ලානො (මහාමොග්ගලානො (ක.)) යෙන භගවා තෙනුපසඞ්කමි; උපසඞ්කමිත්වා භගවන්තං අභිවාදෙත්වා එකමන්තං නිසීදි. එකමන්තං නිසින්නො ඛො ආයස්මා මහාමොග්ගල්ලානො භගවන්තං එතදවොච – ‘‘එතරහි, භන්තෙ, වෙරඤ්ජා දුබ්භික්ඛා ද්වීහිතිකා සෙතට්ඨිකා සලාකාවුත්තා. න සුකරා උඤ්ඡෙන පග්ගහෙන යාපෙතුං. ඉමිස්සා, භන්තෙ, මහාපථවියා හෙට්ඨිමතලං සම්පන්නං – සෙය්‍යථාපි ඛුද්දමධුං අනීලකං එවමස්සාදං. සාධාහං, භන්තෙ, පථවිං පරිවත්තෙය්‍යං. භික්ඛූ පප්පටකොජං පරිභුඤ්ජිස්සන්තී’’ති. ‘‘යෙ පන තෙ, මොග්ගල්ලාන, පථවිනිස්සිතා පාණා තෙ කථං කරිස්සසී’’ති? ‘‘එකාහං, භන්තෙ, පාණිං අභිනිම්මිනිස්සාමි – සෙය්‍යථාපි මහාපථවී. යෙ පථවිනිස්සිතා පාණා තෙ තත්ථ සඞ්කාමෙස්සාමි. එකෙන හත්ථෙන පථවිං පරිවත්තෙස්සාමී’’ති. ‘‘අලං, මොග්ගල්ලාන, මා තෙ රුච්චි පථවිං පරිවත්තෙතුං. විපල්ලාසම්පි සත්තා පටිලභෙය්‍යු’’න්ති. ‘‘සාධු, භන්තෙ, සබ්බො භික්ඛුසඞ්ඝො උත්තරකුරුං පිණ්ඩාය ගච්ඡෙය්‍යා’’ති. ‘‘අලං, මොග්ගල්ලාන, මා තෙ රුච්චි සබ්බස්ස භික්ඛුසඞ්ඝස්ස උත්තරකුරුං පිණ්ඩාය ගමන’’න්ති.</p></div>
   <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>21. ඉක්බිති ආයුෂ්මත් වූ <b>මහමුගලන්</b> තෙරණුවෝ භාග්‍යවතුන් වහන්සේ වෙත එළඹ වැඳ පසෙක හුන්හ. පසෙක හුන් ආයුෂ්මත් මහමුගලන් තෙරණුවෝ භාග්‍යවතුන් වහන්සේ ට මෙපවත් සැළ කළහ: “වහන්ස, දැන් වේරඤ්ජා නුවර දුක සේ ලැබිය යුතු වූ භික්‍ෂාව ඇත්තේ ය. ජීවිතය පිළිබඳ ව දෙඅතෙකින් පැවැති සැක ඇත්තේය. තැන තැන විසුළ මිනීඇට ඇත්තේ ය. (නොහොත් වැළඳුනු සේතට්ඨිකා නම් සස්‍යරෝගය ඇත්තේය.) ලහ බෙදීමෙන් දිවි පවත්වන්නක් වෙයි. පිඬු සිඟීමෙන් ජීවත් වන්නට පහසු නොවන්නක් වෙයි. වහන්ස, මේ පොළොවේ යට පෙදෙස මිහිරිරසයෙන් සමෘද්ධ වෙයි. පිලවුන් නැති මීවදයක් යම් සේ ද, එමෙන් රසවත් වෙයි. වහන්ස, භික්‍ෂූහු පෘථිවිරසය වළඳත්වා’ යි මම් පොළොව පෙරළන්නෙම් නම් මැනැවි” යනු යි.</p><p>“මුගලන, යම් ඒ පොළොව ඇසුරු කළ ප්‍රාණීහු වෙද්ද, ඔවුනට කුමක් කරන්නෙහි ද?”</p><p>“වහන්ස, මම් පොළොව පමණ මහත් වූ එක් අත්ලක් මවන්නෙමි. පොළොව ඇසුරු කළ ඒ ප්‍රාණීන් එයට මාරු කරන්නෙමි. අනික් අතින් පොළොව පෙරළන්නෙමි.”</p><p>“මුගලන, නුසුදුසු ය. පොළොව පෙරැළීම තොපට රුචි නො වේවා. සත්ත්‍වයෝ චිත්තවිපර්‍ය්‍යාසයට පවා පැමිණෙන්නාහු ය.”</p><p>“වහන්ස, සියලු භික්‍ෂුසඞ්ඝ තෙමේ <b>උතුරුකුරු</b> දිවයිනට පිඬු පිණිස යන්නේ නම් මැනැවි.”</p><p>“මුගලන, නුසුදුසු ය. උතුරුකුරුදිවයිනට සියලු භික්‍ෂුසඞ්ඝයාගේ යෑම තොපට රුචි නො වේවා.”</p></div>
 </div>
+<p class="bd0"><span class="bd0-h">Sāriputta asks why the holy life lasted long under some Buddhas · §18–21</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g4">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g4" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">Sāriputta asks why the holy life lasted long under some Buddhas</strong></div>
+<h4>The main idea</h4><p class="bd-p">Sāriputta, in seclusion, wonders under which Buddhas the holy life did not last long and under which it did; the Blessed One names them (§18). Under Vipassī, Sikhī and Vessabhū it did not last, because they were disinclined to teach their disciples the Dhamma in detail, had little sutta, geyya and the rest, laid down no training rules and recited no Pātimokkha, like flowers on a board scattered by the wind for want of a thread (§19); under Kakusandha, Koṇāgamana and Kassapa it lasted, for the opposite reasons (§20). Sāriputta asks him to lay down training rules now; the Blessed One answers that the Teacher does so only when states that are a basis for the āsavas appear in the Saṅgha, and that the Saṅgha is still free of trouble, pure, its last bhikkhu a stream-enterer (§21).</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p18">§18</a></span><span class="bd-body"><span class="bd-t">Sāriputta, alone in seclusion, has the thought, and in the evening asks the Blessed One: under which Buddhas did the holy life not last long, under which did it last long? Under Vipassī, Sikhī and Vessabhū it did not; under Kakusandha, Koṇāgamana and Kassapa it did.</span> <span class="bd-pali" lang="pi">බ්‍රහ්මචරියං න චිරට්ඨිතිකං අහොසි</span></span></li>
+<li><span class="bd-n"><a href="#p19">§19</a></span><span class="bd-body"><span class="bd-t">Why not: those three Blessed Ones were disinclined to teach the Dhamma in detail to their disciples; they had little sutta, geyya, veyyākaraṇa, gāthā, udāna, itivuttaka, jātaka, abbhutadhamma and vedalla; no training rule was laid down for disciples, no Pātimokkha recited. When the Buddhas and the disciples awakened after them had passed away, the later disciples, of various names, clans, births and families, made the holy life disappear quickly.</span> <span class="bd-pali" lang="pi">අපඤ්ඤත්තං සාවකානං සික්ඛාපදං. අනුද්දිට්ඨං පාතිමොක්ඛං</span></span></li>
+<li><span class="bd-n"><a href="#p19">§19</a></span><span class="bd-body"><span class="bd-t">The simile: various flowers laid on a board, not held together by a thread, are scattered, blown about and destroyed by the wind, because they are not held together by a thread.</span> <span class="bd-pali" lang="pi">සුත්තෙන අසඞ්ගහිතානි තානි වාතො විකිරති විධමති විද්ධංසෙති</span></span></li>
+<li><span class="bd-n"><a href="#p19">§19</a></span><span class="bd-body"><span class="bd-t">Yet those Blessed Ones were not disinclined to advise their disciples by encompassing mind with mind. Once Vessabhū, in a frightening forest grove, so advised a Saṅgha of a thousand bhikkhus: “Think thus, not thus; attend thus, not thus; give up this, enter on this and dwell in it,” and their minds were freed from the āsavas without clinging. In that grove, whoever not free of lust entered it mostly had their hair stand on end.</span> <span class="bd-pali" lang="pi">සහස්සං භික්ඛුසඞ්ඝං චෙතසා චෙතො පරිච්ච ඔවදති අනුසාසති</span></span></li>
+<li><span class="bd-n"><a href="#p20">§20</a></span><span class="bd-body"><span class="bd-t">Why it lasted under Kakusandha, Koṇāgamana and Kassapa: they were not disinclined to teach in detail; they had much sutta, geyya and the rest; training rules were laid down and the Pātimokkha recited; so the later disciples kept the holy life a long time, like flowers on a board well held together by a thread, which the wind does not scatter.</span> <span class="bd-pali" lang="pi">තෙ තං බ්‍රහ්මචරියං චිරං දීඝමද්ධානං ඨපෙසුං</span></span></li>
+<li><span class="bd-n"><a href="#p21">§21</a></span><span class="bd-body"><span class="bd-t">Sāriputta rises, arranges his upper robe on one shoulder, raises his joined hands and says it is the time for the Blessed One to lay down training rules and recite the Pātimokkha, so that the holy life may endure long.</span> <span class="bd-pali" lang="pi">එතස්ස, භගවා, කාලො! එතස්ස, සුගත, කාලො</span></span></li>
+<li><span class="bd-n"><a href="#p21">§21</a></span><span class="bd-body"><span class="bd-t">“Wait, Sāriputta! The Tathāgata will know the time for it.” The Teacher does not lay down a training rule or recite the Pātimokkha until certain states that are a basis for the āsavas appear in the Saṅgha; then he does so, to ward off those very states.</span> <span class="bd-pali" lang="pi">තෙසංයෙව ආසවට්ඨානීයානං ධම්මානං පටිඝාතාය</span></span></li>
+<li><span class="bd-n"><a href="#p21">§21</a></span><span class="bd-body"><span class="bd-t">Those states do not appear until the Saṅgha has reached greatness of long standing, of size, of gain, or of learning; each is set out in the same words.</span> <span class="bd-pali" lang="pi">රත්තඤ්ඤුමහත්තං පත්තො හොති</span></span></li>
+<li><span class="bd-n"><a href="#p21">§21</a></span><span class="bd-body"><span class="bd-t">For the Saṅgha of bhikkhus is free of trouble and danger, without dark stains, pure, established in the essence; of these five hundred bhikkhus the last is a stream-enterer, not liable to the lower realms, certain, bound for awakening.</span> <span class="bd-pali" lang="pi">නිරබ්බුදො හි, සාරිපුත්ත, භික්ඛුසඞ්ඝො</span></span></li>
+</ul>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>Sāriputta’s question</b><span class="bd-t">Under which Buddhas did the holy life last long (§18)?</span> <span class="bd-pali" lang="pi">අථ ඛො ආයස්මතො සාරිපුත්තස්ස රහොගතස්ස පටිසල්ලීනස්ස</span></li>
+<li><b>Not lasting</b><span class="bd-t">Vipassī, Sikhī, Vessabhū: little taught, no rules, no Pātimokkha (§19).</span> <span class="bd-pali" lang="pi">කිලාසුනො අහෙසුං සාවකානං විත්ථාරෙන ධම්මං දෙසෙතුං</span></li>
+<li><b>The flowers</b><span class="bd-t">Scattered without a thread, kept with one (§19–20).</span> <span class="bd-pali" lang="pi">නානාපුප්ඵානි ඵලකෙ නික්ඛිත්තානි</span></li>
+<li><b>Lasting</b><span class="bd-t">Kakusandha, Koṇāgamana, Kassapa (§20).</span> <span class="bd-pali" lang="pi">බ්‍රහ්මචරියං චිරට්ඨිතිකං අහොසී</span></li>
+<li><b>The request</b><span class="bd-t">Sāriputta asks for training rules now (§21).</span> <span class="bd-pali" lang="pi">සාවකානං සික්ඛාපදං පඤ්ඤපෙය්‍ය</span></li>
+<li><b>Not yet</b><span class="bd-t">Rules come when states that are a basis for the āsavas appear; the Saṅgha is still pure (§21).</span> <span class="bd-pali" lang="pi">ආගමෙහි ත්වං, සාරිපුත්ත</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">පටිසල්ලීන</span></dt><dd>secluded; withdrawn into seclusion</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පරිවිතක්ක</span></dt><dd>reflection; train of thought</dd></div>
+<div><dt><span class="bd-pali" lang="pi">චිරට්ඨිතික</span></dt><dd>long lasting; enduring (lit. long standing)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කිලාසු</span></dt><dd>disinclined, making no effort (to)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අකිලාසු</span></dt><dd>tireless (lit. not tired)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සික්ඛාපද</span></dt><dd>training rule</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පාතිමොක්ඛ</span></dt><dd>(vinaya) precepts for Buddhist monastics</dd></div>
+<div><dt><span class="bd-pali" lang="pi">බුද්ධානුබුද්ධ</span></dt><dd>awakened following the Buddha</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අන්තරධාන</span></dt><dd>disappearing; vanishing</dd></div>
+<div><dt><span class="bd-pali" lang="pi">වනසණ්ඩ</span></dt><dd>forest grove; thicket of trees</dd></div>
+<div><dt><span class="bd-pali" lang="pi">භිංසනක</span></dt><dd>frightening; terrifying</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ආසවට්ඨානීය</span></dt><dd>serving as a basis for the āsavas</dd></div>
+<div><dt><span class="bd-pali" lang="pi">රත්තඤ්ඤුමහත්ත</span></dt><dd>greatness of long standing</dd></div>
+<div><dt><span class="bd-pali" lang="pi">නිරබ්බුද</span></dt><dd>without trouble; undisturbed</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සොතාපන්න</span></dt><dd>stream-enterer (lit. entered the current)</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>The holy life lasted under the Buddhas who taught in detail, laid down training rules and recited the Pātimokkha. Asked to do so now, the Blessed One says the Tathāgata lays down rules only when states that are a basis for the āsavas appear in the Saṅgha, and they have not yet.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g4">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row" id="p18">
   <div class="gut"><a class="pn" href="#p18" aria-label="Paragraph 18">18</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>අථ ඛො ආයස්මතො සාරිපුත්තස්ස රහොගතස්ස පටිසල්ලීනස්ස එවං චෙතසො පරිවිතක්කො උදපාදි – ‘‘කතමෙසානං ඛො බුද්ධානං භගවන්තානං බ්‍රහ්මචරියං න චිරට්ඨිතිකං අහොසි; කතමෙසානං බුද්ධානං භගවන්තානං බ්‍රහ්මචරියං චිරට්ඨිතිකං අහොසී’’ති? අථ ඛො ආයස්මා සාරිපුත්තො සායන්හසමයං (සායණ්හසමයං (සී.)) පටිසල්ලානා වුට්ඨිතො යෙන භගවා තෙනුපසඞ්කමි; උපසඞ්කමිත්වා භගවන්තං අභිවාදෙත්වා එකමන්තං නිසීදි. එකමන්තං නිසින්නො ඛො ආයස්මා සාරිපුත්තො භගවන්තං එතදවොච – ‘‘ඉධ මය්හං, භන්තෙ, රහොගතස්ස පටිසල්ලීනස්ස එවං චෙතසො පරිවිතක්කො උදපාදි – ‘කතමෙසානං ඛො බුද්ධානං භගවන්තානං බ්‍රහ්මචරියං න චිරට්ඨිතිකං අහොසි, කතමෙසානං බුද්ධානං භගවන්තානං බ්‍රහ්මචරියං චිරට්ඨිතිකං අහොසී’ති. ‘කතමෙසානං නු ඛො, භන්තෙ, බුද්ධානං භගවන්තානං බ්‍රහ්මචරියං න චිරට්ඨිතිකං අහොසි, කතමෙසානං බුද්ධානං භගවන්තානං බ්‍රහ්මචරියං චිරට්ඨිතිකං අහොසී’’’ති?</p><p>‘‘භගවතො ච, සාරිපුත්ත, විපස්සිස්ස භගවතො ච සිඛිස්ස භගවතො ච වෙස්සභුස්ස බ්‍රහ්මචරියං න චිරට්ඨිතිකං අහොසි. භගවතො ච, සාරිපුත්ත, කකුසන්ධස්ස භගවතො ච කොණාගමනස්ස භගවතො ච කස්සපස්ස බ්‍රහ්මචරියං චිරට්ඨිතිකං අහොසී’’ති.</p></div>
@@ -420,6 +636,41 @@ h1,.sub{overflow-wrap:anywhere}
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>අථ ඛො ආයස්මා සාරිපුත්තො උට්ඨායාසනා එකංසං උත්තරාසඞ්ගං කරිත්වා යෙන භගවා තෙනඤ්ජලිං පණාමෙත්වා භගවන්තං එතදවොච – ‘‘එතස්ස, භගවා, කාලො! එතස්ස, සුගත, කාලො! යං භගවා සාවකානං සික්ඛාපදං පඤ්ඤපෙය්‍ය (පඤ්ඤාපෙය්‍ය (සී. ස්‍යා.)), උද්දිසෙය්‍ය පාතිමොක්ඛං, යථයිදං බ්‍රහ්මචරියං අද්ධනියං අස්ස චිරට්ඨිතික’’න්ති. ‘‘ආගමෙහි ත්වං, සාරිපුත්ත! ආගමෙහි ත්වං, සාරිපුත්ත! තථාගතොව තත්ථ කාලං ජානිස්සති. න තාව, සාරිපුත්ත, සත්ථා සාවකානං සික්ඛාපදං පඤ්ඤපෙති උද්දිසති (න උද්දිසති (සී.)) පාතිමොක්ඛං යාව න ඉධෙකච්චෙ ආසවට්ඨානීයා ධම්මා සඞ්ඝෙ පාතුභවන්ති. යතො ච ඛො, සාරිපුත්ත, ඉධෙකච්චෙ ආසවට්ඨානීයා ධම්මා සඞ්ඝෙ පාතුභවන්ති, අථ සත්ථා සාවකානං සික්ඛාපදං පඤ්ඤපෙති උද්දිස්සති පාතිමොක්ඛං තෙසංයෙව ආසවට්ඨානීයානං ධම්මානං පටිඝාතාය. න තාව, සාරිපුත්ත, ඉධෙකච්චෙ ආසවට්ඨානීයා ධම්මා සඞ්ඝෙ පාතුභවන්ති යාව න සඞ්ඝො රත්තඤ්ඤුමහත්තං පත්තො හොති. යතො ච ඛො, සාරිපුත්ත, සඞ්ඝො රත්තඤ්ඤුමහත්තං පත්තො හොති අථ ඉධෙකච්චෙ ආසවට්ඨානීයා ධම්මා සඞ්ඝෙ පාතුභවන්ති, අථ, සත්ථා සාවකානං සික්ඛාපදං පඤ්ඤපෙති උද්දිසති පාතිමොක්ඛං තෙසංයෙව ආසවට්ඨානීයානං ධම්මානං පටිඝාතාය. න තාව, සාරිපුත්ත, ඉධෙකච්චෙ ආසවට්ඨානීයා ධම්මා සඞ්ඝෙ පාතුභවන්ති, යාව න සඞ්ඝො වෙපුල්ලමහත්තං පත්තො හොති. යතො ච ඛො, සාරිපුත්ත, සඞ්ඝො වෙපුල්ලමහත්තං පත්තො හොති, අථ ඉධෙකච්චෙ ආසවට්ඨානීයා ධම්මා සඞ්ඝෙ පාතුභවන්ති, අථ සත්ථා සාවකානං සික්ඛාපදං පඤ්ඤපෙති උද්දිසති පාතිමොක්ඛං තෙසංයෙව ආසවට්ඨානීයානං ධම්මානං පටිඝාතාය. න තාව, සාරිපුත්ත, ඉධෙකච්චෙ ආසවට්ඨානීයා ධම්මා සඞ්ඝෙ පාතුභවන්ති, යාව න සඞ්ඝො ලාභග්ගමහත්තං පත්තො හොති. යතො ච ඛො, සාරිපුත්ත, සඞ්ඝො ලාභග්ගමහත්තං පත්තො හොති, අථ ඉධෙකච්චෙ ආසවට්ඨානීයා ධම්මා සඞ්ඝෙ පාතුභවන්ති, අථ සත්ථා සාවකානං සික්ඛාපදං පඤ්ඤපෙති උද්දිසති පාතිමොක්ඛං තෙසංයෙව ආසවට්ඨානීයානං ධම්මානං පටිඝාතාය. න තාව, සාරිපුත්ත, ඉධෙකච්චෙ ආසවට්ඨානීයා ධම්මා සඞ්ඝෙ පාතුභවන්ති, යාව න සඞ්ඝො බාහුසච්චමහත්තං පත්තො හොති. යතො ච ඛො, සාරිපුත්ත, සඞ්ඝො බාහුසච්චමහත්තං පත්තො හොති, අථ ඉධෙකච්චෙ ආසවට්ඨානීයා ධම්මා සඞ්ඝෙ පාතුභවන්ති, අථ සත්ථා සාවකානං සික්ඛාපදං පඤ්ඤපෙති උද්දිසති පාතිමොක්ඛං තෙසංයෙව ආසවට්ඨානීයානං ධම්මානං පටිඝාතාය. නිරබ්බුදො හි, සාරිපුත්ත, භික්ඛුසඞ්ඝො නිරාදීනවො අපගතකාළකො සුද්ධො සාරෙ පතිට්ඨිතො. ඉමෙසඤ්හි, සාරිපුත්ත, පඤ්චන්නං භික්ඛුසතානං යො පච්ඡිමකො භික්ඛු සො සොතාපන්නො අවිනිපාතධම්මො නියතො සම්බොධිපරායණො’’ති.</p></div>
   <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>34. ඉක්බිති ආයුෂ්මත් <b>සැරියුත්</b> තෙරණුවෝ පොරෝණය එකස් කොට පෙරෙව භාග්‍යවතුන් වහන්සේ දෙසට ඇඳිලි බැඳ භාග්‍යවතුන් වහන්සේට මෙය සැළ කළහ. “භාග්‍යවතුන් වහන්ස, යම් හෙයෙකින් මේ ශාසනය දිගුකල් පවත්නක්, බොහෝ කල් පවත්නක් වන්නේ ද, එසේ භාග්‍යවතුන් වහන්සේ ශ්‍රාවකයන්ට ශික්‍ෂාපද පනවන සේක්වා. පාමොක් උදෙසන සේක්වා. භාග්‍යවතුන් වහන්ස, මෙය එයට කල් වෙයි. සුගතයන් වහන්ස, මෙය එයට කල් වෙයි.”</p><p>35. “ශාරීපුත්‍රයෙනි, බලාපොරොත්තු වවු. ශාරීපුත්‍රයෙනි, බලාපොරොත්තු වවු. තථාගත තෙමේ ම එයට කල් දන්නේ ය. ශාරීපුත්‍රයෙනි, යම් තාක් මේ ශාසනයෙහි ආස්‍රවයන් ඉපද සිටීමට ආධාර වූ ඇතැම් ධර්‍මයෝ සඞ්ඝයා කෙරෙහි නො පහළ වෙද්ද, ඒ තාක් ශාස්තෘ තෙමේ ශ්‍රාවකයන්ට සිකපද නො පණවයි, පාමොක් නො උදෙසයි. ශාරීපුත්‍රයෙනි, යම් කලෙක වනාහි මේ ශාසනයෙහි ඇතැම් ආස්‍රවස්ථානීයධර්‍මයෝ සඞ්ඝයා කෙරෙහි පහළ වෙද්ද, එකල්හි ශාස්තෘ තෙමේ එම ආස්‍රවස්ථානීය ධර්‍මයන් නැසීම පිණිස ශ්‍රාවකයන්ට සිකපද පණවයි, පාමොක් උදෙසයි.</p><p>36. ශාරීපුත්‍රයෙනි, සඞ්ඝ තෙමේ යම් තාක් චිරරාත්‍රයන්ගෙන් මහත් බවට නො පැමිණියේ වේ ද, ඒ තාක් මේ ශාසනයෙහි ඇතැම් ආස්‍රවස්ථානීයධර්‍මයෝ නො පහළ වෙත්. ශාරීපුත්‍රයෙනි, යම් කලෙක සඞ්ඝ තෙමේ චිරරාත්‍රයන්ගෙන් මහත්‍වයට පැමිණියේ වේ ද, මේ ශාසනයෙහි ඇතැම් ආස්‍රවස්ථානීයධර්‍මයෝ සඞ්ඝයා කෙරෙහි පහළ වෙත් ද, එකල්හි ශාස්තෘ තෙමේ ඒ ආස්‍රවස්ථානීයධර්‍මයන් නැසීම පිණිස ශ්‍රාවකයන්ට සිකපද පණවයි, පාමොක් උදෙසයි.</p><p>37. ශාරීපුත්‍රයෙනි, සඞ්ඝ තෙමේ යම් තාක් ස්ථවිර මද්ධ්‍යම නවක වශයෙන් විපුලත්‍වයට මහත්ත්‍වයට නො පැමිණියේ වේ ද, ඒ තාක් මේ ශාසනයෙහි සඞ්ඝයා කෙරෙහි ඇතැම් ආස්‍රවස්ථානීයධර්‍මයෝ නො පහළ වෙත්. ශාරීපුත්‍රයෙනි, යම් කලෙක සඞ්ඝ තෙමේ විපුලත්‍වයට මහත්ත්‍වයට පැමිණියේ වේ ද, එකල්හි මේ ශාසනයෙහි සඞ්ඝයා කෙරෙහි ඇතැම් ආස්‍රවස්ථානීයධර්‍මයෝ පහළ වෙත්. එකල්හි ශාස්තෘ තෙමේ එ ම ආස්‍රවස්ථානීය ධර්‍ම නැසීම පිණිස ශ්‍රාවකයන්ට සිකපද පණවයි, පාමොක් උදෙසයි.</p><p>38. ශාරීපුත්‍රයෙනි, යම් තාක් සඞ්ඝ තෙමේ ලාභයෙන් මහත් බවට නො පැමිණියේ වේ ද, ඒ තාක් මේ ශාසනයෙහි සඞ්ඝයා කෙරෙහි ඇතැම් ආස්‍රවස්ථානීයධර්‍මයෝ නො පහළ වෙත්. ශාරීපුත්‍රයෙනි, යම් කලෙක සඞ්ඝ තෙමේ ලාභයෙන් මහත්බවට පැමිණියේ වේ ද, එකල්හි මේ ශාසනයෙහි සඞ්ඝයා කෙරෙහි ඇතැම් ආස්‍රවස්ථානීයධර්‍මයෝ පහළ වෙත්. ඉක්බිති ශාස්තෘ තෙමේ එ ම ආස්‍රවස්ථානීය ධර්‍ම නැසීම පිණිස ශ්‍රාවකයන්ට සිකපද පණවයි, පාමොක් උදෙසයි.</p><p>39. ශාරීපුත්‍රයෙනි, යම් තාක් සඞ්ඝ තෙමේ බහුශ්‍රැතියෙන් මහත් බවට නො පැමිණියේ වේ ද, ඒ තාක් මේ ශාසනයෙහි සඞ්ඝයා කෙරෙහි ඇතැම් ආස්‍රවස්ථානීයධර්‍මයෝ නො පහළ වෙත්. ශාරීපුත්‍රයෙනි, යම් කලෙක සඞ්ඝ තෙමේ බොහෝ උගත්බවට පැමිණියේ වේ ද, එකල්හි මේ ශාසනයෙහි සඞ්ඝයා කෙරෙහි ඇතැම් ආස්‍රවස්ථානීයධර්‍මයෝ පහළ වෙත්. එකල්හි ශාස්තෘ තෙමේ එ ම ආස්‍රවස්ථානීය ධර්‍ම නැසීම පිණිස ශ්‍රාවකයන්ට සිකපද පණවයි, පාමොක් උදෙසයි.</p><p>40. ශාරීපුත්‍රයෙනි, භික්‍ෂුසඞ්ඝ තෙමේ නිරර්බුද ය, නිදොස් ය, දුසිල් මහණුන්ගෙන් තොර ය, පිරිසුදු ය, සිල් ආදි සරුදහම්හි පිහිටියේ ය. ශාරීපුත්‍රයෙනි, මේ පන්සියක් මහණුන් අතුරෙන් යම් පැසුළු මහණෙක් වේ ද, හෙතෙමේ සෝවන් ය, අපායෙහි නො හෙනසුලු ය, නිවණට නියත ය, සම්බෝධිය ම පිහිට කොට ඇත්තේ ය”යි භාග්‍යවතුන් වහන්සේ වදාළ සේක.</p></div>
 </div>
+<p class="bd0"><span class="bd0-h">Taking leave of the brahmin and leaving Verañjā · §22–23</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g5">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g5" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">Taking leave of the brahmin and leaving Verañjā</strong></div>
+<h4>The main idea</h4><p class="bd-p">It is the custom of Tathāgatas not to set out on a journey without taking leave of those who invited them for the rains, so the Blessed One goes with Ānanda to take leave of the brahmin Verañja. The brahmin says the gift has not been given, and invites him and the Saṅgha for the next day’s meal (§22). He serves them, gives the Blessed One the three robes and each bhikkhu a pair of cloths; the Blessed One leaves Verañjā and goes by Payāgapatiṭṭhāna, across the Ganges, to Bārāṇasī and then by stages to Vesālī, where he stays in the Great Wood (§23).</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p22">§22</a></span><span class="bd-body"><span class="bd-t">The Blessed One to Ānanda: it is the custom of Tathāgatas that they do not set out on a journey through the country without taking leave of those at whose invitation they spent the rains. “Come, Ānanda, let us take leave of the brahmin Verañja.”</span> <span class="bd-pali" lang="pi">ආචිණ්ණං ඛො පනෙතං, ආනන්ද, තථාගතානං</span></span></li>
+<li><span class="bd-n"><a href="#p22">§22</a></span><span class="bd-body"><span class="bd-t">With Ānanda as his attendant bhikkhu he goes to the brahmin’s house and sits on the seat prepared; he tells the brahmin that they spent the rains at his invitation, take leave of him and wish to set out.</span> <span class="bd-pali" lang="pi">අපලොකෙම තං, ඉච්ඡාම මයං ජනපදචාරිකං</span></span></li>
+<li><span class="bd-n"><a href="#p22">§22</a></span><span class="bd-body"><span class="bd-t">The brahmin: it is true, but the gift was not given; not that it was lacking or that he did not wish to give, but household life has much to do. He invites the Blessed One and the Saṅgha of bhikkhus for the meal the next day, and the Blessed One consents by silence and, having instructed, roused, fired and gladdened him with a talk on the Dhamma, leaves.</span> <span class="bd-pali" lang="pi">යො දෙය්‍යධම්මො සො න දින්නො</span></span></li>
+<li><span class="bd-n"><a href="#p23">§23</a></span><span class="bd-body"><span class="bd-t">Next morning the brahmin serves the Saṅgha headed by the Buddha with fine food by his own hand; when the Blessed One has eaten he clothes him with the three robes and each bhikkhu with a pair of cloths. The Blessed One again instructs him with a talk on the Dhamma and leaves.</span> <span class="bd-pali" lang="pi">එකමෙකඤ්ච භික්ඛුං එකමෙකෙන දුස්සයුගෙන අච්ඡාදෙසි</span></span></li>
+<li><span class="bd-n"><a href="#p23">§23</a></span><span class="bd-body"><span class="bd-t">Having stayed at Verañjā as long as he liked, the Blessed One, without going to Soreyya, Saṅkassa and Kaṇṇakujja, goes to Payāgapatiṭṭhāna, crosses the river Ganges there and arrives at Bārāṇasī; from there he goes on tour to Vesālī and stays there in the Great Wood, in the hall with the peaked roof. So ends the Verañja section (bhāṇavāra).</span> <span class="bd-pali" lang="pi">තත්‍ර සුදං භගවා වෙසාලියං විහරති මහාවනෙ කූටාගාරසාලායන්ති</span></span></li>
+</ul>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>The custom</b><span class="bd-t">Tathāgatas take leave of those who invited them for the rains (§22).</span> <span class="bd-pali" lang="pi">ආචිණ්ණං ඛො පනෙතං</span></li>
+<li><b>Taking leave</b><span class="bd-t">The Blessed One and Ānanda at the brahmin’s house (§22).</span> <span class="bd-pali" lang="pi">පච්ඡාසමණෙන</span></li>
+<li><b>The invitation</b><span class="bd-t">The gift not yet given; a meal for the next day (§22).</span> <span class="bd-pali" lang="pi">ස්වාතනාය භත්තං</span></li>
+<li><b>The meal and the robes</b><span class="bd-t">Three robes for the Blessed One, a pair of cloths for each bhikkhu (§23).</span> <span class="bd-pali" lang="pi">තිචීවරෙන අච්ඡාදෙසි</span></li>
+<li><b>The journey</b><span class="bd-t">By Payāgapatiṭṭhāna and Bārāṇasī to Vesālī (§23).</span> <span class="bd-pali" lang="pi">යෙන වෙසාලී තෙන චාරිකං පක්කාමි</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">ආචිණ්ණ</span></dt><dd>custom; practice</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අපලොකෙති</span></dt><dd>obtains permission (from); gives notice (to); takes leave</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ජනපදචාරිකා</span></dt><dd>walking tour of the country</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පච්ඡාසමණ</span></dt><dd>monk who walks behind; accompanying monk</dd></div>
+<div><dt><span class="bd-pali" lang="pi">නිමන්තිත</span></dt><dd>invited</dd></div>
+<div><dt><span class="bd-pali" lang="pi">වස්සංවුට්ඨ</span></dt><dd>who had spent the rains retreat</dd></div>
+<div><dt><span class="bd-pali" lang="pi">දෙය්‍යධම්ම</span></dt><dd>gift; offering (lit. matter to be given)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඝරාවාස</span></dt><dd>household life</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ස්වාතන</span></dt><dd>of tomorrow</dd></div>
+<div><dt><span class="bd-pali" lang="pi">තිචීවර</span></dt><dd>set of three robes</dd></div>
+<div><dt><span class="bd-pali" lang="pi">දුස්සයුග</span></dt><dd>pair of garments; set of cloth</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අච්ඡාදෙති</span></dt><dd>clothes; gives clothes (to)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">යථාභිරන්තං</span></dt><dd>as long as one likes</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>At the end of the rains the Blessed One takes leave of the brahmin Verañja, as is the Tathāgatas’ custom; the brahmin, saying his gift was not yet given, serves the Saṅgha a meal and gives robes and cloths, and the Blessed One travels on to Vesālī.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g5">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row" id="p22">
   <div class="gut"><a class="pn" href="#p22" aria-label="Paragraph 22">22</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>අථ ඛො භගවා ආයස්මන්තං ආනන්දං ආමන්තෙසි – ‘‘ආචිණ්ණං ඛො පනෙතං, ආනන්ද, තථාගතානං යෙහි නිමන්තිතා වස්සං වසන්ති, න තෙ අනපලොකෙත්වා ජනපදචාරිකං පක්කමන්ති. ආයාමානන්ද, වෙරඤ්ජං බ්‍රාහ්මණං අපලොකෙස්සාමා’’ති. ‘‘එවං භන්තෙ’’ති ඛො ආයස්මා ආනන්දො භගවතො පච්චස්සොසි. අථ ඛො භගවා නිවාසෙත්වා පත්තචීවරමාදාය ආයස්මතා ආනන්දෙන පච්ඡාසමණෙන යෙන වෙරඤ්ජස්ස බ්‍රාහ්මණස්ස නිවෙසනං තෙනුපසඞ්කමි; උපසඞ්කමිත්වා පඤ්ඤත්තෙ ආසනෙ නිසීදි. අථ ඛො වෙරඤ්ජො බ්‍රාහ්මණො යෙන භගවා තෙනුපසඞ්කමි; උපසඞ්කමිත්වා භගවන්තං අභිවාදෙත්වා එකමන්තං නිසීදි. එකමන්තං නිසින්නං ඛො වෙරඤ්ජං බ්‍රාහ්මණං භගවා එතදවොච – ‘‘නිමන්තිතම්හ තයා, බ්‍රාහ්මණ, වස්සංවුට්ඨා (වස්සංවුත්ථා (සී. ස්‍යා. ක.)), අපලොකෙම තං, ඉච්ඡාම මයං ජනපදචාරිකං පක්කමිතු’’න්ති. ‘‘සච්චං, භො ගොතම, නිමන්තිතත්ථ මයා වස්සංවුට්ඨා; අපි ච, යො දෙය්‍යධම්මො සො න දින්නො. තඤ්ච ඛො නො අසන්තං, නොපි අදාතුකම්‍යතා, තං කුතෙත්ථ ලබ්භා බහුකිච්චා ඝරාවාසා බහුකරණීයා. අධිවාසෙතු මෙ භවං ගොතමො ස්වාතනාය භත්තං සද්ධිං භික්ඛුසඞ්ඝෙනා’’ති. අධිවාසෙසි භගවා තුණ්හීභාවෙන. අථ ඛො භගවා වෙරඤ්ජං බ්‍රාහ්මණං ධම්මියා කථාය සන්දස්සෙත්වා සමාදපෙත්වා සමුත්තෙජෙත්වා සම්පහංසෙත්වා උට්ඨායාසනා පක්කාමි. අථ ඛො වෙරඤ්ජො බ්‍රාහ්මණො තස්සා රත්තියා අච්චයෙන සකෙ නිවෙසනෙ පණීතං ඛාදනීයං භොජනීයං පටියාදාපෙත්වා භගවතො කාලං ආරොචාපෙසි – ‘‘කාලො, භො ගොතම, නිට්ඨිතං භත්ත’’න්ති.</p></div>
@@ -490,6 +741,30 @@ h1,.sub{overflow-wrap:anywhere}
     var id=location.hash.slice(1);if(!id)return;var el=document.getElementById(id);
     if(el&&el.classList.contains("anc")){var r=el.closest(".row");if(r)r.classList.add("hit");}}
   window.addEventListener("hashchange",hit);hit();
+})();
+</script>
+<script>
+(function(){
+  var K="kn-bd-shown",chips=document.querySelectorAll(".bd-chip"),tog=document.getElementById("bd-toggle");
+  function panel(b){return document.getElementById(b.getAttribute("aria-controls"));}
+  function open(b,on){var s=panel(b);if(!s)return;b.setAttribute("aria-expanded",String(on));s.hidden=!on;}
+  chips.forEach(function(b){open(b,false);b.addEventListener("click",function(){open(b,b.getAttribute("aria-expanded")!=="true");});});
+  document.querySelectorAll(".bd-close").forEach(function(c){c.addEventListener("click",function(){
+    var id=c.getAttribute("aria-controls");chips.forEach(function(b){if(b.getAttribute("aria-controls")===id){open(b,false);b.focus();}});});});
+  if(tog){
+    function set(on){document.body.classList.toggle("bd-off",!on);tog.setAttribute("data-on",String(on));
+      tog.textContent=on?"Hide English guides":"Show English guides";if(!on)chips.forEach(function(b){open(b,false);});}
+    var v=true;try{v=localStorage.getItem(K)!=="0";}catch(e){}
+    set(v);
+    tog.addEventListener("click",function(){var on=tog.getAttribute("data-on")!=="true";set(on);try{localStorage.setItem(K,on?"1":"0");}catch(e){}});
+  }
+  /* key words wider than the word column put their meaning on the next line, in the meanings column; measured when a
+     panel opens, when the fonts arrive and when the window changes size */
+  var gl=document.querySelectorAll(".bd-gloss dt");
+  function fit(dt){var m=parseFloat(getComputedStyle(dt).minWidth)||0,w=dt.getBoundingClientRect().width;
+    if(w>0)dt.parentNode.classList.toggle("wrap",w>m+1);}
+  if(window.ResizeObserver){var ro=new ResizeObserver(function(es){es.forEach(function(e){fit(e.target);});});
+    gl.forEach(function(d){ro.observe(d);});}else gl.forEach(fit);
 })();
 </script>
 <script id="ux-nav-js">

@@ -1,0 +1,79 @@
+{
+ "id": "2-g6",
+ "book": "prj",
+ "page": 2,
+ "section": "g6",
+ "paras": ["51", "54"],
+ "title": "Santhatabhāṇavāro",
+ "titleEnglish": "Renouncing the training, and not renouncing it",
+ "reviewed": true,
+ "mainIdea": "How a declaration of weakness is also a renouncing of the training (§51–53), and how the training is not renounced (§54). A bhikkhu, discontented and wishing to leave the state of a recluse, says and makes known “I renounce the Buddha” or any of the other things named, or “Consider me a householder” and the like (§51); or “Enough of the Buddha for me”, “What is the Buddha to me?”, “I have no need of the Buddha”, “I am well freed from the Buddha” (§52); or says it by any other synonyms of these (§53). Then the training is renounced. It is not renounced when the one who speaks, or the one he speaks before, is in no state to make or receive it, when it is said in fun or as a cry, or when it is not made heard as it should be (§54).",
+ "items": [
+  {
+   "text": "The question: how is there both a declaration of weakness and a renouncing of the training? A bhikkhu, discontented, dissatisfied, wishing to fall away from the recluse’s state, troubled, ashamed and disgusted by being a bhikkhu, longing to be a householder … (in short) … longing to be not a son of the Sakyan, says and makes known “I renounce the Buddha”.",
+   "pali": "buddhaṃ paccakkhāmīti vadati viññāpeti",
+   "paras": "51"
+  },
+  {
+   "text": "Or in the same state he says and makes known that he renounces the Dhamma, the Saṅgha, the training, the discipline, the Pātimokkha, the recitation, the preceptor, the teacher, the co-resident, the student, one who has the same preceptor, one who has the same teacher, a fellow in the holy life.",
+   "pali": "sabrahmacāriṃ paccakkhāmīti vadati viññāpeti",
+   "paras": "51"
+  },
+  {
+   "text": "Or he says and makes known “Consider me a householder”, a lay follower, a monastery attendant, a novice, a member of another sect, a disciple of another sect, not a recluse, not a son of the Sakyan. Each of these is both a declaration of weakness and a renouncing of the training.",
+   "pali": "gihīti maṃ dhārehīti vadati viññāpeti",
+   "paras": "51"
+  },
+  {
+   "text": "Or he says and makes known, of the Buddha and the rest down to the fellows in the holy life (in short): “Enough of … for me”, “What is … to me?”, “I have no need of …”, “I am well freed from …”. These too are both.",
+   "pali": "sumuttāhaṃ buddhenāti vadati viññāpeti",
+   "paras": "52"
+  },
+  {
+   "text": "Or whatever other synonyms there are for the Buddha, the Dhamma and the rest of the twenty-two, down to “not a son of the Sakyan”: he says and makes known it by those aspects, attributes and signs. So there is both a declaration of weakness and a renouncing of the training.",
+   "pali": "tehi ākārehi tehi liṅgehi tehi nimittehi vadati viññāpeti",
+   "paras": "53"
+  },
+  {
+   "text": "The question: how is the training not renounced? By those same aspects, attributes and signs by which it is renounced: if one who is insane renounces it, or renounces it in the presence of one who is insane; so too one whose mind is deranged and one overcome by pain, either way; or in the presence of a deity, or in the presence of an animal: the training is not renounced.",
+   "pali": "ummattako sikkhaṃ paccakkhāti, apaccakkhātā hoti sikkhā",
+   "paras": "54"
+  },
+  {
+   "text": "If he renounces it in the presence of one who does not understand him (one who speaks an Indo-Aryan language before a barbarian, a barbarian before one who speaks an Indo-Aryan language, or either before one of his own kind) and the other does not understand: not renounced.",
+   "pali": "so ca na paṭivijānāti, apaccakkhātā hoti sikkhā",
+   "paras": "54"
+  },
+  {
+   "text": "If he renounces it in fun, or as a cry; if, not wishing to make it heard, he makes it heard; if, wishing to make it heard, he does not; if he makes it heard to one who does not understand; if he does not make it heard to one who understands; or if he does not make it heard at all: the training is not renounced.",
+   "pali": "Sabbaso vā pana na sāveti, apaccakkhātā hoti sikkhā",
+   "paras": "54"
+  }
+ ],
+ "flow": [
+  {"step": "The state of mind", "text": "Discontented, wishing to leave, longing to be a householder (§51).", "pali": "ukkaṇṭhito anabhirato sāmaññā cavitukāmo"},
+  {"step": "“I renounce …”", "text": "The Buddha and thirteen more; “Consider me …” eight ways (§51).", "pali": "buddhaṃ paccakkhāmīti"},
+  {"step": "Other phrasings", "text": "“Enough of”, “What is … to me”, “no need of”, “well freed from” (§52).", "pali": "alaṃ me buddhenāti"},
+  {"step": "Synonyms", "text": "Any other synonyms, by those aspects, attributes and signs (§53).", "pali": "Yāni vā panaññānipi atthi buddhavevacanāni"},
+  {"step": "Not renounced", "text": "The insane, deranged or one in pain, or before them, a deity or an animal; one not understood (§54).", "pali": "apaccakkhātā hoti sikkhā"},
+  {"step": "Not made heard", "text": "In fun, as a cry, not as he wished, to one who does not understand, or not at all (§54).", "pali": "Davāya sikkhaṃ paccakkhāti"}
+ ],
+ "glossary": [
+  {"pali": "ukkaṇṭhita", "meaning": "dissatisfied; fed up"},
+  {"pali": "anabhirata", "meaning": "discontented; not delighting (in the holy life)"},
+  {"pali": "cavitukāma", "meaning": "wanting to fall away (from); wishing to leave"},
+  {"pali": "aṭṭīyamāna", "meaning": "being troubled (by)"},
+  {"pali": "jigucchamāna", "meaning": "being disgusted (by)"},
+  {"pali": "paccakkhāti", "meaning": "renounces; disavows (lit. speaks against)"},
+  {"pali": "viññāpeti", "meaning": "makes known; communicates (to)"},
+  {"pali": "buddhavevacana", "meaning": "synonym for the Buddha"},
+  {"pali": "liṅga", "meaning": "characteristic; attribute"},
+  {"pali": "apaccakkhāta", "meaning": "not renounced"},
+  {"pali": "milakkha", "meaning": "barbarian; non-Indo-Aryan speaker"},
+  {"pali": "ariyaka", "meaning": "who speaks an Indo-Aryan language"},
+  {"pali": "davāya", "meaning": "for fun"},
+  {"pali": "sāveti", "meaning": "makes heard; declares (lit. causes to hear)"},
+  {"pali": "viññū", "meaning": "one who understands"}
+ ],
+ "inShort": "The training is renounced when a discontented bhikkhu says and makes known, by any of these words or their synonyms, that he renounces the Buddha and the rest or wishes to be taken as a householder and the like; it is not renounced when either party is insane, deranged, in pain, a deity or an animal, when he is not understood, or when it is said in fun or as a cry, or not made heard as meant."
+}

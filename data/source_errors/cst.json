@@ -2209,6 +2209,40 @@
    "status": "waiting",
    "found": "2026-12-08",
    "reported": null
+  },
+  {
+   "id": "CST-131",
+   "cst": "71",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Paṭhamapārājika, Vinītavatthu §71 (page 2)",
+   "given": "āpanno parājika’’nti",
+   "expected": "“pārājika’’nti”, as in every other case of the Vinītavatthu.",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "āpanno parājika’’nti"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-132",
+   "cst": "41",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Paṭhamapārājika, Makkaṭīvatthu §41 (page 2)",
+   "given": "bhagavato etamatthaṃ arocesuṃ",
+   "expected": "“ārocesuṃ”, as everywhere else.",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "etamatthaṃ arocesuṃ"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
   }
  ]
 }

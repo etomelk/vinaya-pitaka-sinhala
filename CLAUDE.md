@@ -334,6 +334,16 @@ below).
   their title, lede, summary and band; drafted by four agents and reviewed by four fresh ones (16 changes; the lead 1
   more: page 22's lede keeps the word-analysis's sense of cetāpeyya, “ask for”, §613). CST-116–130 logged. Next: the
   guides.
+- **Pārājikapāḷi (`prj`): guides, pages 1–3 done 2026-12-08** (autopilot): `data/divisions/prj.json` drawn for all
+  22 pages (the Verañjakaṇḍa and the rule pages above about 1,200 words of Pāli divided at their own turns and at CST's
+  section subheads, parts of about 250–1,050 words; pages 8, 9, 12, 14–17 one guide `g`; pages 19–22 one part per
+  rule heading; **109 guides in the book**), `BOOKS['prj']['guides_in_progress']` until all are done. 26 guides (the
+  Verañjakaṇḍa's five, the first pārājika's ten, the second's eleven), drafted by five agents and reviewed by five
+  fresh ones (about 60 changes, all narrowings or corrections; the lead checked the flagged points in the Pāli). A
+  unit's `title` is CST's section subhead where it falls under one (“Sudinnabhāṇavāro”, “Vinītavatthu”), as
+  `checkfile` requires. In the guides tapassī is “an ascetic” (tapanīya states abandoned, §9), apagabbha “free of the
+  womb”, §36's “ubho” “the two of them (ubho)”, §54's ravāya “as a cry”; §58's stages of consent are given as the
+  text sets them out. CST-131, CST-132 logged. Next: pages 4–9.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -505,4 +515,4 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
    ready: 15 pages, 125 guides, three maps; so is the Pācittiyapāḷi's bhikkhus' part: 12 pages, 109 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
    all 12 pages with guides and maps (finished 2026-12-08); next the Pārājikapāḷi (`prj`), then on through the sets.
-3. Source errors waiting: CST-001–130, TLK-001–009.
+3. Source errors waiting: CST-001–132, TLK-001–009.

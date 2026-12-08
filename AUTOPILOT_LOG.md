@@ -2078,3 +2078,52 @@ you wish.
 
 **Next.** `prj`, step `guides`, part 1: draw `data/divisions/prj.json` for all 22 pages, then up to 30 guides from
 page 1.
+
+## 2026-12-08 — Pārājikapāḷi (`prj`): guides, part 1 (divisions for all 22 pages; guides of pages 1–3)
+
+**Sources.** tipitaka-xml a397b37, tipitaka.lk ff1c05c, pitaka.lk-archive 59271ad; the data of bhi 1–15, pct 1–12 and
+prj 1–22 regenerated at the start: no change.
+
+**Divisions** (`data/divisions/prj.json`, drawn by the lead from every row's opening and word count): page 1 five parts
+(§1, 11, 16, 18, 22); page 2 ten (§24, 31, 37, 40, 45, 51, 55, 61, 67, 73; at CST's subheads Sudinnabhāṇavāra,
+Makkaṭīvatthu, Santhatabhāṇavāra, Vinītavatthu and inside them); page 3 eleven (§84, 87, 90, 93, 102, 114, 122, 132,
+142, 151, 157); page 4 seven; page 5 ten; pages 6, 7 and 13 four; pages 10 and 11 six; page 18 three; pages 8, 9, 12,
+14–17 (590–1,250 words) one guide `g`; pages 19–22 one per rule heading (2, 10, 10, 10). 109 guides; parts of 245–1,057
+words. `guides_in_progress` set. Three names sharpened after drafting (page 2 g5, page 3 g8, g9: what the units hold).
+
+**Guides.** 26 (`data/breakdowns/prj/1–3/`), drafted by five agents (one each: page 1; page 2 g1–5; page 2 g6–10;
+page 3 g1–7; page 3 g8–11; private scratch directories), every file passing `bd_vin.py checkfile`. `checkfile` wants
+a unit's `title` to be CST's section subhead where one stands over it (page 2: Sudinnabhāṇavāro, Makkaṭīvatthu,
+Santhatabhāṇavāro, Vinītavatthu; page 3 g8–11: Vinītavatthu), not the rule's heading: followed.
+
+**Independent reviews** (five fresh agents, `docs/REVIEW_BRIEF.md` §3; every change read by the lead):
+- Page 1, 15 changes: tapassī “an ascetic” (his explanation: tapanīya states abandoned), apagabbha “free of the womb”;
+  “eight terms of blame” → “eight further charges” (the text puts them as questions); the flow on the eight corrected
+  (three are what he teaches, one what he recoils from); §11 “alone” (ekova) for “first”; causal “through/from”
+  removed; §16 setughāta added; §19 the past Buddhas' little sutta, geyya …; §21 “nirabbudo …” for “not yet appeared”;
+  §23 the route by Payāgapatiṭṭhāna.
+- Page 2 g1–5, 14 changes: kalandaputta not “son of the village”; paggaha “handouts”; the friends win the consent
+  (§29); the mother has the gold heaped, the father uncovers it (§33–34); §34 nātikaḍḍheyyāsi restored; the third
+  request is for a seed (§35–36); §36 “the two of them (ubho)”; §38–39 appasāda “lack of faith”; §40 the bhikkhus
+  hide and watch.
+- Page 2 g6–10, 14 changes: ravāya “as a cry” (not “mere”); §51 thirteen after the Buddha (14 counted by script, the
+  lead); §58 consent given stage by stage as the text sets it, not “any moment”; §61 “in short”; §74–77 “lying down”,
+  the two wind-stiffened cases not made a rule; g10 inShort corrected (a body mostly eaten away is a thullaccaya).
+- Page 3 g1–7, 4 changes: §90 “gives the rule again” (not “final”); §92 “the earlier one”; §112 “I have not taken
+  it”; §118 “goods that have been brought”. Every grading of §85, 94–130 and the g7 table confirmed.
+- Page 3 g8–11, 19 changes: not every case has remorse; the rulings given in short stated once, after the last case
+  (§134, 143, 153: the compassion releases not made pārājika); §150 whose supporting family; §152 āmisa “a gift”; §155
+  no “all”; §158–159 no offence at all, §161 “no pārājika”; §157 not “gave”; §158 Upāli's ruling in the flow.
+- Left as they are: §131's bracketed “(khittacittassa vedanāṭṭassa)” (with CST's note) not in the guide's list of
+  non-offences; §113 rājagga “subject to the king's toll” (not in DPD, from the context); §76 “steps on her and pushes
+  her over”; §157 “sā” read as Thullanandā; §142 sakkhali “biscuits”.
+
+**Checks.** `bd_vin check` 0 problems; `check_site` BAD 0 (60 pages); `plant_test --pages=prj:2,prj:3` 22 of 22;
+Playwright, pages 1–3 at 1280 and 390 px with every guide open: no horizontal overflow (5, 10, 11 guides).
+
+**New source errors** (logged, not reported; counted once in the XML): CST-131 (§71 “āpanno parājika’’nti”), CST-132
+(§41 “etamatthaṃ arocesuṃ”). The drafters' §160 “orocesuṃ” is CST-070 already.
+
+**For the owner.** Nothing to decide.
+
+**Next.** `prj`, step `guides`, part 2: pages 4–9 (27 guides).

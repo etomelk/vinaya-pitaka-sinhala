@@ -1,0 +1,84 @@
+{
+ "id": "2-g8",
+ "book": "prj",
+ "page": 2,
+ "section": "g8",
+ "paras": ["61", "66"],
+ "title": "Santhatabhāṇavāro",
+ "titleEnglish": "Further cases with enemies, path and not-path, the non-offences",
+ "reviewed": true,
+ "mainIdea": "The cases of §58–60 are run through again where one or both are covered or uncovered (§61–62); then where the enemies bring the bhikkhu to the woman or other being and make him sit with his organ on her path (§63), covered or uncovered too (§64–65). The grading is the same throughout: consenting, a pārājika; with a body dead and mostly eaten away, a thullaccaya; not consenting, no offence. Enemies who are kings, thieves, rogues or uppaḷagandhas are to be expanded the same way (§65). Path into path, path into not-path, not-path into path is a pārājika; not-path into not-path a thullaccaya. Where one wrongs another who is asleep, both are to be expelled if the one who wakes consents, the defiler alone if he does not. Then the non-offences (§66).",
+ "items": [
+  {
+   "text": "Bhikkhus who are enemies bring a human woman to a bhikkhu and make her sit on his organ by any of the three paths, she covered and he not, she not and he covered, both covered, or both not. Consenting to the entering, being inside, staying and withdrawing: a pārājika … (in short) … not consenting: no offence.",
+   "pali": "santhatāya asanthatassa, asanthatāya santhatassa, santhatāya santhatassa, asanthatāya asanthatassa",
+   "paras": "61"
+  },
+  {
+   "text": "The woman’s states with covering as well: awake down to dead and mostly not eaten away (in short), a pārājika; dead and mostly eaten away, consenting, a thullaccaya; not consenting, no offence. The same for a non-human or animal female and the three kinds of hermaphrodite, with the states run through for the animal hermaphrodite.",
+   "pali": "Mataṃ yebhuyyena khāyitaṃ bhikkhussa santike ānetvā",
+   "paras": "61"
+  },
+  {
+   "text": "The same for the three kinds of paṇḍaka and of male, by two paths, covered or uncovered, with the states run through for the animal male: consenting, a pārājika, or a thullaccaya with one dead and mostly eaten away; not consenting, no offence.",
+   "pali": "manussapurisaṃ… amanussapurisaṃ… tiracchānagatapurisaṃ bhikkhussa santike ānetvā",
+   "paras": "62"
+  },
+  {
+   "text": "The other way round: the enemies bring the bhikkhu to a human woman and make him sit with his organ on her anus, vagina or mouth. Consenting, a pārājika; with her dead and mostly eaten away, a thullaccaya; not consenting, no offence. The same with every other being, the states run through for the animal male.",
+   "pali": "Bhikkhupaccatthikā bhikkhuṃ manussitthiyā santike ānetvā aṅgajātena vaccamaggaṃ",
+   "paras": "63"
+  },
+  {
+   "text": "The same again with one or both covered or uncovered, with the same grading.",
+   "pali": "santhatassa asanthatāya, asanthatassa santhatāya",
+   "paras": "64–65"
+  },
+  {
+   "text": "As the enemies who are bhikkhus have been set out in full, so are the others to be set out: enemies who are kings, thieves, rogues, uppaḷagandhas. In brief.",
+   "pali": "Yathā bhikkhupaccatthikā vitthāritā, evaṃ vitthāretabbā",
+   "paras": "65"
+  },
+  {
+   "text": "One puts path into path, path into not-path, or not-path into path: a pārājika. Not-path into not-path: a thullaccaya.",
+   "pali": "Amaggena amaggaṃ paveseti, āpatti thullaccayassa",
+   "paras": "66"
+  },
+  {
+   "text": "A bhikkhu wrongs a bhikkhu who is asleep: if the one who wakes consents, both are to be expelled; if he does not consent, the defiler is to be expelled. The same where a bhikkhu wrongs a sleeping sāmaṇera, a sāmaṇera a sleeping bhikkhu, a sāmaṇera a sleeping sāmaṇera.",
+   "pali": "paṭibuddho sādiyati, ubho nāsetabbā. Paṭibuddho na sādiyati, dūsako nāsetabbo",
+   "paras": "66"
+  },
+  {
+   "text": "No offence for one who does not know, for one who does not consent, for one who is insane, deranged, or overcome by pain, or for the first offender. The section on covering ends, and the summary verses of the decided cases follow.",
+   "pali": "Anāpatti ajānantassa, asādiyantassa, ummattakassa, khittacittassa, vedanāṭṭassa",
+   "paras": "66"
+  }
+ ],
+ "flow": [
+  {"step": "Covered or not", "text": "The cases with a woman and other beings brought to him, either covered or not (§61–62).", "pali": "santhatāya asanthatassa"},
+  {"step": "Brought to her", "text": "The bhikkhu brought to the woman or other being (§63).", "pali": "bhikkhuṃ manussitthiyā santike ānetvā"},
+  {"step": "Covered again", "text": "The same with covering (§64–65).", "pali": "santhatassa santhatāya"},
+  {"step": "Other enemies", "text": "Kings, thieves, rogues, uppaḷagandhas, in brief (§65).", "pali": "Rājapaccatthikā… corapaccatthikā"},
+  {"step": "Path and not-path", "text": "Three ways a pārājika, the fourth a thullaccaya (§66).", "pali": "Maggena amaggaṃ paveseti"},
+  {"step": "The sleeper", "text": "Both expelled if he consents on waking, else the defiler (§66).", "pali": "Bhikkhu suttabhikkhumhi vippaṭipajjati"},
+  {"step": "No offence", "text": "Not knowing, not consenting, the insane, deranged, in pain, the first offender (§66).", "pali": "Anāpatti ajānantassa"}
+ ],
+ "glossary": [
+  {"pali": "santhata", "meaning": "covered (with)"},
+  {"pali": "asanthata", "meaning": "not covered"},
+  {"pali": "rājapaccatthika", "meaning": "a king who is an enemy"},
+  {"pali": "corapaccatthika", "meaning": "a thief who is an enemy"},
+  {"pali": "dhuttapaccatthika", "meaning": "a rogue who is an enemy"},
+  {"pali": "vitthāretabba", "meaning": "to be set out in full"},
+  {"pali": "amagga", "meaning": "not a (sexual) path"},
+  {"pali": "vippaṭipajjati", "meaning": "does wrong (to)"},
+  {"pali": "paṭibuddha", "meaning": "woken up"},
+  {"pali": "dūsaka", "meaning": "one who defiles; corrupter"},
+  {"pali": "nāsetabba", "meaning": "to be expelled"},
+  {"pali": "asādiyanta", "meaning": "not consenting"},
+  {"pali": "vedanāṭṭa", "meaning": "afflicted with pain"},
+  {"pali": "ādikammika", "meaning": "(vinaya) the first offender"}
+ ],
+ "inShort": "Covered or not, whoever brings the two together, the bhikkhu who consents commits a pārājika (a thullaccaya with a body mostly eaten away), and one who does not consent commits none; not-path into not-path is a thullaccaya; there is no offence for one who does not know or does not consent, the insane, deranged, one in pain, or the first offender."
+}

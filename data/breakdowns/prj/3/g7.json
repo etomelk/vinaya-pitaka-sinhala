@@ -1,0 +1,305 @@
+{
+ "id": "3-g7",
+ "book": "prj",
+ "page": 3,
+ "section": "g7",
+ "paras": [
+  "122",
+  "131"
+ ],
+ "title": "2. Dutiyapārājikaṃ",
+ "titleEnglish": "Five and six factors that make the offence; the non-offences",
+ "reviewed": true,
+ "mainIdea": "The text sums up taking what is not given in sets of factors. With five factors (owned by another, known as owned by another, the requisite’s weight and value, the mind to steal present) taking is a pārājika, a thullaccaya or a dukkaṭa by the value (§122–124); likewise with six factors (not thought his own, not taken on trust, not a loan, weight and value, the mind to steal) (§125–127); where the thing is not owned by another but thought to be, every step is a dukkaṭa (§128–130). Then what is no offence (§131), the close of the first recitation section and the summary verses of the cases that follow.",
+ "items": [
+  {
+   "text": "Five factors, pārājika: it is owned by another; he perceives it as owned by another; the requisite is heavy, five māsakas or more; the mind to steal is present. Touches: a dukkaṭa; shakes: a thullaccaya; moves from its place: a pārājika.",
+   "pali": "garuko ca hoti parikkhāro, pañcamāsako vā atirekapañcamāsako vā",
+   "paras": "122"
+  },
+  {
+   "text": "Five factors, thullaccaya: the same, but the requisite is light, more than a māsaka and less than five. Touches: a dukkaṭa; shakes: a dukkaṭa; moves from its place: a thullaccaya.",
+   "pali": "lahuko ca hoti parikkhāro, atirekamāsako vā ūnapañcamāsako vā",
+   "paras": "123"
+  },
+  {
+   "text": "Five factors, dukkaṭa: the same, but the requisite is light, a māsaka or less. Touches, shakes, moves from its place: a dukkaṭa each.",
+   "pali": "māsako vā ūnamāsako vā",
+   "paras": "124"
+  },
+  {
+   "text": "Six factors, pārājika: he does not perceive it as his own; he does not take it on trust; it is not a temporary loan; the requisite is heavy, five māsakas or more; the mind to steal is present. Touches: a dukkaṭa; shakes: a thullaccaya; moves from its place: a pārājika.",
+   "pali": "Na ca sakasaññī, na ca vissāsaggāhī, na ca tāvakālikaṃ",
+   "paras": "125"
+  },
+  {
+   "text": "Six factors, thullaccaya: the same, but light, more than a māsaka and less than five: touches, a dukkaṭa; shakes, a dukkaṭa; moves from its place, a thullaccaya. Six factors, dukkaṭa: light, a māsaka or less: touches, shakes, moves: a dukkaṭa each.",
+   "pali": "Chahi ākārehi adinnaṃ ādiyantassa āpatti thullaccayassa",
+   "paras": "126–127"
+  },
+  {
+   "text": "Five factors, dukkaṭa: it is not owned by another, but he perceives it as owned by another, with the mind to steal present: whether the requisite is heavy and worth five māsakas or more, or light and worth more than a māsaka and less than five, or light and worth a māsaka or less, touching, shaking and moving from its place are a dukkaṭa each.",
+   "pali": "Na ca parapariggahitaṃ hoti, parapariggahitasaññī ca",
+   "paras": "128–130"
+  },
+  {
+   "text": "No offence: for one who perceives it as his own, in taking on trust, in a temporary loan, in what is owned by a peta, in what is owned by an animal, for one who perceives it as a rag-robe, for one who is insane, for the first offender.",
+   "pali": "Anāpatti sasaññissa, vissāsaggāhe, tāvakālike, petapariggahe, tiracchānagatapariggahe, paṃsukūlasaññissa",
+   "paras": "131"
+  },
+  {
+   "text": "The first recitation section on taking what is not given ends, and the summary verses of the cases decided follow.",
+   "pali": "Adinnādānamhi paṭhamabhāṇavāro niṭṭhito",
+   "paras": "131"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "The case",
+   "Touching",
+   "Shaking",
+   "Moving from its place"
+  ],
+  "rows": [
+   {
+    "label": "§122",
+    "cells": [
+     {
+      "text": "Five factors: owned by another, known as owned by another, a heavy requisite, five māsakas or more"
+     },
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "thullaccaya"
+     },
+     {
+      "text": "pārājika"
+     }
+    ]
+   },
+   {
+    "label": "§123",
+    "cells": [
+     {
+      "text": "The same five, but a light requisite, more than a māsaka and less than five"
+     },
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "thullaccaya"
+     }
+    ]
+   },
+   {
+    "label": "§124",
+    "cells": [
+     {
+      "text": "The same five, but a light requisite, a māsaka or less"
+     },
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "dukkaṭa"
+     }
+    ]
+   },
+   {
+    "label": "§125",
+    "cells": [
+     {
+      "text": "Six factors: not thought his own, not taken on trust, not a loan, a heavy requisite, five māsakas or more"
+     },
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "thullaccaya"
+     },
+     {
+      "text": "pārājika"
+     }
+    ]
+   },
+   {
+    "label": "§126",
+    "cells": [
+     {
+      "text": "The same six, but a light requisite, more than a māsaka and less than five"
+     },
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "thullaccaya"
+     }
+    ]
+   },
+   {
+    "label": "§127",
+    "cells": [
+     {
+      "text": "The same six, but a light requisite, a māsaka or less"
+     },
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "dukkaṭa"
+     }
+    ]
+   },
+   {
+    "label": "§128",
+    "cells": [
+     {
+      "text": "Not owned by another but thought to be; a heavy requisite, five māsakas or more"
+     },
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "dukkaṭa"
+     }
+    ]
+   },
+   {
+    "label": "§129",
+    "cells": [
+     {
+      "text": "Not owned by another but thought to be; a light requisite, more than a māsaka and less than five"
+     },
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "dukkaṭa"
+     }
+    ]
+   },
+   {
+    "label": "§130",
+    "cells": [
+     {
+      "text": "Not owned by another but thought to be; a light requisite, a māsaka or less"
+     },
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "dukkaṭa"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Five factors",
+   "text": "Owned by another, known so, weight, value, the mind to steal (§122–124).",
+   "pali": "Pañcahi ākārehi adinnaṃ ādiyantassa āpatti pārājikassa"
+  },
+  {
+   "step": "Six factors",
+   "text": "Not thought his own, not on trust, not a loan, weight, value, the mind to steal (§125–127).",
+   "pali": "Chahi ākārehi adinnaṃ ādiyantassa āpatti pārājikassa"
+  },
+  {
+   "step": "Value decides",
+   "text": "Five māsakas or more: pārājika on moving; more than one and less than five: thullaccaya; one or less: dukkaṭa (§122–127).",
+   "pali": "Ṭhānā cāveti, āpatti thullaccayassa"
+  },
+  {
+   "step": "Not owned",
+   "text": "Thought owned but not owned: a dukkaṭa at every step (§128–130).",
+   "pali": "Ṭhānā cāveti, āpatti dukkaṭassa"
+  },
+  {
+   "step": "No offence",
+   "text": "Own, trust, loan, a peta’s or an animal’s, rag-robe, the insane, the first offender (§131).",
+   "pali": "ummattakassa"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "parapariggahita",
+   "meaning": "owned by another"
+  },
+  {
+   "pali": "parapariggahitasaññī",
+   "meaning": "perceiving (it) as owned by another"
+  },
+  {
+   "pali": "garuka",
+   "meaning": "heavy; weighty"
+  },
+  {
+   "pali": "lahuka",
+   "meaning": "light"
+  },
+  {
+   "pali": "parikkhāra",
+   "meaning": "requisite; article"
+  },
+  {
+   "pali": "māsaka",
+   "meaning": "māsaka, a small coin"
+  },
+  {
+   "pali": "ūna",
+   "meaning": "less; short (of)"
+  },
+  {
+   "pali": "sakasaññī",
+   "meaning": "perceiving (it) as one’s own"
+  },
+  {
+   "pali": "vissāsaggāha",
+   "meaning": "taking on trust"
+  },
+  {
+   "pali": "tāvakālika",
+   "meaning": "temporary; on loan"
+  },
+  {
+   "pali": "petapariggaha",
+   "meaning": "owned by a peta"
+  },
+  {
+   "pali": "paṃsukūlasaññī",
+   "meaning": "perceiving (it) as a rag-robe; as discarded"
+  },
+  {
+   "pali": "ummattaka",
+   "meaning": "insane"
+  },
+  {
+   "pali": "ādikammika",
+   "meaning": "first offender"
+  }
+ ],
+ "inShort": "With the mind to steal, moving from its place a thing owned by another, known so, and worth five māsakas or more is a pārājika; a lower value, or a thing not in fact owned by another, lowers the offence; taking what one thinks one’s own, on trust, on loan, what a peta or an animal owns, or what one thinks a rag-robe is no offence."
+}
