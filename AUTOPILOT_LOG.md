@@ -1388,3 +1388,51 @@ edition's chosen reading): §348 a stray opening quotation mark; §343 a missing
 **For the owner.** Nothing to decide. The Bhikkhunīvibhaṅga still waits for your merge into `main`.
 
 **Next.** `pct`, step `guides`, part 4: pages 8–9 (22 guides); then 10–12 (13); then the maps.
+
+## 2026-12-08 — Pācittiyapāḷi (`pct`): guides, part 4 (22 guides, pages 8–9)
+
+**Sources.** tipitaka-xml, tipitaka.lk and pitaka.lk-archive as fetched by `setup.sh`; the data of bhi 1–15 and pct
+1–12 regenerated at the start: no change.
+
+**Built.** 22 study guides, `reviewed: true`: page 8 (`data/breakdowns/pct/8/g1`–`g12.json`, the Sahadhammikavagga,
+§433–493) and page 9 (`9/g1`–`g10`, the Ratanavagga, §494–551). Drafted by five agents from `docs/GUIDE_BRIEF.md`
+(private scratch directories; the parallel rules 8 g4–g5 to one agent, 9 g4–g10 to one), each reading the whole Pāli
+of its units; each file passed `bd_vin.py checkfile`. No compare tables, no readings. Page 9 g4 is a bhedanaka, g6 an
+uddālanaka and g5, g7–g10 chedanaka pācittiyas, as the text says (the lead's prompt had called them all chedanaka; the
+drafter followed the Pāli).
+
+**Independent reviews** (five fresh agents, given the drafters' doubtful points; every change read by the lead):
+- Page 8 g1–g3, 6 changes: g1 §435 no added “or” between the two sayings; g2 §438 ādissa ādissa “pointing him out”
+  (DPD; not “again and again”), uddiṭṭhehi “recited”, §440 one continuous speech, §441 “another teaching”; g3 inShort
+  as §448.
+- Page 8 g4–g7, 4 changes: g5 §456 “the one against whom the palm is raised” (not “threatened”); g6 flow and inShort
+  “perceiving it so (tathāsaññī)” and the three perceptions spelled out.
+- Page 8 g8–g12, about 15 changes: g8 subjectless “one is to cough and make the one who is talking aware”, plural
+  maṅkū; g9–g11 “valid act / invalid act” for dhammakamme/adhammakamme (house wording); g10 “thinking there will be
+  strife …” (not “to avoid”), the dukkaṭa for going to spoil the act added to inShort; g12 the dukkaṭa cases of §492
+  set out as printed (the old inShort implied Saṅgha → person a dukkaṭa), “the ayyas (ayyā)”, no “only” in the
+  occasion, no named donor.
+- Page 9 g1–g3, 9 changes: “owing to the noble ones (ayyānaṃ vāhasā)”; “detains him (palibundhetvā)”; “avoids giving
+  him a reward”; antevāsī “assistant”; “water-jar places (kumbhaṭṭhāna)”; “accounts of the world and of the sea”;
+  §510 the bhikkhu's own thought; g3 mainIdea “going to fetch fire … does not enter”; paṭikkamana “dining hall”
+  (as pages 4–5).
+- Page 9 g4–g10, 2 changes: g6 inShort without an added “cotton”; g7 “stretches” (not “has to stretch”).
+- **Lead's change:** g12 §493 “where the askers’ mind is confident” (tumhākaṃ), in the flow and inShort.
+- **Read and kept as printed:** §472 and §487 give a pācittiya for all three perceptions (fully ordained; a valid
+  act), unlike the neighbouring rules: given without remark, not logged (the precedent of §410, 426, 431). g10's
+  “the bhikkhu to whom the group-of-six gave their consent” (§479 “so bhikkhu” right after “ekassa chandaṃ adaṃsu”).
+- Left as readings, for the owner if he wishes: §497 pattheti “plots against” (DPD pattheti 2); §520 vidha left in
+  Pāli (DPD “awl”), gaṇṭhikā “a block”; §521 āsaya left in Pāli; §526 tūlonaddha “stuffed with cotton”; §532
+  purāṇāsikoṭṭha (DPD's gloss); §489 oṇojetha “present (the robes)”, bahū saṅghassa bhattā “many devoted to it”; §486
+  khajjabhājaka “distributor of food”; §471 paṭisāressāmi “counter-remind”; the glossary's “(young monks)” for
+  sattarasavaggiya (DPD's wording, as in four earlier guides).
+
+**Checks.** `bd_vin.py check` 0 problems (pct: 96 guides, 13 units pending under `guides_in_progress`); `check_site`
+BAD 0 (34 pages); `plant_test --pages=pct:8,pct:9` 22 of 22 planted errors caught; Playwright, pages 8–9 at 1280 and
+390 px with the guides shown: no horizontal overflow.
+
+**New source errors.** None (the drafters and reviewers found no certain misprint in §433–551).
+
+**For the owner.** Nothing to decide. The Bhikkhunīvibhaṅga still waits for your merge into `main`.
+
+**Next.** `pct`, step `guides`, part 5: pages 10–12 (13 guides); then the maps.

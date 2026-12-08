@@ -234,6 +234,11 @@ below).
   changes). Page 7 g10's part name now “Knowingly winning over, …” (upalāpeti, DPD “wins over”); the formula's vaggena
   is “by an incomplete group” in every guide (page 2 g2 changed to match). Gradings that differ from the usual pattern
   (§410, §426, §431: in doubt a dukkaṭa) are given as printed. CST-063, CST-064 logged. Next: pages 8–9.
+- **Pācittiyapāḷi (`pct`): guides, pages 8–9 done 2026-12-08** (autopilot): 22 guides, one per rule (the Sahadhammika-
+  and Ratanavagga, §433–551; 96 of the book's 107), drafted by five agents and reviewed by five fresh ones (about 36
+  changes). In the guides dhammakamme is “valid act” throughout, antevāsī (§504) “assistant”, paṭikkamana “dining
+  hall”; §472 and §487 (a pācittiya for all three perceptions) are given as printed. Page 9's measure rules keep each
+  rule's own penalty (bhedanaka, uddālanaka, chedanaka). No new source errors. Next: pages 10–12.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -404,5 +409,5 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
 1. The owner merges `autopilot` into `main` when he wants its pages published (the whole Bhikkhunīvibhaṅga is
    ready: 15 pages, 125 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
-   its text setup, the text and the hand-written parts of all 12 pages (2026-12-08) and the guides of pages 1–7, next the guides of pages 8–12, then its maps, then on through the sets.
+   its text setup, the text and the hand-written parts of all 12 pages (2026-12-08) and the guides of pages 1–9, next the guides of pages 10–12, then its maps, then on through the sets.
 3. Source errors waiting: CST-001–064, TLK-001–007.
