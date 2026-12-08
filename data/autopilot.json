@@ -9,14 +9,17 @@
   "pv"
  ],
  "book": "pct",
- "step": "text",
- "part": 3,
+ "step": "parts",
+ "part": 1,
  "next_pages": [
-  12
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
  ],
  "status": "running",
- "note": "2026-12-08: pct text part 2 done: pages 6–11 built (§326–654); every flagged row and every row of two CST paragraphs read in both Pāli texts (tools/tr_spec.py: bjt_split page 6 §331, 335, 340, 345; bjt_join with notes page 6 §374–375, page 8 §491–492, page 9 §495–496; cst notes page 6 §333, page 7 §391; page 11 the Sekhiya rows by script and word diff); check_site BAD 0 (33 pages), plant_test 33 of 33, no overflow; CST-034, CST-035, TLK-005, TLK-006 logged. Next: text part 3, page 12, then the hand-written parts.",
- "lock": {
-  "since": "2026-12-08T11:42:06Z"
- }
+ "note": "2026-12-08: pct text part 3 done: page 12 (the Adhikaraṇasamathā, §655) built, so all 12 pages have their text; read whole in both Pāli texts though nothing was flagged; check_site BAD 0 (34 pages), plant_test 7 of 7 on page 12, no overflow; TLK-007 logged. Next: the hand-written parts, pages 1–6.",
+ "lock": null
 }

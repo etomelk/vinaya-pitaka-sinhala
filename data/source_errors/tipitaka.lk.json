@@ -101,6 +101,23 @@
    "status": "waiting",
    "found": "2026-12-08",
    "reported": null
+  },
+  {
+   "id": "TLK-007",
+   "book": "pct",
+   "cst": "655",
+   "file": "public/static/text/vp-pct-1-2.json",
+   "where": "Pācittiyapāḷi, Adhikaraṇasamathā (page 12), the book’s closing line after the summary of the Pātimokkha’s rules, Buddha Jayanthi’s Sinhala (shown on the page)",
+   "given": "භික්ඛුවිභඞ්ය නිමියේ යි.",
+   "expected": "“භික්ඛුවිභඞ්ගය නිමියේ යි.”: the letter “ග” is missing (the Pāli beside it reads “භික්ඛුවිභඞ්ගො නිට්ඨිතො.”). A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given.",
+   "check": {
+    "count": 1,
+    "text": "භික්ඛුවිභඞ්ය නිමියේ යි"
+   },
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
   }
  ]
 }

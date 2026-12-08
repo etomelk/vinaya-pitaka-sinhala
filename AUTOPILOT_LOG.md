@@ -1070,3 +1070,32 @@ Jayanthi gives only in a footnote.
 
 **Next.** `pct`, step `text`, part 3: page 12 (the Adhikaraṇasamathā; nothing flagged in the setup's trial), then the
 hand-written parts.
+
+## 2026-12-08 — Pācittiyapāḷi (`pct`): text, part 3 (page 12, the Adhikaraṇasamathā, §655); all 12 pages have their text
+
+**Sources.** tipitaka-xml a397b37, tipitaka.lk 8961e64 and pitaka.lk-archive 59271ad, unchanged; the built pages' data
+(bhi 1–15, pct 1–11) regenerated at the start: no change.
+
+**Built.** `site/pct/vagga-12.html` (one CST paragraph, §655, in one row; two Buddha Jayanthi units, likeness 1.0,
+both edges 0.97 or more), page 11's next link, the contents page and the home page (“Pācittiya · 12 pages”). The lede
+is the computed one until the hand-written parts.
+
+**Read by hand in both Pāli texts** (nothing was flagged; read whole all the same, as the Bhikkhunīvibhaṅga's pages 14
+and 15; recorded as a comment in `tools/tr_spec.py`, `('pct', 12)`): §655 = Buddha Jayanthi's introductory line (CST
+prints it as two centred lines) and the seven settlements, the same words (Buddha Jayanthi spells “tassapāpiyyasikā”,
+its note giving CST's spelling as the Burmese reading). The closing blocks hold the same four lines in both (recitation
+formula, the kaṇḍa's closing line, the summary of the Pātimokkha's rules, the book's closing line; Buddha Jayanthi
+“භික්ඛුවිභඞ්ගො නිට්ඨිතො.” where CST has “Mahāvibhaṅgo niṭṭhito.”, its note giving CST's as the Burmese reading). No
+join, shift or note.
+
+**Checked.** `check_site` BAD 0 (34 pages). `plant_test --pages=pct:12`: 7 of 7 planted errors caught (the bold and
+rule-heading plants have no place on this page: it has no bold and no rule heading). Playwright at 1280 and 390 px:
+no horizontal overflow.
+
+**New source errors** (logged, not fixed, not reported): TLK-007 (Buddha Jayanthi's Sinhala closing line of the book,
+“භික්ඛුවිභඞ්ය නිමියේ යි.”, lacks the “ග” of “භික්ඛුවිභඞ්ගය”; shown on the page as given).
+
+**For the owner.** Nothing to decide. The Pācittiyapāḷi's text is complete on `autopilot` (computed ledes only); the
+Bhikkhunīvibhaṅga is still waiting for your merge into `main`.
+
+**Next.** `pct`, step `parts`, part 1: titles, ledes, summaries and bands of pages 1–6.

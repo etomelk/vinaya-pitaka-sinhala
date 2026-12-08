@@ -45,7 +45,7 @@ BOOKS = {
     'pct': _b(2, 2, 'Pācittiya', 'Pācittiyapāḷi', 'vin02m1',
               ['vp-pct.json', 'vp-pct-1-1-5.json', 'vp-pct-1-2.json'], 12, cst_a='vin02a1', bjt_start=(4, 0),
               plan=[('title', 1, j) for j in range(1, 10)] + [('chapter', 2), ('chapter', 3), ('chapter', 4)],
-              built=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+              built=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
               bjt_plan=[(1, j) for j in range(1, 10)] + [(2, None), (3, None, {'upto': 'සෙඛියා.', 'inner': True}),
                                                          (3, None, {'after': 'සෙඛියා.'})]),
     # 15 pages: kaṇḍas 1–3, the Pācittiya's nine vaggas (pages 4–12), kaṇḍas 5–7

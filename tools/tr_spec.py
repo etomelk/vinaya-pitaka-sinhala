@@ -296,4 +296,14 @@ SPEC = {
             '646': 'The rule’s first row (its story and rule; no closing line, ending 1.0). Opening as the other sekhiyas’ (“සාවත්ථිනිදානං –”); then the same story and rule (likeness without the frame 0.99). Read 2026-12-08.',
         }),
     },
+    # Page 12 (the Adhikaraṇasamathā): nothing flagged (likeness 1.0). Read whole in both Pāli texts on 2026-12-08
+    # (autopilot, pct text part 3) all the same: §655 = Buddha Jayanthi's two entries (the introductory line “Ime kho
+    # panāyasmanto satta adhikaraṇasamathā dhammā uddesaṃ āgacchanti.”, which CST prints as two centred lines, and the
+    # seven settlements; Buddha Jayanthi spells “tassapāpiyyasikā”, its own note giving CST's “tassapāpiyasikā” as the
+    # Burmese reading). The closing blocks: the same four lines in both (the recitation formula, the kaṇḍa's closing
+    # line, the summary of the Pātimokkha's rules, the book's closing line), CST “Adhikaraṇasamathā niṭṭhitā.” and
+    # “Mahāvibhaṅgo niṭṭhito.”, Buddha Jayanthi “අධිකරණසමථා.” and “භික්ඛුවිභඞ්ගො නිට්ඨිතො.” (its note: “Mahāvibhaṅgo” in
+    # the Burmese edition); its Sinhala closing line “භික්ඛුවිභඞ්ය නිමියේ යි.” lacks a letter (TLK-007). No join,
+    # shift or note.
+    ('pct', 12): {'read': {}},
 }
