@@ -17,7 +17,7 @@
   3
  ],
  "status": "running",
- "note": "2026-12-08: prj hand-written parts done: pages 19–22 (quotes tools/q/prj19–22.py, 38 quotes; four blocks a page, all close), so all 22 pages have title, lede, summary and band; drafted by four agents, reviewed by four fresh ones (16 changes; the lead 1 more); CST-116–130 logged; check_site BAD 0 (60 pages), plant_test 22 of 22. Next: guides, part 1: draw data/divisions/prj.json for all 22 pages (one part per rule on the vagga pages 19–22; the rule pages 2–18 and the Verañjakaṇḍa, many above 1,200 words, divided at their own turns: the occasion, the rule and its analysis, the cases, the Vinītavatthu), set BOOKS['prj']['guides_in_progress'], then up to 30 guides from page 1 on (bd_vin.py dpd prj first).",
+ "note": "2026-12-08: prj guides part 1 in progress: data/divisions/prj.json drawn for all 22 pages (109 guides), guides_in_progress set; drafting pages 1–3 (26 guides).",
  "lock": {
   "since": "2026-12-08T21:12:06Z"
  }
