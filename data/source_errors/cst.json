@@ -2413,6 +2413,57 @@
    "status": "waiting",
    "found": "2026-12-08",
    "reported": null
+  },
+  {
+   "id": "CST-143",
+   "cst": "619",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Nissaggiyakaṇḍa, Pattavagga, Bhesajjasikkhāpada §619 (page 22)",
+   "given": "yenāyasmā pilindivaccho tenupasaṅkami",
+   "expected": "yenāyasmā pilindavaccho: “pilindivaccho” for the name spelt “pilindavaccho” everywhere else in the rule (32 times in the file).",
+   "note": "Not quoted; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "pilindivaccho"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-144",
+   "cst": "623",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Nissaggiyakaṇḍa, Pattavagga, Bhesajjasikkhāpada §623 (page 22)",
+   "given": "paṭisāyanīyāni bhessajjānī",
+   "expected": "paṭisāyanīyāni bhesajjānī: “bhessajjānī” with a double s in the word-analysis's lemma, where the rule has “bhesajjāni”.",
+   "note": "Not quoted; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "bhessajjānī"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-145",
+   "cst": "628",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Nissaggiyakaṇḍa, Pattavagga, Vassikasāṭikasikkhāpada §628 (page 22)",
+   "given": "atirekamāse sesa gimhāne",
+   "expected": "atirekamāse sese gimhāne, as in the same paragraph's forfeiting formula and in §629.",
+   "note": "Not quoted; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "sesa gimhāne"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
   }
  ]
 }

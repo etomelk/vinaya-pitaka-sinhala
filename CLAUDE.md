@@ -361,6 +361,11 @@ below).
   offence”, “for the sitting” or “for the lying down”: the guides name no offence on a case. In the guides a bare
   “jānāhi, āvuso” is “Know, āvuso”, gerundives are rules (“is to stand”), not permissions. CST-141, CST-142 logged.
   Next: page 22, then the maps.
+- **Pārājikapāḷi (`prj`): guides done 2026-12-08** (autopilot): page 22, the Pattavagga's ten guides, one per rule
+  (§598–662), drafted by five agents and reviewed by five fresh ones (about 20 changes; the lead 4 more); **109 guides
+  in the book**, `guides_in_progress` removed. In the guides vikappa (§641–644) is “an improvement (vikappa)” sought in
+  the cloth, dhārayitvā “having brought”, and a no-offence list after “antosamaye” is given flat, as the Pāli runs.
+  CST-143–145 logged. Next: the maps.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -532,4 +537,4 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
    ready: 15 pages, 125 guides, three maps; so is the Pācittiyapāḷi's bhikkhus' part: 12 pages, 109 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
    all 12 pages with guides and maps (finished 2026-12-08); next the Pārājikapāḷi (`prj`), then on through the sets.
-3. Source errors waiting: CST-001–142, TLK-001–009.
+3. Source errors waiting: CST-001–145, TLK-001–009.

@@ -2277,3 +2277,44 @@ addhānamaggappaṭipannā”).
 **For the owner.** Nothing to decide.
 
 **Next.** `prj`, step `guides`, part 5: page 22 (10 guides); then the maps.
+
+## 2026-12-08 — Pārājikapāḷi (`prj`): guides, part 5 (page 22) — the guides are done
+
+**Sources.** tipitaka-xml 0b50d33, tipitaka.lk ff1c05c, pitaka.lk-archive 59271ad (no change since the last run); the
+data of bhi 1–15, pct 1–12 and prj 1–22 regenerated at the start: no change (`git status` clean).
+
+**Guides.** 10 (`data/breakdowns/prj/22/g1–g10.json`), one per rule of the Pattavagga (§598–662; g10 runs to the
+kaṇḍa's recitation formula §662, given briefly as prj 19's last guide gives one). Drafted by five agents (g1 + g4; g2;
+g3; g5–g7; g8–g10; private scratch directories), every file passing `bd_vin.py checkfile`. **109 guides in the book**;
+`BOOKS['prj']['guides_in_progress']` removed. No part name changed.
+
+**Independent reviews** (five fresh agents; every change read by the lead):
+- g1, g4, 2 changes (g4): the forfeiting “given in short” without quoting the closing words in a form the Pāli lacks;
+  §626 the bhikkhus let the rain fall on them naked when the rains cloth is worn out (not “then bathe”). Kept as
+  printed: §628 seeking too early a nissaggiya pācittiya, making and wearing too early only “nissaggiyaṃ hoti”; g1's
+  forfeiting written out in §602–606, so not “in short”.
+- g2, 2 changes: a grammar slip (§614); the glossary's cetāpeti gives the rule's own sense (viññāpeti, §613). §616
+  every case a nissaggiya pācittiya, and only the two printed old-bowl rows named: right.
+- g3, 1 change: §621 Pilindavaccha “already gets the five medicines as a matter of course” (pakatiyāpi), his following
+  “extravagant” (bāhullikā), no cause read in. §624's grading checked case by case.
+- g5–g7, 5 changes: g5's inShort (ordering another to take it back is a dukkaṭa, nissaggiya once taken, as §632–634);
+  §640 āyoga “a knee strap” (DPD āyoga 4); §641 dhārayitvā “bring” (DPD “having brought”, not “weighed”), twice;
+  §643 cuṇṇapiṇḍa “a lump of powder”. Kept: §634 every perception a dukkaṭa, no no-offence case (as printed).
+- g8–g10, 8 changes: the rules' gerundives as rules (“is to be accepted … kept”, “is to stay apart”, mainIdea and
+  inShort of g8 and g9); §649 “the Pavāraṇā Kattikā is meant”; §653 upavassaṃ “having spent the rains up to the
+  Kattika full moon”; §654 “five hundred bow-lengths at the least”; §659 “or that one tells (so vā āroceti)”.
+- The lead, 4 more: g7's “makes a stipulation” → “seeks an improvement (vikappa)” throughout (the glossary's DPD sense,
+  flagged by the reviewer), and §643 “approaching them wherever they are”; g8 §651 and g9 §656's no-offence lists
+  given flat after “within the time” / “within the six nights”, as the Pāli runs (the draft had cut the list after
+  the third verb, a reading the reviewer flagged).
+
+**Checks.** `bd_vin check` 0 problems; `check_site` BAD 0 (60 pages); `plant_test --pages=prj:22` 11 of 11;
+Playwright, page 22 at 1280 and 390 px with all 10 guides shown: no horizontal overflow.
+
+**New source errors** (logged, not reported; each read in the XML and counted once): CST-143 (§619 “pilindivaccho”),
+CST-144 (§623 “bhessajjānī”), CST-145 (§628 “atirekamāse sesa gimhāne”). None is quoted in a guide.
+
+**For the owner.** Nothing to decide.
+
+**Next.** `prj`, step `maps` (`tools/maps_prj.py` on `maps_pct.py`'s pattern; `gen_maps.py prj` with the mind map),
+which finishes the Pārājikapāḷi.

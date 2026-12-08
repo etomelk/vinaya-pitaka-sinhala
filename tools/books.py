@@ -40,7 +40,7 @@ BOOKS = {
     # the Nissaggiya's three vaggas
     'prj': _b(1, 3, 'Pārājika', 'Pārājikapāḷi', 'vin01m',
               ['vp-prj.json', 'vp-prj-2-3.json', 'vp-prj-3.json', 'vp-prj-3-4.json', 'vp-prj-4.json'], 22,
-              cst_a='vin01a', bjt_start=(4, 0), guides_in_progress=True,   # until every page has its guides
+              cst_a='vin01a', bjt_start=(4, 0),
               plan=[('chapter', 1)] + [('rule', 2, j) for j in range(1, 5)] + [('rule', 3, j) for j in range(1, 14)]
                    + [('chapter', 4)] + [('title', 5, j) for j in range(1, 4)],
               bjt_plan=[(1, None)] + [(2, j, {'rule': True}) for j in range(1, 4)]
