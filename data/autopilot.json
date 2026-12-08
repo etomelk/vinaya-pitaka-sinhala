@@ -14,5 +14,7 @@
  "next_pages": [],
  "status": "running",
  "note": "2026-12-08: the Bhikkhunīvibhaṅga is finished: its maps are built (master map for all 15 pages, tools/maps_bhi.py rewritten; the mind map ported, 15 branches, 125 leaves; map of the notes regenerated; independent review, nine wordings narrowed, no number wrong; check_site BAD 0, plant_test 22 of 22). Next: pct (the bhikkhus' part of the Pācittiyapāḷi, vin02m1 §1–655, 12 pages), text setup: confirm the heading, extend cst_vin/bjt_vin/check_site/vin_text for what they stop on (the Sekhiya's seven vaggas of numbered paragraphs, the bhikkhus' forms of address), write plan and bjt_plan in tools/books.py, trial-build every page without committing the pages.",
- "lock": null
+ "lock": {
+  "since": "2026-12-08T10:12:02Z"
+ }
 }
