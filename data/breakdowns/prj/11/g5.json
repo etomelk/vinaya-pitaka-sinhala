@@ -1,0 +1,231 @@
+{
+ "id": "11-g5",
+ "book": "prj",
+ "page": 11,
+ "section": "g5",
+ "paras": [
+  "358",
+  "360"
+ ],
+ "title": "6. Kuṭikārasikkhāpadaṃ",
+ "titleEnglish": "Directing how the hut is to be built: his duty and the builders’ offences",
+ "reviewed": true,
+ "mainIdea": "A bhikkhu orders a hut and goes away, and this time does direct that it be on a designated site, of the right size, harmless and with access. If they build it otherwise and he hears of it, he must go himself or send a messenger to put right what is wrong; if he neither goes nor sends: a dukkaṭa (§358–360). Then the offences fall on the builders (kāruka) who build otherwise than he directed: from one to four dukkaṭas, by the faults of the hut (§360, see the table).",
+ "items": [
+  {
+   "text": "A bhikkhu orders, “Build a hut for me”, goes away, and does order: “Let it be on a designated site, harmless and with access.” They build it on a site not designated, harmful and without access. He hears: “It seems a hut is being built for me on a site not designated, harmful and without access.” That bhikkhu must go himself or send a messenger (dūta): “Let it be on a designated site, harmless and with access.” If he neither goes himself nor sends a messenger: a dukkaṭa.",
+   "pali": "Tena bhikkhunā sāmaṃ vā gantabbaṃ dūto vā pāhetabbo",
+   "paras": "358"
+  },
+  {
+   "text": "So for each other way it is built: his message names only what is wrong (“Let it be on a designated site and harmless”, “… on a designated site and with access”, “Let it be on a designated site”, “… harmless and with access”, “Let it be harmless”, “Let it be with access”), and each time if he neither goes nor sends: a dukkaṭa. Built on a designated site, harmless and with access: no offence.",
+   "pali": "No ce sāmaṃ vā gaccheyya dūtaṃ vā pahiṇeyya, āpatti dukkaṭassa",
+   "paras": "358"
+  },
+  {
+   "text": "The same where he directs that it be of the right size, harmless and with access, and it is built exceeding the measure, harmful and without access, and so on (in short): his messages run from “Let it be of the right size, harmless and with access” to “Let it be of the right size”; if he neither goes nor sends, a dukkaṭa. Built of the right size but harmful and without access, and so on: “Let it be harmless and with access” … “Let it be harmless” … “Let it be with access” … (in short) … no offence.",
+   "pali": "pamāṇikā ca hotu anārambhā ca saparikkamanā cā",
+   "paras": "359"
+  },
+  {
+   "text": "The same where he directs that it be on a designated site, of the right size, harmless and with access, and it is built on a site not designated, exceeding the measure, harmful and without access, and so on (in short): messages from “Let it be on a designated site, of the right size, harmless and with access” to “Let it be on a designated site and of the right size”; if he neither goes nor sends, a dukkaṭa. Built on a designated site, of the right size, but harmful and without access, and so on: “Let it be harmless and with access” … “Let it be harmless” … “Let it be with access” … (in short) … no offence.",
+   "pali": "desitavatthukā ca hotu pamāṇikā ca anārambhā ca saparikkamanā cā",
+   "paras": "360"
+  },
+  {
+   "text": "He orders and directs that it be on a designated site, harmless and with access, and they build it on a site not designated: harmful and without access, three dukkaṭas for the builders (kārukānaṃ); harmful and with access, two; harmless and without access, two; harmless and with access, a dukkaṭa for the builders. On a designated site: harmful and without access, two dukkaṭas; harmful and with access, a dukkaṭa; harmless and without access, a dukkaṭa; harmless and with access, no offence (each case in short).",
+   "pali": "āpatti kārukānaṃ tiṇṇaṃ dukkaṭānaṃ",
+   "paras": "360"
+  },
+  {
+   "text": "He directs that it be of the right size, harmless and with access: exceeding the measure, the builders have the same offences as for a site not designated; of the right size, the same as for a designated site. He directs all four: on a site not designated and exceeding the measure, harmful and without access, four dukkaṭas for the builders; harmful and with access, three; harmless and without access, three; harmless and with access, two. On a designated site and of the right size: two dukkaṭas, a dukkaṭa, a dukkaṭa, no offence.",
+   "pali": "āpatti kārukānaṃ catunnaṃ dukkaṭānaṃ",
+   "paras": "360"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Harmful, without access",
+   "Harmful, with access",
+   "Harmless, without access",
+   "Harmless, with access"
+  ],
+  "rows": [
+   {
+    "label": "Site not designated (§360)",
+    "cells": [
+     {
+      "text": "three dukkaṭas"
+     },
+     {
+      "text": "two dukkaṭas"
+     },
+     {
+      "text": "two dukkaṭas"
+     },
+     {
+      "text": "a dukkaṭa"
+     }
+    ]
+   },
+   {
+    "label": "Site designated (§360)",
+    "cells": [
+     {
+      "text": "two dukkaṭas"
+     },
+     {
+      "text": "a dukkaṭa"
+     },
+     {
+      "text": "a dukkaṭa"
+     },
+     {
+      "text": "no offence"
+     }
+    ]
+   },
+   {
+    "label": "Measure exceeded (§360)",
+    "cells": [
+     {
+      "text": "three dukkaṭas"
+     },
+     {
+      "text": "two dukkaṭas"
+     },
+     {
+      "text": "two dukkaṭas"
+     },
+     {
+      "text": "a dukkaṭa"
+     }
+    ]
+   },
+   {
+    "label": "Of the right size (§360)",
+    "cells": [
+     {
+      "text": "two dukkaṭas"
+     },
+     {
+      "text": "a dukkaṭa"
+     },
+     {
+      "text": "a dukkaṭa"
+     },
+     {
+      "text": "no offence"
+     }
+    ]
+   },
+   {
+    "label": "Site not designated and measure exceeded (§360)",
+    "cells": [
+     {
+      "text": "four dukkaṭas"
+     },
+     {
+      "text": "three dukkaṭas"
+     },
+     {
+      "text": "three dukkaṭas"
+     },
+     {
+      "text": "two dukkaṭas"
+     }
+    ]
+   },
+   {
+    "label": "Site designated and of the right size (§360)",
+    "cells": [
+     {
+      "text": "two dukkaṭas"
+     },
+     {
+      "text": "a dukkaṭa"
+     },
+     {
+      "text": "a dukkaṭa"
+     },
+     {
+      "text": "no offence"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "He directs",
+   "text": "He orders the hut and says how it is to be (§358).",
+   "pali": "Samādisati ca"
+  },
+  {
+   "step": "He hears",
+   "text": "It is being built otherwise (§358).",
+   "pali": "kuṭi kira me kayirati"
+  },
+  {
+   "step": "He must act",
+   "text": "Go himself or send a messenger; if not, a dukkaṭa (§358–360).",
+   "pali": "dūtaṃ vā pahiṇeyya"
+  },
+  {
+   "step": "The builders",
+   "text": "Dukkaṭas for the builders who built otherwise (§360).",
+   "pali": "āpatti kārukānaṃ dukkaṭassa"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "samādisati",
+   "meaning": "orders; commands"
+  },
+  {
+   "pali": "pakkamati",
+   "meaning": "goes away; leaves"
+  },
+  {
+   "pali": "dūta",
+   "meaning": "messenger"
+  },
+  {
+   "pali": "kāruka",
+   "meaning": "artisan; craftsman (here the builders)"
+  },
+  {
+   "pali": "desitavatthuka",
+   "meaning": "on a designated site"
+  },
+  {
+   "pali": "adesitavatthuka",
+   "meaning": "on a site not designated"
+  },
+  {
+   "pali": "pamāṇika",
+   "meaning": "of the right size"
+  },
+  {
+   "pali": "pamāṇātikkanta",
+   "meaning": "exceeding the measure"
+  },
+  {
+   "pali": "sārambha",
+   "meaning": "harmful; injurious"
+  },
+  {
+   "pali": "anārambha",
+   "meaning": "harmless; not injurious"
+  },
+  {
+   "pali": "saparikkamana",
+   "meaning": "with access"
+  },
+  {
+   "pali": "aparikkamana",
+   "meaning": "without access"
+  }
+ ],
+ "inShort": "A bhikkhu who has directed how his hut is to be built, and hears it is being built otherwise, must go or send word, or it is a dukkaṭa; the builders who built otherwise incur dukkaṭas."
+}

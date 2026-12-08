@@ -1,0 +1,231 @@
+{
+ "id": "11-g6",
+ "book": "prj",
+ "page": 11,
+ "section": "g6",
+ "paras": [
+  "361",
+  "364"
+ ],
+ "title": "6. Kuṭikārasikkhāpadaṃ",
+ "titleEnglish": "Finishing what was begun; the non-offences",
+ "reviewed": true,
+ "mainIdea": "A bhikkhu orders a hut and goes away; if he comes back while it is unfinished, he must give it to another or break it down and build it again; if he does neither, the offences are graded as for building it (§361–362, see the table). Finishing what was left unfinished is a saṅghādisesa in each of the four cases printed: left unfinished by himself or by others, finished by himself or by others (§363). Then the non-offences (§364).",
+ "items": [
+  {
+   "text": "A bhikkhu orders, “Build a hut for me”, and goes away. They build it on a site not designated, harmful and without access. If he comes back while it is unfinished (vippakate), that bhikkhu must give the hut to another or break it down and build it again. If he neither gives it to another nor breaks it down and builds it again: a saṅghādisesa with two dukkaṭas.",
+   "pali": "tena bhikkhunā sā kuṭi aññassa vā dātabbā bhinditvā vā puna kātabbā",
+   "paras": "361"
+  },
+  {
+   "text": "On a site not designated, harmful and with access: a saṅghādisesa with a dukkaṭa; harmless and without access (in short): a saṅghādisesa with a dukkaṭa; harmless and with access (in short): a saṅghādisesa. On a designated site: harmful and without access, two dukkaṭas; harmful and with access, a dukkaṭa; harmless and without access, a dukkaṭa; harmless and with access, no offence.",
+   "pali": "No ce aññassa vā dadeyya bhinditvā vā puna kāreyya",
+   "paras": "361"
+  },
+  {
+   "text": "Built exceeding the measure: a saṅghādisesa with two dukkaṭas, a saṅghādisesa with a dukkaṭa, a saṅghādisesa with a dukkaṭa, a saṅghādisesa. Of the right size: two dukkaṭas, a dukkaṭa, a dukkaṭa, no offence.",
+   "pali": "Tassa kuṭiṃ karonti pamāṇātikkantaṃ sārambhaṃ aparikkamanaṃ",
+   "paras": "362"
+  },
+  {
+   "text": "On a site not designated and exceeding the measure: two saṅghādisesas with two dukkaṭas, two saṅghādisesas with a dukkaṭa, two saṅghādisesas with a dukkaṭa, two saṅghādisesas. On a designated site and of the right size: harmful and without access, two dukkaṭas; harmful and with access, a dukkaṭa; harmless and without access, a dukkaṭa; harmless and with access, no offence.",
+   "pali": "Tassa kuṭiṃ karonti desitavatthukaṃ pamāṇikaṃ anārambhaṃ saparikkamanaṃ, anāpatti",
+   "paras": "362"
+  },
+  {
+   "text": "What he left unfinished he finishes himself: a saṅghādisesa. What he left unfinished he has finished by others: a saṅghādisesa. What others left unfinished he finishes himself: a saṅghādisesa. What others left unfinished he has finished by others: a saṅghādisesa.",
+   "pali": "Attanā vippakataṃ attanā pariyosāpeti, āpatti saṅghādisesassa",
+   "paras": "363"
+  },
+  {
+   "text": "No offence: in a cave (leṇa), in a cavern (guhā), in a grass hut (tiṇakuṭikā); for the sake of another; except for a dwelling-house (vāsāgāra), no offence anywhere; for one who is insane, and for the first offender. The sixth training rule, on building a hut, is finished.",
+   "pali": "Anāpatti leṇe guhāya tiṇakuṭikāya aññassatthāya vāsāgāraṃ ṭhapetvā sabbattha",
+   "paras": "364"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Harmful, without access",
+   "Harmful, with access",
+   "Harmless, without access",
+   "Harmless, with access"
+  ],
+  "rows": [
+   {
+    "label": "Site not designated (§361)",
+    "cells": [
+     {
+      "text": "saṅghādisesa with two dukkaṭas"
+     },
+     {
+      "text": "saṅghādisesa with a dukkaṭa"
+     },
+     {
+      "text": "saṅghādisesa with a dukkaṭa"
+     },
+     {
+      "text": "saṅghādisesa"
+     }
+    ]
+   },
+   {
+    "label": "Site designated (§361)",
+    "cells": [
+     {
+      "text": "two dukkaṭas"
+     },
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "no offence"
+     }
+    ]
+   },
+   {
+    "label": "Measure exceeded (§362)",
+    "cells": [
+     {
+      "text": "saṅghādisesa with two dukkaṭas"
+     },
+     {
+      "text": "saṅghādisesa with a dukkaṭa"
+     },
+     {
+      "text": "saṅghādisesa with a dukkaṭa"
+     },
+     {
+      "text": "saṅghādisesa"
+     }
+    ]
+   },
+   {
+    "label": "Of the right size (§362)",
+    "cells": [
+     {
+      "text": "two dukkaṭas"
+     },
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "no offence"
+     }
+    ]
+   },
+   {
+    "label": "Site not designated and measure exceeded (§362)",
+    "cells": [
+     {
+      "text": "two saṅghādisesas with two dukkaṭas"
+     },
+     {
+      "text": "two saṅghādisesas with a dukkaṭa"
+     },
+     {
+      "text": "two saṅghādisesas with a dukkaṭa"
+     },
+     {
+      "text": "two saṅghādisesas"
+     }
+    ]
+   },
+   {
+    "label": "Site designated and of the right size (§362)",
+    "cells": [
+     {
+      "text": "two dukkaṭas"
+     },
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "no offence"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "He comes back",
+   "text": "The hut unfinished: he must give it away or break it down and rebuild (§361).",
+   "pali": "So ce vippakate āgacchati"
+  },
+  {
+   "step": "If he does not",
+   "text": "The offences as for building (§361–362).",
+   "pali": "āpatti saṅghādisesena dvinnaṃ dukkaṭānaṃ"
+  },
+  {
+   "step": "Finishing",
+   "text": "By himself or by others, a saṅghādisesa (§363).",
+   "pali": "Parehi vippakataṃ parehi pariyosāpeti"
+  },
+  {
+   "step": "No offence",
+   "text": "Cave, cavern, grass hut, for another, other than a dwelling-house (§364).",
+   "pali": "anāpatti ummattakassa"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "vippakata",
+   "meaning": "unfinished; interrupted"
+  },
+  {
+   "pali": "pariyosāpeti",
+   "meaning": "finishes; brings to an end"
+  },
+  {
+   "pali": "leṇa",
+   "meaning": "cave"
+  },
+  {
+   "pali": "guhā",
+   "meaning": "cave; cavern"
+  },
+  {
+   "pali": "tiṇakuṭikā",
+   "meaning": "small grass hut"
+  },
+  {
+   "pali": "vāsāgāra",
+   "meaning": "dwelling; residence"
+  },
+  {
+   "pali": "kuṭi",
+   "meaning": "hut; simple monastic dwelling"
+  },
+  {
+   "pali": "pakkamati",
+   "meaning": "goes away; leaves"
+  },
+  {
+   "pali": "adesitavatthuka",
+   "meaning": "on a site not designated"
+  },
+  {
+   "pali": "pamāṇātikkanta",
+   "meaning": "exceeding the measure"
+  },
+  {
+   "pali": "aparikkamana",
+   "meaning": "without access"
+  },
+  {
+   "pali": "sārambha",
+   "meaning": "harmful; injurious"
+  }
+ ],
+ "inShort": "A hut found unfinished on a faulty site or too large must be given away or rebuilt; finishing one, by oneself or by others, is a saṅghādisesa; caves, grass huts and building for another are no offence."
+}

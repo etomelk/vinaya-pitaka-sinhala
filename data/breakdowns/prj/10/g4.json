@@ -1,0 +1,78 @@
+{
+ "id": "10-g4",
+ "book": "prj",
+ "page": 10,
+ "section": "g4",
+ "paras": ["313", "321"],
+ "title": "5. Sañcarittasikkhāpadaṃ",
+ "titleEnglish": "A man sends a bhikkhu with a message (2)",
+ "reviewed": true,
+ "mainIdea": "The wheels of a man’s message go on, largely in short. The wife for a moment is finished with the one with a penalty set taken with each other woman and with all ten women together (§313–314). Then the wheel turns the other way: one woman is told to be the wife of several kinds at once, from one kind to all ten, first for the woman protected by her mother (§315–319), then, in short, for each other woman, printed for the one with a penalty set (§319–321). Then “increasing on both sides”: one woman and one kind, two and two, up to all ten women and all ten kinds (§321). In every case printed the bhikkhu accepts, enquires and reports back: a saṅghādisesa. Last, the same is to be done with the man’s mother, father, parents, brother, sister, relatives, clan or fellow followers of the Dhamma as the sender: given only in short (§321).",
+ "items": [
+  {
+   "text": "The wife for a moment: the one with a penalty set together with mother-protected, and with father-protected and each of the others to the one with a protector (in short): each a saṅghādisesa. “Based on one, finished. The based on two and the rest are to be done in the same way. This is the based on ten”:",
+   "pali": "Dumūlakādīnipi evameva kātabbāni",
+   "paras": "313"
+  },
+  {
+   "text": "All ten women together, told to be the wives for a moment of so-and-so: a saṅghādisesa. “The wheel of the wife for a moment is finished.”",
+   "pali": "Muhuttikācakkaṃ niṭṭhitaṃ",
+   "paras": "314"
+  },
+  {
+   "text": "One woman, protected by her mother, told: “Be, it is said, the wife bought with wealth of so-and-so”: a saṅghādisesa; or his wife living by desire … for a moment (in short): a saṅghādisesa. “The terms set down.”",
+   "pali": "gaccha, bhante, itthannāmaṃ māturakkhitaṃ brūhi",
+   "paras": "315"
+  },
+  {
+   "text": "Two kinds at once: “Be his wife bought with wealth and living by desire”: a saṅghādisesa; bought with wealth with each other kind, to for a moment (in short): a saṅghādisesa (“the broken wheel”, §316). Living by desire with each following kind to for a moment, then with bought with wealth (in short): a saṅghādisesa (“the connected wheel; the base in short”, §317). For a moment with bought with wealth, with living by desire … to brought by the banner (in short): a saṅghādisesa; “based on one, finished”; the based on two and the rest in the same way (§318).",
+   "pali": "hohi kira itthannāmassa bhariyā dhanakkītā ca chandavāsinī cā",
+   "paras": "316–318"
+  },
+  {
+   "text": "All ten kinds at once to the mother-protected woman: “Be his wife bought with wealth and living by desire and … and for a moment”: a saṅghādisesa. “The wheel of the woman protected by her mother is finished.”",
+   "pali": "Māturakkhitācakkaṃ niṭṭhitaṃ",
+   "paras": "319"
+  },
+  {
+   "text": "The same for the woman protected by her father and each of the others to the one with a penalty set (in short), told to be his wife bought with wealth: a saṅghādisesa; the one with a penalty set told to be his wife living by desire … for a moment (in short): a saṅghādisesa. “The terms set down.” Her wheel follows as the mother-protected woman’s, pair by pair (in short), each a saṅghādisesa (§320), and all ten kinds at once: a saṅghādisesa. “The wheel of the woman with a penalty set is finished” (§321).",
+   "pali": "Saparidaṇḍācakkaṃ niṭṭhitaṃ",
+   "paras": "319–321"
+  },
+  {
+   "text": "Increasing on both sides (ubhatovaḍḍhaka): the mother-protected woman, as wife bought with wealth: a saṅghādisesa; mother- and father-protected, as wives bought with wealth and living by desire: a saṅghādisesa; three women as three kinds: a saṅghādisesa; “it is to be done thus”, up to all ten women as wives of all ten kinds: a saṅghādisesa. “Increasing on both sides, finished.”",
+   "pali": "Evaṃ ubhatovaḍḍhakaṃ kātabbaṃ",
+   "paras": "321"
+  },
+  {
+   "text": "Other senders, given only in short: the man’s mother sends a bhikkhu …, his father, his mother and father, his brother, his sister, his relatives, his clan, his fellow followers of the Dhamma send a bhikkhu …. “The repetition for the man is to be expanded; increasing on both sides is to be expanded just as in the earlier method.” No offence is printed here.",
+   "pali": "Purisassa peyyālo vitthāretabbo",
+   "paras": "321"
+  }
+ ],
+ "flow": [
+  {"step": "Wife for a moment", "text": "Its wheel finished, to all ten women (§313–314).", "pali": "Muhuttikācakkaṃ niṭṭhitaṃ"},
+  {"step": "Many kinds of wife", "text": "One woman told to be his wife of several kinds at once (§315–319).", "pali": "Māturakkhitācakkaṃ niṭṭhitaṃ"},
+  {"step": "Each woman", "text": "The same for each other woman, printed for the one with a penalty set (§319–321).", "pali": "Saparidaṇḍācakkaṃ niṭṭhitaṃ"},
+  {"step": "Both sides", "text": "Women and kinds increased together, one to ten (§321).", "pali": "Ubhatovaḍḍhakaṃ niṭṭhitaṃ"},
+  {"step": "Other senders", "text": "The man’s mother and others as senders, in short (§321).", "pali": "Purisassa mātā bhikkhuṃ pahiṇati"}
+ ],
+ "glossary": [
+  {"pali": "ubhatovaḍḍhaka", "meaning": "increasing on both sides"},
+  {"pali": "peyyāla", "meaning": "repetition given in short"},
+  {"pali": "vitthāretabba", "meaning": "to be expanded in full"},
+  {"pali": "ekamūlaka", "meaning": "based on one (item)"},
+  {"pali": "dasamūlaka", "meaning": "based on ten (items)"},
+  {"pali": "khaṇḍacakka", "meaning": "broken wheel (a run of cases)"},
+  {"pali": "baddhacakka", "meaning": "connected wheel (a run of cases)"},
+  {"pali": "nikkhepapada", "meaning": "term set down (the opening run)"},
+  {"pali": "saṃkhitta", "meaning": "in short; abridged"},
+  {"pali": "pahiṇati", "meaning": "sends"},
+  {"pali": "bhariyā", "meaning": "wife"},
+  {"pali": "dhanakkīta", "meaning": "(of a wife) bought with wealth"},
+  {"pali": "muhuttika", "meaning": "for a moment"},
+  {"pali": "sahadhammika", "meaning": "fellow follower of the Dhamma"},
+  {"pali": "gotta", "meaning": "clan"}
+ ],
+ "inShort": "Whatever the combination, one woman or ten, one kind of wife or ten, the text prints a saṅghādisesa for a bhikkhu who accepts a man’s message, enquires and reports back; the same is to be worked out when the man’s mother or other kin send him."
+}

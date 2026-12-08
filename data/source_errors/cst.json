@@ -2243,6 +2243,142 @@
    "status": "waiting",
    "found": "2026-12-08",
    "reported": null
+  },
+  {
+   "id": "CST-133",
+   "cst": "391",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Saṅghādisesakaṇḍa, Dutiyaduṭṭhadosa §391 (page 14)",
+   "given": "tena hi, bhikkhuve",
+   "expected": "“bhikkhave”.",
+   "note": "Not quoted; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "tena hi, bhikkhuve"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-134",
+   "cst": "405",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Saṅghādisesakaṇḍa, Dutiyaduṭṭhadosa §405 (page 14)",
+   "given": "imamhā brahmacariyācāveyya",
+   "expected": "“brahmacariyā cāveyya”, two words, as in §386 and in the rule (§392).",
+   "note": "Not quoted; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "imamhā brahmacariyācāveyya"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-135",
+   "cst": "420",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Saṅghādisesakaṇḍa, Bhedānuvattaka §420 (page 16)",
+   "given": "Itthannāmo ca itthanāmo ca",
+   "expected": "“itthannāmo”, as the first.",
+   "note": "Not quoted; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "Itthannāmo ca itthanāmo ca"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-136",
+   "cst": "300",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Saṅghādisesakaṇḍa, Sañcaritta §300 (page 10)",
+   "given": "Sādhu, bhante, ayyo taṃ vasiṃ uyyojetū",
+   "expected": "“vesiṃ”, as “etaṃ vesiṃ yācittha” earlier in the paragraph.",
+   "note": "Not quoted; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "taṃ vasiṃ uyyojetū"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-137",
+   "cst": "345",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Saṅghādisesakaṇḍa, Kuṭikāra §345 (page 11)",
+   "given": "Rattiyā majjhima yāmaṃ",
+   "expected": "“majjhimaṃ yāmaṃ”, as in the first telling.",
+   "note": "Not quoted; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "Rattiyā majjhima yāmaṃ"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-138",
+   "cst": "353",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Saṅghādisesakaṇḍa, Kuṭikāra §353 (page 11)",
+   "given": "ullittā vā hoti vā avalittā vā",
+   "expected": "“ullittā vā hoti avalittā vā”, as §349 (a stray “vā”).",
+   "note": "Not quoted; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "ullittā vā hoti vā avalittā"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-139",
+   "cst": "368",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Saṅghādisesakaṇḍa, Vihārakāra §368 (page 12)",
+   "given": "itthannāmañca itthannāmañca bhikkhu sammanneyya",
+   "expected": "“bhikkhū” (plural), as in the announcement of the same paragraph and §350.",
+   "note": "Not quoted; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "itthannāmañca itthannāmañca bhikkhu sammanneyya"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-140",
+   "cst": "345",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Saṅghādisesakaṇḍa, Kuṭikāra §345 (page 11)",
+   "given": "mahantaṃ ninnaṃ pallalaṃ. Atha kho,</p> … <p>Vāsāya upagacchati.",
+   "expected": "The paragraph breaks off after “Atha kho,” and the next opens “Vāsāya upagacchati.”: the story’s own narration of the flock of birds seems to be missing (the bhikkhu’s report later in §345 tells it: “… mahāsakuṇasaṅgho tasmiṃ pallale divasaṃ gocaraṃ caritvā sāyaṃ taṃ vanasaṇḍaṃ vāsāya upagacchati”).",
+   "note": "Not quoted; found while drafting the study guides.",
+   "check": {
+    "count": 2,
+    "text": "ninnaṃ pallalaṃ. Atha kho,"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
   }
  ]
 }

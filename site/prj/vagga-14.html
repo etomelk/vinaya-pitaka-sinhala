@@ -245,6 +245,59 @@ body.bd-off .bdd{display:none}
 
 .pane.bjt{display:block}.joinnote.bjt{display:block}
 h1,.sub{overflow-wrap:anywhere}
+
+h2.sec .bd-chip{font-size:11px;padding:4px 10px;min-height:26px;font-weight:400}
+.bd-chip{margin-left:auto;align-self:center;font-family:var(--f-latin);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);background:var(--surface);border:1px solid var(--accent);border-radius:999px;padding:5px 12px;min-height:30px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.bd-chip:hover{background:var(--accent-soft)}
+.bd-chip span{font:inherit;color:inherit;letter-spacing:inherit}
+.bd-chip .bd-arr::before{content:"▾"}
+.bd-chip[aria-expanded="true"] .bd-arr::before{content:"▴"}
+.bd{width:100%;box-sizing:border-box;margin:16px 0 4px;padding:22px 26px 14px;background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:0 4px 4px 0;font-family:var(--f-latin);color:var(--ink);font-size:16px;line-height:1.6}
+.bd[hidden]{display:none}
+.bd-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin-bottom:6px}
+.bd-kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.bd-title{font-size:20px;font-weight:600}
+.bd-draft{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8A5E08;background:var(--gold-soft);border:1px solid var(--gold);border-radius:999px;padding:0 9px}
+.bd h4{margin:18px 0 6px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:500}
+.bd h5{margin:0 0 6px;font-size:15px;font-weight:600;color:var(--accent)}
+.bd .bd-p,.bd-short p{margin:0}
+.bd-pali{font-family:var(--f-si);color:var(--muted);overflow-wrap:anywhere;display:inline-block;max-width:100%}
+.bd-items,.bd-readings{list-style:none;margin:0;padding:0}
+.bd-items li{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:0 10px;align-items:baseline;padding:4px 0;border-bottom:1px dotted var(--rule)}
+.bd-items li:last-child{border-bottom:0}
+.bd-n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.bd-n a{color:var(--accent);text-decoration:none;font-weight:600}
+.bd-n a:hover{text-decoration:underline}
+.bd-body{min-width:0}
+.bd-items .bd-t{margin-right:4px}
+.bd-flow{margin:0;padding-left:1.4em}
+.bd-flow li{padding:3px 0}
+.bd-flow li b{font-weight:600;margin-right:8px}
+.bd-flow .bd-t{margin-right:6px}
+.bd-gloss{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 32px}
+/* a meaning always starts in the meanings column: beside its key word when the word fits the word column, otherwise
+   on the next line (hanging indent). The script marks a row "wrap" when its word is wider than the column, measured on
+   the reader's screen (owner, 2026-10-25); a word breaks only if wider than the panel */
+.bd-gloss div{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;padding:3px 0 3px calc(7em + 10px);border-bottom:1px dotted var(--rule)}
+.bd-gloss dt{flex:0 0 auto;min-width:7em;max-width:calc(100% + 7em + 10px);margin-left:calc(-7em - 10px);overflow-wrap:anywhere;font-weight:600}
+.bd-gloss dd{flex:1 1 9em;margin:0;color:var(--muted)}
+.bd-gloss div.wrap dd{flex-basis:100%}
+.bd-short{background:var(--bg);border:1px solid var(--rule);border-radius:4px;padding:12px 16px}
+.bd-readings li{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;padding:3px 0}
+.bd .xb-type{font-family:var(--f-latin);font-size:12px;letter-spacing:.1em;text-transform:uppercase;border:1px solid currentColor;border-radius:999px;padding:0 8px}
+.bd .xb-reading{color:var(--accent)}
+.bd-cmp{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:0 20px}
+.bd-col{display:grid;grid-template-rows:subgrid;grid-row:span var(--r)}
+.bd-cell{padding:6px 0;border-top:1px dotted var(--rule)}
+.bd-cell .bd-lab{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+.bd-cell.bd-hl{color:var(--good)}
+.bd-cell.bd-hl .bd-t{font-weight:600}
+.bd-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;margin:18px 0 0;padding-top:10px;border-top:1px solid var(--rule);font-size:13px;font-style:italic;color:var(--faint)}
+.bd-close{font-family:var(--f-latin);font-style:normal;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);background:none;border:1px solid var(--rule);border-radius:999px;padding:4px 12px;min-height:30px;cursor:pointer}
+.bd-close:hover{border-color:var(--accent)}
+.row .bdwrap{grid-column:1 / -1}
+body.bd-off .bd-chip,body.bd-off .bd{display:none}
+@media (max-width:480px){.bd-en{display:none}.bd{padding:16px 14px 10px}.bd-items li{grid-template-columns:4.4em minmax(0,1fr)}.bd-gloss{grid-template-columns:1fr}.bd-cmp{display:block}.bd-col{display:block;margin-top:14px;padding:10px 14px;background:var(--bg);border:1px solid var(--rule);border-radius:4px}}
 </style>
 <style id="ux-nav">
 .site-bar .srch{gap:6px}
@@ -308,13 +361,84 @@ h1,.sub{overflow-wrap:anywhere}
     <p class="lede">At Rājagaha the Mettiya-Bhūmajaka bhikkhus, coming down Gijjhakūṭa, see a goat mating with a she-goat; they name the goat Dabba Mallaputta and the she-goat the bhikkhunī Mettiyā, and tell the bhikkhus they have now seen Dabba with Mettiyā. Dabba denies even a dream of intercourse; questioned, they admit taking some point, a mere pretext, of a matter of another class to charge him with a pārājika (§391). The rule: a bhikkhu, corrupt, hateful and displeased, who so charges a bhikkhu, hoping to make him fall from the holy life, when the matter is later found to be of another class and he admits his fault, a saṅghādisesa (§392). The word-analysis sets out which matters are of another class (§393), the ten pretexts, birth, name, clan, appearance, offence, bowl, robe, preceptor, teacher and lodging (§394–404), and the other words (§405); cases (§406–407) and non-offences (§408) follow.</p>
   </div>
   <nav class="tools" aria-label="Page">
-    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button>
+    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button><button type="button" id="bd-toggle" data-on="true">Hide English guides</button>
   </nav>
   
 </header>
 
 <div class="textlist" id="text">
 <!-- BEGIN TEXT -->
+<p class="bd0"><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">Charging with a pārājika on a pretext taken from an issue of another class</strong></div>
+<h4>The main idea</h4><p class="bd-p">The occasion: the Mettiya-Bhummajaka bhikkhus give the names of Dabba Mallaputta and the bhikkhunī Mettiyā to a he-goat and a she-goat they see mating, and tell the bhikkhus they have now seen Dabba with Mettiyā themselves; questioned, they admit charging him with a pārājika on a mere pretext taken from an issue of another class, and the Blessed One lays down the rule (§391): a bhikkhu who, angered, hostile and displeased, charges a bhikkhu so, to make him fall away from the holy life, when afterwards the issue is of another class, a pretext taken up, and the bhikkhu admits his fault, falls into a saṅghādisesa (§392). The word-analysis explains issues of another class and of the same class (§393), the ten pretexts (§394–404) and the other words (§405); then the cases of an offence seen and charged as a pārājika (§406–407), and the non-offences (§408).</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p391">§391</a></span><span class="bd-body"><span class="bd-t">The Blessed One is staying at Rājagaha, in the Bamboo Grove, the squirrels’ feeding place. The Mettiya-Bhummajaka bhikkhus, coming down from the Gijjhakūṭa mountain, see a he-goat mating with a she-goat. They call the he-goat Dabba Mallaputta and the she-goat the bhikkhunī Mettiyā, and tell the bhikkhus: “Before, we spoke of Dabba Mallaputta from hearsay; now we have ourselves seen him with the bhikkhunī Mettiyā.” The bhikkhus answer that Dabba would not do so.</span> <span class="bd-pali" lang="pi">හන්ද මයං, ආවුසො, ඉමං ඡගලකං දබ්බං මල්ලපුත්තං නාම කරොම</span></span></li>
+<li><span class="bd-n"><a href="#p391">§391</a></span><span class="bd-body"><span class="bd-t">The Blessed One gathers the Saṅgha and questions Dabba three times; as before, he says that since he was born he does not recall engaging in sexual intercourse even in a dream, still less awake. The Blessed One has these bhikkhus questioned; they admit that they charged him with a pārājika taking up some point, a mere pretext, of an issue of another class. The bhikkhus of few wishes complain; the Blessed One rebukes them and has the rule recited (stock passages in short).</span> <span class="bd-pali" lang="pi">අඤ්ඤභාගියස්ස අධිකරණස්ස කිඤ්චිදෙසං ලෙසමත්තං උපාදාය පාරාජිකෙන ධම්මෙන අනුද්ධංසෙථා</span></span></li>
+<li><span class="bd-n"><a href="#p392">§392</a></span><span class="bd-body"><span class="bd-t">The rule: should any bhikkhu, angered, hostile and displeased, charge a bhikkhu with a pārājika, taking up some point, a mere pretext (lesamattaṃ), of an issue of another class (aññabhāgiyassa adhikaraṇassa), thinking “Perhaps I may make him fall away from this holy life”; and then afterwards, whether pressed or not pressed, the issue is of another class, some point, a mere pretext, has been taken up, and the bhikkhu admits his fault: a saṅghādisesa.</span> <span class="bd-pali" lang="pi">අඤ්ඤභාගියඤ්චෙව තං අධිකරණං හොති කොචිදෙසො ලෙසමත්තො උපාදින්නො, භික්ඛු ච දොසං පතිට්ඨාති, සඞ්ඝාදිසෙසො</span></span></li>
+<li><span class="bd-n"><a href="#p393">§393</a></span><span class="bd-body"><span class="bd-t">“Any”, “bhikkhu”: the stock explanations, in short. “A bhikkhu” (the one charged): another bhikkhu. “Angered, hostile”: angry, displeased, dissatisfied, with a stricken mind, hard-hearted. “Displeased”: displeased through that anger, that hatred, that displeasure, that dissatisfaction. “Of an issue of another class”: of another class as to offence, or as to issue.</span> <span class="bd-pali" lang="pi">අඤ්ඤභාගියස්ස අධිකරණස්සාති ආපත්තඤ්ඤභාගියං වා හොති අධිකරණඤ්ඤභාගියං වා</span></span></li>
+<li><span class="bd-n"><a href="#p393">§393</a></span><span class="bd-body"><span class="bd-t">Each of the four issues (about a dispute, censure, an offence, duties) is of another class to the other three. Of the same class (tabbhāgiya): an issue about a dispute to one about a dispute, about censure to one about censure, about duties to one about duties; an issue about an offence to one about an offence may be of the same class or of another: each of the four pārājika offences (sexual intercourse, taking what is not given, a human being’s life, a superhuman state) is of another class to the other three, and of the same class to itself.</span> <span class="bd-pali" lang="pi">ආපත්තාධිකරණං ආපත්තාධිකරණස්ස සියා තබ්භාගියං සියා අඤ්ඤභාගියං</span></span></li>
+<li><span class="bd-n"><a href="#p394">§394</a></span><span class="bd-body"><span class="bd-t">“Taking up some point, a mere pretext”: there are ten pretexts, by birth, name, clan, appearance (liṅga), offence, bowl, robe, preceptor, teacher and lodging (see the table).</span> <span class="bd-pali" lang="pi">ලෙසො නාම දස ලෙසා</span></span></li>
+<li><span class="bd-n"><a href="#p395">§395</a></span><span class="bd-body"><span class="bd-t">The pretexts set out (§395–404). A khattiya has been seen committing a pārājika; seeing another khattiya, he charges him: “A khattiya was seen by me; you have committed a pārājika, you are no recluse, no son of the Sakyan …”: for each utterance, a saṅghādisesa. So too a brahmin, a vessa, a sudda (in short), and each of the other pretexts: one of that name, clan, appearance, bowl, robe, preceptor, teacher or lodging was seen, and he charges another of the same.</span> <span class="bd-pali" lang="pi">අඤ්ඤං ඛත්තියං පස්සිත්වා චොදෙති</span></span></li>
+<li><span class="bd-n"><a href="#p399">§399</a></span><span class="bd-body"><span class="bd-t">The pretext of an offence: a bhikkhu has been seen committing a light offence, and he charges him with a pārājika: for each utterance, a saṅghādisesa.</span> <span class="bd-pali" lang="pi">ආපත්තිලෙසො නාම ලහුකං ආපත්තිං ආපජ්ජන්තො දිට්ඨො හොති</span></span></li>
+<li><span class="bd-n"><a href="#p405">§405</a></span><span class="bd-body"><span class="bd-t">The other words: “with a pārājika”, “should charge”, “perhaps I may make him fall away”, “then afterwards”, “pressed”, “not pressed”, “issue”, “the bhikkhu admits his fault” are explained: he charges or has him charged; from the state of a bhikkhu, the recluse’s state, the aggregate of virtue, the quality of austerity; when the moment has passed; pressed on the matter; not spoken to by anyone; the four issues; “What I said was empty, false, untrue; I said it without knowing.” “Some point, a mere pretext, taken up”: one of those ten pretexts has been taken up. “Saṅghādisesa” is explained (in short).</span> <span class="bd-pali" lang="pi">කොචි දෙසො ලෙසමත්තො උපාදින්නොති තෙසං දසන්නං ලෙසානං අඤ්ඤතරො ලෙසො උපාදින්නො හොති</span></span></li>
+<li><span class="bd-n"><a href="#p406">§406</a></span><span class="bd-body"><span class="bd-t">A bhikkhu has been seen committing a saṅghādisesa, and he regards it as a saṅghādisesa; he charges him with a pārājika: “You are no recluse, no son of the Sakyan …”: “thus too it is of another class as to offence, and a pretext is taken up”: for each utterance, a saṅghādisesa. So too when the saṅghādisesa is regarded as a thullaccaya, pācittiya, pāṭidesanīya, dukkaṭa or dubbhāsita, and likewise for a thullaccaya, a pācittiya, a pāṭidesanīya, a dukkaṭa and a dubbhāsita seen (in short). The text says the wheel (cakka) is to be worked out taking each offence in turn as the root.</span> <span class="bd-pali" lang="pi">එවම්පි ආපත්තඤ්ඤභාගියං හොති ලෙසො ච උපාදින්නො, ආපත්ති වාචාය, වාචාය සඞ්ඝාදිසෙසස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p407">§407</a></span><span class="bd-body"><span class="bd-t">The same cases when he has him charged (codāpeti): for each utterance, a saṅghādisesa.</span> <span class="bd-pali" lang="pi">තඤ්චෙ පාරාජිකෙන චොදාපෙති</span></span></li>
+<li><span class="bd-n"><a href="#p408">§408</a></span><span class="bd-body"><span class="bd-t">No offence for one who charges or has him charged perceiving it so (tathāsaññī); for one who is insane; for the first offender.</span> <span class="bd-pali" lang="pi">අනාපත්ති තථාසඤ්ඤී චොදෙති වා චොදාපෙති වා, උම්මත්තකස්ස, ආදිකම්මිකස්සාති</span></span></li>
+</ul>
+<h4>Side by side</h4><div class="bd-cmp" style="--n:2">
+<div class="bd-col" style="--r:11"><h5>The pretext</h5>
+<div class="bd-cell"><span class="bd-lab">Birth (§395)</span> <span class="bd-pali" lang="pi">ජාතිලෙසො නාම</span></div>
+<div class="bd-cell"><span class="bd-lab">Name (§396)</span> <span class="bd-pali" lang="pi">නාමලෙසො නාම</span></div>
+<div class="bd-cell"><span class="bd-lab">Clan (§397)</span> <span class="bd-pali" lang="pi">ගොත්තලෙසො නාම</span></div>
+<div class="bd-cell"><span class="bd-lab">Appearance (§398)</span> <span class="bd-pali" lang="pi">ලිඞ්ගලෙසො නාම</span></div>
+<div class="bd-cell"><span class="bd-lab">Offence (§399)</span> <span class="bd-pali" lang="pi">ආපත්තිලෙසො නාම</span></div>
+<div class="bd-cell"><span class="bd-lab">Bowl (§400)</span> <span class="bd-pali" lang="pi">පත්තලෙසො නාම</span></div>
+<div class="bd-cell"><span class="bd-lab">Robe (§401)</span> <span class="bd-pali" lang="pi">චීවරලෙසො නාම</span></div>
+<div class="bd-cell"><span class="bd-lab">Preceptor (§402)</span> <span class="bd-pali" lang="pi">උපජ්ඣායලෙසො නාම</span></div>
+<div class="bd-cell"><span class="bd-lab">Teacher (§403)</span> <span class="bd-pali" lang="pi">ආචරියලෙසො නාම</span></div>
+<div class="bd-cell"><span class="bd-lab">Lodging (§404)</span> <span class="bd-pali" lang="pi">සෙනාසනලෙසො නාම</span></div>
+</div>
+<div class="bd-col" style="--r:11"><h5>Seen, and another of the same charged</h5>
+<div class="bd-cell"><span class="bd-lab">Birth (§395)</span><span class="bd-t">a khattiya, brahmin, vessa or sudda</span></div>
+<div class="bd-cell"><span class="bd-lab">Name (§396)</span><span class="bd-t">Buddharakkhita, Dhammarakkhita, Saṅgharakkhita</span></div>
+<div class="bd-cell"><span class="bd-lab">Clan (§397)</span><span class="bd-t">Gotama, Moggallāna, Kaccāyana, Vāsiṭṭha</span></div>
+<div class="bd-cell"><span class="bd-lab">Appearance (§398)</span><span class="bd-t">tall, short, dark, fair</span></div>
+<div class="bd-cell"><span class="bd-lab">Offence (§399)</span><span class="bd-t">not another: one seen committing a light offence is himself charged with a pārājika</span></div>
+<div class="bd-cell"><span class="bd-lab">Bowl (§400)</span><span class="bd-t">one carrying an iron bowl, … a sāṭaka clay bowl, a sumbhaka clay bowl</span></div>
+<div class="bd-cell"><span class="bd-lab">Robe (§401)</span><span class="bd-t">a rag-robe wearer, … one wearing robes given by householders</span></div>
+<div class="bd-cell"><span class="bd-lab">Preceptor (§402)</span><span class="bd-t">a co-resident pupil (saddhivihārika) of so-and-so</span></div>
+<div class="bd-cell"><span class="bd-lab">Teacher (§403)</span><span class="bd-t">an apprentice (antevāsika) of so-and-so</span></div>
+<div class="bd-cell"><span class="bd-lab">Lodging (§404)</span><span class="bd-t">one living in such-and-such a lodging</span></div>
+</div>
+</div>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>The goats</b><span class="bd-t">Two goats named Dabba and Mettiyā; a charge on a pretext (§391).</span> <span class="bd-pali" lang="pi">ඉමං අජිකං මෙත්තියං නාම භික්ඛුනිං කරොම</span></li>
+<li><b>The rule</b><span class="bd-t">A pārājika charge on a pretext from an issue of another class: a saṅghādisesa (§392).</span> <span class="bd-pali" lang="pi">අඤ්ඤභාගියස්ස අධිකරණස්ස කිඤ්චිදෙසං ලෙසමත්තං උපාදාය පාරාජිකෙන ධම්මෙන අනුද්ධංසෙය්‍ය</span></li>
+<li><b>Classes of issue</b><span class="bd-t">Of another class and of the same class (§393).</span> <span class="bd-pali" lang="pi">කථං අධිකරණං අධිකරණස්ස තබ්භාගියං</span></li>
+<li><b>Ten pretexts</b><span class="bd-t">Birth to lodging, each charged: each utterance a saṅghādisesa (§394–404).</span> <span class="bd-pali" lang="pi">ජාතිලෙසො, නාමලෙසො, ගොත්තලෙසො, ලිඞ්ගලෙසො, ආපත්තිලෙසො, පත්තලෙසො, චීවරලෙසො, උපජ්ඣායලෙසො, ආචරියලෙසො, සෙනාසනලෙසො</span></li>
+<li><b>A lesser offence charged as pārājika</b><span class="bd-t">Whatever offence is seen, whatever it is regarded as (§406–407).</span> <span class="bd-pali" lang="pi">භික්ඛු සඞ්ඝාදිසෙසං අජ්ඣාපජ්ජන්තො දිට්ඨො හොති</span></li>
+<li><b>No offence</b><span class="bd-t">Perceiving it so; the insane; the first offender (§408).</span> <span class="bd-pali" lang="pi">තථාසඤ්ඤී චොදෙති වා චොදාපෙති වා</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">ඡගලක</span></dt><dd>he-goat</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අජිකා</span></dt><dd>she-goat</dd></div>
+<div><dt><span class="bd-pali" lang="pi">විප්පටිපජ්ජති</span></dt><dd>does wrong (with); here, mates</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අඤ්ඤභාගිය</span></dt><dd>(vinaya) belonging to another class</dd></div>
+<div><dt><span class="bd-pali" lang="pi">තබ්භාගිය</span></dt><dd>(vinaya) belonging to that (same) class</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අධිකරණ</span></dt><dd>(vinaya) issue; legal question</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කිඤ්චිදෙස</span></dt><dd>some point; some detail</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ලෙස</span></dt><dd>pretext; ploy</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ලෙසමත්ත</span></dt><dd>a mere pretext</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උපාදින්න</span></dt><dd>(of a point) taken up</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පංසුකූලික</span></dt><dd>rag-robe wearer</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සද්ධිවිහාරික</span></dt><dd>co-resident pupil</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අන්තෙවාසික</span></dt><dd>apprentice; pupil</dd></div>
+<div><dt><span class="bd-pali" lang="pi">දුබ්භාසිත</span></dt><dd>(vinaya) wrong speech</dd></div>
+<div><dt><span class="bd-pali" lang="pi">තථාසඤ්ඤී</span></dt><dd>perceiving it so; according to one’s perception</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>Charging a bhikkhu, out of hatred and to make him fall away, with a pārājika by taking up a mere pretext from something of another class (a likeness of birth, name, clan, appearance, bowl, robe, preceptor, teacher or lodging, or a lesser offence) is a saṅghādisesa for each utterance, whether he charges him himself or has him charged. No offence for one who charges perceiving it so, the insane, the first offender.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row" id="p391">
   <div class="gut"><a class="pn" href="#p391" aria-label="Paragraph 391">391</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>තෙන සමයෙන බුද්ධො භගවා රාජගහෙ විහරති වෙළුවනෙ කලන්දකනිවාපෙ. තෙන ඛො පන සමයෙන මෙත්තියභූමජකා භික්ඛූ ගිජ්ඣකූටා පබ්බතා ඔරොහන්තා අද්දසංසු ඡගලකං (ඡකලකං (ස්‍යා.)) අජිකාය විප්පටිපජ්ජන්තං. දිස්වාන එවමාහංසු – ‘‘හන්ද මයං, ආවුසො, ඉමං ඡගලකං දබ්බං මල්ලපුත්තං නාම කරොම. ඉමං අජිකං මෙත්තියං නාම භික්ඛුනිං කරොම. එවං මයං වොහරිස්සාම. පුබ්බෙ මයං, ආවුසො, දබ්බං මල්ලපුත්තං සුතෙන අවොචුම්හා. ඉදානි පන අම්හෙහි සාමං දිට්ඨො මෙත්තියාය භික්ඛුනියා විප්පටිපජ්ජන්තො’’ති. තෙ තං ඡගලකං දබ්බං මල්ලපුත්තං නාම අකංසු. තං අජිකං මෙත්තියං නාම භික්ඛුනිං අකංසු. තෙ භික්ඛූනං ආරොචෙසුං – ‘‘පුබ්බෙ මයං, ආවුසො, දබ්බං මල්ලපුත්තං සුතෙන අවොචුම්හා. ඉදානි පන අම්හෙහි සාමං දිට්ඨො මෙත්තියාය භික්ඛුනියා විප්පටිපජ්ජන්තො’’ති. භික්ඛූ එවමාහංසු – ‘‘මාවුසො, එවං අවචුත්ථ. නායස්මා දබ්බො මල්ලපුත්තො එවං කරිස්සතී’’ති.</p><p>අථ ඛො තෙ භික්ඛූ භගවතො එතමත්ථං ආරොචෙසුං. අථ ඛො භගවා එතස්මිං නිදානෙ එතස්මිං පකරණෙ භික්ඛුසඞ්ඝං සන්නිපාතාපෙත්වා ආයස්මන්තං දබ්බං මල්ලපුත්තං පටිපුච්ඡි – ‘‘සරසි ත්වං, දබ්බ, එවරූපං කත්තා යථයිමෙ භික්ඛූ ආහංසූ’’ති? ‘‘යථා මං, භන්තෙ, භගවා ජානාතී’’ති. දුතියම්පි ඛො භගවා…පෙ… තතියම්පි ඛො භගවා ආයස්මන්තං දබ්බං මල්ලපුත්තං එතදවොච – ‘‘සරසි ත්වං, දබ්බ, එවරූපං කත්තා යථයිමෙ භික්ඛූ ආහංසූ’’ති? ‘‘යථා මං, භන්තෙ, භගවා ජානාතී’’ති. ‘‘න ඛො, දබ්බ, දබ්බා එවං නිබ්බෙඨෙන්ති. සචෙ තයා කතං කතන්ති වදෙහි, සචෙ තයා අකතං අකතන්ති වදෙහී’’ති. ‘‘යතො අහං, භන්තෙ, ජාතො නාභිජානාමි සුපිනන්තෙනපි මෙථුනධම්මං පටිසෙවිතා, පගෙව ජාගරො’’ති! අථ ඛො භගවා භික්ඛූ ආමන්තෙසි – ‘‘තෙන හි, භික්ඛුවෙ, ඉමෙ භික්ඛූ අනුයුඤ්ජථා’’ති. ඉදං වත්වා භගවා උට්ඨායාසනා විහාරං පාවිසි.</p><p>අථ ඛො තෙ භික්ඛූ මෙත්තියභූමජකෙ භික්ඛූ අනුයුඤ්ජිංසු. තෙ භික්ඛූහි අනුයුඤ්ජීයමානා භික්ඛූනං එතමත්ථං ආරොචෙසුං – ‘‘කිං පන තුම්හෙ, ආවුසො, ආයස්මන්තං දබ්බං මල්ලපුත්තං අඤ්ඤභාගියස්ස අධිකරණස්ස කිඤ්චිදෙසං ලෙසමත්තං උපාදාය පාරාජිකෙන ධම්මෙන අනුද්ධංසෙථා’’ති? ‘‘එවමාවුසො’’ති. යෙ තෙ භික්ඛූ අප්පිච්ඡා…පෙ… තෙ උජ්ඣායන්ති ඛිය්‍යන්ති විපාචෙන්ති – ‘‘කථඤ්හි නාම මෙත්තියභූමජකා භික්ඛූ ආයස්මන්තං දබ්බං මල්ලපුත්තං අඤ්ඤභාගියස්ස අධිකරණස්ස කිඤ්චි දෙසං ලෙසමත්තං උපාදාය පාරාජිකෙන ධම්මෙන අනුද්ධංසෙස්සන්තී’’ති! අථ ඛො තෙ භික්ඛූ මෙත්තියභූමජකෙ භික්ඛූ අනෙකපරියායෙන විගරහිත්වා භගවතො එතමත්ථං ආරොචෙසුං…පෙ… ‘‘සච්චං කිර තුම්හෙ, භික්ඛවෙ, දබ්බං මල්ලපුත්තං අඤ්ඤභාගියස්ස අධිකරණස්ස කිඤ්චි දෙසං ලෙසමත්තං උපාදාය පාරාජිකෙන ධම්මෙන අනුද්ධංසෙථා’’ති? ‘‘සච්චං, භගවා’’ති. විගරහි බුද්ධො භගවා…පෙ… ‘‘කථඤ්හි නාම තුම්හෙ, මොඝපුරිසා, දබ්බං මල්ලපුත්තං අඤ්ඤභාගියස්ස අධිකරණස්ස කිඤ්චි දෙසං ලෙසමත්තං උපාදාය පාරාජිකෙන ධම්මෙන අනුද්ධංසෙස්සථ! නෙතං, මොඝපුරිසා, අප්පසන්නානං වා පසාදාය…පෙ… එවඤ්ච පන, භික්ඛවෙ, ඉමං සික්ඛාපදං උද්දිසෙය්‍යාථ –</p></div>
@@ -465,6 +589,30 @@ h1,.sub{overflow-wrap:anywhere}
     var id=location.hash.slice(1);if(!id)return;var el=document.getElementById(id);
     if(el&&el.classList.contains("anc")){var r=el.closest(".row");if(r)r.classList.add("hit");}}
   window.addEventListener("hashchange",hit);hit();
+})();
+</script>
+<script>
+(function(){
+  var K="kn-bd-shown",chips=document.querySelectorAll(".bd-chip"),tog=document.getElementById("bd-toggle");
+  function panel(b){return document.getElementById(b.getAttribute("aria-controls"));}
+  function open(b,on){var s=panel(b);if(!s)return;b.setAttribute("aria-expanded",String(on));s.hidden=!on;}
+  chips.forEach(function(b){open(b,false);b.addEventListener("click",function(){open(b,b.getAttribute("aria-expanded")!=="true");});});
+  document.querySelectorAll(".bd-close").forEach(function(c){c.addEventListener("click",function(){
+    var id=c.getAttribute("aria-controls");chips.forEach(function(b){if(b.getAttribute("aria-controls")===id){open(b,false);b.focus();}});});});
+  if(tog){
+    function set(on){document.body.classList.toggle("bd-off",!on);tog.setAttribute("data-on",String(on));
+      tog.textContent=on?"Hide English guides":"Show English guides";if(!on)chips.forEach(function(b){open(b,false);});}
+    var v=true;try{v=localStorage.getItem(K)!=="0";}catch(e){}
+    set(v);
+    tog.addEventListener("click",function(){var on=tog.getAttribute("data-on")!=="true";set(on);try{localStorage.setItem(K,on?"1":"0");}catch(e){}});
+  }
+  /* key words wider than the word column put their meaning on the next line, in the meanings column; measured when a
+     panel opens, when the fonts arrive and when the window changes size */
+  var gl=document.querySelectorAll(".bd-gloss dt");
+  function fit(dt){var m=parseFloat(getComputedStyle(dt).minWidth)||0,w=dt.getBoundingClientRect().width;
+    if(w>0)dt.parentNode.classList.toggle("wrap",w>m+1);}
+  if(window.ResizeObserver){var ro=new ResizeObserver(function(es){es.forEach(function(e){fit(e.target);});});
+    gl.forEach(function(d){ro.observe(d);});}else gl.forEach(fit);
 })();
 </script>
 <script id="ux-nav-js">

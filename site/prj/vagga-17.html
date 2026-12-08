@@ -245,6 +245,59 @@ body.bd-off .bdd{display:none}
 
 .pane.bjt{display:block}.joinnote.bjt{display:block}
 h1,.sub{overflow-wrap:anywhere}
+
+h2.sec .bd-chip{font-size:11px;padding:4px 10px;min-height:26px;font-weight:400}
+.bd-chip{margin-left:auto;align-self:center;font-family:var(--f-latin);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);background:var(--surface);border:1px solid var(--accent);border-radius:999px;padding:5px 12px;min-height:30px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.bd-chip:hover{background:var(--accent-soft)}
+.bd-chip span{font:inherit;color:inherit;letter-spacing:inherit}
+.bd-chip .bd-arr::before{content:"▾"}
+.bd-chip[aria-expanded="true"] .bd-arr::before{content:"▴"}
+.bd{width:100%;box-sizing:border-box;margin:16px 0 4px;padding:22px 26px 14px;background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:0 4px 4px 0;font-family:var(--f-latin);color:var(--ink);font-size:16px;line-height:1.6}
+.bd[hidden]{display:none}
+.bd-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin-bottom:6px}
+.bd-kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.bd-title{font-size:20px;font-weight:600}
+.bd-draft{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8A5E08;background:var(--gold-soft);border:1px solid var(--gold);border-radius:999px;padding:0 9px}
+.bd h4{margin:18px 0 6px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:500}
+.bd h5{margin:0 0 6px;font-size:15px;font-weight:600;color:var(--accent)}
+.bd .bd-p,.bd-short p{margin:0}
+.bd-pali{font-family:var(--f-si);color:var(--muted);overflow-wrap:anywhere;display:inline-block;max-width:100%}
+.bd-items,.bd-readings{list-style:none;margin:0;padding:0}
+.bd-items li{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:0 10px;align-items:baseline;padding:4px 0;border-bottom:1px dotted var(--rule)}
+.bd-items li:last-child{border-bottom:0}
+.bd-n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.bd-n a{color:var(--accent);text-decoration:none;font-weight:600}
+.bd-n a:hover{text-decoration:underline}
+.bd-body{min-width:0}
+.bd-items .bd-t{margin-right:4px}
+.bd-flow{margin:0;padding-left:1.4em}
+.bd-flow li{padding:3px 0}
+.bd-flow li b{font-weight:600;margin-right:8px}
+.bd-flow .bd-t{margin-right:6px}
+.bd-gloss{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 32px}
+/* a meaning always starts in the meanings column: beside its key word when the word fits the word column, otherwise
+   on the next line (hanging indent). The script marks a row "wrap" when its word is wider than the column, measured on
+   the reader's screen (owner, 2026-10-25); a word breaks only if wider than the panel */
+.bd-gloss div{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;padding:3px 0 3px calc(7em + 10px);border-bottom:1px dotted var(--rule)}
+.bd-gloss dt{flex:0 0 auto;min-width:7em;max-width:calc(100% + 7em + 10px);margin-left:calc(-7em - 10px);overflow-wrap:anywhere;font-weight:600}
+.bd-gloss dd{flex:1 1 9em;margin:0;color:var(--muted)}
+.bd-gloss div.wrap dd{flex-basis:100%}
+.bd-short{background:var(--bg);border:1px solid var(--rule);border-radius:4px;padding:12px 16px}
+.bd-readings li{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;padding:3px 0}
+.bd .xb-type{font-family:var(--f-latin);font-size:12px;letter-spacing:.1em;text-transform:uppercase;border:1px solid currentColor;border-radius:999px;padding:0 8px}
+.bd .xb-reading{color:var(--accent)}
+.bd-cmp{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:0 20px}
+.bd-col{display:grid;grid-template-rows:subgrid;grid-row:span var(--r)}
+.bd-cell{padding:6px 0;border-top:1px dotted var(--rule)}
+.bd-cell .bd-lab{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+.bd-cell.bd-hl{color:var(--good)}
+.bd-cell.bd-hl .bd-t{font-weight:600}
+.bd-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;margin:18px 0 0;padding-top:10px;border-top:1px solid var(--rule);font-size:13px;font-style:italic;color:var(--faint)}
+.bd-close{font-family:var(--f-latin);font-style:normal;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);background:none;border:1px solid var(--rule);border-radius:999px;padding:4px 12px;min-height:30px;cursor:pointer}
+.bd-close:hover{border-color:var(--accent)}
+.row .bdwrap{grid-column:1 / -1}
+body.bd-off .bd-chip,body.bd-off .bd{display:none}
+@media (max-width:480px){.bd-en{display:none}.bd{padding:16px 14px 10px}.bd-items li{grid-template-columns:4.4em minmax(0,1fr)}.bd-gloss{grid-template-columns:1fr}.bd-cmp{display:block}.bd-col{display:block;margin-top:14px;padding:10px 14px;background:var(--bg);border:1px solid var(--rule);border-radius:4px}}
 </style>
 <style id="ux-nav">
 .site-bar .srch{gap:6px}
@@ -308,13 +361,57 @@ h1,.sub{overflow-wrap:anywhere}
     <p class="lede">At Kosambī Channa behaves badly, and when bhikkhus tell him it is not allowable he replies that it is he who should speak to them: “Ours is the Buddha, ours the Dhamma; the Dhamma was realised by our young lord”; they, of many names, clans, births and families, have gone forth swept together like grass, sticks and leaves by a great wind. The Buddha rebukes him for making himself one not to be spoken to (§424). The rule: a bhikkhu difficult to admonish who, spoken to in accordance with the Dhamma about the training rules included in the recitation, makes himself one not to be spoken to is to be admonished, then pressed three times by the Saṅgha; not giving it up is a saṅghādisesa (§425). The word-analysis, the act of pressing and the grades of offence follow (§426–428), then the cases (§429) and non-offences (§430).</p>
   </div>
   <nav class="tools" aria-label="Page">
-    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button>
+    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button><button type="button" id="bd-toggle" data-on="true">Hide English guides</button>
   </nav>
   
 </header>
 
 <div class="textlist" id="text">
 <!-- BEGIN TEXT -->
+<p class="bd0"><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">Making oneself one who cannot be spoken to</strong></div>
+<h4>The main idea</h4><p class="bd-p">The venerable Channa behaves badly and, told by the bhikkhus that it is not allowable, answers that it is he who should speak to them: “Ours is the Buddha, ours the Dhamma; by our young master the Dhamma was realised”; the Blessed One lays down the rule (§424). The rule: a bhikkhu hard to speak to who, spoken to by the bhikkhus in accordance with a rule about the training rules included in the recitation, makes himself one who cannot be spoken to, is to be told by the bhikkhus to make himself one who can be spoken to; if he persists he is to be admonished up to the third time, and if he still does not give it up, a saṅghādisesa (§425). The analysis explains the words, sets out who is to speak to him, the motion and the announcements, and the offence at each stage (§426–428), the cases by validity of the act (§429), and what is no offence (§430).</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p424">§424</a></span><span class="bd-body"><span class="bd-t">The Blessed One is staying at Kosambī, in the Ghosita park. The venerable Channa behaves badly (anācaraṃ ācarati). The bhikkhus say: “Āvuso Channa, do not do such a thing; it is not allowable.”</span> <span class="bd-pali" lang="pi">මාවුසො, ඡන්න, එවරූපං අකාසි. නෙතං කප්පතී</span></span></li>
+<li><span class="bd-n"><a href="#p424">§424</a></span><span class="bd-body"><span class="bd-t">He answers: “What do you think you should say to me, āvuso? It is I who should speak to you. Ours is the Buddha, ours the Dhamma; by our young master (ayyaputta) the Dhamma was realised. Just as a great wind blowing would sweep together grass, sticks and leaves in one place, or a mountain river would sweep together water plants in one place, just so you, of various names, clans, births and families, having gone forth, have been swept together.”</span> <span class="bd-pali" lang="pi">අම්හාකං බුද්ධො අම්හාකං ධම්මො අම්හාකං අය්‍යපුත්තෙන ධම්මො අභිසමිතො</span></span></li>
+<li><span class="bd-n"><a href="#p424">§424</a></span><span class="bd-body"><span class="bd-t">The bhikkhus of few wishes complain that Channa, spoken to by the bhikkhus in accordance with a rule, makes himself one who cannot be spoken to, and report it. The Blessed One asks Channa, who admits it, rebukes him and lays down the rule.</span> <span class="bd-pali" lang="pi">කථඤ්හි නාම ආයස්මා ඡන්නො භික්ඛූහි සහධම්මිකං වුච්චමානො අත්තානං අවචනීයං කරිස්සතී</span></span></li>
+<li><span class="bd-n"><a href="#p425">§425</a></span><span class="bd-body"><span class="bd-t">The rule: should a bhikkhu be hard to speak to, and, spoken to by the bhikkhus in accordance with a rule about the training rules included in the recitation, make himself one who cannot be spoken to: “Venerables, do not say anything to me, good or bad; I too will not say anything to the venerables, good or bad; refrain, venerables, from speaking to me”, that bhikkhu is to be told by the bhikkhus: “Let the venerable not make himself one who cannot be spoken to; let the venerable make himself one who can be spoken to. Let the venerable speak to the bhikkhus in accordance with the Dhamma, and the bhikkhus will speak to the venerable in accordance with the Dhamma. For thus the Blessed One’s assembly has grown: by speaking to one another, by raising one another up.” If, being so told, he persists as before, he is to be admonished up to the third time to give it up. If he gives it up, that is good; if not, a saṅghādisesa.</span> <span class="bd-pali" lang="pi">එවං සංවද්ධා හි තස්ස භගවතො පරිසා යදිදං අඤ්ඤමඤ්ඤවචනෙන</span></span></li>
+<li><span class="bd-n"><a href="#p426">§426</a></span><span class="bd-body"><span class="bd-t">The words. “Should be hard to speak to”: he is hard to speak to, possessed of the qualities that make one hard to speak to, impatient, not taking instruction rightly. “The training rules included in the recitation”: the training rules included in the Pātimokkha. “By the bhikkhus”: by other bhikkhus. “In accordance with a rule” (sahadhammikaṃ): a training rule laid down by the Blessed One; that is called sahadhammika. “That bhikkhu”: the bhikkhu who is hard to speak to.</span> <span class="bd-pali" lang="pi">සහධම්මිකං නාම යං භගවතා පඤ්ඤත්තං සික්ඛාපදං, එතං සහධම්මිකං නාම</span></span></li>
+<li><span class="bd-n"><a href="#p426">§426</a></span><span class="bd-body"><span class="bd-t">Those who see or hear are to tell him so, a second and a third time. If he gives it up, that is good; if not, a dukkaṭa. Those who hear and do not speak: a dukkaṭa.</span> <span class="bd-pali" lang="pi">සුත්වා න වදන්ති, ආපත්ති දුක්කටස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p426">§426</a></span><span class="bd-body"><span class="bd-t">He is then to be drawn into the midst of the Saṅgha and told the same, a second and a third time. If he gives it up, that is good; if not, a dukkaṭa. Then he is to be admonished: a learned, competent bhikkhu is to inform the Saṅgha.</span> <span class="bd-pali" lang="pi">සො භික්ඛු සඞ්ඝමජ්ඣම්පි ආකඩ්ඪිත්වා වත්තබ්බො</span></span></li>
+<li><span class="bd-n"><a href="#p427">§427</a></span><span class="bd-body"><span class="bd-t">The act: a motion that the Saṅgha admonish the bhikkhu so-and-so, who, spoken to by the bhikkhus in accordance with a rule, makes himself one who cannot be spoken to and does not give up that matter, to give it up; the announcement, with silence as approval, made a second and a third time; and the conclusion that he has been admonished by the Saṅgha.</span> <span class="bd-pali" lang="pi">යදි සඞ්ඝස්ස පත්තකල්ලං, සඞ්ඝො ඉත්ථන්නාමං භික්ඛුං සමනුභාසෙය්‍ය තස්ස වත්ථුස්ස පටිනිස්සග්ගාය. එසා ඤත්ති</span></span></li>
+<li><span class="bd-n"><a href="#p428">§428</a></span><span class="bd-body"><span class="bd-t">At the motion: a dukkaṭa. At the two announcements: thullaccayas. At the end of the announcement: a saṅghādisesa. For him who commits the saṅghādisesa, the dukkaṭa of the motion and the thullaccayas of the two announcements lapse. “Saṅghādisesa” is explained (in short).</span> <span class="bd-pali" lang="pi">ඤත්තියා දුක්කටං, ද්වීහි කම්මවාචාහි ථුල්ලච්චයා, කම්මවාචාපරියොසානෙ ආපත්ති සඞ්ඝාදිසෙසස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p429">§429</a></span><span class="bd-body"><span class="bd-t">A valid act (dhammakamme): perceiving it as valid, in doubt, or perceiving it as not valid, and not giving it up: a saṅghādisesa in each case. An act that is not valid (adhammakamme): perceiving it as valid, in doubt, or perceiving it as not valid: a dukkaṭa in each case.</span> <span class="bd-pali" lang="pi">ධම්මකම්මෙ වෙමතිකො න පටිනිස්සජ්ජති, ආපත්ති සඞ්ඝාදිසෙසස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p430">§430</a></span><span class="bd-body"><span class="bd-t">No offence: for one who is not admonished, for one who gives it up, for one who is insane, and for the first offender.</span> <span class="bd-pali" lang="pi">අනාපත්ති අසමනුභාසන්තස්ස, පටිනිස්සජ්ජන්තස්ස, උම්මත්තකස්ස</span></span></li>
+</ul>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>The occasion</b><span class="bd-t">Channa, told not to behave badly, says it is he who should speak to the bhikkhus (§424).</span> <span class="bd-pali" lang="pi">අහං ඛො නාම තුම්හෙ වදෙය්‍යං</span></li>
+<li><b>The rule</b><span class="bd-t">To be told to make himself one who can be spoken to, then admonished up to the third time; a saṅghādisesa if he does not give it up (§425).</span> <span class="bd-pali" lang="pi">වචනීයමෙවායස්මා අත්තානං කරොතු</span></li>
+<li><b>The words</b><span class="bd-t">Hard to speak to, the training rules included in the recitation, in accordance with a rule (§426).</span> <span class="bd-pali" lang="pi">උද්දෙසපරියාපන්නෙසු සික්ඛාපදෙසූති පාතිමොක්ඛපරියාපන්නෙසු සික්ඛාපදෙසු</span></li>
+<li><b>Told by those who see or hear, then in the midst of the Saṅgha</b><span class="bd-t">Three times each; a dukkaṭa for not giving it up, and for those who hear and do not speak (§426).</span> <span class="bd-pali" lang="pi">යෙ පස්සන්ති යෙ සුණන්ති තෙහි වත්තබ්බො</span></li>
+<li><b>The admonition</b><span class="bd-t">Motion: dukkaṭa. Two announcements: thullaccayas. The end: saṅghādisesa (§427–428).</span> <span class="bd-pali" lang="pi">සමනුභට්ඨො සඞ්ඝෙන ඉත්ථන්නාමො භික්ඛු තස්ස වත්ථුස්ස පටිනිස්සග්ගාය</span></li>
+<li><b>Cases and exceptions</b><span class="bd-t">Valid and invalid acts (§429); what is no offence (§430).</span> <span class="bd-pali" lang="pi">අධම්මකම්මෙ අධම්මකම්මසඤ්ඤී, ආපත්ති දුක්කටස්ස</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">දුබ්බචජාතික</span></dt><dd>of obstinate character; hard to speak to by nature</dd></div>
+<div><dt><span class="bd-pali" lang="pi">දුබ්බච</span></dt><dd>hard to talk to; obstinate; unamenable to verbal correction</dd></div>
+<div><dt><span class="bd-pali" lang="pi">දොවචස්සකරණ</span></dt><dd>which make one hard to talk to</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අක්ඛම</span></dt><dd>impatient (with); not able to endure</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අප්පදක්ඛිණග්ගාහී</span></dt><dd>who does not take (instruction) rightly (lit. not grasping with the right hand)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අනුසාසනී</span></dt><dd>advice; instruction</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උද්දෙසපරියාපන්න</span></dt><dd>included in the Pātimokkha recitation</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සහධම්මික</span></dt><dd>legal; legitimate; in accordance with a rule (lit. with the law)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අවචනීය</span></dt><dd>who cannot be spoken to; unadmonishable (lit. not to be spoken to)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අභිසමිත</span></dt><dd>realized; understood; penetrated</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අය්‍යපුත්ත</span></dt><dd>young gentleman; noble son; master’s son</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අඤ්ඤමඤ්ඤවචන</span></dt><dd>speaking to one another</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අඤ්ඤමඤ්ඤවුට්ඨාපන</span></dt><dd>raising one another up (lit. causing one another to stand up)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සංවද්ධ</span></dt><dd>grown; prospered (lit. increased together)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සමනුභාසති</span></dt><dd>admonishes; advises (to) (lit. speaks together after)</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>A bhikkhu hard to speak to who, spoken to in accordance with a rule, makes himself one who cannot be spoken to is to be told to make himself one who can be spoken to and then formally admonished; if he has not given it up at the end of the announcement (kammavācāpariyosāne), it is a saṅghādisesa.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row" id="p424">
   <div class="gut"><a class="pn" href="#p424" aria-label="Paragraph 424">424</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>තෙන සමයෙන බුද්ධො භගවා කොසම්බියං විහරති ඝොසිතාරාමෙ. තෙන ඛො පන සමයෙන ආයස්මා ඡන්නො අනාචරං ආචරති. භික්ඛූ එවමාහංසු – ‘‘මාවුසො, ඡන්න, එවරූපං අකාසි. නෙතං කප්පතී’’ති. සො එවං වදෙති – ‘‘කිං නු ඛො නාම තුම්හෙ, ආවුසො, මං වත්තබ්බං මඤ්ඤථ? අහං ඛො නාම තුම්හෙ වදෙය්‍යං. අම්හාකං බුද්ධො අම්හාකං ධම්මො අම්හාකං අය්‍යපුත්තෙන ධම්මො අභිසමිතො. සෙය්‍යථාපි නාම මහාවාතො වායන්තො තිණකට්ඨපණ්ණසටං (තිණකට්ඨපණ්ණකසටං (ක.)) එකතො උස්සාරෙය්‍ය, සෙය්‍යථා වා පන නදී පබ්බතෙය්‍යා සඞ්ඛසෙවාලපණකං එකතො උස්සාරෙය්‍ය, එවමෙව තුම්හෙ නානානාමා නානාගොත්තා නානාජච්චා නානාකුලා පබ්බජිතා එකතො උස්සරිතා. කිං නු ඛො නාම තුම්හෙ, ආවුසො, මං වත්තබ්බං මඤ්ඤථ? අහං ඛො නාම තුම්හෙ වදෙය්‍යං! අම්හාකං බුද්ධො අම්හාකං ධම්මො අම්හාකං අය්‍යපුත්තෙන ධම්මො අභිසමිතො’’ති. යෙ තෙ භික්ඛූ අප්පිච්ඡා…පෙ… තෙ උජ්ඣායන්ති ඛිය්‍යන්ති විපාචෙන්ති – ‘‘කථඤ්හි නාම ආයස්මා ඡන්නො භික්ඛූහි සහධම්මිකං වුච්චමානො අත්තානං අවචනීයං කරිස්සතී’’ති! අථ ඛො තෙ භික්ඛූ ආයස්මන්තං ඡන්නං අනෙකපරියායෙන විගරහිත්වා භගවතො එතමත්ථං ආරොචෙසුං…පෙ… ‘‘සච්චං කිර ත්වං, ඡන්න, භික්ඛූහි සහධම්මිකං වුච්චමානො අත්තානං අවචනීයං කරොසී’’ති? ‘‘සච්චං භගවා’’ති. විගරහි බුද්ධො භගවා…පෙ… ‘‘කථඤ්හි නාම ත්වං, මොඝපුරිස, භික්ඛූහි සහධම්මිකං වුච්චමානො අත්තානං අවචනීයං කරිස්සසි! නෙතං, මොඝපුරිස, අප්පසන්නානං වා පසාදාය…පෙ… එවඤ්ච පන, භික්ඛවෙ, ඉමං සික්ඛාපදං උද්දිසෙය්‍යාථ –</p></div>
@@ -404,6 +501,30 @@ h1,.sub{overflow-wrap:anywhere}
     var id=location.hash.slice(1);if(!id)return;var el=document.getElementById(id);
     if(el&&el.classList.contains("anc")){var r=el.closest(".row");if(r)r.classList.add("hit");}}
   window.addEventListener("hashchange",hit);hit();
+})();
+</script>
+<script>
+(function(){
+  var K="kn-bd-shown",chips=document.querySelectorAll(".bd-chip"),tog=document.getElementById("bd-toggle");
+  function panel(b){return document.getElementById(b.getAttribute("aria-controls"));}
+  function open(b,on){var s=panel(b);if(!s)return;b.setAttribute("aria-expanded",String(on));s.hidden=!on;}
+  chips.forEach(function(b){open(b,false);b.addEventListener("click",function(){open(b,b.getAttribute("aria-expanded")!=="true");});});
+  document.querySelectorAll(".bd-close").forEach(function(c){c.addEventListener("click",function(){
+    var id=c.getAttribute("aria-controls");chips.forEach(function(b){if(b.getAttribute("aria-controls")===id){open(b,false);b.focus();}});});});
+  if(tog){
+    function set(on){document.body.classList.toggle("bd-off",!on);tog.setAttribute("data-on",String(on));
+      tog.textContent=on?"Hide English guides":"Show English guides";if(!on)chips.forEach(function(b){open(b,false);});}
+    var v=true;try{v=localStorage.getItem(K)!=="0";}catch(e){}
+    set(v);
+    tog.addEventListener("click",function(){var on=tog.getAttribute("data-on")!=="true";set(on);try{localStorage.setItem(K,on?"1":"0");}catch(e){}});
+  }
+  /* key words wider than the word column put their meaning on the next line, in the meanings column; measured when a
+     panel opens, when the fonts arrive and when the window changes size */
+  var gl=document.querySelectorAll(".bd-gloss dt");
+  function fit(dt){var m=parseFloat(getComputedStyle(dt).minWidth)||0,w=dt.getBoundingClientRect().width;
+    if(w>0)dt.parentNode.classList.toggle("wrap",w>m+1);}
+  if(window.ResizeObserver){var ro=new ResizeObserver(function(es){es.forEach(function(e){fit(e.target);});});
+    gl.forEach(function(d){ro.observe(d);});}else gl.forEach(fit);
 })();
 </script>
 <script id="ux-nav-js">

@@ -1,0 +1,227 @@
+{
+ "id": "11-g4",
+ "book": "prj",
+ "page": 11,
+ "section": "g4",
+ "paras": [
+  "354",
+  "357"
+ ],
+ "title": "6. Kuṭikārasikkhāpadaṃ",
+ "titleEnglish": "Building or ordering a hut: the site, the measure, harm and access",
+ "reviewed": true,
+ "mainIdea": "The cases of the sixth saṅghādisesa, each graded by whether the site is harmful and whether it has access. A bhikkhu builds a hut on a site not designated or designated (§354–355), exceeding the measure or of the right size, or both together (§355): in every case printed, a site not designated and a measure exceeded are a saṅghādisesa each, a harmful site and a site without access a dukkaṭa each (see the table). The same offences are printed where the bhikkhu orders others, “Build a hut for me” (§356), and where he orders it and goes away without directing that it be on a designated site, of the right size, harmless and with access (§357).",
+ "items": [
+  {
+   "text": "A bhikkhu builds a hut on a site not designated (adesitavatthukaṃ): harmful and without access, a saṅghādisesa with two dukkaṭas; harmful and with access, a saṅghādisesa with a dukkaṭa; harmless and without access, a saṅghādisesa with a dukkaṭa; harmless and with access, a saṅghādisesa.",
+   "pali": "Bhikkhu kuṭiṃ karoti adesitavatthukaṃ sārambhaṃ aparikkamanaṃ, āpatti saṅghādisesena dvinnaṃ dukkaṭānaṃ",
+   "paras": "354"
+  },
+  {
+   "text": "On a designated site (desitavatthukaṃ): harmful and without access, two dukkaṭas; harmful and with access, a dukkaṭa; harmless and without access, a dukkaṭa; harmless and with access, no offence.",
+   "pali": "Bhikkhu kuṭiṃ karoti desitavatthukaṃ anārambhaṃ saparikkamanaṃ, anāpatti",
+   "paras": "355"
+  },
+  {
+   "text": "Exceeding the measure (pamāṇātikkantaṃ): the same offences as on a site not designated. Of the right size (pamāṇikaṃ): the same as on a designated site.",
+   "pali": "Bhikkhu kuṭiṃ karoti pamāṇātikkantaṃ sārambhaṃ aparikkamanaṃ, āpatti saṅghādisesena dvinnaṃ dukkaṭānaṃ",
+   "paras": "355"
+  },
+  {
+   "text": "On a site not designated and exceeding the measure: harmful and without access, two saṅghādisesas with two dukkaṭas; harmful and with access, two saṅghādisesas with a dukkaṭa; harmless and without access, two saṅghādisesas with a dukkaṭa; harmless and with access, two saṅghādisesas. On a designated site and of the right size: two dukkaṭas, a dukkaṭa, a dukkaṭa, no offence.",
+   "pali": "āpatti dvinnaṃ saṅghādisesena dvinnaṃ dukkaṭānaṃ",
+   "paras": "355"
+  },
+  {
+   "text": "A bhikkhu orders (samādisati): “Build a hut for me.” They build him a hut, and the same six series are given, each case in short with its offence printed: on a site not designated, a saṅghādisesa with two dukkaṭas, a saṅghādisesa with a dukkaṭa, a saṅghādisesa with a dukkaṭa, a saṅghādisesa; on a designated site, two dukkaṭas, a dukkaṭa, a dukkaṭa, no offence; and so on through the measure and the two together, as in the table.",
+   "pali": "Bhikkhu samādisati – kuṭiṃ me karothāti. Tassa kuṭiṃ karonti",
+   "paras": "356"
+  },
+  {
+   "text": "A bhikkhu orders, “Build a hut for me”, and goes away (pakkamati), and does not order, “Let it be on a designated site, harmless and with access” (for the measure, “of the right size, harmless and with access”; for both, “on a designated site, of the right size, harmless and with access”). They build him a hut: the same offences again in each of the six series, as in the table.",
+   "pali": "Na ca samādisati – desitavatthukā ca hotu anārambhā ca saparikkamanā cā",
+   "paras": "357"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Harmful, without access",
+   "Harmful, with access",
+   "Harmless, without access",
+   "Harmless, with access"
+  ],
+  "rows": [
+   {
+    "label": "Site not designated (§354)",
+    "cells": [
+     {
+      "text": "saṅghādisesa with two dukkaṭas"
+     },
+     {
+      "text": "saṅghādisesa with a dukkaṭa"
+     },
+     {
+      "text": "saṅghādisesa with a dukkaṭa"
+     },
+     {
+      "text": "saṅghādisesa"
+     }
+    ]
+   },
+   {
+    "label": "Site designated (§355)",
+    "cells": [
+     {
+      "text": "two dukkaṭas"
+     },
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "no offence"
+     }
+    ]
+   },
+   {
+    "label": "Measure exceeded (§355)",
+    "cells": [
+     {
+      "text": "saṅghādisesa with two dukkaṭas"
+     },
+     {
+      "text": "saṅghādisesa with a dukkaṭa"
+     },
+     {
+      "text": "saṅghādisesa with a dukkaṭa"
+     },
+     {
+      "text": "saṅghādisesa"
+     }
+    ]
+   },
+   {
+    "label": "Of the right size (§355)",
+    "cells": [
+     {
+      "text": "two dukkaṭas"
+     },
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "no offence"
+     }
+    ]
+   },
+   {
+    "label": "Site not designated and measure exceeded (§355)",
+    "cells": [
+     {
+      "text": "two saṅghādisesas with two dukkaṭas"
+     },
+     {
+      "text": "two saṅghādisesas with a dukkaṭa"
+     },
+     {
+      "text": "two saṅghādisesas with a dukkaṭa"
+     },
+     {
+      "text": "two saṅghādisesas"
+     }
+    ]
+   },
+   {
+    "label": "Site designated and of the right size (§355)",
+    "cells": [
+     {
+      "text": "two dukkaṭas"
+     },
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "no offence"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Building himself",
+   "text": "Site and measure, each graded by harm and access (§354–355).",
+   "pali": "Bhikkhu kuṭiṃ karoti"
+  },
+  {
+   "step": "The two faults together",
+   "text": "Two saṅghādisesas where the site is not designated and the measure exceeded (§355).",
+   "pali": "āpatti dvinnaṃ saṅghādisesānaṃ"
+  },
+  {
+   "step": "Ordering others",
+   "text": "The same offences when others build at his order (§356).",
+   "pali": "Bhikkhu samādisati"
+  },
+  {
+   "step": "Ordering and leaving",
+   "text": "The same, when he goes away without directing site, size, harmlessness and access (§357).",
+   "pali": "Bhikkhu samādisitvā pakkamati"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "kuṭi",
+   "meaning": "hut; simple monastic dwelling"
+  },
+  {
+   "pali": "adesitavatthuka",
+   "meaning": "on a site not designated"
+  },
+  {
+   "pali": "desitavatthuka",
+   "meaning": "on a designated site"
+  },
+  {
+   "pali": "pamāṇātikkanta",
+   "meaning": "exceeding the measure"
+  },
+  {
+   "pali": "pamāṇika",
+   "meaning": "of the right size"
+  },
+  {
+   "pali": "sārambha",
+   "meaning": "harmful; injurious"
+  },
+  {
+   "pali": "anārambha",
+   "meaning": "harmless; not injurious"
+  },
+  {
+   "pali": "aparikkamana",
+   "meaning": "without access"
+  },
+  {
+   "pali": "saparikkamana",
+   "meaning": "with access"
+  },
+  {
+   "pali": "samādisati",
+   "meaning": "orders; commands"
+  },
+  {
+   "pali": "pakkamati",
+   "meaning": "goes away; leaves"
+  }
+ ],
+ "inShort": "A site not designated or a measure exceeded is a saṅghādisesa each, a harmful site and a site without access a dukkaṭa each, whether the bhikkhu builds the hut himself or orders it built."
+}

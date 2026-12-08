@@ -245,6 +245,59 @@ body.bd-off .bdd{display:none}
 
 .pane.bjt{display:block}.joinnote.bjt{display:block}
 h1,.sub{overflow-wrap:anywhere}
+
+h2.sec .bd-chip{font-size:11px;padding:4px 10px;min-height:26px;font-weight:400}
+.bd-chip{margin-left:auto;align-self:center;font-family:var(--f-latin);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);background:var(--surface);border:1px solid var(--accent);border-radius:999px;padding:5px 12px;min-height:30px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.bd-chip:hover{background:var(--accent-soft)}
+.bd-chip span{font:inherit;color:inherit;letter-spacing:inherit}
+.bd-chip .bd-arr::before{content:"▾"}
+.bd-chip[aria-expanded="true"] .bd-arr::before{content:"▴"}
+.bd{width:100%;box-sizing:border-box;margin:16px 0 4px;padding:22px 26px 14px;background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:0 4px 4px 0;font-family:var(--f-latin);color:var(--ink);font-size:16px;line-height:1.6}
+.bd[hidden]{display:none}
+.bd-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin-bottom:6px}
+.bd-kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.bd-title{font-size:20px;font-weight:600}
+.bd-draft{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8A5E08;background:var(--gold-soft);border:1px solid var(--gold);border-radius:999px;padding:0 9px}
+.bd h4{margin:18px 0 6px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:500}
+.bd h5{margin:0 0 6px;font-size:15px;font-weight:600;color:var(--accent)}
+.bd .bd-p,.bd-short p{margin:0}
+.bd-pali{font-family:var(--f-si);color:var(--muted);overflow-wrap:anywhere;display:inline-block;max-width:100%}
+.bd-items,.bd-readings{list-style:none;margin:0;padding:0}
+.bd-items li{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:0 10px;align-items:baseline;padding:4px 0;border-bottom:1px dotted var(--rule)}
+.bd-items li:last-child{border-bottom:0}
+.bd-n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.bd-n a{color:var(--accent);text-decoration:none;font-weight:600}
+.bd-n a:hover{text-decoration:underline}
+.bd-body{min-width:0}
+.bd-items .bd-t{margin-right:4px}
+.bd-flow{margin:0;padding-left:1.4em}
+.bd-flow li{padding:3px 0}
+.bd-flow li b{font-weight:600;margin-right:8px}
+.bd-flow .bd-t{margin-right:6px}
+.bd-gloss{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 32px}
+/* a meaning always starts in the meanings column: beside its key word when the word fits the word column, otherwise
+   on the next line (hanging indent). The script marks a row "wrap" when its word is wider than the column, measured on
+   the reader's screen (owner, 2026-10-25); a word breaks only if wider than the panel */
+.bd-gloss div{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;padding:3px 0 3px calc(7em + 10px);border-bottom:1px dotted var(--rule)}
+.bd-gloss dt{flex:0 0 auto;min-width:7em;max-width:calc(100% + 7em + 10px);margin-left:calc(-7em - 10px);overflow-wrap:anywhere;font-weight:600}
+.bd-gloss dd{flex:1 1 9em;margin:0;color:var(--muted)}
+.bd-gloss div.wrap dd{flex-basis:100%}
+.bd-short{background:var(--bg);border:1px solid var(--rule);border-radius:4px;padding:12px 16px}
+.bd-readings li{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;padding:3px 0}
+.bd .xb-type{font-family:var(--f-latin);font-size:12px;letter-spacing:.1em;text-transform:uppercase;border:1px solid currentColor;border-radius:999px;padding:0 8px}
+.bd .xb-reading{color:var(--accent)}
+.bd-cmp{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:0 20px}
+.bd-col{display:grid;grid-template-rows:subgrid;grid-row:span var(--r)}
+.bd-cell{padding:6px 0;border-top:1px dotted var(--rule)}
+.bd-cell .bd-lab{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+.bd-cell.bd-hl{color:var(--good)}
+.bd-cell.bd-hl .bd-t{font-weight:600}
+.bd-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;margin:18px 0 0;padding-top:10px;border-top:1px solid var(--rule);font-size:13px;font-style:italic;color:var(--faint)}
+.bd-close{font-family:var(--f-latin);font-style:normal;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);background:none;border:1px solid var(--rule);border-radius:999px;padding:4px 12px;min-height:30px;cursor:pointer}
+.bd-close:hover{border-color:var(--accent)}
+.row .bdwrap{grid-column:1 / -1}
+body.bd-off .bd-chip,body.bd-off .bd{display:none}
+@media (max-width:480px){.bd-en{display:none}.bd{padding:16px 14px 10px}.bd-items li{grid-template-columns:4.4em minmax(0,1fr)}.bd-gloss{grid-template-columns:1fr}.bd-cmp{display:block}.bd-col{display:block;margin-top:14px;padding:10px 14px;background:var(--bg);border:1px solid var(--rule);border-radius:4px}}
 </style>
 <style id="ux-nav">
 .site-bar .srch{gap:6px}
@@ -308,13 +361,52 @@ h1,.sub{overflow-wrap:anywhere}
     <p class="lede">At Sāvatthī, Udāyī praises a girl to a boy’s parents and a boy to a girl’s, and has marriages arranged (§296). At his word a mother gives her daughter to followers of the Ājīvakas from another village; after a month they treat her as a slave and rebuff Udāyī, women curse or bless him, and the rule is laid down (§297–299). After Udāyī sends a courtesan to rogues in a park, it is amended (§300–301): a bhikkhu who acts as a go-between, telling a woman a man’s intention or a man a woman’s, for marriage or an affair, even for a moment, commits a saṅghādisesa. The word-analysis lists ten kinds of women and of wives (§302–304), combined in wheels of cases (§305–337). The grades of accepting, investigating and reporting back (§338) and of keeping the message going and coming (§339), the non-offences (§340) and the Vinītavatthu (§341) close the page.</p>
   </div>
   <nav class="tools" aria-label="Page">
-    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button>
+    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button><button type="button" id="bd-toggle" data-on="true">Hide English guides</button>
   </nav>
   
 </header>
 
 <div class="textlist" id="text">
 <!-- BEGIN TEXT -->
+<p class="bd0"><span class="bd0-h">Udāyī arranges marriages · §296–298</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g1">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g1" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">Udāyī arranges marriages</strong></div>
+<h4>The main idea</h4><p class="bd-p">The occasion of the fifth saṅghādisesa. At Sāvatthī the venerable Udāyī, who visits families, praises a girl to a boy’s parents and a boy to a girl’s parents, and in this way has marriages and engagements arranged (§296). Through him a gaṇakī gives her only daughter to disciples of the Ājīvakas from another village; they treat her as a daughter-in-law for a month and then as a slave; sent to speak for her, Udāyī is rebuffed and will not go again (§297). The mother and the girl, and other women unhappy with their in-laws, wish him ill, while women happy with theirs wish him well; the bhikkhus hear, complain that he engages in matchmaking, and report it; the Blessed One questions him, rebukes him and lays down the rule (§298).</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p296">§296</a></span><span class="bd-body"><span class="bd-t">The Blessed One is staying at Sāvatthī, in the Jeta Grove, Anāthapiṇḍika’s park. The venerable Udāyī visits families in Sāvatthī. Wherever he sees a boy without a wife or a girl without a husband, he praises the girl to the boy’s parents: “The girl of such-and-such a family is beautiful, good-looking, lovely, wise, clever, intelligent, skilful, not lazy; that girl is suited to this boy.” They answer: “These people do not know us, who we are or whose we are. If the venerable one would have her given, we would bring that girl for this boy.”</span> <span class="bd-pali" lang="pi">කුමාරකස්ස මාතාපිතූනං සන්තිකෙ කුමාරිකාය වණ්ණං භණති</span></span></li>
+<li><span class="bd-n"><a href="#p296">§296</a></span><span class="bd-body"><span class="bd-t">To the girl’s parents he praises the boy in the same words; they answer that the boy’s people do not know them, and that if the venerable one would have her asked for, they would give the girl to that boy. In this way he has takings in marriage, givings in marriage and engagements arranged.</span> <span class="bd-pali" lang="pi">එතෙනෙව උපායෙන ආවාහානිපි කාරාපෙති, විවාහානිපි කාරාපෙති, වාරෙය්‍යානිපි කාරාපෙති</span></span></li>
+<li><span class="bd-n"><a href="#p297">§297</a></span><span class="bd-body"><span class="bd-t">A former gaṇakī (purāṇagaṇakī) has a beautiful daughter. Disciples of the Ājīvakas from another village ask her to give the girl to their boy. She refuses: she does not know them, who they are or whose they are; this is her only daughter, and she would have to go to another village. People tell them they should have asked the venerable Udāyī; they ask him, and he goes to her: “Why do you not give your daughter to them? … Give her to them; I know them.” “If the venerable one knows them, I shall give her.” She gives her daughter.</span> <span class="bd-pali" lang="pi">අයඤ්ච මෙ එකධීතිකා, තිරොගාමො ච ගන්තබ්බො, නාහං දස්සාමී</span></span></li>
+<li><span class="bd-n"><a href="#p297">§297</a></span><span class="bd-body"><span class="bd-t">For one month they treat the girl as a daughter-in-law, after that as a slave. She sends a messenger to her mother: she is miserable and suffering and finds no happiness; let her mother come and take her away. The mother goes and asks them to treat the girl as a daughter-in-law, not as a slave. They answer: “We have no dealings with you; our dealings are with the samaṇa. Go; we do not know you.” Rebuffed, she returns to Sāvatthī.</span> <span class="bd-pali" lang="pi">තතො අපරෙන දාසිභොගෙන භුඤ්ජන්ති</span></span></li>
+<li><span class="bd-n"><a href="#p297">§297</a></span><span class="bd-body"><span class="bd-t">A second message comes, and the mother asks Udāyī to speak to them. He goes and says the same. They answer: “We have no dealings with you; our dealings are with the gaṇakī. A samaṇa should be uninvolved; let a samaṇa be a good samaṇa. Go; we do not know you.” Rebuffed, he returns to Sāvatthī. A third message comes; the mother asks him a second time, and he answers that he was rebuffed by them the first time: let her go; he will not.</span> <span class="bd-pali" lang="pi">සමණෙන භවිතබ්බං අබ්‍යාවටෙන</span></span></li>
+<li><span class="bd-n"><a href="#p298">§298</a></span><span class="bd-body"><span class="bd-t">The gaṇakī complains: “So may the venerable Udāyī fare badly, so may he suffer, so may he find no happiness, as my girl fares badly, suffers and finds no happiness with a bad mother-in-law, a bad father-in-law, a bad husband.” The girl says the same. Other women discontented with their mothers-in-law, fathers-in-law or husbands curse him in the same way; women content with theirs pray: “So may the venerable Udāyī be happy, well set up, thriving, as we are with good mothers-in-law, good fathers-in-law, good husbands.”</span> <span class="bd-pali" lang="pi">එවං සුඛිතො හොතු අය්‍යො උදායී</span></span></li>
+<li><span class="bd-n"><a href="#p298">§298</a></span><span class="bd-body"><span class="bd-t">The bhikkhus hear some women cursing and some praying. Those of few wishes complain: how can the venerable Udāyī engage in matchmaking (sañcaritta)? They report it; the Blessed One has the Saṅgha convened and questions Udāyī, who admits it; he rebukes him (“this will not inspire those without faith …”) and says the rule is to be recited.</span> <span class="bd-pali" lang="pi">අස්සොසුං ඛො භික්ඛූ එකච්චානං ඉත්ථීනං ඔයාචන්තීනං එකච්චානං ඉත්ථීනං ආයාචන්තීනං</span></span></li>
+</ul>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>Matches</b><span class="bd-t">Udāyī praises girls and boys to each other’s parents and arranges marriages (§296).</span> <span class="bd-pali" lang="pi">ආවාහානිපි කාරාපෙති, විවාහානිපි කාරාපෙති</span></li>
+<li><b>A daughter given</b><span class="bd-t">A gaṇakī gives her only daughter on his word; the girl is treated as a slave (§297).</span> <span class="bd-pali" lang="pi">දෙහිමෙසං. අහං ඉමෙ ජානාමී</span></li>
+<li><b>Rebuffed</b><span class="bd-t">Sent to speak for her, Udāyī is sent away and refuses to go again (§297).</span> <span class="bd-pali" lang="pi">පඨමංපාහං තෙහි ආජීවකසාවකෙහි අපසාදිතො</span></li>
+<li><b>Curses and prayers</b><span class="bd-t">Women unhappy with their in-laws wish him ill; women happy with theirs wish him well (§298).</span> <span class="bd-pali" lang="pi">තා එවං ඔයාචන්ති</span></li>
+<li><b>Rebuke</b><span class="bd-t">The bhikkhus report his matchmaking; the Blessed One rebukes him (§298).</span> <span class="bd-pali" lang="pi">විගරහි බුද්ධො භගවා</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">කුලූපක</span></dt><dd>who visits families</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කුමාරිකා</span></dt><dd>girl</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අපජාපතික</span></dt><dd>without a wife</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අපතික</span></dt><dd>without a husband</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ආවාහ</span></dt><dd>taking (a bride) in marriage</dd></div>
+<div><dt><span class="bd-pali" lang="pi">විවාහ</span></dt><dd>giving (a daughter) in marriage</dd></div>
+<div><dt><span class="bd-pali" lang="pi">වාරෙය්‍ය</span></dt><dd>engagement; marriage</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ආජීවකසාවක</span></dt><dd>disciple of the Ājīvakas</dd></div>
+<div><dt><span class="bd-pali" lang="pi">එකධීතිකා</span></dt><dd>only daughter</dd></div>
+<div><dt><span class="bd-pali" lang="pi">තිරොගාම</span></dt><dd>another (distant) village</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ආහාරූපහාර</span></dt><dd>dealings; transaction</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අබ්‍යාවට</span></dt><dd>uninvolved; not busying oneself</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සස්සු</span></dt><dd>mother-in-law</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඔයාචති</span></dt><dd>curses</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සඤ්චරිත්ත</span></dt><dd>matchmaking; going between</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>Udāyī, visiting families, praised boys and girls to each other’s parents and arranged marriages. A girl given on his word was treated as a slave; he was rebuffed when he spoke for her and would not go again. Women cursed or blessed him by how their marriages went; the bhikkhus complained of his matchmaking, and the Blessed One rebuked him and laid down the rule.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g1">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row" id="p296">
   <div class="gut"><a class="pn" href="#p296" aria-label="Paragraph 296">296</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>තෙන සමයෙන බුද්ධො භගවා සාවත්ථියං විහරති ජෙතවනෙ අනාථපිණ්ඩිකස්ස ආරාමෙ. තෙන ඛො පන සමයෙන ආයස්මා උදායී සාවත්ථියං කුලූපකො හොති. බහුකානි කුලානි උපසඞ්කමති. යත්ථ පස්සති කුමාරකං වා අපජාපතිකං, කුමාරිකං වා අපතිකං, කුමාරකස්ස මාතාපිතූනං සන්තිකෙ කුමාරිකාය වණ්ණං භණති – ‘‘අමුකස්ස කුලස්ස කුමාරිකා අභිරූපා දස්සනීයා පාසාදිකා පණ්ඩිතා බ්‍යත්තා මෙධාවිනී දක්ඛා අනලසා. ඡන්නා සා කුමාරිකා ඉමස්ස කුමාරකස්සා’’ති. තෙ එවං වදන්ති – ‘‘එතෙ ඛො, භන්තෙ, අම්හෙ න ජානන්ති – ‘කෙ වා ඉමෙ කස්ස වා’ති. සචෙ, භන්තෙ, අය්‍යො දාපෙය්‍ය ආනෙය්‍යාම මයං තං කුමාරිකං ඉමස්ස කුමාරකස්සා’’ති. කුමාරිකාය මාතාපිතූනං සන්තිකෙ කුමාරකස්ස වණ්ණං භණති – ‘‘අමුකස්ස කුලස්ස කුමාරකො අභිරූපො දස්සනීයො පාසාදිකො පණ්ඩිතො බ්‍යත්තො මෙධාවී දක්ඛො අනලසො. ඡන්නායං කුමාරිකා තස්ස කුමාරකස්සා’’ති (ඡන්නො සො කුමාරකො ඉමිස්සා කුමාරිකායාති (ස්‍යා.)). තෙ එවං වදන්ති – ‘‘එතෙ ඛො, භන්තෙ, අම්හෙ න ජානන්ති – ‘කෙ වා ඉමෙ කස්ස වා’ති, කිස්මිං විය කුමාරිකාය වත්තුං. සචෙ, භන්තෙ, අය්‍යො යාචාපෙය්‍ය දජ්ජෙය්‍යාම මයං ඉමං කුමාරිකං තස්ස කුමාරකස්සා’’ති. එතෙනෙව උපායෙන ආවාහානිපි කාරාපෙති, විවාහානිපි කාරාපෙති, වාරෙය්‍යානිපි කාරාපෙති.</p></div>
@@ -330,6 +422,46 @@ h1,.sub{overflow-wrap:anywhere}
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>අථ ඛො සා ගණකී උජ්ඣායති ඛිය්‍යති විපාචෙති – ‘‘එවං දුග්ගතො හොතු අය්‍යො උදායී, එවං දුක්ඛිතො හොතු අය්‍යො උදායී, එවං මා සුඛං ලභතු අය්‍යො උදායී, යථා මෙ කුමාරිකා දුග්ගතා දුක්ඛිතා න සුඛං ලභති පාපිකාය සස්සුයා පාපකෙන සසුරෙන පාපකෙන සාමිකෙනා’’ති. සාපි ඛො කුමාරිකා උජ්ඣායති ඛිය්‍යති විපාචෙති – ‘‘එවං දුග්ගතො හොතු අය්‍යො උදායී, එවං දුක්ඛිතො හොතු අය්‍යො උදායී, එවං මා සුඛං ලභතු අය්‍යො උදායී, යථාහං දුග්ගතා දුක්ඛිතා න සුඛං ලභාමි පාපිකාය සස්සුයා පාපකෙන සසුරෙන පාපකෙන සාමිකෙනා’’ති. අඤ්ඤාපි ඉත්ථියො අසන්තුට්ඨා සස්සූහි වා සසුරෙහි වා සාමිකෙහි වා, තා එවං ඔයාචන්ති – ‘‘එවං දුග්ගතො හොතු අය්‍යො උදායී, එවං දුක්ඛිතො හොතු අය්‍යො උදායී, එවං මා සුඛං ලභතු අය්‍යො උදායී, යථා මයං දුග්ගතා දුක්ඛිතා න සුඛං ලභාම පාපිකාහි සස්සූහි පාපකෙහි සසුරෙහි පාපකෙහි සාමිකෙහී’’ති. යා පන තා ඉත්ථියො සන්තුට්ඨා සස්සූහි වා සසුරෙහි වා සාමිකෙහි වා තා එවං ආයාචන්ති – ‘‘එවං සුඛිතො හොතු අය්‍යො උදායී, එවං සජ්ජිතො හොතු අය්‍යො උදායී, එවං සුඛමෙධො (සුඛමෙධිතො (සී. ක.)) හොතු අය්‍යො උදායී, යථා මයං සුඛිතා සජ්ජිතා සුඛමෙධා භද්දිකාහි සස්සූහි භද්දකෙහි සසුරෙහි භද්දකෙහි සාමිකෙහී’’ති.</p><p>අස්සොසුං ඛො භික්ඛූ එකච්චානං ඉත්ථීනං ඔයාචන්තීනං එකච්චානං ඉත්ථීනං ආයාචන්තීනං. යෙ තෙ භික්ඛූ අප්පිච්ඡා…පෙ… තෙ උජ්ඣායන්ති ඛිය්‍යන්ති විපාචෙන්ති – ‘‘කථඤ්හි නාම ආයස්මා උදායී සඤ්චරිත්තං සමාපජ්ජිස්සතී’’ති! අථ ඛො තෙ භික්ඛූ ආයස්මන්තං උදායිං අනෙකපරියායෙන විගරහිත්වා භගවතො එතමත්ථං ආරොචෙසුං. අථ ඛො භගවා එතස්මිං නිදානෙ එතස්මිං පකරණෙ භික්ඛුසඞ්ඝං සන්නිපාතාපෙත්වා ආයස්මන්තං උදායිං පටිපුච්ඡි – ‘‘සච්චං කිර ත්වං, උදායි, සඤ්චරිත්තං සමාපජ්ජසී’’ති? ‘‘සච්චං, භගවා’’ති. විගරහි බුද්ධො භගවා…පෙ… කථඤ්හි නාම ත්වං, මොඝපුරිස, සඤ්චරිත්තං සමාපජ්ජසි! නෙතං, මොඝපුරිස, අප්පසන්නානං වා පසාදාය…පෙ… එවඤ්ච පන, භික්ඛවෙ, ඉමං සික්ඛාපදං උද්දිසෙය්‍යාථ –</p></div>
   <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>7. ඉක්බිති ඒ ගණකී “යම්සේ මා කුමරි පාපී වූ නැන්දණියන් පාපි වූ මයිලනුවන් කරණ කොට ගෙණ, පාපි වූ සැමියා කරණ කොට ගෙණ දුගී වූවා ද, දුප්පත් වූවා ද, සුවයක් නො ලබා ද, ආර්‍ය්‍ය උදායී ද එසේ ම දුගී වේවා, එසේ දුප්පත් වේවා, ආර්‍ය්‍ය උදායී තෙමේ එසේ සුවයක් නො ලබාවා” යි අවමන් කෙරෙයි, අයුණු කියයි, නුගුණ පතුරුවයි. ඒ කුමරි ද “යම්සේ මම් ලාමක වූ නැන්දණියන් කරණ කොට ගෙණ, ලාමක වූ මයිලනුවන් කරණ කොට ගෙණ, ලාමක වූ හිමියා කරණ කොට ගෙණ දුගී වෙම්ද, දුප්පත් වෙම් ද, සුවයක් නො ලබම් ද, එසේ ම ආර්‍ය්‍ය උදායී තෙමේ දුගී වේවා එසේ ම ආර්‍ය්‍ය උදායි තෙමේ දුප්පත් වේවා ඒසේ ම ආර්‍ය්‍ය උදායී තෙමේ සුවක් නො ලබාවා” යි අවමන් කෙරෙයි, අයුණු කියයි, නුගුණ පතුරුවයි (ආයුෂ්මත් උදායී තෙරුන්ගේ මෙහෙයීමෙන් පතිකුලයට ගිය) අන් ස්ත්‍රීහු ද නැන්දණියන් හෝ මයිලනුවන් හෝ සැමියන් හෝ සමග නොසතුටු වූවෝ “යම්සේ අපි පාපී වූ නැන්දණියන් පාපී වූ මයිලනුවන්, පාපී වූ සැමියන් කරණ කොට ගෙණ දුගී වූමු ද, දුප්පත් වූමු ද, සුවක් නො ලබමෝ ද, ආර්‍ය්‍ය උදායීත් එසේ ම දුගී වේවා, ආර්‍ය්‍ය උදායීත් එසේ ම දුප්පත් වේවා, ආර්‍ය්‍ය උදායීත් එසේ ම සුවක් නො ලබාවා”යි ප්‍රාර්‍ත්‍ථනා කෙරෙත්.</p><p>8. යම් ස්ත්‍රී කෙනෙක් (උදායී තෙරහුගේ මෙහෙයීමෙන් පතිකුලයට ගියෝ) නැදිමයිලන් හා සැමියන් හා සතුටු වූවාහු ද, ඔහු “යම්සේ අපි භද්‍ර නැදිමයිලන්, භද්‍ර සැමියන් කරණ කොට ගෙණ සුවපත් වූවමෝ සැදුනමෝ සුවසේ වැඩෙමු ද, ආර්‍ය්‍ය උදායී තෙමේ එසේ ම සුව පත් වේවා, ආර්‍ය්‍ය උදායී තෙමේ එසේ ම සැදුනේ වේවා, ආර්‍ය්‍ය උදායි තෙමේ එසේ ම සුවසේ වැඩේවා” යි මෙසේ ප්‍රාර්‍ත්‍ථනා කෙරෙත්.</p><p>9. භික්‍ෂූහු නිගා කරන්නාවූ ඇතැම් ස්ත්‍රීන්ගේ කථා ද, සුව පතන්නා වූ ඇතැම් ස්ත්‍රීන්ගේ කථා ද ඇසූහ. යම් ඒ භික්‍ෂූහු අල්පේච්ඡ ද, ඔහු “කෙසේ නම් ආයුෂ්මත් උදායී තෙමේ (ස්ත්‍රීපුරුෂයන් අතර) සංචරණයට පැමිණේදැ” යි අවමන් කෙරෙත්, අගුණ කියත්, නුගුණ පතුරුවත්. ඉක්බිති ඒ භික්‍ෂූහු භාග්‍යවතුන් වහන්සේට මෙපවත් සැළ කළහ.</p><p>10. ඉක්බිති භාග්‍යවතුන් වහන්සේ මේ නිදානයෙහි මේ කාරණයෙහි භික්‍ෂු සඞ්ඝයා රැස් කරවා ආයුෂ්මත් උදායි අමතා, “උදායිය, තෝ ස්ත්‍රී පුරුෂයන් අතර සංචරණයට පැමිණියෙහි සැබෑදැ?”යි අසා වදාළ සේක. “සැබව භාග්‍යවතුන් වහන්සැ”යි ආයුෂ්මත් උදායී කී ය. භාග්‍යවත් බුදුරජානන් වහන්සේ වදාරණසේක්, “හිස් පුරුෂය, තෝ කෙසේ නම් ස්ත්‍රීපුරුෂයන් අතර සංචරණයට පැමිණියෙහි ද? හිස් පුරුෂය, මෙය නොපහන් වූවන්ගේ පැහැදීම පිණිස හෝ නො වේ” යි ... ගැරැහූ සේක. “මහණෙනි, මේ සිකපදය මෙසේ උදෙසවු:-</p></div>
 </div>
+<p class="bd0"><span class="bd0-h">The rule; the rogues in the park; the ten women and ten wives · §299–303</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g2">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g2" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">The rule; the rogues in the park; the ten women and ten wives</strong></div>
+<h4>The main idea</h4><p class="bd-p">The rule as first laid down: conveying a man’s intention to a woman or a woman’s intention to a man, for being a wife or a mistress, is a saṅghādisesa (§299). Then rogues in a park have Udāyī persuade a prostitute to come to them; a lay follower complains that he engages in matchmaking for the moment, and the rule is laid down again with “even for a moment” (§300–301). The word-analysis explains the rule’s words (§302), and the text names ten kinds of women and ten kinds of wives (§303), defined in the next paragraph (§304).</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p299">§299</a></span><span class="bd-body"><span class="bd-t">The rule as first laid down: should any bhikkhu engage in matchmaking, conveying a man’s intention to a woman or a woman’s intention to a man, for being a wife or for being a mistress: a saṅghādisesa.</span> <span class="bd-pali" lang="pi">යො පන භික්ඛු සඤ්චරිත්තං සමාපජ්ජෙය්‍ය, ඉත්ථියා වා පුරිසමතිං පුරිසස්ස වා ඉත්ථිමතිං, ජායත්තනෙ වා ජාරත්තනෙ වා</span></span></li>
+<li><span class="bd-n"><a href="#p300">§300</a></span><span class="bd-body"><span class="bd-t">A number of rogues amusing themselves in a park send a messenger to a prostitute: let her come to the park, they will amuse themselves. She refuses: she does not know them, who they are or whose they are; she has many goods and belongings, and would have to go outside the city. A man tells them they should have asked the venerable Udāyī; a lay follower says it is not allowable for samaṇas, Sakyan sons, to do such a thing, and Udāyī will not do it. They make a wager on it: he will, he will not.</span> <span class="bd-pali" lang="pi">න කප්පති සමණානං සක්‍යපුත්තියානං එවරූපං කාතුං</span></span></li>
+<li><span class="bd-n"><a href="#p300">§300</a></span><span class="bd-body"><span class="bd-t">The rogues ask Udāyī; he goes to her: “Why do you not go to them? … Go to them; I know them.” “If the venerable one knows them, I shall go.” The rogues take her to the park. The lay follower complains: how can the venerable Udāyī engage in matchmaking for the moment (taṅkhaṇika)? The bhikkhus hear and report it; the Blessed One questions Udāyī, who admits it, rebukes him and lays down the rule again.</span> <span class="bd-pali" lang="pi">අථ ඛො තෙ ධුත්තා තං වෙසිං ආදාය උය්‍යානං අගමංසු</span></span></li>
+<li><span class="bd-n"><a href="#p301">§301</a></span><span class="bd-body"><span class="bd-t">The rule in full: should any bhikkhu engage in matchmaking, conveying a man’s intention to a woman or a woman’s intention to a man, for being a wife or for being a mistress, even for a moment: a saṅghādisesa.</span> <span class="bd-pali" lang="pi">ජායත්තනෙ වා ජාරත්තනෙ වා, අන්තමසො තඞ්ඛණිකායපි</span></span></li>
+<li><span class="bd-n"><a href="#p302">§302</a></span><span class="bd-body"><span class="bd-t">“Should engage in matchmaking”: sent by a woman, he goes to a man; or sent by a man, he goes to a woman. “A man’s intention to a woman”: he tells the woman the man’s intention. “A woman’s intention to a man”: he tells the man the woman’s intention. (“Any” and “bhikkhu” are explained as before, in short.)</span> <span class="bd-pali" lang="pi">ඉත්ථියා වා පහිතො පුරිසස්ස සන්තිකෙ ගච්ඡති, පුරිසෙන වා පහිතො ඉත්ථියා සන්තිකෙ ගච්ඡති</span></span></li>
+<li><span class="bd-n"><a href="#p302">§302</a></span><span class="bd-body"><span class="bd-t">“For being a wife”: “You will be a wife.” “For being a mistress”: “You will be a mistress.” “Even for a moment”: “You will be one for a moment (muhuttikā).” “Saṅghādisesa” is explained as before (in short).</span> <span class="bd-pali" lang="pi">ජාරත්තනෙ වාති ජාරී භවිස්සසි</span></span></li>
+<li><span class="bd-n"><a href="#p303">§303</a></span><span class="bd-body"><span class="bd-t">Ten women: one protected by her mother, by her father, by her mother and father, by her brother, by her sister, by her relatives, by her clan, by the Dhamma (dhammarakkhitā), one with a protector (sārakkhā), one with a penalty set (saparidaṇḍā).</span> <span class="bd-pali" lang="pi">දස ඉත්ථියො – මාතුරක්ඛිතා පිතුරක්ඛිතා මාතාපිතුරක්ඛිතා භාතුරක්ඛිතා භගිනිරක්ඛිතා ඤාතිරක්ඛිතා ගොත්තරක්ඛිතා ධම්මරක්ඛිතා සාරක්ඛා සපරිදණ්ඩා</span></span></li>
+<li><span class="bd-n"><a href="#p303">§303</a></span><span class="bd-body"><span class="bd-t">Ten wives: one bought with wealth (dhanakkītā), one living with him by desire (chandavāsinī), one living with him for goods (bhogavāsinī), for cloth (paṭavāsinī), one of the water bowl (odapattakinī), one whose head-pad is taken down (obhaṭacumbaṭā), a slave and wife, a worker and wife, one brought by the banner (dhajāhaṭā), and one for a moment (muhuttikā). Each is defined in §304.</span> <span class="bd-pali" lang="pi">දස භරියායො – ධනක්කීතා ඡන්දවාසිනී භොගවාසිනී පටවාසිනී ඔදපත්තකිනී ඔභටචුම්බටා</span></span></li>
+</ul>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>First rule</b><span class="bd-t">Conveying intentions for marriage or a liaison: a saṅghādisesa (§299).</span> <span class="bd-pali" lang="pi">ඉත්ථියා වා පුරිසමතිං පුරිසස්ස වා ඉත්ථිමතිං</span></li>
+<li><b>The rogues</b><span class="bd-t">Udāyī sends a prostitute to rogues in a park; a lay follower complains (§300).</span> <span class="bd-pali" lang="pi">ගච්ඡිමෙසං. අහං ඉමෙ ජානාමී</span></li>
+<li><b>The rule in full</b><span class="bd-t">“Even for a moment” is added (§301).</span> <span class="bd-pali" lang="pi">අන්තමසො තඞ්ඛණිකායපි</span></li>
+<li><b>The words</b><span class="bd-t">Sent by one, going to the other; wife, mistress, for a moment (§302).</span> <span class="bd-pali" lang="pi">ජායත්තනෙ වාති ජායා භවිස්සසි</span></li>
+<li><b>Women and wives</b><span class="bd-t">Ten kinds of women and ten kinds of wives named (§303).</span> <span class="bd-pali" lang="pi">දස භරියායො</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">සඤ්චරිත්ත</span></dt><dd>matchmaking; going between</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පුරිසමති</span></dt><dd>a man’s intention</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඉත්ථිමති</span></dt><dd>a woman’s intention</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ජායත්තන</span></dt><dd>being a wife</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ජාරත්තන</span></dt><dd>being a mistress (lover)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ජායා</span></dt><dd>wife</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ජාරී</span></dt><dd>mistress; adulteress</dd></div>
+<div><dt><span class="bd-pali" lang="pi">තඞ්ඛණික</span></dt><dd>for that moment; temporary</dd></div>
+<div><dt><span class="bd-pali" lang="pi">මුහුත්තික</span></dt><dd>for a moment</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ධුත්ත</span></dt><dd>rogue</dd></div>
+<div><dt><span class="bd-pali" lang="pi">වෙසී</span></dt><dd>prostitute</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උය්‍යාන</span></dt><dd>park; pleasure grove</dd></div>
+<div><dt><span class="bd-pali" lang="pi">භරියා</span></dt><dd>wife</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සාරක්ඛ</span></dt><dd>protected; with a protector</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සපරිදණ්ඩ</span></dt><dd>with a penalty set (for one who goes to her)</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>Carrying a man’s intention to a woman or a woman’s to a man, for marriage or a liaison, even for a moment, is a saṅghādisesa. Udāyī’s sending a prostitute to rogues in a park added “even for a moment”. Matchmaking means being sent by one and going to the other. The text names ten kinds of women by who protects them and ten kinds of wives by how they are taken.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g2">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row" id="p299">
   <div class="gut"><a class="pn" href="#p299" aria-label="Paragraph 299">299</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p><b>‘‘යො</b> <b>පන භික්ඛු සඤ්චරිත්තං සමාපජ්ජෙය්‍ය, ඉත්ථියා වා පුරිසමතිං පුරිසස්ස වා ඉත්ථිමතිං, ජායත්තනෙ වා ජාරත්තනෙ වා, සඞ්ඝාදිසෙසො’’</b>ති.</p><p>එවඤ්චිදං භගවතා භික්ඛූනං සික්ඛාපදං පඤ්ඤත්තං හොති.</p></div>
@@ -355,6 +487,48 @@ h1,.sub{overflow-wrap:anywhere}
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>දස ඉත්ථියො – මාතුරක්ඛිතා පිතුරක්ඛිතා මාතාපිතුරක්ඛිතා භාතුරක්ඛිතා භගිනිරක්ඛිතා ඤාතිරක්ඛිතා ගොත්තරක්ඛිතා ධම්මරක්ඛිතා සාරක්ඛා සපරිදණ්ඩා.</p><p>දස භරියායො – ධනක්කීතා ඡන්දවාසිනී භොගවාසිනී පටවාසිනී ඔදපත්තකිනී ඔභටචුම්බටා දාසී ච භරියා ච කම්මකාරී ච භරියා ච ධජාහටා මුහුත්තිකා.</p></div>
   <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>14. ස්ත්‍රීහු දස දෙනෙකි; මාතුරක්ඛිතා ය, පිතුරක්ඛිතා ය, මාතාපිතුරක්ඛිතා ය, භාතුරක්ඛිතා ය, භගිනිරක්ඛිතා ය, ඤාතිරක්ඛිතා ය, ගොත්තරක්ඛිතා ය, ධම්මරක්ඛිතා ය, සාරක්ඛා ය, සපරිදණ්ඩා ය යන මොහු යි.</p><p>භාර්‍ය්‍යාවෝ දස දෙනෙකි: ධනක්කීතා ය, ඡන්‍දවාසිනී ය, භෝගවාසිනී ය, පටවාසිනී ය, ඔදපත්තකිනී ය, ඔභතචුම්බටා ය, දාසිභරියා ය, කම්මකාරී භරියා ය, ධජාහටා ය, මුහුත්තිකා ය, යන මොහු යි.</p></div>
 </div>
+<p class="bd0"><span class="bd0-h">The women and wives defined; a man sends a bhikkhu with a message (1) · §304–312</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g3">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g3" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">The women and wives defined; a man sends a bhikkhu with a message (1)</strong></div>
+<h4>The main idea</h4><p class="bd-p">The word-analysis defines the ten kinds of women and the ten kinds of wives (§304). Then the cases begin, set out as “wheels” (cakka) and largely given in short: a man sends a bhikkhu to tell a woman of one kind, or several kinds together, to be his wife of a given kind. In every case printed the bhikkhu accepts (paṭiggaṇhāti), enquires (vīmaṃsati) and reports back (paccāharati): a saṅghādisesa. §305–309 run through the wife bought with wealth: each woman alone, pairs, and all ten together; §310–312 open the same for the other nine kinds of wives, printed for the wife for a moment, whose wheel continues in §313–314.</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p304">§304</a></span><span class="bd-body"><span class="bd-t">“Protected by her mother”: her mother protects her, guards her, has authority over her, keeps her under control. Likewise protected by her father, by her mother and father, by her brother, by her sister; by her relatives (ñātakā), by her clan (sagottā), by the Dhamma: her fellow followers of the Dhamma (sahadhammikā) protect her, guard her, have authority over her, keep her under control.</span> <span class="bd-pali" lang="pi">මාතුරක්ඛිතා නාම මාතා රක්ඛති ගොපෙති ඉස්සරියං කාරෙති වසං වත්තෙති</span></span></li>
+<li><span class="bd-n"><a href="#p304">§304</a></span><span class="bd-body"><span class="bd-t">“With a protector”: she is claimed even in the womb, “She is mine”; at the least, even one encircled with a garland. “With a penalty set”: some people have set a penalty: whoever goes to such-and-such a woman, so much is the penalty.</span> <span class="bd-pali" lang="pi">සාරක්ඛා නාම ගබ්භෙපි පරිග්ගහිතා හොති</span></span></li>
+<li><span class="bd-n"><a href="#p304">§304</a></span><span class="bd-body"><span class="bd-t">The wives: “bought with wealth”: having bought her with wealth, he has her live with him; “living by desire”: a lover has his beloved live with him; “living for goods”: having given goods, he has her live with him; “living for cloth”: having given cloth; “of the water bowl”: having touched a bowl of water; “head-pad taken down”: having taken down her head-pad; “slave”: she is both a slave and a wife; “worker”: both a worker and a wife; “brought by the banner”: one brought as a captive (karamarānītā) is so called; “for a moment”: one for the moment (taṅkhaṇikā) is so called.</span> <span class="bd-pali" lang="pi">ඔදපත්තකිනී නාම උදකපත්තං ආමසිත්වා වාසෙති</span></span></li>
+<li><span class="bd-n"><a href="#p305">§305</a></span><span class="bd-body"><span class="bd-t">A man sends a bhikkhu: “Go, bhante, tell such-and-such a woman protected by her mother: ‘Be, it is said, the wife bought with wealth of so-and-so.’” He accepts, enquires and reports back: a saṅghādisesa. The same for the woman protected by her father and each of the other kinds to the one with a penalty set (in short): a saṅghādisesa. The text closes the run “the terms set down” (nikkhepapadāni).</span> <span class="bd-pali" lang="pi">පටිග්ගණ්හාති වීමංසති පච්චාහරති, ආපත්ති සඞ්ඝාදිසෙසස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p306">§306</a></span><span class="bd-body"><span class="bd-t">Two women together: “Tell such-and-such women protected by mother and by father: ‘Be, it is said, the wives bought with wealth of so-and-so’”: he accepts, enquires, reports back: a saṅghādisesa. Mother-protected with each of the others, to the one with a penalty set (in short): a saṅghādisesa. The text names this “the broken wheel” (khaṇḍacakka).</span> <span class="bd-pali" lang="pi">හොථ කිර ඉත්ථන්නාමස්ස භරියායො ධනක්කීතා</span></span></li>
+<li><span class="bd-n"><a href="#p307">§307</a></span><span class="bd-body"><span class="bd-t">Father-protected with mother-and-father-protected, and with each following kind to the one with a penalty set (in short), then father-protected with mother-protected: each a saṅghādisesa. The text names this “the connected wheel; the base in short” (baddhacakkaṃ mūlaṃ saṃkhittaṃ).</span> <span class="bd-pali" lang="pi">පිතුරක්ඛිතඤ්ච මාතුරක්ඛිතඤ්ච බ්‍රූහි</span></span></li>
+<li><span class="bd-n"><a href="#p308">§308</a></span><span class="bd-body"><span class="bd-t">The one with a penalty set together with mother-protected, father-protected and each of the others to the one with a protector (in short): each a saṅghādisesa. “Based on one, finished. In this way the based on two, on three, up to the based on nine, are to be done. This is the based on ten”:</span> <span class="bd-pali" lang="pi">එවං දුමූලකම්පි තිමූලකම්පි යාව නවමූලකං කාතබ්බං</span></span></li>
+<li><span class="bd-n"><a href="#p309">§309</a></span><span class="bd-body"><span class="bd-t">All ten women together, told to be the wives bought with wealth of so-and-so: he accepts, enquires, reports back: a saṅghādisesa. “The wheel of the wife bought with wealth is finished.”</span> <span class="bd-pali" lang="pi">ධනක්කීතාචක්කං නිට්ඨිතං</span></span></li>
+<li><span class="bd-n"><a href="#p310">§310</a></span><span class="bd-body"><span class="bd-t">The other nine kinds of wives: the mother-protected woman told to be his wife living by desire, for goods, for cloth, of the water bowl, head-pad taken down, slave and wife, worker and wife, brought by the banner, for a moment (in short): a saṅghādisesa. The father-protected and each of the others to the one with a penalty set, told to be his wife for a moment (in short): a saṅghādisesa. “The terms set down.”</span> <span class="bd-pali" lang="pi">හොහි කිර ඉත්ථන්නාමස්ස භරියා මුහුත්තිකා</span></span></li>
+<li><span class="bd-n"><a href="#p311">§311</a>–312</span><span class="bd-body"><span class="bd-t">The wife for a moment, two women together: mother-protected and father-protected: a saṅghādisesa; mother-protected with each of the others to the one with a penalty set (in short): a saṅghādisesa (“the broken wheel”, §311). Father-protected with each following kind (in short) to the one with a penalty set, then father-protected with mother-protected: each a saṅghādisesa (“the connected wheel; the base in short”, §312). The wheel continues in §313.</span> <span class="bd-pali" lang="pi">හොථ කිර ඉත්ථන්නාමස්ස භරියායො මුහුත්තිකා</span></span></li>
+</ul>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>The women</b><span class="bd-t">Ten kinds of women defined by who protects them (§304).</span> <span class="bd-pali" lang="pi">ධම්මරක්ඛිතා නාම සහධම්මිකා රක්ඛන්ති</span></li>
+<li><b>The wives</b><span class="bd-t">Ten kinds of wives defined by how they are taken (§304).</span> <span class="bd-pali" lang="pi">ධනක්කීතා නාම ධනෙන කිණිත්වා වාසෙති</span></li>
+<li><b>One at a time</b><span class="bd-t">A man’s message to each kind of woman: a saṅghādisesa (§305).</span> <span class="bd-pali" lang="pi">නික්ඛෙපපදානි</span></li>
+<li><b>Pairs and all ten</b><span class="bd-t">Two women together in turn, then all ten: a saṅghādisesa each (§306–309).</span> <span class="bd-pali" lang="pi">ධනක්කීතාචක්කං නිට්ඨිතං</span></li>
+<li><b>Other wives</b><span class="bd-t">The same opened for the other nine kinds of wives, printed for the wife for a moment (§310–312).</span> <span class="bd-pali" lang="pi">බද්ධචක්කං මූලං සංඛිත්තං</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">රක්ඛති</span></dt><dd>protects</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ගොපෙති</span></dt><dd>guards</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඉස්සරිය</span></dt><dd>authority; control</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සහධම්මික</span></dt><dd>fellow follower of the Dhamma</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පරිග්ගහිත</span></dt><dd>claimed; taken possession of</dd></div>
+<div><dt><span class="bd-pali" lang="pi">දණ්ඩ</span></dt><dd>penalty; fine</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උදකපත්ත</span></dt><dd>bowl of water</dd></div>
+<div><dt><span class="bd-pali" lang="pi">චුම්බට</span></dt><dd>head-pad (for carrying loads)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කරමරානීත</span></dt><dd>brought as a captive</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පහිණති</span></dt><dd>sends</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පටිග්ගණ්හාති</span></dt><dd>accepts (the message)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">වීමංසති</span></dt><dd>enquires; finds out</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පච්චාහරති</span></dt><dd>brings back; reports back</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඛණ්ඩචක්ක</span></dt><dd>broken wheel (a run of cases)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">බද්ධචක්ක</span></dt><dd>connected wheel (a run of cases)</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>The ten kinds of women and ten kinds of wives are defined. When a man sends a bhikkhu to tell any of these women, alone, in pairs or all together, to be his wife of any kind, and the bhikkhu accepts, enquires and reports back, it is a saṅghādisesa in every case the text prints.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g3">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row" id="p304">
   <div class="gut"><a class="pn" href="#p304" aria-label="Paragraph 304">304</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p><b>මාතුරක්ඛිතා</b> නාම මාතා රක්ඛති ගොපෙති ඉස්සරියං කාරෙති වසං වත්තෙති.</p><p><b>පිතුරක්ඛිතා</b> නාම පිතා රක්ඛති ගොපෙති ඉස්සරියං කාරෙති වසං වත්තෙති.</p><p><b>මාතාපිතුරක්ඛිතා</b> නාම මාතාපිතරො රක්ඛන්ති ගොපෙන්ති ඉස්සරියං කාරෙන්ති වසං වත්තෙන්ති.</p><p><b>භාතුරක්ඛිතා</b> නාම භාතා රක්ඛති ගොපෙති ඉස්සරියං කාරෙති වසං වත්තෙති.</p><p><b>භගිනිරක්ඛිතා</b> නාම භගිනී රක්ඛති ගොපෙති ඉස්සරියං කාරෙති වසං වත්තෙති.</p><p><b>ඤාතිරක්ඛිතා</b> නාම ඤාතකා රක්ඛන්ති ගොපෙන්ති ඉස්සරියං කාරෙන්ති වසං වත්තෙන්ති.</p><p><b>ගොත්තරක්ඛිතා</b> නාම සගොත්තා රක්ඛන්ති ගොපෙන්ති ඉස්සරියං කාරෙන්ති වසං වත්තෙන්ති.</p><p><b>ධම්මරක්ඛිතා</b> නාම සහධම්මිකා රක්ඛන්ති ගොපෙන්ති ඉස්සරියං කාරෙන්ති වසං වත්තෙන්ති.</p><p><b>සාරක්ඛා</b> නාම ගබ්භෙපි පරිග්ගහිතා හොති – මය්හං එසාති. අන්තමසො මාලාගුළපරික්ඛිත්තාපි.</p><p><b>සපරිදණ්ඩා</b> නාම කෙහිචි දණ්ඩො ඨපිතො හොති – යො ඉත්ථන්නාමං ඉත්ථිං ගච්ඡති එත්තකො දණ්ඩොති.</p><p><b>ධනක්කීතා</b> නාම ධනෙන කිණිත්වා වාසෙති.</p><p><b>ඡන්දවාසිනී</b> නාම පියො පියං වාසෙති.</p><p><b>භොගවාසිනී</b> නාම භොගං දත්වා වාසෙති.</p><p><b>පටවාසිනී</b> නාම පටං දත්වා වාසෙති.</p><p><b>ඔදපත්තකිනී</b> නාම උදකපත්තං ආමසිත්වා වාසෙති.</p><p><b>ඔභටචුම්බටා</b> නාම චුම්බටං ඔරොපෙත්වා වාසෙති.</p><p><b>දාසී</b> නාම දාසී චෙව හොති භරියා ච.</p><p><b>කම්මකාරී</b> නාම කම්මකාරී චෙව හොති භරියා ච.</p><p><b>ධජාහටා</b> නාම කරමරානීතා වුච්චති.</p><p><b>මුහුත්තිකා</b> නාම තඞ්ඛණිකා වුච්චති.</p></div>
@@ -400,6 +574,46 @@ h1,.sub{overflow-wrap:anywhere}
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>පුරිසො භික්ඛුං පහිණති – ‘‘ගච්ඡ, භන්තෙ, ඉත්ථන්නාමං පිතුරක්ඛිතඤ්ච මාතාපිතුරක්ඛිතඤ්ච බ්‍රූහි – ‘හොථ කිර ඉත්ථන්නාමස්ස භරියායො මුහුත්තිකා’’’ති. පටිග්ගණ්හාති වීමංසති පච්චාහරති, ආපත්ති සඞ්ඝාදිසෙසස්ස.</p><p>පුරිසො භික්ඛුං පහිණති – ‘‘ගච්ඡ, භන්තෙ, ඉත්ථන්නාමං පිතුරක්ඛිතඤ්ච භාතුරක්ඛිතඤ්ච…පෙ… පිතුරක්ඛිතඤ්ච සපරිදණ්ඩඤ්ච බ්‍රූහි – ‘හොථ කිර ඉත්ථන්නාමස්ස භරියායො මුහුත්තිකා’’’ති. පටිග්ගණ්හාති වීමංසති පච්චාහරති, ආපත්ති සඞ්ඝාදිසෙසස්ස.</p><p>පුරිසො භික්ඛුං පහිණති – ‘‘ගච්ඡ, භන්තෙ, ඉත්ථන්නාමං පිතුරක්ඛිතඤ්ච මාතුරක්ඛිතඤ්ච බ්‍රූහි – ‘හොථ කිර ඉත්ථන්නාමස්ස භරියායො මුහුත්තිකා’’’ති. පටිග්ගණ්හාති වීමංසති පච්චාහරති, ආපත්ති සඞ්ඝාදිසෙසස්ස.</p><p class="ctr">බද්ධචක්කං මූලං සංඛිත්තං.</p></div>
   <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>16. පුරුෂයෙක් මහණකු යවයි. “වහන්ස, යනු මැනව. මෙනම් පිතුරක්ඛිත ස්ත්‍රියට ද, මාතාපිතුරක්ඛිත ස්ත්‍රියට ද කියනු මැනව. මෙනම් ඇත්තහුට මුහුත්තිකා භාර්‍ය්‍යා වව” යි. පිළිගණියි. විමසයි. පිළිතුරු ගෙණ එයි. සඟවෙසෙස්ඇවැත් වේ.</p><p>17. පුරුෂයෙක් මහණකු යවයි. “වහන්ස ... යනු මැනව. මෙනම් පිතුරක්ඛිත ස්ත්‍රියට ද භාතුරක්ඛිත ස්ත්‍රියට ද ... පිතුරක්ඛිත ස්ත්‍රියට ද සපරිදණ්ඩ ස්ත්‍රියට ද, කියව. මෙනම් ඇත්තහුට මුහුත්තිකා භාර්‍ය්‍යා වව” යි. පිළිගණී ද, විමසා ද, පිළිතුරු ගෙණ ඒ ද, සඟවෙසෙස්ඇවැත් වේ.</p><p>18. “වහන්ස යනු මැනව. මෙනම් තැනැත්තහුට මුහුත්තිකා භාර්‍ය්‍යා වව”යී මෙනම් පිතුරක්ඛිත ස්ත්‍රියට ද මාතුරක්ඛිත ස්ත්‍රියට ද කියන්නැ” යි පුරුෂයෙක් මහණකු යවා ද, පිළිගණී ද, විමසා ද, පිළිතුරු ගෙණ ඒ ද, සඟවෙසෙස්ඇවැත් වේ.</p><p class="ctr">බද්ධචක්‍රය යි.</p><p class="ctr">මූලය සංක්‍ෂිප්ත යි.</p></div>
 </div>
+<p class="bd0"><span class="bd0-h">A man sends a bhikkhu with a message (2) · §313–321</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g4">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g4" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">A man sends a bhikkhu with a message (2)</strong></div>
+<h4>The main idea</h4><p class="bd-p">The wheels of a man’s message go on, largely in short. The wife for a moment is finished with the one with a penalty set taken with each other woman and with all ten women together (§313–314). Then the wheel turns the other way: one woman is told to be the wife of several kinds at once, from one kind to all ten, first for the woman protected by her mother (§315–319), then, in short, for each other woman, printed for the one with a penalty set (§319–321). Then “increasing on both sides”: one woman and one kind, two and two, up to all ten women and all ten kinds (§321). In every case printed the bhikkhu accepts, enquires and reports back: a saṅghādisesa. Last, the same is to be done with the man’s mother, father, parents, brother, sister, relatives, clan or fellow followers of the Dhamma as the sender: given only in short (§321).</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p313">§313</a></span><span class="bd-body"><span class="bd-t">The wife for a moment: the one with a penalty set together with mother-protected, and with father-protected and each of the others to the one with a protector (in short): each a saṅghādisesa. “Based on one, finished. The based on two and the rest are to be done in the same way. This is the based on ten”:</span> <span class="bd-pali" lang="pi">දුමූලකාදීනිපි එවමෙව කාතබ්බානි</span></span></li>
+<li><span class="bd-n"><a href="#p314">§314</a></span><span class="bd-body"><span class="bd-t">All ten women together, told to be the wives for a moment of so-and-so: a saṅghādisesa. “The wheel of the wife for a moment is finished.”</span> <span class="bd-pali" lang="pi">මුහුත්තිකාචක්කං නිට්ඨිතං</span></span></li>
+<li><span class="bd-n"><a href="#p315">§315</a></span><span class="bd-body"><span class="bd-t">One woman, protected by her mother, told: “Be, it is said, the wife bought with wealth of so-and-so”: a saṅghādisesa; or his wife living by desire … for a moment (in short): a saṅghādisesa. “The terms set down.”</span> <span class="bd-pali" lang="pi">ගච්ඡ, භන්තෙ, ඉත්ථන්නාමං මාතුරක්ඛිතං බ්‍රූහි</span></span></li>
+<li><span class="bd-n"><a href="#p316">§316</a>–318</span><span class="bd-body"><span class="bd-t">Two kinds at once: “Be his wife bought with wealth and living by desire”: a saṅghādisesa; bought with wealth with each other kind, to for a moment (in short): a saṅghādisesa (“the broken wheel”, §316). Living by desire with each following kind to for a moment, then with bought with wealth (in short): a saṅghādisesa (“the connected wheel; the base in short”, §317). For a moment with bought with wealth, with living by desire … to brought by the banner (in short): a saṅghādisesa; “based on one, finished”; the based on two and the rest in the same way (§318).</span> <span class="bd-pali" lang="pi">හොහි කිර ඉත්ථන්නාමස්ස භරියා ධනක්කීතා ච ඡන්දවාසිනී චා</span></span></li>
+<li><span class="bd-n"><a href="#p319">§319</a></span><span class="bd-body"><span class="bd-t">All ten kinds at once to the mother-protected woman: “Be his wife bought with wealth and living by desire and … and for a moment”: a saṅghādisesa. “The wheel of the woman protected by her mother is finished.”</span> <span class="bd-pali" lang="pi">මාතුරක්ඛිතාචක්කං නිට්ඨිතං</span></span></li>
+<li><span class="bd-n"><a href="#p319">§319</a>–321</span><span class="bd-body"><span class="bd-t">The same for the woman protected by her father and each of the others to the one with a penalty set (in short), told to be his wife bought with wealth: a saṅghādisesa; the one with a penalty set told to be his wife living by desire … for a moment (in short): a saṅghādisesa. “The terms set down.” Her wheel follows as the mother-protected woman’s, pair by pair (in short), each a saṅghādisesa (§320), and all ten kinds at once: a saṅghādisesa. “The wheel of the woman with a penalty set is finished” (§321).</span> <span class="bd-pali" lang="pi">සපරිදණ්ඩාචක්කං නිට්ඨිතං</span></span></li>
+<li><span class="bd-n"><a href="#p321">§321</a></span><span class="bd-body"><span class="bd-t">Increasing on both sides (ubhatovaḍḍhaka): the mother-protected woman, as wife bought with wealth: a saṅghādisesa; mother- and father-protected, as wives bought with wealth and living by desire: a saṅghādisesa; three women as three kinds: a saṅghādisesa; “it is to be done thus”, up to all ten women as wives of all ten kinds: a saṅghādisesa. “Increasing on both sides, finished.”</span> <span class="bd-pali" lang="pi">එවං උභතොවඩ්ඪකං කාතබ්බං</span></span></li>
+<li><span class="bd-n"><a href="#p321">§321</a></span><span class="bd-body"><span class="bd-t">Other senders, given only in short: the man’s mother sends a bhikkhu …, his father, his mother and father, his brother, his sister, his relatives, his clan, his fellow followers of the Dhamma send a bhikkhu …. “The repetition for the man is to be expanded; increasing on both sides is to be expanded just as in the earlier method.” No offence is printed here.</span> <span class="bd-pali" lang="pi">පුරිසස්ස පෙය්‍යාලො විත්ථාරෙතබ්බො</span></span></li>
+</ul>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>Wife for a moment</b><span class="bd-t">Its wheel finished, to all ten women (§313–314).</span> <span class="bd-pali" lang="pi">මුහුත්තිකාචක්කං නිට්ඨිතං</span></li>
+<li><b>Many kinds of wife</b><span class="bd-t">One woman told to be his wife of several kinds at once (§315–319).</span> <span class="bd-pali" lang="pi">මාතුරක්ඛිතාචක්කං නිට්ඨිතං</span></li>
+<li><b>Each woman</b><span class="bd-t">The same for each other woman, printed for the one with a penalty set (§319–321).</span> <span class="bd-pali" lang="pi">සපරිදණ්ඩාචක්කං නිට්ඨිතං</span></li>
+<li><b>Both sides</b><span class="bd-t">Women and kinds increased together, one to ten (§321).</span> <span class="bd-pali" lang="pi">උභතොවඩ්ඪකං නිට්ඨිතං</span></li>
+<li><b>Other senders</b><span class="bd-t">The man’s mother and others as senders, in short (§321).</span> <span class="bd-pali" lang="pi">පුරිසස්ස මාතා භික්ඛුං පහිණති</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">උභතොවඩ්ඪක</span></dt><dd>increasing on both sides</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පෙය්‍යාල</span></dt><dd>repetition given in short</dd></div>
+<div><dt><span class="bd-pali" lang="pi">විත්ථාරෙතබ්බ</span></dt><dd>to be expanded in full</dd></div>
+<div><dt><span class="bd-pali" lang="pi">එකමූලක</span></dt><dd>based on one (item)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">දසමූලක</span></dt><dd>based on ten (items)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඛණ්ඩචක්ක</span></dt><dd>broken wheel (a run of cases)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">බද්ධචක්ක</span></dt><dd>connected wheel (a run of cases)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">නික්ඛෙපපද</span></dt><dd>term set down (the opening run)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සංඛිත්ත</span></dt><dd>in short; abridged</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පහිණති</span></dt><dd>sends</dd></div>
+<div><dt><span class="bd-pali" lang="pi">භරියා</span></dt><dd>wife</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ධනක්කීත</span></dt><dd>(of a wife) bought with wealth</dd></div>
+<div><dt><span class="bd-pali" lang="pi">මුහුත්තික</span></dt><dd>for a moment</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සහධම්මික</span></dt><dd>fellow follower of the Dhamma</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ගොත්ත</span></dt><dd>clan</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>Whatever the combination, one woman or ten, one kind of wife or ten, the text prints a saṅghādisesa for a bhikkhu who accepts a man’s message, enquires and reports back; the same is to be worked out when the man’s mother or other kin send him.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g4">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row" id="p313">
   <div class="gut"><a class="pn" href="#p313" aria-label="Paragraph 313">313</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>පුරිසො භික්ඛුං පහිණති – ‘‘ගච්ඡ, භන්තෙ, ඉත්ථන්නාමං සපරිදණ්ඩඤ්ච මාතුරක්ඛිතඤ්ච බ්‍රූහි – ‘හොථ කිර ඉත්ථන්නාමස්ස භරියායො මුහුත්තිකා’’’ති. පටිග්ගණ්හාති වීමංසති පච්චාහරති, ආපත්ති සඞ්ඝාදිසෙසස්ස.</p><p>පුරිසො භික්ඛුං පහිණති – ‘‘ගච්ඡ, භන්තෙ, ඉත්ථන්නාමං සපරිදණ්ඩඤ්ච පිතුරක්ඛිතඤ්ච…පෙ… සපරිදණ්ඩඤ්ච සාරක්ඛඤ්ච බ්‍රූහි – ‘හොථ කිර ඉත්ථන්නාමස්ස භරියායො මුහුත්තිකා’’’ති. පටිග්ගණ්හාති වීමංසති පච්චාහරති, ආපත්ති සඞ්ඝාදිසෙසස්ස.</p><p class="ctr">එකමූලකං නිට්ඨිතං.</p><p class="ctr">දුමූලකාදීනිපි එවමෙව කාතබ්බානි.</p><p class="ctr">ඉදං දසමූලකං</p></div>
@@ -445,6 +659,46 @@ h1,.sub{overflow-wrap:anywhere}
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>පුරිසො භික්ඛුං පහිණති – ‘‘ගච්ඡ, භන්තෙ, ඉත්ථන්නාමං සපරිදණ්ඩං බ්‍රූහි – ‘හොහි කිර ඉත්ථන්නාමස්ස භරියා ධනක්කීතා ච ඡන්දවාසිනී ච භොගවාසිනී ච පටවාසිනී ච ඔදපත්තකිනී ච ඔභටචුම්බටා ච දාසී ච භරියා ච කම්මකාරී ච භරියා ච ධජාහටා ච මුහුත්තිකා චා’’’ති. පටිග්ගණ්හාති වීමංසති පච්චාහරති, ආපත්ති සඞ්ඝාදිසෙසස්ස.</p><p class="ctr">සපරිදණ්ඩාචක්කං නිට්ඨිතං.</p><p>පුරිසො භික්ඛුං පහිණති – ‘‘ගච්ඡ, භන්තෙ, ඉත්ථන්නාමං මාතුරක්ඛිතං බ්‍රූහි – ‘හොහි කිර ඉත්ථන්නාමස්ස භරියා ධනක්කීතා’’’ති. පටිග්ගණ්හාති වීමංසති පච්චාහරති, ආපත්ති සඞ්ඝාදිසෙසස්ස.</p><p>පුරිසො භික්ඛුං පහිණති – ‘‘ගච්ඡ, භන්තෙ, ඉත්ථන්නාමං මාතුරක්ඛිතඤ්ච පිතුරක්ඛිතඤ්ච බ්‍රූහි – ‘හොථ කිර ඉත්ථන්නාමස්ස භරියායො ධනක්කීතා ච ඡන්දවාසිනී චා’’’ති. පටිග්ගණ්හාති වීමංසති පච්චාහරති, ආපත්ති සඞ්ඝාදිසෙසස්ස.</p><p>පුරිසො භික්ඛුං පහිණති – ‘‘ගච්ඡ, භන්තෙ, ඉත්ථන්නාමං මාතුරක්ඛිතඤ්ච පිතුරක්ඛිතඤ්ච මාතාපිතුරක්ඛිතඤ්ච බ්‍රූහි – ‘හොථ කිර ඉත්ථන්නාමස්ස භරියායො ධනක්කීතා ච ඡන්දවාසිනී ච භොගවාසිනී චා’’’ති. පටිග්ගණ්හාති වීමංසති පච්චාහරති, ආපත්ති සඞ්ඝාදිසෙසස්ස.</p><p>එවං උභතොවඩ්ඪකං කාතබ්බං.</p><p>පුරිසො භික්ඛුං පහිණති – ‘‘ගච්ඡ, භන්තෙ, ඉත්ථන්නාමං මාතුරක්ඛිතඤ්ච පිතුරක්ඛිතඤ්ච මාතාපිතුරක්ඛිතඤ්ච භාතුරක්ඛිතඤ්ච භගිනිරක්ඛිතඤ්ච ඤාතිරක්ඛිතඤ්ච ගොත්තරක්ඛිතඤ්ච ධම්මරක්ඛිතඤ්ච සාරක්ඛඤ්ච සපරිදණ්ඩඤ්ච බ්‍රූහි – ‘හොථ කිර ඉත්ථන්නාමස්ස භරියායො ධනක්කීතා ච ඡන්දවාසිනී ච භොගවාසිනී ච පටවාසිනී ච ඔදපත්තකිනී ච ඔභටචුම්බටා ච දාසී ච භරියා ච කම්මකාරී ච භරියා ච ධජාහටා ච මුහුත්තිකා චා’’’ති. පටිග්ගණ්හාති වීමංසති පච්චාහරති, ආපත්ති සඞ්ඝාදිසෙසස්ස.</p><p class="ctr">උභතොවඩ්ඪකං නිට්ඨිතං.</p><p>පුරිසස්ස මාතා භික්ඛුං පහිණති…පෙ… පුරිසස්ස පිතා භික්ඛුං පහිණති…පෙ… පුරිසස්ස මාතාපිතරො භික්ඛුං පහිණන්ති…පෙ… පුරිසස්ස භාතා භික්ඛුං පහිණති…පෙ… පුරිසස්ස භගිනී භික්ඛුං පහිණති…පෙ… පුරිසස්ස ඤාතකා භික්ඛුං පහිණන්ති…පෙ… පුරිසස්ස ගොත්තා භික්ඛුං පහිණන්ති…පෙ… පුරිසස්ස සහධම්මිකා භික්ඛුං පහිණන්ති…පෙ….</p><p>පුරිසස්ස පෙය්‍යාලො විත්ථාරෙතබ්බො.</p><p>උභතොවඩ්ඪකං යථා පුරිමනයො තථෙව විත්ථාරෙතබ්බං.</p></div>
   <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>36. “වහන්ස, යනු මැනව. ‘මෙනම් ඇත්තහුට ධනක්‍රීත ද ඡන්‍දවාසිනී ද භෝගවාසිනී ද පටවාසිනී ද ඔදපත්තකිනී ද ඕහටචුම්බට ද, දාසිභාර්‍ය්‍යා ද, කර්‍මකාරිණී භාර්‍ය්‍යා ද, ධජාහට ද මුහුත්තිකා ද භාර්‍ය්‍යා වව”යි මෙනම් සපරිදණ්ඩාවට කියන්නැ” යි කියා මිනිසෙක් මහණකු යවා ද, පිළිගණී ද, විමසා ද, පිළිතුරු ගෙණ ඒ ද, සඟවෙසෙස්ඇවැත් වන්නේ ය.</p><p class="ctr">සපරිදණ්ඩාචක්‍රය නිමියේ ය.</p><p>37. “වහන්ස, යනු මැනව. ‘මෙනම් ඇත්තහුට ධනක්‍රීත භාර්‍ය්‍යා වව” යි. මෙනම් මාතෘරක්‍ෂිතාවට කියන්නැ” යි මිනිසෙක් මහණකු යවා ද, පිළිගණී ද, විමසා ද, පිළිතුරු ගෙණ ඒ ද, සඟවෙසෙස්ඇවැත් වන්නේ ය.</p><p>38. “වහන්ස, යනු මැනව. ‘මෙනම් ඇත්තහුට ධනක්‍රීත ද ඡන්‍දවාසිනී ද භාර්‍ය්‍යා වව” යි. මෙනම් මාතෘරක්‍ෂිතාවට ද මෙනම් පිතෘරක්‍ෂිතාවට ද කියන්නැ” යි මිනිසෙක් මහණකු යවා ද, පිළිගණී ද, විමසා ද, පිළිතුරු ගෙණ ඒ ද, සඟවෙසෙස්ඇවැත් වන්නේ ය.</p><p>39. “වහන්ස, යනු මැනව. ‘මෙනම් ඇත්තහුට ධනක්‍රීත ද ඡන්‍දවාසිනී ද භෝගවාසිනී ද භාර්‍ය්‍යා වව” යි, මෙනම් මාතෘරක්‍ෂිතාවට ද මෙනම් පිතෘරක්‍ෂිතාවට ද මෙනම් මාතාපිතෘරක්‍ෂිතාවට ද කියන්නැ” යි මිනිසෙක් මහණකු යවා ද, පිළිගණී ද, විමසා ද, පිළිතුරු ගෙණ ඒ ද, සඟවෙසෙස්ඇවැත් වන්නේ ය.</p><p class="ctr">මෙසේ දෙපසින් වැඩෙන්නක් කළයුතු යි.</p><p>40. “වහන්ස, යනු මැනව. ‘මෙනම් ඇත්තහුට ධනක්‍රීත ද ඡන්‍දවාසිනී ද භෝගවාසිනී ද පටවාසිනී ද ඔදපත්තකිනී ද ඕහටචුම්බටා ද දාසී භාර්‍ය්‍යා ද කම්මකාරිණී භාර්‍ය්‍යා ද ධජාහටා ද මුහුත්තිකා ද භාර්‍ය්‍යා වව”යි මෙනම් මාතෘරක්‍ෂිතාවට ද මෙනම් පිතෘරක්‍ෂිතාවට ද ... මෙනම් මාතාපිතෘරක්‍ෂිතාවට ද මෙනම් භ්‍රාතෘරක්‍ෂිතාවට ද මෙනම් භගිනිරක්‍ෂිතාවට ද මෙනම් ඥාතිරක්‍ෂිතාවට ද මෙනම් ගෝත්‍රරක්‍ෂිතාවට ද මෙනම් ධර්‍මරක්‍ෂිතාවට ද මෙනම් සාරක්‍ෂාවට ද මෙනම් සපරිදණ්ඩාවට ද කියන්නැ” යි මිනිසෙක් මහණකු යවා ද පිළිගණී ද, විමසා ද, පිළිතුරු ගෙණ ඒ ද, සඟවෙසෙස්ඇවැත් වන්නේ ය.</p><p class="ctr">දෙපසින් වැඩීම නිමියේ ය.</p><p>41. පුරුෂයක්හුගේ මව මහණකු යවා ද, ... පුරුෂයක්හුගේ පියා මහණකු යවා ද, ... පුරුෂයක්හුගේ මාපියෝ මහණකු යවද්ද, ... පුරුෂයක්හුගේ බෑයා මහණකු යවා ද, ... පුරුෂයක්හුගේ බීහිනි මහණකු යවා ද, ... පුරුෂයක්හුගේ නෑයෝ මහණකු යවද්ද, ... පුරුෂයක්හුගේ ගෝත්‍රයෝ මහණකු යවද්ද, ... පුරුෂයක්හුගේ සහදැහැමියෝ මහණකු යවද්ද, ...</p><p class="ctr">පුරුෂයා පිළිබඳ පෙය්‍යාලය විස්තර කටයුතු යි.</p><p class="ctr">පළමුනය සෙයින් දෙපසින් වැඩීම විස්තර කටයුතු යි.</p></div>
 </div>
+<p class="bd0"><span class="bd0-h">Mothers, guardians and the women themselves send a message · §322–337</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g5">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g5" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">Mothers, guardians and the women themselves send a message</strong></div>
+<h4>The main idea</h4><p class="bd-p">The last wheels, largely in short, change the sender. First the woman’s guardian sends the bhikkhu: the mother of a woman protected by her mother (“let her be the wife … of so-and-so”), then, in short, the father, the parents, the brother, the sister, the relatives, the clan, the fellow followers of the Dhamma, the one by whom she is claimed and the one by whom the penalty is set (§322–330). Then the woman herself sends him (“I am the wife … of so-and-so”), each of the ten in turn (§330–337). Each wheel runs from one kind of wife to all ten kinds; in every case printed the bhikkhu accepts, enquires and reports back: a saṅghādisesa. The text closes: “The whole repetition of the wheels is finished.”</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p322">§322</a></span><span class="bd-body"><span class="bd-t">The mother of a woman protected by her mother sends a bhikkhu: “Go, bhante, tell such-and-such: ‘Let her be the wife bought with wealth of so-and-so.’” He accepts, enquires, reports back: a saṅghādisesa. The same for the wife living by desire … for a moment (in short): a saṅghādisesa. “The terms set down.”</span> <span class="bd-pali" lang="pi">මාතුරක්ඛිතාය මාතා භික්ඛුං පහිණති</span></span></li>
+<li><span class="bd-n"><a href="#p323">§323</a>–325</span><span class="bd-body"><span class="bd-t">Two kinds at once, bought with wealth with each other kind (in short): a saṅghādisesa (“the broken wheel”, §323); living by desire with each following kind, then with bought with wealth (in short): a saṅghādisesa (“the connected wheel; the base in short”, §324); for a moment with each other kind to brought by the banner (in short): a saṅghādisesa; “based on one, finished”, the based on two up to nine in the same way (§325).</span> <span class="bd-pali" lang="pi">හොතු ඉත්ථන්නාමස්ස භරියා ධනක්කීතා ච ඡන්දවාසිනී ච</span></span></li>
+<li><span class="bd-n"><a href="#p326">§326</a></span><span class="bd-body"><span class="bd-t">All ten kinds at once: a saṅghādisesa. “The mother’s wheel is finished.”</span> <span class="bd-pali" lang="pi">මාතුචක්කං නිට්ඨිතං</span></span></li>
+<li><span class="bd-n"><a href="#p326">§326</a></span><span class="bd-body"><span class="bd-t">The other guardians, in short: the father of a father-protected woman, the mother and father, the brother, the sister, the relatives, the clan, the fellow followers of the Dhamma; for the one with a protector, the one by whom she is claimed; for the one with a penalty set, the one by whom the penalty is set. Printed for the last: “Let her be the wife bought with wealth of so-and-so”: a saṅghādisesa; living by desire … for a moment (in short): a saṅghādisesa. “The terms set down.”</span> <span class="bd-pali" lang="pi">සපරිදණ්ඩාය යෙන දණ්ඩො ඨපිතො හොති සො භික්ඛුං පහිණති</span></span></li>
+<li><span class="bd-n"><a href="#p327">§327</a>–330</span><span class="bd-body"><span class="bd-t">The penalty-setter’s wheel: two kinds at once (“the broken wheel”, §327; “the connected wheel; the base in short”, §328), based on one (§329), all ten kinds (§330), each printed with a saṅghādisesa. “The wheel of the one who set the penalty is finished.”</span> <span class="bd-pali" lang="pi">දණ්ඩඨපිතචක්කං නිට්ඨිතං</span></span></li>
+<li><span class="bd-n"><a href="#p330">§330</a></span><span class="bd-body"><span class="bd-t">The woman herself: a woman protected by her mother sends a bhikkhu: “Go, bhante, tell so-and-so: ‘I am the wife bought with wealth of so-and-so.’” He accepts, enquires, reports back: a saṅghādisesa; living by desire … for a moment (in short): a saṅghādisesa. “The terms set down.”</span> <span class="bd-pali" lang="pi">හොමි ඉත්ථන්නාමස්ස භරියා ධනක්කීතා</span></span></li>
+<li><span class="bd-n"><a href="#p331">§331</a>–333</span><span class="bd-body"><span class="bd-t">Her wheel: two kinds at once (“the broken wheel”, §331; “the connected wheel; the base in short”, §332), based on one (§332), all ten kinds (§333), each printed with a saṅghādisesa. “Another wheel of the woman protected by her mother is finished.”</span> <span class="bd-pali" lang="pi">අපරං මාතුරක්ඛිතාචක්කං නිට්ඨිතං</span></span></li>
+<li><span class="bd-n"><a href="#p333">§333</a>–337</span><span class="bd-body"><span class="bd-t">The other women send the bhikkhu themselves, in short: protected by father … with a protector, with a penalty set; printed for the last, from one kind of wife (§333) through two kinds (§334–335), based on one (§336) to all ten (§337), each a saṅghādisesa. “Another wheel of the woman with a penalty set is finished. The whole repetition of the wheels is finished.”</span> <span class="bd-pali" lang="pi">සබ්බං චක්කපෙය්‍යාලං නිට්ඨිතං</span></span></li>
+</ul>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>The mother sends</b><span class="bd-t">A protected woman’s mother sends the bhikkhu, one kind to ten (§322–326).</span> <span class="bd-pali" lang="pi">මාතුචක්කං නිට්ඨිතං</span></li>
+<li><b>Other guardians</b><span class="bd-t">Father, kin, claimant, penalty-setter, in short (§326–330).</span> <span class="bd-pali" lang="pi">දණ්ඩඨපිතචක්කං නිට්ඨිතං</span></li>
+<li><b>The woman sends</b><span class="bd-t">The woman herself says “I am the wife …” (§330–333).</span> <span class="bd-pali" lang="pi">අපරං මාතුරක්ඛිතාචක්කං නිට්ඨිතං</span></li>
+<li><b>Every woman</b><span class="bd-t">The same for the other nine, printed for the one with a penalty set (§333–337).</span> <span class="bd-pali" lang="pi">අපරං සපරිදණ්ඩාචක්කං නිට්ඨිතං</span></li>
+<li><b>End of the wheels</b><span class="bd-t">In every case printed: a saṅghādisesa (§337).</span> <span class="bd-pali" lang="pi">සබ්බං චක්කපෙය්‍යාලං නිට්ඨිතං</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">මාතුචක්ක</span></dt><dd>the mother’s wheel (run of cases)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">චක්කපෙය්‍යාල</span></dt><dd>the repetition of the wheels</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පරිග්ගහිත</span></dt><dd>claimed; taken possession of</dd></div>
+<div><dt><span class="bd-pali" lang="pi">දණ්ඩ</span></dt><dd>penalty; fine</dd></div>
+<div><dt><span class="bd-pali" lang="pi">එකමූලක</span></dt><dd>based on one (item)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">දසමූලක</span></dt><dd>based on ten (items)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඛණ්ඩචක්ක</span></dt><dd>broken wheel (a run of cases)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">බද්ධචක්ක</span></dt><dd>connected wheel (a run of cases)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">නික්ඛෙපපද</span></dt><dd>term set down (the opening run)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පහිණති</span></dt><dd>sends</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පටිග්ගණ්හාති</span></dt><dd>accepts (the message)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">වීමංසති</span></dt><dd>enquires; finds out</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පච්චාහරති</span></dt><dd>brings back; reports back</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සහධම්මික</span></dt><dd>fellow follower of the Dhamma</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ගොත්ත</span></dt><dd>clan</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>It makes no difference who sends the bhikkhu: the woman’s mother or other guardian, the one by whom she is claimed or who set a penalty on her, or the woman herself. If he accepts the message, enquires and reports back, the text prints a saṅghādisesa in every case.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g5">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row" id="p322">
   <div class="gut"><a class="pn" href="#p322" aria-label="Paragraph 322">322</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>මාතුරක්ඛිතාය මාතා භික්ඛුං පහිණති – ‘‘ගච්ඡ, භන්තෙ, ඉත්ථන්නාමං බ්‍රූහි – ‘හොතු ඉත්ථන්නාමස්ස භරියා ධනක්කීතා’’’ති. පටිග්ගණ්හාති වීමංසති පච්චාහරති, ආපත්ති සඞ්ඝාදිසෙසස්ස.</p><p>මාතුරක්ඛිතාය මාතා භික්ඛුං පහිණති – ‘‘ගච්ඡ, භන්තෙ, ඉත්ථන්නාමං බ්‍රූහි – ‘හොතු ඉත්ථන්නාමස්ස භරියා ඡන්දවාසිනී…පෙ… භොගවාසිනී, පටවාසිනී, ඔදපත්තකිනී, ඔභටචුම්බටා, දාසී ච භරියා ච, කම්මකාරී ච භරියා ච, ධජාහටා, මුහුත්තිකා’’’ති. පටිග්ගණ්හාති වීමංසති පච්චාහරති, ආපත්ති සඞ්ඝාදිසෙසස්ස.</p><p class="ctr">නික්ඛෙපපදානි.</p></div>
@@ -525,6 +779,88 @@ h1,.sub{overflow-wrap:anywhere}
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>සපරිදණ්ඩා භික්ඛුං පහිණති – ‘‘ගච්ඡ, භන්තෙ, ඉත්ථන්නාමං බ්‍රූහි – ‘හොමි ඉත්ථන්නාමස්ස භරියා ධනක්කීතා ච ඡන්දවාසිනී ච භොගවාසිනී ච පටවාසිනී ච ඔදපත්තකිනී ච ඔභටචුම්බටා ච දාසී ච භරියා ච කම්මකාරී ච භරියා ච ධජාහටා ච මුහුත්තිකා චා’’’ති. පටිග්ගණ්හාති වීමංසති පච්චාහරති, ආපත්ති සඞ්ඝාදිසෙසස්ස.</p><p class="ctr">අපරං සපරිදණ්ඩාචක්කං නිට්ඨිතං.</p><p class="ctr">සබ්බං චක්කපෙය්‍යාලං නිට්ඨිතං.</p></div>
   <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>64. සපරිදණ්ඩාවක් “වහන්ස, යනු මැනව. ‘මෙනම් ඇත්තහුට ධනක්කීතා ද, ඡන්‍දවාසිනී ද, භෝගවාසිනී ද, පටවාසිනී ද, ඔදපත්තකිනී ද, ඕහටචුම්බටා ද, දාසීභරියා ද, කම්මකාරී භරියා ද, ධජාහටා ද, මුහුත්තිකා ද භාර්‍ය්‍යා වෙමි’ යි මෙනම් ඇත්තහුට කියනු මැනව” යි මහණකු මෙහෙයා ද එ මහණ එය පිළිගණී ද, විමසයි ද, පිළිතුරු ගෙණ එයි ද, සඟවෙසෙස්ඇවැත් වේ.</p><p class="ctr">සපරිදණ්ඩා චක්‍රය යි.</p><p class="ctr">චක්කපෙය්‍යාලය හැම නිමි.</p></div>
 </div>
+<p class="bd0"><span class="bd0-h">Accepting, enquiring and reporting back; the non-offences; the case decided · §338–341</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g6">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g6" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">Accepting, enquiring and reporting back; the non-offences; the case decided</strong></div>
+<h4>The main idea</h4><p class="bd-p">The grading: the offence depends on the three acts, accepting the message, enquiring and reporting back. All three: a saṅghādisesa; two of them: a thullaccaya; one: a dukkaṭa; none: no offence (§338). When several bhikkhus are sent, or one has his pupil (antevāsī) do part of it, the text assigns the offence case by case (§338); carrying out the message both going and coming back is a saṅghādisesa, one way only a thullaccaya, neither way no offence (§339). No offence for going on business of the Saṅgha, a shrine or a sick person, for the insane, for the first offender (§340). Cases decided: the woman asleep, dead, gone away, not a woman or a woman paṇḍaka, a dukkaṭa; a reconciliation of a wife who was not separated (nālaṃvacanīyā), no offence; matchmaking concerning a paṇḍaka, a thullaccaya (§341).</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p338">§338</a></span><span class="bd-body"><span class="bd-t">The eight ways of the three acts (see the table): accepts, enquires, reports back: a saṅghādisesa; any two of them: a thullaccaya; any one of them: a dukkaṭa; none of them: no offence.</span> <span class="bd-pali" lang="pi">පටිග්ගණ්හාති වීමංසති න පච්චාහරති, ආපත්ති ථුල්ලච්චයස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p338">§338</a></span><span class="bd-body"><span class="bd-t">A man orders several bhikkhus: “Go, bhante, enquire about such-and-such a woman.” All accept, all enquire, all report back: a saṅghādisesa for all. All accept, all enquire, they have one report back: a saṅghādisesa for all. All accept, have one enquire, all report back: a saṅghādisesa for all. All accept, have one enquire, have one report back: a saṅghādisesa for all.</span> <span class="bd-pali" lang="pi">සබ්බෙ පටිග්ගණ්හන්ති, එකං වීමංසාපෙත්වා එකං පච්චාහරාපෙන්ති, ආපත්ති සබ්බෙසං සඞ්ඝාදිසෙසස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p338">§338</a></span><span class="bd-body"><span class="bd-t">A man orders one bhikkhu: he accepts, enquires, reports back: a saṅghādisesa. He accepts, enquires, has his pupil (antevāsī) report back: a saṅghādisesa. He accepts, has his pupil enquire and reports back himself: a saṅghādisesa. He accepts, has his pupil enquire, and the pupil, having enquired, reports back outside (bahiddhā): a thullaccaya for both.</span> <span class="bd-pali" lang="pi">අන්තෙවාසී වීමංසිත්වා බහිද්ධා පච්චාහරති, ආපත්ති උභින්නං ථුල්ලච්චයස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p339">§339</a></span><span class="bd-body"><span class="bd-t">Going, he carries it out, coming back he fails in it (visaṃvādeti): a thullaccaya. Going he fails in it, coming back he carries it out: a thullaccaya. He carries it out going and coming back: a saṅghādisesa. He fails in it going and coming back: no offence.</span> <span class="bd-pali" lang="pi">ගච්ඡන්තො සම්පාදෙති, ආගච්ඡන්තො සම්පාදෙති, ආපත්ති සඞ්ඝාදිසෙසස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p340">§340</a></span><span class="bd-body"><span class="bd-t">No offence for one who goes on business of the Saṅgha, of a shrine (cetiya) or of a sick person; for the insane; for the first offender. A summary verse lists the cases decided: asleep, dead, gone away, not a woman, a woman paṇḍaka; having quarrelled she was reconciled; and matchmaking concerning a paṇḍaka.</span> <span class="bd-pali" lang="pi">අනාපත්ති සඞ්ඝස්ස වා චෙතියස්ස වා ගිලානස්ස වා කරණීයෙන ගච්ඡති</span></span></li>
+<li><span class="bd-n"><a href="#p341">§341</a></span><span class="bd-body"><span class="bd-t">A man orders a bhikkhu: “Go, bhante, enquire about such-and-such a woman.” He goes and asks people where she is: “She is asleep, bhante.” He is anxious and tells the Blessed One: “No offence entailing a saṅghādisesa, bhikkhu; an offence of dukkaṭa.” Likewise when she is dead, gone away, not a woman, or a woman paṇḍaka (in short): no saṅghādisesa, a dukkaṭa.</span> <span class="bd-pali" lang="pi">අනාපත්ති, භික්ඛු, සඞ්ඝාදිසෙසස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p341">§341</a></span><span class="bd-body"><span class="bd-t">A woman quarrels with her husband and goes to her mother’s house; a bhikkhu who visits the family brings about a reconciliation (sammodanīyaṃ akāsi). He is anxious. The Blessed One asks: “Was she alaṃvacanīyā (separated), bhikkhu?” “She was not, Blessed One.” “No offence, bhikkhu, for one who was not alaṃvacanīyā.”</span> <span class="bd-pali" lang="pi">කුලූපකො භික්ඛු සම්මොදනීයං අකාසි</span></span></li>
+<li><span class="bd-n"><a href="#p341">§341</a></span><span class="bd-body"><span class="bd-t">A bhikkhu engages in matchmaking concerning a paṇḍaka (paṇḍake). He is anxious: “No offence entailing a saṅghādisesa, bhikkhu; an offence of thullaccaya.” The text closes: “The training rule on matchmaking, the fifth, is finished.”</span> <span class="bd-pali" lang="pi">අඤ්ඤතරො භික්ඛු පණ්ඩකෙ සඤ්චරිත්තං සමාපජ්ජි</span></span></li>
+</ul>
+<h4>Side by side</h4><div class="bd-cmp" style="--n:4">
+<div class="bd-col" style="--r:9"><h5>Accepts</h5>
+<div class="bd-cell"><span class="bd-lab">1 (§338)</span><span class="bd-t">yes</span></div>
+<div class="bd-cell"><span class="bd-lab">2 (§338)</span><span class="bd-t">yes</span></div>
+<div class="bd-cell"><span class="bd-lab">3 (§338)</span><span class="bd-t">yes</span></div>
+<div class="bd-cell"><span class="bd-lab">4 (§338)</span><span class="bd-t">yes</span></div>
+<div class="bd-cell"><span class="bd-lab">5 (§338)</span><span class="bd-t">no</span></div>
+<div class="bd-cell"><span class="bd-lab">6 (§338)</span><span class="bd-t">no</span></div>
+<div class="bd-cell"><span class="bd-lab">7 (§338)</span><span class="bd-t">no</span></div>
+<div class="bd-cell"><span class="bd-lab">8 (§338)</span><span class="bd-t">no</span></div>
+</div>
+<div class="bd-col" style="--r:9"><h5>Enquires</h5>
+<div class="bd-cell"><span class="bd-lab">1 (§338)</span><span class="bd-t">yes</span></div>
+<div class="bd-cell"><span class="bd-lab">2 (§338)</span><span class="bd-t">yes</span></div>
+<div class="bd-cell"><span class="bd-lab">3 (§338)</span><span class="bd-t">no</span></div>
+<div class="bd-cell"><span class="bd-lab">4 (§338)</span><span class="bd-t">no</span></div>
+<div class="bd-cell"><span class="bd-lab">5 (§338)</span><span class="bd-t">yes</span></div>
+<div class="bd-cell"><span class="bd-lab">6 (§338)</span><span class="bd-t">yes</span></div>
+<div class="bd-cell"><span class="bd-lab">7 (§338)</span><span class="bd-t">no</span></div>
+<div class="bd-cell"><span class="bd-lab">8 (§338)</span><span class="bd-t">no</span></div>
+</div>
+<div class="bd-col" style="--r:9"><h5>Reports back</h5>
+<div class="bd-cell"><span class="bd-lab">1 (§338)</span><span class="bd-t">yes</span></div>
+<div class="bd-cell"><span class="bd-lab">2 (§338)</span><span class="bd-t">no</span></div>
+<div class="bd-cell"><span class="bd-lab">3 (§338)</span><span class="bd-t">yes</span></div>
+<div class="bd-cell"><span class="bd-lab">4 (§338)</span><span class="bd-t">no</span></div>
+<div class="bd-cell"><span class="bd-lab">5 (§338)</span><span class="bd-t">yes</span></div>
+<div class="bd-cell"><span class="bd-lab">6 (§338)</span><span class="bd-t">no</span></div>
+<div class="bd-cell"><span class="bd-lab">7 (§338)</span><span class="bd-t">yes</span></div>
+<div class="bd-cell"><span class="bd-lab">8 (§338)</span><span class="bd-t">no</span></div>
+</div>
+<div class="bd-col" style="--r:9"><h5>Offence</h5>
+<div class="bd-cell"><span class="bd-lab">1 (§338)</span><span class="bd-t">saṅghādisesa</span></div>
+<div class="bd-cell"><span class="bd-lab">2 (§338)</span><span class="bd-t">thullaccaya</span></div>
+<div class="bd-cell"><span class="bd-lab">3 (§338)</span><span class="bd-t">thullaccaya</span></div>
+<div class="bd-cell"><span class="bd-lab">4 (§338)</span><span class="bd-t">dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">5 (§338)</span><span class="bd-t">thullaccaya</span></div>
+<div class="bd-cell"><span class="bd-lab">6 (§338)</span><span class="bd-t">dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">7 (§338)</span><span class="bd-t">dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">8 (§338)</span><span class="bd-t">no offence</span></div>
+</div>
+</div>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>Three acts</b><span class="bd-t">Accepting, enquiring, reporting back: all three a saṅghādisesa, two a thullaccaya, one a dukkaṭa (§338).</span> <span class="bd-pali" lang="pi">න පටිග්ගණ්හාති න වීමංසති න පච්චාහරති, අනාපත්ති</span></li>
+<li><b>Several or a pupil</b><span class="bd-t">Shared tasks: a saṅghādisesa for all; the pupil reporting outside, a thullaccaya for both (§338).</span> <span class="bd-pali" lang="pi">ආපත්ති සබ්බෙසං සඞ්ඝාදිසෙසස්ස</span></li>
+<li><b>Going and coming</b><span class="bd-t">Carried out both ways a saṅghādisesa, one way a thullaccaya (§339).</span> <span class="bd-pali" lang="pi">ගච්ඡන්තො විසංවාදෙති, ආගච්ඡන්තො සම්පාදෙති</span></li>
+<li><b>No offence</b><span class="bd-t">Business of the Saṅgha, a shrine or the sick; the insane; the first offender (§340).</span> <span class="bd-pali" lang="pi">උම්මත්තකස්ස, ආදිකම්මිකස්සාති</span></li>
+<li><b>Cases decided</b><span class="bd-t">The woman asleep, dead, gone away or not a woman, a dukkaṭa; a reconciliation, no offence; a paṇḍaka, a thullaccaya (§341).</span> <span class="bd-pali" lang="pi">කලහං කත්වාන සම්මොදි</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">පටිග්ගණ්හාති</span></dt><dd>accepts (the message)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">වීමංසති</span></dt><dd>enquires; finds out</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පච්චාහරති</span></dt><dd>brings back; reports back</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ආණාපෙති</span></dt><dd>orders; directs</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අන්තෙවාසී</span></dt><dd>pupil</dd></div>
+<div><dt><span class="bd-pali" lang="pi">බහිද්ධා</span></dt><dd>outside</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සම්පාදෙති</span></dt><dd>carries out; accomplishes</dd></div>
+<div><dt><span class="bd-pali" lang="pi">විසංවාදෙති</span></dt><dd>fails to keep (his word); breaks his word</dd></div>
+<div><dt><span class="bd-pali" lang="pi">චෙතිය</span></dt><dd>shrine</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කරණීය</span></dt><dd>business; something to be done</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සුත්ත</span></dt><dd>asleep</dd></div>
+<div><dt><span class="bd-pali" lang="pi">නික්ඛන්ත</span></dt><dd>gone away; left</dd></div>
+<div><dt><span class="bd-pali" lang="pi">මාතුඝර</span></dt><dd>mother’s house</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අලංවචනීය</span></dt><dd>separated; divorced; (formally) repudiated</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පණ්ඩක</span></dt><dd>neuter person; one of neither sex</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>The full offence needs all three acts: accepting the message, enquiring and reporting back; fewer acts are a thullaccaya or a dukkaṭa, none no offence, and shared or delegated tasks are graded case by case. Going on business of the Saṅgha, a shrine or the sick is no offence. A woman found absent or not a woman: a dukkaṭa; reconciling a wife not separated: no offence; matchmaking concerning a paṇḍaka: a thullaccaya.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g6">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row" id="p338">
   <div class="gut"><a class="pn" href="#p338" aria-label="Paragraph 338">338</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>පටිග්ගණ්හාති වීමංසති පච්චාහරති, ආපත්ති සඞ්ඝාදිසෙසස්ස. පටිග්ගණ්හාති වීමංසති න පච්චාහරති, ආපත්ති ථුල්ලච්චයස්ස. පටිග්ගණ්හාති න වීමංසති පච්චාහරති, ආපත්ති ථුල්ලච්චයස්ස. පටිග්ගණ්හාති න වීමංසති න පච්චාහරති, ආපත්ති දුක්කටස්ස. න පටිග්ගණ්හාති වීමංසති පච්චාහරති, ආපත්ති ථුල්ලච්චයස්ස. න පටිග්ගණ්හාති වීමංසති න පච්චාහරති, ආපත්ති දුක්කටස්ස. න පටිග්ගණ්හාති න වීමංසති පච්චාහරති, ආපත්ති දුක්කටස්ස. න පටිග්ගණ්හාති න වීමංසති න පච්චාහරති, අනාපත්ති.</p><p>පුරිසො සම්බහුලෙ භික්ඛූ ආණාපෙති – ‘‘ගච්ඡථ, භන්තෙ, ඉත්ථන්නාමං ඉත්ථිං වීමංසථා’’ති. සබ්බෙ පටිග්ගණ්හන්ති සබ්බෙ වීමංසන්ති සබ්බෙ පච්චාහරන්ති, ආපත්ති සබ්බෙසං සඞ්ඝාදිසෙසස්ස.</p><p>පුරිසො සම්බහුලෙ භික්ඛූ ආණාපෙති – ‘‘ගච්ඡථ, භන්තෙ, ඉත්ථන්නාමං ඉත්ථිං වීමංසථා’’ති. සබ්බෙ පටිග්ගණ්හන්ති සබ්බෙ වීමංසන්ති එකං පච්චාහරාපෙන්ති, ආපත්ති සබ්බෙසං සඞ්ඝාදිසෙසස්ස.</p><p>පුරිසො සම්බහුලෙ භික්ඛූ ආණාපෙති – ‘‘ගච්ඡථ, භන්තෙ, ඉත්ථන්නාමං ඉත්ථිං වීමංසථා’’ති. සබ්බෙ පටිග්ගණ්හන්ති, එකං වීමංසාපෙත්වා සබ්බෙ පච්චාහරන්ති, ආපත්ති සබ්බෙසං සඞ්ඝාදිසෙසස්ස.</p><p>පුරිසො සම්බහුලෙ භික්ඛූ ආණාපෙති – ‘‘ගච්ඡථ, භන්තෙ, ඉත්ථන්නාමං ඉත්ථිං වීමංසථා’’ති. සබ්බෙ පටිග්ගණ්හන්ති, එකං වීමංසාපෙත්වා එකං පච්චාහරාපෙන්ති, ආපත්ති සබ්බෙසං සඞ්ඝාදිසෙසස්ස.</p><p>පුරිසො භික්ඛුං ආණාපෙති – ‘‘ගච්ඡ, භන්තෙ, ඉත්ථන්නාමං ඉත්ථිං වීමංසා’’ති. පටිග්ගණ්හාති වීමංසති පච්චාහරති, ආපත්ති සඞ්ඝාදිසෙසස්ස.</p><p>පුරිසො භික්ඛුං ආණාපෙති – ‘‘ගච්ඡ, භන්තෙ, ඉත්ථන්නාමං ඉත්ථිං වීමංසා’’ති. පටිග්ගණ්හාති වීමංසති අන්තෙවාසිං පච්චාහරාපෙති, ආපත්ති සඞ්ඝාදිසෙසස්ස.</p><p>පුරිසො භික්ඛුං ආණාපෙති – ‘‘ගච්ඡ, භන්තෙ, ඉත්ථන්නාමං ඉත්ථිං වීමංසා’’ති. පටිග්ගණ්හාති අන්තෙවාසිං වීමංසාපෙත්වා අත්තනා පච්චාහරති ආපත්ති සඞ්ඝාදිසෙසස්ස.</p><p>පුරිසො භික්ඛුං ආණාපෙති – ‘‘ගච්ඡ, භන්තෙ, ඉත්ථන්නාමං ඉත්ථි විමංසා’’ති. පටිග්ගණ්හාති අන්තෙවාසිං වීමංසාපෙති අන්තෙවාසී වීමංසිත්වා බහිද්ධා පච්චාහරති, ආපත්ති උභින්නං ථුල්ලච්චයස්ස.</p></div>
@@ -605,6 +941,30 @@ h1,.sub{overflow-wrap:anywhere}
     var id=location.hash.slice(1);if(!id)return;var el=document.getElementById(id);
     if(el&&el.classList.contains("anc")){var r=el.closest(".row");if(r)r.classList.add("hit");}}
   window.addEventListener("hashchange",hit);hit();
+})();
+</script>
+<script>
+(function(){
+  var K="kn-bd-shown",chips=document.querySelectorAll(".bd-chip"),tog=document.getElementById("bd-toggle");
+  function panel(b){return document.getElementById(b.getAttribute("aria-controls"));}
+  function open(b,on){var s=panel(b);if(!s)return;b.setAttribute("aria-expanded",String(on));s.hidden=!on;}
+  chips.forEach(function(b){open(b,false);b.addEventListener("click",function(){open(b,b.getAttribute("aria-expanded")!=="true");});});
+  document.querySelectorAll(".bd-close").forEach(function(c){c.addEventListener("click",function(){
+    var id=c.getAttribute("aria-controls");chips.forEach(function(b){if(b.getAttribute("aria-controls")===id){open(b,false);b.focus();}});});});
+  if(tog){
+    function set(on){document.body.classList.toggle("bd-off",!on);tog.setAttribute("data-on",String(on));
+      tog.textContent=on?"Hide English guides":"Show English guides";if(!on)chips.forEach(function(b){open(b,false);});}
+    var v=true;try{v=localStorage.getItem(K)!=="0";}catch(e){}
+    set(v);
+    tog.addEventListener("click",function(){var on=tog.getAttribute("data-on")!=="true";set(on);try{localStorage.setItem(K,on?"1":"0");}catch(e){}});
+  }
+  /* key words wider than the word column put their meaning on the next line, in the meanings column; measured when a
+     panel opens, when the fonts arrive and when the window changes size */
+  var gl=document.querySelectorAll(".bd-gloss dt");
+  function fit(dt){var m=parseFloat(getComputedStyle(dt).minWidth)||0,w=dt.getBoundingClientRect().width;
+    if(w>0)dt.parentNode.classList.toggle("wrap",w>m+1);}
+  if(window.ResizeObserver){var ro=new ResizeObserver(function(es){es.forEach(function(e){fit(e.target);});});
+    gl.forEach(function(d){ro.observe(d);});}else gl.forEach(fit);
 })();
 </script>
 <script id="ux-nav-js">

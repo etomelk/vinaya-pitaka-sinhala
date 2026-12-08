@@ -1,0 +1,73 @@
+{
+ "id": "10-g1",
+ "book": "prj",
+ "page": 10,
+ "section": "g1",
+ "paras": ["296", "298"],
+ "title": "5. Sañcarittasikkhāpadaṃ",
+ "titleEnglish": "Udāyī arranges marriages",
+ "reviewed": true,
+ "mainIdea": "The occasion of the fifth saṅghādisesa. At Sāvatthī the venerable Udāyī, who visits families, praises a girl to a boy’s parents and a boy to a girl’s parents, and in this way has marriages and engagements arranged (§296). Through him a gaṇakī gives her only daughter to disciples of the Ājīvakas from another village; they treat her as a daughter-in-law for a month and then as a slave; sent to speak for her, Udāyī is rebuffed and will not go again (§297). The mother and the girl, and other women unhappy with their in-laws, wish him ill, while women happy with theirs wish him well; the bhikkhus hear, complain that he engages in matchmaking, and report it; the Blessed One questions him, rebukes him and lays down the rule (§298).",
+ "items": [
+  {
+   "text": "The Blessed One is staying at Sāvatthī, in the Jeta Grove, Anāthapiṇḍika’s park. The venerable Udāyī visits families in Sāvatthī. Wherever he sees a boy without a wife or a girl without a husband, he praises the girl to the boy’s parents: “The girl of such-and-such a family is beautiful, good-looking, lovely, wise, clever, intelligent, skilful, not lazy; that girl is suited to this boy.” They answer: “These people do not know us, who we are or whose we are. If the venerable one would have her given, we would bring that girl for this boy.”",
+   "pali": "kumārakassa mātāpitūnaṃ santike kumārikāya vaṇṇaṃ bhaṇati",
+   "paras": "296"
+  },
+  {
+   "text": "To the girl’s parents he praises the boy in the same words; they answer that the boy’s people do not know them, and that if the venerable one would have her asked for, they would give the girl to that boy. In this way he has takings in marriage, givings in marriage and engagements arranged.",
+   "pali": "Eteneva upāyena āvāhānipi kārāpeti, vivāhānipi kārāpeti, vāreyyānipi kārāpeti",
+   "paras": "296"
+  },
+  {
+   "text": "A former gaṇakī (purāṇagaṇakī) has a beautiful daughter. Disciples of the Ājīvakas from another village ask her to give the girl to their boy. She refuses: she does not know them, who they are or whose they are; this is her only daughter, and she would have to go to another village. People tell them they should have asked the venerable Udāyī; they ask him, and he goes to her: “Why do you not give your daughter to them? … Give her to them; I know them.” “If the venerable one knows them, I shall give her.” She gives her daughter.",
+   "pali": "Ayañca me ekadhītikā, tirogāmo ca gantabbo, nāhaṃ dassāmī",
+   "paras": "297"
+  },
+  {
+   "text": "For one month they treat the girl as a daughter-in-law, after that as a slave. She sends a messenger to her mother: she is miserable and suffering and finds no happiness; let her mother come and take her away. The mother goes and asks them to treat the girl as a daughter-in-law, not as a slave. They answer: “We have no dealings with you; our dealings are with the samaṇa. Go; we do not know you.” Rebuffed, she returns to Sāvatthī.",
+   "pali": "Tato aparena dāsibhogena bhuñjanti",
+   "paras": "297"
+  },
+  {
+   "text": "A second message comes, and the mother asks Udāyī to speak to them. He goes and says the same. They answer: “We have no dealings with you; our dealings are with the gaṇakī. A samaṇa should be uninvolved; let a samaṇa be a good samaṇa. Go; we do not know you.” Rebuffed, he returns to Sāvatthī. A third message comes; the mother asks him a second time, and he answers that he was rebuffed by them the first time: let her go; he will not.",
+   "pali": "Samaṇena bhavitabbaṃ abyāvaṭena",
+   "paras": "297"
+  },
+  {
+   "text": "The gaṇakī complains: “So may the venerable Udāyī fare badly, so may he suffer, so may he find no happiness, as my girl fares badly, suffers and finds no happiness with a bad mother-in-law, a bad father-in-law, a bad husband.” The girl says the same. Other women discontented with their mothers-in-law, fathers-in-law or husbands curse him in the same way; women content with theirs pray: “So may the venerable Udāyī be happy, well set up, thriving, as we are with good mothers-in-law, good fathers-in-law, good husbands.”",
+   "pali": "evaṃ sukhito hotu ayyo udāyī",
+   "paras": "298"
+  },
+  {
+   "text": "The bhikkhus hear some women cursing and some praying. Those of few wishes complain: how can the venerable Udāyī engage in matchmaking (sañcaritta)? They report it; the Blessed One has the Saṅgha convened and questions Udāyī, who admits it; he rebukes him (“this will not inspire those without faith …”) and says the rule is to be recited.",
+   "pali": "Assosuṃ kho bhikkhū ekaccānaṃ itthīnaṃ oyācantīnaṃ ekaccānaṃ itthīnaṃ āyācantīnaṃ",
+   "paras": "298"
+  }
+ ],
+ "flow": [
+  {"step": "Matches", "text": "Udāyī praises girls and boys to each other’s parents and arranges marriages (§296).", "pali": "āvāhānipi kārāpeti, vivāhānipi kārāpeti"},
+  {"step": "A daughter given", "text": "A gaṇakī gives her only daughter on his word; the girl is treated as a slave (§297).", "pali": "Dehimesaṃ. Ahaṃ ime jānāmī"},
+  {"step": "Rebuffed", "text": "Sent to speak for her, Udāyī is sent away and refuses to go again (§297).", "pali": "Paṭhamaṃpāhaṃ tehi ājīvakasāvakehi apasādito"},
+  {"step": "Curses and prayers", "text": "Women unhappy with their in-laws wish him ill; women happy with theirs wish him well (§298).", "pali": "tā evaṃ oyācanti"},
+  {"step": "Rebuke", "text": "The bhikkhus report his matchmaking; the Blessed One rebukes him (§298).", "pali": "Vigarahi buddho bhagavā"}
+ ],
+ "glossary": [
+  {"pali": "kulūpaka", "meaning": "who visits families"},
+  {"pali": "kumārikā", "meaning": "girl"},
+  {"pali": "apajāpatika", "meaning": "without a wife"},
+  {"pali": "apatika", "meaning": "without a husband"},
+  {"pali": "āvāha", "meaning": "taking (a bride) in marriage"},
+  {"pali": "vivāha", "meaning": "giving (a daughter) in marriage"},
+  {"pali": "vāreyya", "meaning": "engagement; marriage"},
+  {"pali": "ājīvakasāvaka", "meaning": "disciple of the Ājīvakas"},
+  {"pali": "ekadhītikā", "meaning": "only daughter"},
+  {"pali": "tirogāma", "meaning": "another (distant) village"},
+  {"pali": "āhārūpahāra", "meaning": "dealings; transaction"},
+  {"pali": "abyāvaṭa", "meaning": "uninvolved; not busying oneself"},
+  {"pali": "sassu", "meaning": "mother-in-law"},
+  {"pali": "oyācati", "meaning": "curses"},
+  {"pali": "sañcaritta", "meaning": "matchmaking; going between"}
+ ],
+ "inShort": "Udāyī, visiting families, praised boys and girls to each other’s parents and arranged marriages. A girl given on his word was treated as a slave; he was rebuffed when he spoke for her and would not go again. Women cursed or blessed him by how their marriages went; the bhikkhus complained of his matchmaking, and the Blessed One rebuked him and laid down the rule."
+}

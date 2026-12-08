@@ -2178,3 +2178,56 @@ drafters, not yet checked for a log entry: to be read in the source by the maps 
 **For the owner.** Nothing to decide.
 
 **Next.** `prj`, step `guides`, part 3: pages 10–18 (24 guides).
+
+## 2026-12-08 — Pārājikapāḷi (`prj`): guides, part 3 (pages 10–18)
+
+**Sources.** tipitaka-xml a397b37, tipitaka.lk ff1c05c, pitaka.lk-archive 59271ad (unchanged); the data of bhi 1–15,
+pct 1–12 and prj 1–22 regenerated at the start: no change.
+
+**Guides.** 24 (`data/breakdowns/prj/10–18/`): the Sañcaritta's six parts, the Kuṭikāra's six, the Vihārakāra one `g`,
+the Duṭṭhadosa's four, the Dutiyaduṭṭhadosa, Saṅghabheda, Bhedānuvattaka and Dubbaca one `g` each, the Kuladūsaka's
+three (77 of the book's 109). Drafted by four agents (parallel rules to one agent: 10; 11–12; 13–14; 15–18; private
+scratch directories), every file passing `bd_vin.py checkfile`. The four admonition rules (15–18) share the wording of
+bhi page 2 g7–g10, without yāvatatiyaka/nissāraṇīya (the bhikkhus' rules end only “no ce paṭinissajjeyya,
+saṅghādiseso”); each non-offence list as its paragraph prints it (§416, 423 four kinds; §430, 441 two).
+
+**Part names changed** (`data/divisions/prj.json` and the guides), to what the units hold: page 10 g2 “The rule; the
+rogues in the park; the ten women and ten wives” (§303 names both), g3 “The women and wives defined; a man sends a
+bhikkhu with a message (1)” (§304); page 11 g4 “Building or ordering a hut: the site, the measure, harm and access”
+(§354–357), g5 “Directing how the hut is to be built: his duty and the builders’ offences” (§358–360).
+
+**Independent reviews** (four fresh agents; every change read by the lead, the doubtful ones in the Pāli):
+- Page 10, 9 changes: sajjita “well set up” (DPD); taṅkhaṇika “for the moment”; visaṃvādeti “fails in it”; §339's
+  fourth case (neither way, no offence) added; §341 alaṃvacanīyā “separated” (not “formally”), one bhikkhu asked;
+  “paṇḍake” singular and neutral; the decided cases “asleep, dead, gone away or not a woman”.
+- Pages 11–12, about 18 changes: purisatthakara “worker” (DPD); uñchena paggahena “gleanings and handouts”; the
+  nāga's second verse given in its own words; 11 g4's summary corrected (the rule names all four conditions) and read
+  case by case against §354–357; the abridged message runs of §359, 360, 375 given only as printed (“and so on (in
+  short)”); 12 g: “as for the hut built by begging” removed (another rule), the animals printed after …pe… in §371
+  given. The lead changed kāruka's glossary meaning to “artisan; craftsman (here the builders)” (DPD has no “builder”).
+- Pages 13–14, 13 changes: §382 eleven places, not “round Rājagaha”; §383 icchanti … dātuṃ “want to give”,
+  Kalyāṇabhattika kept as a name with its sense in brackets; §384 “the wise (dabbā) do not clear themselves so”;
+  §406 the view is the accuser's (“saṅghādisese saṅghādisesadiṭṭhi hoti”, read); 14 g's table row for §399 reworded
+  (the same bhikkhu is charged). The §389 table checked cell by cell (16 cases).
+- Pages 15–18, 8 changes: §409 gāmanta “neighbourhood of a village”; §424 “ours is the Buddha …”; §431 ekattharaṇā
+  “on one spread”, the games counted (19, read by the lead); §432 homage “in my name”; §438 the second and third
+  announcements both in short.
+- Left as they are: §338 bahiddhā paccāharati “reports back outside”; §341 sammodanīyaṃ akāsi “brings about a
+  reconciliation”; §389 okāsaṃ kārāpetvā “after asking leave”; §387 diṭṭhaṃ no kappeti “does not accept”; §417
+  “jānāti no bhāsati” “he speaks for us”; §435 “na lomaṃ pātenti”, “na netthāraṃ vattanti” literal; §362's last case
+  folded into the table.
+
+**Checks.** `bd_vin check` 0 problems; `check_site` BAD 0 (60 pages); `plant_test --pages=prj:10,prj:15` 19 of 19;
+Playwright, pages 10–18 at 1280 and 390 px with every guide shown: no horizontal overflow (6, 6, 1, 4, 1, 1, 1, 1, 3).
+
+**New source errors** (logged, not reported; each read in the XML and counted): CST-133 (§391 “bhikkhuve”), CST-134
+(§405 “brahmacariyācāveyya”), CST-135 (§420 “itthanāmo”), CST-136 (§300 “taṃ vasiṃ”), CST-137 (§345 “majjhima
+yāmaṃ”), CST-138 (§353 a stray “vā”), CST-139 (§368 “bhikkhu sammanneyya”), CST-140 (§345: the paragraph breaks off
+at “Atha kho,”; the story's narration of the flock seems missing; its check text occurs twice). The drafters' other
+notes (§297 “bhujjittha”, §306/308 “-raakhata-”, §338 “itthi vimaṃsā”, §380 “anupattaṃ”, §406 “kātuna”, §425
+“bhikkhuṃ”, §433 “sañcissanti”, “akāsepi”) are logged already; §399's unclosed quotation and §389's missing full stop
+not logged (punctuation).
+
+**For the owner.** Nothing to decide.
+
+**Next.** `prj`, step `guides`, part 4: pages 19–21 (22 guides); then page 22 (10) and the maps.

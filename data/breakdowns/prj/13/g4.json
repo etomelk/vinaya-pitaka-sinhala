@@ -1,0 +1,210 @@
+{
+ "id": "13-g4",
+ "book": "prj",
+ "page": 13,
+ "section": "g4",
+ "paras": [
+  "388",
+  "390"
+ ],
+ "title": "8. Duṭṭhadosasikkhāpadaṃ",
+ "titleEnglish": "Charging through another; pure and impure; the non-offences",
+ "reviewed": true,
+ "mainIdea": "The same cases as before, when he has the other charged (codāpeti): for each utterance, a saṅghādisesa (§388). Then sixteen cases by whether the person is pure or impure, whether he is seen as pure or impure, whether he speaks without or after asking leave, and whether he intends to make him fall away or to insult him (§389). No offence for one who regards the pure or the impure as impure, for the insane, for the first offender (§390).",
+ "items": [
+  {
+   "text": "He has not seen the other commit a pārājika, and has him charged: “You were seen; you have committed a pārājika, you are no recluse, no son of the Sakyan, there is no uposatha, pavāraṇā or act of the Saṅgha with you”: for each utterance, a saṅghādisesa. Likewise with “You were heard”, “You were suspected”, and their combinations (partly in short).",
+   "pali": "Tañce codāpeti – ‘‘diṭṭhosi, pārājikaṃ dhammaṃ ajjhāpannosi",
+   "paras": "388"
+  },
+  {
+   "text": "So too when what he saw, heard or suspected he has charged as known another way, and when he is in doubt about, does not accept, does not remember or has forgotten what he saw, heard or suspected, and has him charged “You were suspected and seen”, and so on: for each utterance, a saṅghādisesa.",
+   "pali": "Tañce codāpeti – ‘‘parisaṅkitosi, diṭṭhosi, sutosi",
+   "paras": "388"
+  },
+  {
+   "text": "Four ways of seeing (§389): the impure seen as pure, the pure seen as impure, the impure seen as impure, the pure seen as pure. “Impure” is a person who has committed one of the pārājikas; “pure” one who has not.",
+   "pali": "Asuddhe suddhadiṭṭhi, suddhe asuddhadiṭṭhi, asuddhe asuddhadiṭṭhi, suddhe suddhadiṭṭhi",
+   "paras": "389"
+  },
+  {
+   "text": "Seeing him as pure (whether he is impure or pure), intending to make him fall away (cāvanādhippāyo): without asking leave (anokāsaṃ kārāpetvā), a saṅghādisesa with a dukkaṭa; after asking leave (okāsaṃ kārāpetvā), a saṅghādisesa. Intending to insult (akkosādhippāyo): without asking leave, an offence of insulting speech (omasavāda) with a dukkaṭa; after asking leave, an offence of insulting speech.",
+   "pali": "Tañce suddhadiṭṭhi samāno anokāsaṃ kārāpetvā cāvanādhippāyo vadeti, āpatti saṅghādisesena dukkaṭassa",
+   "paras": "389"
+  },
+  {
+   "text": "Seeing him as impure (whether he is pure or impure), intending to make him fall away: without asking leave, a dukkaṭa; after asking leave, no offence. Intending to insult: without asking leave, an offence of insulting speech with a dukkaṭa; after asking leave, an offence of insulting speech.",
+   "pali": "Tañce asuddhadiṭṭhi samāno okāsaṃ kārāpetvā cāvanādhippāyo vadeti, anāpatti",
+   "paras": "389"
+  },
+  {
+   "text": "No offence for one who regards the pure as impure, or the impure as impure; for one who is insane; for the first offender.",
+   "pali": "Anāpatti suddhe asuddhadiṭṭhissa, asuddhe asuddhadiṭṭhissa, ummattakassa, ādikammikassāti",
+   "paras": "390"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "To make him fall away, without leave",
+   "To make him fall away, after leave",
+   "To insult, without leave",
+   "To insult, after leave"
+  ],
+  "rows": [
+   {
+    "label": "Impure, seen as pure (§389)",
+    "cells": [
+     {
+      "text": "saṅghādisesa with dukkaṭa"
+     },
+     {
+      "text": "saṅghādisesa"
+     },
+     {
+      "text": "insulting speech with dukkaṭa"
+     },
+     {
+      "text": "insulting speech"
+     }
+    ]
+   },
+   {
+    "label": "Pure, seen as impure (§389)",
+    "cells": [
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "no offence"
+     },
+     {
+      "text": "insulting speech with dukkaṭa"
+     },
+     {
+      "text": "insulting speech"
+     }
+    ]
+   },
+   {
+    "label": "Impure, seen as impure (§389)",
+    "cells": [
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "no offence"
+     },
+     {
+      "text": "insulting speech with dukkaṭa"
+     },
+     {
+      "text": "insulting speech"
+     }
+    ]
+   },
+   {
+    "label": "Pure, seen as pure (§389)",
+    "cells": [
+     {
+      "text": "saṅghādisesa with dukkaṭa"
+     },
+     {
+      "text": "saṅghādisesa"
+     },
+     {
+      "text": "insulting speech with dukkaṭa"
+     },
+     {
+      "text": "insulting speech"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Through another",
+   "text": "The same cases when he has him charged: each utterance a saṅghādisesa (§388).",
+   "pali": "Adiṭṭhassa hoti pārājikaṃ dhammaṃ ajjhāpajjanto. Tañce codāpeti"
+  },
+  {
+   "step": "Pure and impure",
+   "text": "The person, how he is seen, leave asked or not, the intention (§389).",
+   "pali": "Asuddho hoti puggalo aññataraṃ pārājikaṃ dhammaṃ ajjhāpanno"
+  },
+  {
+   "step": "To make him fall away",
+   "text": "Seen as pure: a saṅghādisesa (with a dukkaṭa without leave); seen as impure: a dukkaṭa without leave, no offence with leave (§389).",
+   "pali": "cāvanādhippāyo vadeti"
+  },
+  {
+   "step": "To insult",
+   "text": "An offence of insulting speech (with a dukkaṭa without leave) (§389).",
+   "pali": "akkosādhippāyo vadeti, āpatti omasavādassa"
+  },
+  {
+   "step": "No offence",
+   "text": "Regarding him as impure; the insane; the first offender (§390).",
+   "pali": "ummattakassa, ādikammikassāti"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "codāpeti",
+   "meaning": "has (someone) charged"
+  },
+  {
+   "pali": "suddha",
+   "meaning": "pure; faultless"
+  },
+  {
+   "pali": "asuddha",
+   "meaning": "impure; at fault"
+  },
+  {
+   "pali": "suddhadiṭṭhi",
+   "meaning": "regarding (someone) as pure"
+  },
+  {
+   "pali": "asuddhadiṭṭhi",
+   "meaning": "regarding (someone) as impure"
+  },
+  {
+   "pali": "puggala",
+   "meaning": "person; individual"
+  },
+  {
+   "pali": "okāsa",
+   "meaning": "leave; permission"
+  },
+  {
+   "pali": "anokāsa",
+   "meaning": "without leave"
+  },
+  {
+   "pali": "kārāpetvā",
+   "meaning": "having caused to be made"
+  },
+  {
+   "pali": "cāvanādhippāya",
+   "meaning": "intending to make (someone) fall away"
+  },
+  {
+   "pali": "akkosādhippāya",
+   "meaning": "intending to insult"
+  },
+  {
+   "pali": "omasavāda",
+   "meaning": "insulting speech"
+  },
+  {
+   "pali": "ummattaka",
+   "meaning": "insane"
+  },
+  {
+   "pali": "ādikammika",
+   "meaning": "(vinaya) first offender"
+  }
+ ],
+ "inShort": "Having another make the groundless charge is graded as making it oneself: for each utterance, a saṅghādisesa. Speaking to a bhikkhu one regards as pure in order to make him fall away is a saṅghādisesa (with a dukkaṭa if leave was not asked); regarding him as impure, a dukkaṭa without leave and no offence with it; speaking to insult him, an offence of insulting speech (with a dukkaṭa if leave was not asked). No offence for one who regards him as impure, the insane, the first offender."
+}

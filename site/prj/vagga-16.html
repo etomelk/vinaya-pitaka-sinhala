@@ -245,6 +245,59 @@ body.bd-off .bdd{display:none}
 
 .pane.bjt{display:block}.joinnote.bjt{display:block}
 h1,.sub{overflow-wrap:anywhere}
+
+h2.sec .bd-chip{font-size:11px;padding:4px 10px;min-height:26px;font-weight:400}
+.bd-chip{margin-left:auto;align-self:center;font-family:var(--f-latin);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);background:var(--surface);border:1px solid var(--accent);border-radius:999px;padding:5px 12px;min-height:30px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.bd-chip:hover{background:var(--accent-soft)}
+.bd-chip span{font:inherit;color:inherit;letter-spacing:inherit}
+.bd-chip .bd-arr::before{content:"▾"}
+.bd-chip[aria-expanded="true"] .bd-arr::before{content:"▴"}
+.bd{width:100%;box-sizing:border-box;margin:16px 0 4px;padding:22px 26px 14px;background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:0 4px 4px 0;font-family:var(--f-latin);color:var(--ink);font-size:16px;line-height:1.6}
+.bd[hidden]{display:none}
+.bd-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin-bottom:6px}
+.bd-kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.bd-title{font-size:20px;font-weight:600}
+.bd-draft{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8A5E08;background:var(--gold-soft);border:1px solid var(--gold);border-radius:999px;padding:0 9px}
+.bd h4{margin:18px 0 6px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:500}
+.bd h5{margin:0 0 6px;font-size:15px;font-weight:600;color:var(--accent)}
+.bd .bd-p,.bd-short p{margin:0}
+.bd-pali{font-family:var(--f-si);color:var(--muted);overflow-wrap:anywhere;display:inline-block;max-width:100%}
+.bd-items,.bd-readings{list-style:none;margin:0;padding:0}
+.bd-items li{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:0 10px;align-items:baseline;padding:4px 0;border-bottom:1px dotted var(--rule)}
+.bd-items li:last-child{border-bottom:0}
+.bd-n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.bd-n a{color:var(--accent);text-decoration:none;font-weight:600}
+.bd-n a:hover{text-decoration:underline}
+.bd-body{min-width:0}
+.bd-items .bd-t{margin-right:4px}
+.bd-flow{margin:0;padding-left:1.4em}
+.bd-flow li{padding:3px 0}
+.bd-flow li b{font-weight:600;margin-right:8px}
+.bd-flow .bd-t{margin-right:6px}
+.bd-gloss{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 32px}
+/* a meaning always starts in the meanings column: beside its key word when the word fits the word column, otherwise
+   on the next line (hanging indent). The script marks a row "wrap" when its word is wider than the column, measured on
+   the reader's screen (owner, 2026-10-25); a word breaks only if wider than the panel */
+.bd-gloss div{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;padding:3px 0 3px calc(7em + 10px);border-bottom:1px dotted var(--rule)}
+.bd-gloss dt{flex:0 0 auto;min-width:7em;max-width:calc(100% + 7em + 10px);margin-left:calc(-7em - 10px);overflow-wrap:anywhere;font-weight:600}
+.bd-gloss dd{flex:1 1 9em;margin:0;color:var(--muted)}
+.bd-gloss div.wrap dd{flex-basis:100%}
+.bd-short{background:var(--bg);border:1px solid var(--rule);border-radius:4px;padding:12px 16px}
+.bd-readings li{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;padding:3px 0}
+.bd .xb-type{font-family:var(--f-latin);font-size:12px;letter-spacing:.1em;text-transform:uppercase;border:1px solid currentColor;border-radius:999px;padding:0 8px}
+.bd .xb-reading{color:var(--accent)}
+.bd-cmp{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:0 20px}
+.bd-col{display:grid;grid-template-rows:subgrid;grid-row:span var(--r)}
+.bd-cell{padding:6px 0;border-top:1px dotted var(--rule)}
+.bd-cell .bd-lab{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+.bd-cell.bd-hl{color:var(--good)}
+.bd-cell.bd-hl .bd-t{font-weight:600}
+.bd-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;margin:18px 0 0;padding-top:10px;border-top:1px solid var(--rule);font-size:13px;font-style:italic;color:var(--faint)}
+.bd-close{font-family:var(--f-latin);font-style:normal;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);background:none;border:1px solid var(--rule);border-radius:999px;padding:4px 12px;min-height:30px;cursor:pointer}
+.bd-close:hover{border-color:var(--accent)}
+.row .bdwrap{grid-column:1 / -1}
+body.bd-off .bd-chip,body.bd-off .bd{display:none}
+@media (max-width:480px){.bd-en{display:none}.bd{padding:16px 14px 10px}.bd-items li{grid-template-columns:4.4em minmax(0,1fr)}.bd-gloss{grid-template-columns:1fr}.bd-cmp{display:block}.bd-col{display:block;margin-top:14px;padding:10px 14px;background:var(--bg);border:1px solid var(--rule);border-radius:4px}}
 </style>
 <style id="ux-nav">
 .site-bar .srch{gap:6px}
@@ -308,13 +361,56 @@ h1,.sub{overflow-wrap:anywhere}
     <p class="lede">At Rājagaha, while Devadatta strives to split the Saṅgha, Kokālika and his companions tell the bhikkhus who blame him that Devadatta speaks Dhamma and Vinaya, takes up their wish and preference, knows and speaks for them, and they accept it; the Buddha rebukes them as his followers and partisans (§417). The rule: when one, two or three bhikkhus follow and side with the splitter and speak for him, the bhikkhus are to tell them that he does not speak Dhamma or Vinaya and that they should be at one with the Saṅgha; if they persist, they are to be pressed up to three times to give it up; if they do not, a saṅghādisesa (§418). The word-analysis defines the terms, gives the motion and three announcements (§419–420), the grades of offence, and that two or three are pressed together, no more (§421); cases (§422) and non-offences (§423) follow.</p>
   </div>
   <nav class="tools" aria-label="Page">
-    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button>
+    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button><button type="button" id="bd-toggle" data-on="true">Hide English guides</button>
   </nav>
   
 </header>
 
 <div class="textlist" id="text">
 <!-- BEGIN TEXT -->
+<p class="bd0"><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">Siding with a bhikkhu who strives to split the Saṅgha</strong></div>
+<h4>The main idea</h4><p class="bd-p">While Devadatta strives for a schism in the Saṅgha, Kokālika, Kaṭamodakatissaka, Khaṇḍadevī’s son and Samuddadatta tell the bhikkhus who blame him that Devadatta speaks according to the Dhamma and the Vinaya, and for them; the Blessed One lays down the rule (§417). The rule: when one, two or three bhikkhus follow and side with that bhikkhu and say so, they are to be told by the bhikkhus that he does not speak according to the Dhamma or the Vinaya, and to be reconciled with the Saṅgha; if they persist they are to be admonished up to the third time, and if they still do not give it up, a saṅghādisesa (§418). The analysis explains the words, sets out who is to speak to them, the motion and the announcements, and the offence at each stage (§419–421), the cases by validity of the act (§422), and what is no offence (§423).</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p417">§417</a></span><span class="bd-body"><span class="bd-t">The Blessed One is staying at Rājagaha, in the Bamboo Grove, the squirrels’ feeding place. Devadatta strives for a schism in the Saṅgha, a breaking of the wheel. The bhikkhus say that Devadatta speaks against the Dhamma and against the Vinaya: how can he strive for a schism?</span> <span class="bd-pali" lang="pi">අධම්මවාදී දෙවදත්තො, අවිනයවාදී දෙවදත්තො</span></span></li>
+<li><span class="bd-n"><a href="#p417">§417</a></span><span class="bd-body"><span class="bd-t">Kokālika, Kaṭamodakatissaka, Khaṇḍadevī’s son and Samuddadatta answer: “Do not speak so, venerables. Devadatta speaks according to the Dhamma, Devadatta speaks according to the Vinaya. Devadatta speaks taking up our wish and our preference; he knows, he speaks for us; this is acceptable to us too.”</span> <span class="bd-pali" lang="pi">අම්හාකඤ්ච දෙවදත්තො ඡන්දඤ්ච රුචිඤ්ච ආදාය වොහරති</span></span></li>
+<li><span class="bd-n"><a href="#p417">§417</a></span><span class="bd-body"><span class="bd-t">The bhikkhus of few wishes complain that bhikkhus become followers and partisans of Devadatta while he strives for a schism, and report it. The Blessed One asks, they admit it; he rebukes them and lays down the rule.</span> <span class="bd-pali" lang="pi">කථඤ්හි නාම භික්ඛූ දෙවදත්තස්ස සඞ්ඝභෙදාය පරක්කමන්තස්ස අනුවත්තකා භවිස්සන්ති වග්ගවාදකා</span></span></li>
+<li><span class="bd-n"><a href="#p418">§418</a></span><span class="bd-body"><span class="bd-t">The rule: there may be bhikkhus who follow and side with that very bhikkhu, one, two or three, and say: “Venerables, do not say anything to this bhikkhu. He speaks according to the Dhamma and the Vinaya; he speaks taking up our wish and our preference; he knows, he speaks for us; this is acceptable to us too.” Those bhikkhus are to be told by the bhikkhus: “Venerables, do not speak so. This bhikkhu does not speak according to the Dhamma or the Vinaya. Let not a schism in the Saṅgha please the venerables too. Let the venerables be reconciled with the Saṅgha; for a united Saṅgha, on friendly terms, not disputing, with one recitation, lives at ease.” If, being so told, they persist as before, they are to be admonished up to the third time to give it up. If they give it up, that is good; if not, a saṅghādisesa.</span> <span class="bd-pali" lang="pi">තස්සෙව ඛො පන භික්ඛුස්ස භික්ඛූ හොන්ති අනුවත්තකා වග්ගවාදකා එකො වා ද්වෙ වා තයො වා</span></span></li>
+<li><span class="bd-n"><a href="#p419">§419</a></span><span class="bd-body"><span class="bd-t">The words. “That very”: that bhikkhu who splits the Saṅgha. “There may be bhikkhus”: other bhikkhus. “Who follow”: whatever his view, his belief, his preference, they too have that view, that belief, that preference. “Partisans” (vaggavādakā): they stand for his praise, for his side. “One, two or three”: there is one, or two, or three. “Those bhikkhus”: the bhikkhus who follow. “By the bhikkhus”: by other bhikkhus.</span> <span class="bd-pali" lang="pi">අනුවත්තකාති යංදිට්ඨිකො සො හොති යංඛන්තිකො යංරුචිකො තෙපි තංදිට්ඨිකා හොන්ති තංඛන්තිකා තංරුචිකා</span></span></li>
+<li><span class="bd-n"><a href="#p419">§419</a></span><span class="bd-body"><span class="bd-t">Those who see or hear are to tell them so, a second and a third time. If they give it up, that is good; if not, a dukkaṭa. Those who hear and do not speak: a dukkaṭa.</span> <span class="bd-pali" lang="pi">සුත්වා න වදන්ති, ආපත්ති දුක්කටස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p419">§419</a></span><span class="bd-body"><span class="bd-t">They are then to be drawn into the midst of the Saṅgha and told the same, a second and a third time. If they give it up, that is good; if not, a dukkaṭa. Then they are to be admonished: a learned, competent bhikkhu is to inform the Saṅgha.</span> <span class="bd-pali" lang="pi">තෙ භික්ඛූ සඞ්ඝමජ්ඣම්පි ආකඩ්ඪිත්වා වත්තබ්බා</span></span></li>
+<li><span class="bd-n"><a href="#p420">§420</a></span><span class="bd-body"><span class="bd-t">The act: a motion that the Saṅgha admonish the bhikkhus so-and-so and so-and-so, who follow and side with the bhikkhu so-and-so striving to split the Saṅgha and do not give up that matter, to give it up; the announcement, with silence as approval, made a second and a third time; and the conclusion that they have been admonished by the Saṅgha.</span> <span class="bd-pali" lang="pi">සඞ්ඝො ඉත්ථන්නාමඤ්ච ඉත්ථන්නාමඤ්ච භික්ඛූ සමනුභාසෙය්‍ය තස්ස වත්ථුස්ස පටිනිස්සග්ගාය. එසා ඤත්ති</span></span></li>
+<li><span class="bd-n"><a href="#p421">§421</a></span><span class="bd-body"><span class="bd-t">At the motion: a dukkaṭa. At the two announcements: thullaccayas. At the end of the announcement: a saṅghādisesa. For those who commit the saṅghādisesa, the dukkaṭa of the motion and the thullaccayas of the two announcements lapse. Two or three are to be admonished together; more than that are not to be admonished. “Saṅghādisesa” is explained (in short).</span> <span class="bd-pali" lang="pi">ද්වෙ තයො එකතො සමනුභාසිතබ්බා, තදුත්තරි න සමනුභාසිතබ්බා</span></span></li>
+<li><span class="bd-n"><a href="#p422">§422</a></span><span class="bd-body"><span class="bd-t">A valid act (dhammakamme): perceiving it as valid, in doubt, or perceiving it as not valid, and not giving it up: a saṅghādisesa in each case. An act that is not valid (adhammakamme): perceiving it as valid, in doubt, or perceiving it as not valid: a dukkaṭa in each case.</span> <span class="bd-pali" lang="pi">ධම්මකම්මෙ ධම්මකම්මසඤ්ඤී න පටිනිස්සජ්ජන්ති, ආපත්ති සඞ්ඝාදිසෙසස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p423">§423</a></span><span class="bd-body"><span class="bd-t">No offence: for those who are not admonished, for those who give it up, for those who are insane, for those whose minds are deranged, for those overcome by pain, and for the first offenders.</span> <span class="bd-pali" lang="pi">අනාපත්ති අසමනුභාසන්තානං, පටිනිස්සජ්ජන්තානං, උම්මත්තකානං, ඛිත්තචිත්තානං, වෙදනාට්ටානං</span></span></li>
+</ul>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>The occasion</b><span class="bd-t">Four bhikkhus defend Devadatta as he strives for a schism (§417).</span> <span class="bd-pali" lang="pi">ධම්මවාදී දෙවදත්තො, විනයවාදී දෙවදත්තො</span></li>
+<li><b>The rule</b><span class="bd-t">To be told to be reconciled, then admonished up to the third time; a saṅghādisesa if they do not give it up (§418).</span> <span class="bd-pali" lang="pi">සමෙතායස්මන්තානං සඞ්ඝෙන</span></li>
+<li><b>The words</b><span class="bd-t">That very bhikkhu, who follow, partisans, one, two or three (§419).</span> <span class="bd-pali" lang="pi">වග්ගවාදකාති තස්ස වණ්ණාය පක්ඛාය ඨිතා හොන්ති</span></li>
+<li><b>Told by those who see or hear, then in the midst of the Saṅgha</b><span class="bd-t">Three times each; a dukkaṭa for not giving it up, and for those who hear and do not speak (§419).</span> <span class="bd-pali" lang="pi">යෙ පස්සන්ති යෙ සුණන්ති තෙහි වත්තබ්බා</span></li>
+<li><b>The admonition</b><span class="bd-t">Motion: dukkaṭa. Two announcements: thullaccayas. The end: saṅghādisesa. Two or three at once (§420–421).</span> <span class="bd-pali" lang="pi">සමනුභට්ඨා සඞ්ඝෙන ඉත්ථන්නාමො ච ඉත්ථන්නාමො ච භික්ඛූ තස්ස වත්ථුස්ස පටිනිස්සග්ගාය</span></li>
+<li><b>Cases and exceptions</b><span class="bd-t">Valid and invalid acts (§422); what is no offence (§423).</span> <span class="bd-pali" lang="pi">අධම්මකම්මෙ වෙමතිකා, ආපත්ති දුක්කටස්ස</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">අනුවත්තක</span></dt><dd>follower; partisan; who sides (with)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">වග්ගවාදක</span></dt><dd>partisan; adherent of a faction (lit. who speaks for a faction)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ධම්මවාදී</span></dt><dd>who speaks according to the teaching</dd></div>
+<div><dt><span class="bd-pali" lang="pi">විනයවාදී</span></dt><dd>who speaks according to the discipline</dd></div>
+<div><dt><span class="bd-pali" lang="pi">රුචි</span></dt><dd>preference; liking; approval</dd></div>
+<div><dt><span class="bd-pali" lang="pi">වොහරති</span></dt><dd>speaks; gives expression</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඛමති</span></dt><dd>seems good (to); is acceptable (to)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">යංදිට්ඨික</span></dt><dd>having whichever view</dd></div>
+<div><dt><span class="bd-pali" lang="pi">තංදිට්ඨික</span></dt><dd>having that view</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පක්ඛ</span></dt><dd>side; party; faction</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සඞ්ඝභෙදක</span></dt><dd>schismatic; who causes the monastic order to break apart</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඉත්ථන්නාම</span></dt><dd>called so-and-so; with such-and-such a name</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සමනුභාසති</span></dt><dd>admonishes; advises (to) (lit. speaks together after)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පටිනිස්සජ්ජති</span></dt><dd>gives up; relinquishes; drops; abandons</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>Bhikkhus, one, two or three, who follow and side with a bhikkhu striving to split the Saṅgha are to be told to be reconciled with the Saṅgha and then formally admonished, two or three at a time; if they have not given it up at the end of the announcement (kammavācāpariyosāne), it is a saṅghādisesa.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row" id="p417">
   <div class="gut"><a class="pn" href="#p417" aria-label="Paragraph 417">417</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>තෙන සමයෙන බුද්ධො භගවා රාජගහෙ විහරති වෙළුවනෙ කලන්දකනිවාපෙ. තෙන ඛො පන සමයෙන දෙවදත්තො සඞ්ඝභෙදාය පරක්කමති චක්කභෙදාය. භික්ඛූ එවමාහංසු – ‘‘අධම්මවාදී දෙවදත්තො, අවිනයවාදී දෙවදත්තො. කථඤ්හි නාම දෙවදත්තො සඞ්ඝභෙදාය පරක්කමිස්සති චක්කභෙදායා’’ති! එවං වුත්තෙ කොකාලිකො කටමොදකතිස්සකො ඛණ්ඩදෙවියා පුත්තො සමුද්දදත්තො තෙ භික්ඛූ එතදවොචුං – ‘‘මායස්මන්තො එවං අවචුත්ථ. ධම්මවාදී දෙවදත්තො, විනයවාදී දෙවදත්තො. අම්හාකඤ්ච දෙවදත්තො ඡන්දඤ්ච රුචිඤ්ච ආදාය වොහරති ජානාති නො භාසති අම්හාකංපෙතං ඛමතී’’ති. යෙ තෙ භික්ඛූ අප්පිච්ඡා…පෙ… තෙ උජ්ඣායන්ති ඛිය්‍යන්ති විපාචෙන්ති – ‘‘කථඤ්හි නාම භික්ඛූ දෙවදත්තස්ස සඞ්ඝභෙදාය පරක්කමන්තස්ස අනුවත්තකා භවිස්සන්ති වග්ගවාදකා’’ති! අථ ඛො තෙ භික්ඛූ තෙ අනුවත්තකෙ භික්ඛූ අනෙකපරියායෙන විගරහිත්වා භගවතො එතමත්ථං ආරොචෙසුං…පෙ… ‘‘සච්චං කිර, භික්ඛවෙ, භික්ඛූ දෙවදත්තස්ස සඞ්ඝභෙදාය පරක්කමන්තස්ස අනුවත්තකා හොන්ති වග්ගවාදකා’’ති? ‘‘සච්චං, භගවා’’ති. විගරහි බුද්ධො භගවා…පෙ… ‘‘කථඤ්හි නාම තෙ, භික්ඛවෙ, මොඝපුරිසා දෙවදත්තස්ස සඞ්ඝභෙදාය පරක්කමන්තස්ස අනුවත්තකා භවිස්සන්ති වග්ගවාදකා! නෙතං, භික්ඛවෙ, අප්පසන්නානං වා පසාදාය…පෙ… එවඤ්ච පන, භික්ඛවෙ, ඉමං සික්ඛාපදං උද්දිසෙය්‍යාථ –</p></div>
@@ -410,6 +506,30 @@ h1,.sub{overflow-wrap:anywhere}
     var id=location.hash.slice(1);if(!id)return;var el=document.getElementById(id);
     if(el&&el.classList.contains("anc")){var r=el.closest(".row");if(r)r.classList.add("hit");}}
   window.addEventListener("hashchange",hit);hit();
+})();
+</script>
+<script>
+(function(){
+  var K="kn-bd-shown",chips=document.querySelectorAll(".bd-chip"),tog=document.getElementById("bd-toggle");
+  function panel(b){return document.getElementById(b.getAttribute("aria-controls"));}
+  function open(b,on){var s=panel(b);if(!s)return;b.setAttribute("aria-expanded",String(on));s.hidden=!on;}
+  chips.forEach(function(b){open(b,false);b.addEventListener("click",function(){open(b,b.getAttribute("aria-expanded")!=="true");});});
+  document.querySelectorAll(".bd-close").forEach(function(c){c.addEventListener("click",function(){
+    var id=c.getAttribute("aria-controls");chips.forEach(function(b){if(b.getAttribute("aria-controls")===id){open(b,false);b.focus();}});});});
+  if(tog){
+    function set(on){document.body.classList.toggle("bd-off",!on);tog.setAttribute("data-on",String(on));
+      tog.textContent=on?"Hide English guides":"Show English guides";if(!on)chips.forEach(function(b){open(b,false);});}
+    var v=true;try{v=localStorage.getItem(K)!=="0";}catch(e){}
+    set(v);
+    tog.addEventListener("click",function(){var on=tog.getAttribute("data-on")!=="true";set(on);try{localStorage.setItem(K,on?"1":"0");}catch(e){}});
+  }
+  /* key words wider than the word column put their meaning on the next line, in the meanings column; measured when a
+     panel opens, when the fonts arrive and when the window changes size */
+  var gl=document.querySelectorAll(".bd-gloss dt");
+  function fit(dt){var m=parseFloat(getComputedStyle(dt).minWidth)||0,w=dt.getBoundingClientRect().width;
+    if(w>0)dt.parentNode.classList.toggle("wrap",w>m+1);}
+  if(window.ResizeObserver){var ro=new ResizeObserver(function(es){es.forEach(function(e){fit(e.target);});});
+    gl.forEach(function(d){ro.observe(d);});}else gl.forEach(fit);
 })();
 </script>
 <script id="ux-nav-js">

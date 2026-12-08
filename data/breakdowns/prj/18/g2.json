@@ -1,0 +1,86 @@
+{
+ "id": "18-g2",
+ "book": "prj",
+ "page": 18,
+ "section": "g2",
+ "paras": ["434", "436"],
+ "title": "13. Kuladūsakasikkhāpadaṃ",
+ "titleEnglish": "The act of banishment; the rule",
+ "reviewed": true,
+ "mainIdea": "The motion and announcements of the act of banishment: the Assaji-Punabbasuka bhikkhus, corrupters of families, of bad conduct, are not to live in Kīṭāgiri (§434). The Saṅgha headed by Sāriputta and Moggallāna goes and does the act; the banished bhikkhus do not conduct themselves properly, abuse the bhikkhus, impute going by desire, hatred, delusion and fear, leave and disrobe; the Blessed One rebukes them (§435). The rule: a bhikkhu, a corrupter of families of bad conduct, who, told to leave the residence, says that the bhikkhus banish some and not others for such an offence, going by desire, hatred, delusion and fear, is to be told not to speak so; if he persists he is to be admonished up to the third time, and if he still does not give it up, a saṅghādisesa (§436).",
+ "items": [
+  {
+   "text": "The motion: “These Assaji-Punabbasuka bhikkhus are corrupters of families, of bad conduct; their bad conduct is seen and heard, and the families corrupted by them are seen and heard. If it is fitting for the Saṅgha, the Saṅgha should do an act of banishment from Kīṭāgiri on the Assaji-Punabbasuka bhikkhus: ‘The Assaji-Punabbasuka bhikkhus are not to live in Kīṭāgiri.’”",
+   "pali": "Ime assajipunabbasukā bhikkhū kuladūsakā pāpasamācārā",
+   "paras": "434"
+  },
+  {
+   "text": "The announcement, with silence as approval, made a second and a third time (the second and third in short); and the conclusion that the act of banishment from Kīṭāgiri has been done by the Saṅgha.",
+   "pali": "Kataṃ saṅghena assajipunabbasukānaṃ bhikkhūnaṃ kīṭāgirismā pabbājanīyakammaṃ",
+   "paras": "434"
+  },
+  {
+   "text": "The Saṅgha of bhikkhus headed by Sāriputta and Moggallāna goes to Kīṭāgiri and does the act of banishment from Kīṭāgiri on the Assaji-Punabbasuka bhikkhus.",
+   "pali": "sāriputtamoggallānappamukho bhikkhusaṅgho kīṭāgiriṃ gantvā",
+   "paras": "435"
+  },
+  {
+   "text": "Banished by the Saṅgha, they do not conduct themselves properly, do not make their hair lie down (na lomaṃ pātenti), do not work their way out (na netthāraṃ vattanti), do not ask the bhikkhus’ pardon; they abuse and revile, impute going by desire, by hatred, by delusion and by fear, leave, and disrobe.",
+   "pali": "na sammā vattanti, na lomaṃ pātenti, na netthāraṃ vattanti, na bhikkhū khamāpenti",
+   "paras": "435"
+  },
+  {
+   "text": "The bhikkhus of few wishes complain and report it; the Blessed One asks, the bhikkhus answer that it is true; he rebukes them and lays down the rule.",
+   "pali": "Vigarahi buddho bhagavā",
+   "paras": "435"
+  },
+  {
+   "text": "The rule: should a bhikkhu live dependent on some village or market town, a corrupter of families, of bad conduct, his bad conduct seen and heard and the families corrupted by him seen and heard, that bhikkhu is to be told by the bhikkhus: “The venerable is a corrupter of families, of bad conduct; the venerable’s bad conduct is seen and heard, and the families corrupted by the venerable are seen and heard. Let the venerable leave this residence; enough of your living here.”",
+   "pali": "Pakkamatāyasmā imamhā āvāsā. Alaṃ te idha vāsenā",
+   "paras": "436"
+  },
+  {
+   "text": "If, being so told, he should say to those bhikkhus: “The bhikkhus go by desire, by hatred, by delusion and by fear; for such an offence they banish some and do not banish others”, he is to be told by the bhikkhus: “Venerable, do not speak so. The bhikkhus do not go by desire, by hatred, by delusion or by fear”, and again that he is a corrupter of families and should leave. If, being so told, he persists as before, he is to be admonished up to the third time to give it up. If he gives it up, that is good; if not, a saṅghādisesa.",
+   "pali": "tādisikāya āpattiyā ekaccaṃ pabbājenti ekaccaṃ na pabbājentī",
+   "paras": "436"
+  }
+ ],
+ "flow": [
+  {
+   "step": "The motion",
+   "text": "The Assaji-Punabbasukas, corrupters of families, are not to live in Kīṭāgiri (§434).",
+   "pali": "na assajipunabbasukehi bhikkhūhi kīṭāgirismiṃ"
+  },
+  {
+   "step": "The act done",
+   "text": "Announced three times and concluded; the Saṅgha headed by Sāriputta and Moggallāna does it at Kīṭāgiri (§434–435).",
+   "pali": "Khamati saṅghassa, tasmā tuṇhī, evametaṃ dhārayāmī"
+  },
+  {
+   "step": "The banished bhikkhus",
+   "text": "They do not conduct themselves properly, abuse and impute bias, leave and disrobe; the complaint and the rebuke (§435).",
+   "pali": "akkosanti paribhāsanti"
+  },
+  {
+   "step": "The rule",
+   "text": "Told to leave, he accuses the bhikkhus of bias; to be told not to speak so, then admonished up to the third time; a saṅghādisesa if he does not give it up (§436).",
+   "pali": "Na ca bhikkhū chandagāmino"
+  }
+ ],
+ "glossary": [
+  {"pali": "kuladūsaka", "meaning": "who corrupts families"},
+  {"pali": "pāpasamācāra", "meaning": "badly behaved; of bad conduct"},
+  {"pali": "pabbājanīyakamma", "meaning": "(vinaya) legal act of banishment"},
+  {"pali": "pabbājanīyakammakata", "meaning": "having undergone the legal act of banishment"},
+  {"pali": "loma", "meaning": "body hair"},
+  {"pali": "netthāra", "meaning": "getting past (an issue); acquittance (lit. crossing away)"},
+  {"pali": "khamāpeti", "meaning": "asks forgiveness; apologizes"},
+  {"pali": "vibbhamati", "meaning": "leaves the monkhood; disrobes"},
+  {"pali": "chandagāmitā", "meaning": "state of going by desire"},
+  {"pali": "chandagāmī", "meaning": "driven by desire (lit. going by desire)"},
+  {"pali": "upanissāya", "meaning": "depending (on); near (to)"},
+  {"pali": "tādisaka", "meaning": "of that kind; such"},
+  {"pali": "pabbājeti", "meaning": "banishes; drives away (from)"}
+ ],
+ "inShort": "The Saṅgha banishes the Assaji-Punabbasukas from Kīṭāgiri; they do not submit, and the rule follows: a bhikkhu who corrupts families and, told to leave, says that the bhikkhus banish some and not others out of bias is to be told not to speak so and then admonished; if he does not give it up, a saṅghādisesa."
+}

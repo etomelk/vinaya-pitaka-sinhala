@@ -1,0 +1,91 @@
+{
+ "id": "10-g6",
+ "book": "prj",
+ "page": 10,
+ "section": "g6",
+ "paras": ["338", "341"],
+ "title": "5. Sañcarittasikkhāpadaṃ",
+ "titleEnglish": "Accepting, enquiring and reporting back; the non-offences; the case decided",
+ "reviewed": true,
+ "mainIdea": "The grading: the offence depends on the three acts, accepting the message, enquiring and reporting back. All three: a saṅghādisesa; two of them: a thullaccaya; one: a dukkaṭa; none: no offence (§338). When several bhikkhus are sent, or one has his pupil (antevāsī) do part of it, the text assigns the offence case by case (§338); carrying out the message both going and coming back is a saṅghādisesa, one way only a thullaccaya, neither way no offence (§339). No offence for going on business of the Saṅgha, a shrine or a sick person, for the insane, for the first offender (§340). Cases decided: the woman asleep, dead, gone away, not a woman or a woman paṇḍaka, a dukkaṭa; a reconciliation of a wife who was not separated (nālaṃvacanīyā), no offence; matchmaking concerning a paṇḍaka, a thullaccaya (§341).",
+ "items": [
+  {
+   "text": "The eight ways of the three acts (see the table): accepts, enquires, reports back: a saṅghādisesa; any two of them: a thullaccaya; any one of them: a dukkaṭa; none of them: no offence.",
+   "pali": "Paṭiggaṇhāti vīmaṃsati na paccāharati, āpatti thullaccayassa",
+   "paras": "338"
+  },
+  {
+   "text": "A man orders several bhikkhus: “Go, bhante, enquire about such-and-such a woman.” All accept, all enquire, all report back: a saṅghādisesa for all. All accept, all enquire, they have one report back: a saṅghādisesa for all. All accept, have one enquire, all report back: a saṅghādisesa for all. All accept, have one enquire, have one report back: a saṅghādisesa for all.",
+   "pali": "Sabbe paṭiggaṇhanti, ekaṃ vīmaṃsāpetvā ekaṃ paccāharāpenti, āpatti sabbesaṃ saṅghādisesassa",
+   "paras": "338"
+  },
+  {
+   "text": "A man orders one bhikkhu: he accepts, enquires, reports back: a saṅghādisesa. He accepts, enquires, has his pupil (antevāsī) report back: a saṅghādisesa. He accepts, has his pupil enquire and reports back himself: a saṅghādisesa. He accepts, has his pupil enquire, and the pupil, having enquired, reports back outside (bahiddhā): a thullaccaya for both.",
+   "pali": "antevāsī vīmaṃsitvā bahiddhā paccāharati, āpatti ubhinnaṃ thullaccayassa",
+   "paras": "338"
+  },
+  {
+   "text": "Going, he carries it out, coming back he fails in it (visaṃvādeti): a thullaccaya. Going he fails in it, coming back he carries it out: a thullaccaya. He carries it out going and coming back: a saṅghādisesa. He fails in it going and coming back: no offence.",
+   "pali": "Gacchanto sampādeti, āgacchanto sampādeti, āpatti saṅghādisesassa",
+   "paras": "339"
+  },
+  {
+   "text": "No offence for one who goes on business of the Saṅgha, of a shrine (cetiya) or of a sick person; for the insane; for the first offender. A summary verse lists the cases decided: asleep, dead, gone away, not a woman, a woman paṇḍaka; having quarrelled she was reconciled; and matchmaking concerning a paṇḍaka.",
+   "pali": "Anāpatti saṅghassa vā cetiyassa vā gilānassa vā karaṇīyena gacchati",
+   "paras": "340"
+  },
+  {
+   "text": "A man orders a bhikkhu: “Go, bhante, enquire about such-and-such a woman.” He goes and asks people where she is: “She is asleep, bhante.” He is anxious and tells the Blessed One: “No offence entailing a saṅghādisesa, bhikkhu; an offence of dukkaṭa.” Likewise when she is dead, gone away, not a woman, or a woman paṇḍaka (in short): no saṅghādisesa, a dukkaṭa.",
+   "pali": "Anāpatti, bhikkhu, saṅghādisesassa",
+   "paras": "341"
+  },
+  {
+   "text": "A woman quarrels with her husband and goes to her mother’s house; a bhikkhu who visits the family brings about a reconciliation (sammodanīyaṃ akāsi). He is anxious. The Blessed One asks: “Was she alaṃvacanīyā (separated), bhikkhu?” “She was not, Blessed One.” “No offence, bhikkhu, for one who was not alaṃvacanīyā.”",
+   "pali": "Kulūpako bhikkhu sammodanīyaṃ akāsi",
+   "paras": "341"
+  },
+  {
+   "text": "A bhikkhu engages in matchmaking concerning a paṇḍaka (paṇḍake). He is anxious: “No offence entailing a saṅghādisesa, bhikkhu; an offence of thullaccaya.” The text closes: “The training rule on matchmaking, the fifth, is finished.”",
+   "pali": "aññataro bhikkhu paṇḍake sañcarittaṃ samāpajji",
+   "paras": "341"
+  }
+ ],
+ "compare": {
+  "columns": ["Accepts", "Enquires", "Reports back", "Offence"],
+  "rows": [
+   {"label": "1 (§338)", "cells": [{"text": "yes"}, {"text": "yes"}, {"text": "yes"}, {"text": "saṅghādisesa"}]},
+   {"label": "2 (§338)", "cells": [{"text": "yes"}, {"text": "yes"}, {"text": "no"}, {"text": "thullaccaya"}]},
+   {"label": "3 (§338)", "cells": [{"text": "yes"}, {"text": "no"}, {"text": "yes"}, {"text": "thullaccaya"}]},
+   {"label": "4 (§338)", "cells": [{"text": "yes"}, {"text": "no"}, {"text": "no"}, {"text": "dukkaṭa"}]},
+   {"label": "5 (§338)", "cells": [{"text": "no"}, {"text": "yes"}, {"text": "yes"}, {"text": "thullaccaya"}]},
+   {"label": "6 (§338)", "cells": [{"text": "no"}, {"text": "yes"}, {"text": "no"}, {"text": "dukkaṭa"}]},
+   {"label": "7 (§338)", "cells": [{"text": "no"}, {"text": "no"}, {"text": "yes"}, {"text": "dukkaṭa"}]},
+   {"label": "8 (§338)", "cells": [{"text": "no"}, {"text": "no"}, {"text": "no"}, {"text": "no offence"}]}
+  ]
+ },
+ "flow": [
+  {"step": "Three acts", "text": "Accepting, enquiring, reporting back: all three a saṅghādisesa, two a thullaccaya, one a dukkaṭa (§338).", "pali": "Na paṭiggaṇhāti na vīmaṃsati na paccāharati, anāpatti"},
+  {"step": "Several or a pupil", "text": "Shared tasks: a saṅghādisesa for all; the pupil reporting outside, a thullaccaya for both (§338).", "pali": "āpatti sabbesaṃ saṅghādisesassa"},
+  {"step": "Going and coming", "text": "Carried out both ways a saṅghādisesa, one way a thullaccaya (§339).", "pali": "Gacchanto visaṃvādeti, āgacchanto sampādeti"},
+  {"step": "No offence", "text": "Business of the Saṅgha, a shrine or the sick; the insane; the first offender (§340).", "pali": "ummattakassa, ādikammikassāti"},
+  {"step": "Cases decided", "text": "The woman asleep, dead, gone away or not a woman, a dukkaṭa; a reconciliation, no offence; a paṇḍaka, a thullaccaya (§341).", "pali": "Kalahaṃ katvāna sammodi"}
+ ],
+ "glossary": [
+  {"pali": "paṭiggaṇhāti", "meaning": "accepts (the message)"},
+  {"pali": "vīmaṃsati", "meaning": "enquires; finds out"},
+  {"pali": "paccāharati", "meaning": "brings back; reports back"},
+  {"pali": "āṇāpeti", "meaning": "orders; directs"},
+  {"pali": "antevāsī", "meaning": "pupil"},
+  {"pali": "bahiddhā", "meaning": "outside"},
+  {"pali": "sampādeti", "meaning": "carries out; accomplishes"},
+  {"pali": "visaṃvādeti", "meaning": "fails to keep (his word); breaks his word"},
+  {"pali": "cetiya", "meaning": "shrine"},
+  {"pali": "karaṇīya", "meaning": "business; something to be done"},
+  {"pali": "sutta", "meaning": "asleep"},
+  {"pali": "nikkhanta", "meaning": "gone away; left"},
+  {"pali": "mātughara", "meaning": "mother’s house"},
+  {"pali": "alaṃvacanīya", "meaning": "separated; divorced; (formally) repudiated"},
+  {"pali": "paṇḍaka", "meaning": "neuter person; one of neither sex"}
+ ],
+ "inShort": "The full offence needs all three acts: accepting the message, enquiring and reporting back; fewer acts are a thullaccaya or a dukkaṭa, none no offence, and shared or delegated tasks are graded case by case. Going on business of the Saṅgha, a shrine or the sick is no offence. A woman found absent or not a woman: a dukkaṭa; reconciling a wife not separated: no offence; matchmaking concerning a paṇḍaka: a thullaccaya."
+}

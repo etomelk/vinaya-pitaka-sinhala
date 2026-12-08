@@ -1,0 +1,78 @@
+{
+ "id": "10-g5",
+ "book": "prj",
+ "page": 10,
+ "section": "g5",
+ "paras": ["322", "337"],
+ "title": "5. Sañcarittasikkhāpadaṃ",
+ "titleEnglish": "Mothers, guardians and the women themselves send a message",
+ "reviewed": true,
+ "mainIdea": "The last wheels, largely in short, change the sender. First the woman’s guardian sends the bhikkhu: the mother of a woman protected by her mother (“let her be the wife … of so-and-so”), then, in short, the father, the parents, the brother, the sister, the relatives, the clan, the fellow followers of the Dhamma, the one by whom she is claimed and the one by whom the penalty is set (§322–330). Then the woman herself sends him (“I am the wife … of so-and-so”), each of the ten in turn (§330–337). Each wheel runs from one kind of wife to all ten kinds; in every case printed the bhikkhu accepts, enquires and reports back: a saṅghādisesa. The text closes: “The whole repetition of the wheels is finished.”",
+ "items": [
+  {
+   "text": "The mother of a woman protected by her mother sends a bhikkhu: “Go, bhante, tell such-and-such: ‘Let her be the wife bought with wealth of so-and-so.’” He accepts, enquires, reports back: a saṅghādisesa. The same for the wife living by desire … for a moment (in short): a saṅghādisesa. “The terms set down.”",
+   "pali": "Māturakkhitāya mātā bhikkhuṃ pahiṇati",
+   "paras": "322"
+  },
+  {
+   "text": "Two kinds at once, bought with wealth with each other kind (in short): a saṅghādisesa (“the broken wheel”, §323); living by desire with each following kind, then with bought with wealth (in short): a saṅghādisesa (“the connected wheel; the base in short”, §324); for a moment with each other kind to brought by the banner (in short): a saṅghādisesa; “based on one, finished”, the based on two up to nine in the same way (§325).",
+   "pali": "hotu itthannāmassa bhariyā dhanakkītā ca chandavāsinī ca",
+   "paras": "323–325"
+  },
+  {
+   "text": "All ten kinds at once: a saṅghādisesa. “The mother’s wheel is finished.”",
+   "pali": "Mātucakkaṃ niṭṭhitaṃ",
+   "paras": "326"
+  },
+  {
+   "text": "The other guardians, in short: the father of a father-protected woman, the mother and father, the brother, the sister, the relatives, the clan, the fellow followers of the Dhamma; for the one with a protector, the one by whom she is claimed; for the one with a penalty set, the one by whom the penalty is set. Printed for the last: “Let her be the wife bought with wealth of so-and-so”: a saṅghādisesa; living by desire … for a moment (in short): a saṅghādisesa. “The terms set down.”",
+   "pali": "saparidaṇḍāya yena daṇḍo ṭhapito hoti so bhikkhuṃ pahiṇati",
+   "paras": "326"
+  },
+  {
+   "text": "The penalty-setter’s wheel: two kinds at once (“the broken wheel”, §327; “the connected wheel; the base in short”, §328), based on one (§329), all ten kinds (§330), each printed with a saṅghādisesa. “The wheel of the one who set the penalty is finished.”",
+   "pali": "Daṇḍaṭhapitacakkaṃ niṭṭhitaṃ",
+   "paras": "327–330"
+  },
+  {
+   "text": "The woman herself: a woman protected by her mother sends a bhikkhu: “Go, bhante, tell so-and-so: ‘I am the wife bought with wealth of so-and-so.’” He accepts, enquires, reports back: a saṅghādisesa; living by desire … for a moment (in short): a saṅghādisesa. “The terms set down.”",
+   "pali": "homi itthannāmassa bhariyā dhanakkītā",
+   "paras": "330"
+  },
+  {
+   "text": "Her wheel: two kinds at once (“the broken wheel”, §331; “the connected wheel; the base in short”, §332), based on one (§332), all ten kinds (§333), each printed with a saṅghādisesa. “Another wheel of the woman protected by her mother is finished.”",
+   "pali": "Aparaṃ māturakkhitācakkaṃ niṭṭhitaṃ",
+   "paras": "331–333"
+  },
+  {
+   "text": "The other women send the bhikkhu themselves, in short: protected by father … with a protector, with a penalty set; printed for the last, from one kind of wife (§333) through two kinds (§334–335), based on one (§336) to all ten (§337), each a saṅghādisesa. “Another wheel of the woman with a penalty set is finished. The whole repetition of the wheels is finished.”",
+   "pali": "Sabbaṃ cakkapeyyālaṃ niṭṭhitaṃ",
+   "paras": "333–337"
+  }
+ ],
+ "flow": [
+  {"step": "The mother sends", "text": "A protected woman’s mother sends the bhikkhu, one kind to ten (§322–326).", "pali": "Mātucakkaṃ niṭṭhitaṃ"},
+  {"step": "Other guardians", "text": "Father, kin, claimant, penalty-setter, in short (§326–330).", "pali": "Daṇḍaṭhapitacakkaṃ niṭṭhitaṃ"},
+  {"step": "The woman sends", "text": "The woman herself says “I am the wife …” (§330–333).", "pali": "Aparaṃ māturakkhitācakkaṃ niṭṭhitaṃ"},
+  {"step": "Every woman", "text": "The same for the other nine, printed for the one with a penalty set (§333–337).", "pali": "Aparaṃ saparidaṇḍācakkaṃ niṭṭhitaṃ"},
+  {"step": "End of the wheels", "text": "In every case printed: a saṅghādisesa (§337).", "pali": "Sabbaṃ cakkapeyyālaṃ niṭṭhitaṃ"}
+ ],
+ "glossary": [
+  {"pali": "mātucakka", "meaning": "the mother’s wheel (run of cases)"},
+  {"pali": "cakkapeyyāla", "meaning": "the repetition of the wheels"},
+  {"pali": "pariggahita", "meaning": "claimed; taken possession of"},
+  {"pali": "daṇḍa", "meaning": "penalty; fine"},
+  {"pali": "ekamūlaka", "meaning": "based on one (item)"},
+  {"pali": "dasamūlaka", "meaning": "based on ten (items)"},
+  {"pali": "khaṇḍacakka", "meaning": "broken wheel (a run of cases)"},
+  {"pali": "baddhacakka", "meaning": "connected wheel (a run of cases)"},
+  {"pali": "nikkhepapada", "meaning": "term set down (the opening run)"},
+  {"pali": "pahiṇati", "meaning": "sends"},
+  {"pali": "paṭiggaṇhāti", "meaning": "accepts (the message)"},
+  {"pali": "vīmaṃsati", "meaning": "enquires; finds out"},
+  {"pali": "paccāharati", "meaning": "brings back; reports back"},
+  {"pali": "sahadhammika", "meaning": "fellow follower of the Dhamma"},
+  {"pali": "gotta", "meaning": "clan"}
+ ],
+ "inShort": "It makes no difference who sends the bhikkhu: the woman’s mother or other guardian, the one by whom she is claimed or who set a penalty on her, or the woman herself. If he accepts the message, enquires and reports back, the text prints a saṅghādisesa in every case."
+}
