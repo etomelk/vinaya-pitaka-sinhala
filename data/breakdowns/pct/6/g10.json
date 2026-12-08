@@ -1,0 +1,48 @@
+{
+ "id": "6-g10",
+ "book": "pct",
+ "page": 6,
+ "section": "g10",
+ "paras": ["377", "381"],
+ "title": "10. Cīvaraapanidhānasikkhāpadaṃ",
+ "titleEnglish": "Hiding a bhikkhu’s bowl, robe, sitting cloth, needle case or belt, even in fun",
+ "reviewed": true,
+ "mainIdea": "The group of seventeen bhikkhus do not put away their requisites, and the group of six hide their bowls and robes; when asked to give them back the group of six laugh and the seventeen weep, and the Blessed One lays down the rule (§377). Whatever bhikkhu hides a bhikkhu’s bowl, robe, sitting cloth, needle case or belt, or has it hidden, even for fun, commits a pācittiya (§378). The word-analysis defines the things and the acts (§379); §380 grades the cases and §381 lists what is no offence.",
+ "items": [
+  {"text": "The Blessed One is staying at Sāvatthī, in the Jeta Grove, Anāthapiṇḍika’s monastery. The group of seventeen bhikkhus (sattarasavaggiyā) do not put away their requisites (asannihitaparikkhārā); the group of six bhikkhus (chabbaggiyā) hide their bowls and robes.", "pali": "Chabbaggiyā bhikkhū sattarasavaggiyānaṃ bhikkhūnaṃ pattampi cīvarampi apanidhenti", "paras": "377"},
+  {"text": "The group of seventeen say: “Friends, give us our bowls and robes.” The group of six laugh, and the others weep. Asked by the bhikkhus why they are weeping, they say: “Friends, this group of six bhikkhus hide our bowls and robes.”", "pali": "Chabbaggiyā bhikkhū hasanti, te rodanti", "paras": "377"},
+  {"text": "The bhikkhus of few wishes complain; the Blessed One asks the group of six whether it is true, rebukes them, and has the rule recited. The text gives the stock passages in short.", "pali": "kathañhi nāma tumhe, moghapurisā, bhikkhūnaṃ pattampi cīvarampi apanidhessatha", "paras": "377"},
+  {"text": "The rule: whatever bhikkhu should hide a bhikkhu’s bowl, robe, sitting cloth, needle case or belt, or have it hidden, even for fun: a pācittiya.", "pali": "Yo pana bhikkhu bhikkhussa pattaṃ vā cīvaraṃ vā nisīdanaṃ vā sūcigharaṃ vā kāyabandhanaṃ vā apanidheyya vā apanidhāpeyya vā", "paras": "378"},
+  {"text": "The words: “Bhikkhu” is given in short. “A bhikkhu’s” means another bhikkhu’s. “Bowl” is of two kinds: an iron bowl and a clay bowl. “Robe” means any one of the six kinds of robe, at the least one fit for assignment (vikappanupaga).", "pali": "Patto nāma dve pattā – ayopatto, mattikāpatto", "paras": "379"},
+  {"text": "“Sitting cloth” (nisīdana) means what is called one with a border (sadasa). “Needle case” means one with a needle or without a needle. “Belt” is of two kinds: a cloth band (paṭṭikā) and a sūkarantaka.", "pali": "Kāyabandhanaṃ nāma dve kāyabandhanāni – paṭṭikā, sūkarantakaṃ", "paras": "379"},
+  {"text": "“Should hide”: he hides it himself: a pācittiya. “Should have it hidden”: he orders another: a pācittiya. Ordered once, the other hides even many: a pācittiya. “Even for fun” means wanting to play.", "pali": "Antamaso hasāpekkhopīti kīḷādhippāyo", "paras": "379"},
+  {"text": "The cases. Fully ordained (upasampanna): perceiving him as fully ordained, he hides a bowl, robe, sitting cloth, needle case or belt, or has it hidden, even for fun: a pācittiya; in doubt (given in short); perceiving him as not fully ordained: a pācittiya.", "pali": "Upasampanne upasampannasaññī pattaṃ vā cīvaraṃ vā nisīdanaṃ vā sūcigharaṃ vā kāyabandhanaṃ vā apanidheti vā apanidhāpeti vā", "paras": "380"},
+  {"text": "He hides another requisite (parikkhāra), or has it hidden, even for fun: a dukkaṭa. He hides the bowl, robe or other requisite of one not fully ordained, or has it hidden, even for fun: a dukkaṭa. Not fully ordained: perceiving him as fully ordained, a dukkaṭa; in doubt, a dukkaṭa; perceiving him as not fully ordained, a dukkaṭa.", "pali": "Aññaṃ parikkhāraṃ apanidheti vā apanidhāpeti vā, antamaso hasāpekkhopi, āpatti dukkaṭassa", "paras": "380"},
+  {"text": "No offence: not intending fun; he puts away what is badly put away; he puts it away thinking “I will give it back after giving a talk on the Dhamma”; for one who is insane, and for the first offender.", "pali": "Anāpatti nahasādhippāyo, dunnikkhittaṃ paṭisāmeti", "paras": "381"}
+ ],
+ "flow": [
+  {"step": "The occasion", "text": "The group of six hide the bowls and robes of the group of seventeen; they laugh, the others weep (§377).", "pali": "dethāvuso, amhākaṃ pattampi cīvarampī"},
+  {"step": "The rule", "text": "Hiding a bhikkhu’s bowl, robe, sitting cloth, needle case or belt, or having it hidden, even for fun, is a pācittiya (§378).", "pali": "antamaso hasāpekkhopi"},
+  {"step": "The words", "text": "The five things defined; a pācittiya for hiding or ordering another; “for fun” means wanting to play (§379).", "pali": "Apanidheyya vāti sayaṃ apanidheti, āpatti pācittiyassa"},
+  {"step": "The cases", "text": "A fully ordained bhikkhu’s five things: a pācittiya whatever the perception; another requisite, or anything of one not fully ordained: a dukkaṭa (§380).", "pali": "Anupasampanne anupasampannasaññī, āpatti dukkaṭassa"},
+  {"step": "No offence", "text": "Not for fun, tidying away what is badly put away, keeping it to give back after a Dhamma talk; the insane and the first offender (§381).", "pali": "dhammiṃ kathaṃ katvā dassāmī"}
+ ],
+ "glossary": [
+  {"pali": "sattarasavaggiya", "meaning": "belonging to the group of seventeen (young monks)"},
+  {"pali": "chabbaggiya", "meaning": "belonging to the group of six"},
+  {"pali": "asannihitaparikkhāra", "meaning": "who has not stored away one's requisites"},
+  {"pali": "apanidheti", "meaning": "hides; conceals"},
+  {"pali": "apanidhāpeti", "meaning": "causes to hide; makes conceal"},
+  {"pali": "nisīdana", "meaning": "sitting cloth; sitting mat"},
+  {"pali": "sūcighara", "meaning": "needle case"},
+  {"pali": "kāyabandhana", "meaning": "belt; waist-band"},
+  {"pali": "hasāpekkha", "meaning": "looking for a laugh; for fun"},
+  {"pali": "sadasa", "meaning": "fringed; with a border"},
+  {"pali": "paṭṭikā", "meaning": "belt made of cloth; cloth waist-band"},
+  {"pali": "sūkarantaka", "meaning": "waistband made of pigs' intestines"},
+  {"pali": "kīḷādhippāya", "meaning": "for fun; playing around (lit. play intention)"},
+  {"pali": "dunnikkhitta", "meaning": "badly stored; poorly kept"},
+  {"pali": "paṭisāmeti", "meaning": "keeps safely; puts away"}
+ ],
+ "inShort": "A bhikkhu who hides another bhikkhu’s bowl, robe, sitting cloth, needle case or belt, or has it hidden, even for fun, commits a pācittiya, whatever he perceives about the other’s ordination; hiding another requisite, or anything of one not fully ordained, is a dukkaṭa. Not doing it for fun, putting away what was badly put away, and keeping it to give back after a talk on the Dhamma are no offence."
+}

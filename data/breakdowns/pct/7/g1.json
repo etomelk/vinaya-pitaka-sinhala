@@ -1,0 +1,98 @@
+{
+ "id": "7-g1",
+ "book": "pct",
+ "page": 7,
+ "section": "g1",
+ "paras": ["382", "386"],
+ "title": "1. Sañciccasikkhāpadaṃ",
+ "titleEnglish": "Intentionally depriving a living being of life",
+ "reviewed": true,
+ "mainIdea": "The venerable Udāyī, an archer, shoots crows he finds unpleasant, cuts off their heads and sets them on stakes in a row; the bhikkhus of few wishes complain, and the Blessed One rebukes him and lays down the rule: a bhikkhu who intentionally deprives a living being of life commits a pācittiya (§382–383). The word-analysis defines “intentionally”, takes the living being to be an animal, and explains depriving of life (§384); §385 grades the cases by perception and §386 lists what is no offence.",
+ "items": [
+  {
+   "text": "The Blessed One is staying at Sāvatthī, in the Jeta Grove, Anāthapiṇḍika’s park. The venerable Udāyī is an archer (issāsa), and crows are unpleasant to him. He shoots crows, cuts off their heads and sets them on stakes in a row.",
+   "pali": "So kāke vijjhitvā vijjhitvā sīsaṃ chinditvā sūle paṭipāṭiyā ṭhapesi",
+   "paras": "382"
+  },
+  {
+   "text": "Bhikkhus ask who has deprived these crows of life. “I have, friends. Crows are unpleasant to me.” The bhikkhus of few wishes complain; the Blessed One asks whether it is true, rebukes him, and has the rule recited. The text gives the stock passages in short.",
+   "pali": "Mayā, āvuso. Amanāpā me kākā",
+   "paras": "382"
+  },
+  {
+   "text": "The rule: whatever bhikkhu should intentionally deprive a living being of life: a pācittiya.",
+   "pali": "Yo pana bhikkhu sañcicca pāṇaṃ jīvitā voropeyya",
+   "paras": "383"
+  },
+  {
+   "text": "“Intentionally” (sañcicca) means knowing, perceiving, having intended, having decided: a transgression.",
+   "pali": "Sañciccāti jānanto sañjānanto cecca abhivitaritvā vītikkamo",
+   "paras": "384"
+  },
+  {
+   "text": "“A living being” (pāṇa) is said here of a living being that is an animal (tiracchānagatapāṇa).",
+   "pali": "Pāṇo nāma tiracchānagatapāṇo vuccati",
+   "paras": "384"
+  },
+  {
+   "text": "“Should deprive of life”: he cuts off the life faculty (jīvitindriya), stops it, disrupts its continuity: a pācittiya.",
+   "pali": "jīvitindriyaṃ upacchindati uparodheti santatiṃ vikopeti, āpatti pācittiyassa",
+   "paras": "384"
+  },
+  {
+   "text": "The cases. A living being, perceiving it as a living being, he deprives of life: a pācittiya; in doubt: a dukkaṭa; perceiving it as not a living being: no offence. Not a living being, perceiving it as a living being: a dukkaṭa; in doubt: a dukkaṭa; perceiving it as not a living being: no offence.",
+   "pali": "Pāṇe vematiko jīvitā voropeti, āpatti dukkaṭassa",
+   "paras": "385"
+  },
+  {
+   "text": "No offence: unintentionally (asañcicca); through not remembering (assatiyā); for one not knowing; for one not intending death; for one who is insane, and for the first offender.",
+   "pali": "Anāpatti asañcicca, assatiyā, ajānantassa, namaraṇādhippāyassa",
+   "paras": "386"
+  }
+ ],
+ "flow": [
+  {
+   "step": "The occasion",
+   "text": "Udāyī shoots crows and sets their heads on stakes; the bhikkhus of few wishes complain (§382).",
+   "pali": "kenime, āvuso, kākā jīvitā voropitā"
+  },
+  {
+   "step": "The rule",
+   "text": "Intentionally depriving a living being of life: a pācittiya (§383).",
+   "pali": "sañcicca pāṇaṃ jīvitā voropeyya"
+  },
+  {
+   "step": "The words",
+   "text": "Intentionally; a living being, an animal; depriving of life, cutting off the life faculty (§384).",
+   "pali": "Pāṇo nāma tiracchānagatapāṇo vuccati"
+  },
+  {
+   "step": "The cases",
+   "text": "A living being perceived as one: a pācittiya; in doubt: a dukkaṭa; the rest a dukkaṭa or no offence by perception (§385).",
+   "pali": "Pāṇe pāṇasaññī jīvitā voropeti, āpatti pācittiyassa"
+  },
+  {
+   "step": "No offence",
+   "text": "Unintentionally, through not remembering, not knowing, not intending death; the insane and the first offender (§386).",
+   "pali": "ummattakassa, ādikammikassāti"
+  }
+ ],
+ "glossary": [
+  {"pali": "issāsa", "meaning": "archer (lit. arrow thrower)"},
+  {"pali": "kāka", "meaning": "crow"},
+  {"pali": "amanāpa", "meaning": "unpleasant; dislikable; disagreeable"},
+  {"pali": "sūla", "meaning": "stake; spike; sharp pointy thing"},
+  {"pali": "paṭipāṭiyā", "meaning": "in sequence; in order; successively"},
+  {"pali": "sañcicca", "meaning": "intentionally; purposefully; deliberately"},
+  {"pali": "cecca", "meaning": "intentionally; purposefully"},
+  {"pali": "abhivitaritvā", "meaning": "having concluded; having decided"},
+  {"pali": "vītikkama", "meaning": "transgression; violation"},
+  {"pali": "voropeti", "meaning": "(of life) deprives (of); cuts off (from)"},
+  {"pali": "tiracchānagatapāṇa", "meaning": "animal"},
+  {"pali": "jīvitindriya", "meaning": "life faculty; life force; power of life"},
+  {"pali": "upacchindati", "meaning": "severs; cuts off; completely stops"},
+  {"pali": "santati", "meaning": "continuity; uninterrupted succession"},
+  {"pali": "vikopeti", "meaning": "interrupts; disturbs; destroys"}
+ ],
+ "inShort": "A bhikkhu who intentionally deprives an animal of life, perceiving it as a living being, commits a pācittiya; in doubt, a dukkaṭa. Where there is no living being, perceiving one or being in doubt is a dukkaṭa. Acting unintentionally, through not remembering, not knowing, or not intending death is no offence."
+}

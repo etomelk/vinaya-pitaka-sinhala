@@ -1,0 +1,87 @@
+{
+ "id": "6-g5",
+ "book": "pct",
+ "page": 6,
+ "section": "g5",
+ "paras": ["345", "349"],
+ "title": "5. Bhiṃsāpanasikkhāpadaṃ",
+ "titleEnglish": "Frightening a bhikkhu",
+ "reviewed": true,
+ "mainIdea": "The group of six bhikkhus frighten the group of seventeen, who weep. The Blessed One rebukes them and lays down the rule: whatever bhikkhu should frighten a bhikkhu, a pācittiya (§345–346). The word-analysis defines frightening as presenting a sight, sound, smell, taste or touch, or telling of a wilderness of thieves, wild beasts or goblins, wishing to frighten, whether or not the other is afraid (§347); §348 grades the cases, with dukkaṭas for one not fully ordained, and §349 lists what is no offence.",
+ "items": [
+  {
+   "text": "The Blessed One is staying at Sāvatthī, in the Jeta Grove. The group of six bhikkhus frighten the bhikkhus of the group of seventeen; being frightened, they weep. Asked by bhikkhus why they weep, they answer: “These bhikkhus of the group of six are frightening us, friends.”",
+   "pali": "Te bhiṃsāpīyamānā rodanti",
+   "paras": "345"
+  },
+  {
+   "text": "The bhikkhus of few wishes complain: “How can the group of six bhikkhus frighten a bhikkhu!” The Blessed One asks whether it is true, rebukes them and has the rule recited. The text gives the stock passages in short.",
+   "pali": "kathañhi nāma tumhe, moghapurisā, bhikkhuṃ bhiṃsāpessatha",
+   "paras": "345"
+  },
+  {
+   "text": "The rule: whatever bhikkhu should frighten a bhikkhu: a pācittiya.",
+   "pali": "Yo pana bhikkhu bhikkhuṃ bhiṃsāpeyya",
+   "paras": "346"
+  },
+  {
+   "text": "The words. “Whatever” and “bhikkhu” are given in short. “A bhikkhu” means another bhikkhu.",
+   "pali": "Bhikkhunti aññaṃ bhikkhuṃ",
+   "paras": "347"
+  },
+  {
+   "text": "“Should frighten”: one fully ordained, wishing to frighten one fully ordained, presents (upasaṃharati) a sight, a sound, a smell, a taste or a touch: whether he is afraid or not, a pācittiya.",
+   "pali": "Bhāyeyya vā so na vā bhāyeyya, āpatti pācittiyassa",
+   "paras": "347"
+  },
+  {
+   "text": "Or he tells of a wilderness of thieves (corakantāra), a wilderness of wild beasts, a wilderness of goblins (pisācakantāra): whether the other is afraid or not, a pācittiya.",
+   "pali": "Corakantāraṃ vā vāḷakantāraṃ vā pisācakantāraṃ vā ācikkhati",
+   "paras": "347"
+  },
+  {
+   "text": "The cases. He is fully ordained: perceiving him as fully ordained, he frightens him: a pācittiya; in doubt: a pācittiya; perceiving him as not fully ordained: a pācittiya.",
+   "pali": "Upasampanne vematiko bhiṃsāpeti, āpatti pācittiyassa",
+   "paras": "348"
+  },
+  {
+   "text": "Wishing to frighten one not fully ordained, he presents a sight, a sound, a smell, a taste or a touch, or tells of a wilderness of thieves, of wild beasts or of goblins: whether he is afraid or not, a dukkaṭa.",
+   "pali": "Anupasampannaṃ bhiṃsāpetukāmo",
+   "paras": "348"
+  },
+  {
+   "text": "He is not fully ordained: perceiving him as fully ordained: a dukkaṭa; in doubt: a dukkaṭa; perceiving him as not fully ordained: a dukkaṭa.",
+   "pali": "Anupasampanne upasampannasaññī, āpatti dukkaṭassa",
+   "paras": "348"
+  },
+  {
+   "text": "No offence: not wishing to frighten, he presents a sight, a sound, a smell, a taste or a touch, or tells of a wilderness of thieves, of wild beasts or of goblins; for one who is insane, and for the first offender.",
+   "pali": "Anāpatti na bhiṃsāpetukāmo",
+   "paras": "349"
+  }
+ ],
+ "flow": [
+  {"step": "The occasion", "text": "The group of six frighten the group of seventeen, who weep (§345).", "pali": "chabbaggiyā bhikkhū sattarasavaggiye bhikkhū bhiṃsāpenti"},
+  {"step": "The rule", "text": "Frightening a bhikkhu is a pācittiya (§346).", "pali": "bhikkhuṃ bhiṃsāpeyya"},
+  {"step": "The words", "text": "Another bhikkhu; presenting a sense object, or telling of a dangerous wilderness, wishing to frighten (§347).", "pali": "rūpaṃ vā saddaṃ vā gandhaṃ vā rasaṃ vā phoṭṭhabbaṃ vā upasaṃharati"},
+  {"step": "Afraid or not", "text": "The offence does not depend on whether the other is afraid (§347).", "pali": "Bhāyeyya vā so na vā bhāyeyya"},
+  {"step": "The cases", "text": "A fully ordained one: a pācittiya whatever the perception; one not fully ordained: a dukkaṭa (§348).", "pali": "Anupasampanne anupasampannasaññī, āpatti dukkaṭassa"},
+  {"step": "No offence", "text": "Doing the same not wishing to frighten; the insane and the first offender (§349).", "pali": "Anāpatti na bhiṃsāpetukāmo"}
+ ],
+ "glossary": [
+  {"pali": "bhiṃsāpeti", "meaning": "frightens; terrifies; scares (lit. causes fear)"},
+  {"pali": "bhiṃsāpetukāma", "meaning": "wanting to frighten; wishing to scare"},
+  {"pali": "chabbaggiya", "meaning": "belonging to the group of six"},
+  {"pali": "sattarasavaggiya", "meaning": "belonging to the group of seventeen (young monks)"},
+  {"pali": "rodati", "meaning": "cries (about); weeps (over); wails"},
+  {"pali": "upasaṃharati", "meaning": "brings; causes; arranges (lit. brings near together)"},
+  {"pali": "phoṭṭhabba", "meaning": "touch; tactile sensation (lit. to be touched)"},
+  {"pali": "bhāyati", "meaning": "is afraid; is frightened; fears"},
+  {"pali": "corakantāra", "meaning": "wasteland with thieves; desert with robbers"},
+  {"pali": "vāḷakantāra", "meaning": "wasteland with wild animals; desert with wild beasts"},
+  {"pali": "pisācakantāra", "meaning": "wasteland with goblins; desert of daemons"},
+  {"pali": "ācikkhati", "meaning": "informs; tells (to); talks about"},
+  {"pali": "vematika", "meaning": "doubtful; unsure; uncertain (lit. thinking apart)"}
+ ],
+ "inShort": "One fully ordained who, wishing to frighten another bhikkhu, presents a sight, sound, smell, taste or touch, or tells of a wilderness of thieves, wild beasts or goblins, commits a pācittiya whether the other is afraid or not, and whatever he perceives. Doing so to one not fully ordained is a dukkaṭa. Doing the same without wishing to frighten is no offence."
+}

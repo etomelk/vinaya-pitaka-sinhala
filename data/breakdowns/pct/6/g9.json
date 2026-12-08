@@ -1,0 +1,49 @@
+{
+ "id": "6-g9",
+ "book": "pct",
+ "page": 6,
+ "section": "g9",
+ "paras": ["372", "376"],
+ "title": "9. Vikappanasikkhāpadaṃ",
+ "titleEnglish": "Using a robe one has assigned (vikappetvā) to another without its being withdrawn",
+ "reviewed": true,
+ "mainIdea": "The venerable Upananda the Sakyan, having himself assigned a robe to a bhikkhu who is his brother’s pupil, uses it without the assignment being withdrawn; the bhikkhu tells the others, and the Blessed One lays down the rule (§372). Whatever bhikkhu, having himself assigned a robe to a bhikkhu, bhikkhunī, sikkhamānā, sāmaṇera or sāmaṇerī, uses it without its being withdrawn commits a pācittiya (§373). The word-analysis defines the persons, the two kinds of assignment and “not withdrawn” (§374); §375 grades the cases and §376 lists what is no offence.",
+ "items": [
+  {"text": "The Blessed One is staying at Sāvatthī, in the Jeta Grove, Anāthapiṇḍika’s monastery. The venerable Upananda the Sakyan, having himself assigned (vikappetvā) a robe to a bhikkhu who is his brother’s pupil (saddhivihārika), uses it without its being withdrawn.", "pali": "āyasmā upanando sakyaputto bhātuno saddhivihārikassa bhikkhuno sāmaṃ cīvaraṃ vikappetvā", "paras": "372"},
+  {"text": "That bhikkhu tells the bhikkhus: “Friends, the venerable Upananda, having himself assigned my robe, uses it without its being withdrawn.” The bhikkhus of few wishes complain; the Blessed One asks Upananda whether it is true, rebukes him, and has the rule recited. The text gives the stock passages in short.", "pali": "mayhaṃ cīvaraṃ sāmaṃ vikappetvā appaccuddhāraṇaṃ paribhuñjatī", "paras": "372"},
+  {"text": "The rule: whatever bhikkhu, having himself assigned a robe to a bhikkhu, a bhikkhunī, a sikkhamānā, a sāmaṇera or a sāmaṇerī, should use it without its being withdrawn: a pācittiya.", "pali": "Yo pana bhikkhu bhikkhussa vā bhikkhuniyā vā sikkhamānāya vā sāmaṇerassa vā sāmaṇeriyā vā sāmaṃ cīvaraṃ vikappetvā", "paras": "373"},
+  {"text": "The words: “Bhikkhu” is given in short. “For a bhikkhu” means for another bhikkhu. “Bhikkhunī” means one fully ordained in both Saṅghas (ubhatosaṅghe upasampannā). “Sikkhamānā” means one who has trained for two years in six rules. “Sāmaṇera” and “sāmaṇerī” mean one who keeps the ten training rules.", "pali": "Sikkhamānā nāma dve vassāni chasu dhammesu sikkhitasikkhā", "paras": "374"},
+  {"text": "“Himself” means having assigned it himself. “Robe” means any one of the six kinds of robe, at the least one fit for assignment (vikappanupaga).", "pali": "Cīvaraṃ nāma channaṃ cīvarānaṃ aññataraṃ cīvaraṃ vikappanupagaṃ pacchimaṃ", "paras": "374"},
+  {"text": "Assignment (vikappanā) is of two kinds: face to face and in absence. Face to face: “I assign this robe to you, or to so-and-so.” In absence: “I give this robe to you for the sake of assignment.”", "pali": "Vikappanā nāma dve vikappanā – sammukhāvikappanā ca parammukhāvikappanā ca", "paras": "374"},
+  {"text": "Then it is to be said to him: “Who is your friend or acquaintance?” “So-and-so and so-and-so.” Then it is to be said to him: “I give it to them; use what is theirs, or give it away, or do with it as you wish.”", "pali": "ahaṃ tesaṃ dammi, tesaṃ santakaṃ paribhuñja vā vissajjehi vā yathāpaccayaṃ vā karohī", "paras": "374"},
+  {"text": "“Not withdrawn” (appaccuddhāraṇa): it has not been given by that one, or he uses it without trusting that one: a pācittiya.", "pali": "Appaccuddhāraṇaṃ nāma tassa vā adinnaṃ, tassa vā avissasanto paribhuñjati", "paras": "374"},
+  {"text": "The cases. Not withdrawn: perceiving it as not withdrawn, he uses it: a pācittiya; in doubt: a pācittiya. He determines it or gives it away: a dukkaṭa. Withdrawn: perceiving it as not withdrawn, a dukkaṭa; in doubt, a dukkaṭa; perceiving it as withdrawn, no offence.", "pali": "Adhiṭṭheti vā vissajjeti vā, āpatti dukkaṭassa", "paras": "375"},
+  {"text": "No offence: that one gives it; he uses it trusting that one; for one who is insane, and for the first offender.", "pali": "Anāpatti so vā deti, tassa vā vissasanto paribhuñjati", "paras": "376"}
+ ],
+ "flow": [
+  {"step": "The occasion", "text": "Upananda uses a robe he himself assigned to his brother’s pupil, without its being withdrawn (§372).", "pali": "bhikkhussa sāmaṃ cīvaraṃ vikappetvā appaccuddhāraṇaṃ paribhuñjissasi"},
+  {"step": "The rule", "text": "Using a robe one has assigned to any of five persons, without its being withdrawn, is a pācittiya (§373).", "pali": "sāmaṃ cīvaraṃ vikappetvā"},
+  {"step": "The persons", "text": "Another bhikkhu, bhikkhunī, sikkhamānā, sāmaṇera, sāmaṇerī; a robe fit for assignment (§374).", "pali": "Bhikkhussāti aññassa bhikkhussa"},
+  {"step": "Assignment", "text": "Face to face or in absence, with the words for each; “not withdrawn” defined (§374).", "pali": "imaṃ cīvaraṃ vikappanatthāya tuyhaṃ dammī"},
+  {"step": "The cases", "text": "Not withdrawn: a pācittiya; determining or giving away, a dukkaṭa; withdrawn, a dukkaṭa unless perceived as withdrawn (§375).", "pali": "Paccuddhāraṇe paccuddhāraṇasaññī, anāpatti"},
+  {"step": "No offence", "text": "That one gives it, or he uses it trusting that one; the insane and the first offender (§376).", "pali": "tassa vā vissasanto paribhuñjati"}
+ ],
+ "glossary": [
+  {"pali": "bhātar", "meaning": "brother"},
+  {"pali": "saddhivihārika", "meaning": "student; pupil"},
+  {"pali": "vikappeti", "meaning": "(vinaya) assigns ownership (of) (to); shares ownership"},
+  {"pali": "appaccuddhāraṇa", "meaning": "(vinaya) not withdrawing (the assignment)"},
+  {"pali": "sikkhamānā", "meaning": "nun-in-training; female probationer"},
+  {"pali": "dasasikkhāpadika", "meaning": "who follows ten training rules"},
+  {"pali": "vikappanupaga", "meaning": "(vinaya) fit for assignment of ownership"},
+  {"pali": "sammukhāvikappanā", "meaning": "(vinaya) assigning ownership face to face"},
+  {"pali": "parammukhāvikappanā", "meaning": "(vinaya) assigning ownership in one's absence"},
+  {"pali": "itthannāma", "meaning": "called so-and-so; with such-and-such a name"},
+  {"pali": "sandiṭṭha", "meaning": "friend; acquaintance"},
+  {"pali": "santaka", "meaning": "property; belongings"},
+  {"pali": "vissajjeti", "meaning": "gives away; distributes"},
+  {"pali": "vissasanta", "meaning": "trusting; confiding (in)"},
+  {"pali": "paccuddhāraṇa", "meaning": "(vinaya) withdrawing (the assignment)"}
+ ],
+ "inShort": "A bhikkhu who has himself assigned a robe, one fit for assignment, to a bhikkhu, bhikkhunī, sikkhamānā, sāmaṇera or sāmaṇerī, face to face or in absence, and uses it while the assignment is not withdrawn, that is, it has not been given by that one or he uses it without trusting that one, commits a pācittiya; determining it or giving it away is a dukkaṭa. If that one gives it, or he uses it trusting that one, there is no offence."
+}

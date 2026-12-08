@@ -1340,3 +1340,51 @@ bhikkhunīsaṅghaṃ, §183/§189 addha-/aḍḍhayojane, §203/§205/§207 utt
 **For the owner.** Nothing to decide. The Bhikkhunīvibhaṅga still waits for your merge into `main`.
 
 **Next.** `pct`, step `guides`, part 3: pages 6–7 (20 guides); then 8–9 (22), 10–12 (13); then the maps.
+
+## 2026-12-08 — Pācittiyapāḷi (`pct`): guides, part 3 (20 guides, pages 6–7)
+
+**Sources.** tipitaka-xml a397b37, tipitaka.lk ff1c05c, pitaka.lk-archive 59271ad; the data of bhi 1–15 and pct 1–12
+regenerated at the start: no change.
+
+**Built.** 20 study guides, `reviewed: true`: page 6 (`data/breakdowns/pct/6/g1`–`g10.json`, the Surāpānavagga,
+§326–381) and page 7 (`7/g1`–`g10`, the Sappāṇakavagga, §382–432). Drafted by five agents from `docs/GUIDE_BRIEF.md`
+(private scratch directories; parallel rules to one agent: page 7 g6–g7, g8–g10), each reading the whole Pāli of its
+units; each file passed `bd_vin.py checkfile`. No compare tables, no readings.
+
+**Independent reviews** (five fresh agents, given the drafters' doubtful points; every change read by the lead):
+- Page 6 g1–g5, 7 changes: g1 §326 “with fire” (no “his own”), “fight with a nāga” (no “even”), the five answers as
+  printed (yes; no; yes; no; no), §328 “drinking even with the tip of a blade of kusa grass” (no “drop”); g2 §334 and
+  g3 §339 “not intending fun” and “when there is something to be done” as two cases; g4 inShort §342 neutral.
+- Page 6 g6–g10, 3 changes: g8 §369 “watery (odaka)”; g9 inShort “he uses it without trusting that one”; g9 §375
+  “determines it” (no “for use”). §375 (CST-034) and §379 (CST-049) checked: the guides neither supply nor remark.
+- Page 7 g1–g4, 4 changes: g4 §397 the parivāsa bhikkhu's whole statement (read by the lead against §397), §401 “he
+  will become known by his own deed” (item, flow, inShort).
+- Page 7 g5–g7, about 20 changes: “or that one tells him” (§404, §409); §409 “who defraud the king (rājānaṃ theyyaṃ
+  gacchanti)”; “lays down the rule”; §407 item pali replaced by one matching the item; §411, §416 “he goes” (singular);
+  g6, g7 flow and inShort case by case (§410: in doubt a dukkaṭa, perceived as not of thieves no offence; §415: a
+  pācittiya whatever he perceives); g5 “the two proclamations”, inShort with §405's dukkaṭas; g7 “You may come,
+  sister”, “passes through a village gate”.
+- Page 7 g8–g10, 11 changes: §418 “Let the venerable one not say so”; §419/§430 “is explained by the view's own
+  words”; “dig at yourself”; g9, g10 flow and inShort case by case (§426, §431); g10 upalāpeyya “wins him over”,
+  pire “outsider; stranger; not one of us” (DPD's “(comm)” tag dropped).
+- **Lead's changes:** following the g10 reviewer, upalāpeti is “win over” throughout g10 and in its **part name**
+  (`data/divisions/pct.json`): “Knowingly winning over, being attended by, sharing or lying down with a novice expelled
+  for that view” (DPD: favours; wins over; coaxes; §430 shows offers of bowl, robe, recitation). For one wording in
+  the book, page 2 g2's “or by a faction” (§104's vaggena) is now “or by an incomplete group”, as page 7 g3 (§396).
+- Left as readings, for the owner if he wishes: §409, §414 “ajja vā hiyyo vā pare vā” “today, or tomorrow, or the day
+  after” (hiyyo is usually “yesterday”; the arrangement looks forward); §402 rūpa left in Pāli; §381 “I will give it
+  back”; §326 “among the Cetis”; §342 the construal of “kathāyaṃ nasseyya …”; §423 akaṭānudhamma “not dealt with
+  according to the rule”; §428 “Cara pire vinassa” “Go, outsider, be gone!”.
+
+**Checks.** `bd_vin.py check` 0 problems (pct: 74 guides, 33 units pending under `guides_in_progress`); `check_site`
+BAD 0 (34 pages); `plant_test --pages=pct:6,pct:7` 22 of 22 planted errors caught; Playwright, pages 6–7 at 1280 and
+390 px with the guides shown: no horizontal overflow.
+
+**New source errors** (logged, not fixed, not reported): CST-063 (§354 “Aññatra tathā rūpappaccayā”), CST-064 (§371
+“Anāpattiādiyitvā”). Already logged: §375 (CST-034), §379 (CST-049), §385 “vemitako”. Not logged (punctuation or the
+edition's chosen reading): §348 a stray opening quotation mark; §343 a missing comma; §421 a missing full stop after
+“pācittiyassa”; §407 “kammiyā” then “kammikā”; §428 “ye’me”.
+
+**For the owner.** Nothing to decide. The Bhikkhunīvibhaṅga still waits for your merge into `main`.
+
+**Next.** `pct`, step `guides`, part 4: pages 8–9 (22 guides); then 10–12 (13); then the maps.

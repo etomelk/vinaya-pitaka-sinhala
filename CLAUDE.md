@@ -229,6 +229,11 @@ below).
   a family with a couple present (sabhojana)”, §281; g10 “Going to a battlefield (uyyodhika) …”, §324). In the guides
   pāṭipadika is “the first day of the fortnight”, paṭikkamana “dining hall”, divā “by day”; nothing is brought in from
   another rule (a drafted reading naming the mahāvikatas was removed). CST-059–062 logged. Next: pages 6–7.
+- **Pācittiyapāḷi (`pct`): guides, pages 6–7 done 2026-12-08** (autopilot): 20 guides, one per rule (the Surāpāna- and
+  Sappāṇakavagga, §326–432; 74 of the book's 107), drafted by five agents and reviewed by five fresh ones (about 45
+  changes). Page 7 g10's part name now “Knowingly winning over, …” (upalāpeti, DPD “wins over”); the formula's vaggena
+  is “by an incomplete group” in every guide (page 2 g2 changed to match). Gradings that differ from the usual pattern
+  (§410, §426, §431: in doubt a dukkaṭa) are given as printed. CST-063, CST-064 logged. Next: pages 8–9.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -399,5 +404,5 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
 1. The owner merges `autopilot` into `main` when he wants its pages published (the whole Bhikkhunīvibhaṅga is
    ready: 15 pages, 125 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
-   its text setup, the text and the hand-written parts of all 12 pages (2026-12-08) and the guides of pages 1–5, next the guides of pages 6–12, then its maps, then on through the sets.
-3. Source errors waiting: CST-001–062, TLK-001–007.
+   its text setup, the text and the hand-written parts of all 12 pages (2026-12-08) and the guides of pages 1–7, next the guides of pages 8–12, then its maps, then on through the sets.
+3. Source errors waiting: CST-001–064, TLK-001–007.

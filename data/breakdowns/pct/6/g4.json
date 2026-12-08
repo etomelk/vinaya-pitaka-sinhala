@@ -1,0 +1,88 @@
+{
+ "id": "6-g4",
+ "book": "pct",
+ "page": 6,
+ "section": "g4",
+ "paras": ["340", "344"],
+ "title": "4. Anādariyasikkhāpadaṃ",
+ "titleEnglish": "Disrespect (anādariya)",
+ "reviewed": true,
+ "mainIdea": "The venerable Channa behaves improperly; told by the bhikkhus that it is not allowable, he goes on doing it out of disrespect. The Blessed One rebukes him and lays down the rule: in disrespect, a pācittiya (§340–341). The word-analysis names two kinds, disrespect for a person and disrespect for the Dhamma, each a pācittiya when one fully ordained speaks with what has been laid down (§342); §343 grades the cases, with dukkaṭas when what is said has not been laid down or the speaker is not fully ordained, and §344 lists what is no offence.",
+ "items": [
+  {
+   "text": "The Blessed One is staying at Kosambī, in the Ghosita Park. The venerable Channa behaves improperly (anācāra). The bhikkhus say: “Friend Channa, do not do such a thing. It is not allowable.” Out of disrespect, he goes on doing it.",
+   "pali": "So anādariyaṃ paṭicca karotiyeva",
+   "paras": "340"
+  },
+  {
+   "text": "The bhikkhus of few wishes complain: “How can the venerable Channa show disrespect!” The Blessed One asks whether it is true, rebukes him and has the rule recited. The text gives the stock passages in short.",
+   "pali": "kathañhi nāma tvaṃ, moghapurisa, anādariyaṃ karissasi",
+   "paras": "340"
+  },
+  {
+   "text": "The rule: in disrespect, a pācittiya.",
+   "pali": "Anādariye",
+   "paras": "341"
+  },
+  {
+   "text": "“Disrespect” means two kinds of disrespect: disrespect for a person (puggalānādariya) and disrespect for the Dhamma (dhammānādariya).",
+   "pali": "dve anādariyāni – puggalānādariyañca dhammānādariyañca",
+   "paras": "342"
+  },
+  {
+   "text": "“Disrespect for a person”: being spoken to by one fully ordained with what has been laid down (paññatta), he shows disrespect, thinking: “This one is suspended (ukkhittaka), or despised, or blamed; his word will not be acted on”: a pācittiya.",
+   "pali": "ayaṃ ukkhittako vā vambhito vā garahito vā",
+   "paras": "342"
+  },
+  {
+   "text": "“Disrespect for the Dhamma”: being spoken to by one fully ordained with what has been laid down, he shows disrespect, (thinking) “How might this be lost, or perish, or disappear?”, or not wishing to train in it: a pācittiya.",
+   "pali": "taṃ vā na sikkhitukāmo anādariyaṃ karoti",
+   "paras": "342"
+  },
+  {
+   "text": "The cases. He is fully ordained: perceiving him as fully ordained, he shows disrespect: a pācittiya; in doubt: a pācittiya; perceiving him as not fully ordained: a pācittiya.",
+   "pali": "Upasampanne anupasampannasaññī anādariyaṃ karoti, āpatti pācittiyassa",
+   "paras": "343"
+  },
+  {
+   "text": "Being spoken to with what has not been laid down: “This does not lead to effacement (sallekha), to shaking off (dhutattha), to being pleasing, to dispersal (apacaya), to the arousing of energy”, he shows disrespect: a dukkaṭa. Being spoken to so by one not fully ordained, whether with what has been laid down or with what has not, he shows disrespect: a dukkaṭa.",
+   "pali": "idaṃ na sallekhāya na dhutatthāya na pāsādikatāya na apacayāya na vīriyārambhāya saṃvattatī",
+   "paras": "343"
+  },
+  {
+   "text": "He is not fully ordained: perceiving him as fully ordained: a dukkaṭa; in doubt: a dukkaṭa; perceiving him as not fully ordained: a dukkaṭa.",
+   "pali": "Anupasampanne vematiko, āpatti dukkaṭassa",
+   "paras": "343"
+  },
+  {
+   "text": "No offence: he says, “This is how our teachers learned it and questioned it”; for one who is insane, and for the first offender.",
+   "pali": "evaṃ amhākaṃ ācariyānaṃ uggaho paripucchā",
+   "paras": "344"
+  }
+ ],
+ "flow": [
+  {"step": "The occasion", "text": "Channa, told that what he does is not allowable, goes on doing it out of disrespect (§340).", "pali": "āyasmā channo anācāraṃ ācarati"},
+  {"step": "The rule", "text": "Disrespect is a pācittiya (§341).", "pali": "Anādariye"},
+  {"step": "Two kinds", "text": "Disrespect for a person, disrespect for the Dhamma, when one fully ordained speaks with what has been laid down (§342).", "pali": "upasampannena paññattena vuccamāno"},
+  {"step": "The cases", "text": "A pācittiya whatever the perception; what has not been laid down, or a speaker not fully ordained, a dukkaṭa (§343).", "pali": "Apaññattena vuccamāno"},
+  {"step": "No offence", "text": "Saying this is how his teachers learned and questioned it; the insane and the first offender (§344).", "pali": "ācariyānaṃ uggaho paripucchā"}
+ ],
+ "glossary": [
+  {"pali": "anādariya", "meaning": "disrespect (for); contemptuous (towards) (lit. no respect state)"},
+  {"pali": "anācāra", "meaning": "misconduct; wrongdoing; unsuitable behaviour"},
+  {"pali": "kappati", "meaning": "it is suitable; it is proper; it is allowable"},
+  {"pali": "puggalānādariya", "meaning": "disrespect towards a person"},
+  {"pali": "dhammānādariya", "meaning": "disrespect towards the Dhamma"},
+  {"pali": "paññatta", "meaning": "(of a rule) formulated; prescribed; decreed"},
+  {"pali": "apaññatta", "meaning": "(of a rule) not formulated; not prescribed"},
+  {"pali": "ukkhittaka", "meaning": "(vinaya) suspended monk (lit. thrown up)"},
+  {"pali": "vambhita", "meaning": "despised; disparaged; held in contempt"},
+  {"pali": "sikkhitukāma", "meaning": "wanting to practise; wishing to train"},
+  {"pali": "sallekha", "meaning": "effacing; wiping out; slowly grinding away (lit. scratching together)"},
+  {"pali": "apacaya", "meaning": "decrease; reduction; dispersal"},
+  {"pali": "vīriyārambha", "meaning": "arousing energy; making an effort"},
+  {"pali": "uggaha", "meaning": "learning; study (lit. grasping up)"},
+  {"pali": "paripucchā", "meaning": "questioning; inquiring (lit. asking all around)"}
+ ],
+ "inShort": "Spoken to by one fully ordained with what has been laid down, showing disrespect, whether for the person (he is suspended, despised or blamed) or for the Dhamma (thinking how it might be lost, perish or disappear, or not wishing to train in it), is a pācittiya, whatever one perceives. Spoken to with what has not been laid down, or by one not fully ordained, it is a dukkaṭa. Saying it is how one’s teachers learned and questioned it is no offence."
+}

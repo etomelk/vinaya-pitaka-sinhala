@@ -1,0 +1,95 @@
+{
+ "id": "7-g2",
+ "book": "pct",
+ "page": 7,
+ "section": "g2",
+ "paras": ["387", "391"],
+ "title": "2. Sappāṇakasikkhāpadaṃ",
+ "titleEnglish": "Knowingly using water with living beings in it",
+ "reviewed": true,
+ "mainIdea": "The group-of-six bhikkhus knowingly use water with living beings in it; the bhikkhus of few wishes complain, and the Blessed One rebukes them and lays down the rule: a bhikkhu who knowingly uses water with living beings in it commits a pācittiya (§387–388). The word-analysis explains “knowingly” and makes the offence fall on one who uses it knowing that it has living beings and that they will die by the use (§389); §390 grades the cases by perception and §391 lists what is no offence.",
+ "items": [
+  {
+   "text": "The Blessed One is staying at Sāvatthī, in the Jeta Grove, Anāthapiṇḍika’s park. The group-of-six bhikkhus (chabbaggiyā bhikkhū) knowingly use water with living beings in it (sappāṇaka).",
+   "pali": "chabbaggiyā bhikkhū jānaṃ sappāṇakaṃ udakaṃ paribhuñjanti",
+   "paras": "387"
+  },
+  {
+   "text": "The bhikkhus of few wishes complain; the Blessed One asks whether it is true, rebukes them as foolish men, and has the rule recited. The text gives the stock passages in short.",
+   "pali": "kathañhi nāma tumhe, moghapurisā, jānaṃ sappāṇakaṃ udakaṃ paribhuñjissatha",
+   "paras": "387"
+  },
+  {
+   "text": "The rule: whatever bhikkhu should knowingly use water with living beings in it: a pācittiya.",
+   "pali": "Yo pana bhikkhu jānaṃ sappāṇakaṃ udakaṃ paribhuñjeyya",
+   "paras": "388"
+  },
+  {
+   "text": "“Knows” means he knows it himself, or others tell him.",
+   "pali": "Jānāti nāma sāmaṃ vā jānāti, aññe vā tassa ārocenti",
+   "paras": "389"
+  },
+  {
+   "text": "Knowing “it has living beings”, knowing “they will die by the use”, he uses it: a pācittiya.",
+   "pali": "Sappāṇakanti jānanto, paribhogena marissantī",
+   "paras": "389"
+  },
+  {
+   "text": "The cases. Water with living beings, perceiving it as having living beings, he uses: a pācittiya; in doubt: a dukkaṭa; perceiving it as without living beings: no offence.",
+   "pali": "Sappāṇake vematiko paribhuñjati, āpatti dukkaṭassa",
+   "paras": "390"
+  },
+  {
+   "text": "Water without living beings (appāṇaka), perceiving it as having living beings: a dukkaṭa; in doubt: a dukkaṭa; perceiving it as without living beings: no offence.",
+   "pali": "Appāṇake sappāṇakasaññī, āpatti dukkaṭassa",
+   "paras": "390"
+  },
+  {
+   "text": "No offence: he uses it not knowing “it has living beings”; knowing “it is without living beings”; knowing “they will not die by the use”; for one who is insane, and for the first offender.",
+   "pali": "paribhogena na marissantī",
+   "paras": "391"
+  }
+ ],
+ "flow": [
+  {
+   "step": "The occasion",
+   "text": "The group-of-six bhikkhus knowingly use water with living beings in it; the bhikkhus of few wishes complain (§387).",
+   "pali": "jānaṃ sappāṇakaṃ udakaṃ paribhuñjanti"
+  },
+  {
+   "step": "The rule",
+   "text": "Knowingly using water with living beings in it: a pācittiya (§388).",
+   "pali": "jānaṃ sappāṇakaṃ udakaṃ paribhuñjeyya"
+  },
+  {
+   "step": "The words",
+   "text": "Knowing it himself or being told; the offence on knowing the beings are there and will die by the use (§389).",
+   "pali": "jānanto paribhuñjati, āpatti pācittiyassa"
+  },
+  {
+   "step": "The cases",
+   "text": "With living beings, perceived so: a pācittiya; in doubt: a dukkaṭa; without them, a dukkaṭa or no offence by perception (§390).",
+   "pali": "Sappāṇake sappāṇakasaññī paribhuñjati, āpatti pācittiyassa"
+  },
+  {
+   "step": "No offence",
+   "text": "Not knowing, knowing there are none, knowing they will not die; the insane and the first offender (§391).",
+   "pali": "ummattakassa, ādikammikassāti"
+  }
+ ],
+ "glossary": [
+  {"pali": "chabbaggiya", "meaning": "belonging to the group of six"},
+  {"pali": "sappāṇaka", "meaning": "containing living beings (lit. with breathing beings)"},
+  {"pali": "appāṇaka", "meaning": "(of water) with no living beings"},
+  {"pali": "udaka", "meaning": "water"},
+  {"pali": "paribhuñjati", "meaning": "uses; makes use of"},
+  {"pali": "paribhoga", "meaning": "use; usage"},
+  {"pali": "marati", "meaning": "dies; is killed"},
+  {"pali": "jānāti", "meaning": "knows; understands"},
+  {"pali": "sāmaṃ", "meaning": "by oneself; personally"},
+  {"pali": "āroceti", "meaning": "tells; informs; announces"},
+  {"pali": "vematika", "meaning": "doubtful; unsure; uncertain"},
+  {"pali": "ummattaka", "meaning": "mad; crazy; insane"}
+ ],
+ "inShort": "A bhikkhu who uses water knowing that it has living beings in it and that they will die by the use commits a pācittiya; in doubt, a dukkaṭa. Where the water has none, perceiving them or being in doubt is a dukkaṭa. Not knowing, knowing there are none, or knowing they will not die is no offence."
+}

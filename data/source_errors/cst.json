@@ -1053,6 +1053,40 @@
    "status": "waiting",
    "found": "2026-12-08",
    "reported": null
+  },
+  {
+   "id": "CST-063",
+   "cst": "354",
+   "file": "vin02m1.mul.xml",
+   "where": "Pācittiyapāḷi, Pācittiyakaṇḍa, Surāpānavagga §354 (page 6), the word-analysis of the Jotikasikkhāpada",
+   "given": "Aññatra tathā rūpappaccayāti",
+   "expected": "“tathārūpappaccayā” as one word, as in the rule (§353) and the same paragraph’s “tathārūpappaccayaṃ”.",
+   "note": "Shown on the page as given; the guide does not quote it.",
+   "check": {
+    "count": 1,
+    "text": "Aññatra tathā rūpappaccayā"
+   },
+   "book": "pct",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-064",
+   "cst": "371",
+   "file": "vin02m1.mul.xml",
+   "where": "Pācittiyapāḷi, Pācittiyakaṇḍa, Surāpānavagga §371 (page 6), the non-offences of the Dubbaṇṇakaraṇasikkhāpada",
+   "given": "Anāpattiādiyitvā paribhuñjati",
+   "expected": "“Anāpatti ādiyitvā paribhuñjati”, two words, as every other non-offence list opens “Anāpatti …”.",
+   "note": "Shown on the page as given; the guide does not quote it.",
+   "check": {
+    "count": 1,
+    "text": "Anāpattiādiyitvā"
+   },
+   "book": "pct",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
   }
  ]
 }
