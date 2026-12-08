@@ -1739,3 +1739,40 @@ Pārājikapāḷi's first twelve pages (text only), for your merge into `main` w
 
 **Next.** `prj`, step `text`, part 3: pages 13–18 (the saṅghādisesas Duṭṭhadosa … Kuladūsaka; the flags
 listed under text setup part 1: §406, 408, 410, 416, 430, 441, 447), reading every row's ends, not only the flagged rows.
+
+## 2026-12-08 — Pārājikapāḷi (`prj`): text, part 3 (pages 13–18)
+
+**Sources.** tipitaka-xml a397b37, tipitaka.lk ff1c05c, pitaka.lk-archive 59271ad; the data of bhi 1–15, pct 1–12 and
+prj 1–12 regenerated at the start: no change.
+
+**Built.** Pages 13–18 (`site/prj/vagga-13.html` … `-18.html`, `data/prj/`): the saṅghādisesas Duṭṭhadosa,
+Dutiyaduṭṭhadosa, Saṅghabheda, Bhedānuvattaka, Dubbaca and Kuladūsaka (§380–442, with the Saṅghādisesakaṇḍa's
+recitation formula and closing line, §442); `books.py` `built` [1–18]; the contents and home pages. Computed ledes
+until the hand-written parts.
+
+**Every row read by its ends** (the lesson of part 2): a script printed each row's first and last CST lines beside its
+first and last Buddha Jayanthi entries on all six pages; every row's ends are the same passage in both (no shift, no
+join). **Every flagged row read in both Pāli texts** (`tools/align_view.py`, a difflib listing of what differs,
+recorded in `tools/tr_spec.py`):
+- Page 14 §406 (0.77): the same wheel of views closed by “Ekekaṃ mūlaṃ kātuna cakkaṃ bandhitabbaṃ”; CST writes out
+  the statement on a thullaccaya that Buddha Jayanthi gives in short. §408 (0.77): the closing line without the
+  ordinal.
+- Page 15 §410 (0.79): the same story; CST writes out the request's praise of fewness of wishes and the monks' rebuke,
+  Buddha Jayanthi gives them with “-පෙ-”. §416 (0.70): CST's non-offence clause has “khittacittassa, vedanāṭṭassa”
+  more; Buddha Jayanthi's closing line “Paṭhamasaṅghabhedasikkhāpadaṃ niṭṭhitaṃ”.
+- Page 17 §430, page 18 §441 (0.79, 0.78): closing lines without the ordinal.
+- Pages 13 and 16: nothing flagged (page 16 §423's ending 0.65: Buddha Jayanthi's closing line
+  “Dutiyasaṅghabhedasikkhāpadaṃ” for CST's “Bhedānuvattakasikkhāpadaṃ”; read).
+
+**Checked.** `gen_text` (every CST paragraph and Buddha Jayanthi unit used once, every flagged row read);
+`check_site` BAD 0 (56 pages); `plant_test --pages=prj:13,prj:15,prj:18` 28 of 28 planted errors caught (the
+rule-heading plant skipped on a rule page, which has no list of rules to change); Playwright, pages 14, 15 and the
+contents page at 1280 and 390 px: no horizontal overflow; page 14 looked at.
+
+**New source errors.** None.
+
+**For the owner.** Nothing to decide. `autopilot` holds the whole Bhikkhunīvibhaṅga and Pācittiyapāḷi, and the
+Pārājikapāḷi's first eighteen pages (text only), for your merge into `main` when you wish.
+
+**Next.** `prj`, step `text`, part 4: pages 19–22 (the Aniyatakaṇḍa and the Nissaggiya's three vaggas, §443–662; none
+above 8,000 words), reading every row's ends, not only the flagged rows; then the hand-written parts.

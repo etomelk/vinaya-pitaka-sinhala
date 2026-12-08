@@ -298,6 +298,12 @@ below).
   and eight entries the aligner had misplaced were moved (`bjt_shift` §306, 312, 318–320, 331, 333–335). **Page 11
   §346–347 one row** (`bjt_join`, a note). `check_site` BAD 0 (50 pages), `plant_test` 29 of 29 on pages 7, 10, 11; no
   overflow at 1280 and 390 px. CST-067 logged (§306 “mātāpituraakhatañca”). Next: the text of pages 13–18.
+- **Pārājikapāḷi (`prj`): text, pages 13–18 done 2026-12-08** (autopilot): the Duṭṭhadosa … Kuladūsaka (§380–442,
+  with the Saṅghādisesakaṇḍa's recitation formula and closing line), every row's first and last entries read against
+  CST's in both Pāli texts (all the same passage: no shift, no join) and every flagged row recorded in
+  `tools/tr_spec.py` (§406, 410: CST writes out what Buddha Jayanthi gives in short; §408, 416, 430, 441: the non-offence
+  clause or the closing line). `check_site` BAD 0 (56 pages), `plant_test` 28 of 28 on pages 13, 15, 18; no overflow
+  at 1280 and 390 px. No new source errors. Next: the text of pages 19–22.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.

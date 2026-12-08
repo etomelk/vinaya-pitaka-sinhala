@@ -428,4 +428,26 @@ SPEC = {
         'read': {
             '371': 'Opening only: the same word-analysis (sārambhaṃ, aparikkamanaṃ, anārambhaṃ … saṅghādisesoti), CST writing out the list of creatures’ dwellings where Buddha Jayanthi gives it in short (“-පෙ-”); the ending alike. Read 2026-12-08.',
         }},
+    # read 2026-12-08 (autopilot, prj text part 3) with tools/align_view.py and a script printing every row's first and
+    # last entries in both Pāli texts: on pages 13–18 every row's first and last Buddha Jayanthi entries are CST's first
+    # and last lines (the story, rule, word-analysis, formulas, wheel statements, non-offence clause, closing line); no
+    # shift or join needed. Page 13 (§380–390) and page 16 (§417–423) have no flagged row.
+    ('prj', 14): {
+        'read': {
+            '406': 'Opening and ending alike: the same wheel of views (“… saṅghādisesadiṭṭhi … thullaccayadiṭṭhi … dubbhāsitadiṭṭhi hoti”) closed by “Ekekaṃ mūlaṃ kātuna cakkaṃ bandhitabbaṃ”; CST writes out the statement on a thullaccaya with its views where Buddha Jayanthi gives it in short (“-පෙ-”) within its paragraphs 5–8. Read 2026-12-08.',
+            '408': 'The same non-offence clause; the closing line “Dutiyaduṭṭhadosasikkhāpadaṃ niṭṭhitaṃ” without CST’s ordinal “navamaṃ”. Read 2026-12-08.',
+        }},
+    ('prj', 15): {
+        'read': {
+            '410': 'The same story (Devadatta announces the five points in Rājagaha … the Blessed One rebukes him), opening and ending alike; CST writes out the request with the praise of fewness of wishes and the monks’ rebuke (“anekapariyāyena vigarahitvā”) where Buddha Jayanthi gives them in short (“-පෙ-”). Read 2026-12-08.',
+            '416': 'The same non-offence clause, CST’s with two more terms (“khittacittassa, vedanāṭṭassa”); the closing line “Paṭhamasaṅghabhedasikkhāpadaṃ niṭṭhitaṃ” for CST’s “Saṅghabhedasikkhāpadaṃ niṭṭhitaṃ dasamaṃ”. Read 2026-12-08.',
+        }},
+    ('prj', 17): {
+        'read': {
+            '430': 'The same non-offence clause; the closing line “Dubbacasikkhāpadaṃ niṭṭhitaṃ” without CST’s ordinal “dvādasamaṃ”. Read 2026-12-08.',
+        }},
+    ('prj', 18): {
+        'read': {
+            '441': 'The same non-offence clause; the closing line “Kuladūsakasikkhāpadaṃ niṭṭhitaṃ” without CST’s ordinal “terasamaṃ”. Read 2026-12-08.',
+        }},
 }
