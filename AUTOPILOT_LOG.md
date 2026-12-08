@@ -373,3 +373,56 @@ be a form; §1022, where the bhikkhunīs are said to speak the bhikkhus' questio
 
 **Next.** `bhi`, step `parts`, part 3: pages 14–15 (first teach `vin_text.comm_part` the Mahāvibhaṅga commentary's
 Sekhiya and Adhikaraṇasamatha parts in `vin02a1`); then the guides.
+
+## 2026-12-08 — Bhikkhunīvibhaṅga: hand-written parts, part 3 (pages 14–15; every page now has its parts)
+
+**Sources.** tipitaka-xml 6e7f625, tipitaka.lk 8961e64 (unchanged). The data of all 15 pages regenerated: no change.
+
+**Tool change.** `vin_text.comm_part` now gives, for the bhikkhunīs' pages 14 and 15, besides the six verse lines
+(`intro`) the comment those verses point to, the Bhikkhuvibhaṅgavaṇṇanā's “7. Sekhiyakaṇḍaṃ” and “8.
+Sattādhikaraṇasamathā” in `vin02a1` (`maha_part`): labels `mintro` (its opening verse), `m576` … `m653` (57
+paragraphs under the bhikkhus' numbers, some numbers without a comment, “596-8” over three; the seven vagga headings
+and closing lines asserted in order), `mend` (the miscellany after “Sattamo vaggo.”) and, on page 15, `m655`.
+`add_sources_vin.py` cites them “Samantapāsādikā, Bhikkhuvibhaṅgavaṇṇanā, Sekhiyakaṇḍa, Parimaṇḍalavaggavaṇṇanā
+§576” (the name “Bhikkhuvibhaṅgavaṇṇanā” is the commentary's own closing line) and the verses “…,
+Bhikkhunīvibhaṅgavaṇṇanā, after the Pāṭidesanīyakaṇḍa”. The other pages' labels and all 123 earlier quotes unchanged
+(`--check` exact before the new ones were added).
+
+**Built.** Pages 14 and 15: title, lede, summary (`src/bhi/vagga-14.json`, `vagga-15.json`) and the notes band
+(`band-14.html`, four blocks; `band-15.html`, two; all **close**), 13 quotes from `tools/q/bhi14.py` and `bhi15.py`
+(136 in `sources.json`). Titles “The Chapter on the Sekhiyas (Sekhiyakaṇḍa)” and “The Seven Adhikaraṇasamathas
+(Adhikaraṇasamathā)”; ledes 149 and 145 words, summaries 30 and 26. Drafted by the lead (two short pages), from the
+whole Pāli of both pages and the whole of the labels quoted. Page 14's band says in its introduction and in every
+note that the comment quoted is the one on the bhikkhus' rules, under the bhikkhus' paragraph numbers and in words
+said of a bhikkhu: the verses (seventy-five sekhiyas, explained as in the Mahāvibhaṅga; the text itself gives no
+number); how far below the knees (§576: eight finger-breadths, the Mahāpaccarī's four when seated, more for lean
+shins or fleshy calves); “not knowing” (no release for one who has not learnt the duty of dressing; the Kurundī's
+words); which water (§653: water for use only; the flood). Page 15's band: the name and where the detail is told
+(§655), and the verses. The lede of page 15 gives literal English for four of the seven names with the Pāli beside
+each and leaves yebhuyyasikā, tassapāpiyasikā and tiṇavatthāraka in Pāli (the text explains none).
+
+**Independent review** (one fresh agent, `docs/REVIEW_BRIEF.md`; it read both pages' Pāli with the closing lines,
+the verses, the labels m576, m653, mend, m655 and every quote; each change read by the lead):
+- Summary 14: “two given in full” → “two of them given” (the first rule is itself in short, “…pe…”).
+- Bands 14 and 15, the verses: “is to be known as” → “is known to be” (“taṃ vidū”).
+- Band 14 block 2: the same comment later allows more than eight finger-breadths for one with lean shins or fleshy
+  calves, which qualifies the dukkaṭa just quoted: a sentence and the quote `SP14_02b` added.
+- Band 15: “three sentences” → “a few sentences that explain the number and the name” (the part has four; the
+  fourth, “Sesaṃ sabbattha uttānamevāti”, is not quoted); “those rules” → “those things (dhammā)”.
+- Left as they are, for the owner if he wishes: “the circles of the knees” for the singular jāṇumaṇḍalaṃ; “chapter”
+  for both the kaṇḍa (title) and the vagga (lede), the Pāli name beside each; `SP14_02` ends at “mahāpaccariyaṃ
+  vuttaṃ”, before “; evaṃ nivāsentassa pana nivāsanaṃ pamāṇikaṃ vaṭṭati”, which does not touch the claim.
+
+**Checks.** `check_site` BAD 0 (20 pages); `plant_test --pages=bhi:14,bhi:15` 17 of 17 planted errors caught;
+`add_sources_vin.py --check` exact (136 quotes; run by `check_site`); Playwright, pages 14 and 15 at 1280 and 390 px:
+no horizontal overflow, 4 and 2 blocks, 9 and 4 quotes; page 14's band looked at on a phone.
+
+**New source errors.** None. Noticed and not logged: at §1240 and §1242 CST gives the opening sentence as two lines,
+the second beginning with a capital (“Ime kho panāyyāyo sekhiyā / Dhammā uddesaṃ āgacchanti.”), where §1228 has one
+line; it may be the edition's layout.
+
+**For the owner.** Nothing to decide. Every page of the Bhikkhunīvibhaṅga now has its text, title, lede, summary and
+notes; the guides and the maps are still to come (the maps on the site are page 1's).
+
+**Next.** `bhi`, step `guides`, part 1: `data/divisions/bhi.json` for the rest of the book (page 1 has its four),
+then up to 30 guides from page 2 on; the dictionary credit on `site/credits.html` if it is still missing.

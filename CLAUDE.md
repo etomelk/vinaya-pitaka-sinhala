@@ -99,7 +99,16 @@ below).
   Page 12 is titled by CST's own heading, “The Chapter on Sunshade and Sandals (Chattupāhanavagga)”; its band quotes
   page 4's §793 (`BHI4_793_BHI12`) for the kaṇḍa's count of 166. The commentary's “khuddaka” (its name for the
   Pācittiyas) is “the minor rules (khuddaka)” in the bands: `check_site` refuses the capitalised word. CST-017–019
-  logged. Next: pages 14–15.
+  logged.
+- **Bhikkhunīvibhaṅga: hand-written parts done 2026-12-08** (autopilot): pages 14–15 (“The Chapter on the Sekhiyas
+  (Sekhiyakaṇḍa)”, “The Seven Adhikaraṇasamathas (Adhikaraṇasamathā)”; quotes `tools/q/bhi14.py`, `bhi15.py`, 13
+  quotes, 136 in all; four and two blocks, all **close**; drafted by the lead, reviewed by a fresh agent, 6 changes),
+  so all 15 pages have their title, lede, summary and band. The Bhikkhunīvibhaṅgavaṇṇanā has no part on these two
+  pages, so their bands quote the comment its verses point to, the Bhikkhuvibhaṅgavaṇṇanā's Sekhiyakaṇḍa and
+  Sattādhikaraṇasamathā in `vin02a1`: `vin_text.comm_part` gives it as the labels `mintro`, `m576` … `m653`, `mend`
+  (page 14) and `m655` (page 15), **under the bhikkhus' paragraph numbers**, cited “Samantapāsādikā,
+  Bhikkhuvibhaṅgavaṇṇanā, Sekhiyakaṇḍa, Parimaṇḍalavaggavaṇṇanā §576”; the notes say whose rule the comment is on.
+  A second or third quote from one paragraph of a page is keyed `BHI14_1240b_BHI14`. Next: the guides.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -266,6 +275,6 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
 ## Next
 
 1. The owner merges `autopilot` into `main` when he wants its pages published.
-2. The autopilot: the Bhikkhunīvibhaṅga's hand-written parts (pages 2–13 done; then 14–15), then its guides
-   and maps, and on through the sets.
+2. The autopilot: the Bhikkhunīvibhaṅga's guides (its text and hand-written parts are done), then its maps, and on
+   through the sets.
 3. Source errors waiting: CST-001–019, TLK-001–003.

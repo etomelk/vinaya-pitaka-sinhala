@@ -45,6 +45,7 @@ def region(file, where):
             if ('a', book, n) not in _c: _c['a', book, n] = vin_text.comm_part(book, n)
             P = _c['a', book, n]
             if label not in P['parts']: sys.exit(f'{file} {where}: no such label (labels: {P["order"]})')
+            if label in P.get('cite', {}): return flat(P['parts'][label]), P['cite'][label]
             rule = P['rule'].get(label)
             cite = f'{COMM_NAME[file]}, {COMM_BOOK[book]}, ' + (re.sub(r'^\d+(?:-\d+)*\. ', '', rule) + f' §{label.replace("-", "–")}' if rule
                                                            else cst_vin.clean_name(P['head']) + ('' if label == 'intro' else ', the close'))

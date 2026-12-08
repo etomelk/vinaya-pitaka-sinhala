@@ -11,6 +11,8 @@ chapter heading of the same number as the mūla's to its next chapter heading. I
   'intro'     what stands before the first numbered paragraph (opening verses, the first rule's heading)
   '<label>'   a numbered paragraph with the unnumbered paragraphs after it, up to the next number or rule heading
   'end'       what stands after the last rule's own closing line (the comment on the kaṇḍa's recitation formula)
+  'm…'        on the bhikkhunīs' pages 14 and 15 only: the Bhikkhuvibhaṅgavaṇṇanā's comment on the bhikkhus' Sekhiyas
+              and Adhikaraṇasamathā, by the bhikkhus' paragraph numbers (see maha_part)
 and 'rule' gives, for each label, the rule heading it stands under ("1. Paṭhamapārājikasikkhāpadavaṇṇanā").
 """
 import os, re, sys
@@ -37,6 +39,64 @@ BHI_LAST = '5. Pāṭidesanīyakaṇḍaṃ (bhikkhunīvibhaṅgavaṇṇanā)'
 BHI_END = 'Pāṭidesanīyakaṇḍaṃ niṭṭhitaṃ.'
 BHI_CLOSE = 'Samantapāsādikāya vinayasaṃvaṇṇanāya'
 
+# The comment those verses point to (read 2026-12-08): the Bhikkhuvibhaṅgavaṇṇanā's "7. Sekhiyakaṇḍaṃ" (an opening
+# verse after the first vagga's heading; paragraphs with the bhikkhus' numbers 576–653, some numbers without a comment,
+# "596-8" over three; each vagga closed "Paṭhamo vaggo." …; after "Sattamo vaggo." a miscellany on the rules' origins)
+# and its "8. Sattādhikaraṇasamathā" (one paragraph, 655). They are the labels 'm…' of the bhikkhunīs' pages 14 and
+# 15: 'mintro', 'm576' … 'm653', 'mend'; 'm655'. The numbers are the Mahāvibhaṅga's, not the page's.
+MAHA_SEKH, MAHA_SEKH_END, MAHA_ADHI, MAHA_ADHI_END = ('7. Sekhiyakaṇḍaṃ', 'Sekhiyavaṇṇanā niṭṭhitā.', '8. Sattādhikaraṇasamathā',
+                                                      'Samantapāsādikāya vinayasaṃvaṇṇanāya')
+MAHA_VHEAD = re.compile(r'^(\d)\. (\S+vaggavaṇṇanā)$')
+MAHA_VEND = re.compile(r'^\S+ vaggo\.$')
+MAHA_NAME = 'Samantapāsādikā, Bhikkhuvibhaṅgavaṇṇanā'
+
+def maha_part(L, k, P):
+    """Adds the Bhikkhuvibhaṅgavaṇṇanā's Sekhiya (k = 6) or Adhikaraṇasamatha (k = 7) part to P, labels 'm…'."""
+    for h in (MAHA_SEKH, MAHA_ADHI):
+        if L.count(h) != 1: sys.exit(f'vin02a1: the heading "{h}" stands {L.count(h)} times')
+    if k == 7:
+        a = L.index(MAHA_ADHI); b = L.index(MAHA_ADHI_END, a)
+        body = [x for x in L[a + 1:b] if x.strip()]
+        m = NUM.match(body[0]) if len(body) == 1 else None
+        if not m or m.group(1) != '655': sys.exit('vin02a1: the Sattādhikaraṇasamathā part is not the one paragraph 655')
+        P['parts']['m655'] = m.group(2); P['order'].append('m655')
+        P['cite']['m655'] = f'{MAHA_NAME}, Sattādhikaraṇasamathā §655'
+        return P
+    a = L.index(MAHA_SEKH); b = L.index(MAHA_SEKH_END, a)
+    if b > L.index(MAHA_ADHI): sys.exit('vin02a1: the Sekhiya part does not end before the Adhikaraṇasamathā')
+    cur, vh, nv, ended = 'mintro', None, 0, 0
+    parts = {'mintro': []}; order = ['mintro']
+    for x in L[a + 1:b]:
+        if not x.strip(): continue
+        m = MAHA_VHEAD.match(x)
+        if m:
+            nv += 1
+            if int(m.group(1)) != nv or (nv > 1 and ended != nv - 1): sys.exit(f'vin02a1: the Sekhiya vagga headings are out of order at "{x}"')
+            vh = m.group(2); continue
+        if MAHA_VEND.match(x):
+            ended += 1
+            if ended != nv: sys.exit(f'vin02a1: a vagga closing line out of place: "{x}"')
+            cur = 'mend' if nv == 7 else None
+            if cur: parts[cur] = []; order.append(cur)
+            continue
+        m = NUM.match(x)
+        if m:
+            if cur == 'mend': sys.exit('vin02a1: a number after the seventh vagga\'s closing line')
+            cur = 'm' + m.group(1)
+            if cur in parts: sys.exit(f'vin02a1: the number {cur} twice')
+            parts[cur] = [m.group(2)]; order.append(cur)
+            P['cite'][cur] = f'{MAHA_NAME}, Sekhiyakaṇḍa, {vh} §{m.group(1).replace("-", "–")}'
+        elif cur is None:
+            sys.exit(f'vin02a1: text between a vagga heading and its first number: {x[:50]}')
+        else:
+            parts[cur].append(x)
+    if nv != 7 or ended != 7: sys.exit(f'vin02a1: {nv} Sekhiya vagga headings, {ended} closing lines (7 expected)')
+    P['cite']['mintro'] = f'{MAHA_NAME}, Sekhiyakaṇḍa, the opening verse'
+    P['cite']['mend'] = f'{MAHA_NAME}, Sekhiyakaṇḍa, the close'
+    for kx in order: P['parts'][kx] = '\n'.join(parts[kx])
+    P['order'] += order
+    return P
+
 def comm_part(book, n):
     cfg = BOOKS[book]
     C = cst_vin.chapters(book)
@@ -46,7 +106,9 @@ def comm_part(book, n):
     L = cstq_lines.lines(cfg['cst_a'])
     if book == 'bhi' and k > 5:
         i = L.index(BHI_LAST); a = L.index(BHI_END, i); b = L.index(BHI_CLOSE, a)
-        return {'parts': {'intro': '\n'.join(x for x in L[a + 1:b] if x.strip())}, 'rule': {}, 'order': ['intro'], 'head': None}
+        P = {'parts': {'intro': '\n'.join(x for x in L[a + 1:b] if x.strip())}, 'rule': {}, 'order': ['intro'], 'head': None,
+             'cite': {'intro': 'Samantapāsādikā, Bhikkhunīvibhaṅgavaṇṇanā, after the Pāṭidesanīyakaṇḍa'}}
+        return maha_part(L, k, P)
     h = comm_head(book, C[k - 1][0])
     hs = [i for i, x in enumerate(L) if x == h]
     if len(hs) != 1:
