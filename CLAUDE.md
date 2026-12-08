@@ -87,6 +87,12 @@ below).
   both read whole in both Pāli texts all the same (a comment in `tools/tr_spec.py`). `check_site` BAD 0 (20 pages),
   `plant_test` 17 of 17 on pages 14, 15; no overflow at 1280 and 390 px. No new source errors. Next: the hand-written
   parts, pages 2–7.
+- **Bhikkhunīvibhaṅga: hand-written parts, pages 2–7 done 2026-12-08** (autopilot): titles, ledes, summaries and
+  bands (`src/bhi/`, quotes `tools/q/bhi2.py` … `bhi7.py`, 55 quotes; four blocks a page, all **close**), drafted by
+  four agents and reviewed by three fresh ones (41 changes; the lead 4 more). Vagga pages are titled “The Chapter on
+  Garlic (Lasuṇavagga)” …; a vagga page's own text is cited “Bhikkhunīvibhaṅga, Lasuṇavagga §795”
+  (`add_sources_vin.py`). CST-004–016 logged (misprints in `vin02m1`). `gen_maps.py bhi` stops since page 2 was built
+  (`maps_bhi.WHO` is page 1's): the maps stay page 1's until the book's maps run. Next: pages 8–13.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -253,6 +259,6 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
 ## Next
 
 1. The owner merges `autopilot` into `main` when he wants its pages published.
-2. The autopilot: the Bhikkhunīvibhaṅga's hand-written parts (its text is done, all 15 pages), then its guides and
-   maps, and on through the sets.
-3. Source errors waiting: CST-001–003, TLK-001–003.
+2. The autopilot: the Bhikkhunīvibhaṅga's hand-written parts (pages 2–7 done; 8–13, then 14–15), then its guides
+   and maps, and on through the sets.
+3. Source errors waiting: CST-001–016, TLK-001–003.

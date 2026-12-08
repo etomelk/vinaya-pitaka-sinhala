@@ -10,18 +10,16 @@
  ],
  "book": "bhi",
  "step": "parts",
- "part": 1,
+ "part": 2,
  "next_pages": [
-  2,
-  3,
-  4,
-  5,
-  6,
-  7
+  8,
+  9,
+  10,
+  11,
+  12,
+  13
  ],
  "status": "running",
- "note": "2026-12-08: text part 3 done, pages 14-15 built; the Bhikkhunīvibhaṅga's text is complete, all 15 pages (check_site BAD 0). Next: hand-written parts, part 1, pages 2-7 (title, lede, summary, notes band; docs/BRIEF.md, independent review). Pages 14-15 have no commentary part of their own (AUTOPILOT_LOG.md 2026-12-08, first entry): vin_text.comm_part must first be taught the Mahāvibhaṅga commentary's Sekhiya and Adhikaraṇasamatha parts in vin02a1 when their turn comes.",
- "lock": {
-  "since": "2026-12-08T05:42:12Z"
- }
+ "note": "2026-12-08: hand-written parts, part 1 done: pages 2-7 have title, lede, summary and notes band (55 quotes; independent review; check_site BAD 0). Next: hand-written parts, part 2, pages 8-13. Then part 3, pages 14-15, which have no commentary part of their own: vin_text.comm_part must first be taught the Mahāvibhaṅga commentary's Sekhiya and Adhikaraṇasamatha parts in vin02a1. gen_maps.py bhi stops since page 2 was built (maps_bhi.WHO covers page 1 only): for the maps run.",
+ "lock": null
 }

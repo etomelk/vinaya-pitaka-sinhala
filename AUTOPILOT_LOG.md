@@ -245,3 +245,69 @@ Playwright, pages 14 and 15 at 1280 and 390 px: no horizontal overflow; both loo
 notes or guides yet); merging can wait until the book is finished.
 
 **Next.** `bhi`, step `parts`, part 1: the hand-written parts of pages 2–7.
+
+## 2026-12-08 — Bhikkhunīvibhaṅga: hand-written parts, part 1 (pages 2–7)
+
+**Sources.** tipitaka-xml 6e7f625, tipitaka.lk 8961e64 (unchanged). The data of all 15 pages regenerated: no change.
+
+**Built.** For pages 2–7 the English title, lede and summary (`src/bhi/vagga-2.json` … `vagga-7.json`) and the notes
+band (`src/bhi/band-2.html` … `band-7.html`: four blocks each, all labelled **close**), with 55 quotes copied by
+`tools/add_sources_vin.py` from `tools/q/bhi2.py` … `bhi7.py` (64 in `sources.json`). Titles: “The Chapter on the
+Saṅghādisesas (Saṅghādisesakaṇḍa)”, “The Chapter on the Nissaggiya Pācittiyas (Nissaggiyakaṇḍa)”, “The Chapter on
+Garlic (Lasuṇavagga)”, “… on Darkness (Andhakāravagga)”, “… on Nakedness (Naggavagga)”, “… on Lying Down
+(Tuvaṭṭavagga)”. Ledes 149–150 words, summaries 29–30. Drafted by four agents from `docs/BRIEF.md`, each reading the
+whole page's Pāli and commentary. The bands' points: page 2 the lawsuit and its conclusion, asking for protection
+without naming anyone, going on foot, why seventeen saṅghādisesas (9 + 8 against the chapter's 6 + 4); page 3 not
+even one day for a bowl, the fourth rule's non-offences, the worth of a kaṃsa, why thirty; page 4 which garlic, the
+offence for standing by, raw grain, what dancing, singing and music are; page 5 not looking for privacy, the second
+step, sitting and lying counted, cursing; page 6 whose robe was stolen, the task laid aside, five robes, which
+removal of the kathina; page 7 one spread and cover, counting discomfort, many doors, five or six yojanas.
+
+**Tool change.** `add_sources_vin.py` cites a vagga page's own text as “Bhikkhunīvibhaṅga, Lasuṇavagga §795” (it had
+kept CST's “-vaggo”); page 1's citations unchanged.
+
+**Independent reviews** (three fresh agents, `docs/REVIEW_BRIEF.md`, each reading the whole Pāli of its two pages;
+every changed or doubtful point read by the lead against the Pāli or the quote):
+- Pages 2–3, 16 changes: “the Buddha being at Sāvatthī” (rule 2's story opens at Vesālī); “knowingly” added to rule
+  2; rule 7 is what she declares when angry, not a renunciation; page 3's persons said of both rules they belong to;
+  the three rules that add “what she herself asked for” said; rules 11–12 “procures, by asking”; the summary of page
+  3 rewritten; band 2 names the Mahāvibhaṅga's rules by the commentary's own words (sañcaritta, duṭṭhadosa); band 3
+  glosses aññadatthika from §760; the rest shortenings.
+- Pages 4–5, 16 changes: rule 3 “consenting to the contact” (§804); rule 4 “use …, explained as inserting even a
+  lotus leaf” (§808); rule 5 “two joints of two fingers” and Mahāpajāpati no longer named where the other rules name
+  the offender; “or” for “and” in the raw-grain rule; page 5's persons said of every rule they belong to; rule 7
+  “after sunset, unasked”; the summary's “three on families’ seats”; band 4 block 4 keeps sādhukīḷita in Pāli and
+  adds the pot-drum; band 5 blocks 3–4 say under which word the commentary speaks, and block 4's oath words follow
+  the quote's verb forms.
+- Pages 6–7, 9 changes: “not given or without asking” (§904); “the group’s” (§909); band 6 block 3 no longer says
+  “all” and “here”; band 7: “those who lie down”, “lines (pada)”, the pācittiya of one ordered once left without a
+  subject, “after inviting (pavāretvā)”.
+- The lead, 4 wordings: page 3 rule 3 “takes her own back” (§744 “sakaṃ paccāhara”); page 5 rule 7 “on bedding she
+  spreads” (§865); page 2's summary “to food from a desirous man” (it had passed over rule 6); page 3's last sentence
+  shortened. Checked by script against the pages' data: where each rule's occasion is set, and every person a lede
+  names (page 6: six occasions name Thullanandā).
+- Left as readings, for the owner if he wishes: “make another complain over something wrongly grasped” (§870: the
+  text does not settle who complains); “asks about a relative” (§841 ñātiṃ pucchati); “courtesans” (§883 vesiyā);
+  “held risky and dangerous” (§962); page 2's lede leaves out rule 2's exception “aññatra kappā” for want of room.
+- Page 7 §952 carries the edition's own note on the offence for ordering another to throw a bhikkhunī out; neither
+  the lede nor the band states that offence, and the quote passes over the clause.
+
+**Checks.** `check_site` BAD 0 (20 pages); `plant_test --pages=bhi:2,bhi:4` 22 of 22 planted errors caught;
+`add_sources_vin.py --check` exact (64 quotes); Playwright, pages 2–7 at 1280 and 390 px: no horizontal overflow,
+the band present on each; page 4 looked at (top and band).
+
+**New source errors.** CST-004–016, all in `vin02m1`, each counted once in the file and none inside a quote: §719
+“saṅghādisessa”, §729 “Viciccathāyye”, §743 “ārācesuṃ”, §704 “Iṅghaṃ, ayye”, §788 “bhagavāti’’”, §848
+“tiracchāgatamanussaviggahena”, §869 “sakkacaṃ”, §875 “pācittiyya” (in the rule), §966 “pācattiya” (in the rule),
+§913 “Dhammikonāma”, §931 “anisaṃsaṃ”, §957 “vivekaññevabhaginiyā”, §730 “sahavatthujjhācārā”. Noticed and not
+logged (quotation marks without a partner at §688, 706, 740, 810 and in the commentary on §679 and §815; the
+commentary's “aṭṭakārikā” beside “aḍḍakārikā”, which may be a spelling; a missing comma at §866; §795
+“paṭiggaṇhā’’ti”; §707; the commentary's “akusalakammaṃ” on §879).
+
+**For the owner.**
+- `python3 tools/gen_maps.py bhi` stops with a KeyError since page 2 was built: `maps_bhi.py`'s hand-read table of
+  the occasions' persons (`WHO`) covers page 1 only. The two maps on the site are therefore still page 1's, as
+  `CLAUDE.md` says; they are extended at the book's maps run. Nothing else to decide.
+
+**Next.** `bhi`, step `parts`, part 2: pages 8–13; then pages 14–15 (first teach `vin_text.comm_part` the
+Mahāvibhaṅga commentary's Sekhiya and Adhikaraṇasamatha parts).

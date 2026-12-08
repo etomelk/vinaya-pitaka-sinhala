@@ -50,6 +50,227 @@
    "status": "waiting",
    "found": "2026-12-07",
    "reported": null
+  },
+  {
+   "id": "CST-004",
+   "book": "bhi",
+   "cst": "719",
+   "file": "vin02m1.mul.xml",
+   "where": "Bhikkhunīvibhaṅga, Saṅghādisesakaṇḍa §719 (page 2)",
+   "given": "Dhammakamme dhammakammasaññā na paṭinissajjati, āpatti saṅghādisessa. Dhammakamme vematikā na paṭinissajjati,",
+   "expected": "“saṅghādisesassa”, as in every other case of the paragraph. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; not quoted in the notes.",
+   "check": {
+    "count": 1,
+    "text": "saṅghādisessa"
+   },
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-005",
+   "book": "bhi",
+   "cst": "729",
+   "file": "vin02m1.mul.xml",
+   "where": "Bhikkhunīvibhaṅga, Saṅghādisesakaṇḍa §729 (page 2)",
+   "given": "bhikkhunisaṅghassa vihesikā, aññamaññissā vajjappaṭicchādikā. Viciccathāyye. Vivekaññeva bhaginīnaṃ saṅgho vaṇṇetī’’ti.",
+   "expected": "“Viviccathāyye”, as the rule (§728) and the rest of the paragraph have it. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; not quoted in the notes.",
+   "check": {
+    "count": 1,
+    "text": "Viciccathāyye"
+   },
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-006",
+   "book": "bhi",
+   "cst": "743",
+   "file": "vin02m1.mul.xml",
+   "where": "Bhikkhunīvibhaṅga, Nissaggiyakaṇḍa §743 (page 3)",
+   "given": "etamatthaṃ ārocesuṃ. Bhikkhū bhagavato etamatthaṃ ārācesuṃ…pe… saccaṃ kira, bhikkhave, thullanandā",
+   "expected": "“ārocesuṃ”, as in the sentence before it. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; not quoted in the notes.",
+   "check": {
+    "count": 1,
+    "text": "ārācesuṃ"
+   },
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-007",
+   "book": "bhi",
+   "cst": "704",
+   "file": "vin02m1.mul.xml",
+   "where": "Bhikkhunīvibhaṅga, Saṅghādisesakaṇḍa §704 (page 2)",
+   "given": "avassuto vā anavassuto vā, yato tvaṃ anavassutā. Iṅghaṃ, ayye, yaṃ te eso purisapuggalo deti khādanīyaṃ",
+   "expected": "“Iṅgha, ayye”, as the same speech reads in the rule and its analysis (§705–706). A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; not quoted in the notes.",
+   "check": {
+    "count": 1,
+    "text": "Iṅghaṃ, ayye"
+   },
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-008",
+   "book": "bhi",
+   "cst": "788",
+   "file": "vin02m1.mul.xml",
+   "where": "Bhikkhunīvibhaṅga, Nissaggiyakaṇḍa §788 (page 3)",
+   "given": "khomaṃ viññāpetīti (viññāpesīti (ka.))? ‘‘Saccaṃ, bhagavāti’’. Vigarahi buddho bhagavā…pe… kathañhi",
+   "expected": "“‘‘Saccaṃ, bhagavā’’ti.”, the closing quotation mark before “ti”, as elsewhere. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; not quoted in the notes.",
+   "check": {
+    "count": 1,
+    "text": "bhagavāti’’"
+   },
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-009",
+   "book": "bhi",
+   "cst": "848",
+   "file": "vin02m1.mul.xml",
+   "where": "Bhikkhunīvibhaṅga, Andhakāravaggo §848 (page 5)",
+   "given": "dukkaṭassa. Yakkhena vā petena vā paṇḍakena vā tiracchāgatamanussaviggahena vā saddhiṃ santiṭṭhati vā sallapati",
+   "expected": "“tiracchānagatamanussaviggahena”, as in §840, 844 and 852. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; not quoted in the notes.",
+   "check": {
+    "count": 1,
+    "text": "tiracchāgatamanussaviggahena"
+   },
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-010",
+   "book": "bhi",
+   "cst": "869",
+   "file": "vin02m1.mul.xml",
+   "where": "Bhikkhunīvibhaṅga, Andhakāravaggo §869 (page 5)",
+   "given": "bhikkhuniyo etadavoca – ‘‘ayaṃ maṃ, ayye, bhikkhunī sakkacaṃ upaṭṭheti, imissāhaṃ cīvaraṃ dassāmī’’ti.",
+   "expected": "“sakkaccaṃ”, as elsewhere in the same paragraph. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; not quoted in the notes.",
+   "check": {
+    "count": 1,
+    "text": "sakkacaṃ"
+   },
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-011",
+   "book": "bhi",
+   "cst": "875",
+   "file": "vin02m1.mul.xml",
+   "where": "Bhikkhunīvibhaṅga, Andhakāravaggo §875 (page 5)",
+   "given": "vā nirayena vā brahmacariyena vā abhisapeyya, pācittiyya’’nti.",
+   "expected": "“pācittiya’’nti”, as in every other rule. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; not quoted in the notes.",
+   "check": {
+    "count": 1,
+    "text": "pācittiyya"
+   },
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-012",
+   "book": "bhi",
+   "cst": "966",
+   "file": "vin02m1.mul.xml",
+   "where": "Bhikkhunīvibhaṅga, Tuvaṭṭavaggo §966 (page 7)",
+   "given": "sāsaṅkasammate sappaṭibhaye asatthikā cārikaṃ careyya, pācattiya’’nti.",
+   "expected": "“pācittiya’’nti”, as in every other rule. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; not quoted in the notes.",
+   "check": {
+    "count": 1,
+    "text": "pācattiya"
+   },
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-013",
+   "book": "bhi",
+   "cst": "913",
+   "file": "vin02m1.mul.xml",
+   "where": "Bhikkhunīvibhaṅga, Naggavaggo §913 (page 6)",
+   "given": "bhikkhunīti…pe… ayaṃ imasmiṃ atthe adhippetā bhikkhunīti. Dhammikonāma cīvaravibhaṅgo samaggo bhikkhunisaṅgho",
+   "expected": "“Dhammiko nāma”, two words, as in §929. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; not quoted in the notes.",
+   "check": {
+    "count": 1,
+    "text": "Dhammikonāma"
+   },
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-014",
+   "book": "bhi",
+   "cst": "931",
+   "file": "vin02m1.mul.xml",
+   "where": "Bhikkhunīvibhaṅga, Naggavaggo §931 (page 6)",
+   "given": "Anāpatti anisaṃsaṃ dassetvā paṭibāhati, ummattikāya, ādikammikāyāti.",
+   "expected": "“ānisaṃsaṃ dassetvā”, with a long ā, as in §910, 915 and 924. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; not quoted in the notes.",
+   "check": {
+    "count": 1,
+    "text": "Anāpatti anisaṃsaṃ"
+   },
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-015",
+   "book": "bhi",
+   "cst": "957",
+   "file": "vin02m1.mul.xml",
+   "where": "Bhikkhunīvibhaṅga, Tuvaṭṭavaggo §957 (page 7)",
+   "given": "vihari gahapatināpi gahapatiputtenapi. Viviccāyye; vivekaññevabhaginiyā saṅgho vaṇṇetī’’ti. Dutiyampi vattabbā.",
+   "expected": "“vivekaññeva bhaginiyā”, two words, as in the first admonition of the same paragraph. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; not quoted in the notes.",
+   "check": {
+    "count": 1,
+    "text": "vivekaññevabhaginiyā"
+   },
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-016",
+   "book": "bhi",
+   "cst": "730",
+   "file": "vin02m1.mul.xml",
+   "where": "Bhikkhunīvibhaṅga, Saṅghādisesakaṇḍa §730 (page 2)",
+   "given": "Yāvatatiyakanti yāvatatiyaṃ samanubhāsanāya āpajjati, na sahavatthujjhācārā. Nissāraṇīyanti saṅghamhā nissārīyati.",
+   "expected": "“saha vatthujjhācārā”, two words, as elsewhere in the paragraph. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; not quoted in the notes.",
+   "check": {
+    "count": 1,
+    "text": "sahavatthujjhācārā"
+   },
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
   }
  ]
 }
