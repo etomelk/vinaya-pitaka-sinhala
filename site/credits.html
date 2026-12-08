@@ -179,6 +179,11 @@ body{margin:0}
       </article>
 
   <article>
+    <h2>Study guides · dictionary</h2>
+    <p>The word lists of the study guides take their headwords and meanings from the <b>Digital Pāḷi Dictionary</b> of Bodhirasa Bhikkhu (<a href="https://digitalpalidictionary.github.io">digitalpalidictionary.github.io</a>, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>); the guides’ word lists are shared under the same licence.</p>
+  </article>
+
+  <article>
     <h2>Fonts</h2>
     <p>Noto Serif Sinhala and Spectral, under the SIL Open Font License, served by Google Fonts.</p>
   </article>
@@ -209,7 +214,7 @@ body{margin:0}
   /* a sutta page remembers where the reader is (the paragraph row at the top of the screen) */
   var m=/([a-z]+)\/((?:text|vagga|sutta)-\d+\.html)$/.exec(location.pathname);
   if(m){
-    var K="kn-last-read",arts=document.querySelectorAll(".row[id^='p']"),h1=document.querySelector("h1"),
+    var K="vp-last-read",arts=document.querySelectorAll(".row[id^='p']"),h1=document.querySelector("h1"),
         bk=document.querySelector(".site-bar .toc .bk"),t=null;
     function save(){t=null;var id="",y=document.querySelector(".site-bar");y=y?y.getBoundingClientRect().bottom+8:60;
       for(var i=0;i<arts.length;i++){var r=arts[i].getBoundingClientRect();if(r.bottom>y){id=arts[i].id;break;}}

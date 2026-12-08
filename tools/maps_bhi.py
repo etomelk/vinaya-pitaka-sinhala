@@ -11,12 +11,13 @@ import re
 from translit import translit as T
 import cst_vin
 
-# (page, rule's first §): the persons the occasion names, read 2026-12-07
+# (page, rule's first §): the persons the occasion turns on (our choice among those its first paragraph names;
+# each asserted to stand there in this form), read 2026-12-07
 WHO = {(1, '656'): ['sundarīnandā', 'sāḷho migāranattā'], (1, '664'): ['thullanandā', 'sundarīnandā'],
        (1, '668'): ['thullanandā', 'ariṭṭhaṃ bhikkhuṃ'], (1, '674'): ['chabbaggiyā bhikkhuniyo']}
 FRAME = [('The occasion opens at Sāvatthī', 'Tena samayena buddho bhagavā sāvatthiyaṃ viharati'),
          ('The rule is handed down for recitation', 'bhikkhuniyo imaṃ sikkhāpadaṃ uddisantu'),
-         ('“This one too” is explained by the earlier ones', 'Ayampīti purimāyo upādāya vuccati'),
+         ('“This one too” is said with reference to the earlier ones', 'Ayampīti purimāyo upādāya vuccati'),
          ('What is no offence', 'Anāpatti'),
          ('The rule’s own closing line', 'samattaṃ')]
 CSS = """
@@ -77,7 +78,7 @@ def master(book, SU, G):
     closing = []
     for s in SU:
         end = ' '.join(s['data']['end']['pali'])
-        m = re.search(r'Uddiṭṭhā kho, ayyāyo, (\S+) (\S+) dhammā', end)
+        m = re.search(r'Uddiṭṭhā kho, ayyāyo, (\S+(?: \S+){1,3}?) dhammā', end)
         if m:
             closing.append(f'<tr><td class="n">{s["mn"]}</td><td><a href="{s["href"]}">{esc(s["si"])}</a></td>'
                            f'<td><span class="rf" lang="pi">{esc(T(m.group(0)))}</span></td>'
@@ -90,11 +91,11 @@ def master(book, SU, G):
   {G.FLAG}
   <div class="eyebrow"><span>Vinaya Piṭaka</span><span class="dot">·</span><span>{cfg["pa"]}</span><span class="dot">·</span><span>Master map</span></div>
   <h1>{cfg["si"]}</h1>
-  <p class="note">The book at a glance: its training rules one by one, as the Chaṭṭha Saṅgāyana edition gives them. Every number is counted from the edition and every Pāli word is copied from it by script.{G.scope(cfg, SU)}</p>
+  <p class="note">The book at a glance: its training rules one by one, as the Chaṭṭha Saṅgāyana edition gives them. Every number is counted from the edition and every Pāli word is checked against it by script.{G.scope(cfg, SU)}</p>
 </header>
 
 <section aria-labelledby="t-title"><h2 id="t-title">The rules</h2>
-<p class="note">Words are the edition’s, without its variant notes. “Named” is the name the rule itself gives the offender, its last word. “Occasion” gives the persons the rule’s first paragraph names. The simile is the one in the rule’s explanation of “pārājikā hoti”.</p>
+<p class="note">Words are counted from the edition’s text. “Named” is the name the rule itself gives the offender, its last word. “Occasion” gives the persons the occasion turns on, in the forms the rule’s first paragraph has them; it may name others too (our choice). The simile is the one in the rule’s explanation of “pārājikā hoti”.</p>
 <div class="tw"><table class="kt"><thead><tr><th scope="col">Page</th><th scope="col">Rule</th><th scope="col">CST</th><th scope="col">Words</th><th scope="col">Named</th><th scope="col">Occasion</th><th scope="col">Simile</th></tr></thead>
 <tbody>{"".join(rows)}</tbody></table></div></section>
 
@@ -104,7 +105,7 @@ def master(book, SU, G):
 <tbody>{"".join(frows)}</tbody></table></div></section>
 {f"""
 <section aria-labelledby="c-title"><h2 id="c-title">The closing formula’s count</h2>
-<p class="note">A chapter closes with a recitation formula that states how many rules have been recited; beside it, the number of rules the chapter itself sets out under its own headings.</p>
+<p class="note">Where a chapter closes with a recitation formula that states a number of rules, the formula stands here beside the number of rules the chapter itself sets out under its own headings. Where the two differ, the page’s notes say what the commentary makes of it.</p>
 <div class="tw"><table class="kt"><thead><tr><th scope="col">Page</th><th scope="col">Chapter</th><th scope="col">The formula</th><th scope="col">Rules set out</th></tr></thead>
 <tbody>{"".join(closing)}</tbody></table></div></section>""" if closing else ""}
 </div>

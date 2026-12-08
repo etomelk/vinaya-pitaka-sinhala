@@ -29,7 +29,19 @@ directory `site`, no build command) when there are pages on `main`.
   writes out and BJT gives in short (“-පෙ-”). Contents page, home page, credits page. `check_site` BAD 0; `plant_test` 11 of 11 planted errors
   caught (the footnote plant skipped: this page's Sinhala has no footnote mark, so that path is not yet exercised).
   Screenshots at 1280 and 390 px: no horizontal overflow. CST-001 logged.
-- **The layout is not yet approved.** Nothing else is built until the owner approves it.
+- **The layout is approved** (owner, 2026-12-07: "I'm good with the layout").
+- **Page 1 is finished** (2026-12-07): English title, lede (149 words) and summary (`src/bhi/vagga-1.json`); the
+  notes band (`src/bhi/band-1.html`: four blocks, all **close**, nine quotes copied by `tools/add_sources_vin.py`
+  from `tools/q/bhi1.py`, six from the Samantapāsādikā `vin02a1`, three from the text itself); four study guides, one
+  per rule (`data/divisions/bhi.json`, `data/breakdowns/bhi/1/g1`–`g4.json`, `reviewed: true`); the master map and
+  the map of the notes (`tools/gen_maps.py`, `tools/maps_bhi.py`; they cover the one page built). Three independent
+  reviews by fresh agents (lede and band: 6 changes; guides: 9 changes; maps: 2 errors and 4 wordings changed), every
+  changed or flagged point read by the lead (`AUTOPILOT_LOG.md`). CST-002, CST-003 logged (misprints in the commentary).
+- **The rest is built by the autopilot** (`AUTOPILOT.md`, `data/autopilot.json`, `AUTOPILOT_LOG.md`; branch
+  `autopilot`, created by its first run from `bhikkhunivibhanga`). The scheduled tasks are created by the owner from
+  the prompt in the log's first entry. Next step: the Bhikkhunīvibhaṅga's text setup (pages 2–15).
+- **Netlify** (vinaya-pitaka.netlify.app) is connected to the repository with production branch `main`, which does
+  not exist yet, so it shows "Page not found" until the owner sets its production branch or has `main` created.
 
 ## Owner's decisions
 
@@ -165,7 +177,7 @@ above all):
 - `tools/survey/`: the counting scripts of the sources report.
 - Screenshots: Playwright (`PLAYWRIGHT_BROWSERS_PATH=/opt/pw-browsers`), 1280 and 390 px, no horizontal overflow.
 
-**Page layout (built 2026-12-07, waiting for the owner's approval):** the title is CST's name of the kaṇḍa in Sinhala
+**Page layout (approved by the owner 2026-12-07):** the title is CST's name of the kaṇḍa in Sinhala
 script; under the tools row a list of the page's rules (CST's headings, each linked to its first paragraph); a row
 per CST numbered paragraph: the gutter number (CST's), the Pāli pane (every paragraph of that number, CST's bold
 kept), the Buddha Jayanthi pane (its entries for the same text, its own paragraph numbers as it prints them, its bold,
@@ -173,16 +185,25 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
 (`h4.sih`) and a gold line above it (`.row.rule`). The closing block has each source's closing lines. Pages are
 `site/<book>/vagga-N.html` whatever the page holds, as on the Khuddaka site.
 
-## Not ported yet (step 4, after the layout is approved)
+## The hand-written parts, guides and maps (ported 2026-12-07 from the Khuddaka site)
 
-`kn_text.py` (the commentary cut by rule), `add_sources_kn.py`, `fill_quotes.py`, `bd_kn.py` (guides), `gen_maps.py`
-with a `maps_<book>.py`, `source_errors.py`, `sync_sources.py`, the briefs in `docs/`, `AUTOPILOT.md`,
-`data/autopilot.json`, `AUTOPILOT_LOG.md`.
+- `vin_text.py text|comm <book> <n> [§ or label]`: a page's Pāli, and its commentary cut by the mūla's paragraph
+  numbers, which the Samantapāsādikā carries (`comm_part`; page 1's labels: intro, 656, 657-8, 659, 660, 662–666,
+  669, 675, 676, end). `comm_head` knows only the Bhikkhunī Pārājikakaṇḍa's heading so far.
+- `add_sources_vin.py` (`--dry`, `--only`, `--check`; run by `check_site`) copies each quote of `tools/q/<book><n>.py`
+  out of CST into `sources.json`; keys `SP<page>_<k>` (Samantapāsādikā), `<BOOK><page>_<§>_<BOOK><page>` (the text
+  itself). Then `fill_quotes.py src/<book>/band-*.html`.
+- `bd_vin.py` (`units`, `show`, `dpd`, `check`, `checkfile`) and `bd_dpd.py`: the guides, one per rule; a guide's title
+  is its rule's CST heading. `build_site.py --drafts` only for a preview.
+- `gen_maps.py <book>` with `maps_<book>.py`: the master map (the rules one by one, what every rule has, the closing
+  formula's count; every hand-read fact asserted) and the map of the notes (`abhidhamma-map.html`). **The mind map is
+  not ported**: it comes with the first book whose pages are all built (`AUTOPILOT.md`, Maps).
+- Briefs: `docs/BRIEF.md`, `docs/GUIDE_BRIEF.md`, `docs/REVIEW_BRIEF.md`.
+- Not ported yet: `source_errors.py`, `sync_sources.py`, search (`AUTOPILOT.md`, Extras).
 
 ## Next
 
-1. The owner looks at `site/bhi/vagga-1.html` and settles the layout.
-2. Then: the page's English title, lede, summary, notes band (commentary `vin02a1`, Bhikkhunīvibhaṅgavaṇṇanā), study
-   guides (one per rule) and maps, each reviewed by an independent agent; `AUTOPILOT.md`, `data/autopilot.json`,
-   `AUTOPILOT_LOG.md`, with the prompt for the scheduled tasks written into the log.
-3. Source errors waiting: CST-001.
+1. The owner creates the scheduled autopilot tasks from the prompt in `AUTOPILOT_LOG.md` (2026-12-07), and decides
+   how Netlify gets its pages (production branch, or `main`).
+2. The autopilot: the Bhikkhunīvibhaṅga's text setup, then its pages 2–15, and on through the sets.
+3. Source errors waiting: CST-001–003.

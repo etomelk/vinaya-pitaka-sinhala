@@ -16,6 +16,40 @@
    "status": "waiting",
    "found": "2026-12-07",
    "reported": null
+  },
+  {
+   "id": "CST-002",
+   "book": "bhi",
+   "cst": "666",
+   "file": "vin02a1.att.xml",
+   "where": "Samantapāsādikā, Bhikkhunīvibhaṅgavaṇṇanā, Dutiyapārājikasikkhāpadavaṇṇanā, the end of the comment numbered 666",
+   "given": "Vajjapaṭicchādikāti idampiimissā pārājikāya nāmamatthāmeva, tasmā padabhājane na vicāritaṃ. Sesamettha uttānameva.",
+   "expected": "“idampi imissā pārājikāya nāmamattameva”, as the same sentence reads under 665 just above (“Vajjapaṭicchādikāti idampi imissā pārājikāya nāmamattameva”); the sentence stands twice, under 665 and again here. A reading: the printed edition was not seen.",
+   "note": "Not quoted on the page.",
+   "check": {
+    "count": 1,
+    "text": "idampiimissā pārājikāya nāmamatthāmeva"
+   },
+   "status": "waiting",
+   "found": "2026-12-07",
+   "reported": null
+  },
+  {
+   "id": "CST-003",
+   "book": "bhi",
+   "cst": "662",
+   "file": "vin02a1.att.xml",
+   "where": "Samantapāsādikā, Bhikkhunīvibhaṅgavaṇṇanā, Paṭhamapārājikasikkhāpadavaṇṇanā, the comment numbered 662",
+   "given": "purisassa kāyasaṃsaggarāgo vā methunarāgo vā gahessitapemaṃ vā suddhacittaṃ vā hotu, dukkaṭaṃ",
+   "expected": "“gehassitapemaṃ”, as the word is spelt in the sentences before and after it. A reading: the printed edition was not seen.",
+   "note": "Not quoted on the page.",
+   "check": {
+    "count": 1,
+    "text": "gahessitapemaṃ"
+   },
+   "status": "waiting",
+   "found": "2026-12-07",
+   "reported": null
   }
  ]
 }
