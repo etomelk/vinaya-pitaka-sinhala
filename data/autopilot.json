@@ -10,18 +10,16 @@
  ],
  "book": "pct",
  "step": "parts",
- "part": 1,
+ "part": 2,
  "next_pages": [
-  1,
-  2,
-  3,
-  4,
-  5,
-  6
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
  ],
  "status": "running",
- "note": "2026-12-08: pct text part 3 done: page 12 (the Adhikaraṇasamathā, §655) built, so all 12 pages have their text; read whole in both Pāli texts though nothing was flagged; check_site BAD 0 (34 pages), plant_test 7 of 7 on page 12, no overflow; TLK-007 logged. Next: the hand-written parts, pages 1–6.",
- "lock": {
-  "since": "2026-12-08T12:11:55Z"
- }
+ "note": "2026-12-08: pct hand-written parts part 1 done: pages 1–6 have title, lede, summary and band (58 quotes, keys SPC<n>_<k> and PCT<n>_<§>_PCT<n>), reviewed by four fresh agents (6 changes); check_site BAD 0, plant_test 22 of 22; CST-036–053 logged. Next: the hand-written parts, pages 7–12.",
+ "lock": null
 }

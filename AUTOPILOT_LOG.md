@@ -1099,3 +1099,59 @@ no horizontal overflow.
 Bhikkhunīvibhaṅga is still waiting for your merge into `main`.
 
 **Next.** `pct`, step `parts`, part 1: titles, ledes, summaries and bands of pages 1–6.
+
+## 2026-12-08 — Pācittiyapāḷi (`pct`): hand-written parts, part 1 (pages 1–6, the Musāvāda- to Surāpānavagga)
+
+**Sources.** tipitaka-xml a397b37, tipitaka.lk 8961e64 and pitaka.lk-archive 59271ad, unchanged; the built pages' data
+(bhi 1–15, pct 1–12) regenerated at the start: no change.
+
+**Built.** For pages 1–6 the English title, lede and summary (`src/pct/vagga-1.json` … `vagga-6.json`) and the notes
+band (`src/pct/band-1.html` … `band-6.html`: four blocks each, all **close**), with 58 quotes copied by
+`tools/add_sources_vin.py` from `tools/q/pct1.py` … `pct6.py` (194 in `sources.json`). **Keys for this book:** the
+commentary `SPC<page>_<k>` (the Bhikkhunīvibhaṅga's `SP<page>_<k>` would clash), the text `PCT<page>_<§>_PCT<page>`.
+Titles: “The Chapter on Lying (Musāvādavagga)”, “… on Plant Life (Bhūtagāmavagga)”, “… on Exhortation (Ovādavagga)”,
+“… on Food (Bhojanavagga)”, “… on the Naked Ascetic (Acelakavagga)”, “… on Drinking Alcohol (Surāpānavagga)” (CST's
+vagga names, though the commentary calls vagga 2 the Senāsanavagga). Ledes 149–150 words, summaries 27–30. Drafted by
+four agents from `docs/BRIEF.md` (page 1 alone, being two pages' worth), each reading the whole page's Pāli and the
+commentary it used. The bands' points: page 1 insult true or false, what a pada is, the madman left out of the
+non-offences of rule 8, digging counted by stroke and by order; page 2 which seed, the space around a bed, which loft,
+pouring water with living beings; page 3 ordained on one side, the three exhortation rules together (the
+Mahāpaccarī's count, said as its), sewing stitch by stitch, the boat rule on a river and at sea; page 4 the group meal
+decided by accepting, cakes and provisions, the wrong time, stored food; page 5 giving by hand, sending away, “present”,
+the smallest army; page 6 drinking “even with a kusa-tip”, playing in water, kindling a fire, the mark of discolouring.
+
+**Independent reviews** (four fresh agents, `docs/REVIEW_BRIEF.md`, each reading the whole Pāli of its pages and every
+quoted commentary label with the sentence after it; every change read by the lead against the Pāli or the quote):
+- Page 1, 1 change: rule 6 “or with a woman at all” (§56–57: no limit of nights, unlike rule 5).
+- Pages 2–3, 3 changes: band 2 “whose floor above is unbroken” (upari acchinnatalā); band 3 block 1 no longer says
+  the third rule's comment is “the same” (it gives a pācittiya for one ordained in the bhikkhu-Saṅgha, the first “as
+  the case is”); summary 3 now names the fourth rule (Āmisa, §164–168).
+- Pages 4–5, 2 changes: lede 4, the fine-foods rule “ask for … and eat them” (§257–262: asking alone is a dukkaṭa,
+  §260); band 5 block 1, the sectarian's “this is mine” (§273): narrowed by the reviewer and again by the lead, who could
+  not construe “idha na ākirathā’ti ākiritabbaṃ” with confidence, to “where a sectarian says the thing is his own, it
+  adds that since it is his it is not a giving by hand”.
+- Page 6: no change.
+- Left as they are, for the owner if he wishes: commentary quotes cited under the commentary's own label beside the
+  paragraph the note names (SPC1_02 “§45” for §46's words; SPC2_05 §140, SPC3_04 §176, SPC6_02 §336); “pada by pada”
+  kept in Pāli; page 5's “battle, roll-call, array or review” (§323) and “guards at the linchpins” (āṇirakkhaka), page
+  4's “mended bowl” (gaṇṭhikapatta), page 6's untranslated patta, gaṇṭhi, maṅkula, ayomala, lohamala; page 3's lede
+  sentence on exhorting at the dwelling, correct but a little awkward at 150 words; the commentary's dukkaṭa for
+  ordering another to throw a bhikkhu out (on §126) not used, as it touches the edition's variant note.
+
+**Checks.** `check_site` BAD 0 (34 pages; it re-copies every quote); `plant_test --pages=pct:1,pct:5` 22 of 22
+planted errors caught; Playwright, pages 1–6 at 1280 and 390 px: no horizontal overflow, four blocks and 9–12 quotes
+on each.
+
+**New source errors** (logged, not fixed, not reported; each counted once in the XML): CST-036–048 in `vin02m1`: §13
+“nā, manāpaṃ” and “tena ca, ttamano”, §17 “ukkaṭṭhena ukaṭṭhaṃ”, §60 “ki nu kho”, §61 the rule's “bhikkhū”, §71
+“citta”, §75 “bojhaṅge”, §97 “Yassāyasmāto”, §111 “coḷabhiti”, §121 and §137 page references “2.0251”, “2.0262” left in
+the text, §165 “ovandatī’ti” (in the rule), §196 “Aparipācitte”, §379 a repeated sentence with “ayyaṃ” for “aññaṃ”
+(CST-049); CST-050–053 in `vin02a1` (not quoted): on §15 “kimetenātiti”, §26 “anupampannepi”, §53
+“parikkhepasaṅkhaya”, §269 a stray “9” after the page-break marks. Already logged and not repeated: §5 (CST-033), §191
+(CST-032), §375 (CST-034). Noticed and not logged: quotation marks out of place at §41, §348; spellings that may be
+variants (§122 “abhinippajjati”, §150 “bhikkhunīsaṅghaṃ”, §183 “addhayojane”, the commentary's “kathalāya” on §338).
+
+**For the owner.** Nothing to decide. The Bhikkhunīvibhaṅga is still waiting for your merge into `main`.
+
+**Next.** `pct`, step `parts`, part 2: pages 7–12 (the Sappāṇaka-, Sahadhammika- and Ratanavagga, the Pāṭidesanīya-
+and Sekhiyakaṇḍa, the Adhikaraṇasamathā).

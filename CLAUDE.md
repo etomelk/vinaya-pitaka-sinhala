@@ -204,6 +204,11 @@ below).
   flagged, read whole in both Pāli texts all the same, a comment in `tools/tr_spec.py`), so all 12 pages are built.
   `check_site` BAD 0 (34 pages), `plant_test` 7 of 7 on page 12; no overflow. TLK-007 logged (Buddha Jayanthi's
   Sinhala closing line “භික්ඛුවිභඞ්ය”, shown as given). Next: the hand-written parts, pages 1–6.
+- **Pācittiyapāḷi (`pct`): hand-written parts, pages 1–6 done 2026-12-08** (autopilot): titles (“The Chapter on Lying
+  (Musāvādavagga)” … “… on Drinking Alcohol (Surāpānavagga)”, CST's vagga names), ledes, summaries and bands (`src/pct/`,
+  quotes `tools/q/pct1.py` … `pct6.py`, 58 quotes; four blocks a page, all **close**), drafted by four agents and
+  reviewed by four fresh ones (6 changes). **This book's keys:** the commentary `SPC<page>_<k>` (not `SP…`, which are
+  the Bhikkhunīvibhaṅga's), the text `PCT<page>_<§>_PCT<page>`. CST-036–053 logged. Next: pages 7–12.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -374,5 +379,5 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
 1. The owner merges `autopilot` into `main` when he wants its pages published (the whole Bhikkhunīvibhaṅga is
    ready: 15 pages, 125 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
-   its text setup and the text of all 12 pages (2026-12-08), next its hand-written parts, then on through the sets.
-3. Source errors waiting: CST-001–035, TLK-001–007.
+   its text setup and the text of all 12 pages and the hand-written parts of pages 1–6 (2026-12-08), next those of pages 7–12, then its guides and maps, then on through the sets.
+3. Source errors waiting: CST-001–053, TLK-001–007.

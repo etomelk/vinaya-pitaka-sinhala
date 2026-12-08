@@ -594,6 +594,312 @@
    "status": "waiting",
    "found": "2026-12-08",
    "reported": null
+  },
+  {
+   "id": "CST-036",
+   "cst": "13",
+   "file": "vin02m1.mul.xml",
+   "where": "Pācittiyapāḷi, Pācittiyakaṇḍa, Musāvādavagga §13 (page 1), in the verse of the ox Nandivisāla",
+   "given": "nā, manāpaṃ",
+   "expected": "“nāmanāpaṃ” (one word, “na amanāpaṃ”): the comma divides the word. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given.",
+   "check": {
+    "count": 1,
+    "text": "nā, manāpaṃ"
+   },
+   "book": "pct",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-037",
+   "cst": "13",
+   "file": "vin02m1.mul.xml",
+   "where": "Pācittiyapāḷi, Pācittiyakaṇḍa, Musāvādavagga §13 (page 1), in the same verse",
+   "given": "tena ca, ttamano",
+   "expected": "“tena cattamano”, as the commentary’s lemma “Tena cattamano ahūti” reads it. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given.",
+   "check": {
+    "count": 1,
+    "text": "tena ca, ttamano"
+   },
+   "book": "pct",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-038",
+   "cst": "17",
+   "file": "vin02m1.mul.xml",
+   "where": "Pācittiyapāḷi, Pācittiyakaṇḍa, Musāvādavagga §17 (page 1), in the word-analysis of insult",
+   "given": "ukkaṭṭhena ukaṭṭhaṃ",
+   "expected": "“ukkaṭṭhena ukkaṭṭhaṃ”, as the word stands throughout the paragraph. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given.",
+   "check": {
+    "count": 1,
+    "text": "ukkaṭṭhena ukaṭṭhaṃ"
+   },
+   "book": "pct",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-039",
+   "cst": "60",
+   "file": "vin02m1.mul.xml",
+   "where": "Pācittiyapāḷi, Pācittiyakaṇḍa, Musāvādavagga §60 (page 1), in the occasion of the Dhammadesanāsikkhāpada",
+   "given": "ki nu kho so samaṇo",
+   "expected": "“kiṃ nu kho”, as the next sentence has it. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given.",
+   "check": {
+    "count": 1,
+    "text": "ki nu kho so samaṇo"
+   },
+   "book": "pct",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-040",
+   "cst": "61",
+   "file": "vin02m1.mul.xml",
+   "where": "Pācittiyapāḷi, Pācittiyakaṇḍa, Musāvādavagga §61 (page 1), in the rule of the Dhammadesanāsikkhāpada",
+   "given": "Yo pana bhikkhū mātugāmassa",
+   "expected": "“Yo pana bhikkhu” (singular), as every rule opens. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given.",
+   "check": {
+    "count": 1,
+    "text": "Yo pana bhikkhū mātugāmassa"
+   },
+   "book": "pct",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-041",
+   "cst": "71",
+   "file": "vin02m1.mul.xml",
+   "where": "Pācittiyapāḷi, Pācittiyakaṇḍa, Musāvādavagga §71 (page 1), in the list of superhuman states",
+   "given": "dosā me citta vinīvaraṇaṃ",
+   "expected": "“cittaṃ”. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given.",
+   "check": {
+    "count": 1,
+    "text": "dosā me citta vinīvaraṇaṃ"
+   },
+   "book": "pct",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-042",
+   "cst": "75",
+   "file": "vin02m1.mul.xml",
+   "where": "Pācittiyapāḷi, Pācittiyakaṇḍa, Musāvādavagga §75 (page 1), in the list of superhuman states",
+   "given": "satta bojhaṅge",
+   "expected": "“bojjhaṅge”. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given.",
+   "check": {
+    "count": 1,
+    "text": "satta bojhaṅge"
+   },
+   "book": "pct",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-043",
+   "cst": "97",
+   "file": "vin02m1.mul.xml",
+   "where": "Pācittiyapāḷi, Pācittiyakaṇḍa, Bhūtagāmavagga §97 (page 2), in the formula of the act",
+   "given": "Yassāyasmāto khamati",
+   "expected": "“Yassāyasmato”, as at §95. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given.",
+   "check": {
+    "count": 1,
+    "text": "Yassāyasmāto khamati"
+   },
+   "book": "pct",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-044",
+   "cst": "111",
+   "file": "vin02m1.mul.xml",
+   "where": "Pācittiyapāḷi, Pācittiyakaṇḍa, Bhūtagāmavagga §111 (page 2), in the list of mattresses (bhisi)",
+   "given": "coḷabhiti",
+   "expected": "“coḷabhisi”, beside the other kinds of bhisi in the list. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given.",
+   "check": {
+    "count": 1,
+    "text": "coḷabhiti"
+   },
+   "book": "pct",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-045",
+   "cst": "121",
+   "file": "vin02m1.mul.xml",
+   "where": "Pācittiyapāḷi, Pācittiyakaṇḍa, Bhūtagāmavagga §121 (page 2), in the word-analysis",
+   "given": "imasmiṃ 2.0251 atthe",
+   "expected": "No number: “2.0251” looks like a page reference left in the text. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given.",
+   "check": {
+    "count": 1,
+    "text": "imasmiṃ 2.0251 atthe"
+   },
+   "book": "pct",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-046",
+   "cst": "137",
+   "file": "vin02m1.mul.xml",
+   "where": "Pācittiyapāḷi, Pācittiyakaṇḍa, Bhūtagāmavagga §137 (page 2), in the word-analysis",
+   "given": "iṭṭhakāya 2.0262 chādentassa",
+   "expected": "No number: “2.0262” looks like a page reference left in the text. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given.",
+   "check": {
+    "count": 1,
+    "text": "iṭṭhakāya 2.0262 chādentassa"
+   },
+   "book": "pct",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-047",
+   "cst": "165",
+   "file": "vin02m1.mul.xml",
+   "where": "Pācittiyapāḷi, Pācittiyakaṇḍa, Ovādavagga §165 (page 3), in the rule of the Āmisasikkhāpada",
+   "given": "ovandatī",
+   "expected": "“ovadantī’ti”. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given.",
+   "check": {
+    "count": 1,
+    "text": "ovandatī"
+   },
+   "book": "pct",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-048",
+   "cst": "196",
+   "file": "vin02m1.mul.xml",
+   "where": "Pācittiyapāḷi, Pācittiyakaṇḍa, Ovādavagga §196 (page 3), in the three perceptions of the non-offence cases",
+   "given": "Aparipācitte vematiko",
+   "expected": "“Aparipācite”. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given.",
+   "check": {
+    "count": 1,
+    "text": "Aparipācitte vematiko"
+   },
+   "book": "pct",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-049",
+   "cst": "379",
+   "file": "vin02m1.mul.xml",
+   "where": "Pācittiyapāḷi, Pācittiyakaṇḍa, Surāpānavagga §379 (page 6), in the word-analysis of the Cīvaraapanidhānasikkhāpada",
+   "given": "ti ayyaṃ āṇāpeti",
+   "expected": "After “Apanidhāpeyya vāti aññaṃ āṇāpesi, āpatti pācittiyassa.” the sentence stands again as “Apanidhāpeyya vā ti ayyaṃ āṇāpeti, āpatti pācittiyassa.”: a repetition, with “ayyaṃ” for “aññaṃ”. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given.",
+   "check": {
+    "count": 1,
+    "text": "ti ayyaṃ āṇāpeti"
+   },
+   "book": "pct",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-050",
+   "cst": "15",
+   "file": "vin02a1.att.xml",
+   "where": "Samantapāsādikā (vin02a1), Bhikkhuvibhaṅgavaṇṇanā, on Pācittiyapāḷi §15 (page 1), in the commentary on §15",
+   "given": "kimetenātiti",
+   "expected": "“kimetenāti”. A reading: the printed edition was not seen.",
+   "note": "Not quoted on the pages.",
+   "check": {
+    "count": 1,
+    "text": "kimetenātiti"
+   },
+   "book": "pct",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-051",
+   "cst": "26",
+   "file": "vin02a1.att.xml",
+   "where": "Samantapāsādikā (vin02a1), Bhikkhuvibhaṅgavaṇṇanā, on Pācittiyapāḷi §26 (page 1), in the commentary on §26",
+   "given": "anupampannepi",
+   "expected": "“anupasampannepi”. A reading: the printed edition was not seen.",
+   "note": "Not quoted on the pages.",
+   "check": {
+    "count": 1,
+    "text": "anupampannepi"
+   },
+   "book": "pct",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-052",
+   "cst": "53",
+   "file": "vin02a1.att.xml",
+   "where": "Samantapāsādikā (vin02a1), Bhikkhuvibhaṅgavaṇṇanā, on Pācittiyapāḷi §53 (page 1), in the commentary on §53",
+   "given": "parikkhepasaṅkhaya na",
+   "expected": "“parikkhepasaṅkhyaṃ na” (or “-saṅkhaṃ”). A reading: the printed edition was not seen.",
+   "note": "Not quoted on the pages.",
+   "check": {
+    "count": 1,
+    "text": "parikkhepasaṅkhaya na"
+   },
+   "book": "pct",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-053",
+   "cst": "269",
+   "file": "vin02a1.att.xml",
+   "where": "Samantapāsādikā (vin02a1), Bhikkhuvibhaṅgavaṇṇanā, on Pācittiyapāḷi §269 (page 5), at the opening of the commentary on the Acelakavagga",
+   "given": "9 paṭhamasikkhāpade",
+   "expected": "“Acelakavaggassa paṭhamasikkhāpade”: a stray “9” after the page-break marks. A reading: the printed edition was not seen.",
+   "note": "Not quoted on the pages.",
+   "check": {
+    "count": 1,
+    "text": "9 paṭhamasikkhāpade"
+   },
+   "book": "pct",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
   }
  ]
 }
