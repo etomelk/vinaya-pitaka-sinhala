@@ -2231,3 +2231,49 @@ not logged (punctuation).
 **For the owner.** Nothing to decide.
 
 **Next.** `prj`, step `guides`, part 4: pages 19–21 (22 guides); then page 22 (10) and the maps.
+
+## 2026-12-08 — Pārājikapāḷi (`prj`): guides, part 4 (pages 19–21)
+
+**Sources.** tipitaka-xml 0b50d33 (new upstream commit since the last run), tipitaka.lk ff1c05c, pitaka.lk-archive
+59271ad; the data of bhi 1–15, pct 1–12 and prj 1–22 regenerated at the start: no change (`git status` clean).
+
+**Guides.** 22 (`data/breakdowns/prj/19–21/`): the two Aniyatas (with a table of the eight cases of §451 and §457:
+the text says only “āpattiyā / nisajjāya / nipajjāya kāretabbo” or “na kāretabbo”, never naming the offence on a
+case), the Cīvaravagga's ten and the Kosiyavagga's ten nissaggiyas, one guide per rule (99 of the book's 109). Drafted
+by five agents (19 + 20 g1–g3; 20 g4–g7; 20 g8–g10; 21 g1–g5; 21 g6–g10; private scratch directories), every file
+passing `bd_vin.py checkfile`. No part name changed.
+
+**Independent reviews** (five fresh agents; every change read by the lead):
+- 19, 20 g1–g3, 14 changes: kotthaḷī “an inner wall” (DPD), not “a sack”; §458 “thus I hold it” (dhārayāmi); §461
+  Ānanda wants to give the extra robe to Sāriputta; §463 “at the least” (pacchimaṃ); “motion” not added to §464's
+  words; §470 “a forfeited robe is not to be withheld” (for “not to be not given back”); §497 ussāpetvā “holds it up”;
+  §500 the days 22–28 said to be given in short, no values implied; the two inShorts made exact. The Aniyata tables
+  and 20 g2's place table (§478–494) checked cell by cell.
+- 20 g4–g7, 7 changes: §503 what he gazes at (aṅgajāta); §508 Andhavana kept as a name, the meat/inner-robe contrast
+  and the elephant simile given as printed; §517 the allowance's “labhitvā odahissāmi” added; §522 the bhikkhus'
+  answer, paggāhikasālā “a hall” (the “shop” sense was the commentary's, removed from the glossary).
+- 20 g8–g10, 10 changes (all in g10): the steward is pointed out, not given the fund; uddissa ṭhātabbaṃ “stand silent
+  for it” (not “before him”); the messenger is not to be told “Give it to him” (na vattabbo, masculine); the gerundives
+  as rules (“is to stand”, “should go”), not permissions; “Know, āvuso”. The lead: codetabbo sāretabbo “press and
+  remind” (the order of the Pāli).
+- 21 g1–g5, 4 changes: who is asked “saccaṃ kira” (§542, 557); §565 each speaker's part (Upasena's words, the Blessed
+  One's approval); sadasa “with a fringe”. Which cases are dukkaṭa and which no offence (made for another, obtained
+  from another) checked rule by rule: dukkaṭa in rules 1–3, both no offence in rule 4, one each in rule 5.
+- 21 g6–g10, 15 changes: §573 he takes it beyond (atikkāmeti); §579 “two dukkaṭas with the nissaggiya”; §582 the
+  man's own words; “Know this” (imaṃ jānāhi), “bhante” in the motion; §589 the missing “if he throws it away, that is
+  good”; §593 paṭṭo “skilled”, “Know, āvuso”; §595 “bath” removed; g10's inShort narrowed (the text does not say which
+  goods are forfeited). §591's unusual grading kept as printed.
+- Left as they are: §562 chabbassaparamatā “for six years at the least” (DPD); §575 “aññaṃ harāpeti katabhaṇḍaṃ” read
+  as two exceptions; §581 the misprinted participle not translated (the clause given in Pāli; CST-141); §537
+  “paññāsaṃ baddho” “owes fifty”; 21 g3's part name “Taking less than the shares …” (the rule: not taking a tulā each).
+
+**Checks.** `bd_vin check` 0 problems; `check_site` BAD 0 (60 pages); `plant_test --pages=prj:20,prj:21` 22 of 22;
+Playwright, pages 19–21 at 1280 and 390 px with every guide shown (2, 10, 10): no horizontal overflow.
+
+**New source errors** (logged, not reported; each read in the XML and counted once): CST-141 (§581 “ñātikāya
+dhāvantiyā” for “dhovantiyā”, as §507), CST-142 (§517 a stray “2” after a page-break mark, “sāvatthiṃ … 2
+addhānamaggappaṭipannā”).
+
+**For the owner.** Nothing to decide.
+
+**Next.** `prj`, step `guides`, part 5: page 22 (10 guides); then the maps.

@@ -2379,6 +2379,40 @@
    "status": "waiting",
    "found": "2026-12-08",
    "reported": null
+  },
+  {
+   "id": "CST-141",
+   "cst": "581",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Nissaggiyakaṇḍa, Kosiyavagga, Eḷakalomadhovāpana §581 (page 21)",
+   "given": "Anāpatti ñātikāya dhāvantiyā aññātikā dutiyā hoti",
+   "expected": "Anāpatti ñātikāya dhovantiyā aññātikā dutiyā hoti (“washing”, as in the parallel non-offence clause of the Purāṇacīvara rule, §507); “dhāvantiyā” means “running”.",
+   "note": "Not quoted; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "ñātikāya dhāvantiyā"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-142",
+   "cst": "517",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Nissaggiyakaṇḍa, Cīvaravagga, Aññātakaviññatti §517 (page 20)",
+   "given": "sāketā sāvatthiṃ <pb ed=\"P\" n=\"3.0212\" />2 addhānamaggappaṭipannā",
+   "expected": "sāketā sāvatthiṃ addhānamaggappaṭipannā: a stray “2” stands after the page-break mark, inside the sentence.",
+   "note": "Not quoted; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "n=\"3.0212\" />2 "
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
   }
  ]
 }

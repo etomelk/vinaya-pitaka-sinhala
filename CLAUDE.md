@@ -355,6 +355,12 @@ below).
   narrowings or corrections). Four part names changed to what the units hold (page 10 g2–g3, page 11 g4–g5). The four
   admonition rules (pages 15–18) share the Bhikkhunīvibhaṅga's wording without yāvatatiyaka/nissāraṇīya; abridged
   message runs (§359, 360, 375) only as printed. CST-133–140 logged. Next: pages 19–21, then 22.
+- **Pārājikapāḷi (`prj`): guides, pages 19–21 done 2026-12-08** (autopilot): 22 guides, one per rule (the two
+  Aniyatas, the Cīvara- and Kosiyavagga; 99 of the book's 109), drafted by five agents and reviewed by five fresh ones
+  (about 50 changes, all narrowings or corrections). The Aniyata cases say only whether he is dealt with “for the
+  offence”, “for the sitting” or “for the lying down”: the guides name no offence on a case. In the guides a bare
+  “jānāhi, āvuso” is “Know, āvuso”, gerundives are rules (“is to stand”), not permissions. CST-141, CST-142 logged.
+  Next: page 22, then the maps.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -526,4 +532,4 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
    ready: 15 pages, 125 guides, three maps; so is the Pācittiyapāḷi's bhikkhus' part: 12 pages, 109 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
    all 12 pages with guides and maps (finished 2026-12-08); next the Pārājikapāḷi (`prj`), then on through the sets.
-3. Source errors waiting: CST-001–140, TLK-001–009.
+3. Source errors waiting: CST-001–142, TLK-001–009.

@@ -245,6 +245,59 @@ body.bd-off .bdd{display:none}
 
 .pane.bjt{display:block}.joinnote.bjt{display:block}
 h1,.sub{overflow-wrap:anywhere}
+
+h2.sec .bd-chip{font-size:11px;padding:4px 10px;min-height:26px;font-weight:400}
+.bd-chip{margin-left:auto;align-self:center;font-family:var(--f-latin);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);background:var(--surface);border:1px solid var(--accent);border-radius:999px;padding:5px 12px;min-height:30px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.bd-chip:hover{background:var(--accent-soft)}
+.bd-chip span{font:inherit;color:inherit;letter-spacing:inherit}
+.bd-chip .bd-arr::before{content:"▾"}
+.bd-chip[aria-expanded="true"] .bd-arr::before{content:"▴"}
+.bd{width:100%;box-sizing:border-box;margin:16px 0 4px;padding:22px 26px 14px;background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:0 4px 4px 0;font-family:var(--f-latin);color:var(--ink);font-size:16px;line-height:1.6}
+.bd[hidden]{display:none}
+.bd-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin-bottom:6px}
+.bd-kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.bd-title{font-size:20px;font-weight:600}
+.bd-draft{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8A5E08;background:var(--gold-soft);border:1px solid var(--gold);border-radius:999px;padding:0 9px}
+.bd h4{margin:18px 0 6px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:500}
+.bd h5{margin:0 0 6px;font-size:15px;font-weight:600;color:var(--accent)}
+.bd .bd-p,.bd-short p{margin:0}
+.bd-pali{font-family:var(--f-si);color:var(--muted);overflow-wrap:anywhere;display:inline-block;max-width:100%}
+.bd-items,.bd-readings{list-style:none;margin:0;padding:0}
+.bd-items li{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:0 10px;align-items:baseline;padding:4px 0;border-bottom:1px dotted var(--rule)}
+.bd-items li:last-child{border-bottom:0}
+.bd-n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.bd-n a{color:var(--accent);text-decoration:none;font-weight:600}
+.bd-n a:hover{text-decoration:underline}
+.bd-body{min-width:0}
+.bd-items .bd-t{margin-right:4px}
+.bd-flow{margin:0;padding-left:1.4em}
+.bd-flow li{padding:3px 0}
+.bd-flow li b{font-weight:600;margin-right:8px}
+.bd-flow .bd-t{margin-right:6px}
+.bd-gloss{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 32px}
+/* a meaning always starts in the meanings column: beside its key word when the word fits the word column, otherwise
+   on the next line (hanging indent). The script marks a row "wrap" when its word is wider than the column, measured on
+   the reader's screen (owner, 2026-10-25); a word breaks only if wider than the panel */
+.bd-gloss div{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;padding:3px 0 3px calc(7em + 10px);border-bottom:1px dotted var(--rule)}
+.bd-gloss dt{flex:0 0 auto;min-width:7em;max-width:calc(100% + 7em + 10px);margin-left:calc(-7em - 10px);overflow-wrap:anywhere;font-weight:600}
+.bd-gloss dd{flex:1 1 9em;margin:0;color:var(--muted)}
+.bd-gloss div.wrap dd{flex-basis:100%}
+.bd-short{background:var(--bg);border:1px solid var(--rule);border-radius:4px;padding:12px 16px}
+.bd-readings li{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;padding:3px 0}
+.bd .xb-type{font-family:var(--f-latin);font-size:12px;letter-spacing:.1em;text-transform:uppercase;border:1px solid currentColor;border-radius:999px;padding:0 8px}
+.bd .xb-reading{color:var(--accent)}
+.bd-cmp{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:0 20px}
+.bd-col{display:grid;grid-template-rows:subgrid;grid-row:span var(--r)}
+.bd-cell{padding:6px 0;border-top:1px dotted var(--rule)}
+.bd-cell .bd-lab{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+.bd-cell.bd-hl{color:var(--good)}
+.bd-cell.bd-hl .bd-t{font-weight:600}
+.bd-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;margin:18px 0 0;padding-top:10px;border-top:1px solid var(--rule);font-size:13px;font-style:italic;color:var(--faint)}
+.bd-close{font-family:var(--f-latin);font-style:normal;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);background:none;border:1px solid var(--rule);border-radius:999px;padding:4px 12px;min-height:30px;cursor:pointer}
+.bd-close:hover{border-color:var(--accent)}
+.row .bdwrap{grid-column:1 / -1}
+body.bd-off .bd-chip,body.bd-off .bd{display:none}
+@media (max-width:480px){.bd-en{display:none}.bd{padding:16px 14px 10px}.bd-items li{grid-template-columns:4.4em minmax(0,1fr)}.bd-gloss{grid-template-columns:1fr}.bd-cmp{display:block}.bd-col{display:block;margin-top:14px;padding:10px 14px;background:var(--bg);border:1px solid var(--rule);border-radius:4px}}
 </style>
 <style id="ux-nav">
 .site-bar .srch{gap:6px}
@@ -308,13 +361,104 @@ h1,.sub{overflow-wrap:anywhere}
     <p class="lede">Two aniyata rules come up for recitation (§443); aniyata means not fixed (§450). At Sāvatthī Udāyī sits alone with a girl given in marriage to another family, in private, on a concealed seat fit for the deed; Visākhā Migāramātā sees him and tells the bhikkhus (§443). The first rule: a bhikkhu who sits so with a woman, and whom a trustworthy lay woman who saw it names for one of three, pārājika, saṅghādisesa or pācittiya, is to be dealt with, acknowledging the sitting, for one of the three, or for that which she names (§444). Udāyī again sits alone in private with the same girl; Visākhā sees him (§452). The second rule: the same on a seat not concealed and not fit for the deed but fit for addressing a woman with lewd words, for saṅghādisesa or pācittiya (§453). Word-analyses, cases (§445–451, 454–457) and the recitation (§458) follow.</p>
   </div>
   <nav class="tools" aria-label="Page">
-    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button>
+    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button><button type="button" id="bd-toggle" data-on="true">Hide English guides</button>
   </nav>
   <nav aria-label="Rules on this page"><ol class="rules"><li><a href="#p443"><i>§443</i><span lang="pi">1. පඨමඅනියතසික්ඛාපදං</span></a></li><li><a href="#p452"><i>§452</i><span lang="pi">2. දුතියඅනියතසික්ඛාපදං</span></a></li></ol></nav>
 </header>
 
 <div class="textlist" id="text">
 <!-- BEGIN TEXT -->
+<p class="bd0"><span class="bd0-h">Sitting in private with a woman in a seat fit for the act · §443–451</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g1">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g1" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">Sitting in private with a woman in a seat fit for the act</strong></div>
+<h4>The main idea</h4><p class="bd-p">The two undetermined (aniyata) matters come up for recitation. Udāyī sits alone with a girl, in private, on a screened seat fit for the act; Visākhā Migāra’s mother sees it and tells the bhikkhus, and the Blessed One lays down the rule (§443–444). A bhikkhu who sits so with a woman, and whom a trustworthy laywoman names for one of three things, pārājika, saṅghādisesa or pācittiya, is to be dealt with for one of the three as he admits the sitting, or for what she says. The words are explained (§445), the cases set out by what she says she saw and what he admits (§446–450), and the admissions of going, sitting and offence weighed (§451).</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p443">§443</a></span><span class="bd-body"><span class="bd-t">“These two undetermined (aniyata) matters, venerable ones, come up for recitation.”</span> <span class="bd-pali" lang="pi">ඉමෙ ඛො පනායස්මන්තො ද්වෙ අනියතා ධම්මා</span></span></li>
+<li><span class="bd-n"><a href="#p443">§443</a></span><span class="bd-body"><span class="bd-t">The Blessed One is staying at Sāvatthī, in Jeta’s Grove, Anāthapiṇḍika’s park. Udāyī visits families (kulūpaka), going to many of them. A girl of a family that supports him has been given to a youth of another family. He goes to the first family and asks where she is, and is told she has been given to that youth; that family too supports him. He goes there and is told she is sitting in the inner room.</span> <span class="bd-pali" lang="pi">එසාය්‍ය, ඔවරකෙ නිසින්නා</span></span></li>
+<li><span class="bd-n"><a href="#p443">§443</a></span><span class="bd-body"><span class="bd-t">He sits with the girl, one man with one woman, in private, on a screened seat fit for the act (alaṃkammaniya), chatting as suits the time and speaking on the Dhamma as suits the time.</span> <span class="bd-pali" lang="pi">එකො එකාය රහො පටිච්ඡන්නෙ ආසනෙ අලංකම්මනියෙ නිසජ්ජං කප්පෙසි</span></span></li>
+<li><span class="bd-n"><a href="#p443">§443</a></span><span class="bd-body"><span class="bd-t">Visākhā Migāra’s mother has many sons and grandsons, healthy ones, and is held to be auspicious; people feed her first at sacrifices, festivals and celebrations. Invited, she comes to that family, sees Udāyī so seated, and says: “This, bhante, is not proper, not fitting… Though the master has no interest in that thing, still people without faith are hard to convince.” He takes no notice.</span> <span class="bd-pali" lang="pi">අපිච දුස්සද්ධාපයා අප්පසන්නා මනුස්සා</span></span></li>
+<li><span class="bd-n"><a href="#p443">§443</a></span><span class="bd-body"><span class="bd-t">She goes out and tells the bhikkhus. The bhikkhus of few wishes complain, report it to the Blessed One, and he questions Udāyī, who admits it, rebukes him and lays down the rule.</span> <span class="bd-pali" lang="pi">සච්චං, භගවා</span></span></li>
+<li><span class="bd-n"><a href="#p444">§444</a></span><span class="bd-body"><span class="bd-t">The rule: a bhikkhu who sits with a woman (mātugāma), one man with one woman, in private, on a screened seat fit for the act, and a laywoman whose word is to be trusted, having seen him, speaks of it as one of three things, pārājika, saṅghādisesa or pācittiya: the bhikkhu, admitting the sitting, is to be dealt with for one of the three, pārājika, saṅghādisesa or pācittiya, or he is to be dealt with for that of which the trustworthy laywoman speaks. This matter is undetermined.</span> <span class="bd-pali" lang="pi">නිසජ්ජං භික්ඛු පටිජානමානො තිණ්ණං ධම්මානං අඤ්ඤතරෙන කාරෙතබ්බො</span></span></li>
+<li><span class="bd-n"><a href="#p445">§445</a></span><span class="bd-body"><span class="bd-t">“Woman”: a human female, not a female yakkha, a female peta or an animal; even a girl born that very day, much more an older one. “With”: together. “One man with one woman”: there is the bhikkhu and the woman.</span> <span class="bd-pali" lang="pi">අන්තමසො තදහුජාතාපි දාරිකා, පගෙව මහත්තරී</span></span></li>
+<li><span class="bd-n"><a href="#p445">§445</a></span><span class="bd-body"><span class="bd-t">“In private”: private from the eye and private from the ear. From the eye: one cannot see an eye being winked, an eyebrow raised or a head raised. From the ear: one cannot hear ordinary talk.</span> <span class="bd-pali" lang="pi">සොතස්ස රහොනාම න සක්කා හොති පකතිකථා සොතුං</span></span></li>
+<li><span class="bd-n"><a href="#p445">§445</a></span><span class="bd-body"><span class="bd-t">“A screened seat”: screened by a wall, a door, a mat, a screen-wall, a tree, a pillar, an inner wall (kotthaḷī), by anything at all. “Fit for the act”: it is possible to engage in sexual intercourse there.</span> <span class="bd-pali" lang="pi">අලංකම්මනියෙති සක්කා හොති මෙථුනං ධම්මං පටිසෙවිතුං</span></span></li>
+<li><span class="bd-n"><a href="#p445">§445</a></span><span class="bd-body"><span class="bd-t">“Sits”: when the woman is seated the bhikkhu sits or lies down near her; when the bhikkhu is seated the woman sits or lies down near him; or both are seated, or both lying down.</span> <span class="bd-pali" lang="pi">උභො වා නිසින්නා හොන්ති උභො වා නිපන්නා</span></span></li>
+<li><span class="bd-n"><a href="#p445">§445</a></span><span class="bd-body"><span class="bd-t">“A laywoman whose word is to be trusted” (saddheyyavacasā): one who has attained the fruit, has broken through, has understood the teaching. “Laywoman” (upāsikā): one who has gone for refuge to the Buddha, the Dhamma and the Saṅgha. “Having seen”: having looked.</span> <span class="bd-pali" lang="pi">සද්ධෙය්‍යවචසා නාම ආගතඵලා අභිසමෙතාවිනී විඤ්ඤාතසාසනා</span></span></li>
+<li><span class="bd-n"><a href="#p446">§446</a></span><span class="bd-body"><span class="bd-t">She says, “I saw the master sitting, engaging in sexual intercourse with a woman.” If he admits it, he is to be dealt with for the offence (āpattiyā). If he says, “True, I was sitting, but I did not engage in sexual intercourse,” he is to be dealt with for the sitting. If he says, “I was not sitting, but lying down,” he is to be dealt with for the lying down. If he says, “I was not sitting, but standing,” he is not to be dealt with.</span> <span class="bd-pali" lang="pi">සච්චාහං නිසින්නො, නො ච ඛො මෙථුනං ධම්මං</span></span></li>
+<li><span class="bd-n"><a href="#p447">§447</a></span><span class="bd-body"><span class="bd-t">She says, “I saw the master lying down, engaging in sexual intercourse with a woman.” If he admits it: dealt with for the offence. “True, I was lying down, but did not engage in it”: for the lying down. “I was not lying down, but sitting”: for the sitting. “I was not lying down, but standing”: not to be dealt with.</span> <span class="bd-pali" lang="pi">අය්‍යො මයා දිට්ඨො නිපන්නො මාතුගාමස්ස මෙථුනං ධම්මං පටිසෙවන්තො</span></span></li>
+<li><span class="bd-n"><a href="#p448">§448</a></span><span class="bd-body"><span class="bd-t">The same for bodily contact (kāyasaṃsagga), partly in short: she says she saw him sitting, or lying down, engaging in bodily contact with a woman. If he admits it: dealt with for the offence. “True, I was sitting (lying down), but did not engage in bodily contact”: for the sitting (the lying down). “Not sitting, but lying down”: for the lying down; “not lying down, but sitting”: for the sitting. “… but standing”: not to be dealt with.</span> <span class="bd-pali" lang="pi">අය්‍යො මයා දිට්ඨො නිසින්නො මාතුගාමෙන සද්ධිං කායසංසග්ගං සමාපජ්ජන්තො</span></span></li>
+<li><span class="bd-n"><a href="#p449">§449</a></span><span class="bd-body"><span class="bd-t">She says she saw him sitting with a woman, one man with one woman, in private, on a screened seat fit for the act. If he admits it, he is to be dealt with for the sitting; in short: “not sitting, but lying down”: for the lying down; “not sitting, but standing”: not to be dealt with.</span> <span class="bd-pali" lang="pi">සො ච තං පටිජානාති, නිසජ්ජාය කාරෙතබ්බො</span></span></li>
+<li><span class="bd-n"><a href="#p450">§450</a></span><span class="bd-body"><span class="bd-t">She says she saw him lying down so with a woman. If he admits it, he is to be dealt with for the lying down; in short: “not lying down, but sitting”: for the sitting; “not lying down, but standing”: not to be dealt with. “Undetermined”: not fixed, whether pārājika, saṅghādisesa or pācittiya.</span> <span class="bd-pali" lang="pi">අනියතොති න නියතො, පාරාජිකං වා සඞ්ඝාදිසෙසො වා පාචිත්තියං වා</span></span></li>
+<li><span class="bd-n"><a href="#p451">§451</a></span><span class="bd-body"><span class="bd-t">Weighing what he admits of going (gamana), sitting and offence: wherever he admits the offence, he is to be dealt with for the offence; where he admits the sitting but not the offence, for the sitting; where he admits neither sitting nor offence, he is not to be dealt with. The text gives each of the eight cases, with going admitted and with going not admitted (see the table).</span> <span class="bd-pali" lang="pi">ගමනං පටිජානාති, නිසජ්ජං පටිජානාති, ආපත්තිං න පටිජානාති, නිසජ්ජාය කාරෙතබ්බො</span></span></li>
+</ul>
+<h4>Side by side</h4><div class="bd-cmp" style="--n:4">
+<div class="bd-col" style="--r:9"><h5>Going</h5>
+<div class="bd-cell"><span class="bd-lab">1</span><span class="bd-t">admits</span></div>
+<div class="bd-cell"><span class="bd-lab">2</span><span class="bd-t">admits</span></div>
+<div class="bd-cell"><span class="bd-lab">3</span><span class="bd-t">admits</span></div>
+<div class="bd-cell"><span class="bd-lab">4</span><span class="bd-t">admits</span></div>
+<div class="bd-cell"><span class="bd-lab">5</span><span class="bd-t">does not admit</span></div>
+<div class="bd-cell"><span class="bd-lab">6</span><span class="bd-t">does not admit</span></div>
+<div class="bd-cell"><span class="bd-lab">7</span><span class="bd-t">does not admit</span></div>
+<div class="bd-cell"><span class="bd-lab">8</span><span class="bd-t">does not admit</span></div>
+</div>
+<div class="bd-col" style="--r:9"><h5>Sitting</h5>
+<div class="bd-cell"><span class="bd-lab">1</span><span class="bd-t">admits</span></div>
+<div class="bd-cell"><span class="bd-lab">2</span><span class="bd-t">does not admit</span></div>
+<div class="bd-cell"><span class="bd-lab">3</span><span class="bd-t">admits</span></div>
+<div class="bd-cell"><span class="bd-lab">4</span><span class="bd-t">does not admit</span></div>
+<div class="bd-cell"><span class="bd-lab">5</span><span class="bd-t">admits</span></div>
+<div class="bd-cell"><span class="bd-lab">6</span><span class="bd-t">does not admit</span></div>
+<div class="bd-cell"><span class="bd-lab">7</span><span class="bd-t">admits</span></div>
+<div class="bd-cell"><span class="bd-lab">8</span><span class="bd-t">does not admit</span></div>
+</div>
+<div class="bd-col" style="--r:9"><h5>The offence</h5>
+<div class="bd-cell"><span class="bd-lab">1</span><span class="bd-t">admits</span></div>
+<div class="bd-cell"><span class="bd-lab">2</span><span class="bd-t">admits</span></div>
+<div class="bd-cell"><span class="bd-lab">3</span><span class="bd-t">does not admit</span></div>
+<div class="bd-cell"><span class="bd-lab">4</span><span class="bd-t">does not admit</span></div>
+<div class="bd-cell"><span class="bd-lab">5</span><span class="bd-t">admits</span></div>
+<div class="bd-cell"><span class="bd-lab">6</span><span class="bd-t">admits</span></div>
+<div class="bd-cell"><span class="bd-lab">7</span><span class="bd-t">does not admit</span></div>
+<div class="bd-cell"><span class="bd-lab">8</span><span class="bd-t">does not admit</span></div>
+</div>
+<div class="bd-col" style="--r:9"><h5>He is to be dealt with</h5>
+<div class="bd-cell"><span class="bd-lab">1</span><span class="bd-t">for the offence</span></div>
+<div class="bd-cell"><span class="bd-lab">2</span><span class="bd-t">for the offence</span></div>
+<div class="bd-cell"><span class="bd-lab">3</span><span class="bd-t">for the sitting</span></div>
+<div class="bd-cell"><span class="bd-lab">4</span><span class="bd-t">not to be dealt with</span></div>
+<div class="bd-cell"><span class="bd-lab">5</span><span class="bd-t">for the offence</span></div>
+<div class="bd-cell"><span class="bd-lab">6</span><span class="bd-t">for the offence</span></div>
+<div class="bd-cell"><span class="bd-lab">7</span><span class="bd-t">for the sitting</span></div>
+<div class="bd-cell"><span class="bd-lab">8</span><span class="bd-t">not to be dealt with</span></div>
+</div>
+</div>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>The occasion</b><span class="bd-t">Udāyī sits in private with a girl; Visākhā Migāra’s mother sees it and tells the bhikkhus (§443).</span> <span class="bd-pali" lang="pi">එවම්පි ඛො ආයස්මා උදායී විසාඛාය මිගාරමාතුයා වුච්චමානො නාදියි</span></li>
+<li><b>The rule</b><span class="bd-t">The bhikkhu is dealt with for one of three things, as he admits, or as the trustworthy laywoman says (§444).</span> <span class="bd-pali" lang="pi">අයං ධම්මො අනියතො</span></li>
+<li><b>The words</b><span class="bd-t">Woman, private, screened seat, fit for the act, sitting, the trustworthy laywoman (§445).</span> <span class="bd-pali" lang="pi">සද්ධින්ති එකතො</span></li>
+<li><b>The cases</b><span class="bd-t">What she says she saw against what he admits: intercourse, bodily contact, sitting or lying in private (§446–450).</span> <span class="bd-pali" lang="pi">නාහං නිසින්නො අපිච ඛො ඨිතො</span></li>
+<li><b>The admissions</b><span class="bd-t">Going, sitting and offence admitted or not: eight cases (§451).</span> <span class="bd-pali" lang="pi">ගමනං න පටිජානාති, නිසජ්ජං න පටිජානාති, ආපත්තිං න පටිජානාති</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">අනියත</span></dt><dd>uncertain; undecided; indefinite (lit. not fixed down)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">නියත</span></dt><dd>established; fixed; settled</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කුලූපක</span></dt><dd>who approaches families; who visits houses</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කුමාරිකා</span></dt><dd>young girl</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඔවරක</span></dt><dd>room; inner chamber</dd></div>
+<div><dt><span class="bd-pali" lang="pi">රහො</span></dt><dd>privately; in seclusion; alone</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පටිච්ඡන්න</span></dt><dd>concealed; hidden; screened</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අලංකම්මනිය</span></dt><dd>suitable for the purpose (of sexual intercourse)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">මාතුගාම</span></dt><dd>woman; female; women in general</dd></div>
+<div><dt><span class="bd-pali" lang="pi">නිසජ්ජා</span></dt><dd>sitting; sitting down</dd></div>
+<div><dt><span class="bd-pali" lang="pi">නිපජ්ජා</span></dt><dd>lying down</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සද්ධෙය්‍යවචස</span></dt><dd>whose word can be trusted; trustworthy; credible</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උපාසිකා</span></dt><dd>female disciple; laywoman</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පටිජානාති</span></dt><dd>acknowledges; admits; confesses</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කාරෙතබ්බ</span></dt><dd>(vinaya) should be dealt with</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>A bhikkhu who sits alone with a woman, in private, on a screened seat fit for the act is dealt with, as he admits or as a trustworthy laywoman says, for one of three things: a pārājika, a saṅghādisesa or a pācittiya.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g1">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row rule" id="p443">
   <div class="gut"><a class="pn" href="#p443" aria-label="Paragraph 443">443</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">1. පඨමඅනියතසික්ඛාපදං</h4><p class="ctr">ඉමෙ ඛො පනායස්මන්තො ද්වෙ අනියතා ධම්මා</p><p class="ctr">උද්දෙසං ආගච්ඡන්ති.</p><p>තෙන සමයෙන බුද්ධො භගවා සාවත්ථියං විහරති ජෙතවනෙ අනාථපිණ්ඩිකස්ස ආරාමෙ. තෙන ඛො පන සමයෙන ආයස්මා උදායී සාවත්ථියං කුලූපකො හොති, බහුකානි කුලානි උපසඞ්කමති. තෙන ඛො පන සමයෙන ආයස්මතො උදායිස්ස උපට්ඨාකකුලස්ස කුමාරිකා අඤ්ඤතරස්ස කුලස්ස කුමාරකස්ස දින්නා හොති. අථ ඛො ආයස්මා උදායී පුබ්බණ්හසමයං නිවාසෙත්වා පත්තචීවරමාදාය යෙන තං කුලං තෙනුපසඞ්කමි; උපසඞ්කමිත්වා මනුස්සෙ පුච්ඡි – ‘‘කහං ඉත්ථන්නාමා’’ති? තෙ එවමාහංසු – ‘‘දින්නා, භන්තෙ, අමුකස්ස කුලස්ස කුමාරකස්සා’’ති. තම්පි ඛො කුලං ආයස්මතො උදායිස්ස උපට්ඨාකං හොති. අථ ඛො ආයස්මා උදායී යෙන තං කුලං තෙනුපසඞ්කමි; උපසඞ්කමිත්වා මනුස්සෙ පුච්ඡි – ‘‘කහං ඉත්ථන්නාමා’’ති? තෙ එවමාහංසු – ‘‘එසාය්‍ය, ඔවරකෙ නිසින්නා’’ති. අථ ඛො ආයස්මා උදායී යෙන සා කුමාරිකා තෙනුපසඞ්කමි; උපසඞ්කමිත්වා තස්සා කුමාරිකාය සද්ධිං එකො එකාය රහො පටිච්ඡන්නෙ ආසනෙ අලංකම්මනියෙ නිසජ්ජං කප්පෙසි කාලයුත්තං සමුල්ලපන්තො කාලයුත්තං ධම්මං භණන්තො.</p><p>තෙන ඛො පන සමයෙන විසාඛා මිගාරමාතා බහුපුත්තා හොති බහුනත්තා අරොගපුත්තා අරොගනත්තා අභිමඞ්ගලසම්මතා. මනුස්සා යඤ්ඤෙසු ඡණෙසු උස්සවෙසු විසාඛං මිගාරමාතරං පඨමං භොජෙන්ති. අථ ඛො විසාඛා මිගාරමාතා නිමන්තිතා තං කුලං අගමාසි. අද්දසා ඛො විසාඛා මිගාරමාතා ආයස්මන්තං උදායිං තස්සා කුමාරිකාය සද්ධිං එකං එකාය රහො පටිච්ඡන්නෙ ආසනෙ අලංකම්මනියෙ නිසින්නං. දිස්වාන ආයස්මන්තං උදායිං එතදවොච – ‘‘ඉදං, භන්තෙ, නච්ඡන්නං නප්පතිරූපං යං අය්‍යො මාතුගාමෙන සද්ධිං එකො එකාය රහො පටිච්ඡන්නෙ ආසනෙ අලංකම්මනියෙ නිසජ්ජං කප්පෙති. කිඤ්චාපි, භන්තෙ, අය්‍යො අනත්ථිකො තෙන ධම්මෙන, අපිච දුස්සද්ධාපයා අප්පසන්නා මනුස්සා’’ති. එවම්පි ඛො ආයස්මා උදායී විසාඛාය මිගාරමාතුයා වුච්චමානො නාදියි. අථ ඛො විසාඛා මිගාරමාතා නික්ඛමිත්වා භික්ඛූනං එතමත්ථං ආරොචෙසි. යෙ තෙ භික්ඛූ අප්පිච්ඡා…පෙ… තෙ උජ්ඣායන්ති ඛිය්‍යන්ති විපාචෙන්ති – ‘‘කථඤ්හි නාම ආයස්මා උදායී මාතුගාමෙන සද්ධිං එකො එකාය රහො පටිච්ඡන්නෙ ආසනෙ අලංකම්මනියෙ නිසජ්ජං කප්පෙස්සතී’’ති! අථ ඛො තෙ භික්ඛූ ආයස්මන්තං උදායිං අනෙකපරියායෙන විගරහිත්වා භගවතො එතමත්ථං ආරොචෙසුං…පෙ… ‘‘සච්චං කිර ත්වං, උදායි, මාතුගාමෙන සද්ධිං එකො එකාය රහො පටිච්ඡන්නෙ ආසනෙ අලංකම්මනියෙ නිසජ්ජං කප්පෙසී’’ති? ‘‘සච්චං, භගවා’’ති. විගරහි බුද්ධො භගවා…පෙ… කථඤ්හි නාම ත්වං, මොඝපුරිස, මාතුගාමෙන සද්ධිං එකො එකාය රහො පටිච්ඡන්නෙ ආසනෙ අලංකම්මනියෙ නිසජ්ජං කප්පෙස්සසි! නෙතං, මොඝපුරිස, අප්පසන්නානං වා පසාදාය…පෙ… එවඤ්ච පන, භික්ඛවෙ, ඉමං සික්ඛාපදං උද්දිසෙය්‍යාථ –</p></div>
@@ -360,6 +504,90 @@ h1,.sub{overflow-wrap:anywhere}
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>ගමනං පටිජානාති, නිසජ්ජං පටිජානාති, ආපත්තිං පටිජානාති, ආපත්තියා කාරෙතබ්බො. ගමනං පටිජානාති, නිසජ්ජං න පටිජානාති, ආපත්තිං පටිජානාති, ආපත්තියා කාරෙතබ්බො. ගමනං පටිජානාති, නිසජ්ජං පටිජානාති, ආපත්තිං න පටිජානාති, නිසජ්ජාය කාරෙතබ්බො. ගමනං පටිජානාති, නිසජ්ජං න පටිජානාති, ආපත්තිං න පටිජානාති, න කාරෙතබ්බො.</p><p class="ctr">ගමනං න පටිජානාති, නිසජ්ජං පටිජානාති, ආපත්තිං පටිජානාති, ආපත්තියා</p><p>කාරෙතබ්බො. ගමනං න පටිජානාති, නිසජ්ජං න පටිජානාති, ආපත්තිං පටිජානාති, ආපත්තියා කාරෙතබ්බො. ගමනං න පටිජානාති, නිසජ්ජං පටිජානාති, ආපත්තිං න පටිජානාති, නිසජ්ජාය කාරෙතබ්බො. ගමනං න පටිජානාති, නිසජ්ජං න පටිජානාති, ආපත්තිං න පටිජානාති, න කාරෙතබ්බොති.</p><p class="ctr">පඨමො අනියතො නිට්ඨිතො.</p></div>
   <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>7. ගමන පිළින කෙරේ නම් හිඳීම පිළින කෙරේ නම් ඇවැත පිළින කෙරේ නම් ඇවැතින් කරවිය යුත්තේ ය. ගමන පිළින කෙරේ නම් හිඳීම පිළින නො කෙරේ නම් ඇවැත පිළින කෙරේ නම් ඇවැතින් කරවිය යුත්තේ ය. ගමන පිළින කෙරේ නම් හිඳීම පිළින කෙරේ නම් ඇවැත පිළින නො කෙරේ නම් හිඳීම නිමිතින් වූ ඇවැතින් කරවිය යුත්තේ ය. ගමන පිළින කෙරේ නම් හිඳීම පිළින නො කෙරේ නම් ඇවැත පිළින නො කෙරේ නම් නො කරවිය යුත්තේ යි.</p><p>ගමන පිළින නො කෙරේ නම් හිඳීම පිළින කෙරේ නම් ඇවැත පිළින කෙරේ නම් ඇවැතින් කරවිය යුත්තේ ය. ගමන පිළින නො කෙරේ නම් හිඳීම පිළින නො කෙරේ නම් ඇවැත පිළින කෙරේ නම් ඇවැතින් කරවිය යුත්තේ ය. ගමන පිළින නො කෙරේ නම් හිඳීම පිළින කෙරේ නම් ඇවැත පිළින නො කෙරේ නම් හිඳිම් නිමිතින් වූ ඇවැතින් කරවිය යුත්තේ ය. ගමන පිළින නො කෙරේ නම් හිඳීම පිළින නො කෙරේ නම් ඇවැත පිළින නො කෙරේ නම් නො කරවිය යුත්තේ යි.</p><p class="ctr">පළමු වැනි අනියතශික්‍ෂා පදය නිමි.</p></div>
 </div>
+<p class="bd0"><span class="bd0-h">Sitting in private with a woman in a seat not fit for the act · §452–458</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g2">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g2" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">Sitting in private with a woman in a seat not fit for the act</strong></div>
+<h4>The main idea</h4><p class="bd-p">Udāyī, since sitting on a screened seat fit for the act has been forbidden, sits in private with the same girl; Visākhā Migāra’s mother sees it a second time and tells the bhikkhus, and the Blessed One lays down the rule (§452–453). Where the seat is not screened and not fit for the act, but fit for addressing a woman with lewd words, a bhikkhu who sits there in private with a woman, and whom a trustworthy laywoman names for one of two things, saṅghādisesa or pācittiya, is to be dealt with for one of the two as he admits the sitting, or for what she says. The words are explained (§454), the cases set out (§455–456), the admissions weighed (§457), and the recitation of the two undetermined matters closed (§458).</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p452">§452</a></span><span class="bd-body"><span class="bd-t">The Blessed One is staying at Sāvatthī, in Jeta’s Grove, Anāthapiṇḍika’s park. Udāyī, thinking that the Blessed One has forbidden sitting with a woman, one man with one woman, in private, on a screened seat fit for the act, sits in private with that same girl, chatting as suits the time and speaking on the Dhamma as suits the time.</span> <span class="bd-pali" lang="pi">තස්සායෙව කුමාරිකාය සද්ධිං එකො එකාය රහො නිසජ්ජං කප්පෙසි</span></span></li>
+<li><span class="bd-n"><a href="#p452">§452</a></span><span class="bd-body"><span class="bd-t">A second time Visākhā Migāra’s mother, invited, comes to that family, sees him, and says: “This, bhante, is not proper, not fitting… Though the master has no interest in that thing, still people without faith are hard to convince.” He takes no notice; she tells the bhikkhus, the bhikkhus of few wishes complain, the Blessed One questions Udāyī, who admits it, rebukes him and lays down the rule.</span> <span class="bd-pali" lang="pi">දුතියම්පි ඛො විසාඛා මිගාරමාතා නිමන්තිතා තං කුලං අගමාසි</span></span></li>
+<li><span class="bd-n"><a href="#p453">§453</a></span><span class="bd-body"><span class="bd-t">The rule: the seat is not screened and not fit for the act, but it is fit for addressing a woman with lewd words (duṭṭhullāhi vācāhi). A bhikkhu who sits on such a seat with a woman, one man with one woman, in private, and a laywoman whose word is to be trusted, having seen him, speaks of it as one of two things, saṅghādisesa or pācittiya: the bhikkhu, admitting the sitting, is to be dealt with for one of the two, saṅghādisesa or pācittiya, or for that of which the trustworthy laywoman speaks. This matter too is undetermined.</span> <span class="bd-pali" lang="pi">අලඤ්ච ඛො හොති මාතුගාමං දුට්ඨුල්ලාහි වාචාහි ඔභාසිතුං</span></span></li>
+<li><span class="bd-n"><a href="#p454">§454</a></span><span class="bd-body"><span class="bd-t">“Not a screened seat”: it is not screened by a wall, a door, a mat, a screen-wall, a tree, a pillar, an inner wall (kotthaḷī), by anything at all. “Not fit for the act”: it is not possible to engage in sexual intercourse there. “But fit for addressing a woman with lewd words”: it is possible to address a woman with lewd words. “On such a seat”: on a seat of this kind.</span> <span class="bd-pali" lang="pi">නාලං කම්මනියන්ති න සක්කා හොති මෙථුනං ධම්මං පටිසෙවිතුං</span></span></li>
+<li><span class="bd-n"><a href="#p454">§454</a></span><span class="bd-body"><span class="bd-t">“Woman”: a human female, not a female yakkha, a female peta or an animal, one who is intelligent, able to understand what is well spoken and badly spoken, what is lewd and not lewd. “With”: together. “One man with one woman”: there is the bhikkhu and the woman. “In private”: private from the eye (one cannot see an eye being winked, an eyebrow or a head raised) and from the ear (one cannot hear ordinary talk). “Sits”: one sits, the other sits or lies down near, or both sit, or both lie down. “A laywoman whose word is to be trusted”: one who has attained the fruit, has broken through, has understood the teaching; “laywoman”: gone for refuge to the Buddha, the Dhamma and the Saṅgha; “having seen”: having looked.</span> <span class="bd-pali" lang="pi">විඤ්ඤූ පටිබලා සුභාසිතදුබ්භාසිතං දුට්ඨුල්ලාදුට්ඨුල්ලං ආජානිතුං</span></span></li>
+<li><span class="bd-n"><a href="#p455">§455</a></span><span class="bd-body"><span class="bd-t">She says she saw the master sitting, or lying down, engaging in bodily contact (kāyasaṃsagga) with a woman. If he admits it, he is to be dealt with for the offence (āpattiyā). “True, I was sitting (lying down), but did not engage in bodily contact”: for the sitting (the lying down). “Not sitting, but lying down”: for the lying down; “not lying down, but sitting”: for the sitting. “… but standing”: not to be dealt with. Partly in short.</span> <span class="bd-pali" lang="pi">සච්චාහං නිසින්නො, නො ච ඛො කායසංසග්ගං</span></span></li>
+<li><span class="bd-n"><a href="#p455">§455</a></span><span class="bd-body"><span class="bd-t">She says, “I heard the master, sitting (lying down), addressing a woman with lewd words.” If he admits it: dealt with for the offence. “True, I was sitting (lying down), but did not address her with lewd words”: for the sitting (the lying down). “Not sitting, but lying down”: for the lying down; “not lying down, but sitting”: for the sitting. “… but standing”: not to be dealt with. Partly in short.</span> <span class="bd-pali" lang="pi">අය්‍යස්ස මයා සුතං නිසින්නස්ස මාතුගාමං දුට්ඨුල්ලාහි වාචාහි ඔභාසන්තස්සා</span></span></li>
+<li><span class="bd-n"><a href="#p456">§456</a></span><span class="bd-body"><span class="bd-t">She says she saw him sitting with a woman, one man with one woman, in private: if he admits it, he is to be dealt with for the sitting. She says she saw him lying down so: if he admits it, for the lying down. In short, as before: “not sitting, but lying down”, for the lying down; “not lying down, but sitting”, for the sitting; “… but standing”, not to be dealt with.</span> <span class="bd-pali" lang="pi">අය්‍යො මයා දිට්ඨො මාතුගාමෙන සද්ධිං එකො එකාය රහො නිසින්නො</span></span></li>
+<li><span class="bd-n"><a href="#p456">§456</a></span><span class="bd-body"><span class="bd-t">“This too”: said with reference to the former. “Undetermined”: not fixed, whether saṅghādisesa or pācittiya.</span> <span class="bd-pali" lang="pi">අනියතොති න නියතො, සඞ්ඝාදිසෙසො වා පාචිත්තියං වා</span></span></li>
+<li><span class="bd-n"><a href="#p457">§457</a></span><span class="bd-body"><span class="bd-t">Weighing what he admits of going (gamana), sitting and offence, in eight cases (see the table): wherever he admits the offence, he is to be dealt with for the offence; where he admits the sitting but not the offence, for the sitting; where he admits neither, he is not to be dealt with.</span> <span class="bd-pali" lang="pi">ගමනං පටිජානාති නිසජ්ජං පටිජානාති ආපත්තිං න පටිජානාති, නිසජ්ජාය කාරෙතබ්බො</span></span></li>
+<li><span class="bd-n"><a href="#p458">§458</a></span><span class="bd-body"><span class="bd-t">“The two undetermined matters, venerable ones, have been recited.” The question “Are you pure in this?” is asked three times; the venerable ones are pure in this, therefore silent; thus I hold it.</span> <span class="bd-pali" lang="pi">උද්දිට්ඨා ඛො ආයස්මන්තො ද්වෙ අනියතා ධම්මා</span></span></li>
+</ul>
+<h4>Side by side</h4><div class="bd-cmp" style="--n:4">
+<div class="bd-col" style="--r:9"><h5>Going</h5>
+<div class="bd-cell"><span class="bd-lab">1</span><span class="bd-t">admits</span></div>
+<div class="bd-cell"><span class="bd-lab">2</span><span class="bd-t">admits</span></div>
+<div class="bd-cell"><span class="bd-lab">3</span><span class="bd-t">admits</span></div>
+<div class="bd-cell"><span class="bd-lab">4</span><span class="bd-t">admits</span></div>
+<div class="bd-cell"><span class="bd-lab">5</span><span class="bd-t">does not admit</span></div>
+<div class="bd-cell"><span class="bd-lab">6</span><span class="bd-t">does not admit</span></div>
+<div class="bd-cell"><span class="bd-lab">7</span><span class="bd-t">does not admit</span></div>
+<div class="bd-cell"><span class="bd-lab">8</span><span class="bd-t">does not admit</span></div>
+</div>
+<div class="bd-col" style="--r:9"><h5>Sitting</h5>
+<div class="bd-cell"><span class="bd-lab">1</span><span class="bd-t">admits</span></div>
+<div class="bd-cell"><span class="bd-lab">2</span><span class="bd-t">does not admit</span></div>
+<div class="bd-cell"><span class="bd-lab">3</span><span class="bd-t">admits</span></div>
+<div class="bd-cell"><span class="bd-lab">4</span><span class="bd-t">does not admit</span></div>
+<div class="bd-cell"><span class="bd-lab">5</span><span class="bd-t">admits</span></div>
+<div class="bd-cell"><span class="bd-lab">6</span><span class="bd-t">does not admit</span></div>
+<div class="bd-cell"><span class="bd-lab">7</span><span class="bd-t">admits</span></div>
+<div class="bd-cell"><span class="bd-lab">8</span><span class="bd-t">does not admit</span></div>
+</div>
+<div class="bd-col" style="--r:9"><h5>The offence</h5>
+<div class="bd-cell"><span class="bd-lab">1</span><span class="bd-t">admits</span></div>
+<div class="bd-cell"><span class="bd-lab">2</span><span class="bd-t">admits</span></div>
+<div class="bd-cell"><span class="bd-lab">3</span><span class="bd-t">does not admit</span></div>
+<div class="bd-cell"><span class="bd-lab">4</span><span class="bd-t">does not admit</span></div>
+<div class="bd-cell"><span class="bd-lab">5</span><span class="bd-t">admits</span></div>
+<div class="bd-cell"><span class="bd-lab">6</span><span class="bd-t">admits</span></div>
+<div class="bd-cell"><span class="bd-lab">7</span><span class="bd-t">does not admit</span></div>
+<div class="bd-cell"><span class="bd-lab">8</span><span class="bd-t">does not admit</span></div>
+</div>
+<div class="bd-col" style="--r:9"><h5>He is to be dealt with</h5>
+<div class="bd-cell"><span class="bd-lab">1</span><span class="bd-t">for the offence</span></div>
+<div class="bd-cell"><span class="bd-lab">2</span><span class="bd-t">for the offence</span></div>
+<div class="bd-cell"><span class="bd-lab">3</span><span class="bd-t">for the sitting</span></div>
+<div class="bd-cell"><span class="bd-lab">4</span><span class="bd-t">not to be dealt with</span></div>
+<div class="bd-cell"><span class="bd-lab">5</span><span class="bd-t">for the offence</span></div>
+<div class="bd-cell"><span class="bd-lab">6</span><span class="bd-t">for the offence</span></div>
+<div class="bd-cell"><span class="bd-lab">7</span><span class="bd-t">for the sitting</span></div>
+<div class="bd-cell"><span class="bd-lab">8</span><span class="bd-t">not to be dealt with</span></div>
+</div>
+</div>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>The occasion</b><span class="bd-t">Udāyī sits in private with the same girl; Visākhā Migāra’s mother sees it a second time (§452).</span> <span class="bd-pali" lang="pi">එවම්පි ඛො ආයස්මා උදායී විසාඛාය මිගාරමාතුයා වුච්චමානො නාදියි</span></li>
+<li><b>The rule</b><span class="bd-t">A seat not screened, not fit for the act, but fit for lewd words: one of two things (§453).</span> <span class="bd-pali" lang="pi">අයම්පි ධම්මො අනියතො</span></li>
+<li><b>The words</b><span class="bd-t">The seat, the woman and the other words explained (§454).</span> <span class="bd-pali" lang="pi">තථාරූපෙ ආසනෙති එවරූපෙ ආසනෙ</span></li>
+<li><b>The cases</b><span class="bd-t">What she says she saw or heard against what he admits (§455–456).</span> <span class="bd-pali" lang="pi">නාහං නිසින්නො, අපිච ඛො ඨිතොති, න කාරෙතබ්බො</span></li>
+<li><b>The admissions</b><span class="bd-t">Going, sitting and offence admitted or not: eight cases (§457).</span> <span class="bd-pali" lang="pi">ගමනං න පටිජානාති නිසජ්ජං න පටිජානාති ආපත්තිං න පටිජානාති</span></li>
+<li><b>The close</b><span class="bd-t">The two undetermined matters recited, the question asked three times (§458).</span> <span class="bd-pali" lang="pi">කච්චිත්ථ පරිසුද්ධා</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">අනියත</span></dt><dd>uncertain; undecided; indefinite (lit. not fixed down)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පටික්ඛිත්ත</span></dt><dd>forbidden; not allowed; prohibited</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අප්පටිච්ඡන්න</span></dt><dd>unconcealed; not hidden</dd></div>
+<div><dt><span class="bd-pali" lang="pi">දුට්ඨුල්ල</span></dt><dd>(of speech) rude; obscene; vulgar; coarse</dd></div>
+<div><dt><span class="bd-pali" lang="pi">මාතුගාම</span></dt><dd>woman; female; women in general</dd></div>
+<div><dt><span class="bd-pali" lang="pi">විඤ්ඤූ</span></dt><dd>wise; intelligent; discerning</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සුභාසිතදුබ්භාසිත</span></dt><dd>well or badly spoken words</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කායසංසග්ග</span></dt><dd>physical contact; touching the body</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සද්ධෙය්‍යවචස</span></dt><dd>whose word can be trusted; trustworthy; credible</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උපාසිකා</span></dt><dd>female disciple; laywoman</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පටිජානාති</span></dt><dd>acknowledges; admits; confesses</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කාරෙතබ්බ</span></dt><dd>(vinaya) should be dealt with</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පරිසුද්ධ</span></dt><dd>clean; pure</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>A bhikkhu who sits alone with a woman, in private, on a seat not screened but fit for lewd words is dealt with, as he admits or as a trustworthy laywoman says, for one of two things: a saṅghādisesa or a pācittiya.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g2">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row rule" id="p452">
   <div class="gut"><a class="pn" href="#p452" aria-label="Paragraph 452">452</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">2. දුතියඅනියතසික්ඛාපදං</h4><p>තෙන සමයෙන බුද්ධො භගවා සාවත්ථියං විහරති ජෙතවනෙ අනාථපිණ්ඩිකස්ස ආරාමෙ. තෙන ඛො පන සමයෙන ආයස්මා උදායී – ‘‘භගවතා පටික්ඛිත්තං මාතුගාමෙන සද්ධිං එකො එකාය රහො පටිච්ඡන්නෙ ආසනෙ අලංකම්මනියෙ නිසජ්ජං කප්පෙතු’’න්ති තස්සායෙව කුමාරිකාය සද්ධිං එකො එකාය රහො නිසජ්ජං කප්පෙසි කාලයුත්තං සමුල්ලපන්තො කාලයුත්තං ධම්මං භණන්තො. දුතියම්පි ඛො විසාඛා මිගාරමාතා නිමන්තිතා තං කුලං අගමාසි. අද්දසා ඛො විසාඛා මිගාරමාතා ආයස්මන්තං උදායිං තස්සායෙව කුමාරිකාය සද්ධිං එකං එකාය රහො නිසින්නං. දිස්වාන ආයස්මන්තං උදායිං එතදවොච – ‘‘ඉදං, භන්තෙ, නච්ඡන්නං නප්පතිරූපං යං අය්‍යො මාතුගාමෙන සද්ධිං එකො එකාය රහො නිසජ්ජං කප්පෙති. කිඤ්චාපි, භන්තෙ, අය්‍යො අනත්ථිකො තෙන ධම්මෙන, අපිච දුස්සද්ධාපයා අප්පසන්නා මනුස්සා’’ති. එවම්පි ඛො ආයස්මා උදායී විසාඛාය මිගාරමාතුයා වුච්චමානො නාදියි. අථ ඛො විසාඛා මිගාරමාතා නික්ඛමිත්වා භික්ඛූනං එතමත්ථං ආරොචෙසි. යෙ තෙ භික්ඛූ අප්පිච්ඡා…පෙ… තෙ උජ්ඣායන්ති ඛිය්‍යන්ති විපාචෙන්ති – ‘‘කථඤ්හි නාම ආයස්මා උදායී මාතුගාමෙන සද්ධිං එකො එකාය රහො නිසජ්ජං කප්පෙස්සතී’’ති! අථ ඛො තෙ භික්ඛූ ආයස්මන්තං උදායිං අනෙකපරියායෙන විගරහිත්වා භගවතො එතමත්ථං ආරොචෙසුං …පෙ… ‘‘සච්චං කිර ත්වං, උදායි, මාතුගාමෙන සද්ධිං එකො එකාය රහො නිසජ්ජං කප්පෙසී’’ති? ‘‘සච්චං භගවා’’ති. විගරහි බුද්ධො භගවා…පෙ… කථඤ්හි නාම ත්වං, මොඝපුරිස, මාතුගාමෙන සද්ධිං එකො එකාය රහො නිසජ්ජං කප්පෙස්සසි! නෙතං, මොඝපුරිස, අප්පසන්නානං වා පසාදාය…පෙ… එවඤ්ච පන, භික්ඛවෙ, ඉමං සික්ඛාපදං උද්දිසෙය්‍යාථ –</p></div>
@@ -454,6 +682,30 @@ h1,.sub{overflow-wrap:anywhere}
     var id=location.hash.slice(1);if(!id)return;var el=document.getElementById(id);
     if(el&&el.classList.contains("anc")){var r=el.closest(".row");if(r)r.classList.add("hit");}}
   window.addEventListener("hashchange",hit);hit();
+})();
+</script>
+<script>
+(function(){
+  var K="kn-bd-shown",chips=document.querySelectorAll(".bd-chip"),tog=document.getElementById("bd-toggle");
+  function panel(b){return document.getElementById(b.getAttribute("aria-controls"));}
+  function open(b,on){var s=panel(b);if(!s)return;b.setAttribute("aria-expanded",String(on));s.hidden=!on;}
+  chips.forEach(function(b){open(b,false);b.addEventListener("click",function(){open(b,b.getAttribute("aria-expanded")!=="true");});});
+  document.querySelectorAll(".bd-close").forEach(function(c){c.addEventListener("click",function(){
+    var id=c.getAttribute("aria-controls");chips.forEach(function(b){if(b.getAttribute("aria-controls")===id){open(b,false);b.focus();}});});});
+  if(tog){
+    function set(on){document.body.classList.toggle("bd-off",!on);tog.setAttribute("data-on",String(on));
+      tog.textContent=on?"Hide English guides":"Show English guides";if(!on)chips.forEach(function(b){open(b,false);});}
+    var v=true;try{v=localStorage.getItem(K)!=="0";}catch(e){}
+    set(v);
+    tog.addEventListener("click",function(){var on=tog.getAttribute("data-on")!=="true";set(on);try{localStorage.setItem(K,on?"1":"0");}catch(e){}});
+  }
+  /* key words wider than the word column put their meaning on the next line, in the meanings column; measured when a
+     panel opens, when the fonts arrive and when the window changes size */
+  var gl=document.querySelectorAll(".bd-gloss dt");
+  function fit(dt){var m=parseFloat(getComputedStyle(dt).minWidth)||0,w=dt.getBoundingClientRect().width;
+    if(w>0)dt.parentNode.classList.toggle("wrap",w>m+1);}
+  if(window.ResizeObserver){var ro=new ResizeObserver(function(es){es.forEach(function(e){fit(e.target);});});
+    gl.forEach(function(d){ro.observe(d);});}else gl.forEach(fit);
 })();
 </script>
 <script id="ux-nav-js">
