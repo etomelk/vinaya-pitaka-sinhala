@@ -1,0 +1,577 @@
+<!doctype html>
+<html lang="si">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pācittiya · mind map</title>
+<meta name="description" content="Mind map of the Pācittiya (Vinaya Piṭaka): each page and its training rules, linked to their study guides.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+Sinhala:wght@400;600;700&family=Spectral:ital,wght@0,400;0,600;1,400&display=swap">
+<style>
+/* Shared theme; the Dīgha text rows follow at the end */
+/* Palette: the five colours of the Buddhist flag on a white-robe ground, saffron-rust robe as the text accent; light only */
+:root{
+  color-scheme:light;
+  --bg:#FFFBF2; --surface:#FFFFFF; --ink:#2A1A12; --muted:#5E4A3C; --faint:#7A6656; --rule:#E6D7BE;
+  --accent:#9A3412; --accent-soft:#FBE8D2; --gold:#C98A12; --gold-soft:#F8EFD9; --good:#1B4F9C; --good-soft:#E3ECF8;
+  --flag-blue:#0052A5; --flag-yellow:#FFC72C; --flag-red:#DA291C; --flag-white:#FFFFFF; --flag-orange:#FF8F1C;
+  --f-si:'Noto Serif Sinhala','Iskoola Pota','Nirmala UI',serif;
+  --f-latin:Spectral,Georgia,'Times New Roman',serif;
+}
+.flag{display:grid;grid-template-columns:repeat(6,1fr);height:14px;border-radius:2px;overflow:hidden;border:1px solid var(--rule)}
+.flag span:nth-child(1){background:var(--flag-blue)} .flag span:nth-child(2){background:var(--flag-yellow)}
+.flag span:nth-child(3){background:var(--flag-red)} .flag span:nth-child(4){background:var(--flag-white)}
+.flag span:nth-child(5){background:var(--flag-orange)}
+.flag span:nth-child(6){background:linear-gradient(var(--flag-blue) 0 20%,var(--flag-yellow) 20% 40%,var(--flag-red) 40% 60%,var(--flag-white) 60% 80%,var(--flag-orange) 80%)}
+.flag.thin{height:6px;max-width:240px;width:100%;margin:0 auto}
+
+body{background:var(--bg);color:var(--ink);font-family:var(--f-si);font-size:16px;line-height:1.6}
+.page{padding-inline:20px;padding-block:56px 96px;display:flex;flex-direction:column;gap:64px}
+.col{max-width:1120px;width:100%;margin:0 auto;display:flex;flex-direction:column;gap:40px}
+.eyebrow{font-family:var(--f-latin);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 14px}
+.eyebrow .dot{color:var(--gold)}
+h1{margin:0;font-size:clamp(40px,8vw,72px);line-height:1.15;font-weight:700;text-wrap:balance;color:var(--accent)}
+h2{margin:0;font-size:clamp(24px,3.6vw,32px);font-weight:600;text-wrap:balance;color:var(--accent)}
+h3{margin:0;font-size:21px;font-weight:600}
+.sub{margin:0;font-size:20px;color:var(--muted)}
+.lede{margin:0;flex:1 1 340px;max-width:62ch;font-family:var(--f-latin);font-style:italic;font-size:19px;line-height:1.55;color:var(--muted)}
+header.top{display:flex;flex-direction:column;gap:24px;border-bottom:1px solid var(--rule);padding-bottom:40px}
+.titlerow{display:flex;flex-wrap:wrap;gap:24px 56px;align-items:flex-start;justify-content:space-between}
+.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.tools a,.tools button{font-family:var(--f-latin);font-size:15px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;cursor:pointer}
+.tools button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent)}
+.tools a:hover,.tools button:hover{border-color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.tag{font-family:var(--f-latin);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.lang{font-family:var(--f-latin);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);display:block;margin-bottom:6px}
+body.no-pali .pali{display:none}
+
+/* At a glance: the five pairs of the vagga */
+.glance{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.glance a{background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:12px 14px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:2px;min-height:44px}
+.glance a:hover{border-color:var(--accent)}
+.glance .r{font-family:var(--f-latin);font-size:13px;color:var(--faint);font-variant-numeric:tabular-nums}
+.glance b{font-size:17px}
+.glance span.en{font-family:var(--f-latin);font-size:15px;color:var(--muted)}
+
+/* Text */
+.nidana{background:var(--surface);border:1px solid var(--rule);border-top:4px solid var(--gold);border-radius:4px;padding:32px;display:flex;flex-wrap:wrap;gap:24px 48px}
+.nidana .head{flex:1 1 100%;display:flex;gap:14px;align-items:baseline;flex-wrap:wrap}
+.nid-si{font-size:17px;color:var(--muted)}
+.pane{flex:1 1 380px;min-width:0}
+.pane p{margin:0;font-size:18px;line-height:1.9;overflow-wrap:anywhere}
+.pane p + p{margin-top:12px}
+.pali p{color:var(--muted)}
+.textlist{display:flex;flex-direction:column}
+article.sutta{display:flex;flex-wrap:wrap;gap:16px 48px;padding:32px 0;border-bottom:1px solid var(--rule);scroll-margin-top:72px}
+article.sutta:target{background:var(--gold-soft);box-shadow:0 0 0 12px var(--gold-soft)}
+article .meta{flex:1 1 100%;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline}
+article .num{font-family:var(--f-latin);font-size:40px;line-height:1;color:var(--accent);min-width:48px;font-variant-numeric:tabular-nums;text-decoration:none}
+article .num:hover{text-decoration:underline}
+article .pt{font-size:15px;color:var(--faint)}
+.vend{display:flex;flex-wrap:wrap;gap:16px 48px;padding:28px 32px;background:var(--surface);border:1px solid var(--rule);border-radius:4px}
+.vend p{font-size:17px}
+.vend p.ud{font-size:16px;color:var(--faint)}
+.vend p.ud:first-of-type{margin-top:14px}
+.sih{margin:0 0 6px;font-size:17px;font-weight:600;color:var(--muted)}
+.pane p + .sih{margin-top:18px}
+.joinnote{flex:1 1 100%;margin:0;font-family:var(--f-latin);font-size:15px;line-height:1.6;color:#8A5E08;background:var(--gold-soft);border-left:3px solid var(--gold);padding:8px 14px;border-radius:0 4px 4px 0}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media (max-width:900px){.three{grid-template-columns:minmax(0,1fr)}}
+.three > div{background:var(--surface);border:1px solid var(--good);border-radius:8px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.three .s{font-family:var(--f-latin);font-size:14px;color:var(--faint)}
+.three .s a{color:inherit}
+.three b{font-size:19px;color:var(--good)}
+.three p{margin:0;font-family:var(--f-latin);font-size:16px;line-height:1.6;color:var(--muted)}
+.flow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (max-width:720px){.flow{grid-template-columns:minmax(0,1fr)}}
+.flow .row{grid-column:1 / -1;font-family:var(--f-latin);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);padding-top:6px;border-top:1px dashed var(--rule)}
+.flow .row:first-child{border-top:none;padding-top:0}
+.cell{background:var(--surface);border:1px solid var(--good);border-radius:8px;padding:14px 16px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cell.cut{border-color:var(--accent);background:var(--accent-soft)}
+.cell b{font-size:18px;color:var(--good)} .cell.cut b{color:var(--accent)}
+.cell p{margin:0;font-family:var(--f-latin);font-size:16px;line-height:1.6;color:var(--muted)}
+.cell.span{grid-column:1 / -1}
+.arrow{font-family:var(--f-latin);font-size:15px;color:var(--faint);text-align:center}
+.srcnote{margin:0;font-family:var(--f-latin);font-size:15px;line-height:1.6;color:var(--faint);max-width:80ch}
+
+/* Abhidhamma */
+.band{max-width:1120px;width:100%;margin:0 auto;display:flex;flex-direction:column;gap:32px}
+.band .intro{display:flex;flex-direction:column;gap:12px}
+.band p.note{margin:0;max-width:none;font-family:var(--f-latin);font-size:18px;line-height:1.6;color:var(--muted)}
+.block{display:flex;flex-direction:column;gap:14px}
+.strength{display:inline-block;font-family:var(--f-latin);font-size:12px;letter-spacing:.1em;text-transform:uppercase;border:1px solid currentColor;border-radius:999px;padding:0 8px;vertical-align:2px}
+.st-same{color:var(--good)} .st-close{color:#8A5E08} .st-reading{color:var(--accent)}
+.fork{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (max-width:720px){.fork{grid-template-columns:minmax(0,1fr)}}
+.side{border-radius:10px;padding:20px 22px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.side.neg{background:var(--accent-soft);border:2px solid var(--accent)}
+.side.pos{background:var(--good-soft);border:2px solid var(--good)}
+.side .k{font-family:var(--f-latin);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+.side h4{margin:0;font-size:21px}
+.side.neg h4{color:var(--accent)} .side.pos h4{color:var(--good)}
+.side p{margin:0;font-family:var(--f-latin),var(--f-si);font-size:16px;line-height:1.6}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:15px;border-radius:999px;padding:1px 12px;background:var(--surface);border:1px solid var(--rule);color:var(--muted)}
+.neg .chips span.on{border:2px solid var(--accent);color:var(--accent);font-weight:600}
+.pos .chips span.on{border:2px solid var(--good);color:var(--good);font-weight:600}
+.chips span.more{border-style:dashed}
+.step{border-top:1px dashed var(--rule);padding-top:12px;display:flex;flex-direction:column;gap:8px}
+.step .s{font-family:var(--f-latin);font-size:14px;color:var(--faint)}
+.step a{color:inherit}
+.twin{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (max-width:720px){.twin{grid-template-columns:minmax(0,1fr)}}
+.twin > div{background:var(--surface);border:1px solid var(--rule);border-top:4px solid var(--good);border-radius:6px;padding:20px 22px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.twin h4{margin:0;font-size:21px;color:var(--good)}
+.twin p{margin:0;font-family:var(--f-latin);font-size:16px;line-height:1.6;color:var(--muted)}
+blockquote.q{margin:0;padding:10px 14px;border-left:3px solid var(--gold);background:var(--surface);border-radius:0 4px 4px 0}
+blockquote.q p{margin:0;font-family:var(--f-si);font-size:16px;line-height:1.8;color:var(--ink)}
+blockquote.q cite{display:block;margin-top:4px;font-family:var(--f-latin);font-style:italic;font-size:14px;color:var(--faint)}
+.tablewrap{overflow-x:auto;border:1px solid var(--rule);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:760px;font-size:16px}
+th,td{text-align:left;padding:12px 16px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-family:var(--f-latin);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);font-weight:400;background:var(--gold-soft)}
+td{font-family:var(--f-latin),var(--f-si);line-height:1.6}
+td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+td.n a{color:var(--accent)}
+td .en{display:block;font-style:italic;color:var(--muted);font-size:15px}
+td blockquote.q{margin-top:8px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.cards div{background:var(--surface);border:1px solid var(--rule);border-radius:4px;padding:20px;font-family:var(--f-latin),var(--f-si);font-size:16px;line-height:1.6}
+.cards b{display:block;margin-bottom:6px;font-family:var(--f-si);color:var(--accent)}
+footer{font-family:var(--f-latin);font-size:15px;color:var(--muted);text-align:center}
+td.shed{font-family:var(--f-latin);font-size:15px}
+td.shed b{display:block;font-family:var(--f-si);font-size:16px;color:var(--accent)}
+td.shed.free b{color:var(--good)}
+.grid2{display:grid;grid-template-columns:minmax(0,.7fr) repeat(2,minmax(0,1fr));gap:10px;align-items:stretch}
+@media (max-width:760px){.grid2{grid-template-columns:minmax(0,1fr)}.grid2 .gh.c{display:none}}
+.grid2 .gh{font-family:var(--f-latin);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);align-self:end}
+.grid2 .rh{font-size:18px;font-weight:600;color:var(--accent);align-self:center}
+.grid2 .rh span{display:block;font-family:var(--f-latin);font-weight:400;font-size:14px;color:var(--muted)}
+.path{background:var(--surface);border:1px solid var(--good);border-radius:8px;padding:12px 14px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.path .when{font-family:var(--f-latin);font-size:12px;color:var(--faint)}
+.path ol{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:4px}
+.path li{display:flex;flex-wrap:wrap;gap:2px 8px;align-items:baseline;font-size:17px}
+.path li b{color:var(--good)}
+.path li span{font-family:var(--f-latin);font-size:14px;color:var(--muted)}
+.path .tagc{font-family:var(--f-latin);font-size:13px;color:var(--faint)}
+td.y{color:var(--good);font-weight:600;text-align:center}
+td.nn{color:var(--faint);text-align:center}
+td.fore{color:var(--good)}
+.sinote{font-family:var(--f-latin);font-size:15px;font-style:italic;color:var(--faint)}
+.band p,.band li,.band td,.band th,.band h4,.band .q p{overflow-wrap:anywhere}
+
+/* ---- Dīgha text: one row per group of CST paragraphs (anchor #p<CST number>), Pāli | Sinhala ---- */
+.textlist{display:flex;flex-direction:column}
+.row{display:grid;grid-template-columns:64px minmax(0,1fr) minmax(0,1fr);gap:8px 40px;padding:22px 0;border-bottom:1px solid var(--rule)}
+body.no-pali .row{grid-template-columns:64px minmax(0,1fr)}
+.row .gut{display:flex;flex-direction:column;gap:2px;padding-top:4px}
+.row .gut a.pn{font-family:var(--f-latin);font-size:22px;line-height:1.2;color:var(--accent);text-decoration:none;font-variant-numeric:tabular-nums}
+.row .gut a.pn:hover{text-decoration:underline}
+.row .gut .anc{display:block;height:0;scroll-margin-top:72px}
+.row{scroll-margin-top:72px}
+.row:target,.row.hit{background:var(--gold-soft);box-shadow:0 0 0 10px var(--gold-soft)}
+.row .pane p{font-size:18px;line-height:1.9}
+.row .pane p.g{margin-left:1.4em;line-height:1.75}
+.row .pane p.g + p.g{margin-top:2px}
+.pane p.ctr{text-align:center;color:var(--muted)}
+.row .pane .pl{font-family:var(--f-latin);font-size:13px;color:var(--faint);margin-right:6px;font-variant-numeric:tabular-nums}
+.row .pane .sih{margin:0 0 6px;font-size:16px;font-weight:600;color:var(--muted)}
+.row .pane * + .sih{margin-top:16px}
+.row .pane h4.isec{margin:16px 0 8px;font-size:17px;color:var(--accent)}
+.row .pane .bjn{font-family:var(--f-latin);font-size:13px;color:var(--faint);display:block;margin-bottom:6px}
+h2.sec{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline;margin:40px 0 0;padding:0 0 10px;border-bottom:2px solid var(--accent);font-size:24px;scroll-margin-top:72px}
+h2.sec .en{font-family:var(--f-latin);font-size:16px;font-weight:400;color:var(--muted)}
+h2.sec .r{font-family:var(--f-latin);font-size:14px;font-weight:400;color:var(--faint);margin-left:auto}
+h2.sec:target{background:var(--gold-soft)}
+h2.sec span[lang=pi]{min-width:0;overflow-wrap:anywhere}
+.glance{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+.vend{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 40px;padding:24px 28px;margin:28px 0 0;background:var(--surface);border:1px solid var(--rule);border-radius:4px}
+body.no-pali .vend{grid-template-columns:minmax(0,1fr)}
+.vend p{margin:0;font-size:17px;line-height:1.8}
+.vend p + p{margin-top:6px}
+.vend p.ud{font-size:16px;color:var(--faint)}
+@media (max-width:760px){
+  .row,body.no-pali .row{grid-template-columns:minmax(0,1fr);gap:10px}
+  .row .gut{flex-direction:row;gap:8px}
+  .vend{grid-template-columns:minmax(0,1fr)}
+}
+.pane.bjt{display:none}
+body.tr-bjt .pane.bjt{display:block}
+body.tr-bjt .pane.apz{display:none}
+.pane p.fn{font-size:15px;line-height:1.7;color:var(--faint)}
+.pane p.fn:first-of-type{margin-top:14px}
+.pane p.fn:first-of-type::before{content:"";display:block;width:56px;border-top:1px solid var(--rule);margin-bottom:8px}
+.pane sup{font-size:12px;color:var(--faint)}
+.trsw{display:inline-flex;align-items:center;gap:0;border:1px solid var(--rule);border-radius:999px;overflow:hidden;background:var(--surface)}
+.trsw span{font-family:var(--f-latin);font-size:13px;color:var(--faint);padding:0 4px 0 16px}
+.tools .trsw button{border:0;border-radius:0;min-height:44px;font-family:var(--f-si);font-size:16px}
+.tools .trsw button[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent)}
+.site-bar{position:sticky;top:0;z-index:10;background:var(--surface);border-bottom:1px solid var(--rule);padding-inline:20px}
+.site-bar .in{max-width:1120px;margin:0 auto;min-height:52px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;font-family:var(--f-latin);font-size:15px}
+.site-bar a{color:var(--accent);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.site-bar a:hover{text-decoration:underline}
+.site-bar .home{font-family:var(--f-si);font-weight:600;color:var(--ink)}
+.site-bar .pn{display:flex;gap:16px;flex-wrap:wrap}
+.site-bar .off{color:var(--faint)}
+.pager{max-width:1120px;width:100%;margin:0 auto;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+.pager a,.pager span{font-family:var(--f-si);font-size:17px;min-height:44px;padding:8px 18px;border-radius:999px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);text-decoration:none;display:inline-flex;align-items:center}
+.pager a:hover{border-color:var(--accent);color:var(--accent)}
+.pager span{color:var(--faint)}
+.credsrc a{color:inherit}
+body{margin:0}
+.row .joinnote{grid-column:1 / -1;margin:0;font-family:var(--f-latin);font-size:15px;line-height:1.6;color:#8A5E08;background:var(--gold-soft);border-left:3px solid var(--gold);padding:8px 14px;border-radius:0 4px 4px 0}
+.joinnote.bjt{display:none} body.tr-bjt .joinnote.bjt{display:block} body.tr-bjt .joinnote.apz{display:none}
+.pane .sinote{font-family:var(--f-latin);font-size:15px;font-style:italic;color:var(--faint)}
+.bd0{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:18px 0 0}
+.bd0-h{font-size:17px;color:var(--accent);min-width:0;overflow-wrap:anywhere}
+/* our division of a long sutta into parts, each with its study guide (data/divisions) */
+.bdd{gap:4px 12px;margin:22px 0 0}
+.bdd-n{font-family:var(--f-latin);font-size:17px;font-weight:600;color:var(--accent)}
+.bdd-r{font-family:var(--f-latin);font-size:14px;color:var(--faint)}
+.bdd-tag{font-family:var(--f-latin);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);border:1px solid var(--rule);border-radius:999px;padding:0 8px}
+body.bd-off .bdd{display:none}
+/* Khuddaka: a new stanza inside a verse unit (CST gives several stanzas under one number, BJT one entry per verse) */
+.row .pane p.g + p.g.gs{margin-top:12px}
+.row.nonum .gut{min-height:1px}
+/* Vinaya site (2026-12-07): the first paragraph of a training rule, the list of a page's rules, CST's bold */
+.row.rule{border-top:2px solid var(--gold);margin-top:10px}
+.row.rule .pane .sih{font-size:19px;color:var(--accent)}
+.pane.pali b{font-weight:700}
+.rules{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.rules a{display:inline-flex;gap:6px;align-items:baseline;min-height:40px;padding:6px 14px;border:1px solid var(--rule);border-radius:999px;font-size:16px;text-decoration:none;color:var(--ink);background:var(--surface)}
+.rules a:hover{border-color:var(--accent);color:var(--accent)}
+.rules a i{font-style:normal;font-family:var(--f-latin);font-size:13px;color:var(--faint)}
+
+
+.note{margin:0;max-width:72ch;font-family:var(--f-latin);font-size:18px;line-height:1.6;color:var(--muted)}
+header.top{display:flex;flex-direction:column;gap:20px}
+h1,.sub{overflow-wrap:anywhere}
+
+/* Map */
+.mapbox{background:var(--surface);border:1px solid var(--rule);border-radius:10px;overflow:auto;max-height:92vh}
+.mapbox{position:relative;cursor:zoom-in}
+.mapbox svg{display:block;width:100%;min-width:860px;height:auto}
+.fsbar{display:none}
+.mapbox.fs{position:fixed;inset:0;z-index:1000;max-height:none;border-radius:0;border:0;overflow:hidden;cursor:grab;background:var(--surface)}
+.mapbox.fs.drag{cursor:grabbing}
+.mapbox.fs svg{width:100%;height:100%;min-width:0;touch-action:none;user-select:none;-webkit-user-select:none}
+.mapbox.fs .fsbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;position:absolute;top:12px;left:12px;right:12px;z-index:2;pointer-events:none}
+.fsbar button{pointer-events:auto;font-family:var(--f-latin);font-size:15px;min-width:44px;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);cursor:pointer;box-shadow:0 1px 4px rgba(42,26,18,.12)}
+.fsbar button:hover{border-color:var(--accent);color:var(--accent)}
+.fsbar button[aria-pressed="true"]{border-color:var(--link);color:var(--link);background:var(--good-soft)}
+.fsbar .close{margin-left:auto;border-color:var(--accent);color:var(--accent)}
+.fsbar .tip{pointer-events:none;font-family:var(--f-latin);font-size:14px;color:var(--muted);background:rgba(255,255,255,.88);border-radius:999px;padding:6px 12px}
+@media (max-width:640px){.fsbar .tip{display:none}}
+.controls .fsopen{border-color:var(--accent);color:var(--accent)}
+body.fs-open{overflow:hidden}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-family:var(--f-latin);font-size:15px;color:var(--muted)}
+.controls button{font-family:var(--f-latin);font-size:15px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);cursor:pointer}
+.controls button[aria-pressed="true"]{border-color:var(--link);color:var(--link);background:var(--good-soft)}
+.hint{font-family:var(--f-latin);font-size:15px;color:var(--faint)}
+
+svg .spoke{fill:none;stroke-width:3;stroke-linecap:round;opacity:.85}
+svg .twig{fill:none;stroke-width:1.6;stroke-linecap:round;opacity:.7}
+svg .xlink{fill:none;stroke:var(--link);stroke-width:1.8;stroke-dasharray:6 6;opacity:.45;transition:opacity .15s,stroke-width .15s}
+svg .lbl{font-family:var(--f-si);fill:var(--ink);paint-order:stroke;stroke:var(--surface);stroke-width:5px;stroke-linejoin:round}
+svg .leaf .lbl{font-size:16px}
+svg .leaf .sub{font-family:var(--f-latin);font-size:12px;fill:var(--muted);paint-order:stroke;stroke:var(--surface);stroke-width:4px}
+svg .leaf circle{stroke:var(--surface);stroke-width:2}
+svg .bnode{cursor:pointer}
+svg .bnode text.n{font-family:var(--f-latin);font-size:22px;font-weight:600;fill:#FFFFFF}
+svg .bname{font-size:17px;font-weight:600}
+svg .center text{fill:#FFFFFF;font-family:var(--f-si)}
+svg .ghost circle{fill:var(--surface);stroke:var(--faint);stroke-dasharray:5 5;stroke-width:2}
+svg .ghost text{font-family:var(--f-latin);fill:var(--faint);font-size:15px}
+svg a:focus-visible circle{stroke:var(--ink);stroke-width:3}
+svg.focus .branch{opacity:.18;transition:opacity .15s}
+svg.focus .branch.on{opacity:1}
+svg.focus .xlink{opacity:.08}
+svg.focus .xlink.on{opacity:.95;stroke-width:2.6}
+svg.nolinks .xlink{display:none}
+@media (prefers-reduced-motion:reduce){svg .xlink,svg.focus .branch{transition:none}}
+
+/* Outline */
+.outline{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.ob{background:var(--surface);border:1px solid var(--rule);border-radius:8px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;border-top:5px solid var(--c)}
+.ob a.t{font-size:18px;font-weight:600;color:var(--ink);text-decoration:none}
+.ob a.t:hover{color:var(--accent)}
+.ob a.t span{font-family:var(--f-latin);color:var(--faint);font-weight:400;margin-right:6px}
+.ob ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:2px}
+.ob li{font-size:15px}
+.ob li i{font-family:var(--f-latin);color:var(--muted);font-size:14px}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
+.lk{background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--link);border-radius:6px;padding:12px 16px;display:flex;flex-direction:column;gap:2px}
+.lk b{font-size:16px}
+.lk span{font-family:var(--f-latin);font-size:15px;color:var(--muted)}
+footer{font-family:var(--f-latin);font-size:15px;color:var(--muted);text-align:center}
+
+.lbl{font-size:18px}.sub{font-size:13px}.bname{font-size:19px}
+[hidden]{display:none!important}
+svg a.leaf{cursor:pointer}
+svg a.leaf:hover .lbl{fill:var(--accent)}
+.ob li a{color:var(--ink);text-decoration:none}.ob li a:hover{color:var(--accent)}
+</style>
+<style id="ux-nav">
+.site-bar .srch{gap:6px}
+.site-bar .srch .ic{flex:0 0 auto}
+.site-bar{padding-inline:20px}
+.site-bar .in{flex-wrap:nowrap;gap:8px 18px}
+.site-bar .l{display:flex;align-items:center;gap:4px 16px;min-width:0;flex-wrap:wrap}
+.site-bar .toc{font-family:var(--f-si);font-weight:600}
+.site-bar .toc .ic,.site-bar .home .ic{font-family:var(--f-latin);margin-right:6px}
+.site-bar .toc .pw{margin-left:.35em}
+.site-bar .mapsx{display:flex;gap:4px 16px;flex-wrap:wrap}
+.site-bar details.maps{position:relative;display:none}
+.site-bar details.maps summary{list-style:none;cursor:pointer;color:var(--accent);min-height:44px;display:inline-flex;align-items:center;gap:4px;padding:0 4px}
+.site-bar details.maps summary::-webkit-details-marker{display:none}
+.site-bar details.maps .menu{position:absolute;left:0;top:100%;z-index:20;display:flex;flex-direction:column;min-width:200px;background:var(--surface);border:1px solid var(--rule);border-radius:6px;box-shadow:0 6px 18px rgba(42,26,18,.12);padding:4px 0}
+.site-bar details.maps .menu a{padding:0 16px}
+.site-bar .pn{flex-wrap:nowrap;flex:0 0 auto;margin-left:auto}
+.site-bar .pn a{white-space:nowrap}
+.site-bar .pn .ar{font-family:var(--f-latin)}
+.site-bar .pn .prev .ar{margin-right:6px}.site-bar .pn .next .ar{margin-left:6px}
+.eyebrow a{color:inherit;text-decoration:none;border-bottom:1px solid var(--rule)}
+.eyebrow a:hover{color:var(--accent);border-color:var(--accent)}
+@media (max-width:899px){
+  .site-bar .mapsx{display:none}
+  .site-bar details.maps{display:block}
+  .site-bar .pn .t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .site-bar .pn{gap:8px}
+  .site-bar .pn a{width:44px;height:44px;justify-content:center;border:1px solid var(--rule);border-radius:50%;padding:0}
+  .site-bar .pn .ar{margin:0 !important}
+}
+@media (max-width:560px){
+  .site-bar{padding-inline:12px}
+  .site-bar .l{flex-wrap:nowrap;gap:4px 12px}
+  .site-bar .toc .pw{margin-left:0}
+  .site-bar .home .t,.site-bar .toc .bk,.site-bar .srch .t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .site-bar .home{min-width:32px;justify-content:center;font-size:20px}
+  .site-bar .home .ic{margin:0}
+  .site-bar details.maps summary{font-size:14px}
+}
+.totop{position:fixed;left:max(16px,env(safe-area-inset-left));bottom:max(20px,calc(env(safe-area-inset-bottom) + 12px));z-index:15;width:48px;height:48px;border-radius:50%;border:1px solid var(--rule);background:var(--surface);color:var(--accent);font-family:var(--f-latin);font-size:22px;line-height:1;cursor:pointer;box-shadow:0 4px 14px rgba(42,26,18,.14);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s,transform .2s,visibility .2s}
+.totop.on{opacity:1;visibility:visible;transform:none}
+.totop:hover{border-color:var(--accent)}
+@media (prefers-reduced-motion:reduce){.totop{transition:none}}
+@media print{.totop{display:none}}
+</style>
+</head>
+<body>
+<nav class="site-bar" aria-label="Site" data-ux="1"><div class="in"><div class="l"><a class="home" href="../index.html" aria-label="Home · විනය පිටකය"><span class="ic" aria-hidden="true">⌂</span><span class="t">විනය පිටකය</span></a><a class="toc" href="index.html" title="Contents of පාචිත්තියපාළි"><span class="ic" aria-hidden="true">☰</span><span class="bk">පාචිත්තියපාළි</span><span class="pw">පටුන</span></a><span class="mapsx"><a href="master-map.html">Master map</a><a href="abhidhamma-map.html">Map of the notes</a></span><details class="maps"><summary>Maps <span aria-hidden="true">▾</span></summary><div class="menu"><a href="master-map.html">Master map</a><a href="abhidhamma-map.html">Map of the notes</a></div></details></div></div></nav>
+<div class="page">
+<div class="col">
+<header class="top">
+  <div class="flag" role="img" aria-label="Buddhist flag colours"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  <div class="eyebrow"><a href="../index.html">Vinaya Piṭaka</a><span class="dot">·</span><a href="index.html">Pācittiya</a><span class="dot">·</span><span>Mind map</span></div>
+  <h1>පාචිත්තියපාළි · සිතියම</h1>
+  <p class="note">The twelve pages of the Pācittiyapāḷi’s first part, the bhikkhus’ rules, branch out from the centre: the Pācittiya chapter in nine pages, one for each of its vaggas, then the Pāṭidesanīya, the Sekhiya and the Adhikaraṇasamathā. A leaf stands for each of the book’s 109 study guides: one for each rule heading of the Chaṭṭha Saṅgāyana edition on pages 1–10 (two rules of page 1 in three guides each), one for each vagga heading of the Sekhiya chapter on page 11 (its last in two), and one for page 12. A leaf gives the heading the guide stands under, as the edition gives it but without its number (on page 12 the page’s own name), the English name its study guide gives it, and the paragraphs it covers (§), and opens the guide. Four headings stand on two pages each (“රහොනිසජ්ජසික්ඛාපදං”, “සප්පාණකසික්ඛාපදං”, “සඤ්චිච්චසික්ඛාපදං”, “සංවිධානසික්ඛාපදං”), each time over a different rule, so the map draws no lines between leaves; the master map lists every rule in its table of the rules one by one.</p>
+</header>
+
+<div class="controls">
+  <button type="button" id="tg-links" aria-pressed="true" hidden>Cross-links shown</button>
+  <button type="button" id="tg-reset">Show all branches</button>
+  <button type="button" id="fs-open" class="fsopen">⛶ Full screen</button>
+  <span class="hint">Point at or tab to a page to bring its branch forward; select its number to open the page, a leaf to open its study guide. Click the map or “Full screen” to explore it with zoom.</span>
+</div>
+<div class="mapbox" id="mapbox"><div class="fsbar" role="toolbar" aria-label="Full-screen map controls"><button type="button" id="fs-in" aria-label="Zoom in">+</button><button type="button" id="fs-out" aria-label="Zoom out">−</button><button type="button" id="fs-fit">Fit</button><button type="button" id="fs-links" aria-pressed="true" hidden>Cross-links</button><span class="tip">Scroll or pinch to zoom · drag to move · Esc to close</span><button type="button" id="fs-close" class="close">✕ Close</button></div><svg id="map" viewBox="0 0 3200 3200" role="img" aria-labelledby="map-title map-desc">
+  <title id="map-title">Mind map of the Pācittiya</title>
+  <desc id="map-desc">The book at the centre with a branch for each page and a leaf for each study guide. The same content appears as an outline below the map.</desc>
+</svg></div>
+</div>
+
+<section class="col" aria-labelledby="ol-title">
+  <h2 id="ol-title">The map as an outline</h2>
+  <div class="outline" id="outline"></div>
+</section>
+
+<section class="col" aria-labelledby="lk-title" hidden>
+  <h2 id="lk-title">The cross-links</h2>
+  <div class="links" id="links"></div>
+</section>
+
+<div class="flag thin" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+<footer>පාචිත්තියපාළි · mind map</footer><!--credline--><p class="credline" style="margin:10px 0 0;text-align:center;font-family:var(--f-latin);font-size:14px;color:var(--faint)"><a href="../credits.html" style="color:var(--accent)">Sources &amp; credits · මූලාශ්‍ර</a></p>
+</div>
+<script>
+(function(){
+  var COL=["#0052A5", "#C98A12", "#DA291C", "#E07A10", "#9A3412", "#1F6F5C", "#B8860B", "#7A3E9D", "#4F7A1C", "#2B5D8A", "#8C4A2F", "#5C6B1F", "#A87708", "#6B3FA0"];
+  var B=[{"n": 1, "mn": 1, "href": "vagga-1.html", "si": "මුසාවාදවග්ගො", "L": [["මුසාවාදසික්ඛාපදං", "Speaking a deliberate lie", "§1–11", "vagga-1.html#bd-g1"], ["ඔමසවාදසික්ඛාපදං", "Insulting speech (1): the occasion, the rule and the ten grounds", "§12–15", "vagga-1.html#bd-g2"], ["ඔමසවාදසික්ඛාපදං", "Insulting speech (2): insulting a bhikkhu outright, ground by ground", "§16–25", "vagga-1.html#bd-g3"], ["ඔමසවාදසික්ඛාපදං", "Insulting speech (3): in other words, to one not ordained, and in jest", "§26–35", "vagga-1.html#bd-g4"], ["පෙසුඤ්ඤසික්ඛාපදං", "Tale-bearing about bhikkhus", "§36–43", "vagga-1.html#bd-g5"], ["පදසොධම්මසික්ඛාපදං", "Making one not ordained recite the Dhamma word by word (padaso)", "§44–48", "vagga-1.html#bd-g6"], ["සහසෙය්‍යසික්ඛාපදං", "Lying down in the same place with one not ordained for more than two or three nights", "§49–54", "vagga-1.html#bd-g7"], ["දුතියසහසෙය්‍යසික්ඛාපදං", "Lying down in the same place with a woman (mātugāma)", "§55–59", "vagga-1.html#bd-g8"], ["ධම්මදෙසනාසික්ඛාපදං", "Teaching Dhamma to a woman in more than five or six sentences, except with a knowing man present", "§60–66", "vagga-1.html#bd-g9"], ["භූතාරොචනසික්ඛාපදං", "Telling one not ordained of a superhuman state that is true (1): the occasion and the rule", "§67–70", "vagga-1.html#bd-g10"], ["භූතාරොචනසික්ඛාපදං", "Telling one not ordained of a superhuman state that is true (2): announcing the attainments", "§71–73", "vagga-1.html#bd-g11"], ["භූතාරොචනසික්ඛාපදං", "Telling one not ordained of a superhuman state that is true (3): saying one for another, and ‘the bhikkhu who …’", "§74–77", "vagga-1.html#bd-g12"], ["දුට්ඨුල්ලාරොචනසික්ඛාපදං", "Telling one not ordained of a bhikkhu’s grave offence (duṭṭhulla), except with the bhikkhus’ authorisation", "§78–83", "vagga-1.html#bd-g13"], ["පථවීඛණනසික්ඛාපදං", "Digging the ground or having it dug", "§84–88", "vagga-1.html#bd-g14"]]}, {"n": 2, "mn": 2, "href": "vagga-2.html", "si": "භූතගාමවග්ගො", "L": [["භූතගාමසික්ඛාපදං", "Destroying plant life (bhūtagāma)", "§89–93", "vagga-2.html#bd-g1"], ["අඤ්ඤවාදකසික්ඛාපදං", "Evasive talk (aññavādaka) and causing vexation", "§94–102", "vagga-2.html#bd-g2"], ["උජ්ඣාපනකසික්ඛාපදං", "Making others disparage (ujjhāpanaka) and complaining", "§103–107", "vagga-2.html#bd-g3"], ["පඨමසෙනාසනසික්ඛාපදං", "Leaving the Saṅgha’s bed, bench, mattress or stool set out in the open without putting it away or asking leave", "§108–113", "vagga-2.html#bd-g4"], ["දුතියසෙනාසනසික්ඛාපදං", "Leaving bedding set out in a dwelling of the Saṅgha without putting it away or asking leave", "§114–118", "vagga-2.html#bd-g5"], ["අනුපඛජ්ජසික්ඛාපදං", "Knowingly lying down encroaching on a bhikkhu who came first, in a dwelling of the Saṅgha", "§119–123", "vagga-2.html#bd-g6"], ["නික්කඩ්ඪනසික්ඛාපදං", "Angrily throwing a bhikkhu out of a dwelling of the Saṅgha, or having him thrown out", "§124–128", "vagga-2.html#bd-g7"], ["වෙහාසකුටිසික්ඛාපදං", "Sitting or lying down on a bed or bench with detachable legs in an upper room of a dwelling of the Saṅgha", "§129–133", "vagga-2.html#bd-g8"], ["මහල්ලකවිහාරසික්ඛාපදං", "Directing the roofing of a large dwelling beyond two or three layers", "§134–138", "vagga-2.html#bd-g9"], ["සප්පාණකසික්ඛාපදං", "Knowingly sprinkling water with living beings in it on grass or clay", "§139–143", "vagga-2.html#bd-g10"]]}, {"n": 3, "mn": 3, "href": "vagga-3.html", "si": "ඔවාදවග්ගො", "L": [["ඔවාදසික්ඛාපදං", "Exhorting bhikkhunīs without being appointed", "§144–152", "vagga-3.html#bd-g1"], ["අත්ථඞ්ගතසික්ඛාපදං", "Exhorting bhikkhunīs after sunset, though appointed", "§153–157", "vagga-3.html#bd-g2"], ["භික්ඛුනුපස්සයසික්ඛාපදං", "Going to the bhikkhunīs’ quarters and exhorting them, except when a bhikkhunī is sick", "§158–163", "vagga-3.html#bd-g3"], ["ආමිසසික්ඛාපදං", "Saying that the elder bhikkhus exhort the bhikkhunīs for the sake of gain (āmisa)", "§164–168", "vagga-3.html#bd-g4"], ["චීවරදානසික්ඛාපදං", "Giving a robe to a bhikkhunī who is not a relative, except in exchange", "§169–174", "vagga-3.html#bd-g5"], ["චීවරසිබ්බනසික්ඛාපදං", "Sewing a robe for a bhikkhunī who is not a relative, or having it sewn", "§175–179", "vagga-3.html#bd-g6"], ["සංවිධානසික්ඛාපදං", "Arranging to travel the same road with a bhikkhunī, except where the road is held unsafe", "§180–185", "vagga-3.html#bd-g7"], ["නාවාභිරුහනසික්ඛාපදං", "Arranging to board one boat with a bhikkhunī going upstream or downstream, except to cross", "§186–191", "vagga-3.html#bd-g8"], ["පරිපාචිතසික්ඛාපදං", "Knowingly eating almsfood prepared at a bhikkhunī’s prompting (paripācita)", "§192–197", "vagga-3.html#bd-g9"], ["රහොනිසජ්ජසික්ඛාපදං", "Sitting in private with a bhikkhunī, one with one", "§198–202", "vagga-3.html#bd-g10"]]}, {"n": 4, "mn": 4, "href": "vagga-4.html", "si": "භොජනවග්ගො", "L": [["ආවසථපිණ්ඩසික්ඛාපදං", "Eating more than one meal at a public rest-house (āvasathapiṇḍa) when not sick", "§203–208", "vagga-4.html#bd-g1"], ["ගණභොජනසික්ඛාපදං", "Eating as a group (gaṇabhojana), except at the proper times", "§209–220", "vagga-4.html#bd-g2"], ["පරම්පරභොජනසික්ඛාපදං", "Eating out of turn (paramparabhojana), except at the proper times", "§221–229", "vagga-4.html#bd-g3"], ["කාණමාතුසික්ඛාපදං", "Accepting more than two or three bowlfuls of cakes or meal-cakes at a family", "§230–235", "vagga-4.html#bd-g4"], ["පඨමපවාරණාසික්ඛාපදං", "Eating, after finishing and refusing more, food that is not left over", "§236–241", "vagga-4.html#bd-g5"], ["දුතියපවාරණාසික්ඛාපදං", "Knowingly pressing food that is not left over on a bhikkhu who has refused more, looking for fault", "§242–246", "vagga-4.html#bd-g6"], ["විකාලභොජනසික්ඛාපදං", "Eating at the wrong time (vikāla)", "§247–251", "vagga-4.html#bd-g7"], ["සන්නිධිකාරකසික්ඛාපදං", "Eating stored food (sannidhikāraka)", "§252–256", "vagga-4.html#bd-g8"], ["පණීතභොජනසික්ඛාපදං", "Asking for fine foods for oneself when not sick, and eating them", "§257–262", "vagga-4.html#bd-g9"], ["දන්තපොනසික්ඛාපදං", "Taking food not given into the mouth, except water and tooth-cleaners", "§263–268", "vagga-4.html#bd-g10"]]}, {"n": 5, "mn": 5, "href": "vagga-5.html", "si": "අචෙලකවග්ගො", "L": [["අචෙලකසික්ඛාපදං", "Giving food with one’s own hand to a naked ascetic or a wanderer", "§269–273", "vagga-5.html#bd-g1"], ["උය්‍යොජනසික්ඛාපදං", "Sending away a bhikkhu one asked to go for alms together", "§274–278", "vagga-5.html#bd-g2"], ["සභොජනසික්ඛාපදං", "Sitting down, intruding, in a family with a couple present (sabhojana)", "§279–283", "vagga-5.html#bd-g3"], ["රහොපටිච්ඡන්නසික්ඛාපදං", "Sitting with a woman in private on a concealed seat", "§284–288", "vagga-5.html#bd-g4"], ["රහොනිසජ්ජසික්ඛාපදං", "Sitting with a woman in private, one with one", "§289–293", "vagga-5.html#bd-g5"], ["චාරිත්තසික්ඛාපදං", "Visiting families before or after the meal, when invited, without asking leave of a bhikkhu present", "§294–302", "vagga-5.html#bd-g6"], ["මහානාමසික්ඛාපදං", "Accepting an invitation for requisites beyond four months, when not sick", "§303–310", "vagga-5.html#bd-g7"], ["උය්‍යුත්තසෙනාසික්ඛාපදං", "Going to see an army on the march, except for a suitable reason", "§311–316", "vagga-5.html#bd-g8"], ["සෙනාවාසසික්ඛාපදං", "Staying with an army more than two or three nights", "§317–321", "vagga-5.html#bd-g9"], ["උය්‍යොධිකසික්ඛාපදං", "Going to a battlefield (uyyodhika), a muster, an array or a review while staying with an army", "§322–325", "vagga-5.html#bd-g10"]]}, {"n": 6, "mn": 6, "href": "vagga-6.html", "si": "සුරාපානවග්ගො", "L": [["සුරාපානසික්ඛාපදං", "Drinking surā and meraya", "§326–329", "vagga-6.html#bd-g1"], ["අඞ්ගුලිපතොදකසික්ඛාපදං", "Tickling with the fingers (aṅgulipatodaka)", "§330–334", "vagga-6.html#bd-g2"], ["හසධම්මසික්ඛාපදං", "Playing in the water", "§335–339", "vagga-6.html#bd-g3"], ["අනාදරියසික්ඛාපදං", "Disrespect (anādariya)", "§340–344", "vagga-6.html#bd-g4"], ["භිංසාපනසික්ඛාපදං", "Frightening a bhikkhu", "§345–349", "vagga-6.html#bd-g5"], ["ජොතිකසික්ඛාපදං", "Kindling a fire to warm oneself when not sick, except for a suitable reason", "§350–356", "vagga-6.html#bd-g6"], ["නහානසික්ඛාපදං", "Bathing at less than half-month intervals, except at the proper times", "§357–366", "vagga-6.html#bd-g7"], ["දුබ්බණ්ණකරණසික්ඛාපදං", "Using a new robe without one of the three marks of discolouring", "§367–371", "vagga-6.html#bd-g8"], ["විකප්පනසික්ඛාපදං", "Using a robe one has assigned (vikappetvā) to another without its being withdrawn", "§372–376", "vagga-6.html#bd-g9"], ["චීවරඅපනිධානසික්ඛාපදං", "Hiding a bhikkhu’s bowl, robe, sitting cloth, needle case or belt, even in fun", "§377–381", "vagga-6.html#bd-g10"]]}, {"n": 7, "mn": 7, "href": "vagga-7.html", "si": "සප්පාණකවග්ගො", "L": [["සඤ්චිච්චසික්ඛාපදං", "Intentionally depriving a living being of life", "§382–386", "vagga-7.html#bd-g1"], ["සප්පාණකසික්ඛාපදං", "Knowingly using water with living beings in it", "§387–391", "vagga-7.html#bd-g2"], ["උක්කොටනසික්ඛාපදං", "Knowingly reopening a legal question settled according to the Dhamma", "§392–396", "vagga-7.html#bd-g3"], ["දුට්ඨුල්ලසික්ඛාපදං", "Knowingly concealing a bhikkhu’s grave offence (duṭṭhulla)", "§397–401", "vagga-7.html#bd-g4"], ["ඌනවීසතිවස්සසික්ඛාපදං", "Giving upasampadā to a person under twenty years", "§402–406", "vagga-7.html#bd-g5"], ["ථෙය්‍යසත්ථසික්ඛාපදං", "Arranging to travel the same road with a caravan of thieves", "§407–411", "vagga-7.html#bd-g6"], ["සංවිධානසික්ඛාපදං", "Arranging to travel the same road with a woman", "§412–416", "vagga-7.html#bd-g7"], ["අරිට්ඨසික්ඛාපදං", "Not giving up, after the third admonition, the view that obstructive things do not obstruct", "§417–422", "vagga-7.html#bd-g8"], ["උක්ඛිත්තසම්භොගසික්ඛාපදං", "Knowingly sharing, living or lying down with a bhikkhu who has not given up that view", "§423–427", "vagga-7.html#bd-g9"], ["කණ්ටකසික්ඛාපදං", "Knowingly winning over, being attended by, sharing or lying down with a novice expelled for that view", "§428–432", "vagga-7.html#bd-g10"]]}, {"n": 8, "mn": 8, "href": "vagga-8.html", "si": "සහධම්මිකවග්ගො", "L": [["සහධම්මිකසික්ඛාපදං", "Saying, when corrected by a rule, that one will not train in it until one has asked another bhikkhu", "§433–437", "vagga-8.html#bd-g1"], ["විලෙඛනසික්ඛාපදං", "Disparaging the training rules while the Pātimokkha is being recited", "§438–442", "vagga-8.html#bd-g2"], ["මොහනසික්ඛාපදං", "Pretending ignorance: ‘Only now do I know that this rule is in the Pātimokkha’", "§443–448", "vagga-8.html#bd-g3"], ["පහාරසික්ඛාපදං", "Striking a bhikkhu in anger", "§449–453", "vagga-8.html#bd-g4"], ["තලසත්තිකසික්ඛාපදං", "Raising the palm against a bhikkhu in anger", "§454–458", "vagga-8.html#bd-g5"], ["අමූලකසික්ඛාපදං", "Charging a bhikkhu with a groundless saṅghādisesa", "§459–463", "vagga-8.html#bd-g6"], ["සඤ්චිච්චසික්ඛාපදං", "Intentionally causing a bhikkhu remorse", "§464–468", "vagga-8.html#bd-g7"], ["උපස්සුතිසික්ඛාපදං", "Standing listening in on bhikkhus who are quarrelling", "§469–473", "vagga-8.html#bd-g8"], ["කම්මපටිබාහනසික්ඛාපදං", "Complaining afterwards about legitimate acts one gave consent to", "§474–478", "vagga-8.html#bd-g9"], ["ඡන්දංඅදත්වාගමනසික්ඛාපදං", "Getting up and leaving without giving consent while the Saṅgha is engaged in a decision", "§479–483", "vagga-8.html#bd-g10"], ["දුබ්බලසික්ඛාපදං", "Complaining afterwards, after giving a robe with a united Saṅgha, that the bhikkhus apportion the Saṅgha’s gains by friendship", "§484–488", "vagga-8.html#bd-g11"], ["පරිණාමනසික්ඛාපදං", "Knowingly diverting to a person a gain meant for the Saṅgha", "§489–493", "vagga-8.html#bd-g12"]]}, {"n": 9, "mn": 9, "href": "vagga-9.html", "si": "රතනවග්ගො", "L": [["අන්තෙපුරසික්ඛාපදං", "Crossing the threshold of a consecrated khattiya king’s quarters unannounced", "§494–501", "vagga-9.html#bd-g1"], ["රතනසික්ඛාපදං", "Picking up treasure or what is held to be treasure, except in a monastery or a dwelling", "§502–507", "vagga-9.html#bd-g2"], ["විකාලගාමප්පවිසනසික්ඛාපදං", "Entering a village at the wrong time without asking leave of a bhikkhu present", "§508–515", "vagga-9.html#bd-g3"], ["සූචිඝරසික්ඛාපදං", "Having a needle case made of bone, ivory or horn", "§516–520", "vagga-9.html#bd-g4"], ["මඤ්චපීඨසික්ඛාපදං", "Having a bed or bench made with legs above eight sugata-fingers", "§521–525", "vagga-9.html#bd-g5"], ["තූලොනද්ධසික්ඛාපදං", "Having a bed or bench made stuffed with cotton (tūla)", "§526–530", "vagga-9.html#bd-g6"], ["නිසීදනසික්ඛාපදං", "Having a sitting cloth made beyond the measure", "§531–536", "vagga-9.html#bd-g7"], ["කණ්ඩුප්පටිච්ඡාදිසික්ඛාපදං", "Having an itch-cover made beyond the measure", "§537–541", "vagga-9.html#bd-g8"], ["වස්සිකසාටිකාසික්ඛාපදං", "Having a rains cloth made beyond the measure", "§542–546", "vagga-9.html#bd-g9"], ["නන්දසික්ඛාපදං", "Having a robe made of the Sugata’s robe measure or more", "§547–551", "vagga-9.html#bd-g10"]]}, {"n": 10, "mn": 10, "href": "vagga-10.html", "si": "පාටිදෙසනීයකණ්ඩං", "L": [["පඨමපාටිදෙසනීයසික්ඛාපදං", "Eating food taken from the hand of an unrelated bhikkhunī who has entered among the houses", "§552–556", "vagga-10.html#bd-g1"], ["දුතියපාටිදෙසනීයසික්ඛාපදං", "Not dismissing a bhikkhunī who directs the serving when invited among families", "§557–561", "vagga-10.html#bd-g2"], ["තතියපාටිදෙසනීයසික්ඛාපදං", "Taking food at families agreed to be in training (sekkhasammata), uninvited and not sick", "§562–569", "vagga-10.html#bd-g3"], ["චතුත්ථපාටිදෙසනීයසික්ඛාපදං", "Taking food at a wilderness dwelling, unannounced and not sick", "§570–575", "vagga-10.html#bd-g4"]]}, {"n": 11, "mn": 11, "href": "vagga-11.html", "si": "සෙඛියකණ්ඩං", "L": [["පරිමණ්ඩලවග්ගො", "Wearing the robes evenly, and going and sitting among the houses well covered, restrained, eyes down, not lifted up (ukkhittakāya)", "§576–585", "vagga-11.html#bd-g1"], ["උජ්ජග්ඝිකවග්ගො", "Going and sitting among the houses without loud laughter, noise, or swaying the body, arms or head", "§586–595", "vagga-11.html#bd-g2"], ["ඛම්භකතවග්ගො", "Hands on hips, head covered, crouching, clasping the knees; and receiving almsfood", "§596–605", "vagga-11.html#bd-g3"], ["සක්කච්චවග්ගො", "Eating almsfood attentively", "§606–616", "vagga-11.html#bd-g4"], ["කබළවග්ගො", "Mouthfuls, and manners in eating", "§617–626", "vagga-11.html#bd-g5"], ["සුරුසුරුවග්ගො", "Slurping and licking, rinsing water, and not teaching Dhamma to one holding a sunshade, staff, knife or weapon", "§627–637", "vagga-11.html#bd-g6"], ["පාදුකවග්ගො", "Not teaching Dhamma to one in footwear, in a vehicle, lying down, clasping the knees, or with head wrapped or covered", "§638–645", "vagga-11.html#bd-g7"], ["පාදුකවග්ගො", "Not teaching from a lower seat, standing, behind or beside the path; not easing oneself standing, on green plants or in water", "§646–654", "vagga-11.html#bd-g8"]]}, {"n": 12, "mn": 12, "href": "vagga-12.html", "si": "අධිකරණසමථා", "L": [["අධිකරණසමථා", "The Seven Adhikaraṇasamathas (Adhikaraṇasamathā)", "§655", "vagga-12.html#bd-g"]]}];
+  /* cross-links: none in this book */
+  var X=[];
+  var NS="http://www.w3.org/2000/svg",svg=document.getElementById("map"),C=1600,SLOTS=12,RB=360,RL=560,STEP=80,LV=[];
+  function s(tag,attrs,parent){var e=document.createElementNS(NS,tag);for(var k in attrs)e.setAttribute(k,attrs[k]);if(parent)parent.appendChild(e);return e;}
+  function pol(r,deg){var a=deg*Math.PI/180;return [C+r*Math.cos(a),C+r*Math.sin(a)];}
+  function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e;}
+
+  var gLinks=s("g",{"aria-hidden":"true"},svg),gBranches=s("g",null,svg);
+  var leafPos={},branchG={};
+  B.forEach(function(b,i){
+    var ang=-90+i*(360/SLOTS),col=COL[i%COL.length],bp=pol(RB,ang);
+    var g=s("g",{"class":"branch","data-v":b.n},gBranches);branchG[b.n]=g;
+    var cp=pol(RB*0.45,ang-10);
+    s("path",{"class":"spoke",d:"M"+C+" "+C+" Q"+cp[0]+" "+cp[1]+" "+bp[0]+" "+bp[1],stroke:col},g);
+    var k=b.L.length,spread=Math.min(360/SLOTS-4,(k-1)*3.2);
+    b.L.forEach(function(l,j){
+      var la=ang-spread/2+(k>1?j*spread/(k-1):0);
+      var tw=s("path",{"class":"twig",stroke:col},g);
+      var lg=s("a",{"class":"leaf",href:l[3]},g);
+      s("title",null,lg).textContent=[l[0],l[1],l[2]].filter(Boolean).join(" · ");
+      var right=Math.cos(la*Math.PI/180)>=-0.05,dx=right?13:-13,anchor=right?"start":"end";
+      var c=s("circle",{r:7,fill:col},lg);
+      var t=s("text",{"class":"lbl","text-anchor":anchor},lg);t.textContent=l[0];
+      var st=s("text",{"class":"sub","text-anchor":anchor},lg);st.textContent=[l[1],l[2]].filter(Boolean).join(" · ");
+      LV.push({key:b.n+"-"+j,j:j,la:la,ang:ang,bp:bp,dx:dx,tw:tw,c:c,t:t,st:st,lg:lg});
+    });
+    var a=s("a",{href:b.href,"class":"bnode","aria-label":"Page "+b.mn+", "+b.si},g);
+    s("circle",{cx:bp[0],cy:bp[1],r:30,fill:col,stroke:"#FFFFFF","stroke-width":3},a);
+    var nt=s("text",{"class":"n",x:bp[0],y:bp[1]+8,"text-anchor":"middle"},a);nt.textContent=String(b.mn);
+    s("title",null,a).textContent=b.mn+". "+b.si;if(SLOTS<=24){var nm=s("text",{"class":"lbl bname",x:bp[0],y:bp[1]+54,"text-anchor":"middle"},a);nm.textContent=b.si;}
+    function on(){svg.classList.add("focus");Object.keys(branchG).forEach(function(n){branchG[n].classList.toggle("on",+n===b.n);});
+      gLinks.querySelectorAll(".xlink").forEach(function(p){p.classList.toggle("on",p.getAttribute("data-a")==b.n||p.getAttribute("data-b")==b.n);});}
+    g.addEventListener("mouseenter",on);a.addEventListener("focus",on);
+  });
+  /* ghost slot */
+  if(B.length<SLOTS){var gp=pol(RB,-90+B.length*(360/SLOTS)),gg=s("g",{"class":"ghost"},gBranches);
+  s("path",{d:"M"+C+" "+C+" L"+gp[0]+" "+gp[1],stroke:"#7A6656","stroke-dasharray":"5 6","stroke-width":2,fill:"none"},gg);
+  s("circle",{cx:gp[0],cy:gp[1],r:30},gg);
+  var g1=s("text",{x:gp[0],y:gp[1]+6,"text-anchor":"middle"},gg);g1.textContent=(B.length+1)+"–20";
+  var g2=s("text",{x:gp[0],y:gp[1]+54,"text-anchor":"middle"},gg);g2.textContent="to come";}
+  /* cross-links */
+  var XP=X.map(function(x){
+    var p=s("path",{"class":"xlink","data-a":x[0][0],"data-b":x[1][0]},gLinks);
+    s("title",null,p).textContent=x[2]+" ("+x[3]+")";return p;});
+  /* leaves: each starts on one of three rings and moves outward along its line until its label is clear of every
+     label and branch already placed; rerun when the web fonts arrive */
+  var VB0={x:0,y:0,w:2*C,h:2*C};
+  function setLeaf(L,r){var lp=pol(r,L.la),mid=pol((RB+r)/2,(L.ang+L.la)/2);
+    L.c.setAttribute("cx",lp[0]);L.c.setAttribute("cy",lp[1]);
+    L.t.setAttribute("x",lp[0]+L.dx);L.t.setAttribute("y",lp[1]+2);
+    L.st.setAttribute("x",lp[0]+L.dx);L.st.setAttribute("y",lp[1]+20);
+    L.tw.setAttribute("d","M"+L.bp[0]+" "+L.bp[1]+" Q"+mid[0]+" "+mid[1]+" "+lp[0]+" "+lp[1]);
+    leafPos[L.key]=lp;}
+  function clash(q,o){return q.x<o.x+o.width+6&&o.x<q.x+q.width+6&&q.y<o.y+o.height+3&&o.y<q.y+q.height+3;}
+  function layout(){
+    var boxes=[].map.call(gBranches.querySelectorAll(".bnode"),function(a){return a.getBBox();});
+    boxes.push({x:C-130,y:C-130,width:260,height:260});
+    LV.forEach(function(L){var r=RL+(L.j%3)*STEP,q;
+      for(var i=0;i<160;i++){setLeaf(L,r);q=L.lg.getBBox();if(!boxes.some(function(o){return clash(q,o);}))break;r+=16;}
+      boxes.push(q);});
+    X.forEach(function(x,i){
+      var p1=leafPos[x[0][0]+"-"+x[0][1]],p2=leafPos[x[1][0]+"-"+x[1][1]];
+      var mx=(p1[0]+p2[0])/2,my=(p1[1]+p2[1])/2,cx=C+(mx-C)*0.35,cy=C+(my-C)*0.35;
+      XP[i].setAttribute("d","M"+p1[0]+" "+p1[1]+" Q"+cx+" "+cy+" "+p2[0]+" "+p2[1]);});
+    var bb=gBranches.getBBox();
+    VB0={x:bb.x-30,y:bb.y-30,w:bb.width+60,h:bb.height+60};
+    if(!document.body.classList.contains("fs-open"))svg.setAttribute("viewBox",VB0.x+" "+VB0.y+" "+VB0.w+" "+VB0.h);}
+  layout();
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(layout);
+  /* centre */
+  var cg=s("g",{"class":"center"},svg);
+  s("circle",{cx:C,cy:C,r:92,fill:"#9A3412",stroke:"#C98A12","stroke-width":6},cg);
+  var c1=s("text",{x:C,y:C-4,"text-anchor":"middle","font-size":"22","font-weight":"700"},cg);c1.textContent="පාචිත්තියපාළි";
+  var c2=s("text",{x:C,y:C+30,"text-anchor":"middle","font-size":"16"},cg);c2.textContent="Pācittiya · 12 pages";
+
+  function reset(){svg.classList.remove("focus");Object.keys(branchG).forEach(function(n){branchG[n].classList.remove("on");});gLinks.querySelectorAll(".xlink").forEach(function(p){p.classList.remove("on");});}
+  gBranches.addEventListener("mouseleave",reset);
+  document.getElementById("tg-reset").addEventListener("click",reset);
+  var tl=document.getElementById("tg-links");
+  tl.addEventListener("click",function(){var on=tl.getAttribute("aria-pressed")!=="true";tl.setAttribute("aria-pressed",String(on));tl.textContent=on?"Cross-links shown":"Cross-links hidden";svg.classList.toggle("nolinks",!on);});
+
+  /* full screen with zoom and pan */
+  (function(){
+    var box=document.getElementById("mapbox"),W=VB0.w,vb={x:VB0.x,y:VB0.y,w:VB0.w,h:VB0.h},isFs=false;
+    function apply(){svg.setAttribute("viewBox",vb.x+" "+vb.y+" "+vb.w+" "+vb.h);}
+    function fit(){var r=box.getBoundingClientRect(),ar=r.width/r.height,a0=VB0.w/VB0.h;W=VB0.w;
+      if(ar>=a0){vb.h=VB0.h;vb.w=VB0.h*ar;vb.x=VB0.x-(vb.w-VB0.w)/2;vb.y=VB0.y;}else{vb.w=VB0.w;vb.h=VB0.w/ar;vb.y=VB0.y-(vb.h-VB0.h)/2;vb.x=VB0.x;}apply();}
+    function pt(cx,cy){var r=box.getBoundingClientRect();return {x:vb.x+(cx-r.left)/r.width*vb.w,y:vb.y+(cy-r.top)/r.height*vb.h};}
+    function zoom(f,cx,cy){var r=box.getBoundingClientRect();if(cx==null){cx=r.left+r.width/2;cy=r.top+r.height/2;}
+      var nw=vb.w*f;if(nw<220||nw>W*4)return;var p=pt(cx,cy);
+      vb.x=p.x-(p.x-vb.x)*f;vb.y=p.y-(p.y-vb.y)*f;vb.w*=f;vb.h*=f;apply();}
+    function open(){if(isFs)return;isFs=true;box.classList.add("fs");document.body.classList.add("fs-open");
+      try{if(box.requestFullscreen)box.requestFullscreen().catch(function(){});}catch(e){}
+      setTimeout(fit,60);document.getElementById("fs-close").focus();}
+    function close(){if(!isFs)return;isFs=false;box.classList.remove("fs","drag");document.body.classList.remove("fs-open");
+      try{if(document.fullscreenElement)document.exitFullscreen();}catch(e){}
+      W=VB0.w;vb={x:VB0.x,y:VB0.y,w:VB0.w,h:VB0.h};apply();document.getElementById("fs-open").focus();}
+    document.getElementById("fs-open").addEventListener("click",open);
+    document.getElementById("fs-close").addEventListener("click",close);
+    document.getElementById("fs-in").addEventListener("click",function(){zoom(0.75);});
+    document.getElementById("fs-out").addEventListener("click",function(){zoom(1/0.75);});
+    document.getElementById("fs-fit").addEventListener("click",fit);
+    var fl=document.getElementById("fs-links");
+    fl.addEventListener("click",function(){tl.click();fl.setAttribute("aria-pressed",tl.getAttribute("aria-pressed"));});
+    tl.addEventListener("click",function(){fl.setAttribute("aria-pressed",tl.getAttribute("aria-pressed"));});
+    document.addEventListener("keydown",function(e){if(!isFs)return;if(e.key==="Escape")close();else if(e.key==="+"||e.key==="=")zoom(0.75);else if(e.key==="-")zoom(1/0.75);});
+    document.addEventListener("fullscreenchange",function(){if(!document.fullscreenElement&&isFs)close();else if(isFs)setTimeout(fit,60);});
+    window.addEventListener("resize",function(){if(isFs)fit();});
+    /* click the map (not a vagga link) to open full screen */
+    svg.addEventListener("click",function(e){if(!isFs&&!e.target.closest("a")){open();}});
+    box.addEventListener("wheel",function(e){if(!isFs)return;e.preventDefault();zoom(e.deltaY>0?1.12:1/1.12,e.clientX,e.clientY);},{passive:false});
+    var ptrs={},start=null,moved=false,pinch=null;
+    svg.addEventListener("pointerdown",function(e){if(!isFs)return;ptrs[e.pointerId]={x:e.clientX,y:e.clientY};
+      var ids=Object.keys(ptrs);
+      if(ids.length===1){start={x:e.clientX,y:e.clientY,vx:vb.x,vy:vb.y};moved=false;}
+      else if(ids.length===2){var a=ptrs[ids[0]],b=ptrs[ids[1]];pinch={d:Math.hypot(a.x-b.x,a.y-b.y)};start=null;}});
+    svg.addEventListener("pointermove",function(e){if(!isFs||!ptrs[e.pointerId])return;ptrs[e.pointerId]={x:e.clientX,y:e.clientY};
+      var ids=Object.keys(ptrs);
+      if(ids.length===2&&pinch){var a=ptrs[ids[0]],b=ptrs[ids[1]],d=Math.hypot(a.x-b.x,a.y-b.y);if(d>0){zoom(pinch.d/d,(a.x+b.x)/2,(a.y+b.y)/2);pinch.d=d;}moved=true;return;}
+      if(!start)return;var dx=e.clientX-start.x,dy=e.clientY-start.y;
+      if(!moved&&Math.hypot(dx,dy)<6)return;
+      if(!moved){moved=true;box.classList.add("drag");try{svg.setPointerCapture(e.pointerId);}catch(err){}}
+      var r=box.getBoundingClientRect();vb.x=start.vx-dx/r.width*vb.w;vb.y=start.vy-dy/r.height*vb.h;apply();});
+    function up(e){delete ptrs[e.pointerId];if(Object.keys(ptrs).length<2)pinch=null;if(!Object.keys(ptrs).length){start=null;box.classList.remove("drag");}}
+    svg.addEventListener("pointerup",up);svg.addEventListener("pointercancel",up);
+    /* a drag should not also follow a vagga link */
+    svg.addEventListener("click",function(e){if(isFs&&moved){e.preventDefault();e.stopPropagation();moved=false;}},true);
+  })();
+
+  /* outline */
+  var ol=document.getElementById("outline");
+  B.forEach(function(b,i){
+    var d=el("div","ob");d.style.setProperty("--c",COL[i]);
+    var a=el("a","t");a.href=b.href;a.appendChild(el("span",null,String(b.mn)));a.appendChild(document.createTextNode(b.si));d.appendChild(a);
+    var ul=el("ul");b.L.forEach(function(l){var li=el("li");var la=el("a",null,l[0]+" ");la.href=l[3];li.appendChild(la);li.appendChild(el("i",null,[l[1],l[2]].filter(Boolean).join(" · ")));ul.appendChild(li);});
+    d.appendChild(ul);ol.appendChild(d);
+  });
+  var lk=document.getElementById("links");
+  X.forEach(function(x){
+    var a=B[x[0][0]-1].L[x[0][1]][0],b=B[x[1][0]-1].L[x[1][1]][0];
+    var d=el("div","lk");d.appendChild(el("b",null,a+" ↔ "+b));d.appendChild(el("span",null,x[3]));lk.appendChild(d);
+  });
+})();
+</script>
+<script id="ux-nav-js">
+(function(){
+  /* back to top: shown once the reader is more than a screen and a half down */
+  var b=document.createElement("button");b.type="button";b.className="totop";b.textContent="\u2191";
+  b.setAttribute("aria-label","Back to top \u00b7 \u0d89\u0dc4\u0dc5\u0da7");b.title="Back to top";
+  document.body.appendChild(b);
+  var rm=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+  b.addEventListener("click",function(){window.scrollTo({top:0,behavior:rm?"auto":"smooth"});
+    var h=document.querySelector(".site-bar a, h1");if(h&&h.focus)h.focus({preventScroll:true});});
+  var tick=false;
+  function upd(){tick=false;b.classList.toggle("on",window.scrollY>window.innerHeight*1.5);}
+  window.addEventListener("scroll",function(){if(!tick){tick=true;requestAnimationFrame(upd);}},{passive:true});upd();
+  /* the maps menu closes on a click elsewhere or Esc */
+  var d=document.querySelector(".site-bar details.maps");
+  if(d){document.addEventListener("click",function(e){if(d.open&&!d.contains(e.target))d.open=false;});
+    document.addEventListener("keydown",function(e){if(e.key==="Escape"&&d.open){d.open=false;d.querySelector("summary").focus();}});}
+  /* a sutta page remembers where the reader is (the paragraph row at the top of the screen) */
+  var m=/([a-z]+)\/((?:text|vagga|sutta)-\d+\.html)$/.exec(location.pathname);
+  if(m){
+    var K="vp-last-read",arts=document.querySelectorAll(".row[id^='p']"),h1=document.querySelector("h1"),
+        bk=document.querySelector(".site-bar .toc .bk"),t=null;
+    function save(){t=null;var id="",y=document.querySelector(".site-bar");y=y?y.getBoundingClientRect().bottom+8:60;
+      for(var i=0;i<arts.length;i++){var r=arts[i].getBoundingClientRect();if(r.bottom>y){id=arts[i].id;break;}}
+      var rec={href:m[1]+"/"+m[2]+(id&&window.scrollY>200?"#"+id:""),book:bk?bk.textContent.trim():"",
+               vagga:h1?h1.textContent.trim():"",sutta:id?id.replace(/^p/,""):"",at:Date.now()};
+      try{localStorage.setItem(K,JSON.stringify(rec));}catch(e){}}
+    window.addEventListener("scroll",function(){if(!t)t=setTimeout(save,800);},{passive:true});
+    window.addEventListener("pagehide",save);save();
+  }
+})();
+</script>
+</body>
+</html>

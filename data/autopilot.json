@@ -8,13 +8,11 @@
   "mv",
   "pv"
  ],
- "book": "pct",
- "step": "maps",
- "part": 1,
+ "book": "prj",
+ "step": "text-setup",
+ "part": null,
  "next_pages": [],
  "status": "running",
- "note": "2026-12-08: pct guides done: 13 guides (pages 10–12) reviewed by four fresh agents, 107 in the book; check_site BAD 0, plant_test 29 of 29; CST-065 logged. Next: the maps (tools/maps_pct.py).",
- "lock": {
-  "since": "2026-12-08T15:42:05Z"
- }
+ "note": "2026-12-08: pct finished (maps: master map tools/maps_pct.py, mind map, map of the notes; reviewed by a fresh agent, 10 points applied); check_site BAD 0, plant_test 29 of 29. Next: the Pārājikapāḷi (prj), text setup.",
+ "lock": null
 }

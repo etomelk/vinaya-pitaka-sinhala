@@ -214,6 +214,11 @@ def survey(SU):
     return dict(U=U, frame=frame, names=names, pupil=pupil, places=places, multi=multi, classes=classes, heads=heads,
                 formulas=formulas, kinds=kinds)
 
+def check_shared(heads, shared, G):
+    """The mind map's headings on two pages or more: all ordinals ("Paṭhamasikkhāpadaṃ"), not joined by lines."""
+    assert shared and all(G.ORDINAL.match(h) for h in shared), shared
+    assert all(sorted(pp) == list(range(3, 13)) or len(pp) < 10 for pp in heads.values()) and sorted(heads['Paṭhamasikkhāpadaṃ']) == list(range(3, 13))
+
 def mind_note(B, n_leaves, shared, G):
     """The mind map's opening note; its numbers are the map's own."""
     assert len(B) == 15 and n_leaves == EXPECT['units']

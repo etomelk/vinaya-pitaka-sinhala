@@ -246,6 +246,19 @@ below).
   11 g1 “… not lifted up (ukkhittakāya)”, the text names no robe; g3 “clasping the knees”, §601's own analysis). In
   the guides paṭibhāseyya with the dative is “should occur to”, “kimaṅga pana … na … bhavissati” “how much more”.
   CST-065 logged. Next: the maps.
+- **Pācittiyapāḷi (`pct`): finished 2026-12-08** (autopilot): the maps. Master map (`tools/maps_pct.py`, on
+  `maps_bhi.py`'s pattern: the 12 pages; the four recitation formulas (92, 4, none, 7) beside the headings set out, and
+  page 12's closing summary of the whole Mahāvibhaṅga; the nine vaggas' summary verses; the Sekhiya's 75 rules counted
+  by their closing lines and by their opening sentences, vagga by vagga (10 × 6, 15); the 104 units one by one (96
+  rules, 7 Sekhiya vaggas, page 12), with their guides, the offence classes assigned in “āpatti …ssa” (on page 1 §12–43
+  also “āpatti vācāya, vācāya …ssa”) and seven names (`NAMES`, `FORMS`; “upanandhi” a verb, the group-of-six
+  bhikkhunīs at §158, §557 kept out); the places, with the edition's two spellings each of Anāthapiṇḍika's park and
+  Susumāragira; the 24 rules handed down more than once; the parts of a rule, every count in `EXPECT`). The mind map's
+  check of headings on two pages is now the book's own (`maps_<book>.check_shared`; pct: four named headings over
+  different rules, no lines); bhi's maps unchanged. **The book has 109 guides**, not 107 as the guides entries above
+  say (counted 2026-12-08). Independent review: 10 points applied (§326 “cetiyesu” = among the Cetis; the Omasavāda
+  and Pesuñña's offences “for each utterance” counted). `check_site` BAD 0 (37 pages), `plant_test` 29 of 29. Next:
+  the Pārājikapāḷi (`prj`), text setup.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -414,7 +427,7 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
 ## Next
 
 1. The owner merges `autopilot` into `main` when he wants its pages published (the whole Bhikkhunīvibhaṅga is
-   ready: 15 pages, 125 guides, three maps).
+   ready: 15 pages, 125 guides, three maps; so is the Pācittiyapāḷi's bhikkhus' part: 12 pages, 109 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
-   its text setup, the text and the hand-written parts of all 12 pages (2026-12-08) and the guides of all 12 pages (2026-12-08), next its maps, then on through the sets.
+   all 12 pages with guides and maps (finished 2026-12-08); next the Pārājikapāḷi (`prj`), then on through the sets.
 3. Source errors waiting: CST-001–065, TLK-001–007.

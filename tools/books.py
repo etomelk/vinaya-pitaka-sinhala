@@ -47,7 +47,9 @@ BOOKS = {
               plan=[('title', 1, j) for j in range(1, 10)] + [('chapter', 2), ('chapter', 3), ('chapter', 4)],
               built=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
               bjt_plan=[(1, j) for j in range(1, 10)] + [(2, None), (3, None, {'upto': 'සෙඛියා.', 'inner': True}),
-                                                         (3, None, {'after': 'සෙඛියා.'})]),
+                                                         (3, None, {'after': 'සෙඛියා.'})],
+              maps=[('master-map.html', 'master map'), ('mind-map.html', 'mind map'),
+                    ('abhidhamma-map.html', 'map of the notes')]),
     # 15 pages: kaṇḍas 1–3, the Pācittiya's nine vaggas (pages 4–12), kaṇḍas 5–7
     'bhi': _b(3, 1, 'Bhikkhunīvibhaṅga', 'Bhikkhunīvibhaṅgo', 'vin02m1', ['vp-pct-2.json', 'vp-pct-2-4.json'], 15,
               cst_a='vin02a1', bjt_start=(4, 0),

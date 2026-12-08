@@ -1484,3 +1484,41 @@ vā”, §566 two closing quotation marks for three, §621 “khajjake phalāpha
 **For the owner.** Nothing to decide. The Bhikkhunīvibhaṅga still waits for your merge into `main`.
 
 **Next.** `pct`, step `maps` (master map, mind map and map of the notes; `tools/maps_pct.py`).
+
+## 2026-12-08 — Pācittiyapāḷi (`pct`): maps (the book finished)
+
+**Sources.** tipitaka-xml a397b37, tipitaka.lk ff1c05c, pitaka.lk-archive 59271ad; the data of bhi 1–15 and pct 1–12
+regenerated at the start: no change.
+
+**Built.** `tools/maps_pct.py` (new, on `maps_bhi.py`'s pattern) and the three maps of `site/pct/`: master map, mind
+map (12 branches, 109 leaves) and map of the notes (45 close, 1 reading). The master map: the pages; the recitation
+formulas (dvenavuti 92, cattāro 4, sekhiyā none, satta 7; read by hand in `NUM`) beside the headings set out (92, 4,
+seven vagga headings, none) and page 12's closing summary (nidāna, then the eight chapters of the Mahāvibhaṅga,
+asserted item by item); the nine summary verses; the Sekhiya's 75 rules (closing lines and opening sentences agree in
+every vagga: 10 × 6, 15); the 104 units with their guides, offence classes and names; the places of the occasions
+(95 rules and 75 sekhiyas; §326 opens “cetiyesu cārikaṃ caramāno”); the 24 rules given more than once (wordings
+asserted distinct); the parts of a rule over the 96 rules (§186 “ādikammissāti”, already CST-logged; §417's list ends
+with the madman). Names read form by form 2026-12-08 (`FORMS`): “upanandhi”, “upanandhiṃsu” (§242, §303) are a verb;
+the group-of-six bhikkhunīs (§158, §557) not counted; Ānanda at §192 only in a list of elders. `gen_maps.mind` now
+calls the book's `check_shared` (bhi's assertion moved to `maps_bhi.check_shared`; bhi's maps regenerated unchanged).
+`BOOKS['pct']['maps']` set; the pct pages rebuilt (site bar with the maps).
+
+**Correction.** The book has **109 guides** (14, 10 × 6, 12, 10, 4, 8, 1), not 107 as the earlier guides entries
+said; the maps state 109.
+
+**Independent review** (a fresh agent, every number checked by its own scripts; all ten points applied by the lead):
+§326 “cetiyesu” is the Cetis, not shrines; the rule table counts 103 headings plus page 12 (104 rows); the Omasavāda
+and Pesuñña assign their offences as “āpatti vācāya, vācāya …ssa”, now counted (pācittiya 92, dukkaṭa 101, dubbhāsita
+1); the summary verses “recall the rules in a few words” and are “in the edition’s words”; the page, not the summary,
+ends “Mahāvibhaṅgo niṭṭhito.”; the summary names “the nidāna and then each chapter”; “three of the four state a
+number”; page 11's first sekhiya also follows the chapter's opening line; the mind-map note's last clause made plain.
+
+**Checks.** `check_site` BAD 0 (37 pages); `plant_test --pages=pct:1,pct:11,pct:12` 29 of 29 caught; Playwright, the
+three maps at 1280 and 390 px: no horizontal overflow; the mind map's full-screen view opens.
+
+**New source errors.** None.
+
+**For the owner.** The Pācittiyapāḷi's bhikkhus' part is finished: `autopilot` can be merged into `main` (it also holds
+the whole Bhikkhunīvibhaṅga).
+
+**Next.** `prj` (the Pārājikapāḷi), step `text-setup`.

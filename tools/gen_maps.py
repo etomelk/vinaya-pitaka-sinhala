@@ -104,10 +104,11 @@ def mind(book, SU):
             assert en, gp
             L.append([T(nm), en, '§' + frange(u['labels'][0], u['labels'][-1]), f"{s['href']}#bd-{u['id']}"])
         B.append({'n': i, 'mn': s['mn'], 'href': s['href'], 'si': s['si'], 'L': L})
-    # the headings that stand on two pages or more are all ordinals ("Paṭhamasikkhāpadaṃ"): not joined by lines
+    # the headings that stand on two pages or more: each book's spec says what they are (check_shared); none is
+    # joined by a line (bhi: all ordinals, "Paṭhamasikkhāpadaṃ"; pct: four names over different rules)
+    import importlib
     shared = sorted(h for h, pp in heads.items() if len(pp) > 1)
-    assert shared and all(ORDINAL.match(h) for h in shared), shared
-    assert all(sorted(pp) == list(range(3, 13)) or len(pp) < 10 for pp in heads.values()) and sorted(heads['Paṭhamasikkhāpadaṃ']) == list(range(3, 13))
+    importlib.import_module(f'maps_{book}').check_shared(heads, shared, sys.modules[__name__])
     X = []
     COL = ["#0052A5", "#C98A12", "#DA291C", "#E07A10", "#9A3412", "#1F6F5C", "#B8860B", "#7A3E9D", "#4F7A1C",
            "#2B5D8A", "#8C4A2F", "#5C6B1F", "#A87708", "#6B3FA0"]
