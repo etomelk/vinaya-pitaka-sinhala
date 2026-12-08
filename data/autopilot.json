@@ -10,18 +10,16 @@
  ],
  "book": "prj",
  "step": "text",
- "part": 2,
+ "part": 3,
  "next_pages": [
-  7,
-  8,
-  9,
-  10,
-  11,
-  12
+  13,
+  14,
+  15,
+  16,
+  17,
+  18
  ],
  "status": "running",
- "note": "2026-12-08: prj text part 1 done (pages 1–6, the Verañjakaṇḍa and the four pārājikas and the first saṅghādisesa; every flagged row read in both Pāli texts, tools/tr_spec.py). Next: text part 2, pages 7–12 (none above 8,000 words): read every flagged row (python3 tools/align_view.py prj <n> --bjt=…), record them in tools/tr_spec.py, add the pages to built.",
- "lock": {
-  "since": "2026-12-08T17:41:56Z"
- }
+ "note": "2026-12-08: prj text part 2 done (pages 7–12, Kāyasaṃsagga … Vihārakāra; every flagged row read in both Pāli texts, and on page 10 every row's first and last entries, tools/tr_spec.py). Next: text part 3, pages 13–18 (none above 8,000 words): read every flagged row (python3 tools/align_view.py prj <n> --bjt=…), record them in tools/tr_spec.py, add the pages to built.",
+ "lock": null
 }

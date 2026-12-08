@@ -1692,3 +1692,50 @@ Pārājikapāḷi's first six pages (text only), for your merge into `main` when
 
 **Next.** `prj`, step `text`, part 2: pages 7–12 (Kāyasaṃsagga … Vihārakāra; the flags listed under text setup
 part 1: §280–281, 287–288, 294–295, the Sañcaritta's §306–341, §346–347, §371).
+
+## 2026-12-08 — Pārājikapāḷi (`prj`): text, part 2 (pages 7–12)
+
+**Sources.** tipitaka-xml (unchanged clone), tipitaka.lk ff1c05c, pitaka.lk-archive 59271ad; the data of bhi 1–15, pct
+1–12 and prj 1–6 regenerated at the start: no change.
+
+**Built.** Pages 7–12 (`site/prj/vagga-7.html` … `-12.html`, `data/prj/`): the saṅghādisesas Kāyasaṃsagga,
+Duṭṭhullavācā, Attakāmapāricariya, Sañcaritta, Kuṭikāra and Vihārakāra (§269–379); `books.py` `built` [1–12]; the
+contents and home pages. Computed ledes until the hand-written parts.
+
+**Every flagged row read in both Pāli texts** (`tools/align_view.py`, recorded in `tools/tr_spec.py`):
+- Pages 7, 8, 9, 10: the Vinītavatthu's edge (§280–281, 287–288, 294–295, 340–341): CST's row before the subhead holds
+  the non-offence clause, the subhead and the summary verse; Buddha Jayanthi puts its verse under its heading
+  “විනීතවත්ථු” at the head of the next row. As on pages 2–6, each edition's verse stays where it puts it; the
+  non-offence clauses and the cases are one to one. No shift needed.
+- **Page 10, the Sañcaritta's wheels (§305–337).** The aligner flagged §306, 311, 312, 317–320, 330, 331, 334, 335, but
+  the edge measure cannot be trusted here: every statement ends “paṭiggaṇhāti vīmaṃsati paccāharati, āpatti
+  saṅghādisesassa”, and the two editions abridge (“…pe…”, “-පෙ-”) in different places. So **every row of the page was
+  read by its first and last Buddha Jayanthi entries against CST's first and last lines** (the marks “Nikkhepapadāni.”,
+  “Khaṇḍacakkaṃ.”, “Baddhacakkaṃ mūlaṃ saṃkhittaṃ.”, “Ekamūlakaṃ niṭṭhitaṃ … Idaṃ dasamūlakaṃ”, “… cakkaṃ
+  niṭṭhitaṃ.”), and the entries the aligner had put in the wrong row were moved (`bjt_shift`): §306 −1 (Buddha
+  Jayanthi's paragraph 3; it has no “Nikkhepapadāni.” after its paragraph 2, where CST's §305 has one), §312 −1 (its 16),
+  §318 −4, §319 −5, §320 −3 (its 28 with the ekamūlaka lines; 29–31; 32–33 with “Khaṇḍacakkaṃ.”), §331 +2 (its 53–54
+  and “Nikkhepapadāni.” to §330), §335 +2 then §334 +2 (its 60 and “Nikkhepapadāni.” to §333, its 61 to §334). After
+  the shifts every row's last entry is the same mark as CST's last line; the remaining flags (§330 0.76: CST writes the
+  statements out where Buddha Jayanthi abridges) read.
+- Page 11 §346–347: **one row** (`bjt_join`, a note): Buddha Jayanthi's paragraph 12 begins with §346's last sentence
+  (“So hi nāma, bhikkhave, raṭṭhapālo kulaputto …”) and runs on into §347.
+- Page 12 §371: opening only (CST writes out the list of creatures' dwellings that Buddha Jayanthi abridges).
+
+**A lesson for the later text runs:** where a page is made of stock statements (the wheels of the Sañcaritta here;
+likely in the Parivāra and some khandhakas), the aligner's edge score is not enough. Read every row's first and last
+entries against CST's (`align_view.py <book> <n> <§>` or a script printing them), not only the flagged rows.
+
+**Checked.** `gen_text` (every CST paragraph and Buddha Jayanthi unit used once, every flagged row read);
+`check_site` BAD 0 (50 pages); `plant_test --pages=prj:7,prj:10,prj:11` 29 of 29 planted errors caught (the
+footnote plant skipped: these pages' Sinhala has no footnote); Playwright, pages 10, 11 and the contents page at 1280
+and 390 px: no horizontal overflow; page 10 looked at.
+
+**New source errors** (logged, not fixed, not reported): CST-067 (§306 “mātāpituraakhatañca” for
+“mātāpiturakkhitañca”).
+
+**For the owner.** Nothing to decide. `autopilot` holds the whole Bhikkhunīvibhaṅga and Pācittiyapāḷi, and the
+Pārājikapāḷi's first twelve pages (text only), for your merge into `main` when you wish.
+
+**Next.** `prj`, step `text`, part 3: pages 13–18 (the saṅghādisesas Duṭṭhadosa … Kuladūsaka; the flags
+listed under text setup part 1: §406, 408, 410, 416, 430, 441, 447), reading every row's ends, not only the flagged rows.

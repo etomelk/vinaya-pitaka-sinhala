@@ -1121,6 +1121,23 @@
    "status": "waiting",
    "found": "2026-12-08",
    "reported": null
+  },
+  {
+   "id": "CST-067",
+   "cst": "306",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Saṅghādisesakaṇḍa, Sañcarittasikkhāpada §306 (page 10), the second statement of the khaṇḍacakka",
+   "given": "gaccha, bhante, itthannāmaṃ māturakkhitañca mātāpituraakhatañca…pe…",
+   "expected": "“mātāpiturakkhitañca”, as the word is spelt everywhere else in the rule (e.g. §307 “itthannāmaṃ piturakkhitañca mātāpiturakkhitañca brūhi”). A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given.",
+   "check": {
+    "count": 1,
+    "text": "itthannāmaṃ māturakkhitañca mātāpituraakhatañca"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
   }
  ]
 }

@@ -364,4 +364,68 @@ SPEC = {
             '262': 'The same eight statements (ceteti upakkamati muccati …) and non-offence clause, Buddha Jayanthi’s paragraphs 59–60; CST’s row also holds the subhead and the summary verse, which Buddha Jayanthi gives at the head of §263’s row under its heading “විනීතවත්ථු” (as on pages 2–5). Read 2026-12-08.',
             '263': 'Buddha Jayanthi’s summary verse (“Supino uccārapassāvo …”) and its cases 1–11 against CST’s first cases of the Vinītavatthu (the dream …), in order; the opening is the verse. Read 2026-12-08.',
         }},
+    # read 2026-12-08 (autopilot, prj text part 2) with tools/align_view.py, each row in both Pāli texts
+    # Pages 7–9: only the Vinītavatthu's edge, as on page 6 (each edition's summary verse where it puts it; no shift).
+    ('prj', 7): {
+        'read': {
+            '280': 'The same non-offence clause in both (Buddha Jayanthi’s paragraph 23); CST’s row also holds the subhead “Vinītavatthuuddānagāthā” and the summary verse, which Buddha Jayanthi gives at the head of §281’s row under its heading “විනීතවත්ථු” (as on pages 2–6). Read 2026-12-08.',
+            '281': 'Buddha Jayanthi’s summary verse (“Mātā dhītā ca bhaginī ca …”) and its cases 1–9 against CST’s first cases of the Vinītavatthu (the mother touched out of love for her …), in order; the opening is the verse. Read 2026-12-08.',
+        }},
+    ('prj', 8): {
+        'read': {
+            '287': 'The same non-offence clause in both (Buddha Jayanthi’s paragraph 13); CST’s row also holds the subhead and the summary verse, which Buddha Jayanthi gives at the head of §288’s row under its heading “විනීතවත්ථු” (as on pages 2–7). Read 2026-12-08.',
+            '288': 'Buddha Jayanthi’s summary verse (“Lohitaṃ kakkasākiṇṇaṃ …”) and its cases 1–5 against CST’s first cases of the Vinītavatthu (the newly dyed blanket … the long-haired cloak), in order; the opening is the verse. Read 2026-12-08.',
+        }},
+    ('prj', 9): {
+        'read': {
+            '294': 'The same non-offence clause in both (Buddha Jayanthi’s paragraph 8); CST’s row also holds the subhead and the summary verse, which Buddha Jayanthi gives at the head of §295’s row under its heading “විනීතවත්ථු” (as on pages 2–8). Read 2026-12-08.',
+            '295': 'Buddha Jayanthi’s summary verse (“Kathaṃ vañjhā labhe puttaṃ …”) and its cases 1–7 against CST’s cases of the Vinītavatthu (the barren woman … the way to a good destination) and the rule’s closing line, in order; the opening is the verse. Read 2026-12-08.',
+        }},
+    ('prj', 10): {
+        # The Sañcaritta's wheels (cakka, §305–337): CST and Buddha Jayanthi each abridge with “…pe…” / “-පෙ-” in other
+        # places, so the likeness of a row is low and its last 40 letters (the stock “paṭiggaṇhāti vīmaṃsati paccāharati,
+        # āpatti saṅghādisesassa”) do not show where it ends. Every row was read by its first and last entries against
+        # CST's first and last lines (the marks “Nikkhepapadāni.”, “Khaṇḍacakkaṃ.”, “Baddhacakkaṃ mūlaṃ saṃkhittaṃ.”,
+        # “Ekamūlakaṃ niṭṭhitaṃ … Idaṃ dasamūlakaṃ”, “… cakkaṃ niṭṭhitaṃ.”), and where the aligner had put an entry in
+        # the wrong row it was moved:
+        # §306: Buddha Jayanthi's paragraph 3 (mother- and father-protected, “hotha … dhanakkītā”, unit 52) opens §306
+        #   (CST's §305 ends “Nikkhepapadāni.” after the ten single women; Buddha Jayanthi has no such line there).
+        # §312: its paragraph 16 (father- and mother-and-father-protected, “… muhuttikā”, unit 73) opens §312.
+        # §318–320: its paragraph 28 with “Ekamūlakaṃ niṭṭhitaṃ … dasamūlakaṃ:” (units 94–97) is §318 (the aligner had
+        #   left it in §317's row), its paragraphs 29–31 with “Māturakkhitācakkaṃ niṭṭhitaṃ” and “Nikkhepapadāni.”
+        #   (units 98–102) are §319, its 32–33 and “Khaṇḍacakkaṃ.” (units 103–105) open §320.
+        # §330–331: its paragraphs 53–54 and “Nikkhepapadāni.” (units 151–153) close §330, as CST's §330 does.
+        # §333–334: its paragraph 60 and “Nikkhepapadāni.” (units 166–167) close §333; its 61 and “Khaṇḍacakkaṃ.”
+        #   (units 168–169) are §334. (Applied in the order written: §335 gives its first two units to §334, then §334
+        #   gives its first two to §333.)
+        'bjt_shift': {'306': -1, '312': -1, '318': -4, '319': -5, '320': -3, '331': 2, '335': 2, '334': 2},
+        'read': {
+            '306': 'After bjt_shift: Buddha Jayanthi’s paragraphs 3–4 and “Khaṇḍacakkaṃ.” against CST’s §306: the same two statements (mother and father; mother with each of the others), CST writing out the pairs with “…” where Buddha Jayanthi gives them with “-පෙ-”. Read 2026-12-08.',
+            '311': 'After bjt_shift: its paragraphs 14–15 and “Khaṇḍacakkaṃ niṭṭhitaṃ” against CST’s §311 (“… bhariyāyo muhuttikā”, then “…pe…”, then “Khaṇḍacakkaṃ.”); CST abridges the second statement, Buddha Jayanthi writes it out. Read 2026-12-08.',
+            '312': 'After bjt_shift: its paragraphs 16–18, “Baddhacakkaṃ.” and “Mūlaṃ saṅkhittaṃ.” against CST’s §312, the same statements (father with mother-and-father, with the others, with mother), Buddha Jayanthi abridging with “-පෙ-”. Read 2026-12-08.',
+            '317': 'After bjt_shift: its paragraph 27, “Baddhacakkaṃ” and “Mūlaṃ saṅkhittaṃ.” against CST’s §317 (chandavāsinī with the others), the same. Read 2026-12-08.',
+            '318': 'After bjt_shift: its paragraph 28, “Ekamūlakaṃ niṭṭhitaṃ.”, “Evaṃ dumūlakampi yāva navamūlakaṃ kātabbaṃ.” and “Dasamūlakaṃ:” against CST’s §318 (muhuttikā with the others, “Ekamūlakaṃ niṭṭhitaṃ. Dumūlakādīnipi evameva kātabbāni. Idaṃ dasamūlakaṃ”): the same, the instruction in other words. Read 2026-12-08.',
+            '319': 'After bjt_shift: its paragraphs 29–31, “Māturakkhitācakkaṃ niṭṭhitaṃ.” and “Nikkhepapadāni.” against CST’s §319 (all ten kinds of wife at once; the ten kinds of protected woman; saparidaṇḍā with each kind of wife), the same. Read 2026-12-08.',
+            '320': 'After bjt_shift: its paragraphs 32–35 with “Khaṇḍacakkaṃ.”, “Baddhacakkaṃ”, “Mūlaṃ saṃkhittaṃ.”, “Ekamūlakaṃ niṭṭhitaṃ.” and “… Idaṃ dasamūlakaṃ.” against CST’s §320, the same statements and marks. Read 2026-12-08.',
+            '330': 'After bjt_shift: its paragraphs 52–54, “Daṇḍaṭhapitacakkaṃ niṭṭhitaṃ.” and “Nikkhepapadāni.” against CST’s §330 (the one who set the penalty sends with all ten; the mother-protected woman sends herself, “homi …”), the same. Read 2026-12-08.',
+            '331': 'After bjt_shift: its paragraph 55 and “Khaṇḍacakkaṃ.” against CST’s §331, the same two statements (Buddha Jayanthi’s 55 holds both, the second abridged). Read 2026-12-08.',
+            '333': 'After bjt_shift: its paragraphs 58–60, “Aparaṃ māturakkhitācakkaṃ niṭṭhitaṃ.” and “Nikkhepapadāni.” against CST’s §333, the same. Read 2026-12-08.',
+            '334': 'After bjt_shift: its paragraph 61 and “Khaṇḍacakkaṃ.” against CST’s §334, the same. Read 2026-12-08.',
+            '335': 'After bjt_shift: its paragraph 62, “Baddhacakkaṃ” and “Mūlaṃ saṅkhittaṃ.” against CST’s §335, the same. Read 2026-12-08.',
+            '340': 'The same non-offence clause in both (Buddha Jayanthi’s paragraph 75); CST’s row also holds the subhead and the summary verse, which Buddha Jayanthi gives at the head of §341’s row under its heading “විනීතවත්ථු” (as on pages 2–9). Read 2026-12-08.',
+            '341': 'Buddha Jayanthi’s summary verse (“Suttā matā ca nikkhantā …”) and its cases 1–4 against CST’s cases of the Vinītavatthu (the woman asleep … the go-between to a paṇḍaka) and the rule’s closing line, in order; the opening is the verse. Read 2026-12-08.',
+        }},
+    ('prj', 11): {
+        # §346–347: Buddha Jayanthi's paragraph 12 begins with §346's last sentence (“So hi nāma, bhikkhave, raṭṭhapālo
+        # kulaputto sakaṃ pitaraṃ evaṃ vakkhati. Kimaṅgaṃ pana jano janaṃ!”) and goes on into §347, so the two share one row.
+        'bjt_join': [['346', '347']],
+        'notes': {'346': {'bjt': 'Buddha Jayanthi’s paragraph 12 begins with §346’s last sentence (“So hi nāma, bhikkhave, raṭṭhapālo kulaputto sakaṃ pitaraṃ evaṃ vakkhati …”) and goes on into §347 (“Gihīnaṃ, bhikkhave, dussaṃharāni bhogāni …”), so the two paragraphs are shown together.'}},
+        'read': {
+            '346': 'Joined with §347 (bjt_join): Buddha Jayanthi’s unit 19 (its paragraph 12) holds §346’s last sentence and the whole of §347; its paragraph 11 with the two verses is the rest of §346. Read 2026-12-08.',
+            '347': 'See §346.',
+        }},
+    ('prj', 12): {
+        'read': {
+            '371': 'Opening only: the same word-analysis (sārambhaṃ, aparikkamanaṃ, anārambhaṃ … saṅghādisesoti), CST writing out the list of creatures’ dwellings where Buddha Jayanthi gives it in short (“-පෙ-”); the ending alike. Read 2026-12-08.',
+        }},
 }

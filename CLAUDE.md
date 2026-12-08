@@ -290,6 +290,14 @@ below).
   §147 (`bjt_shift` −2); **page 4 §162–163 one row** (`bjt_join`, a note). `check_site` BAD 0 (44 pages),
   `plant_test` 30 of 30 on pages 1, 2, 4; no overflow at 1280 and 390 px. No new source errors. Next: the text of
   pages 7–12.
+- **Pārājikapāḷi (`prj`): text, pages 7–12 done 2026-12-08** (autopilot): the Kāyasaṃsagga … Vihārakāra (§269–379),
+  every flagged row read in both Pāli texts (`tools/tr_spec.py`). Pages 7–10: the Vinītavatthu's edge as on page 6
+  (each edition's summary verse where it puts it). **Page 10, the Sañcaritta's wheels (§305–337)**: both editions
+  abridge in other places, so a row's last 40 letters (the stock "paṭiggaṇhāti … saṅghādisesassa") do not show where
+  it ends; every row was read by its first and last entries against CST's marks ("Nikkhepapadāni.", "Khaṇḍacakkaṃ." …)
+  and eight entries the aligner had misplaced were moved (`bjt_shift` §306, 312, 318–320, 331, 333–335). **Page 11
+  §346–347 one row** (`bjt_join`, a note). `check_site` BAD 0 (50 pages), `plant_test` 29 of 29 on pages 7, 10, 11; no
+  overflow at 1280 and 390 px. CST-067 logged (§306 “mātāpituraakhatañca”). Next: the text of pages 13–18.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -461,4 +469,4 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
    ready: 15 pages, 125 guides, three maps; so is the Pācittiyapāḷi's bhikkhus' part: 12 pages, 109 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
    all 12 pages with guides and maps (finished 2026-12-08); next the Pārājikapāḷi (`prj`), then on through the sets.
-3. Source errors waiting: CST-001–066, TLK-001–007.
+3. Source errors waiting: CST-001–067, TLK-001–007.
