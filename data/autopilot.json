@@ -14,5 +14,7 @@
  "next_pages": [],
  "status": "running",
  "note": "2026-12-08: guides done: part 5, 16 guides for pages 12-15 (independent review; reviewed true; two part names changed; check_site BAD 0; plant_test 39 of 39; no new source errors). All 125 guides of the Bhikkhunīvibhaṅga are built; guides_in_progress removed. Next: the maps (gen_maps.py bhi stops since page 2 was built: maps_bhi.WHO covers page 1 only; extend maps_bhi.py to all 15 pages, port the mind map from the Khuddaka site, add mind-map.html to MAPS and the book's maps; independent review; Playwright with the full-screen views).",
- "lock": null
+ "lock": {
+  "since": "2026-12-08T09:41:56Z"
+ }
 }
