@@ -40,7 +40,14 @@ BOOKS = {
     # the Nissaggiya's three vaggas
     'prj': _b(1, 3, 'Pārājika', 'Pārājikapāḷi', 'vin01m',
               ['vp-prj.json', 'vp-prj-2-3.json', 'vp-prj-3.json', 'vp-prj-3-4.json', 'vp-prj-4.json'], 22,
-              cst_a='vin01a'),
+              cst_a='vin01a', bjt_start=(4, 0),
+              plan=[('chapter', 1)] + [('rule', 2, j) for j in range(1, 5)] + [('rule', 3, j) for j in range(1, 14)]
+                   + [('chapter', 4)] + [('title', 5, j) for j in range(1, 4)],
+              bjt_plan=[(1, None)] + [(2, j, {'rule': True}) for j in range(1, 4)]
+                       + [(2, 4, {'rule': True, 'end_from': 'තස්සුද්දානං'})]
+                       + [(3, j, {'rule': True}) for j in range(1, 13)]
+                       + [(3, 13, {'rule': True, 'end_from': 'තස්සුද්දානං'}), (4, None, {'end_from': 'තස්සුද්දානං'})]
+                       + [(5, 1), (5, 2), (5, 3, {'end_after': 'තිංසකං නිට්ඨිතං.'})]),
     # 12 pages: the Pācittiya's nine vaggas, the Pāṭidesanīya-, Sekhiyakaṇḍa and the Adhikaraṇasamathā a page each
     'pct': _b(2, 2, 'Pācittiya', 'Pācittiyapāḷi', 'vin02m1',
               ['vp-pct.json', 'vp-pct-1-1-5.json', 'vp-pct-1-2.json'], 12, cst_a='vin02a1', bjt_start=(4, 0),

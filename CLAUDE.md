@@ -259,6 +259,20 @@ below).
   say (counted 2026-12-08). Independent review: 10 points applied (§326 “cetiyesu” = among the Cetis; the Omasavāda
   and Pesuñña's offences “for each utterance” counted). `check_site` BAD 0 (37 pages), `plant_test` 29 of 29. Next:
   the Pārājikapāḷi (`prj`), text setup.
+- **Pārājikapāḷi (`prj`): text setup, part 1 done 2026-12-08** (autopilot): the book heading "Pārājikapāḷi" confirmed
+  in `vin01m` (five chapters, §1–662). **22 pages** (`books.py` `plan`): the Verañjakaṇḍa; the four pārājikas and
+  thirteen saṅghādisesas **a rule a page** (`('rule', k, j)`, new: from the rule's title to the next, the kaṇḍa its
+  `group`; its sections' subheads, "Sudinnabhāṇavāro" … "Vinītavatthu", the titles of their units, listed as
+  "Sections on this page"); the Aniyatakaṇḍa; the Nissaggiya's three vaggas (`('title', 5, j)`, counting only vagga
+  titles, `cst_vin.VAGGA_T`). 69,126 words of Pāli, none of the pages above 8,000. A section's summary verse under its
+  own subhead ("Vinītavatthuuddānagāthā") is lines of the paragraph before (the subhead shown centred); CST numbers the
+  recitation formulas (§233, 442, 458, 662), so they are rows. Buddha Jayanthi: rules level 2 and sections level 1 in
+  the Pārājika and Saṅghādisesa (`bjt_plan` `{'rule': True}`), where its closing entries begin given by `end_from` /
+  `end_after` so they are cut where CST's are; tipitaka.lk's "$$…$$" mark not shown. A trial build of all 22 pages (not
+  committed) gave `check_site` BAD 0 and 52 of 52 planted errors caught on pages 1, 2, 5, 19, 22 (the footnote plant
+  exercised: pages 2–4 and 6 have Sinhala footnotes); no overflow at 1280 and 390 px; bhi and pct unchanged. The
+  aligner's flags are listed in `AUTOPILOT_LOG.md`, to be read in the text runs. CST-066 logged. Next: text setup part
+  2, the commentary (`vin_text`).
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -430,4 +444,4 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
    ready: 15 pages, 125 guides, three maps; so is the Pācittiyapāḷi's bhikkhus' part: 12 pages, 109 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
    all 12 pages with guides and maps (finished 2026-12-08); next the Pārājikapāḷi (`prj`), then on through the sets.
-3. Source errors waiting: CST-001–065, TLK-001–007.
+3. Source errors waiting: CST-001–066, TLK-001–007.

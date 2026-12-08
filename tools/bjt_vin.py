@@ -110,7 +110,12 @@ def page(bjt_dir, book, n):
         # පාචිත්තියා ධම්මා උද්දෙසං ආගච්ඡන්ති.") before its first vagga heading: it opens the first vagga's page; its
         # vagga headings carry no number ("මුසාවාදවග්ගො"), so they are taken by their place
         lead = pr[:vs[0]] if vs else []
-        if not vs or any(not (a['type'] in ('centered', 'paragraph') and a['text'].strip().startswith(OPENING)) for a, _ in lead):
+        # the Pārājikapāḷi's Pārājika- and Saṅghādisesakaṇḍa (2026-12-08), a rule a page (opts 'rule': the headings of
+        # level 2 are the rules, those of level 1 their sections, "සුදින්නභාණවාරො", "විනීතවත්ථු"): before the first
+        # rule's heading stand centred lines, the kaṇḍa's id ("2."), its opening ("[තත්රිමෙ චත්තාරො පාරාජිකා …]",
+        # "ඉමෙ ඛො පනායස්මන්තො තෙරස …") and "තෙරසකං.": they open the first rule's page
+        if not vs or any(not ((a['type'] in ('centered', 'paragraph') and a['text'].strip().startswith(OPENING))
+                              or (opts.get('rule') and a['type'] == 'centered')) for a, _ in lead):
             sys.exit(f'BJT {book} {n}: the kaṇḍa "{ha["text"]}" does not open with a vagga heading')
         if j > len(vs):
             sys.exit(f'BJT {book} {n}: the kaṇḍa has {len(vs)} vagga headings, not {j}')
@@ -124,7 +129,7 @@ def page(bjt_dir, book, n):
         pr = (lead if j == 1 else []) + pr[vs[j - 1] + 1:vs[j] if j < len(vs) else len(pr)]
     # a page with no rule heading at all (the bhikkhunīs' Sekhiyakaṇḍa and Adhikaraṇasamathā): the text begins at once
     bare = not any(a['type'] == 'heading' for a, _ in pr)
-    body, title, started = [], None, bare
+    body, title, started = [], None, bare or opts.get('rule', False)     # a rule page's text begins at once
     for a, b in pr:
         at = a['text'].strip()
         if inner and a['type'] == 'heading' and a['level'] == 1:
@@ -144,8 +149,9 @@ def page(bjt_dir, book, n):
             continue
         if a['type'] == 'centered' and ID.match(at) and at == b['text'].strip():
             continue                                    # "1. 1." …: BJT's id of the rule, not shown
-        if not started and a['type'] == 'centered' and at.startswith('නමො තස්ස'):
-            continue                                    # the Namo line, not shown
+        if (not started or not body) and a['type'] == 'centered' and at.startswith('නමො තස්ස'):
+            continue                                    # the Namo line, not shown (also on a page whose text begins
+                                                        # at once: the Pārājikapāḷi's Verañjakaṇḍa, 2026-12-08)
         if not started and not body and a['type'] in ('centered', 'paragraph') and at.startswith(OPENING):
             body.append((a, b))                         # the kaṇḍa's opening line, before the first heading
             continue
@@ -159,7 +165,23 @@ def page(bjt_dir, book, n):
     # the page's closing lines: what follows the last rule's own closing line (the first centred entry after the last
     # rule heading), as tools/cst_vin.py cuts CST
     first = lambda e: NUM.sub('', e['text']).strip()
-    if inner:
+    bare_t = lambda e: re.sub(r'[*:\s]', '', e['text'])
+    if 'end_from' in opts or 'end_after' in opts:
+        # where Buddha Jayanthi's closing entries begin is given by books.py bjt_plan, so that they are cut where CST's
+        # are (the Pārājikapāḷi, 2026-12-08: CST numbers the kaṇḍa's recitation formula as a paragraph of its own and
+        # keeps it, and the kaṇḍa's closing line for the pārājikas, in the rows; 'end_from': the one entry whose Pāli,
+        # without spaces, bold marks and colons, is the text given, opens the closing block; 'end_after': the entries
+        # after that one)
+        t = bare_t({'text': opts.get('end_from') or opts['end_after']})
+        ks = [i for i, (a, _) in enumerate(body) if bare_t(a) == t]
+        if len(ks) != 1:
+            sys.exit(f'BJT {book} {n}: the entry "{t}" stands {len(ks)} times on the page')
+        kc = ks[0] + (1 if 'end_after' in opts else 0)
+        body, end = body[:kc], body[kc:]
+    elif opts.get('rule'):
+        # a rule a page: the rule's closing line ("පඨමපාරාජිකං සමත්තං.") stays in its last unit, as CST's does
+        end = []
+    elif inner:
         # the last rule's closing line is the last heading of level 1 (see above)
         kc = max((i for i, (a, _) in enumerate(body) if a.get('closer')), default=None)
         if kc is None:
@@ -185,7 +207,7 @@ def page(bjt_dir, book, n):
         body, end = body[:t], body[t:]
     if end and end[-1][0]['type'] not in ('centered', 'gatha'):
         sys.exit(f'BJT {book} {n}: the page does not end with a centred closing line or a summary verse')
-    if end and end[-1][0]['type'] == 'gatha' and j is None:
+    if end and end[-1][0]['type'] == 'gatha' and j is None and not opts:
         sys.exit(f'BJT {book} {n}: a kaṇḍa page that ends with a verse: not read yet')
     units = []
     for a, b in body:

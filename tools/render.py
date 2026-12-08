@@ -20,7 +20,7 @@ def pali_html(text):
     return esc(translit(text)).replace(B0, '<b>').replace(B1, '</b>')
 
 def bjt_html(text):
-    s = esc(text.replace('\r\n', '\n'))
+    s = esc(text.replace('\r\n', '\n').replace('$$', ''))     # "$$…$$": tipitaka.lk's editorial mark, not shown
     s = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', s, flags=re.S)
     s = re.sub(r'\{([^}]+)\}', r'<sup>\1</sup>', s)
     return s.replace('\n', '<br>')
@@ -48,7 +48,9 @@ def pali_pane(row):
                 if rend.startswith('gatha'):
                     cls = ' class="g gs"' if (i == 0 and (k > 0 or j > 0)) else ' class="g"'
                 else:
-                    cls = ' class="ctr"' if rend == 'centre' else ''
+                    # 'subhead': a section's heading CST gives inside a paragraph's lines (the Pārājikapāḷi's
+                    # "Vinītavatthuuddānagāthā" over its summary verse), shown centred as on the Khuddaka site
+                    cls = ' class="ctr"' if rend in ('centre', 'subhead') else ''
                 out.append(f'<p{cls}>{mark}{pali_html(t)}</p>')
     return '<div class="pane pali" lang="pi"><span class="lang">Pāli</span>' + ''.join(out) + '</div>'
 

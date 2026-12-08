@@ -33,6 +33,7 @@ CLOSE_RULE = re.compile(r'(samattaṃ|niṭṭhitaṃ|niṭṭhito|niṭṭhitā
 CLOSE_VAGGA = re.compile(r'^\S+vaggo \S+\.$')           # "Lasuṇavaggo paṭhamo.": a vagga's own closing line
 RECITE = re.compile(r'^Uddiṭṭh')                         # "Uddiṭṭhā kho, ayyāyo, …": a kaṇḍa's recitation formula
 UDDANA = 'Tassuddānaṃ –'                                 # opens a vagga's summary verse (the bhikkhus' Pācittiya vaggas)
+VAGGA_T = re.compile(r'^\d+\. \S+vaggo$')                # a vagga's title ("1. Cīvaravaggo")
 
 def romn():
     d = os.environ.get('CST_ROMN')
@@ -127,6 +128,12 @@ def _units(book, n, L):
     units, title, lead, over = [], None, [], []
     for tag, rend, label, text, pts in L:
         if rend in ('subhead', 'title'):
+            if title is not None and lead and units and all(r.startswith('gatha') for r, _ in lead):
+                # the Pārājikapāḷi (read 2026-12-08): a section's summary verse under its own subhead
+                # ("Vinītavatthuuddānagāthā") stands between a section's last numbered paragraph and the next
+                # subhead ("Vinītavatthu"): the subhead and its verse are lines of the paragraph before (the subhead
+                # shown centred, as the Khuddaka site's inner subheads were)
+                units[-1]['lines'] += [('subhead', title)] + lead; title, lead = None, []
             if title is not None and not lead and not units and rend == 'subhead' and re.search(r'vaggo$', title):
                 over.append(title); title = text
                 continue
@@ -159,12 +166,24 @@ def _units(book, n, L):
     # Adhikaraṇasamathā, which has no rule heading and no rule's closing line), the closing lines begin with it
     last = units[-1]
     k = next((i for i, (r, t) in enumerate(last['lines']) if r == 'centre' and i > last['lead']), None)
+    ud_close = False
+    if k is not None and plain(last['lines'][k][1]) == UDDANA:
+        # the Pārājikapāḷi's Aniyatakaṇḍa (read 2026-12-08): its recitation formula is a numbered paragraph of its own
+        # (§458), followed at once by "Tassuddānaṃ –", the summary verse and the kaṇḍa's closing line: those are the
+        # closing lines, and the paragraph keeps only its text
+        k -= 1; ud_close = True
+    elif k is not None and not CLOSE_RULE.search(plain(last['lines'][k][1])):
+        # a sentence of the text marked as a centred line before the rule's closing line (the Pārājikapāḷi's §282,
+        # "Tena kho pana samayena aññataro bhikkhu itthiṃ gahessāmīti …", read 2026-12-08, logged): the closing line
+        # is the first centred line that is one
+        k = next((i for i, (r, t) in enumerate(last['lines']) if r == 'centre' and i > k
+                  and CLOSE_RULE.search(plain(t))), k)
     q = next((i for i, (r, t) in enumerate(last['lines']) if i > last['lead'] and r == 'bodytext' and RECITE.match(plain(t))), None)
     if q is not None and (k is None or q < k):
         if any('title' in u for u in units):
             sys.exit(f'CST {book} {n}: the recitation formula before the last rule\'s closing line: not read yet')
         k = q - 1
-    elif k is None or not CLOSE_RULE.search(plain(last['lines'][k][1])):
+    elif not ud_close and (k is None or not CLOSE_RULE.search(plain(last['lines'][k][1]))):
         sys.exit(f'CST {book} {n}: the last unit (§{last["label"]}) has no closing line of the kind this reader knows')
     close = last['lines'][k + 1:]
     last['lines'] = last['lines'][:k + 1]
@@ -190,9 +209,25 @@ def page(book, n):
     if p[0] == 'chapter':
         units, close = _units(book, n, L)
         return {'n': n, 'head': head, 'name': clean_name(head), 'units': units, 'close': close}
-    if p[0] == 'title':
-        # a vagga of a kaṇḍa: from its title to the next title (or the kaṇḍa's end); 'group' is the kaṇḍa's heading
+    if p[0] == 'rule':
+        # the Pārājikapāḷi (read 2026-12-08): a pārājika or saṅghādisesa a page, from the rule's title (a <p
+        # rend="title"> inside the kaṇḍa) to the next rule's title (or the kaṇḍa's end); its sections ("Sudinnabhāṇavāro",
+        # "Vinītavatthu") are subheads, the headings of the units they stand before; 'group' is the kaṇḍa's heading
         ts = [i for i, x in enumerate(L) if x[1] == 'title']
+        if not ts or ts[0] != 0 or any(VAGGA_T.match(L[i][3]) for i in ts):
+            sys.exit(f'CST {book} {n}: the chapter "{head}" does not open with a rule title, or has vagga titles')
+        if p[2] > len(ts):
+            sys.exit(f'CST {book} {n}: the chapter "{head}" has {len(ts)} rule titles, not {p[2]}')
+        a = ts[p[2] - 1]; b = ts[p[2]] if p[2] < len(ts) else len(L)
+        rhead = L[a][3]
+        if not re.match(r'^%d\. \S+$' % p[2], rhead):
+            sys.exit(f'CST {book} {n}: the title "{rhead}" is not rule {p[2]}')
+        units, close = _units(book, n, L[a + 1:b])
+        return {'n': n, 'head': rhead, 'name': clean_name(rhead), 'group': head, 'units': units, 'close': close}
+    if p[0] == 'title':
+        # a vagga of a kaṇḍa: from its title to the next title (or the kaṇḍa's end); 'group' is the kaṇḍa's heading.
+        # In the Pārājikapāḷi's Nissaggiyakaṇḍa (2026-12-08) the rules are titles too: only the vagga titles count
+        ts = [i for i, x in enumerate(L) if x[1] == 'title' and VAGGA_T.match(x[3])]
         if not ts or ts[0] != 0:
             sys.exit(f'CST {book} {n}: the chapter "{head}" does not open with a vagga title')
         if p[2] > len(ts):
@@ -202,7 +237,7 @@ def page(book, n):
         if not re.match(r'^%d\. \S+vaggo$' % p[2], vhead):
             sys.exit(f'CST {book} {n}: the title "{vhead}" is not vagga {p[2]}')
         units, close = _units(book, n, [x for x in L[a + 1:b]])
-        if any(x[1] == 'title' for x in L[a + 1:b]):
+        if any(x[1] == 'title' and VAGGA_T.match(x[3]) for x in L[a + 1:b]):
             sys.exit(f'CST {book} {n}: a title inside a vagga page')
         return {'n': n, 'head': vhead, 'name': clean_name(vhead), 'group': head, 'units': units, 'close': close}
     sys.exit(f'{book} {n}: a page of kind {p[0]!r} is not read yet (extend tools/cst_vin.py at its text setup)')

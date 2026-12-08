@@ -109,10 +109,12 @@ def cst_chapter(book, n):
             j = min(later); bk = L[j]
             if L[j - 1].startswith('Namo tassa'): j -= 1
             b = raw.index('>' + H.escape(bk, quote=False) + '</head>', a)
-    if plan[0] == 'title':
+    if plan[0] in ('title', 'rule'):
         # a vagga page: from the vagga's title (a line of its own in cstall, <p rend="title"> in the XML) to the next
-        # vagga's title or the kaṇḍa's end; the first vagga's title must be the kaṇḍa's first line
-        ts = [x[3] for x in C[k - 1][1] if x[1] == 'title']
+        # vagga's title or the kaṇḍa's end; the first vagga's title must be the kaṇḍa's first line. A rule page (the
+        # Pārājikapāḷi's pārājikas and saṅghādisesas, 2026-12-08) likewise from its rule's title to the next; in its
+        # Nissaggiyakaṇḍa the rules are titles too, so a vagga page counts only the vagga titles
+        ts = [x[3] for x in C[k - 1][1] if x[1] == 'title' and (plan[0] == 'rule' or cst_vin.VAGGA_T.match(x[3]))]
         t, tn = ts[plan[2] - 1], (ts[plan[2]] if plan[2] < len(ts) else None)
         ii = [i for i in range(i0 + 1, j) if L[i] == t]
         if len(ii) != 1: return None, f'the vagga title "{t}" stands {len(ii)} times in the chapter in cstall'
@@ -173,7 +175,9 @@ def bjt_expected(bjt_dir, book, n):
         if not bt.strip(): continue
         notes = [f['text'] for lab in re.findall(r'\{([^}]+)\}', bt) for f in fns
                  if f.get('text', '').startswith(lab + '.') or f.get('text', '').startswith(lab + ' ')]
-        out.append(('h4' if a['type'] == 'heading' and a.get('level') == (2 if inner else 1) else 'p', bt.replace('\r\n', '\n'), notes))
+        # tipitaka.lk's editorial mark "$$…$$" (the Pārājikapāḷi's "$$සුදින්නභාණවාරො$$") is not shown (tools/render.py)
+        out.append(('h4' if a['type'] == 'heading' and a.get('level') == (2 if inner else 1) else 'p',
+                    bt.replace('\r\n', '\n').replace('$$', ''), notes))
     return out
 
 def check_text_page(book, n, site, bjt_dir, bad):

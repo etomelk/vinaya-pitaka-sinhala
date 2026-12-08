@@ -87,8 +87,10 @@ def names(book, n):
     kn = cst_vin.clean_name(head)
     if p[0] == 'chapter':
         return translit(kn), kn, None
-    if p[0] == 'title':
-        t = [x[3] for x in L if x[1] == 'title'][p[2] - 1]
+    if p[0] in ('title', 'rule'):
+        # a vagga page, or a rule page (the Pārājikapāḷi's pārājikas and saṅghādisesas, 2026-12-08); in the
+        # Pārājikapāḷi's Nissaggiyakaṇḍa the rules are titles too, so a vagga page counts only the vagga titles
+        t = [x[3] for x in L if x[1] == 'title' and (p[0] == 'rule' or cst_vin.VAGGA_T.match(x[3]))][p[2] - 1]
         vn = cst_vin.clean_name(t)
         return translit(vn), vn, kn
     sys.exit(f'{book} {n}: no name for a page of kind {p[0]}')
@@ -161,7 +163,8 @@ def text_page(book, n):
     text = render.text_html(data, SPEC.get((book, n), {}), guides_html(data, guides))
     band = band_of(book, n)
     rl = rules(data)
-    rules_nav = ('<nav aria-label="Rules on this page"><ol class="rules">' + ''.join(
+    what = 'Sections' if cfg['plan'][n - 1][0] == 'rule' else 'Rules'     # a rule page lists its sections
+    rules_nav = (f'<nav aria-label="{what} on this page"><ol class="rules">' + ''.join(
         f'<li><a href="#{rid}"><i>§{rid[1:]}</i><span lang="pi">{render.pali_html(t)}</span></a></li>' for rid, t in rl)
         + '</ol></nav>') if len(rl) > 1 else ''
     body = f'''{bar(book, prev, nxt)}

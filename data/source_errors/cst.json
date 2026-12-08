@@ -1104,6 +1104,23 @@
    "status": "waiting",
    "found": "2026-12-08",
    "reported": null
+  },
+  {
+   "id": "CST-066",
+   "cst": "282",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Saṅghādisesakaṇḍa, Kāyasaṃsaggasikkhāpada §282 (page 7), the last case of the Vinītavatthu",
+   "given": "<p rend=\"centre\">Tena kho pana samayena aññataro bhikkhu <pb ed=\"T\" n=\"1.0272\" /> itthiṃ gahessāmīti vāyamitvā na chupi.</p>",
+   "expected": "A sentence of the case (its next line, “Tassa kukkuccaṃ ahosi…pe…”, is body text), so rend=\"bodytext\", not \"centre\".",
+   "note": "Shown on the page as given (a centred line); tools/cst_vin.py takes the rule's closing line as the first centred line that is one.",
+   "check": {
+    "count": 1,
+    "text": "itthiṃ gahessāmīti vāyamitvā na chupi.</p>"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
   }
  ]
 }

@@ -1522,3 +1522,92 @@ three maps at 1280 and 390 px: no horizontal overflow; the mind map's full-scree
 the whole Bhikkhunīvibhaṅga).
 
 **Next.** `prj` (the Pārājikapāḷi), step `text-setup`.
+
+## 2026-12-08 — Pārājikapāḷi (`prj`): text setup, part 1 (the readers, the plan, a trial build of all 22 pages; nothing published)
+
+**Sources.** tipitaka-xml a397b37, tipitaka.lk ff1c05c, pitaka.lk-archive 59271ad; the data of bhi 1–15 and pct 1–12
+regenerated at the start and after every change to the readers: no change.
+
+**The book.** `vin01m` opens with the Namo line, "Vinayapiṭake" and the book heading "Pārājikapāḷi"; five chapter
+headings: "Verañjakaṇḍaṃ" (§1–23, no rule), "1. Pārājikakaṇḍaṃ" (four rules, titles, §24–233), "2.
+Saṅghādisesakaṇḍaṃ" (thirteen, §234–442), "3. Aniyatakaṇḍaṃ" (two, §443–458), "4. Nissaggiyakaṇḍaṃ" (three vagga
+titles, "1. Cīvaravaggo" …, each over ten rule titles, §459–662), then "Pārājikapāḷi niṭṭhitā.". In Buddha Jayanthi
+(`vp-prj*.json`, five files, 2,616 entry pairs) the book's heading "පාරාජිකපාළි" is level 4 (`bjt_start` (4, 0)), the
+five kaṇḍas level 3; **in the Pārājika- and Saṅghādisesakaṇḍa a rule is a heading of level 2 and its sections level
+1** ("$$සුදින්නභාණවාරො$$", "මක්කටීවත්ථු", "සන්ථතභාණවාරො", "විනීතවත්ථු"), in the Aniyatakaṇḍa a rule is level 1,
+in the Nissaggiya a vagga level 2 and a rule level 1.
+
+**The plan (22 pages, `books.py`)**, as the owner's decision says: page 1 the Verañjakaṇḍa (`('chapter', 1)`); pages
+2–5 the four pārājikas and 6–18 the thirteen saṅghādisesas, a rule a page (`('rule', k, j)`, new: from the rule's
+title to the next; the kaṇḍa is the page's `group`); page 19 the Aniyatakaṇḍa; pages 20–22 the Nissaggiya's three
+vaggas (`('title', 5, j)`; a vagga page now counts only the vagga titles, `cst_vin.VAGGA_T`, since the rules are
+titles too). `bjt_plan`: the rule pages `(k, j, {'rule': True})` (the level-2 heading is the page, the level-1
+headings its sections, the text begins at once); `end_from`/`end_after` (new) say where Buddha Jayanthi's closing
+entries begin, so that they are cut where CST's are (below).
+
+**Words of Pāli per page** (CST, the rows only, variant notes left out; 69,126 in all, the survey's 69,192 with
+headings and closing lines): 1 Verañja 2,412 (§1–23) · 2 Paṭhamapārājika 7,147 (§24–83) · 3 Dutiya- 6,509 (§84–161) ·
+4 Tatiya- 4,884 (§162–192) · 5 Catuttha- 7,082 (§193–233) · 6 Sukkavissaṭṭhi 3,028 (§234–268) · 7 Kāyasaṃsagga 2,634
+(§269–282) · 8 Duṭṭhullavācā 1,045 (§283–289) · 9 Attakāmapāricariya 858 (§290–295) · 10 Sañcaritta 3,698 (§296–341) ·
+11 Kuṭikāra 3,657 (§342–364) · 12 Vihārakāra 1,219 (§365–379) · 13 Duṭṭhadosa 2,290 (§380–390) · 14 Dutiyaduṭṭhadosa
+1,199 (§391–408) · 15 Saṅghabheda 863 (§409–416) · 16 Bhedānuvattaka 603 (§417–423) · 17 Dubbaca 575 (§424–430) ·
+18 Kuladūsaka 1,911 (§431–442) · 19 Aniyatakaṇḍa 1,723 (§443–458) · 20 Cīvaravagga 6,321 (§459–541) · 21 Kosiyavagga
+4,121 (§542–597) · 22 Pattavagga 5,347 (§598–662). **No page is above 8,000 words.**
+
+**What the readers now take (each change checked: the bhi and pct data come out unchanged).**
+- `cst_vin`: the `rule` page; on a rule page the sections' subheads are the titles of the units they stand before
+  (rule 1 has four, "Sudinnabhāṇavāro" … "Vinītavatthu"; most rules one, "Vinītavatthu"; saṅghādisesas 6–13 none);
+  **a section's summary verse under its own subhead ("Vinītavatthuuddānagāthā") between a numbered paragraph and the
+  next subhead is a line of the paragraph before** (the subhead a line of rend 'subhead', shown centred by
+  `render.py`); a last unit whose first centred line is "Tassuddānaṃ –" (the Aniyata's §458, its recitation formula a
+  numbered paragraph) ends before it, and the verse and the kaṇḍa's closing line are the closing lines; where the first
+  centred line after the last paragraph is not a closing line (§282, CST-066, below) the closing line is the first
+  centred line that is one.
+- **CST numbers the recitation formulas as paragraphs** (§233, 442, 458, 662), so they are rows: on page 5 §233
+  holds the formula and "Pārājikaṃ niṭṭhitaṃ.", the closing block "Tassuddānaṃ –", the summary verse and
+  "Pārājikakaṇḍaṃ niṭṭhitaṃ."; page 18 likewise; on page 22 the Pattavagga's closing line and summary verse stay in
+  §661's row and the closing block is only "Pārājikapāḷi niṭṭhitā." (a reading: they stand before §662 in CST).
+- `bjt_vin`: the rule page (lead entries before the first rule heading: the kaṇḍa's id, its opening line and, in the
+  Saṅghādisesa, "තෙරසකං.", open the first rule's page); `end_from`/`end_after` (page 5 and 18 and 19: from
+  "තස්සුද්දානං"; page 22: after "තිංසකං නිට්ඨිතං."; Buddha Jayanthi's recitation formulas are unnumbered paragraphs
+  and stand with CST's numbered ones); on the other rule pages the closing line stays in the last unit, as CST's;
+  the Namo line is not shown on a page whose text begins at once (page 1).
+- `render`/`check_site`: tipitaka.lk's editorial mark "$$…$$" (page 2's first section heading "$$සුදින්නභාණවාරො$$")
+  is not shown, as on the Khuddaka site; `check_site.cst_chapter` cuts a rule page at the rule titles, a Nissaggiya
+  page at the vagga titles. `build_site.names` names rule pages; a rule page's list is "Sections on this page".
+- The home page now lists the book's 22 page names, unlinked, under "to come" (CST's names, by script).
+
+**Trial build of all 22 pages (not committed; the flagged rows passed unread only for the trial).** `check_site`
+BAD 0 (60 pages; a first run gave BAD 1, page 1's Namo line, fixed above); `plant_test` on pages 1, 2, 5, 19 and 22:
+**52 of 52 planted errors caught** (pages 2's Sinhala has a footnote, so the footnote plant was exercised; footnotes
+also on pages 3, 4, 6); Playwright, pages 1, 2, 5, 19, 22, the contents and home pages at 1280 and 390 px: no
+horizontal overflow; page 2 looked at. Afterwards the trial files were removed and the committed site rebuilt:
+`check_site` BAD 0 (37 pages), `plant_test --pages=pct:12,bhi:15` 14 of 14 caught.
+
+**The aligner's flags, to be read in both Pāli texts in the text runs** (`python3 tools/align_view.py prj <n> --bjt=…`;
+likeness, (opening, ending)). Every row is one CST paragraph; nothing joined.
+- 1: §1 opening 0.3 (Buddha Jayanthi's centred Namo/ids area; read). 2: §24 opening 0.07 (Buddha Jayanthi's bracketed
+  "[තත්රිමෙ චත්තාරො පාරාජිකා ධම්මා උද්දෙසං ආගච්ඡන්ති]", which CST does not have, opens the row), §42 0.78, §65–67
+  (an edge: §65 ending 0.35, §66 0.5 ending 0.2, §67 opening 0.38; the Vinītavatthu's summary verse stands before the
+  subhead "Vinītavatthu" in CST and after the heading "විනීතවත්ථු" in Buddha Jayanthi), §80 0.77.
+- 3: §131–132 (0.22/0.69, an edge), §147–148 (0.59/0.7). 4: §162 ending 0.3, §170 opening 0.35, §179–180 (an edge).
+  5: §205 ending 0.3, §217 0.76, §220 ending 0.25, §222–223 (0.19/0.77, an edge).
+- 6: §262–263; 7: §280–281; 8: §287–288; 9: §294–295 (each an edge before the Vinītavatthu, as on page 2).
+  10: §306, 311, 312, 317–320, 330, 331, 334, 335, 340–341 (0.37–0.79). 11: §346–347 (an edge). 12: §371 0.72.
+  14: §406, 408. 15: §410, 416. 17: §430. 18: §441. 19: §447. 21: §555 ending 0.5, §585–586 (0.67/0.0, an edge),
+  §592 0.64. 22: §635 0.78, §662 0.57 (Buddha Jayanthi's four bracketed summary verses after the recitation formula,
+  which CST does not have; their Sinhala entries are empty). Pages 13, 16, 20: nothing flagged.
+
+**New source errors** (logged, not fixed, not reported): CST-066 (§282: a sentence of the last case marked as a
+centred line, "Tena kho pana samayena aññataro bhikkhu itthiṃ gahessāmīti vāyamitvā na chupi.").
+
+**Readings taken (logged, as `AUTOPILOT.md` asks).** On a rule page the sections' headings stand where the rule
+headings stand on a vagga page (over their first rows, in the list under the tools row, called "Sections"). The
+Vinītavatthu's summary verse keeps each edition's place: in CST's row before "Vinītavatthu", in Buddha Jayanthi's
+after its heading. Buddha Jayanthi's "$$" marks are not shown.
+
+**For the owner.** Nothing to decide and nothing new on the site but the home page's list of the 22 page names.
+`autopilot` still holds the whole Bhikkhunīvibhaṅga and Pācittiyapāḷi for your merge into `main`.
+
+**Next.** `prj`, step `text-setup`, part 2: the commentary (`vin_text.comm_head`/`comm_part` for `vin01a`, its two
+parts), `add_sources_vin.COMM_BOOK['prj']`; then the text runs (pages 1–6 first).
