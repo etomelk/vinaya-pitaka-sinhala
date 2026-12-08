@@ -635,3 +635,84 @@ that repeats the text's reading.
 **For the owner.** Nothing to decide. The maps are still page 1's.
 
 **Next.** `bhi`, step `guides`, part 4: pages 10–11 (23 guides); then pages 12–15 (16); then the maps.
+
+## 2026-12-08 — Bhikkhunīvibhaṅga: guides, part 4 (23 guides, pages 10–11)
+
+**Sources.** tipitaka-xml 6e7f625, tipitaka.lk 8961e64 (unchanged). The data of all 15 pages regenerated: no change.
+
+**Built.** 23 study guides, one per rule: page 10 (the Gabbhinīvagga, §1067–1118, `data/breakdowns/bhi/10/g1`–`g10.json`)
+and page 11 (the Kumāribhūtavagga, §1119–1177, `11/g1`–`g13.json`), all `reviewed: true`; 109 of the book's 125
+guides are done. Drafted by four agents from `docs/GUIDE_BRIEF.md` against the reviewed guides of pages 6 and 9,
+each in a private scratch directory, each reading its rules' whole Pāli and the dictionary lists; the parallel rules
+went to one agent each (the three on one who has not trained two years in the six rules: 10 g3, 10 g6, 11 g2; the
+four on the Saṅgha's agreement: 10 g4, 10 g7, 11 g3, 11 g5). Each file passed `bd_vin.py checkfile`. 7–12 items, 6–8
+flow steps and 13–15 glossary words a guide; no compare tables; one `readings` entry (page 10 g9).
+
+**Independent reviews** (four fresh agents, `docs/REVIEW_BRIEF.md`, grouped by page order so that each read the work
+of two or three drafters, each reading the whole Pāli of its rules; none found an offence assigned to the wrong act;
+every change read by the lead):
+- Page 10 g1–g6, about 20 changes: “one who is āpannasattā / purisantaragatā is so called” (the direction of “nāma …
+  vuccati”); g3, g4, g6 the ordination steps in one wording; g4 the kammavācā's full phrase restored (§1085), “Two
+  years (dve vassāni): two years (saṃvaccharāni)”, a supplied subject (“the newly ordained”) removed from the flow
+  (§1084 has only “Tā”); g6 the abstinences “the first and the last written out” (§1096); g5 glossary “… twelve
+  years” without “old” (the text does not say what the twelve years count).
+- Page 10 g7–g10 and page 11 g1–g2, about 25 changes: 10 g7 “one who is purisantaragatā is so called” for “one who
+  has gone to a man”, the same supplied subject removed (§1101); 10 g8 and g10 the inShort no longer puts the
+  word-analysis inside the quoted thought (§1109, 1117); 10 g10 “the husband seized” (aggahesi), a distance in
+  kilometres dropped from the glossary; 10 g9 a `readings` entry: “vuṭṭhāpitaṃ pavattiniṃ” is word for word “the
+  ordained pavattinī”, explained only as upasampāditaṃ, and the guide takes it as the pavattinī by whom the
+  bhikkhunī was ordained; 11 g1 a supplied subject for “Tā” removed (§1119); kumāribhūtā's glossary meaning “young
+  girl” (not “teenage”, in rules about twenty years).
+- Page 11 g3–g8, 18 changes: the place sentence in the house form; g3 the supplied subject removed (§1130); g5
+  byatta “experienced” throughout (it stood for two words); g7–g8 “then I will give you upasampadā
+  (upasampādessāmi)”, “you will attend (upaṭṭhahissasi)”.
+- Page 11 g9–g13, 8 changes: glossary meanings trimmed to the analysis (caṇḍī, kumārakasaṃsaṭṭha, janaka,
+  anuvassaṃ); g10 “the one by whom she has been taken possession of (pariggahitā)”; a sentence moved to the item
+  whose Pāli it is (g10, g12, g13).
+- The lead, after the four reports and after reading §1084, §1111–1114 and §1159–1160: the reviewers had aligned the
+  shared sentences in two directions, so one wording was applied to all 23 guides by script (98 strings), following
+  the reviewed guide of page 2 g2: “she looks for a gaṇa, or a woman teacher (ācarinī), or a bowl, or a robe, or
+  settles a boundary (sīmā)”, “At the ñatti”, “the preceptress (upajjhāyā)”, “the gaṇa and the woman teacher”,
+  “valid act (dhammakamme)” / “an act that is not valid (adhammakamme)”, “whatever the perception”, “of fully
+  twelve / twenty years”, “trained for two years in the six rules”, “should give upasampadā (upasampādeyya)”,
+  “perceiving the years as complete (paripuṇṇasaññā)”, pāṇahara “life-taking”, “the laying down of the
+  responsibility (dhura)”, “for one who is sick”, and the place as “… at Sāvatthī, in the Jeta Grove.” Three part
+  names changed in `data/divisions/bhi.json` (and the guides' `titleEnglish`), to the rules' own words: page 10 g9
+  “Not following the pavattinī for two years after being ordained” (was “Not attending on the preceptor …”: the
+  rule has nānubandheyya; attending is the word-analysis's gloss); page 11 g8 “Promising ordination if a sikkhamānā
+  follows her for two years and then not ordaining” (was “for two years’ attendance”); page 11 g9 “Ordaining a
+  sikkhamānā who keeps company with men and youths, caṇḍī and sokāvāsā” (the rule names all four).
+- Left as readings, for the owner if he wishes: the request “itthannāmā itthannāmāya ayyāya …” is “I, so-and-so,
+  am the sikkhamānā of the ayyā so-and-so” in 10 g3, 10 g6, 11 g2 (§1077: two sentences) and “I, so-and-so, of the
+  ayyā so-and-so, a sikkhamānā …” in 10 g4, 10 g7, 11 g3 (one sentence); “evamassa vacanīyo” is “and say” in the
+  first three and “it is to be said” in the others; §1067 garubhārā “carrying a heavy burden”; §1072 sadutiyikā
+  “has a companion”; §1081, 1098, 1127 kupitā “broken”; §1090–1104, 1136–1145 the twelve years (the text does not
+  say of what); §1092, 1098, 1104 purisantaragatā left in Pāli; §1087 etc. “at the two kammavācā, dukkaṭas” given
+  as the text has it though the act told has one announcement; §1124–1126 the allowance speaks of a maiden of
+  eighteen years, the rule of twenty (said in 11 g2 without explanation); §1140 lajjinī “conscientious”; §1146
+  “Enough for now, ayye, of your ordaining”; §1149 “pakatiyā … karontaṃ” “one who habitually acts from desire …”
+  (no person named); §1159 whether one of the four qualities alone suffices; §1160 “enters upon grief”; §1166 the
+  list of names kept as the Pāli has it (whether Khaṇḍadevī's son is Samuddadatta is not decided); §1167–1168
+  pārivāsikachandadāna kept in Pāli with the analysis's “when the assembly has risen” (the glossary has the
+  dictionary's “giving consent which has expired”); §1170, 1174 “upassayo na sammati” “the upassaya is not
+  enough”; §1173, 1177 ekantarikaṃ “with one between”; the summary of page 11 (`src/bhi/vagga-11.json`) still
+  says “two years’ attendance”.
+
+**Checks.** `bd_vin.py check bhi` 0 problems (109 guides; 16 units pending under `guides_in_progress`); `check_site`
+BAD 0 (20 pages); `plant_test --pages=bhi:10,bhi:11` 22 of 22 planted errors caught; Playwright, pages 10 and 11 at
+1280 and 390 px with every guide opened (10 and 13 panels): no horizontal overflow; page 10's first guide looked at
+on a phone.
+
+**New source errors.** None. The two misprints the agents found in these pages are already logged (§1087
+“dinnāhoti”, CST-018; §1101 “asammattaṃ”, CST-019). Noticed and not logged (punctuation and quotation marks only):
+§1109 no full stop after “na aññaṃ āṇāpeyya” (§1117 has it); §1113 the thought without quotation marks; §1077,
+1095, 1101, 1130, 1140 the request with a closing mark and no opening one; §1096, 1125 “evaṃ vadehīti” without
+marks; §1124 “Evañca pana bhikkhave” without commas; §1146 the opening mark before the name; §1154 an inner
+quotation without marks; “kumāribhūtaṃ” with a short i in the text beside the heading “Kumārībhūtavaggo”.
+
+**For the owner.** Nothing to decide. One thing to know: `data/source_errors/cst.json` holds some misprints twice
+(CST-009 = 020, 010 = 022, 011 = 021, 012 = 025, 013 = 023, 014 = 024, 015 = 027, 017 = 026: found once by the
+hand-written parts' runs and again by the guides' runs); they should be merged before the list is reported. This
+run did not change them. The maps are still page 1's.
+
+**Next.** `bhi`, step `guides`, part 5: pages 12–15 (16 guides); then the maps.

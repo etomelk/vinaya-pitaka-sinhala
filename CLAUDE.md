@@ -132,6 +132,15 @@ below).
   Pāli), paṭṭā is “able (paṭṭā)”, atthapurekkhārāya “who puts the meaning (attha) first”, a masculine “ayyā” is
   “the ayyas” with the Pāli beside it (§1054), and §952 follows CST's printed text. Drafting agents must use a
   private scratch directory (two collided in the shared one; no file was lost). CST-025–027 logged. Next: pages 10–11.
+- **Bhikkhunīvibhaṅga: guides, pages 10–11 done 2026-12-08** (autopilot): 23 guides, one per rule (the Gabbhinī-
+  and Kumāribhūtavagga, §1067–1177; 109 of the book's 125), drafted by four agents (parallel rules to one agent
+  each, private scratch directories) and reviewed by four fresh ones (about 70 changes, all narrowings or
+  alignments); the lead applied one wording to the sentences the rules share, following page 2 g2: “she looks for a
+  gaṇa, or a woman teacher (ācarinī), or a bowl, or a robe, or settles a boundary (sīmā)”, “At the ñatti”, “the
+  preceptress (upajjhāyā)”, “valid act (dhammakamme)”, “should give upasampadā (upasampādeyya)”, “of fully twelve
+  years”, “the laying down of the responsibility (dhura)”. Three part names changed to the rules' own words (page
+  10 g9; page 11 g8, g9). One `readings` entry (10 g9, “vuṭṭhāpitaṃ pavattiniṃ”). No new source errors;
+  `cst.json` holds eight misprints twice (listed in the log), to be merged before reporting. Next: pages 12–15.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -298,6 +307,6 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
 ## Next
 
 1. The owner merges `autopilot` into `main` when he wants its pages published.
-2. The autopilot: the Bhikkhunīvibhaṅga's guides (pages 1–9 have theirs; pages 10–15 to come), then its maps, and on
-   through the sets.
+2. The autopilot: the Bhikkhunīvibhaṅga's guides (pages 1–11 have theirs; pages 12–15 to come), then its maps, and
+   on through the sets.
 3. Source errors waiting: CST-001–027, TLK-001–003.
