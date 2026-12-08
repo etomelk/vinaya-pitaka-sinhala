@@ -1,0 +1,188 @@
+# Vinaya Piṭaka site — instructions for Claude
+
+A static website (to be hosted on Netlify from this repository, folder `site/`) presenting the Vinaya Piṭaka: the Pāli
+of the Chaṭṭha Saṅgāyana edition and the Buddha Jayanthi Sinhala translation, verbatim, lined up paragraph by
+paragraph. It is the sixth of the owner's sites, after the Dīgha, Majjhima, Saṃyutta, Aṅguttara and Khuddaka Nikāya
+sites, and is built the same way. **The closest precedent is etomelk/khuddaka-nikaya-sinhala** (finished 2026-11-30):
+its `CLAUDE.md`, `AUTOPILOT.md` and `tools/` hold the history of every rule, and its rules all apply here unless the
+owner decides otherwise. Where it is silent, the other Sinhala sites' `CLAUDE.md` files (etomelk/digha-, majjhima-,
+samyutta-, anguttara-nikaya-sinhala) are the precedent. The owner reads Sinhala and English; reply in plain English,
+keep Pāli and Sinhala in Sinhala script on the pages.
+
+**Accuracy matters more than anything else.** Never invent a quotation, rule number, count or doctrine. If something
+cannot be checked against the sources below, say so on the page (as a reading) or leave it out.
+
+## Status
+
+**2026-12-07, the repository was started** (in conversation with the owner). Push access works (the Claude GitHub App
+is on the repository). There is no `main` yet: the first branches are `setup` (the source setup and the counting
+scripts) and `bhikkhunivibhanga` (everything below). Netlify is not connected: the owner connects it (publish
+directory `site`, no build command) when there are pages on `main`.
+
+- **Sources read and counted** (see Sources; the counts can be run again with `tools/survey/`).
+- **Tools ported** (see "How a page is made").
+- **The first page is built for the owner to settle the layout**: `site/bhi/vagga-1.html`, the Bhikkhunīvibhaṅga's
+  Pārājikakaṇḍa (CST `vin02m1` §656–677, four rules, 22 numbered paragraphs, about 2,410 words of Pāli; Buddha Jayanthi
+  `vp-pct-2.json`, 91 entry pairs and 2 closing entries). Every CST paragraph has its Buddha Jayanthi entries beside
+  it: likeness 0.87–1.0, every row's opening and ending 0.88 or more, nothing flagged; the rows below 0.95 were read:
+  §663, 673 and 677 differ in the rule's closing line (CST “… samattaṃ”, BJT “… නිට්ඨිතං”), §664 in a passage CST
+  writes out and BJT gives in short (“-පෙ-”). Contents page, home page, credits page. `check_site` BAD 0; `plant_test` 11 of 11 planted errors
+  caught (the footnote plant skipped: this page's Sinhala has no footnote mark, so that path is not yet exercised).
+  Screenshots at 1280 and 390 px: no horizontal overflow. CST-001 logged.
+- **The layout is not yet approved.** Nothing else is built until the owner approves it.
+
+## Owner's decisions
+
+2026-12-07 (the owner: "do the best judgement", on the proposals made that day; each can be changed by him):
+
+- **Sinhala: Buddha Jayanthi alone**, one pane, no switch (as the Khuddaka site's Cariyāpiṭaka). A. P. de Zoysa did
+  not translate the Vinaya (see Sources). tipitaka.lk's `text-apz` Vinaya is a model's translation and is not used
+  (the owner's decision of 2026-11-11 for all the sites).
+- **Pages (about 96).** One text or one vagga per page, as on the other sites:
+  - in the two Vibhaṅgas a **vagga per page** where a kaṇḍa has vaggas (the bhikkhus' Nissaggiya 3, Pācittiya 9; the
+    bhikkhunīs' Pācittiya 9), each rule a titled section of the page with its own study guide;
+  - a **rule per page** for the bhikkhus' four Pārājikas and thirteen Saṅghādisesas (575–7,146 words of Pāli each);
+    the Verañjakaṇḍa a page;
+  - the **short kaṇḍas one page each**: the bhikkhus' Aniyata, Pāṭidesanīya, Sekhiya, Adhikaraṇasamathā; the
+    bhikkhunīs' Pārājika, Saṅghādisesa (5,158 words, ten rules), Nissaggiya, Pāṭidesanīya, Sekhiya, Adhikaraṇasamathā;
+  - a **khandhaka per page**; a khandhaka above about 14,000 words of Pāli is divided **only at CST's own numbered
+    headings**: the Mahākhandhaka (25,462 words) in three, headings 1–14 (9,984), 15–24 (8,035), 25–67 (7,443); the
+    Samuccayakkhandhaka (15,003) in three, heading 1 (5,473), 2 (3,893), 3–11 (5,637). The Kammakkhandhaka (13,988)
+    stays whole;
+  - the **Parivāra** a CST chapter per page, the Soḷasamahāvāra (about 24,900 words) divided at its own titles; the
+    exact cut is settled at its text setup (its CST markup is irregular: a title before the first chapter heading,
+    "Samathabhedo" a title inside the Antarapeyyāla).
+- **Sets, smallest first, the Parivāra last** (it summarises the other five and its pages will link to theirs). The
+  contents and home pages keep the canon's order.
+
+  | Set | Book (folder) | Words of Pāli | Pages |
+  |---|---|---|---|
+  | 1 | Bhikkhunīvibhaṅga (`bhi`) | 31,492 | 15 |
+  | 2 | Pācittiyapāḷi, the bhikkhus' part (`pct`) | 45,855 | 12 |
+  | 3 | Pārājikapāḷi (`prj`) | 69,192 | 22 |
+  | 4 | Cūḷavagga (`cv`) | 92,312 | 14 |
+  | 5 | Mahāvagga (`mv`) | 97,839 | 12 |
+  | 6 | Parivāra (`pv`) | 61,944 | about 21 |
+
+- **How it is built:** the first page (the Bhikkhunī Pārājikakaṇḍa) in conversation with the owner, to settle how a
+  Vinaya page looks, as the Khuddakapāṭha was; once he approves the layout, its hand-written English parts, guide and
+  maps, each reviewed by an independent agent; then the rest by a scheduled autopilot, as on the other sites
+  (`AUTOPILOT.md`, `data/autopilot.json`, `AUTOPILOT_LOG.md`; not written yet).
+
+## Sources (use exactly these)
+
+1. **Pāli: Chaṭṭha Saṅgāyana (CST), VRI digital edition.** github.com/VipassanaTech/tipitaka-xml, folder `romn`
+   (Roman, UTF-16). **Every file below was confirmed from its own heading on 2026-12-07** (commit 6e7f625):
+   - mūla: `vin01m` Pārājikapāḷi (Verañjakaṇḍa; Pārājika 4, Saṅghādisesa 13, Aniyata 2; Nissaggiya 3 vaggas, 30
+     rules; §1–662); `vin02m1` Pācittiyapāḷi (Pācittiya 9 vaggas, 92 rules; Pāṭidesanīya 4; Sekhiya 7 vaggas;
+     Adhikaraṇasamathā; §1–655) **and, under a second book heading, the Bhikkhunīvibhaṅgo** (seven kaṇḍas, §656–1242:
+     it is not a file of its own); `vin02m2` Mahāvaggapāḷi (10 khandhakas, §1–477, CST's inner headings numbered
+     1–280 through the book); `vin02m3` Cūḷavaggapāḷi (12 khandhakas, §1–458); `vin02m4` Parivārapāḷi (18 chapter
+     headings, §1–501). There is no `vin03`.
+   - commentary (the Samantapāsādikā; the files' headings say "Pārājikakaṇḍa-aṭṭhakathā" …, each names the
+     Samantapāsādikā in its text): `vin01a` (on `vin01m`, two parts), `vin02a1` (Pācittiya, with the
+     Bhikkhunīvibhaṅgavaṇṇanā), `vin02a2` (Mahāvagga), `vin02a3` (Cūḷavagga), `vin02a4` (Parivāra).
+   - ṭīkās: Sāratthadīpanī `vin01t1`, `vin01t2`, `vin02t` (its third part runs from the Pācittiya into the Mahāvagga
+     and Cūḷavagga; whether it reaches the Parivāra was not confirmed); Vajirabuddhi `vin06t`; Vimativinodanī `vin07t`.
+   - other Vinaya works: `vin04t` Dvemātikāpāḷi (both Pātimokkhas) with the Kaṅkhāvitaraṇī; `vin05t` Vinayasaṅgaha;
+     `vin08t` Vinayālaṅkāra; `vin09t` the Kaṅkhāvitaraṇī's two ṭīkās; `vin10t` Vinayavinicchaya and Uttaravinicchaya;
+     `vin11t` their ṭīkā; `vin12t` Pācityādiyojanā; `vin13t` Khuddasikkhā and Mūlasikkhā with their ṭīkās.
+   In the Bhikkhunī Pācittiyas CST has 94 rule headings for 96 rules (one heading is "8-9-10.
+   Aṭṭhama-navama-dasamasikkhāpadaṃ"). Shown in Sinhala script with `tools/translit.py`.
+2. **Sinhala: Buddha Jayanthi** (BJT), github.com/pathnirvana/tipitaka.lk, folder `public/static/text`, 24 files
+   (commit 8961e64, 2026-12-07): `vp-prj*` (5 files; 2,616 entries, 2,612 with Sinhala text), `vp-pct*` (5; the
+   Pācittiyapāḷi with the Bhikkhunīvibhaṅga from `vp-pct-2.json`; 4,249, all with text), `vp-mv*` (6; 2,799 / 2,789),
+   `vp-cv*` (4; 3,845 / 3,843), `vp-pv*` (4; 4,026 / 4,019): 17,535 entries, 17,512 with Sinhala text; the Pāli and
+   the Sinhala stand entry for entry on every printed page. Six entries carry tipitaka.lk's own "missing" mark (five in
+   the Cūḷavagga, one in the Parivāra). BJT has a heading for every rule in the two Vibhaṅgas (level 1) but none
+   inside the Mahāvagga's khandhakas, and numbers its paragraphs its own way (afresh in each rule).
+   **No A. P. de Zoysa:** pitaka.lk-archive `main/text/sinh-aps` (commit 59271ad) has 517 files, 15xx–54xx, and every
+   nikāya heading in them is of the four Nikāyas or the Khuddaka; its table of contents lists the Vinaya only as CST
+   Pāli. **Not** tipitaka.lk's `public/static/text-apz/vp-*.json`: all its 17,535 entries are flagged `ai` in the
+   files themselves. Not read: tipitaka.lk's `atta-vp-*` (the Samantapāsādikā), the archive's
+   `books/ubhaya-prathimokshaya` and `books/vinaya-karma`.
+   Terms: CC BY-ND 4.0; the maintainer (Path Nirvana, path.nirvana@gmail.com) agreed to the use for the whole Piṭaka
+   on condition that the texts are kept in sync by regular pulls and that errors are reported, not fixed (the
+   Khuddaka site's `CLAUDE.md`). The owner decides whether to tell him about this site.
+3. **English, for the later English edition only:** SuttaCentral bilara-data (branch `published`, commit 7a22a3a) has
+   Bhikkhu Brahmali's Vinaya for every part: 422 translation files for 422 Pāli files; 67,925 of 71,585 Pāli segments
+   have English (the two Vibhaṅgas, the 22 khandhakas, the Parivāra, both Pātimokkhas). Its Pāli is the Mahāsaṅgīti
+   edition, not CST. `bash tools/setup.sh --en` fetches it.
+4. **Digital Pāḷi Dictionary** (study guides only): `bash tools/setup.sh --dpd` (`tools/dpd_build.py`, the Khuddaka
+   site's, unchanged).
+
+## Rules (as on the other sites)
+
+- Pāli and Sinhala are shown **verbatim, copied by script**; errors in a source are **logged, never fixed**
+  (`data/source_errors/cst.json` CST-…, `tipitaka.lk.json` TLK-…: the file, the text as given, what it should be, a
+  check text copied from the file with its count). The owner reports them.
+- One translation: a Buddha Jayanthi pane and no switch; notes about it carry the class `joinnote bjt`.
+- Every commentary claim carries a quotation copied **by script** from the CST files, labelled **same words**,
+  **close** or **reading**. The known pitfalls in the Aṅguttara site's `CLAUDE.md` apply.
+- Nothing about the translation or CST's variant notes in the bands or guides.
+- The site is standalone (nothing on the pages names the sister sites; `check_site` refuses their names outside the
+  texts) and keeps their CSS, page structure, class names and anchors, so that the sites can be merged later.
+- An independent review by a fresh agent of every English part before it is published.
+- `check_site` must report **BAD 0** before every push; work on a branch, never straight to `main`.
+- Commit messages: plain English, what changed and what was checked.
+
+## How a page is made (tools/)
+
+`bash tools/setup.sh [--dpd] [--en]` fetches CST, tipitaka.lk and pitaka.lk-archive sparsely into `../sources`,
+converts every `vin…` file (and the Abhidhamma and Visuddhimagga files the bands may quote) into `cstall/`, and prints
+`BJT=…` and `export CST_ROMN=…`; export `CST_ROMN` before running the tools.
+
+Copied unchanged from the Khuddaka site: `translit.py`, `cst_to_text.py`, `dpd_build.py`, `credit_link.py`,
+`style.css` (seven rules added at its end: `.row.rule`, `.rules`, `.pane.pali b`); `ux_nav.py` with this site's name
+and the key `vp-last-read`. Written for this site on the Khuddaka's pattern (its prose books, the Nettippakaraṇa
+above all):
+
+- `books.py`: the six books (`BOOKS[key]`: CST file and book heading, BJT files, `plan`, `bjt_plan`, `built`,
+  `maps`). Names in Sinhala script are CST's own, turned by `translit` (none is typed); the site's name is
+  “විනය පිටකය”. Only the Bhikkhunīvibhaṅga's plan is written; each other book's is added at its text setup.
+- `cst_vin.py <book> [page]`: reads the XML itself. A unit is one CST paragraph number with every unnumbered
+  paragraph up to the next; a rule's subhead is the `title` of its first unit; a rule's own closing line stays in its
+  last unit; the lines after the last rule's closing line (the kaṇḍa's recitation formula and closing line) are the
+  page's `close`. Variant notes stand in round brackets; **CST's bold** (the rule, and the words the word-analysis
+  takes up) is kept between ⟦ ⟧ and shown bold. It stops on anything it has not been taught (a vagga title inside a
+  page, two headings in a row, a number on a verse line): **extend it at each text setup** and check that the built
+  pages' data come out unchanged. Read so far: the Bhikkhunīvibhaṅga's kaṇḍas 1, 2 and 5 (pages 1, 2, 13); it stops on
+  kaṇḍa 3 (the heading "1. Pattavaggo" before the first rule's).
+- `bjt_vin.py <book> <page> --bjt=…`: a kaṇḍa is a heading of level 3 after the book's own heading; a unit is one
+  pair of entries (Pāli, Sinhala); a rule's heading (level 1) is the title of its first unit; the centred ids
+  ("1. 1."), the Namo line and the Piṭaka's and book's names are not shown (as on the sister sites); the entries
+  after the last rule's closing line are the page's closing entries.
+- `align_vin.py <book> [page] --bjt=…`: the Khuddaka site's prose line-up (`prose_align`): the rule headings anchor
+  the page, the rest is lined up by the likeness of the two Pāli texts.
+- `tr_spec.py`: what is read by hand (`bjt_shift`, `bjt_join`, `bjt_groups`, `bjt_patch`, `notes`, `read`).
+- `gen_text.py <book> [n…] --bjt=…` writes `data/<book>/vagga-<n>.json`; it stops unless every CST paragraph and
+  every BJT unit is used once, in order, and unless every flagged row (likeness below 0.8, or an opening or ending
+  below 0.6) is listed in `tr_spec` `read`.
+- `render.py`, `build_site.py <book>` (text pages, contents page, home page; `--home`); `site/credits.html` is
+  hand-made (adapted from the Khuddaka site's; it has no dictionary section until the guides exist).
+- `check_site.py --bjt=…` (**BAD 0** before every push) and `plant_test.py --bjt=…` (run after any change to the
+  checker, the renderer or the readers): see their docstrings.
+- `tools/survey/`: the counting scripts of the sources report.
+- Screenshots: Playwright (`PLAYWRIGHT_BROWSERS_PATH=/opt/pw-browsers`), 1280 and 390 px, no horizontal overflow.
+
+**Page layout (built 2026-12-07, waiting for the owner's approval):** the title is CST's name of the kaṇḍa in Sinhala
+script; under the tools row a list of the page's rules (CST's headings, each linked to its first paragraph); a row
+per CST numbered paragraph: the gutter number (CST's), the Pāli pane (every paragraph of that number, CST's bold
+kept), the Buddha Jayanthi pane (its entries for the same text, its own paragraph numbers as it prints them, its bold,
+its footnotes under the row). A rule's first row carries CST's heading and Buddha Jayanthi's Sinhala heading
+(`h4.sih`) and a gold line above it (`.row.rule`). The closing block has each source's closing lines. Pages are
+`site/<book>/vagga-N.html` whatever the page holds, as on the Khuddaka site.
+
+## Not ported yet (step 4, after the layout is approved)
+
+`kn_text.py` (the commentary cut by rule), `add_sources_kn.py`, `fill_quotes.py`, `bd_kn.py` (guides), `gen_maps.py`
+with a `maps_<book>.py`, `source_errors.py`, `sync_sources.py`, the briefs in `docs/`, `AUTOPILOT.md`,
+`data/autopilot.json`, `AUTOPILOT_LOG.md`.
+
+## Next
+
+1. The owner looks at `site/bhi/vagga-1.html` and settles the layout.
+2. Then: the page's English title, lede, summary, notes band (commentary `vin02a1`, Bhikkhunīvibhaṅgavaṇṇanā), study
+   guides (one per rule) and maps, each reviewed by an independent agent; `AUTOPILOT.md`, `data/autopilot.json`,
+   `AUTOPILOT_LOG.md`, with the prompt for the scheduled tasks written into the log.
+3. Source errors waiting: CST-001.

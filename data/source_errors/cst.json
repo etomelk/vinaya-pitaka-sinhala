@@ -1,0 +1,21 @@
+{
+ "errors": [
+  {
+   "id": "CST-001",
+   "book": "bhi",
+   "cst": "663",
+   "file": "vin02m1.mul.xml",
+   "where": "Bhikkhunīvibhaṅga, Pārājikakaṇḍa, the variant note on the closing line “Paṭhamapārājikaṃ samattaṃ” after §663",
+   "given": "bhikkhunivibhaṅge sikkhāpadagaṇanā bhikkhūhi§asādhāraṇavasena pakāsitāti veditabbā",
+   "expected": "“bhikkhūhi asādhāraṇavasena”, with a space (or the two words joined) where the note has the sign “§”. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given, inside the note's brackets.",
+   "check": {
+    "count": 1,
+    "text": "bhikkhūhi§asādhāraṇavasena"
+   },
+   "status": "waiting",
+   "found": "2026-12-07",
+   "reported": null
+  }
+ ]
+}

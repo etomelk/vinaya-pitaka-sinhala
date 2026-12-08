@@ -1,0 +1,206 @@
+"""Line up the Buddha Jayanthi (BJT) units of a page with CST's numbered paragraphs, by comparing the two Pāli texts.
+
+The Khuddaka site's tools/align_kn.py (its prose line-up, written for the Nettippakaraṇa and used for its other prose
+books), unchanged in method: both Pāli texts are reduced to bare Sinhala letters (CST through tools/translit.py;
+punctuation, digits, quote marks, joiners, CST's variant notes and bold marks, BJT's footnote marks and emphasis and
+the abbreviation mark "pe" removed). The units that carry a heading (CST's subhead of a training rule, BJT's heading
+of the same rule) must open a group, so the page is lined up piece by piece between them, by dynamic programming (a
+group is m BJT units against n CST paragraphs, scored by the likeness of its opening and of its ending, less the
+difference in length); then each edge between two groups is moved by up to three BJT units either way where both
+edges read better. Every row whose likeness is below 0.8 is reported, **to be read in both Pāli texts before the page
+is published**; what is read is written in tools/tr_spec.py ('bjt_shift', 'bjt_join', 'bjt_groups', 'bjt_patch').
+  python3 tools/align_vin.py <book> [page]  --bjt=<tipitaka.lk>/public/static/text      needs CST_ROMN
+"""
+import sys, os, re, math, unicodedata
+from difflib import SequenceMatcher
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from translit import translit
+import cst_vin
+
+def norm(s):
+    s = unicodedata.normalize('NFC', s)
+    s = re.sub(r'\((?:[^()]|\([^()]*\))*\)', '', s)     # variant notes (they may hold brackets)
+    s = re.sub(r'\{[^}]*\}|\*\*', '', s)                 # BJT footnote marks, emphasis
+    s = s.replace('පෙ', '')
+    s = re.sub(r'[^඀-෿]', '', s).replace('්', '').replace('‍', '')
+    return s.replace('ංම', 'ම').replace('ංඞ', 'ඞ').replace('ං', 'ම')
+
+def cst_text(u):
+    return norm(translit(cst_vin.plain(' '.join(t for _, t in u['lines']))))
+
+def bjt_text(u):
+    t = ' '.join(re.sub(r'^\s*[\d\-]+\s*\.+\s*', '', e['text']) for e in u['pali'] if e['type'] != 'centered')
+    return norm(t)
+
+def ratio(a, b):
+    return SequenceMatcher(None, a, b, autojunk=False).ratio()
+
+H = 40
+
+def align(cs, bp, max_m=40, max_n=24):
+    """cs: [(label, normalised text)] (CST); bp: [normalised text] (BJT). Returns [(BJT indexes, CST labels, likeness)]."""
+    nb, nc = len(bp), len(cs)
+    pb = [0]; pc = [0]
+    for x in bp: pb.append(pb[-1] + len(x) + 1)
+    for _, x in cs: pc.append(pc[-1] + len(x) + 1)
+    hd, tl = {}, {}
+    def h(i, j):
+        if (i, j) not in hd: hd[i, j] = ratio(bp[i][:H], cs[j][1][:H])
+        return hd[i, j]
+    def t(i, j):
+        if (i, j) not in tl: tl[i, j] = ratio(bp[i][-H:], cs[j][1][-H:])
+        return tl[i, j]
+    NEG = -1e18
+    f = [[NEG] * (nc + 1) for _ in range(nb + 1)]; back = {}
+    f[0][0] = 0
+    for i in range(nb + 1):
+        for j in range(nc + 1):
+            if f[i][j] == NEG or (i == nb and j == nc):
+                continue
+            for m in range(1, max_m + 1):
+                if i + m > nb: break
+                for n in range(1, (max_n if m == 1 else 3) + 1):
+                    if j + n > nc: break
+                    if m > 3 and n > 1: break
+                    L1, L2 = pb[i + m] - pb[i], pc[j + n] - pc[j]
+                    sc = h(i, j) + t(i + m - 1, j + n - 1) - abs(math.log(L1 / L2)) - 0.05 * (m + n - 2)
+                    if f[i][j] + sc > f[i + m][j + n]:
+                        f[i + m][j + n] = f[i][j] + sc; back[i + m, j + n] = (i, j)
+    if f[nb][nc] == NEG:
+        sys.exit('no alignment found')
+    groups, ij = [], (nb, nc)
+    while ij != (0, 0):
+        pi, pj = back[ij]; groups.append((list(range(pi, ij[0])), list(range(pj, ij[1])))); ij = (pi, pj)
+    groups.reverse()
+    return [(us, [cs[k][0] for k in ps], round(ratio(''.join(bp[k] for k in us), ''.join(cs[k][1] for k in ps)), 2))
+            for us, ps in groups]
+
+def _full(u):
+    """A BJT unit's Pāli, all its entries (centred ones too), normalised: for comparing the edges of prose groups."""
+    return norm(' '.join(re.sub(r'^\s*[\d\-]+\s*\.+\s*', '', e['text']) for e in u['pali']))
+
+def prose_align(chapter, text):
+    """A prose book (the Nettippakaraṇa, 2026-11-24): CST's numbered paragraphs hold many BJT entries each. The units
+    that carry a title (CST's subhead, BJT's heading: the hārasampāta's sixteen parts) must open a group, so the page is
+    aligned piece by piece between them; then each edge between two groups is moved by up to three BJT units either
+    way where that makes the earlier group end, and the later begin, more like their CST paragraphs (a short entry such
+    as "ඉදං පරවචනං." can fall on the wrong side). Groups are one CST paragraph each; where a BJT entry runs over the
+    start of a CST paragraph, the two rows are joined by hand (tr_spec 'bjt_join', read in both Pāli texts)."""
+    cu, bu = chapter['units'], text['units']
+    ct = [k for k, u in enumerate(cu) if u.get('title')]
+    bt = [k for k, u in enumerate(bu) if u.get('si_title')]
+    if not bt:
+        ct = []                     # titles in CST only (the Niddesa's "Hārasaṅkhepo" …): nothing to anchor on
+    if len(ct) != len(bt):
+        ct, bt = [], []             # the Paṭisambhidāmagga (2026-11-25): where CST's sections and BJT's headings are not
+                                    # one to one (the Diṭṭhikathā's 13 and 15), nothing is anchored; BJT's headings are
+                                    # still shown on the units they open
+    cuts = list(zip([0] + ct, [0] + bt)) + [(len(cu), len(bu))]
+    g = []
+    for (c0, b0), (c1, b1) in zip(cuts, cuts[1:]):
+        if c0 == c1 and b0 == b1:
+            continue
+        if c0 == c1 or b0 == b1:
+            sys.exit('prose_align: a title with no text on one side')
+        cs = [(u['label'], cst_text(u)) for u in cu[c0:c1]]
+        bp = [bjt_text(u) for u in bu[b0:b1]]
+        sub = align(cs, bp) if len(cs) > 1 else [(list(range(len(bp))), [cs[0][0]], 0)]
+        g += [([b0 + x for x in us], labs, r) for us, labs, r in sub]
+    full = [_full(u) for u in bu]
+    lab = {u['label']: cst_text(u) for u in cu}
+    def edge(a, b):
+        A = ''.join(full[x] for x in a[0]); Bt = ''.join(full[x] for x in b[0])
+        ca = ''.join(lab[l] for l in a[1]); cb = ''.join(lab[l] for l in b[1])
+        return ratio(A[-H:], ca[-H:]) + ratio(Bt[:H], cb[:H])
+    titled = {k for k in bt}
+    for i in range(len(g) - 1):
+        best = edge(g[i], g[i + 1]); moved = True
+        while moved:
+            moved = False
+            a, b = g[i], g[i + 1]
+            for d in (1, 2, 3):
+                cands = []
+                if len(a[0]) > d and not any(x in titled for x in a[0][-d:]):
+                    cands.append(((a[0][:-d], a[1], 0), (a[0][-d:] + b[0], b[1], 0)))
+                if len(b[0]) > d and not any(x in titled for x in b[0][1:d + 1]) and b[0][0] not in titled:
+                    cands.append(((a[0] + b[0][:d], a[1], 0), (b[0][d:], b[1], 0)))
+                for na, nb in cands:
+                    e = edge(na, nb)
+                    if e > best + 1e-9:
+                        best, g[i], g[i + 1], moved = e, na, nb, True
+    def score(us, labs):
+        return round(ratio(''.join(bjt_text(bu[k]) for k in us), ''.join(cst_text(next(u for u in cu if u['label'] == l)) for l in labs)), 2)
+    return [(us, labs, score(us, labs)) for us, labs, _ in g]
+
+def page_align(chapter, text, fix=None, patch=None, prose=False, shift=None):
+    """chapter: a CST chapter (tools/cst_kn.py); text: the BJT text (tools/bjt_kn.py); fix: tr_spec's 'bjt_groups' for
+    the page, [(BJT unit indexes, CST labels)] given in full by hand, which replaces the computed line-up; patch:
+    tr_spec's 'bjt_patch', [(BJT unit numbers as BJT prints them, CST labels)] read by hand for part of the page: the
+    computed groups that share a unit with the patch are replaced by it, and they must cover exactly the same units."""
+    cs = [(u['label'], cst_text(u)) for u in chapter['units']]
+    bp = [bjt_text(u) for u in text['units']]
+    lab = dict(cs)
+    def score(us, labs):
+        return round(ratio(''.join(bp[k] for k in us), ''.join(lab[l] for l in labs)), 2)
+    if fix:
+        return [(us, labs, score(us, labs)) for us, labs in fix]
+    if prose:
+        g = prose_align(chapter, text)
+        # tr_spec 'bjt_shift' (the Paṭisambhidāmagga, 2026-11-25): {CST label: k}, the first k BJT units of that
+        # label's row (a centred closing line of the section before, "ලක්ඛණත්තිකනිදෙදසො.", read in both Pāli texts)
+        # belong to the row before it
+        # (a negative k: the last -k BJT units of the row before go to that label's row: a heading and the opening of
+        # a section the aligner left in the row before, where no title anchors it)
+        for l, k in (shift or {}).items():
+            i = next(i for i, x in enumerate(g) if x[1][0] == l)
+            if k > 0:
+                assert i > 0 and len(g[i][0]) > k, f'bjt_shift: row {l} cannot give up {k} units'
+                g[i - 1] = (g[i - 1][0] + g[i][0][:k], g[i - 1][1], 0)
+                g[i] = (g[i][0][k:], g[i][1], 0)
+            else:
+                assert i > 0 and len(g[i - 1][0]) > -k, f'bjt_shift: the row before {l} cannot give up {-k} units'
+                g[i] = (g[i - 1][0][k:] + g[i][0], g[i][1], 0)
+                g[i - 1] = (g[i - 1][0][:k], g[i - 1][1], 0)
+            g[i - 1] = (g[i - 1][0], g[i - 1][1], score(*g[i - 1][:2])); g[i] = (g[i][0], g[i][1], score(*g[i][:2]))
+        return g
+    if len(cs) == 1:
+        return [(list(range(len(bp))), [cs[0][0]], round(ratio(''.join(bp), cs[0][1]), 2))]
+    g = align(cs, bp)
+    if not patch:
+        return g
+    ns = [u['n'] for u in text['units']]
+    pg = []
+    for bn, labs in patch:
+        us = []
+        for n in bn:
+            assert ns.count(n) == 1, f'bjt_patch: BJT unit {n!r} is not on the page exactly once'
+            us.append(ns.index(n))
+        pg.append((us, labs))
+    pu = {k for us, _ in pg for k in us}; pl = {l for _, labs in pg for l in labs}
+    hit = [x for x in g if set(x[0]) & pu or set(x[1]) & pl]
+    assert {k for x in hit for k in x[0]} == pu and {l for x in hit for l in x[1]} == pl, \
+        'bjt_patch: the patch does not cover exactly the computed groups it replaces'
+    out = [x for x in g if x not in hit] + [(us, labs, score(us, labs)) for us, labs in pg]
+    order = {l: i for i, (l, _) in enumerate(cs)}
+    out.sort(key=lambda x: order[x[1][0]])
+    # a patch row may hold no BJT unit at all (the Apadāna's pages 58 and 61, 2026-11-17: verses Buddha Jayanthi does
+    # not have); the order is checked over the rows that hold some
+    full = [x for x in out if x[0]]
+    for a, b in zip(full, full[1:]):
+        assert max(a[0]) < min(b[0]), 'bjt_patch: BJT units out of order'
+    return out
+
+if __name__ == '__main__':
+    import bjt_vin, tr_spec
+    from books import BOOKS
+    args = [a for a in sys.argv[1:] if not a.startswith('--')]
+    bjt = next(a[6:] for a in sys.argv if a.startswith('--bjt='))
+    cfg = BOOKS[args[0]]
+    for k in ([int(args[1])] if len(args) > 1 else cfg['built']):
+        C = cst_vin.page(args[0], k); B = bjt_vin.page(bjt, args[0], k)
+        sp = tr_spec.SPEC.get((args[0], k), {})
+        g = page_align(C, B, sp.get('bjt_groups'), sp.get('bjt_patch'), True, sp.get('bjt_shift'))
+        print(f'— {k}. {C["name"]}')
+        for us, labs, r in g:
+            flag = '' if r >= 0.8 else '   <-- read'
+            print(f"  CST §{','.join(labs):<8} BJT units {us[0] + 1}–{us[-1] + 1} ({len(us)}; BJT's numbers {[B['units'][x]['n'] for x in us if B['units'][x]['n']]})  {r}{flag}")

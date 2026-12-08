@@ -1,0 +1,173 @@
+"""Read a book of the Vinaya from CST's Roman XML (VipassanaTech/tipitaka-xml, romn, UTF-16) and cut it into this
+site's pages (tools/books.py 'plan').
+
+  python3 tools/cst_vin.py <book> [page]        needs CST_ROMN (printed by tools/setup.sh)
+
+What the XML gives (read 2026-12-07): a book is a <div type="book"> (the Bhikkhunīvibhaṅga a "subbook" inside the
+Pācittiyapāḷi's file); a kaṇḍa, khandhaka or Parivāra chapter is a <head rend="chapter"> inside its own div; a vagga
+is <p rend="title">; a training rule or a section is <p rend="subhead"> (in the Pārājikapāḷi the rules are titles);
+CST numbers its paragraphs through each file (<hi rend="paranum">), and one number covers every unnumbered paragraph
+up to the next; the rule itself and the words the word-analysis takes up are <hi rend="bold">; variant readings are
+<note>…</note>; <pb/> marks the printed editions' pages.
+
+A page is returned as
+  {'n', 'head': CST's chapter heading as given, 'name': the same without its number and "(bhikkhunīvibhaṅgo)",
+   'units': [{'label': CST's paragraph number, 'title': the subhead it stands under (a rule's heading; only on the
+              first unit of a rule), 'lines': [(rend, text)], 'pts': [PTS page marks]}],
+   'close': [(rend, text)] the lines after the last rule's own closing line (the kaṇḍa's recitation formula and its
+            closing line)}
+In a line's text a variant note stands in round brackets, as in cstall/, and CST's bold is kept between ⟦ and ⟧
+(tools/render.py shows it bold; every comparison drops the marks).
+The reader stops on anything it has not been taught, so that nothing is placed by guess: extend it at each book's
+text setup (and check that the pages already built come out unchanged).
+"""
+import os, re, sys, html
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from books import BOOKS
+
+B0, B1 = '⟦', '⟧'
+CLOSE_RULE = re.compile(r'(samattaṃ|niṭṭhitaṃ|niṭṭhito|niṭṭhitā)\b')
+
+def romn():
+    d = os.environ.get('CST_ROMN')
+    if not d:
+        sys.exit('set CST_ROMN (bash tools/setup.sh prints it)')
+    return d
+
+def raw(name):
+    d = romn()
+    fn = [f for f in os.listdir(d) if f.startswith(name + '.')][0]
+    return open(os.path.join(d, fn), 'rb').read().decode('utf-16')
+
+def _text(body):
+    """A paragraph's text: (label or None, text, PTS marks)."""
+    pts = re.findall(r'<pb ed="P" n="([^"]*)"', body)
+    body = re.sub(r'<pb [^>]*/>', '', body)
+    body = re.sub(r'<note>(.*?)</note>', r'(\1)', body, flags=re.S)
+    m = re.search(r'<hi rend="paranum">([^<]*)</hi>(?:<hi rend="dot">\.</hi>|\.)\s*', body)
+    label = None
+    if m:
+        if body[:m.start()].strip():
+            sys.exit(f'CST: text before a paragraph number: {body[:80]}')
+        label, body = m.group(1).strip(), body[m.end():]
+    if B0 in body or B1 in body:
+        sys.exit('CST: the text holds the bold marks this reader uses')
+    body = re.sub(r'<hi rend="bold">(.*?)</hi>', B0 + r'\1' + B1, body, flags=re.S)
+    if re.search(r'<hi rend="(?!bold)', body):
+        sys.exit(f'CST: a <hi> this reader does not know: {body[:120]}')
+    body = html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', body))).strip()
+    body = body.replace(B0 + B1, '')
+    return label, body, pts
+
+def plain(t):
+    """A line without the bold marks (as cstall/ has it)."""
+    return t.replace(B0, '').replace(B1, '')
+
+def lines_of(name):
+    """Every <p>, <head> and <trailer> of a file, in order: (tag, rend, label, text, pts)."""
+    out = []
+    for m in re.finditer(r'<(p|head|trailer)\b([^>]*)>(.*?)</\1>', raw(name), re.S):
+        r = re.search(r'rend="([^"]*)"', m.group(2))
+        label, text, pts = _text(m.group(3))
+        out.append((m.group(1), r.group(1) if r else '', label, text, pts))
+    return out
+
+def book_lines(book):
+    """The lines of a book: from its own heading (<head rend="book">) to the next book heading or the file's end."""
+    cfg = BOOKS[book]
+    L = lines_of(cfg['cst'])
+    heads = [i for i, x in enumerate(L) if x[1] == 'book']
+    i = next((i for i in heads if L[i][3] == cfg['cst_book']), None)
+    if i is None:
+        sys.exit(f'CST {cfg["cst"]}: no book heading "{cfg["cst_book"]}" (headings: {[L[i][3] for i in heads]})')
+    j = next((k for k in heads if k > i), len(L))
+    return L[i + 1:j]
+
+def chapters(book):
+    """[(heading, lines)] for each chapter heading of the book."""
+    out = []
+    for x in book_lines(book):
+        if x[1] == 'chapter':
+            out.append((x[3], []))
+        elif out:
+            out[-1][1].append(x)
+        elif not (x[1] == 'centre' and x[3].startswith('Namo tassa')):
+            sys.exit(f'CST {book}: text before the first chapter: {x[3][:60]}')
+    return out
+
+def clean_name(head):
+    return re.sub(r'\s*\((?:[^()]|\([^()]*\))*\)\s*$', '', re.sub(r'^\d+\.\s*', '', head)).strip()
+
+def _units(book, n, L):
+    """Lines of a chapter with rules under subheads → units and closing lines."""
+    units, title, lead = [], None, []
+    for tag, rend, label, text, pts in L:
+        if rend == 'title':
+            sys.exit(f'CST {book} {n}: a title (vagga) inside the page: not read yet ("{text}")')
+        if rend == 'subhead':
+            if title is not None or lead:
+                sys.exit(f'CST {book} {n}: two headings with no numbered paragraph between ("{title}", "{text}"): not read yet')
+            title = text
+            continue
+        if rend not in ('bodytext', 'centre', 'gatha1', 'gatha2', 'gatha3', 'gathalast', 'indent', 'unindented', 'hangnum'):
+            sys.exit(f'CST {book} {n}: a line of a kind this reader does not know: {rend} "{text[:60]}"')
+        if label is not None:
+            if rend != 'bodytext':
+                sys.exit(f'CST {book} {n}: a number on a {rend} line (§{label}): not read yet')
+            u = {'label': label, 'lines': lead + [(rend, text)], 'pts': list(pts)}
+            if title is not None:
+                u['title'] = title
+            units.append(u); title, lead = None, []
+        elif title is not None or not units:
+            lead.append((rend, text))           # lines between a heading and its first numbered paragraph
+        else:
+            units[-1]['lines'].append((rend, text)); units[-1]['pts'] += pts
+    if title is not None or lead:
+        sys.exit(f'CST {book} {n}: a heading or lines with no numbered paragraph after them at the end of the page')
+    labs = [u['label'] for u in units]
+    if len(set(labs)) != len(labs):
+        sys.exit(f'CST {book} {n}: a paragraph number twice: {[l for l in labs if labs.count(l) > 1]}')
+    # the closing lines: what follows the last rule's own closing line (its first centred line)
+    last = units[-1]
+    k = next((i for i, (r, t) in enumerate(last['lines']) if r == 'centre'), None)
+    if k is None or not CLOSE_RULE.search(plain(last['lines'][k][1])):
+        sys.exit(f'CST {book} {n}: the last unit (§{last["label"]}) has no closing line of the kind this reader knows')
+    close = last['lines'][k + 1:]
+    last['lines'] = last['lines'][:k + 1]
+    if close and not (close[-1][0] == 'centre' and CLOSE_RULE.search(plain(close[-1][1]))):
+        sys.exit(f'CST {book} {n}: the page does not end with a closing line: "{close[-1][1][:60]}"')
+    return units, close
+
+def page(book, n):
+    cfg = BOOKS[book]
+    if n > len(cfg['plan']):
+        sys.exit(f'{book} {n}: the page is not in books.py\'s plan yet (its text setup has not been done)')
+    p = cfg['plan'][n - 1]
+    C = chapters(book)
+    if p[0] != 'chapter':
+        sys.exit(f'{book} {n}: a page of kind {p[0]!r} is not read yet (extend tools/cst_vin.py at its text setup)')
+    head, L = C[p[1] - 1]
+    units, close = _units(book, n, L)
+    return {'n': n, 'head': head, 'name': clean_name(head), 'units': units, 'close': close}
+
+def stanzas(unit):
+    """A unit's lines in groups: a verse from a gatha1 line to a gathalast line; any other line a group of its own."""
+    out = []
+    for rend, t in unit['lines']:
+        if not rend.startswith('gatha') or rend == 'gatha1' or not out or not out[-1][-1][0].startswith('gatha') \
+                or out[-1][-1][0] == 'gathalast':
+            out.append([])
+        out[-1].append((rend, t))
+    return out
+
+def words(t):
+    return len([w for w in plain(re.sub(r'\((?:[^()]|\([^()]*\))*\)', '', t)).split() if re.search(r'[A-Za-zāīūṅñṭḍṇḷṃ]', w)])
+
+if __name__ == '__main__':
+    book = sys.argv[1]
+    for n in ([int(sys.argv[2])] if len(sys.argv) > 2 else range(1, len(BOOKS[book]['plan']) + 1)):
+        p = page(book, n)
+        labs = [u['label'] for u in p['units']]
+        print(n, p['head'], '|', len(labs), 'units', f'§{labs[0]}–{labs[-1]}', '|', 'rules:',
+              [u['title'] for u in p['units'] if 'title' in u], '|',
+              sum(words(t) for u in p['units'] for _, t in u['lines']), 'words |', len(p['close']), 'closing lines')
