@@ -150,6 +150,18 @@ below).
   (assatiyā)”; the edition's own abridgement of a rule in round brackets without sigla (§1211, §1236) is “in short”;
   a guide makes no remark on the wording or grammar of the Pāli; page 15's guide only names the seven. No new source
   errors. Next: the maps.
+- **Bhikkhunīvibhaṅga: finished 2026-12-08** (autopilot): the maps. Master map for all 15 pages
+  (`tools/maps_bhi.py`, rewritten: the pages; the seven recitation formulas' numbers beside the rule headings set
+  out, each found again in the book's closing summary; the 125 units one by one with the offence classes assigned in
+  the words “āpatti …ssa” and the names in the occasion; seven names searched by stem, every form asserted
+  (`NAMES`, `FORMS`; a hit says only that the name stands in the occasion: §656, §793, §1158 are said in the note);
+  where the occasions are set; the seven rules handed down more than once; the parts of a unit; every stated count
+  in `EXPECT`). **The mind map is ported** (`gen_maps.mind`, `tools/assets/mindmap_base.html`): a branch per page, a
+  leaf per guide named by its CST heading without the number; no cross-links in this book (the headings are
+  ordinals), their controls hidden; it is written only when every page has its guides; `mind-map.html` is in
+  `gen_maps.MAPS` and the book's `maps`. `tools/mx_fullscreen.py` is copied but unused. Independent review: no
+  number wrong, nine wordings narrowed. `check_site` BAD 0 (21 pages), `plant_test` 22 of 22. Next: the
+  Pācittiyapāḷi's bhikkhus' part (`pct`), text setup.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -307,14 +319,17 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
   itself). Then `fill_quotes.py src/<book>/band-*.html`.
 - `bd_vin.py` (`units`, `show`, `dpd`, `check`, `checkfile`) and `bd_dpd.py`: the guides, one per rule; a guide's title
   is its rule's CST heading. `build_site.py --drafts` only for a preview.
-- `gen_maps.py <book>` with `maps_<book>.py`: the master map (the rules one by one, what every rule has, the closing
-  formula's count; every hand-read fact asserted) and the map of the notes (`abhidhamma-map.html`). **The mind map is
-  not ported**: it comes with the first book whose pages are all built (`AUTOPILOT.md`, Maps).
+- `gen_maps.py <book>` with `maps_<book>.py`: the master map (written by the book's own spec: `master`, and
+  `mind_note` for the mind map's opening note; every stated count asserted), the mind map (`mind-map.html`, since
+  2026-12-08; only for a book whose pages all have their guides) and the map of the notes (`abhidhamma-map.html`).
+  After a change to guides, bands or part names rerun it; it applies `credit_link` and `ux_nav` itself.
 - Briefs: `docs/BRIEF.md`, `docs/GUIDE_BRIEF.md`, `docs/REVIEW_BRIEF.md`.
 - Not ported yet: `source_errors.py`, `sync_sources.py`, search (`AUTOPILOT.md`, Extras).
 
 ## Next
 
-1. The owner merges `autopilot` into `main` when he wants its pages published.
-2. The autopilot: the Bhikkhunīvibhaṅga's maps (all 15 pages have their guides), then on through the sets.
+1. The owner merges `autopilot` into `main` when he wants its pages published (the whole Bhikkhunīvibhaṅga is
+   ready: 15 pages, 125 guides, three maps).
+2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); next the Pācittiyapāḷi's bhikkhus' part (`pct`,
+   text setup), then on through the sets.
 3. Source errors waiting: CST-001–027, TLK-001–003.

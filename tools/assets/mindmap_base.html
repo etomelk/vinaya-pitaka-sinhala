@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="si">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ekaka Mind Map</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+Sinhala:wght@400;600;700&family=Spectral:ital,wght@0,400;0,600;1,400&display=swap">
+<style>
+/* Palette: the five colours of the Buddhist flag on a white-robe ground; each vagga branch takes one flag colour; cross-links in flag blue; light only */
+/* Layout: a radial map with චිත්තං at the centre, eight vagga branches, key terms as leaves, dashed cross-links; an outline of the same content below */
+:root{
+  color-scheme:light;
+  --bg:#FFFBF2; --surface:#FFFFFF; --ink:#2A1A12; --muted:#5E4A3C; --faint:#7A6656; --rule:#E6D7BE;
+  --accent:#9A3412; --accent-soft:#FBE8D2; --gold:#C98A12; --gold-soft:#F8EFD9; --good:#1B4F9C; --good-soft:#E3ECF8;
+  --flag-blue:#0052A5; --flag-yellow:#FFC72C; --flag-red:#DA291C; --flag-white:#FFFFFF; --flag-orange:#FF8F1C;
+  --link:#0052A5;
+  --f-si:'Noto Serif Sinhala','Iskoola Pota','Nirmala UI',serif;
+  --f-latin:Spectral,Georgia,'Times New Roman',serif;
+}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-si);font-size:16px;line-height:1.6}
+.flag{display:grid;grid-template-columns:repeat(6,1fr);height:14px;border-radius:2px;overflow:hidden;border:1px solid var(--rule)}
+.flag span:nth-child(1){background:var(--flag-blue)} .flag span:nth-child(2){background:var(--flag-yellow)}
+.flag span:nth-child(3){background:var(--flag-red)} .flag span:nth-child(4){background:var(--flag-white)}
+.flag span:nth-child(5){background:var(--flag-orange)}
+.flag span:nth-child(6){background:linear-gradient(var(--flag-blue) 0 20%,var(--flag-yellow) 20% 40%,var(--flag-red) 40% 60%,var(--flag-white) 60% 80%,var(--flag-orange) 80%)}
+.flag.thin{height:6px;max-width:240px;width:100%;margin:0 auto}
+.site-bar{position:sticky;top:0;z-index:10;background:var(--surface);border-bottom:1px solid var(--rule);padding-inline:20px}
+.site-bar .in{max-width:1240px;margin:0 auto;min-height:52px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;font-family:var(--f-latin);font-size:15px}
+.site-bar a{color:var(--accent);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.site-bar a:hover{text-decoration:underline}
+.site-bar .home{font-family:var(--f-si);font-weight:600;color:var(--ink)}
+
+.page{padding-inline:20px;padding-block:48px 96px;display:flex;flex-direction:column;gap:56px}
+.col{max-width:1240px;width:100%;margin:0 auto;display:flex;flex-direction:column;gap:28px}
+.eyebrow{font-family:var(--f-latin);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 14px}
+.eyebrow .dot{color:var(--gold)}
+h1{margin:0;font-size:clamp(40px,7vw,68px);line-height:1.1;font-weight:700;text-wrap:balance;color:var(--accent)}
+h2{margin:0;font-size:clamp(24px,3.6vw,32px);font-weight:600;text-wrap:balance;color:var(--accent)}
+p.note{margin:0;max-width:72ch;font-family:var(--f-latin);font-size:18px;line-height:1.6;color:var(--muted)}
+header.top{display:flex;flex-direction:column;gap:20px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* Map */
+.mapbox{background:var(--surface);border:1px solid var(--rule);border-radius:10px;overflow:auto;max-height:92vh}
+.mapbox{position:relative;cursor:zoom-in}
+.mapbox svg{display:block;width:100%;min-width:860px;height:auto}
+.fsbar{display:none}
+.mapbox.fs{position:fixed;inset:0;z-index:1000;max-height:none;border-radius:0;border:0;overflow:hidden;cursor:grab;background:var(--surface)}
+.mapbox.fs.drag{cursor:grabbing}
+.mapbox.fs svg{width:100%;height:100%;min-width:0;touch-action:none;user-select:none;-webkit-user-select:none}
+.mapbox.fs .fsbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;position:absolute;top:12px;left:12px;right:12px;z-index:2;pointer-events:none}
+.fsbar button{pointer-events:auto;font-family:var(--f-latin);font-size:15px;min-width:44px;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);cursor:pointer;box-shadow:0 1px 4px rgba(42,26,18,.12)}
+.fsbar button:hover{border-color:var(--accent);color:var(--accent)}
+.fsbar button[aria-pressed="true"]{border-color:var(--link);color:var(--link);background:var(--good-soft)}
+.fsbar .close{margin-left:auto;border-color:var(--accent);color:var(--accent)}
+.fsbar .tip{pointer-events:none;font-family:var(--f-latin);font-size:14px;color:var(--muted);background:rgba(255,255,255,.88);border-radius:999px;padding:6px 12px}
+@media (max-width:640px){.fsbar .tip{display:none}}
+.controls .fsopen{border-color:var(--accent);color:var(--accent)}
+body.fs-open{overflow:hidden}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-family:var(--f-latin);font-size:15px;color:var(--muted)}
+.controls button{font-family:var(--f-latin);font-size:15px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);cursor:pointer}
+.controls button[aria-pressed="true"]{border-color:var(--link);color:var(--link);background:var(--good-soft)}
+.hint{font-family:var(--f-latin);font-size:15px;color:var(--faint)}
+
+svg .spoke{fill:none;stroke-width:3;stroke-linecap:round;opacity:.85}
+svg .twig{fill:none;stroke-width:1.6;stroke-linecap:round;opacity:.7}
+svg .xlink{fill:none;stroke:var(--link);stroke-width:1.8;stroke-dasharray:6 6;opacity:.45;transition:opacity .15s,stroke-width .15s}
+svg .lbl{font-family:var(--f-si);fill:var(--ink);paint-order:stroke;stroke:var(--surface);stroke-width:5px;stroke-linejoin:round}
+svg .leaf .lbl{font-size:16px}
+svg .leaf .sub{font-family:var(--f-latin);font-size:12px;fill:var(--muted);paint-order:stroke;stroke:var(--surface);stroke-width:4px}
+svg .leaf circle{stroke:var(--surface);stroke-width:2}
+svg .bnode{cursor:pointer}
+svg .bnode text.n{font-family:var(--f-latin);font-size:22px;font-weight:600;fill:#FFFFFF}
+svg .bname{font-size:17px;font-weight:600}
+svg .center text{fill:#FFFFFF;font-family:var(--f-si)}
+svg .ghost circle{fill:var(--surface);stroke:var(--faint);stroke-dasharray:5 5;stroke-width:2}
+svg .ghost text{font-family:var(--f-latin);fill:var(--faint);font-size:15px}
+svg a:focus-visible circle{stroke:var(--ink);stroke-width:3}
+svg.focus .branch{opacity:.18;transition:opacity .15s}
+svg.focus .branch.on{opacity:1}
+svg.focus .xlink{opacity:.08}
+svg.focus .xlink.on{opacity:.95;stroke-width:2.6}
+svg.nolinks .xlink{display:none}
+@media (prefers-reduced-motion:reduce){svg .xlink,svg.focus .branch{transition:none}}
+
+/* Outline */
+.outline{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.ob{background:var(--surface);border:1px solid var(--rule);border-radius:8px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;border-top:5px solid var(--c)}
+.ob a.t{font-size:18px;font-weight:600;color:var(--ink);text-decoration:none}
+.ob a.t:hover{color:var(--accent)}
+.ob a.t span{font-family:var(--f-latin);color:var(--faint);font-weight:400;margin-right:6px}
+.ob ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:2px}
+.ob li{font-size:15px}
+.ob li i{font-family:var(--f-latin);color:var(--muted);font-size:14px}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
+.lk{background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--link);border-radius:6px;padding:12px 16px;display:flex;flex-direction:column;gap:2px}
+.lk b{font-size:16px}
+.lk span{font-family:var(--f-latin);font-size:15px;color:var(--muted)}
+footer{font-family:var(--f-latin);font-size:15px;color:var(--muted);text-align:center}
+</style>
+</head>
+<body>
+<nav class="site-bar" aria-label="Site"><div class="in"><a class="home" href="../index.html">⌂ අංගුත්තර නිකාය</a><span style="display:flex;flex-wrap:wrap;gap:4px 16px"><a href="index.html">එකක නිපාතය</a><a href="master-map.html">Master map</a><a href="abhidhamma-map.html">Abhidhamma map</a></span></div></nav>
+<div class="page">
+<div class="col">
+<header class="top">
+  <div class="flag" role="img" aria-label="Buddhist flag colours"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  <div class="eyebrow"><span>Aṅguttara Nikāya</span><span class="dot">·</span><span>Ekakanipāta</span><span class="dot">·</span><span>Mind map</span></div>
+  <h1>එකක නිපාත සිතියම</h1>
+  <p class="note">The mind (චිත්තං) sits at the centre, because nearly every sutta in the Book of the Ones comes back to it. Each vagga branches out with its key terms. Dashed blue lines join terms in different vaggas that answer or echo each other.</p>
+</header>
+
+<div class="controls">
+  <button type="button" id="tg-links" aria-pressed="true">Cross-links shown</button>
+  <button type="button" id="tg-reset">Show all branches</button>
+  <button type="button" id="fs-open" class="fsopen">⛶ Full screen</button>
+  <span class="hint">Point at or tab to a vagga to bring its branch and links forward; select its number to open the page. Click the map or “Full screen” to explore it with zoom.</span>
+</div>
+<div class="mapbox" id="mapbox"><div class="fsbar" role="toolbar" aria-label="Full-screen map controls"><button type="button" id="fs-in" aria-label="Zoom in">+</button><button type="button" id="fs-out" aria-label="Zoom out">−</button><button type="button" id="fs-fit">Fit</button><button type="button" id="fs-links" aria-pressed="true">Cross-links</button><span class="tip">Scroll or pinch to zoom · drag to move · Esc to close</span><button type="button" id="fs-close" class="close">✕ Close</button></div><svg id="map" viewBox="0 0 2000 2000" role="img" aria-labelledby="map-title map-desc">
+  <title id="map-title">Mind map of the Ekaka Nipāta</title>
+  <desc id="map-desc">The mind at the centre with branches for all twenty vaggas, each listing its key terms, and dashed links between related terms. The same content appears as an outline below the map.</desc>
+</svg></div>
+</div>
+
+<section class="col" aria-labelledby="ol-title">
+  <h2 id="ol-title">The map as an outline</h2>
+  <div class="outline" id="outline"></div>
+</section>
+
+<section class="col" aria-labelledby="lk-title">
+  <h2 id="lk-title">The cross-links</h2>
+  <p class="note">Each dashed line on the map, with the suttas that make the connection.</p>
+  <div class="links" id="links"></div>
+</section>
+
+<div class="flag thin" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+<footer>එකක නිපාතය · mind map</footer><!--credline--><p class="credline" style="margin:10px 0 0;text-align:center;font-family:var(--f-latin);font-size:14px;color:var(--faint)"><a href="../credits.html" style="color:var(--accent)">Sources &amp; credits · මූලාශ්‍ර</a></p>
+</div>
+
+<script>
+(function(){
+  var COL=["#0052A5","#C98A12","#DA291C","#E07A10","#9A3412","#1F6F5C","#B8860B","#7A3E9D","#4F7A1C","#2B5D8A","#8C4A2F","#5C6B1F","#A87708","#1F6F5C","#6B3FA0","#0B6E8A","#2E7D4F","#A23B72","#0B5E7E","#B8860B"];
+  var B=[
+    {n:1,href:"vagga-1.html",si:"රූප වර්ගය",L:[["රූප","form","1, 6"],["සද්ද","sound","2, 7"],["ගන්ධ","scent","3, 8"],["රස","taste","4, 9"],["ඵොට්ඨබ්බ","touch","5, 10"],["පරියාදාන","seizing the mind","1–10"]]},
+    {n:2,href:"vagga-2.html",si:"නීවරණ වර්ගය",L:[["කාමච්ඡන්ද","sense desire","11, 16"],["ව්‍යාපාද","ill will","12, 17"],["ථීනමිද්ධ","sloth, torpor","13, 18"],["උද්ධච්චකුක්කුච්ච","restlessness","14, 19"],["විචිකිච්ඡා","doubt","15, 20"],["යොනිසො මනසිකාර","wise attention","15, 20"]]},
+    {n:3,href:"vagga-3.html",si:"අකම්මනීය වර්ගය",L:[["කම්මනිය","workable","21–22"],["මහත්ථ","great good","23–24"],["පාතුභූත","made manifest","25–26"],["බහුලීකත","made much of","27–28"],["සුඛාවහ","brings happiness","29–30"]]},
+    {n:4,href:"vagga-4.html",si:"අදන්ත වර්ගය",L:[["දන්ත","tamed","31–32"],["ගුත්ත","guarded","33–34"],["රක්ඛිත","protected","35–36"],["සංවුත","restrained","37–38"],["සතරම","all four","39–40"]]},
+    {n:5,href:"vagga-5.html",si:"පණිහිත වර්ගය",L:[["සම්මාපණිහිත","well directed","41–42"],["පසන්න","confident","43–44"],["අනාවිල","clear lake","45–46"],["මුදු","supple","47"],["ලහුපරිවත්ත","swift","48"],["පභස්සර","luminous","49–50"]]},
+    {n:6,href:"vagga-6.html",si:"අච්ඡරාසංඝාත වර්ගය",L:[["සුතවා","known as it is","51–52"],["මෙත්තා","loving-kindness","53–55"],["මනොපුබ්බඞ්ගම","mind goes first","56–57"],["අප්පමාද","heedfulness","58–59"],["කොසජ්ජ","laziness","60"]]},
+    {n:7,href:"vagga-7.html",si:"වීරියාරම්භ වර්ගය",L:[["වීරිය","effort","61"],["අප්පිච්ඡ","few wishes","62–63"],["සන්තුට්ඨ","contentment","64–65"],["යොනිසොමනසිකාර","wise attention","66–67"],["සම්පජඤ්ඤ","clear comprehension","68–69"],["පාපමිත්ත","bad friends","70"]]},
+    {n:8,href:"vagga-8.html",si:"කල්‍යාණමිත්‍ර වර්ගය",L:[["කල්‍යාණමිත්ත","good friends","71"],["කුසලානුයොග","wholesome practice","72–73"],["බොජ්ඣඞ්ග","factors of awakening","74–75"],["පඤ්ඤාවුද්ධි","growth in wisdom","76–80"]]},
+    {n:9,href:"vagga-9.html",si:"ප්‍රමාද වර්ගය",L:[["යසොවුද්ධි","growth of fame","81"],["අප්පමාද","heedfulness","82–83"],["වීරියාරම්භ","effort","84–85"],["අප්පිච්ඡ","few wishes","86–87"],["සන්තුට්ඨ","contentment","88–89"],["යොනිසොමනසිකාර","wise attention","90–91"],["කල්‍යාණමිත්ත","good friends","94–95"],["මහත්ථ","great good","82–97"]]},
+    {n:10,href:"vagga-10.html",si:"චතුකොටික වර්ගය",L:[["අජ්ඣත්තික අඞ්ග","internal factor","98–113"],["බාහිර අඞ්ග","external factor: friends","110–111"],["සද්ධම්මට්ඨිති","the Dhamma endures","114–129"],["සද්ධම්මන්තරධාන","the Dhamma vanishes","114–129"],["ධම්ම · අධම්ම","teaching rightly or wrongly","130–131"],["විනය · අවිනය","the discipline","132–133"],["භාසිත · ආචිණ්ණ · පඤ්ඤත්ත","spoken, practised, laid down","134–139"]]},
+    {n:11,href:"vagga-11.html",si:"අධර්ම වර්ගය",L:[["අධම්මං අධම්මොති","false shown as false","140"],["ධම්මං ධම්මොති","Dhamma shown as Dhamma","141"],["විනය","discipline rightly shown","142–143"],["භාසිත · ආචිණ්ණ · පඤ්ඤත්ත","rightly shown","144–149"],["පුඤ්ඤ","much merit","140–149"],["සද්ධම්මං ඨපෙන්ති","they keep the Dhamma","140–149"]]},
+    {n:12,href:"vagga-12.html",si:"අනාපත්ති වර්ගය",L:[["ආපත්ති · අනාපත්ති","offence or not","150–151, 160–161"],["ලහුක · ගරුක","light or heavy","152–153, 162–163"],["දුට්ඨුල්ල","gross or not","154–155, 164–165"],["සාවසෙස · අනවසෙස","with or without remainder","156–157, 166–167"],["සප්පටිකම්ම","remediable or not","158–159, 168–169"]]},
+    {n:13,href:"vagga-13.html",si:"එකපුග්ගල වර්ගය",L:[["සම්මාසම්බුද්ධ","for the welfare of many","170"],["දුල්ලභ","rare to appear","171"],["අච්ඡරියමනුස්ස","a wonderful man","172"],["අසමසම","without equal","174"],["චක්ඛු · ආලොක · ඔභාස","eye, light, radiance","175–177"],["මග්ගඵල","the four fruits","183–186"],["සාරිපුත්ත","turns the wheel","187"]]},
+    {n:14,href:"vagga-14.html",si:"එතදග්‍ර පාලිය",L:[["භික්ඛු","monks: 47 foremost","188–234"],["භික්ඛුනී","nuns: 13","235–247"],["උපාසක","laymen: 10","248–257"],["උපාසිකා","laywomen: 10","258–267"],["මහාපඤ්ඤ","Sāriputta, Khemā","189, 236"],["ගුත්තද්වාර","Nanda","230"],["මෙත්තාවිහාරී","Sāmāvatī","261"]]},
+    {n:15,href:"vagga-15.html",si:"අට්ඨාන වර්ගය",L:[["දිට්ඨිසම්පන්න","the person of right view","268–276"],["අනිච්ච · දුක්ඛ · අනත්ත","three characteristics","268–270"],["ආනන්තරිය","five weighty deeds","271–275"],["එක බුද්ධ","one Buddha to a world","277–278"],["කම්ම · විපාක","deeds and results","284–289"],["සුගති · දුග්ගති","destinations","290–295"]]},
+    {n:16,href:"vagga-16.html",si:"එකධර්ම වර්ගය",L:[["අනුස්සති","ten recollections","296–297"],["සම්මාදිට්ඨි","right view as a seed","299–307"],["මක්ඛලි","the net for people","311"],["ස්වාක්ඛාත","well proclaimed","313–319"],["ගූථොපම","not a finger-snap of existence","320"],["අප්පක · බහුතර","few and many","322–335"],["පඤ්ච ගති","five destinations","336–365"]]}
+    ,{n:17,href:"vagga-17.html",si:"පසාදකරධර්ම වර්ගය",L:[["ධුතඞ්ග","forest, alms, rag robes, three robes","366–369"],["පරියත්ති","Dhamma, Vinaya, learning","370–372"],["ථාවරෙය්‍ය · පරිවාර","seniority, bearing, following, family","373–377"],["වණ්ණ · වාක්කරණ","appearance and voice","378–379"],["අප්පිච්ඡතා","few wants","380"],["අප්පාබාධතා","good health","381"],["පසාද","confidence in others","366–381"]]}
+    ,{n:18,href:"vagga-18.html",si:"එකධර්මද්ධ්‍යාන වර්ගය",L:[["අච්ඡරාසඞ්ඝාත","a finger-snap of jhāna","382–389"],["බොධිපක්ඛිය","the 37 aids to awakening","390–426"],["අභිභායතන","eight bases of mastery","427–434"],["විමොක්ඛ","eight releases","435–442"],["කසිණ","ten kasiṇas","443–452"],["සඤ්ඤා","perceptions","453–472"],["අනුස්සති","ten recollections","473–482"],["ඉන්ද්‍රිය · බල","faculties and powers × 8","483–562"]]}
+    ,{n:19,href:"vagga-19.html",si:"කායගතාසති වර්ගය",L:[["මහාසමුද්ද","the ocean and its rivers","563"],["සත්ත ආනිසංස","seven great fruits","564–570"],["පස්සද්ධි","body and mind calmed","571"],["සම්මප්පධාන","the four right efforts","572–573"],["සංයොජන · අනුසය","fetters uprooted","574"],["ධාතු","the elements penetrated","577–579"],["සාමඤ්ඤඵල","four fruits","580–583"],["සොළස පඤ්ඤා","sixteen kinds of wisdom","584–599"]]}
+    ,{n:20,href:"vagga-20.html",si:"අමත වර්ගය",L:[["අමත","the deathless","600–611"],["පරිභොග","tasting it","600–601"],["පරිහාන · පමාද","lost, missed, neglected, forgotten","602–605"],["ආසෙවිත · භාවිත · බහුලීකත","pursued, developed, made much of","606–608"],["අභිඤ්ඤා · පරිඤ්ඤා · සච්ඡිකිරියා","known, understood, realised","609–611"]]}
+  ];
+  /* cross-links: [vagga, leafIndex], [vagga, leafIndex], label, suttas */
+  var X=[
+    [[2,1],[6,1],"Mettā abandons ill will","17 · 53–55"],
+    [[2,2],[7,0],"Effort abandons sloth and torpor","18 · 61"],
+    [[2,5],[7,3],"Wise attention, in both vaggas","15, 20 · 66–67"],
+    [[7,3],[8,2],"Wise attention brings the factors of awakening","66–67 · 74–75"],
+    [[3,0],[5,3],"Workable and supple: කම්මඤ්ඤතා · මුදුතා","21–22 · 47"],
+    [[3,3],[8,1],"Making much of, devotion: repetition","27–28 · 72–73"],
+    [[5,5],[6,0],"The luminous mind, unknown or known","49–50 · 51–52"],
+    [[6,4],[7,0],"Laziness answered by effort, across the border","60 · 61"],
+    [[7,5],[8,0],"Bad friends answered by good friends","70 · 71"],
+    [[7,4],[8,3],"Clear comprehension and growth in wisdom","68–69 · 76–80"],
+    [[1,5],[4,1],"The seized mind and the guarded mind","1–10 · 33–34"],
+    [[1,0],[2,0],"An attractive object feeds sense desire","1–10 · 11"],
+    [[8,3],[9,0],"Fame against wisdom, completed","76–80 · 81"],
+    [[6,3],[9,1],"Heedfulness, first as process, then as fruit","58–59 · 82–83"],
+    [[7,0],[9,2],"Effort, first as process, then as fruit","61 · 85"],
+    [[7,3],[9,5],"Wise attention, first as process, then as fruit","66–67 · 90–91"],
+    [[8,0],[9,6],"Good friends, first as process, then as fruit","71 · 95"],
+    [[3,1],[9,7],"The formula of great good returns","23–24 · 82–97"],
+    [[9,7],[10,0],"Great good again, now as an internal factor","82–97 · 98–113"],
+    [[9,6],[10,1],"Good friends: the one external factor","94–95 · 110–111"],
+    [[6,3],[10,2],"Heedfulness keeps the Dhamma alive","58–59 · 115"],
+    [[7,3],[10,2],"Wise attention keeps the Dhamma alive","66–67 · 123"],
+    [[10,4],[11,1],"Wrong teaching answered by right teaching","130–131 · 140–141"],
+    [[10,5],[11,2],"The discipline, misrepresented or rightly shown","132–133 · 142–143"],
+    [[10,3],[11,5],"The Dhamma vanishes, or is kept standing","114–139 · 140–149"],
+    [[11,2],[12,0],"The discipline in detail: naming offences","142–143 · 150–169"],
+    [[10,5],[12,1],"Misrepresenting the discipline, in general and in detail","132–133 · 150–159"],
+    [[11,5],[13,0],"Welfare of many: from the teachers to the Teacher","140–149 · 170"],
+    [[5,5],[13,4],"The luminous mind and the great light","49–50 · 175–177"],
+    [[8,3],[13,5],"Growth in wisdom reaches its fruit","76–81 · 183–186"],
+    [[10,2],[13,6],"The Dhamma endures: Sāriputta turns the wheel","114–129 · 187"],
+    [[13,6],[14,4],"Sāriputta: turner of the wheel, foremost in wisdom","187 · 189"],
+    [[4,1],[14,5],"The guarded mind, embodied in Nanda","33–34 · 230"],
+    [[6,1],[14,6],"Loving-kindness, embodied in Sāmāvatī","53–55 · 261"],
+    [[13,1],[15,3],"Rare and without a second: one Buddha to a world","171 · 277"],
+    [[13,5],[15,0],"Stream-entry: the fruit and the person of right view","183 · 268–276"],
+    [[5,1],[15,5],"A confident mind and good conduct lead to a good destination","43–44 · 290–295"],
+    [[9,7],[15,4],"Great good and great harm, as kamma and result","82–97 · 284–289"],
+    [[6,1],[16,4],"A finger-snap: of mettā, worth much; of existence, worth nothing","53 · 320"],
+    [[15,0],[16,1],"The person of right view","268–276 · 299–307"],
+    [[15,5],[16,6],"Where beings go after death","290–295 · 336–365"],
+    [[10,4],[16,3],"The Dhamma taught rightly or wrongly","130–131 · 312–319"],
+    [[9,3],[17,4],"Few wants: worth great good, and a sure gain","86–87 · 380"],
+    [[14,0],[17,1],"Learning, teaching and the Vinaya, with names: Ānanda, Puṇṇa, Upāli","188–234 · 370–372"],
+    [[5,1],[17,6],"A confident mind, and what makes others confident","43–44 · 366–381"],
+    [[6,1],[18,0],"A finger-snap of practice: jhāna not empty","53–55 · 382–389"],
+    [[8,2],[18,1],"The factors of awakening, now among all 37 aids","74–75 · 412–418"],
+    [[16,0],[18,6],"The ten recollections, told again","296–297 · 473–482"],
+    [[15,1],[18,5],"Impermanence, suffering, not-self as perceptions","268–270 · 457–459"],
+    [[16,0],[19,0],"Body-mindfulness: one of ten recollections, then the ocean of all","297 · 563"],
+    [[18,1],[19,3],"The four right efforts, from one practice","394–397 · 572–573"],
+    [[8,3],[19,7],"Growth in wisdom, in sixteen ways","76–80 · 584–599"],
+    [[14,4],[19,7],"Great wisdom: Sāriputta and Khemā","189, 236 · 587"],
+    [[19,0],[20,0],"The ocean of all practice, and the deathless it opens","563 · 600–611"],
+    [[1,0],[20,0],"The book opens with a form that seizes the mind and closes with the deathless","1 · 600–611"],
+    [[9,1],[20,2],"Heedfulness, to the very end","82–83 · 604"],
+    [[3,3],[20,3],"Made much of: the book’s first and last practice verb","27–28 · 608"]
+  ];
+  var NS="http://www.w3.org/2000/svg",svg=document.getElementById("map"),C=1000,SLOTS=20,RB=330,RL=620;
+  function s(tag,attrs,parent){var e=document.createElementNS(NS,tag);for(var k in attrs)e.setAttribute(k,attrs[k]);if(parent)parent.appendChild(e);return e;}
+  function pol(r,deg){var a=deg*Math.PI/180;return [C+r*Math.cos(a),C+r*Math.sin(a)];}
+  function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e;}
+
+  var gLinks=s("g",{"aria-hidden":"true"},svg),gBranches=s("g",null,svg);
+  var leafPos={},branchG={};
+  B.forEach(function(b,i){
+    var ang=-90+i*(360/SLOTS),col=COL[i],bp=pol(RB,ang);
+    var g=s("g",{"class":"branch","data-v":b.n},gBranches);branchG[b.n]=g;
+    var cp=pol(RB*0.45,ang-10);
+    s("path",{"class":"spoke",d:"M"+C+" "+C+" Q"+cp[0]+" "+cp[1]+" "+bp[0]+" "+bp[1],stroke:col},g);
+    var k=b.L.length,spread=Math.min(15,(k-1)*2.4);
+    b.L.forEach(function(l,j){
+      var la=ang-spread/2+(k>1?j*spread/(k-1):0),r=RL+(j%3)*95,lp=pol(r,la);
+      leafPos[b.n+"-"+j]=lp;
+      var mid=pol((RB+r)/2,(ang+la)/2);
+      s("path",{"class":"twig",d:"M"+bp[0]+" "+bp[1]+" Q"+mid[0]+" "+mid[1]+" "+lp[0]+" "+lp[1],stroke:col},g);
+      var lg=s("g",{"class":"leaf"},g);
+      s("title",null,lg).textContent=l[0]+" · "+l[1]+" · suttas "+l[2];
+      s("circle",{cx:lp[0],cy:lp[1],r:7,fill:col},lg);
+      var right=Math.cos(la*Math.PI/180)>=-0.05,dx=right?13:-13,anchor=right?"start":"end";
+      var t=s("text",{"class":"lbl",x:lp[0]+dx,y:lp[1]+2,"text-anchor":anchor},lg);t.textContent=l[0];
+      var st=s("text",{"class":"sub",x:lp[0]+dx,y:lp[1]+19,"text-anchor":anchor},lg);st.textContent=l[1]+" · "+l[2];
+    });
+    var a=s("a",{href:b.href,"class":"bnode","aria-label":"Vagga "+b.n+", "+b.si},g);
+    s("circle",{cx:bp[0],cy:bp[1],r:30,fill:col,stroke:"#FFFFFF","stroke-width":3},a);
+    var nt=s("text",{"class":"n",x:bp[0],y:bp[1]+8,"text-anchor":"middle"},a);nt.textContent=String(b.n);
+    var nm=s("text",{"class":"lbl bname",x:bp[0],y:bp[1]+54,"text-anchor":"middle"},a);nm.textContent=b.si;
+    function on(){svg.classList.add("focus");Object.keys(branchG).forEach(function(n){branchG[n].classList.toggle("on",+n===b.n);});
+      gLinks.querySelectorAll(".xlink").forEach(function(p){p.classList.toggle("on",p.getAttribute("data-a")==b.n||p.getAttribute("data-b")==b.n);});}
+    g.addEventListener("mouseenter",on);a.addEventListener("focus",on);
+  });
+  /* ghost slot */
+  if(B.length<20){var gp=pol(RB,-90+B.length*(360/SLOTS)),gg=s("g",{"class":"ghost"},gBranches);
+  s("path",{d:"M"+C+" "+C+" L"+gp[0]+" "+gp[1],stroke:"#7A6656","stroke-dasharray":"5 6","stroke-width":2,fill:"none"},gg);
+  s("circle",{cx:gp[0],cy:gp[1],r:30},gg);
+  var g1=s("text",{x:gp[0],y:gp[1]+6,"text-anchor":"middle"},gg);g1.textContent=(B.length+1)+"–20";
+  var g2=s("text",{x:gp[0],y:gp[1]+54,"text-anchor":"middle"},gg);g2.textContent="to come";}
+  /* cross-links */
+  X.forEach(function(x){
+    var p1=leafPos[x[0][0]+"-"+x[0][1]],p2=leafPos[x[1][0]+"-"+x[1][1]];
+    var mx=(p1[0]+p2[0])/2,my=(p1[1]+p2[1])/2,cx=C+(mx-C)*0.35,cy=C+(my-C)*0.35;
+    var p=s("path",{"class":"xlink",d:"M"+p1[0]+" "+p1[1]+" Q"+cx+" "+cy+" "+p2[0]+" "+p2[1],"data-a":x[0][0],"data-b":x[1][0]},gLinks);
+    s("title",null,p).textContent=x[2]+" ("+x[3]+")";
+  });
+  /* centre */
+  var cg=s("g",{"class":"center"},svg);
+  s("circle",{cx:C,cy:C,r:92,fill:"#9A3412",stroke:"#C98A12","stroke-width":6},cg);
+  var c1=s("text",{x:C,y:C-4,"text-anchor":"middle","font-size":"34","font-weight":"700"},cg);c1.textContent="චිත්තං";
+  var c2=s("text",{x:C,y:C+30,"text-anchor":"middle","font-size":"16"},cg);c2.textContent="එකධම්ම · the one thing";
+
+  function reset(){svg.classList.remove("focus");Object.keys(branchG).forEach(function(n){branchG[n].classList.remove("on");});gLinks.querySelectorAll(".xlink").forEach(function(p){p.classList.remove("on");});}
+  gBranches.addEventListener("mouseleave",reset);
+  document.getElementById("tg-reset").addEventListener("click",reset);
+  var tl=document.getElementById("tg-links");
+  tl.addEventListener("click",function(){var on=tl.getAttribute("aria-pressed")!=="true";tl.setAttribute("aria-pressed",String(on));tl.textContent=on?"Cross-links shown":"Cross-links hidden";svg.classList.toggle("nolinks",!on);});
+
+  /* full screen with zoom and pan */
+  (function(){
+    var box=document.getElementById("mapbox"),W=2000,vb={x:0,y:0,w:W,h:W},isFs=false;
+    function apply(){svg.setAttribute("viewBox",vb.x+" "+vb.y+" "+vb.w+" "+vb.h);}
+    function fit(){var r=box.getBoundingClientRect(),ar=r.width/r.height;
+      if(ar>=1){vb.h=W;vb.w=W*ar;vb.x=-(vb.w-W)/2;vb.y=0;}else{vb.w=W;vb.h=W/ar;vb.y=-(vb.h-W)/2;vb.x=0;}apply();}
+    function pt(cx,cy){var r=box.getBoundingClientRect();return {x:vb.x+(cx-r.left)/r.width*vb.w,y:vb.y+(cy-r.top)/r.height*vb.h};}
+    function zoom(f,cx,cy){var r=box.getBoundingClientRect();if(cx==null){cx=r.left+r.width/2;cy=r.top+r.height/2;}
+      var nw=vb.w*f;if(nw<220||nw>W*4)return;var p=pt(cx,cy);
+      vb.x=p.x-(p.x-vb.x)*f;vb.y=p.y-(p.y-vb.y)*f;vb.w*=f;vb.h*=f;apply();}
+    function open(){if(isFs)return;isFs=true;box.classList.add("fs");document.body.classList.add("fs-open");
+      try{if(box.requestFullscreen)box.requestFullscreen().catch(function(){});}catch(e){}
+      setTimeout(fit,60);document.getElementById("fs-close").focus();}
+    function close(){if(!isFs)return;isFs=false;box.classList.remove("fs","drag");document.body.classList.remove("fs-open");
+      try{if(document.fullscreenElement)document.exitFullscreen();}catch(e){}
+      vb={x:0,y:0,w:W,h:W};apply();document.getElementById("fs-open").focus();}
+    document.getElementById("fs-open").addEventListener("click",open);
+    document.getElementById("fs-close").addEventListener("click",close);
+    document.getElementById("fs-in").addEventListener("click",function(){zoom(0.75);});
+    document.getElementById("fs-out").addEventListener("click",function(){zoom(1/0.75);});
+    document.getElementById("fs-fit").addEventListener("click",fit);
+    var fl=document.getElementById("fs-links");
+    fl.addEventListener("click",function(){tl.click();fl.setAttribute("aria-pressed",tl.getAttribute("aria-pressed"));});
+    tl.addEventListener("click",function(){fl.setAttribute("aria-pressed",tl.getAttribute("aria-pressed"));});
+    document.addEventListener("keydown",function(e){if(!isFs)return;if(e.key==="Escape")close();else if(e.key==="+"||e.key==="=")zoom(0.75);else if(e.key==="-")zoom(1/0.75);});
+    document.addEventListener("fullscreenchange",function(){if(!document.fullscreenElement&&isFs)close();else if(isFs)setTimeout(fit,60);});
+    window.addEventListener("resize",function(){if(isFs)fit();});
+    /* click the map (not a vagga link) to open full screen */
+    svg.addEventListener("click",function(e){if(!isFs&&!e.target.closest("a")){open();}});
+    box.addEventListener("wheel",function(e){if(!isFs)return;e.preventDefault();zoom(e.deltaY>0?1.12:1/1.12,e.clientX,e.clientY);},{passive:false});
+    var ptrs={},start=null,moved=false,pinch=null;
+    svg.addEventListener("pointerdown",function(e){if(!isFs)return;ptrs[e.pointerId]={x:e.clientX,y:e.clientY};
+      var ids=Object.keys(ptrs);
+      if(ids.length===1){start={x:e.clientX,y:e.clientY,vx:vb.x,vy:vb.y};moved=false;}
+      else if(ids.length===2){var a=ptrs[ids[0]],b=ptrs[ids[1]];pinch={d:Math.hypot(a.x-b.x,a.y-b.y)};start=null;}});
+    svg.addEventListener("pointermove",function(e){if(!isFs||!ptrs[e.pointerId])return;ptrs[e.pointerId]={x:e.clientX,y:e.clientY};
+      var ids=Object.keys(ptrs);
+      if(ids.length===2&&pinch){var a=ptrs[ids[0]],b=ptrs[ids[1]],d=Math.hypot(a.x-b.x,a.y-b.y);if(d>0){zoom(pinch.d/d,(a.x+b.x)/2,(a.y+b.y)/2);pinch.d=d;}moved=true;return;}
+      if(!start)return;var dx=e.clientX-start.x,dy=e.clientY-start.y;
+      if(!moved&&Math.hypot(dx,dy)<6)return;
+      if(!moved){moved=true;box.classList.add("drag");try{svg.setPointerCapture(e.pointerId);}catch(err){}}
+      var r=box.getBoundingClientRect();vb.x=start.vx-dx/r.width*vb.w;vb.y=start.vy-dy/r.height*vb.h;apply();});
+    function up(e){delete ptrs[e.pointerId];if(Object.keys(ptrs).length<2)pinch=null;if(!Object.keys(ptrs).length){start=null;box.classList.remove("drag");}}
+    svg.addEventListener("pointerup",up);svg.addEventListener("pointercancel",up);
+    /* a drag should not also follow a vagga link */
+    svg.addEventListener("click",function(e){if(isFs&&moved){e.preventDefault();e.stopPropagation();moved=false;}},true);
+  })();
+
+  /* outline */
+  var ol=document.getElementById("outline");
+  B.forEach(function(b,i){
+    var d=el("div","ob");d.style.setProperty("--c",COL[i]);
+    var a=el("a","t");a.href=b.href;a.appendChild(el("span",null,String(b.n)));a.appendChild(document.createTextNode(b.si));d.appendChild(a);
+    var ul=el("ul");b.L.forEach(function(l){var li=el("li");li.appendChild(document.createTextNode(l[0]+" "));li.appendChild(el("i",null,l[1]+" · "+l[2]));ul.appendChild(li);});
+    d.appendChild(ul);ol.appendChild(d);
+  });
+  var lk=document.getElementById("links");
+  X.forEach(function(x){
+    var a=B[x[0][0]-1].L[x[0][1]][0],b=B[x[1][0]-1].L[x[1][1]][0];
+    var d=el("div","lk");d.appendChild(el("b",null,a+" ↔ "+b));d.appendChild(el("span",null,x[2]+" · Vagga "+x[0][0]+" ↔ "+x[1][0]+" · suttas "+x[3]));lk.appendChild(d);
+  });
+})();
+</script>
+</body>
+</html>

@@ -792,3 +792,80 @@ comma. Spellings left unjudged: §1197 “ābādhapaccayā” beside §1193's �
 the Bhikkhunīvibhaṅga is finished and can be merged into `main`.
 
 **Next.** `bhi`, step `maps` (extend `tools/maps_bhi.py` to all 15 pages; port the mind map).
+
+## 2026-12-08 — Bhikkhunīvibhaṅga: the maps (master map for all 15 pages, the mind map ported); the book is finished
+
+**Sources.** tipitaka-xml a397b37 (it has moved on from 6e7f625; the newest commit is in an Abhidhamma file),
+tipitaka.lk 8961e64 (unchanged). The data of all 15 pages regenerated: no change (`git status` clean), and
+`check_site` re-copied every quote: none changed.
+
+**Built.**
+- **Master map** (`site/bhi/master-map.html`, `tools/maps_bhi.py`, rewritten for the whole book). Seven tables, all
+  computed from the page data, every stated count asserted (`EXPECT`): the fifteen pages (chapter, §, units, words,
+  the first closing line); what the seven recitation formulas count (8, 17, 30, 166, 8, none stated, 7) beside the
+  rule headings set out (4, 10, 12, 94, 2, none, none), each formula found again in the book's closing summary on
+  page 15, with links to the five page notes on those numbers; the 94 Pācittiya headings cover 96 rules (the
+  headings' numbers run to 10 in seven vaggas and 13 in two); of page 2's ten units six have “paṭhamāpattikaṃ
+  dhammaṃ āpannā” and four “yāvatatiyakaṃ dhammaṃ āpannā”; the 125 units one by one (CST heading, the guide's
+  English name linked to the guide, §, words, the offence classes assigned in the words “āpatti …ssa”, the names in
+  the occasion); who the occasions name (seven names searched by stem in each unit's text before its first
+  “sikkhāpadaṃ uddisantu”: Thullanandā 39 units, the chabbaggiyā bhikkhuniyo 20, Caṇḍakāḷī 9, Bhaddā Kāpilānī 7,
+  Sundarīnandā 5, Pasenadi 4, Sāḷha 2; 52 of the 124 occasions have none; every word form a stem finds is asserted,
+  `FORMS`); where the occasions are set (Sāvatthī 117, Rājagaha 4, Kapilavatthu 2, Vesālī 1); the seven units whose
+  rule is handed down more than once (§687 four times, §1021 three, §1178, 1184, 1228, 1234, 1241 twice; the
+  wordings asserted to differ); the parts of a unit, each counted by its own words. The page-1 map's hand-chosen
+  “Occasion” and “Simile” columns are gone (they could not be carried through 125 units without reading by hand).
+- **Mind map** (`site/bhi/mind-map.html`), ported from the Khuddaka site (`tools/gen_maps.py` `mind`,
+  `tools/assets/mindmap_base.html`): a branch per page (15), a leaf per study guide (125) named by its CST heading
+  without the number, with the guide's English name and § range, opening the guide; full-screen view with zoom; the
+  same content as an outline. **No cross-links**: on pages 3–12 the headings are bare ordinals that begin again on
+  each page (asserted), so lines between leaves of the same heading would say nothing; the cross-link controls are
+  hidden. `mind-map.html` added to `gen_maps.MAPS` and to the book's `maps` (so every page's site bar now has it;
+  all 15 pages and the contents page rebuilt for that). The mind map is written only when every page has its guides.
+- `tools/mx_fullscreen.py` copied as AUTOPILOT.md names it; no map uses it yet (the Khuddaka site's master maps do
+  not use it either): the master map's wide tables scroll sideways on a phone instead.
+- **Map of the notes** regenerated for all 15 pages (55 close, 1 reading; its text is unchanged).
+
+**Hand-read, and asserted in `tools/maps_bhi.py`.** The numerals' values (`NUM`); the seven names and their forms
+(a first version labelled them “the bhikkhunī …”: reading the hits showed §656 names Thullanandā only in a list of
+four sisters, §793 has Sundarīnandā as a daughter in the story of the past, §1158 Caṇḍakāḷī as a sikkhamānā, so the
+labels are the bare names and the note says these three); names are searched in lower case, since a name may open a
+sentence (“Bhaddā”, “Sāḷhopi”); a first count of the saṅghādisesas' two kinds, taken from CST's bold runs, was
+wrong (the bold is broken into runs) and was redone on the plain text (6 and 4).
+
+**Independent review** (a fresh agent; it recounted everything from `data/bhi/` with its own scripts and read the
+name hits and the seven re-given rules; no number, §, heading, name list or leaf was wrong). Its points, all read
+and applied by the lead:
+- “Every unit opens with the sentence ‘Tena samayena …’” was false as worded: five units (§678, 733, 793, 1228,
+  1240) open with the chapter's “Ime kho panāyyāyo …” first → “has the sentence once, at the head of its occasion
+  (in five units after the chapter's opening line)”, asserted.
+- “Where the two columns differ, the page's notes say what the commentary makes of it” → narrowed: the first four
+  chapters' notes say how the commentary reaches the number; page 13's says what the commentary says of the eight.
+- “repeats all seven formulas” → “names all seven again in short … after the nidāna, with the same numbers”.
+- “the names found in two units or more among those searched for” → “our choice among the names searched for”,
+  naming Nandā and Nandavatī (two lists, §656 and §793) as left out.
+- “given again, each time in other words” → “each time with words added or changed”.
+- “what was read by hand is said to be so” → “The values of the Pāli numerals, the choice of names and the English
+  are ours.”
+- Mind-map note: bare ordinal headings only on pages 3–12; “as the edition gives it but without its number”.
+- A clause added that the Nissaggiya rules, which say “nissaggiyaṃ pācittiyaṃ”, show no pācittiya in the offences
+  column; “94 headings cover ninety-six rules”; three row labels of the parts table made plainer; the gloss of the
+  saṅghādisesas' two kinds (“at once, on the first act” / “on the third admonition”).
+- The empty cross-links section and buttons: hidden (`[hidden]{display:none!important}`).
+
+**Checks.** `gen_maps.py bhi` runs with every assertion; `check_site` BAD 0 (21 pages); `plant_test
+--pages=bhi:1,bhi:12` 22 of 22 planted errors caught; Playwright at 1280 and 390 px: the three maps and the contents
+page without horizontal overflow, no script errors (only the web fonts, which the sandbox cannot fetch), the mind
+map with 15 branches, 125 leaves and 125 outline entries, its full-screen view opened, zoomed and closed at both
+widths; the master map's tables looked at on a phone.
+
+**New source errors.** None. Noticed and not logged: page 10's closing line “Gabbhinivaggo sattamo.” with a short
+i under the heading “Gabbhinīvaggo” (the commentary spells it short as well).
+
+**For the owner.** **The Bhikkhunīvibhaṅga is finished** (15 pages, 125 study guides, three maps): `autopilot` can
+be merged into `main` when you want it published. Still open from earlier runs: `data/source_errors/cst.json`
+holds eight misprints twice (log of guides part 4), to be merged before reporting; CST-001–027 and TLK-001–003 are
+waiting. The master map no longer has page 1's “Occasion” and “Simile” columns; say if you want them back for the
+four pārājikas.
+
+**Next.** `pct` (the bhikkhus' part of the Pācittiyapāḷi, 12 pages), step `text-setup`.

@@ -8,13 +8,11 @@
   "mv",
   "pv"
  ],
- "book": "bhi",
- "step": "maps",
- "part": 1,
+ "book": "pct",
+ "step": "text-setup",
+ "part": null,
  "next_pages": [],
  "status": "running",
- "note": "2026-12-08: guides done: part 5, 16 guides for pages 12-15 (independent review; reviewed true; two part names changed; check_site BAD 0; plant_test 39 of 39; no new source errors). All 125 guides of the Bhikkhunīvibhaṅga are built; guides_in_progress removed. Next: the maps (gen_maps.py bhi stops since page 2 was built: maps_bhi.WHO covers page 1 only; extend maps_bhi.py to all 15 pages, port the mind map from the Khuddaka site, add mind-map.html to MAPS and the book's maps; independent review; Playwright with the full-screen views).",
- "lock": {
-  "since": "2026-12-08T09:41:56Z"
- }
+ "note": "2026-12-08: the Bhikkhunīvibhaṅga is finished: its maps are built (master map for all 15 pages, tools/maps_bhi.py rewritten; the mind map ported, 15 branches, 125 leaves; map of the notes regenerated; independent review, nine wordings narrowed, no number wrong; check_site BAD 0, plant_test 22 of 22). Next: pct (the bhikkhus' part of the Pācittiyapāḷi, vin02m1 §1–655, 12 pages), text setup: confirm the heading, extend cst_vin/bjt_vin/check_site/vin_text for what they stop on (the Sekhiya's seven vaggas of numbered paragraphs, the bhikkhus' forms of address), write plan and bjt_plan in tools/books.py, trial-build every page without committing the pages.",
+ "lock": null
 }
