@@ -9,12 +9,17 @@
   "pv"
  ],
  "book": "prj",
- "step": "text-setup",
- "part": 2,
- "next_pages": [],
+ "step": "text",
+ "part": 1,
+ "next_pages": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
  "status": "running",
- "note": "2026-12-08: prj text setup part 1 done (readers, plan of 22 pages, trial build: check_site BAD 0, plant_test 52 of 52). Next: text setup part 2, the commentary vin01a (vin_text comm_head/comm_part, add_sources_vin COMM_BOOK).",
- "lock": {
-  "since": "2026-12-08T16:42:09Z"
- }
+ "note": "2026-12-08: prj text setup part 2 done: the Pārājikakaṇḍa-aṭṭhakathā (vin01a) read by vin_text.prj_part for all 22 pages (labels the mūla's numbers, each within its page's range; page 1 also 'gantha' and 'nidana'; every line of the file but its headings and front matter in exactly one page's part); add_sources_vin.COMM_BOOK['prj']; bhi and pct quotes unchanged. Next: text part 1, pages 1–6 (none above 8,000 words): read every flagged row listed in AUTOPILOT_LOG.md (prj text setup part 1) in both Pāli texts, record them in tools/tr_spec.py, add the pages to built.",
+ "lock": null
 }

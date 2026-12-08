@@ -273,6 +273,15 @@ below).
   exercised: pages 2–4 and 6 have Sinhala footnotes); no overflow at 1280 and 390 px; bhi and pct unchanged. The
   aligner's flags are listed in `AUTOPILOT_LOG.md`, to be read in the text runs. CST-066 logged. Next: text setup part
   2, the commentary (`vin_text`).
+- **Pārājikapāḷi (`prj`): text setup done 2026-12-08** (autopilot, part 2): the commentary, the
+  Pārājikakaṇḍa-aṭṭhakathā (`vin01a`, one file in two parts, the second from the third pārājika), read by
+  `vin_text.prj_part` for all 22 pages: its headings are not the mūla's ("Verañjakaṇḍavaṇṇanā", "1.
+  Paṭhamapārājikaṃ", "8. Paṭhamaduṭṭhadosasikkhāpadavaṇṇanā" …; rules taken by number), its numbers are; labels the
+  numbers (each checked within its page's range), 'intro', 'end'; page 1 also 'gantha' (Ganthārambhakathā) and
+  'nidana' (Bāhiranidānakathā); every line of the file but its headings and the second part's front matter in exactly
+  one page's part. Every label carries its citation (“Samantapāsādikā, Pārājikakaṇḍa-aṭṭhakathā,
+  Paṭhamapārājikavaṇṇanā §24”). **This book's keys:** the commentary `SPR<page>_<k>`, the text
+  `PRJ<page>_<§>_PRJ<page>`. Next: the text of pages 1–6.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.

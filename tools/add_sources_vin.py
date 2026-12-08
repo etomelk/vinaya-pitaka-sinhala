@@ -31,7 +31,8 @@ NOTE = re.compile(r'\s*\((?:[^()]|\([^()]*\))*\)')
 COMM_NAME = {'vin01a': 'Samantapāsādikā', 'vin02a1': 'Samantapāsādikā', 'vin02a2': 'Samantapāsādikā',
              'vin02a3': 'Samantapāsādikā', 'vin02a4': 'Samantapāsādikā'}
 COMM_BOOK = {'bhi': 'Bhikkhunīvibhaṅgavaṇṇanā',
-             'pct': 'Bhikkhuvibhaṅgavaṇṇanā'}      # its own closing line: "Bhikkhuvibhaṅgavaṇṇanā niṭṭhitā." (vin02a1)
+             'pct': 'Bhikkhuvibhaṅgavaṇṇanā',     # its own closing line: "Bhikkhuvibhaṅgavaṇṇanā niṭṭhitā." (vin02a1)
+             'prj': 'Pārājikakaṇḍa-aṭṭhakathā'}   # vin01a's own heading; every prj label carries its citation (vin_text.prj_part)
 _c = {}
 
 def flat(s):

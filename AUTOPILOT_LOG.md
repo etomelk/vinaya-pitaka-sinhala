@@ -1611,3 +1611,47 @@ after its heading. Buddha Jayanthi's "$$" marks are not shown.
 
 **Next.** `prj`, step `text-setup`, part 2: the commentary (`vin_text.comm_head`/`comm_part` for `vin01a`, its two
 parts), `add_sources_vin.COMM_BOOK['prj']`; then the text runs (pages 1–6 first).
+
+## 2026-12-08 — Pārājikapāḷi (`prj`): text setup, part 2 (the commentary; nothing published)
+
+**Sources.** tipitaka-xml a397b37, tipitaka.lk ff1c05c, pitaka.lk-archive 59271ad; the data of bhi 1–15 and pct 1–12
+regenerated at the start: no change.
+
+**The commentary.** `vin01a` is the whole Pārājikakaṇḍa-aṭṭhakathā in one file, in two parts: "(paṭhamo bhāgo)"
+(the Ganthārambhakathā, the Bāhiranidānakathā, the Verañjakaṇḍavaṇṇanā, the first two pārājikas) and "(dutiyo
+bhāgo)" from the third pārājika, after the first part's closing lines and a fresh Namo line, "Vinayapiṭake" and the
+part's heading. Its headings are not the mūla's: "Verañjakaṇḍavaṇṇanā"; "1. Pārājikakaṇḍaṃ" with "1.
+Paṭhamapārājikaṃ" … "4. Catutthapārājikaṃ"; "2. Saṅghādisesakaṇḍaṃ" with "1. Sukkavissaṭṭhisikkhāpadavaṇṇanā" …
+"13. Kuladūsakasikkhāpadavaṇṇanā" (8, 10, 11 named "Paṭhamaduṭṭhadosa-", "Paṭhamasaṅghabheda-",
+"Dutiyasaṅghabheda-", where the mūla's titles are "Duṭṭhadosa-", "Saṅghabheda-", "Bhedānuvattaka-": taken by
+number); "3. Aniyatakaṇḍaṃ" (two rules); "4. Nissaggiyakaṇḍaṃ" with "1. Cīvaravaggo" … "3. Pattavaggo", ten rules
+each. Inside a rule many section headings ("Sudinnabhāṇavāravaṇṇanā", "Paṭhamajjhānakathā", "Pāḷimuttakavinicchayo",
+"Vinītavatthuvaṇṇanā") and their closing lines stand in the text; they are kept in the label they fall in. Its
+paragraph numbers are the mūla's (1–660, ranges "43-44", "133-4", "482-7").
+
+**`vin_text.prj_part`** (new; `comm_part('prj', n)` calls it): a page's part from its heading to the next (page 1:
+from "Verañjakaṇḍavaṇṇanā"; pages 2–18: the k-th rule heading of the kaṇḍa; page 19 the Aniyatakaṇḍa; pages 20–22 a
+vagga name); labels as on the other books ('intro', the numbers, 'end' from the first closing line "…vaṇṇanā
+niṭṭhitā." or the trailer "Samantapāsādikāya vinayasaṃvaṇṇanāya" after the last number); page 1 also 'gantha'
+(the Ganthārambhakathā, 185 words) and 'nidana' (the Bāhiranidānakathā, 13,957 words). The second part's front
+matter (three lines, inside page 3's part) is left out; the first part's closing lines and the "Tatrāyaṃ anusāsanī"
+verses after the Dutiyapārājikavaṇṇanā are page 3's 'end' (a reading: they stand after that rule's closing line).
+Every label carries its citation: "Samantapāsādikā, Pārājikakaṇḍa-aṭṭhakathā, Paṭhamapārājikavaṇṇanā §24" (a
+pārājika named by its own closing line "Paṭhamapārājikavaṇṇanā niṭṭhitā.", the others by their headings),
+"Samantapāsādikā, Ganthārambhakathā", "…, Bāhiranidānakathā", "…, <name>, the opening / the close". It stops if a
+heading is not found once or out of order, a number lies outside its page's CST range or out of order, or the
+front matter is not where it was read. `comm_head('prj', …)`; `add_sources_vin.COMM_BOOK['prj']`
+"Pārājikakaṇḍa-aṭṭhakathā". **This book's keys:** the commentary `SPR<page>_<k>`, the text `PRJ<page>_<§>_PRJ<page>`.
+
+**Checked.** Every non-empty line of `vin01a` is in exactly one of the 22 pages' parts, except its 63 headings and the
+two parts' front matter (counted by script: nothing missing, nothing twice); labels per page: 23 + gantha, nidana;
+54, 60, 22 … ; every label within its page's CST range. A dry copy of three test quotes (pages 1, 2, 22) gave the
+expected text and citations. `add_sources_vin.py --check`: every quote of bhi and pct copied exactly.
+`check_site` BAD 0 (37 pages); `plant_test --pages=pct:12,bhi:15` 14 of 14 caught.
+
+**New source errors.** None.
+
+**For the owner.** Nothing new on the site. `autopilot` still holds the whole Bhikkhunīvibhaṅga and Pācittiyapāḷi
+for your merge into `main`.
+
+**Next.** `prj`, step `text`, part 1: pages 1–6 (the flagged rows listed under text setup part 1).
