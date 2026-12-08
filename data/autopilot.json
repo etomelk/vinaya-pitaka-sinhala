@@ -20,5 +20,7 @@
  ],
  "status": "running",
  "note": "2026-12-08: pct text setup done: vin02m1's heading \"Pācittiyapāḷi\" confirmed (4 chapters, §1–655); plan, bjt_plan and bjt_start written (12 pages: the Pācittiya's nine vaggas, the Pāṭidesanīya, the Sekhiya, the Adhikaraṇasamathā, which Buddha Jayanthi gives without a heading after the Sekhiya's closing line); cst_vin, bjt_vin, align_vin, check_site and vin_text extended, the Bhikkhunīvibhaṅga's data unchanged; trial build of all 12 pages (not committed): check_site BAD 0, plant_test 62 of 62, no overflow; CST-028–031 logged. Page 1 has 8,719 words and counts as two. Next: text part 1, pages 1–5: read every flagged row and every row of two CST paragraphs (listed in AUTOPILOT_LOG.md) in both Pāli texts, record them in tools/tr_spec.py, add the pages to built.",
- "lock": null
+ "lock": {
+  "since": "2026-12-08T10:42:02Z"
+ }
 }
