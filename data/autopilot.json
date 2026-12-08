@@ -21,5 +21,7 @@
  ],
  "status": "running",
  "note": "2026-12-08: pct text part 3 done: page 12 (the Adhikaraṇasamathā, §655) built, so all 12 pages have their text; read whole in both Pāli texts though nothing was flagged; check_site BAD 0 (34 pages), plant_test 7 of 7 on page 12, no overflow; TLK-007 logged. Next: the hand-written parts, pages 1–6.",
- "lock": null
+ "lock": {
+  "since": "2026-12-08T12:11:55Z"
+ }
 }
