@@ -216,3 +216,32 @@ tipitaka.lk.json` is new.
 **For the owner.** Nothing to decide. Pages 2–13 are on `autopilot` with their texts only.
 
 **Next.** `bhi`, step `text`, part 3: pages 14–15; then the hand-written parts.
+
+## 2026-12-08 — Bhikkhunīvibhaṅga: text, part 3 (pages 14–15 built; the book's text is complete)
+
+**Sources.** tipitaka-xml 6e7f625, tipitaka.lk 8961e64 (unchanged). The data of pages 1–13 regenerated: no change.
+
+**Built.** `site/bhi/vagga-14.html`, the Sekhiyakaṇḍa (§1240–1241, two rows, 339 words of Pāli: the first and the
+last sekhiya under CST's vagga titles "1. Parimaṇḍalavaggo" and "7. Pādukavaggo", the rest in short in both sources),
+and `site/bhi/vagga-15.html`, the Adhikaraṇasamathā (§1242, one row, with the recitation's closing formula, the
+summary of the whole recitation and the closing lines of the Bhikkhunīvibhaṅga and the Pācittiyapāḷi), with the
+computed ledes; contents and home page. All 15 pages of the book now have their text.
+
+**Line-up.** Nothing flagged (likeness 0.97 and 0.96; 0.99). Both pages were still read whole in both Pāli texts
+(`tools/align_view.py --full`; recorded as a comment in `tools/tr_spec.py`): §1240 = Buddha Jayanthi's six entries,
+§1241 = its eleven (ending 0.75: CST "Pannarasamasikkhāpadaṃ niṭṭhitaṃ.", Buddha Jayanthi "Paṇṇarasamasikkhāpadaṃ.";
+CST gives "Atha kho bhagavā…pe…" in short where Buddha Jayanthi writes the clause out), §1242 = its two. Closing
+blocks: on page 14 CST has the vagga's closing line "Pādukavaggo sattamo." and Buddha Jayanthi none (each shown as
+given); on page 15 the same five lines in both. No join, shift or note.
+
+**Checks.** `check_site` BAD 0 (20 pages). `plant_test --pages=bhi:14,bhi:15`: 17 of 17 planted errors caught (on
+these pages of two rows and one row the plants with no place are skipped: two rows swapped on both; on page 15 also
+the anchor, bold and rule-heading plants; the footnote plant on both, the book's Sinhala having no footnote).
+Playwright, pages 14 and 15 at 1280 and 390 px: no horizontal overflow; both looked at.
+
+**New source errors.** None.
+
+**For the owner.** Nothing to decide. Pages 2–15 are on `autopilot` with their texts only (no English introductions,
+notes or guides yet); merging can wait until the book is finished.
+
+**Next.** `bhi`, step `parts`, part 1: the hand-written parts of pages 2–7.

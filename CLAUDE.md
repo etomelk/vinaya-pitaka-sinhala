@@ -82,6 +82,11 @@ below).
   id "4. 9. 8-10." (one id over three rules) is now read as an id (`bjt_vin.ID`, `check_site.ID`). `check_site` BAD 0
   (18 pages), `plant_test` 44 of 44 on pages 8, 9, 12, 13; no overflow at 1280 and 390 px. TLK-001–003 logged (all in
   Buddha Jayanthi's Pāli, which the pages do not show). Next: the text of pages 14–15.
+- **Bhikkhunīvibhaṅga: text done 2026-12-08** (autopilot): pages 14–15, the Sekhiyakaṇḍa (§1240–1241, two rows) and
+  the Adhikaraṇasamathā (§1242, one row, with the book's closing lines), so all 15 pages are built. Nothing flagged;
+  both read whole in both Pāli texts all the same (a comment in `tools/tr_spec.py`). `check_site` BAD 0 (20 pages),
+  `plant_test` 17 of 17 on pages 14, 15; no overflow at 1280 and 390 px. No new source errors. Next: the hand-written
+  parts, pages 2–7.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -248,5 +253,6 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
 ## Next
 
 1. The owner merges `autopilot` into `main` when he wants its pages published.
-2. The autopilot: the Bhikkhunīvibhaṅga's text, pages 14–15 (pages 1–13 are built), and on through the sets.
+2. The autopilot: the Bhikkhunīvibhaṅga's hand-written parts (its text is done, all 15 pages), then its guides and
+   maps, and on through the sets.
 3. Source errors waiting: CST-001–003, TLK-001–003.

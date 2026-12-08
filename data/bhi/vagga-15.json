@@ -1,0 +1,131 @@
+{
+ "book": "bhi",
+ "n": 15,
+ "cst": "vin02m1",
+ "cst_head": "7. Adhikaraṇasamathā (bhikkhunīvibhaṅgo)",
+ "name": "Adhikaraṇasamathā",
+ "labels": [
+  "1242"
+ ],
+ "plk_file": null,
+ "bjt_file": [
+  "vp-pct-2-4.json"
+ ],
+ "bjt_pali_title": "7. අධිකරණසමථා",
+ "bjt_si_title": "7. අධිකරණසමථ",
+ "bjt_page": 382,
+ "rows": [
+  {
+   "labels": [
+    "1242"
+   ],
+   "likeness": [
+    0.99
+   ],
+   "edges": [
+    0.97,
+    0.97
+   ],
+   "cst": [
+    {
+     "label": "1242",
+     "stanzas": [
+      [
+       [
+        "centre",
+        "Ime kho panāyyāyo satta adhikaraṇasamathā"
+       ]
+      ],
+      [
+       [
+        "centre",
+        "Dhammā uddesaṃ āgacchanti."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Uppannuppannānaṃ adhikaraṇānaṃ samathāya vūpasamāya sammukhāvinayo dātabbo, sativinayo dātabbo, amūḷhavinayo dātabbo, paṭiññāya kāretabbaṃ, yebhuyyasikā, tassapāpiyasikā, tiṇavatthārakoti."
+       ]
+      ]
+     ],
+     "pts": [
+      "4.0351"
+     ]
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "ඉමෙ ඛො පනය්යායො සත්ත අධිකරණසමථා ධම්මා උද්දෙසං ආගච්ඡන්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "ආර්‍ය්‍යාවෙනි මේ සප්ත අධිකරණසමථධර්‍මයෝ උදෙසීමට පැමිණෙත්."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "1. උප්පන්නුප්පන්නානං අධිකරණානං සමථාය වූපසමාය සම්මුඛාවිනයො දාතබ්බො, සතිවිනයො දාතබ්බො, අමූළ්හවිනයො දාතබ්බො, පටිඤ්ඤාය කාරෙතබ්බං, යෙභුය්යසිකා, තස්සපාපිය්යසිකා, තිණවත්ථාරකොති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. උපනුපන් (විවාදාදී) අධිකරණයන්ගේ ශමනය පිණිස ව්‍යුපශමය පිණිස සම්මුඛාවිනය දියයුත්තේ යැ. සතිවිනය දියයුත්තේ යැ, අමූළ්හවිනය දියයුත්තේ යැ. ප්‍රතිඥායෙන් කරවිය යුතුයැ, යේභුය්‍යසිකායැ, තස්සපාපිය්‍යසිකා යැ, තිණවත්‍ථාරක යි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  }
+ ],
+ "end": {
+  "pali": [
+   "Uddiṭṭhā kho, ayyāyo, satta adhikaraṇasamathā dhammā. Tatthāyyāyo pucchāmi – ‘‘kaccittha parisuddhā’’? Dutiyampi pucchāmi – ‘‘kaccittha parisuddhā’’? Tatiyampi pucchāmi – ‘‘kaccittha parisuddhā’’? Parisuddhetthāyyāyo, tasmā tuṇhī, evametaṃ dhārayāmīti.",
+   "Adhikaraṇasamathā niṭṭhitā.",
+   "Uddiṭṭhaṃ kho, ayyāyo, nidānaṃ. Uddiṭṭhā aṭṭha pārājikā dhammā. Uddiṭṭhā sattarasa saṅghādisesā dhammā. Uddiṭṭhā tiṃsa nissaggiyā pācittiyā dhammā. Uddiṭṭhā chasaṭṭhisatā pācittiyā dhammā. Uddiṭṭhā aṭṭha pāṭidesanīyā dhammā. Uddiṭṭhā sekhiyā dhammā. Uddiṭṭhā satta adhikaraṇasamathā dhammā. Ettakaṃ tassa bhagavato suttāgataṃ suttapariyāpannaṃ anvaddhamāsaṃ uddesaṃ āgacchati. Tattha sabbāheva samaggāhi sammodamānāhi avivadamānāhi sikkhitabbanti.",
+   "Bhikkhunivibhaṅgo niṭṭhito.",
+   "Pācittiyapāḷi niṭṭhitā."
+  ],
+  "apz": [],
+  "bjt": [
+   {
+    "type": "paragraph",
+    "text": "2. ආර්‍ය්‍යාවරුනි සප්ත අධිකරණසමථ ධර්‍මයෝ උදෙසන ලදහ. එහිලා ආර්‍ය්‍යාවන් පුළුවුස්මි. කිම පිරිසුදු වවුද? දෙවනවට ද පුළුවුස්මි, කිම පිරිසුදු වවුද? තෙවනවට ද පුළුවුස්මි, කිම පිරිසුදුවවු ද? මෙහිලා ආර්‍ය්‍යාවෝ පරිශුද්ධයහ. එහෙයින් තූෂ්ණීම්භූතයහ. තෙල කරුණ මෙසේ දරමි යි."
+   },
+   {
+    "type": "centered",
+    "text": "අධිකරණසමථයෝ නිමියාහුයි."
+   },
+   {
+    "type": "paragraph",
+    "text": "3. ආර්‍ය්‍යාවෙනි නිදානය උදෙසන ලදී. අෂ්ට පාරාජික ධර්‍මයෝ උදෙසන ලදහ, සතළොස් සඟවෙසෙස් දහම්හු උදෙසන ලදහ. තිස් නිසැඟි පචිති දහම්හු උදෙසන ලදහ. එකසියසසැටක් පචිති දහම්හු උදෙසන ලදහ. අට පිළිදෙස්නී දහම්හු උදෙසන ලදහ. සේඛිය දහම්හු උදෙසන ලදහ. සත් අධිකරණ සමථ දහම්හු උදෙසන ලදහ. ඒ භාග්‍යවතුන් වහන්සේගේ සූත්‍ර සංඛ්‍යාත භික්‍ෂුණී විභඞ්ගයෙහි ආවාවූ භික්‍ෂුණීවිභඞ්ගට ඇතුළත් වූ මෙතෙක් ශික්‍ෂාවෝ අඩමසක් පාසා උදෙසීමට පැමිණෙත්. සමඟ වූ සතුටුවන විවාද නො කරන හැමදෙනා විසින් මැ මෙහිලා හික්මිය යුතු යි."
+   },
+   {
+    "type": "centered",
+    "text": "භික්‍ෂුණී විභඞ්ගය නිමි."
+   },
+   {
+    "type": "centered",
+    "text": "පාචිත්තියපාළි නිමියා යැ."
+   }
+  ],
+  "bjt_notes": []
+ },
+ "report": {
+  "joined": [],
+  "low": []
+ }
+}

@@ -164,4 +164,14 @@ SPEC = {
         'read': {
             '1237': 'Ending only (0.5): Buddha Jayanthi’s last Pāli entry of the row ends with a sentence more, “Agilānā agilānasaññā dadhiṃ viññāpetvā bhuñjati āpatti pāṭidesanīyassa”, which is §1238’s first sentence and stands again at the head of its next entry; its Sinhala gives the sentence once, in the next entry (TLK-001). The entry cannot be divided, and the rest is one to one. No note on the row: the page shows Buddha Jayanthi’s Sinhala, which is one to one. Read 2026-12-08.',
         }},
+    # Pages 14 and 15: nothing flagged (likeness 0.97, 0.96; 0.99). Both read whole in both Pāli texts on 2026-12-08
+    # all the same: §1240 = Buddha Jayanthi's six entries (the introductory line, the first sekhiya's story, rule,
+    # explanation and non-offence clause; CST ends "…pe… (saṃkhittaṃ)", Buddha Jayanthi has "-pe-" inside the clause
+    # and no such word); §1241 = its eleven entries (the last sekhiya; ending 0.75: CST "Pannarasamasikkhāpadaṃ
+    # niṭṭhitaṃ.", Buddha Jayanthi "Paṇṇarasamasikkhāpadaṃ."; CST abbreviates "Atha kho bhagavā…pe…" where Buddha
+    # Jayanthi writes the clause out); §1242 = its two entries (the introductory line and the seven settlements).
+    # The closing blocks: page 14 CST has the vagga's closing line "Pādukavaggo sattamo.", Buddha Jayanthi none;
+    # page 15 the same five lines in both. No join, shift or note.
+    ('bhi', 14): {'read': {}},
+    ('bhi', 15): {'read': {}},
 }

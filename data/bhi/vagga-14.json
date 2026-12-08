@@ -1,0 +1,451 @@
+{
+ "book": "bhi",
+ "n": 14,
+ "cst": "vin02m1",
+ "cst_head": "6. Sekhiyakaṇḍaṃ (bhikkhunīvibhaṅgo)",
+ "name": "Sekhiyakaṇḍaṃ",
+ "labels": [
+  "1240",
+  "1241"
+ ],
+ "plk_file": null,
+ "bjt_file": [
+  "vp-pct-2-4.json"
+ ],
+ "bjt_pali_title": "6. සෙඛියා",
+ "bjt_si_title": "6. සේඛියකාණ්ඩය",
+ "bjt_page": 378,
+ "rows": [
+  {
+   "labels": [
+    "1240"
+   ],
+   "likeness": [
+    0.97
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "1240",
+     "stanzas": [
+      [
+       [
+        "centre",
+        "Ime kho panāyyāyo sekhiyā"
+       ]
+      ],
+      [
+       [
+        "centre",
+        "Dhammā uddesaṃ āgacchanti."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Tena samayena buddho bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme. Tena kho pana samayena chabbaggiyā bhikkhuniyo puratopi pacchatopi olambentī nivāsenti. Manussā ujjhāyanti khiyyanti vipācenti – ‘‘kathañhi nāma bhikkhuniyo puratopi pacchatopi olambentī nivāsessanti, seyyathāpi gihiniyo kāmabhoginiyo’’ti! Assosuṃ kho bhikkhuniyo tesaṃ manussānaṃ ujjhāyantānaṃ khiyyantānaṃ vipācentānaṃ. Yā tā bhikkhuniyo appicchā…pe… tā ujjhāyanti khiyyanti vipācenti – ‘‘kathañhi nāma chabbaggiyā bhikkhuniyo puratopi pacchatopi olambentī nivāsessantī’’ti…pe… saccaṃ kira, bhikkhave, chabbaggiyā bhikkhuniyo puratopi pacchatopi olambentī nivāsentīti? ‘‘Saccaṃ, bhagavā’’ti. Vigarahi buddho bhagavā…pe… kathañhi nāma, bhikkhave, chabbaggiyā bhikkhuniyo puratopi pacchatopi olambentī nivāsessanti! Netaṃ, bhikkhave, appasannānaṃ vā pasādāya…pe… evañca pana, bhikkhave, bhikkhuniyo imaṃ sikkhāpadaṃ uddisantu –"
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "⟦‘‘Parimaṇḍalaṃ nivāsessāmīti sikkhā karaṇīyā’’⟧ti."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Parimaṇḍalaṃ nivāsetabbaṃ nābhimaṇḍalaṃ jāṇumaṇḍalaṃ paṭicchādentiyā. Yā anādariyaṃ paṭicca purato vā pacchato vā olambentī nivāseti, āpatti dukkaṭassa."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Anāpatti asañcicca, assatiyā, ajānantiyā, gilānāya, āpadāsu, ummattikāya, ādikammikāyāti…pe… (saṃkhittaṃ)."
+       ]
+      ]
+     ],
+     "pts": [
+      "4.0349"
+     ],
+     "title": "1. Parimaṇḍalavaggo"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "ඉමෙ ඛො පනාය්යායො සෙඛියාධම්මා උද්දෙසං ආගච්ඡන්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "ආර්‍ය්‍යාවෙනි මේ සේඛියධර්‍මයෝ උදෙසීමට පැමිණෙත්."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "1. තෙන සමයෙන බුද්ධො භගවා සාවත්ථියං විහරති ජෙතවනෙ අනාථපිණ්ඩිකස්ස ආරාමෙ. තෙන ඛො පන සමයෙන ඡබ්බග්ගියා භික්ඛුනියො පුරතොපි පච්ඡතොපි ඔලම්බෙන්තී{1} නිවාසෙන්ති. මනුස්සා උජ්ඣායන්ති ඛීයන්ති විපාචෙන්ති: – “කථං හි නාම භික්ඛුනියො පුරතොපි පච්ඡතොපි ඔලම්බෙන්තී නිවාසෙස්සන්ති, සෙය්යථාපි ගිහිනියො කාමභොගිනියො”ති. අස්සොසුං ඛො භික්ඛුනියො තෙසං මනුස්සානං උජ්ඣායන්තානං ඛිය්යන්තානං විපාචෙන්තානං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. එසමයෙහි භාග්‍යවත් බුදුහු සැවැතැ ජේතවන නම් අනේපිඬු සිටුහුගේ අරම්හි වැඩැ වෙසෙති. එසමයෙහි සවග මෙහෙණෝ ඉදිරිපසිනුදු පසුපසිනුදු එල්වමින් හඳිත්. මිනිස්සු ලමුකොට සිතති නුගුණ පවසති දොස් පතුරුවත්. කෙසේ නම් මෙහෙණෝ කාමභෝගී ගිහියන් මෙන් ඉදිරිපසිනුදු පසුපසිනුදු එල්වමින් හැන්දාහුදැයි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "2. යා තා භික්ඛුනියො අප්පිච්ඡා -පෙ- තා උජ්ඣායන්ති ඛීයන්ති විපාචෙන්ති: “කථං හි නාම ඡබ්බග්ගියා භික්ඛුනියො පුරතොපි පච්ඡතොපි ඔලම්බෙන්තී නිවාසෙස්සන්තීති -පෙ- සච්චං කිර භික්ඛවෙ ඡබ්බග්ගියා භික්ඛුනියො පුරතොපි පච්ඡතොපි ඔලම්බෙන්තී නිවාසෙන්තීති. සච්චං භගවා. විගරහි බුද්ධො භගවා -පෙ- කථං හි නාම භික්ඛවෙ ඡබ්බග්ගියා භික්ඛුනියො පුරතොපි පච්ඡතොපි ඔලම්බෙන්ති නිවාසෙස්සන්ති. නෙතං භික්ඛවෙ අප්පසන්නානං වා පසාදාය -පෙ- එවඤ්ච පන භික්ඛවෙ භික්ඛුනියො ඉමං සික්ඛාපදං උද්දිසන්තු."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. භික්‍ෂුණීහු ලමුකොට සිතන නුගුණපවසන දොස්පතුරුවන ඒ මිනිසුන්ගේ (අකීර්ති ශබ්දය) ඇසූහු. යම් ඒ මෙහෙණ කෙනෙක් අපිස්වූවෝ ... ඔහු ලමුකොට සිතති, නුගුණ පවසති, දොස් පතුරුවත්: “කෙසේ නම් සවග මෙහෙණෝ ඉදිරිපසිනුදු පසුපසිනුදු එල්වමින් හැන්දාහුදැයි ... සැබෑද මහණෙනි, සවග මෙහෙණෝ ඉදිරිපසුනුදු පසුපසිනුදු එල්වමින් හඳිත්දැයි. සැබැවැ භාග්‍යවතුන් වහන්ස. භාග්‍යවත් බුදුහු ගැරහූ ... කෙසේ නම් මහණෙනි සවග මෙහෙණෝ ඉදිරිපසිනුදු පසුපසිනුදු එල්වමින් හැන්දාහුද? මහණෙනි මෙය අප්‍රසන්නයන්ගේ ප්‍රසාදය පිණිස හෝ නොවෙයි ... මහණෙනි මෙසේ මේ සිකපදය ද මෙහෙණෝ උදෙසත්වා."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "පරිමණ්ඩලං නිවාසෙස්සාමීති සික්ඛා කරණීයාති."
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "පිරිමඬුලු කොට හඳින්නෙමියි හික්මිය යුතු යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "3",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "3. පරිමණ්ඩලං නිවාසෙතබ්බං නාභිමණ්ඩලං ජාණුමණ්ඩලං පටිච්ඡාදෙන්තියා. යා අනාදරියං පටිච්ච පුරතො වා පච්ඡතො වා ඔලම්බෙන්තී නිවාසෙති ආපත්ති දුක්කටස්ස."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "3. නැබමඬල දණමඬල වසන්නිය විසින් පිරිමඬුලු කොට හැන්ද යුතුයි. යම් මෙහෙණක් අනාදරිය පිණිස ඉදිරිපසින් හෝ පසුපසින් හෝ එල්වමින් හඳී නම් දුකුළා ඇවැත් වෙයි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**අනාපත්ති**: අසඤ්චිච්ච, අසතියා, අජානන්තියා, ගිලානාය ආපදාසු -පෙ- උම්මත්තිකාය ආදිකම්මිකායාති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**අනාපත්ති**: නො සිතා කරන්නියට, නො සිහියෙන් කරන්නියට, නො දන්නියට, ගිලනහට, ආපදායෙහි ... උමතුඇතියාහට, ආදිකම්මිකාවට ඇවැත් නැති."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1241"
+   ],
+   "likeness": [
+    0.96
+   ],
+   "edges": [
+    1.0,
+    0.75
+   ],
+   "cst": [
+    {
+     "label": "1241",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Tena samayena buddho bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme. Tena kho pana samayena chabbaggiyā bhikkhuniyo udake uccārampi passāvampi kheḷampi karonti. Manussā ujjhāyanti khiyyanti vipācenti – ‘‘kathañhi nāma bhikkhuniyo udake uccārampi passāvampi kheḷampi karissanti, seyyathāpi gihiniyo kāmabhoginiyo’’ti! Assosuṃ kho bhikkhuniyo tesaṃ manussānaṃ ujjhāyantānaṃ khiyyantānaṃ vipācentānaṃ. Yā tā bhikkhuniyo appicchā, tā ujjhāyanti khiyyanti vipācenti – ‘‘kathañhi nāma chabbaggiyā bhikkhuniyo udake uccārampi passāvampi kheḷampi karissantī’’ti! Atha kho bhikkhuniyo bhikkhūnaṃ etamatthaṃ ārocesuṃ. Bhikkhū (ye te bhikkhū…pe… (?)) bhagavato etamatthaṃ ārocesuṃ. Atha kho bhagavā…pe… bhikkhū paṭipucchi – ‘‘saccaṃ kira, bhikkhave, chabbaggiyā bhikkhuniyo udake uccārampi passāvampi kheḷampi karontī’’ti? ‘‘Saccaṃ, bhagavā’’ti. Vigarahi buddho bhagavā…pe… kathañhi nāma, bhikkhave, chabbaggiyā bhikkhuniyo udake uccārampi passāvampi kheḷampi karissanti! Netaṃ, bhikkhave, appasannānaṃ vā pasādāya…pe… evañca pana, bhikkhave, bhikkhuniyo imaṃ sikkhāpadaṃ uddisantu –"
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "⟦‘‘Na udake uccāraṃ vā passāvaṃ vā kheḷaṃ vā karissāmīti sikkhā karaṇīyā’’⟧ti."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Evañcidaṃ bhagavatā bhikkhunīnaṃ sikkhāpadaṃ paññattaṃ hoti."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Tena kho pana samayena gilānā bhikkhuniyo udake uccārampi passāvampi kheḷampi kātuṃ kukkuccāyanti. Bhagavato etamatthaṃ ārocesuṃ…pe… anujānāmi, bhikkhave, gilānāya bhikkhuniyā udake uccārampi passāvampi kheḷampi kātuṃ. Evañca pana, bhikkhave, bhikkhuniyo imaṃ sikkhāpadaṃ uddisantu –"
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "⟦‘‘Na udake agilānā uccāraṃ vā passāvaṃ vā kheḷaṃ vā karissāmīti sikkhā karaṇīyā’’⟧ti."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Na udake agilānāya uccāro vā passāvo vā kheḷo vā kātabbo. Yā anādariyaṃ paṭicca udake agilānā uccāraṃ vā passāvaṃ vā kheḷaṃ vā karoti, āpatti dukkaṭassa."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Anāpatti asañcicca, assatiyā, ajānantiyā, gilānāya, thale kato udakaṃ ottharati, āpadāsu, ummattikāya, khittacittāya, vedanāṭṭāya, ādikammikāyāti."
+       ]
+      ],
+      [
+       [
+        "centre",
+        "Pannarasamasikkhāpadaṃ niṭṭhitaṃ."
+       ]
+      ]
+     ],
+     "pts": [
+      "4.0350"
+     ],
+     "title": "7. Pādukavaggo"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "1. තෙන සමයෙන බුද්ධො භගවා **සාවත්ථියං** විහරති **ජෙතවනෙ** අනාථපිණ්ඩිකස්ස ආරාමෙ. තෙන ඛො පන සමයෙන ඡබ්බග්ගියා භික්ඛුනියො උදකෙ උච්චාරම්පි පස්සාවම්පි ඛෙළම්පි කරොන්ති. මනුස්සා උජ්ඣායන්ති ඛීයන්ති විපාචෙන්ති, “කථං හි නාම භික්ඛුනියො උදකෙ උච්චාරම්පි පස්සාවම්පි ඛෙළම්පි කරිස්සන්ති සෙය්යථාපි ගිහීකාමභොගිනියො”ති.{1}"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. එසමයෙහි භාග්‍යවත් බුදුහු **සැවැතැ** **ජේතවන** නම් අනේපිඬු සිටුහුගේ අරම්හි වැඩැ වෙසෙති. එසමයෙහි සවග මෙහෙණෝ කාමභෝගී ගිහියන් මෙන් දියෙහි මහදියටනු ද සුළුදියටනු ද කෙළගැසීම ද කෙරෙත්. මිනිස්සු ලමුකොට සිතති, නුගුණ පවසති, දොස් පතුරුවත්: “කෙසේ නම් මෙහෙණෝ දියෙහි මහදියටනු ද සුළුදියටනු ද කෙළගැසීම ද කොළෝදැ”යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "අස්සොසුං ඛො භික්ඛුනියො තෙසං මනුස්සානං උජ්ඣායන්තානං ඛීයන්තානං විපාචෙන්තානං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "භික්‍ෂුණීහු ලමු කොට සිතන නුගුණ පවසන දොස් පතුරුවන ඒ මිනිසුන්ගේ (අකීර්ති ශබ්දය) ඇසූහු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "2. යා තා භික්ඛුනියො අප්පිච්ඡා -පෙ- තා උජ්ඣායන්ති ඛීයන්ති විපාචෙන්ති, “කථං හි නාම ඡබ්බග්ගියා භික්ඛුනියො උදකෙ උච්චාරම්පි පස්සාවම්පි ඛෙළම්පි කරිස්සන්තී”ති. අථ ඛො භික්ඛුනියො භික්ඛූනං එතමත්ථං ආරොචෙසුං. භික්ඛූ භගවතො එතමත්ථං ආරොචෙසුං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. යම් ඒ මෙහෙණ කෙනෙක් අපිස්වූවෝ ... ඔහු ලමුකොට සිතති, නුගුණ පවසති, දොස් පතුරුවත්: “කෙසේ නම් සවග මෙහෙණෝ දියෙහි මහදියටනු ද සුළුදියටනු ද කෙළගැසීම ද කොළෝ දැයි. එකල්හි මෙහෙණෝ මහණුන්හට තෙල කරුණ ඇරොජූහු. මහණහු තෙල කරුණ භාග්‍යවතුන්හට සැලකළහ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "3",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "3. අථ ඛො භගවා එතස්මිං නිදානෙ එතස්මිං පකරණෙ ධම්මිං කථං කත්වා භික්ඛුසංඝං සන්නිපාතාපෙත්වා භික්ඛූ පටිපුච්ඡි, සච්චං කිර භික්ඛවෙ ඡබ්බග්ගියා භික්ඛුනියො උදකෙ උච්චාරම්පි පස්සාවම්පි ඛෙළම්පි කරොන්තීති. සච්චං භගවා. විගරහි බුද්ධො භගවා -පෙ- කථං හි නාම භික්ඛවෙ ඡබ්බග්ගියා භික්ඛුනියො උදකෙ උච්චාරම්පි පස්සාවම්පි ඛෙළම්පි කරිස්සන්ති. නෙතං භික්ඛවෙ අප්පසන්නානං වා පසාදාය -පෙ- එවඤ්ච පන භික්ඛවෙ භික්ඛුනියො ඉමං සික්ඛාපදං උද්දිසන්තු."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "3. එකල්හි භාග්‍යවතුන් වහන්සේ මේ කරුණෙහිලා මේ අවසරයෙහිලා බික්සඟන රැස්කරවා දැහැමි කථා කොට මහණුන් පුළුවුත් සේක. සැබෑද මහණෙනි, සවග මෙහෙණෝ දියෙහි මහදියටනු ද සුළුදියටනු ද කෙළගැසීම ද කෙරෙත්දැ යි. සැබැවැ භාග්‍යවතුන් වහන්ස. භාග්‍යවත් බුදුහු ගැරහූ ... “කෙසේ නම් මහණෙනි සවග මෙහෙණෝ දියෙහි මහදියටනු ද සුළුදියටනු ද කෙළගැසීම ද කොළෝ දැයි. මහණෙනි මෙය අප්‍රසන්නයන්ගේ ප්‍රසාදය පිණිස හෝ නොවෙයි. … මෙසේ ද මහණෙනි මෙහෙණෝ මේ සිකපදය උදෙසත්වා."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**න උදකෙ උච්චාරං වා පස්සාවං වා ඛෙළං වා කරිස්සාමීති සික්ඛා කරණීයාති**."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**දියෙහි මහදියටනු හෝ සුළුදියටනු හෝ කෙළගැසීම හෝ නොකරන්නෙමි යි හික්මිය යුතු යි.**"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "එවඤ්චිදං භගවතා භික්ඛුනීනං සික්ඛාපදං පඤ්ඤත්තං හොති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "මෙසේත් වනාහි භාග්‍යවතුන් විසින් මේ සිකපදය මෙහෙණන්හට පනවන ලද්දේ වෙයි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "4",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "4. තෙන ඛො පන සමයෙන ගිලානා භික්ඛුනියො උදකෙ උච්චාරම්පි පස්සාවම්පි ඛෙළම්පි කාතුං කුක්කුච්චායන්ති. භගවතො එතමත්ථං ආරොචෙසුං -පෙ- “අනුජානාමි භික්ඛවෙ ගිලානාය භික්ඛුනියා උදකෙ උච්චාරම්පි පස්සාවම්පි ඛෙළම්පි කාතුං”. එවඤ්ච පන භික්ඛවෙ භික්ඛුනියො ඉමං සික්ඛාපදං උද්දිසන්තු."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "4. එසමයෙහි ගිලන් වූ මෙහෙණෝ දියෙහි මහදියටනුද සුළුදියටනුද කෙළගැසීම ද කරන්නට කුකුසත්. තෙල කරුණ භාග්‍යවතුන්හට සැලකළහ ... මහණෙනි ගිලන් මෙහෙණහට දියෙහි මහදියටනු ද සුළුදියටනු ද කෙළගැසීම ද කරන්නට අනුදනිමි. මෙසේද මහණෙනි මෙහෙණෝ මේ සිකපදය උදෙසත්වා."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**න උදකෙ අගිලානා උච්චාරං වා පස්සාවං වා ඛෙළං වා කරිස්සාමීති සික්ඛා කරණීයාති.**"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**නො ගිලන්වැ දියෙහි මහදියටනු හෝ සුළුදියටනු හෝ කෙළගැසීම හෝ නොකරන්නෙමි යි හික්මිය යුතු යි.**"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "5",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "5. න උදකෙ අගිලානාය උච්චාරො වා පස්සාවො වා ඛෙළො වා කාතබ්බො. යා අනාදරියං පටිච්ච උදකෙ අගිලානා උච්චාරං වා පස්සාවං වා ඛෙළං වා කරොති ආපත්ති දුක්කටස්ස."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "5. නො ගිලන විසින් දියෙහි මහදියටනු හෝ සුළුදියටනු හෝ කෙළගැසීම හෝ නොකළ යුතු යි. යම් මෙහෙණක් අනාදරිය පිණිස නොගිලන්වැ දියෙහි මහදියටනු හෝ සුළුදියටනු හෝ කෙළගැසීම හෝ කරා නම් දුකුළා ඇවැත් වේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**අනාපත්ති**: අසඤ්චිච්ච අසතියා අජානන්තියා ගිලානාය ථලෙකතො උදකං ඔත්ථරති, ආපදාසු උම්මත්තිකාය ඛිත්තචිත්තාය වෙදනට්ටාය ආදිකම්මිකායාති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**අනාපත්ති**: නොසිතා කරන්නියට, නො සිහියෙන් කරන්නියට, නො දන්නියට, ගිලනහට, ගොඩබිම කරන ලද්ද දියටබැසයේ නම්, ආපදායෙහි, උමතුඇතියාට, විසුරුණු සිත් ඇතියාට, වේදනායෙන් පෙළුණියට, ආදිකම්මිකාවට ඇවැත් නැති."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "පණ්ණරසමසික්ඛාපදං."
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "පසළොස්වනු සිකපද යි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  }
+ ],
+ "end": {
+  "pali": [
+   "Pādukavaggo sattamo.",
+   "Uddiṭṭhā kho, ayyāyo, sekhiyā dhammā. Tatthāyyāyo pucchāmi – ‘‘kaccittha parisuddhā’’? Dutiyampi pucchāmi – ‘‘kaccittha parisuddhā’’? Tatiyampi pucchāmi – ‘‘kaccittha parisuddhā’’? Parisuddhetthāyyāyo, tasmā tuṇhī, evametaṃ dhārayāmīti.",
+   "Sekhiyakaṇḍaṃ niṭṭhitaṃ."
+  ],
+  "apz": [],
+  "bjt": [
+   {
+    "type": "paragraph",
+    "text": "ආර්‍ය්‍යාවෙනි සේඛියධර්‍මයෝ උදෙසන ලදහ. එහිලා ආර්‍ය්‍යාවන් පුළුවුස්මි. කිම පිරිසුදු වවුද? දෙවනවට ද පුළුවුස්මි, කිම පිරිසුදු වවුද? තෙවනවට ද පුළුවුස්මි, කිම පිරිසුදුවවු ද? මෙහිලා ආර්‍ය්‍යාවෝ පරිශුද්ධයහ. එහෙයින් තූෂ්ණීම්භූතයහ. තෙල කරුණ මෙසේ දරමි යි."
+   },
+   {
+    "type": "centered",
+    "text": "සේඛිය ශික්‍ෂා නිමි."
+   }
+  ],
+  "bjt_notes": []
+ },
+ "report": {
+  "joined": [],
+  "low": []
+ }
+}
