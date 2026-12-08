@@ -17,5 +17,7 @@
  ],
  "status": "running",
  "note": "2026-12-08: text part 2 done, pages 8-13 built (check_site BAD 0). Next: text part 3, pages 14-15 (the Sekhiyakaṇḍa and the Adhikaraṇasamathā; the setup's trial flagged nothing on them, lowest likeness 0.96 and 0.99); when they pass, the book's text is done and the step becomes 'parts' (hand-written parts, pages 2-7 first; pages 14-15 have no commentary part of their own, see AUTOPILOT_LOG.md 2026-12-08, first entry).",
- "lock": null
+ "lock": {
+  "since": "2026-12-08T05:12:09Z"
+ }
 }
