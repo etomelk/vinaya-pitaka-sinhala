@@ -84,25 +84,45 @@ class Page(HTMLParser):
 def cst_chapter(book, n):
     """The chapter's lines from cstall (not through cst_vin's units): [(label or None, text)], and the XML's bold count."""
     cfg = BOOKS[book]
-    C = cst_vin.chapters(book)                      # only the chapter headings are taken from here
-    k = cfg['plan'][n - 1][1]
+    C = cst_vin.chapters(book)                      # only the chapter headings and vagga titles are taken from here
+    plan = cfg['plan'][n - 1]
+    k = plan[1]
     head = C[k - 1][0]
     nxt = C[k][0] if k < len(C) else None
     L = cstq_lines.lines(cfg['cst'])
     hs = [i for i, x in enumerate(L) if x == head]
     if len(hs) != 1:
         return None, f'the heading "{head}" stands {len(hs)} times in cstall/{cfg["cst"]}.txt'
-    j = len(L)
+    i0, j = hs[0], len(L)
     if nxt is not None:
         js = [i for i, x in enumerate(L) if x == nxt and i > hs[0]]
         if not js: return None, f'no next heading "{nxt}" in cstall'
         j = js[0]
-    out = []
-    for x in L[hs[0] + 1:j]:
-        m = re.match(r'^(\d+(?:-\d+)?) \. (.*)$', x)
-        out.append((m.group(1), m.group(2)) if m else (None, x))
     raw = cst_vin.raw(cfg['cst'])
     a = raw.index('>' + H.escape(head, quote=False) + '</head>'); b = raw.index('>' + H.escape(nxt, quote=False) + '</head>', a) if nxt else len(raw)
+    if plan[0] == 'title':
+        # a vagga page: from the vagga's title (a line of its own in cstall, <p rend="title"> in the XML) to the next
+        # vagga's title or the kaṇḍa's end; the first vagga's title must be the kaṇḍa's first line
+        ts = [x[3] for x in C[k - 1][1] if x[1] == 'title']
+        t, tn = ts[plan[2] - 1], (ts[plan[2]] if plan[2] < len(ts) else None)
+        ii = [i for i in range(i0 + 1, j) if L[i] == t]
+        if len(ii) != 1: return None, f'the vagga title "{t}" stands {len(ii)} times in the chapter in cstall'
+        if plan[2] == 1 and ii[0] != i0 + 1: return None, f'text between the heading "{head}" and its first vagga title in cstall'
+        i0 = ii[0]
+        a = raw.index('<p rend="title">' + H.escape(t, quote=False) + '</p>', a)
+        if tn is not None:
+            jj = [i for i in range(i0 + 1, j) if L[i] == tn]
+            if len(jj) != 1: return None, f'the vagga title "{tn}" stands {len(jj)} times in the chapter in cstall'
+            j = jj[0]
+            b = raw.index('<p rend="title">' + H.escape(tn, quote=False) + '</p>', a + 1)
+    elif plan[0] != 'chapter':
+        return None, f'a page of kind {plan[0]} is not checked yet'
+    out = []
+    if j == len(L) and L and L[-1] == '':
+        j -= 1                                      # the file's last line break
+    for x in L[i0 + 1:j]:
+        m = re.match(r'^(\d+(?:-\d+)?) \. (.*)$', x)
+        out.append((m.group(1), m.group(2)) if m else (None, x))
     bold = len([m for m in re.finditer(r'<hi rend="bold">(.*?)</hi>', raw[a:b], re.S) if re.sub(r'<[^>]+>', '', m.group(1)).strip()])
     return (out, bold), None
 
@@ -118,12 +138,15 @@ def bjt_expected(bjt_dir, book, n):
             for a, b in zip(pg['pali']['entries'], pg['sinh']['entries']):
                 seq.append((a, b, pg['sinh'].get('footnotes', [])))
     hs = [i for i, (a, _, _) in enumerate(seq) if a['type'] == 'heading' and a.get('level') == lv]
-    out, kk, started = [], 0, False
+    out, kk, jj, started = [], 0, 0, False
     for a, b, fns in seq[hs[idx] + 1:]:
         if a['type'] == 'heading' and a.get('level', 0) >= lv: break
         if a['type'] == 'heading' and a.get('level') == 3:
-            kk += 1; continue
+            kk += 1; jj = 0; continue
         if kk != k: continue
+        if a['type'] == 'heading' and a.get('level') == 2:      # a vagga's heading: the page's own name, not in a row
+            jj += 1; continue
+        if j is not None and jj != j: continue
         at, bt = a.get('text', '').strip(), b.get('text', '')
         if a['type'] == 'centered' and ID.match(at): continue
         if not started and a['type'] == 'centered' and at.startswith('නමො තස්ස'): continue

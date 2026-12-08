@@ -19,7 +19,9 @@ from books import BOOKS
 import cst_vin, cstq_lines
 
 NUM = re.compile(r'^(\d+(?:-\d+)?) \. (.*)$')
-HEAD = re.compile(r'^\d+(?:-\d+)*\. \S*vaṇṇanā$')
+HEAD = re.compile(r'^(?:\d+(?:-\d+)*\. )?\S+vaṇṇanā$')   # a rule's heading; unnumbered in the bhikkhunīs' Nissaggiya and Pāṭidesanīya
+VAGGA = re.compile(r'^(\d+)\. \S+vaggo$')                  # a vagga's name, a line of its own ("7. Gabbhinivaggo")
+TRAILER = re.compile(r'^Samantapāsādikāya vinayasaṃvaṇṇanāya|niṭṭhit(ā|aṃ|o)\.$')
 SHORT_END = re.compile(r'^\S+\.$')                 # "Catutthapārājikaṃ.": a rule's own closing line
 
 def comm_head(book, head):
@@ -28,24 +30,55 @@ def comm_head(book, head):
         return head.replace('(bhikkhunīvibhaṅgo)', '(bhikkhunīvibhaṅgavaṇṇanā)')
     sys.exit(f'{book}: the commentary\'s chapter headings have not been read yet (tools/vin_text.py comm_head)')
 
+# The Bhikkhunīvibhaṅgavaṇṇanā (read 2026-12-08) has chapter headings for kaṇḍas 1–5 only. After the Pāṭidesanīya's
+# closing lines it has six verse lines that say the Sekhiyas and the Adhikaraṇasamathā are explained as in the
+# Mahāvibhaṅga and get no comment of their own: those lines are the whole part ('intro') of pages 14 and 15.
+BHI_LAST = '5. Pāṭidesanīyakaṇḍaṃ (bhikkhunīvibhaṅgavaṇṇanā)'
+BHI_END = 'Pāṭidesanīyakaṇḍaṃ niṭṭhitaṃ.'
+BHI_CLOSE = 'Samantapāsādikāya vinayasaṃvaṇṇanāya'
+
 def comm_part(book, n):
     cfg = BOOKS[book]
     C = cst_vin.chapters(book)
-    k = cfg['plan'][n - 1][1]
-    if cfg['plan'][n - 1][0] != 'chapter':
+    kind, k = cfg['plan'][n - 1][0], cfg['plan'][n - 1][1]
+    if kind not in ('chapter', 'title'):
         sys.exit(f'{book} {n}: the commentary of a page of this kind is not read yet')
     L = cstq_lines.lines(cfg['cst_a'])
+    if book == 'bhi' and k > 5:
+        i = L.index(BHI_LAST); a = L.index(BHI_END, i); b = L.index(BHI_CLOSE, a)
+        return {'parts': {'intro': '\n'.join(x for x in L[a + 1:b] if x.strip())}, 'rule': {}, 'order': ['intro'], 'head': None}
     h = comm_head(book, C[k - 1][0])
     hs = [i for i, x in enumerate(L) if x == h]
     if len(hs) != 1:
         sys.exit(f'{cfg["cst_a"]}: the heading "{h}" stands {len(hs)} times')
-    nxt = comm_head(book, C[k][0]) if k < len(C) else None
-    j = next((i for i in range(hs[0] + 1, len(L)) if L[i] == nxt), None) if nxt else len(L)
-    if j is None:
-        sys.exit(f'{cfg["cst_a"]}: no next heading "{nxt}"')
-    body = [x for x in L[hs[0] + 1:j] if x.strip()]
+    if book == 'bhi' and k == 5:
+        j = L.index(BHI_END, hs[0]) + 1
+    else:
+        nxt = comm_head(book, C[k][0]) if k < len(C) else None
+        j = next((i for i in range(hs[0] + 1, len(L)) if L[i] == nxt), None) if nxt else len(L)
+        if j is None:
+            sys.exit(f'{cfg["cst_a"]}: no next heading "{nxt}"')
+    i0 = hs[0]
+    if kind == 'title':
+        # a vagga page: from the vagga's name (a line of its own; the commentary's spelling may differ from the
+        # mūla's, "Gabbhinivaggo") to the next vagga's name or the kaṇḍa's end
+        v = cfg['plan'][n - 1][2]
+        vs = [i for i in range(i0 + 1, j) if VAGGA.match(L[i])]
+        if [int(VAGGA.match(L[i]).group(1)) for i in vs] != list(range(1, len(vs) + 1)) or v > len(vs):
+            sys.exit(f'{cfg["cst_a"]} {book} {n}: the vagga names are not numbered 1–{len(vs)} in order')
+        if vs[0] != i0 + 1:
+            sys.exit(f'{cfg["cst_a"]} {book} {n}: text before the first vagga name')
+        i0 = vs[v - 1]; j = vs[v] if v < len(vs) else j
+        h = L[i0]
+    body = [x for x in L[i0 + 1:j] if x.strip()]
+    if any(VAGGA.match(x) for x in body):
+        sys.exit(f'{cfg["cst_a"]} {book} {n}: a vagga name inside the page')
     ends = [i for i, x in enumerate(body) if SHORT_END.match(x) and not NUM.match(x)]
     cut = ends[-1] + 1 if ends else len(body)
+    nums = [i for i, x in enumerate(body) if NUM.match(x)]
+    tr = next((i for i, x in enumerate(body) if nums and i > nums[-1] and TRAILER.search(x)), None)
+    if tr is not None and tr < cut:
+        cut = tr                    # no rule's closing line after the last number (the Pāṭidesanīya): the trailer opens 'end'
     parts, rule, cur, cur_rule, order = {'intro': []}, {}, 'intro', None, ['intro']
     for x in body[:cut]:
         if HEAD.match(x):
@@ -60,6 +93,8 @@ def comm_part(book, n):
             if cur in parts:
                 sys.exit(f'{cfg["cst_a"]} {book} {n}: the number {cur} twice')
             parts[cur] = [m.group(2)]; rule[cur] = cur_rule; order.append(cur)
+        elif cur is None and order == ['intro']:
+            parts['intro'].append(x)    # the kaṇḍa's opening verses, where they stand after the first rule's heading
         elif cur is None:
             sys.exit(f'{cfg["cst_a"]} {book} {n}: text between a rule heading and its first number: {x[:50]}')
         else:

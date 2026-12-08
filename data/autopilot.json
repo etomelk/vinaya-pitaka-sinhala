@@ -1,35 +1,11 @@
 {
  "set": 1,
- "queue": [
-  "bhi",
-  "pct",
-  "prj",
-  "cv",
-  "mv",
-  "pv"
- ],
+ "queue": ["bhi", "pct", "prj", "cv", "mv", "pv"],
  "book": "bhi",
- "step": "text-setup",
- "part": null,
- "next_pages": [
-  2,
-  3,
-  4,
-  5,
-  6,
-  7,
-  8,
-  9,
-  10,
-  11,
-  12,
-  13,
-  14,
-  15
- ],
+ "step": "text",
+ "part": 1,
+ "next_pages": [2, 3, 4, 5, 6, 7],
  "status": "running",
- "note": "Written 2026-12-07 in the first conversation. Page 1 of bhi is finished (text, English parts, guides, master map, map of the notes). Next: the text setup of the rest of the Bhikkhunīvibhaṅga (pages 2-15).",
- "lock": {
-  "since": "2026-12-08T03:42:30Z"
- }
+ "note": "2026-12-08: the Bhikkhunīvibhaṅga's text setup is done (all 15 pages read by the tools; trial build BAD 0, not committed). Next: text part 1, pages 2-7 (then 8-13, then 14-15): read every flagged row with tools/align_view.py and record it in tools/tr_spec.py; the flags of the trial are listed in AUTOPILOT_LOG.md (2026-12-08).",
+ "lock": null
 }

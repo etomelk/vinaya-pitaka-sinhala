@@ -1,8 +1,8 @@
 """Plant one error of each kind in a copy of the site and expect tools/check_site.py to find every one.
 
   python3 tools/plant_test.py --bjt=<tipitaka.lk>/public/static/text      needs CST_ROMN, cstall/
-It works on the first built page of the first book that has one. Run it after any change to check_site.py, render.py
-or the readers; the count it prints ("N of N planted errors caught") goes into the log.
+It works on the first built page of the first book that has one, or on the pages named with --pages=bhi:4,bhi:12 (a
+text run plants in one page of each new kind). Run it after any change to check_site.py, render.py or the readers; the count it prints ("N of N planted errors caught") goes into the log.
 """
 import os, re, shutil, sys, tempfile
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -36,13 +36,10 @@ PLANTS = [
     ('a sister site named in the lede', lambda t: sub1(r'(<p class="lede">)', r'\1Khuddaka ', t)),
 ]
 
-if __name__ == '__main__':
-    bjt = next(a[6:] for a in sys.argv if a.startswith('--bjt='))
-    book = next(b for b in BUILD_ORDER if BOOKS[b]['built'])
-    rel = os.path.join(book, f'{BOOKS[book]["page"]}-{BOOKS[book]["built"][0]}.html')
-    base, _ = check_site.check_all(os.path.join(ROOT, 'site'), bjt)
-    if base:
-        sys.exit(f'the site itself has BAD {len(base)}: fix that first')
+def run(book, n, bjt):
+    """Plant every error in the page (book, n) in turn; returns (caught, total). A plant the page gives no place for
+    (a footnote where the Sinhala has none, two rows to swap on a page of one row) is skipped and said so."""
+    rel = os.path.join(book, f'{BOOKS[book]["page"]}-{n}.html')
     caught, total = 0, len(PLANTS)
     for name, f in PLANTS:
         tmp = tempfile.mkdtemp()
@@ -51,12 +48,33 @@ if __name__ == '__main__':
         t = open(p, encoding='utf-8').read()
         if name == 'a footnote dropped' and '<p class="fn">' not in t:
             print('skipped ' + name + ' (the page has no footnote in its Sinhala)'); total -= 1; shutil.rmtree(tmp); continue
-        u = f(t)
+        try:
+            u = f(t)
+        except (AssertionError, IndexError):
+            print('skipped ' + name + ' (the page has no place for it)'); total -= 1; shutil.rmtree(tmp); continue
         assert u != t, name
         open(p, 'w', encoding='utf-8').write(u)
         bad, _ = check_site.check_all(site, bjt)
         print(('caught ' if bad else 'MISSED ') + name + (': ' + bad[0][:110] if bad else ''))
         caught += bool(bad)
         shutil.rmtree(tmp)
+    return caught, total
+
+if __name__ == '__main__':
+    bjt = next(a[6:] for a in sys.argv if a.startswith('--bjt='))
+    base, _ = check_site.check_all(os.path.join(ROOT, 'site'), bjt)
+    if base:
+        sys.exit(f'the site itself has BAD {len(base)}: fix that first')
+    # --pages=bhi:4,bhi:12 plants in those pages; by default the first built page of the first book that has one
+    arg = next((a[8:] for a in sys.argv if a.startswith('--pages=')), None)
+    if arg:
+        pages = [(x.split(':')[0], int(x.split(':')[1])) for x in arg.split(',')]
+    else:
+        book = next(b for b in BUILD_ORDER if BOOKS[b]['built'])
+        pages = [(book, BOOKS[book]['built'][0])]
+    caught = total = 0
+    for book, n in pages:
+        if len(pages) > 1: print(f'— {book} {n}')
+        c, t = run(book, n, bjt); caught += c; total += t
     print(f'{caught} of {total} planted errors caught')
     sys.exit(0 if caught == total else 1)

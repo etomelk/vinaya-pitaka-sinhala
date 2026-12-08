@@ -37,6 +37,8 @@ def pali_pane(row):
     out, multi = [], len(row['labels']) > 1
     for j, u in enumerate(row['cst']):
         first = True
+        for t in u.get('over', []):          # a vagga's name CST gives as a heading above the first rule's
+            out.append(f'<h4 class="sih">{pali_html(t)}</h4>')
         if u.get('title'):
             out.append(f'<h4 class="sih">{pali_html(u["title"])}</h4>')
         for k, st in enumerate(u['stanzas']):

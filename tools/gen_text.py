@@ -51,7 +51,8 @@ def generate(book, n, bjt_dir):
         out_rows.append({
             'labels': r['labels'], 'likeness': r['likeness'], 'edges': list(e),
             'cst': [dict({'label': l, 'stanzas': cst_vin.stanzas(unit[l]), 'pts': unit[l]['pts']},
-                         **({'title': unit[l]['title']} if 'title' in unit[l] else {})) for l in r['labels']],
+                         **({'title': unit[l]['title']} if 'title' in unit[l] else {}),
+                         **({'over': unit[l]['over']} if 'over' in unit[l] else {})) for l in r['labels']],
             'apz': [],
             'bjt': [dict({'n': bt['units'][x]['n'],
                           'pali': [{'type': e['type'], 'text': e['text']} for e in bt['units'][x]['pali']],
@@ -64,7 +65,8 @@ def generate(book, n, bjt_dir):
         sys.exit(f'{book} {n}: rows flagged by the aligner and not yet read in both Pāli texts (tr_spec "read"): {unread}')
     data = {'book': book, 'n': n, 'cst': cfg['cst'], 'cst_head': ch['head'], 'name': ch['name'], 'labels': labels,
             'plk_file': None, 'bjt_file': bt['file'], 'bjt_pali_title': bt['pali_title'], 'bjt_si_title': bt['si_title'],
-            'bjt_page': bt['page'], 'rows': out_rows,
+            'bjt_page': bt['page'],
+            **({'cst_group': ch['group'], 'bjt_group_si': bt['group_si']} if 'group' in ch else {}), 'rows': out_rows,
             'end': {'pali': [t for _, t in ch['close']], 'apz': [],
                     'bjt': [{'type': e['type'], 'text': e['text']} for e in bt['end']['si']],
                     'bjt_notes': [f for e in bt['end']['si'] for f in e['notes']]},

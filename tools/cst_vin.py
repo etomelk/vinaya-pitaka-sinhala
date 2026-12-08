@@ -12,8 +12,11 @@ up to the next; the rule itself and the words the word-analysis takes up are <hi
 
 A page is returned as
   {'n', 'head': CST's chapter heading as given, 'name': the same without its number and "(bhikkhunīvibhaṅgo)",
+   'group': the kaṇḍa's heading, on a page that is one vagga of it (books.py plan ('title', k, j): the page's 'head'
+            is then the vagga's title),
    'units': [{'label': CST's paragraph number, 'title': the subhead it stands under (a rule's heading; only on the
-              first unit of a rule), 'lines': [(rend, text)], 'pts': [PTS page marks]}],
+              first unit of a rule), 'over': [a vagga's name given as a heading above the first rule's],
+              'lines': [(rend, text)], 'pts': [PTS page marks]}],
    'close': [(rend, text)] the lines after the last rule's own closing line (the kaṇḍa's recitation formula and its
             closing line)}
 In a line's text a variant note stands in round brackets, as in cstall/, and CST's bold is kept between ⟦ and ⟧
@@ -27,6 +30,8 @@ from books import BOOKS
 
 B0, B1 = '⟦', '⟧'
 CLOSE_RULE = re.compile(r'(samattaṃ|niṭṭhitaṃ|niṭṭhito|niṭṭhitā)\b')
+CLOSE_VAGGA = re.compile(r'^\S+vaggo \S+\.$')           # "Lasuṇavaggo paṭhamo.": a vagga's own closing line
+RECITE = re.compile(r'^Uddiṭṭh')                         # "Uddiṭṭhā kho, ayyāyo, …": a kaṇḍa's recitation formula
 
 def romn():
     d = os.environ.get('CST_ROMN')
@@ -57,6 +62,11 @@ def _text(body):
         sys.exit(f'CST: a <hi> this reader does not know: {body[:120]}')
     body = html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', body))).strip()
     body = body.replace(B0 + B1, '')
+    # a space on both sides of a bold mark (CST's markup sometimes breaks one bold passage into several runs, with
+    # the space inside the next run: "…paṭhamāpattikaṃ</hi> <hi rend="bold"> dhammaṃ…", §691) is one space of the text
+    body = re.sub(' ' + B0 + ' ', ' ' + B0, body)
+    body = re.sub(' ' + B1 + ' ', B1 + ' ', body)
+    body = re.sub('^' + B0 + ' ', B0, body); body = re.sub(' ' + B1 + '$', B1, body)
     return label, body, pts
 
 def plain(t):
@@ -99,12 +109,18 @@ def clean_name(head):
     return re.sub(r'\s*\((?:[^()]|\([^()]*\))*\)\s*$', '', re.sub(r'^\d+\.\s*', '', head)).strip()
 
 def _units(book, n, L):
-    """Lines of a chapter with rules under subheads → units and closing lines."""
-    units, title, lead = [], None, []
+    """Lines of a page with rules under subheads → units and closing lines.
+    Read at the Bhikkhunīvibhaṅga's text setup (2026-12-08): a vagga's name given as a subhead straight before the
+    first rule's subhead (the Nissaggiyakaṇḍa's "1. Pattavaggo") is kept as the unit's 'over' (a heading shown above
+    the rule's); a vagga title inside a page that is a whole kaṇḍa (the Sekhiyakaṇḍa's "1. Parimaṇḍalavaggo",
+    "7. Pādukavaggo") is the title of the unit it stands before, as a subhead is; a page may have no heading at all
+    (the Adhikaraṇasamathā)."""
+    units, title, lead, over = [], None, [], []
     for tag, rend, label, text, pts in L:
-        if rend == 'title':
-            sys.exit(f'CST {book} {n}: a title (vagga) inside the page: not read yet ("{text}")')
-        if rend == 'subhead':
+        if rend in ('subhead', 'title'):
+            if title is not None and not lead and not units and rend == 'subhead' and re.search(r'vaggo$', title):
+                over.append(title); title = text
+                continue
             if title is not None or lead:
                 sys.exit(f'CST {book} {n}: two headings with no numbered paragraph between ("{title}", "{text}"): not read yet')
             title = text
@@ -114,10 +130,12 @@ def _units(book, n, L):
         if label is not None:
             if rend != 'bodytext':
                 sys.exit(f'CST {book} {n}: a number on a {rend} line (§{label}): not read yet')
-            u = {'label': label, 'lines': lead + [(rend, text)], 'pts': list(pts)}
+            u = {'label': label, 'lines': lead + [(rend, text)], 'pts': list(pts), 'lead': len(lead)}
             if title is not None:
                 u['title'] = title
-            units.append(u); title, lead = None, []
+            if over:
+                u['over'] = over
+            units.append(u); title, lead, over = None, [], []
         elif title is not None or not units:
             lead.append((rend, text))           # lines between a heading and its first numbered paragraph
         else:
@@ -127,15 +145,24 @@ def _units(book, n, L):
     labs = [u['label'] for u in units]
     if len(set(labs)) != len(labs):
         sys.exit(f'CST {book} {n}: a paragraph number twice: {[l for l in labs if labs.count(l) > 1]}')
-    # the closing lines: what follows the last rule's own closing line (its first centred line)
+    # the closing lines: what follows the last rule's own closing line (the first centred line after its numbered
+    # paragraph); where the recitation formula ("Uddiṭṭhā kho, ayyāyo, …") comes before any such line (the
+    # Adhikaraṇasamathā, which has no rule heading and no rule's closing line), the closing lines begin with it
     last = units[-1]
-    k = next((i for i, (r, t) in enumerate(last['lines']) if r == 'centre'), None)
-    if k is None or not CLOSE_RULE.search(plain(last['lines'][k][1])):
+    k = next((i for i, (r, t) in enumerate(last['lines']) if r == 'centre' and i > last['lead']), None)
+    q = next((i for i, (r, t) in enumerate(last['lines']) if i > last['lead'] and r == 'bodytext' and RECITE.match(plain(t))), None)
+    if q is not None and (k is None or q < k):
+        if any('title' in u for u in units):
+            sys.exit(f'CST {book} {n}: the recitation formula before the last rule\'s closing line: not read yet')
+        k = q - 1
+    elif k is None or not CLOSE_RULE.search(plain(last['lines'][k][1])):
         sys.exit(f'CST {book} {n}: the last unit (§{last["label"]}) has no closing line of the kind this reader knows')
     close = last['lines'][k + 1:]
     last['lines'] = last['lines'][:k + 1]
-    if close and not (close[-1][0] == 'centre' and CLOSE_RULE.search(plain(close[-1][1]))):
+    if close and not (close[-1][0] == 'centre' and (CLOSE_RULE.search(plain(close[-1][1])) or CLOSE_VAGGA.match(plain(close[-1][1])))):
         sys.exit(f'CST {book} {n}: the page does not end with a closing line: "{close[-1][1][:60]}"')
+    for u in units:
+        del u['lead']
     return units, close
 
 def page(book, n):
@@ -144,11 +171,26 @@ def page(book, n):
         sys.exit(f'{book} {n}: the page is not in books.py\'s plan yet (its text setup has not been done)')
     p = cfg['plan'][n - 1]
     C = chapters(book)
-    if p[0] != 'chapter':
-        sys.exit(f'{book} {n}: a page of kind {p[0]!r} is not read yet (extend tools/cst_vin.py at its text setup)')
     head, L = C[p[1] - 1]
-    units, close = _units(book, n, L)
-    return {'n': n, 'head': head, 'name': clean_name(head), 'units': units, 'close': close}
+    if p[0] == 'chapter':
+        units, close = _units(book, n, L)
+        return {'n': n, 'head': head, 'name': clean_name(head), 'units': units, 'close': close}
+    if p[0] == 'title':
+        # a vagga of a kaṇḍa: from its title to the next title (or the kaṇḍa's end); 'group' is the kaṇḍa's heading
+        ts = [i for i, x in enumerate(L) if x[1] == 'title']
+        if not ts or ts[0] != 0:
+            sys.exit(f'CST {book} {n}: the chapter "{head}" does not open with a vagga title')
+        if p[2] > len(ts):
+            sys.exit(f'CST {book} {n}: the chapter "{head}" has {len(ts)} vagga titles, not {p[2]}')
+        a = ts[p[2] - 1]; b = ts[p[2]] if p[2] < len(ts) else len(L)
+        vhead = L[a][3]
+        if not re.match(r'^%d\. \S+vaggo$' % p[2], vhead):
+            sys.exit(f'CST {book} {n}: the title "{vhead}" is not vagga {p[2]}')
+        units, close = _units(book, n, [x for x in L[a + 1:b]])
+        if any(x[1] == 'title' for x in L[a + 1:b]):
+            sys.exit(f'CST {book} {n}: a title inside a vagga page')
+        return {'n': n, 'head': vhead, 'name': clean_name(vhead), 'group': head, 'units': units, 'close': close}
+    sys.exit(f'{book} {n}: a page of kind {p[0]!r} is not read yet (extend tools/cst_vin.py at its text setup)')
 
 def stanzas(unit):
     """A unit's lines in groups: a verse from a gatha1 line to a gathalast line; any other line a group of its own."""

@@ -69,3 +69,65 @@ watching this run and you have no memory of earlier runs: everything you need is
    log what happened, set the status to `blocked` with a note, clear the lock, commit, push and stop. If the push
    itself is refused, say so plainly in your final message.
 ```
+
+## 2026-12-08 — Bhikkhunīvibhaṅga: text setup (pages 2–15 read by the tools; nothing published)
+
+**Sources.** tipitaka-xml 6e7f625, tipitaka.lk 8961e64 (as on 2026-12-07). Page 1's data regenerated: no change.
+The book heading "Bhikkhunīvibhaṅgo" stands in `vin02m1`, seven chapter headings after it, §656–1242.
+
+**What the sources give, and how the tools now read it** (`CLAUDE.md`, Status, has the summary):
+- CST: the Pācittiyakaṇḍa's nine vaggas are titles (pages 4–12, `plan` ('title', 4, j)); the Nissaggiyakaṇḍa gives
+  its one vagga's name, "1. Pattavaggo", as a subhead before the first rule's (kept as a second heading over the
+  first row); the Sekhiyakaṇḍa has two numbered paragraphs under the vagga titles "1. Parimaṇḍalavaggo" and
+  "7. Pādukavaggo" (the first and the last sekhiya written out, the rest "saṃkhittaṃ"); the Adhikaraṇasamathā is one
+  numbered paragraph with no heading, then the recitation formula, its closing line, the summary of the whole
+  recitation and the closing lines of the Bhikkhunīvibhaṅga and of the Pācittiyapāḷi.
+- Buddha Jayanthi: vaggas are headings of level 2; every vagga closes with its closing line and a summary verse
+  (CST has none); no rule headings in the Sekhiya and the Adhikaraṇasamathā; rule headings one to one with CST's on
+  pages 2–13. The Sinhala has no footnotes anywhere in the book (all 254 footnotes are the Pāli's).
+- Reading taken (logged, as `AUTOPILOT.md` asks): on page 15 the closing block begins with the recitation formula
+  ("Uddiṭṭhā kho, ayyāyo, satta adhikaraṇasamathā dhammā …"), as on the other pages, although no rule's closing line
+  stands before it; both sources are cut at the same place. On page 14 the two vagga titles are shown as the
+  headings of §1240 and §1241 and listed in the page's list of headings; the computed lede no longer says "training
+  rules" of CST's headings on any page (a heading may cover several rules, or be a vagga's name).
+
+**Words of Pāli per page** (CST, the rows only, variant notes left out): 1 Pārājikakaṇḍa 2,411 · 2 Saṅghādisesakaṇḍa
+5,085 · 3 Nissaggiyakaṇḍa 3,337 · 4 Lasuṇavagga 1,981 · 5 Andhakāravagga 2,189 · 6 Naggavagga 2,047 · 7 Tuvaṭṭavagga
+2,049 · 8 Cittāgāravagga 1,683 · 9 Ārāmavagga 2,199 · 10 Gabbhinīvagga 2,609 · 11 Kumārībhūtavagga 2,933 ·
+12 Chattupāhanavagga 1,639 · 13 Pāṭidesanīyakaṇḍa 641 · 14 Sekhiyakaṇḍa 339 · 15 Adhikaraṇasamathā 23. No page is above
+8,000 words, so the text runs take six pages each: 2–7, 8–13, 14–15.
+
+**Trial build of all 15 pages (not committed; the flagged rows passed unread only for the trial).** `check_site`
+BAD 0 (20 pages). `plant_test` on trial pages 3, 4, 12, 14 and 15: 50 of 50 planted errors caught (the footnote plant
+skipped on all: no footnote in the Sinhala; plants with no place on a page of one or two rows skipped). Playwright,
+pages 3, 4, 12, 14, 15 at 1280 and 390 px: no horizontal overflow. Afterwards the trial files were removed and the
+committed site rebuilt: `git status` shows only the tools; `check_site` BAD 0 (6 pages), `plant_test` 11 of 11,
+`add_sources_vin.py --check` exact, `bd_vin.py check` 0 problems. Page 1's commentary labels (`vin_text.py comm bhi 1`)
+unchanged.
+
+**The aligner's flags, to be read in both Pāli texts in the text runs** (`python3 tools/align_view.py bhi <n> --bjt=…`):
+- Opening only (likeness 0.84 or more, ending 0.97 or more, opening 0.2–0.3): the first paragraph of a rule, where
+  Buddha Jayanthi opens "සාවත්ථිනිදානං –" and CST writes "Tena samayena buddho bhagavā sāvatthiyaṃ viharati …" out
+  (seen in §738; each still has to be read): page 3 §738, 743, 748, 753, 758, 763, 768, 773, 778, 783; page 4 §798,
+  802–803, 806–807, 815, 820, 824, 828; page 5 §842, 846, 850, 854, 859, 864, 869, 874, 879; page 6 §887, 892, 897,
+  902, 907, 911, 916, 920, 925; page 7 §936, 941, 946, 950, 953, 955, 961, 965; page 8 §982, 986, 990, 994, 999, 1003,
+  1008, 1013, 1017; page 9 §1033, 1037, 1042, 1046, 1050, 1058, 1062; page 10 §1072, 1077, 1084, 1095, 1101, 1107,
+  1111, 1115; page 11 §1124, 1130, 1136, 1140, 1146, 1150, 1154, 1158, 1162, 1170, 1174; page 12 §1184, 1190, 1194,
+  1198, 1202, 1206, 1210, 1211, 1214, 1219.
+- Others: page 2 §702 (opening 0.12: the row before seems to end one Buddha Jayanthi entry early; a `bjt_shift` is
+  likely), §726 (0.71; Buddha Jayanthi's non-offence clause has two more terms and its closing line is shorter),
+  §727 (0.79); page 4 §801, 809 (0.79), §832 (0.74), and two rows of two CST paragraphs each (§802–803, §806–807);
+  page 5 §873 (0.75); page 9 §1040 (0.46, opening 0.07); page 10 §1090 (0.53); page 11 §1177 (0.69); page 12 §1197
+  (0.79), §1213 (0.74); page 13 §1237 (ending 0.5). Pages 14 and 15: nothing flagged (lowest likeness 0.96, 0.99).
+
+**Commentary** (`vin_text.py comm bhi <n>` now works for every page): parts and labels read for pages 2–13; pages 14
+and 15 have only the six verse lines that send the reader to the Mahāvibhaṅga's commentary, so their notes will have
+to rest on that commentary's Sekhiya and Adhikaraṇasamatha parts (in `vin02a1`, before the Bhikkhunīvibhaṅgavaṇṇanā)
+when the hand-written parts are done; `comm_part` does not read those parts yet.
+
+**New source errors.** None. (CST's markup at §691 breaks one bold passage into three runs; the text is whole, so it
+is not logged as an error.)
+
+**For the owner.** Nothing to decide. Nothing new is on the site yet: the pages come with the next runs.
+
+**Next.** `bhi`, step `text`, part 1: pages 2–7.

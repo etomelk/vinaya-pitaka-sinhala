@@ -116,14 +116,19 @@ def rules(data):
     return [(render.row_id(r), u['title']) for r in data['rows'] for u in r['cst'] if u.get('title')]
 
 def computed_lede(cfg, data):
+    """Counted from the sources and nothing else. CST's headings are not called rules: a heading may stand over
+    several rules ("8-9-10. Aṭṭhama-navama-dasamasikkhāpadaṃ") or be a vagga's name (the Sekhiyakaṇḍa)."""
     labs = data['labels']
     rs = [t for _, t in rules(data)]
     nw = sum(cst_vin.words(t) for r in data['rows'] for u in r['cst'] for st in u['stanzas'] for _, t in st)
     s = f'The {plain_name(data["name"])} of the {cfg["pa"]}'
+    if data.get('cst_group'):
+        s += f'’s {cst_vin.clean_name(data["cst_group"])}'
     if rs:
-        s += (f': {word(len(rs))} training rule{"s" if len(rs) != 1 else ""}, each under CST’s own heading '
+        s += (f': {word(len(rs))} heading{"s" if len(rs) != 1 else ""} of CST’s '
               f'({cst_vin.clean_name(rs[0])}' + (f' … {cst_vin.clean_name(rs[-1])}' if len(rs) > 1 else '') + ')')
-    s += (f'. CST §{labs[0]}–{labs[-1]}: {len(labs)} numbered paragraphs, about {round(nw, -1):,} words of Pāli. '
+    s += (f'. CST §{render.label_range(labs)}: ' + (f'{len(labs)} numbered paragraphs' if len(labs) != 1 else 'one numbered paragraph')
+          + f', about {round(nw, -1):,} words of Pāli. '
           'Each row is one numbered paragraph of CST; the bold in the Pāli is CST’s own.')
     return s
 

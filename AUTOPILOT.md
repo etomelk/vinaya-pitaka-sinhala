@@ -71,9 +71,11 @@ A book = text setup → text → hand-written parts → guides → maps.
   aligner's flags and the result of `check_site` and `plant_test`.
 - **Text, part N.** Up to **6 pages** per run (a page of more than about 8,000 words counts as two), in order:
   `python3 tools/align_vin.py <book> <n> --bjt=…`; **read every flagged row in both Pāli texts** (likeness below 0.8,
-  or an opening or ending below 0.6: `gen_text` stops on them) and write what was read in `tools/tr_spec.py`
+  or an opening or ending below 0.6: `gen_text` stops on them; `python3 tools/align_view.py <book> <n> --bjt=…` prints
+  both texts of each, with its neighbours) and write what was read in `tools/tr_spec.py`
   (`read`, `bjt_shift`, `bjt_join`, `notes`, each with its reason); `gen_text`; add the pages to `built`;
-  `build_site` (the computed lede until the hand-written parts exist); `check_site` BAD 0; Playwright of one new page
+  `build_site` (the computed lede until the hand-written parts exist); `check_site` BAD 0; `plant_test` with
+  `--pages=` naming one new page of each kind the run built; Playwright of one new page
   at 1280 and 390 px (no horizontal overflow). Source errors are logged (`data/source_errors/`), never fixed.
 - **Hand-written parts, part N.** Up to **6 pages** per run: `src/<book>/vagga-<n>.json` (`title_en`, `lede` of 150
   words or fewer, `summary` of 30 or fewer) and `src/<book>/band-<n>.html` (2–4 blocks, each claim with quotes and a

@@ -85,11 +85,24 @@ def _notes_of(entries):
 def page(bjt_dir, book, n):
     cfg = BOOKS[book]
     k, j = cfg['bjt_plan'][n - 1]
-    if j is not None:
-        sys.exit(f'BJT {book} {n}: a vagga page is not read yet (extend tools/bjt_vin.py at its text setup)')
     S = sections(bjt_dir, book)
     (ha, hb), pr = S[k - 1]
-    body, title, started = [], None, False
+    group = None
+    if j is not None:
+        # a vagga of a kaṇḍa (2026-12-08): from its heading of level 2 to the next; the kaṇḍa's heading is the 'group'
+        vs = [i for i, (a, _) in enumerate(pr) if a['type'] == 'heading' and a['level'] == 2]
+        if not vs or vs[0] != 0:
+            sys.exit(f'BJT {book} {n}: the kaṇḍa "{ha["text"]}" does not open with a vagga heading')
+        if j > len(vs):
+            sys.exit(f'BJT {book} {n}: the kaṇḍa has {len(vs)} vagga headings, not {j}')
+        if not pr[vs[j - 1]][0]['text'].strip().startswith(f'{j}. '):
+            sys.exit(f'BJT {book} {n}: the vagga heading "{pr[vs[j - 1]][0]["text"]}" is not number {j}')
+        group = (ha, hb)
+        (ha, hb) = pr[vs[j - 1]]
+        pr = pr[vs[j - 1] + 1:vs[j] if j < len(vs) else len(pr)]
+    # a page with no rule heading at all (the bhikkhunīs' Sekhiyakaṇḍa and Adhikaraṇasamathā): the text begins at once
+    bare = not any(a['type'] == 'heading' for a, _ in pr)
+    body, title, started = [], None, bare
     for a, b in pr:
         at = a['text'].strip()
         if a['type'] == 'heading':
@@ -112,13 +125,29 @@ def page(bjt_dir, book, n):
         sys.exit(f'BJT {book} {n}: a heading with no text after it')
     # the page's closing lines: what follows the last rule's own closing line (the first centred entry after the last
     # rule heading), as tools/cst_vin.py cuts CST
-    lt = max(i for i, (a, _) in enumerate(body) if 'title' in a)
-    kc = next((i for i in range(lt, len(body)) if body[i][0]['type'] == 'centered'), None)
-    if kc is None:
-        sys.exit(f'BJT {book} {n}: the last rule has no closing line')
-    body, end = body[:kc + 1], body[kc + 1:]
-    if end and end[-1][0]['type'] != 'centered':
-        sys.exit(f'BJT {book} {n}: the page does not end with a centred closing line')
+    first = lambda e: NUM.sub('', e['text']).strip()
+    if not bare:
+        lt = max(i for i, (a, _) in enumerate(body) if 'title' in a)
+        kc = next((i for i in range(lt, len(body)) if body[i][0]['type'] == 'centered'), None)
+        if kc is None:
+            sys.exit(f'BJT {book} {n}: the last rule has no closing line')
+        body, end = body[:kc + 1], body[kc + 1:]
+    else:
+        # no rule heading: the page's tail is its last run of centred lines, summary verses and recitation formulas
+        # ("උද්දිට්ඨා ඛො අය්යායො …"); a centred line that opens the tail is the last rule's own closing line and
+        # stays in the text, as tools/cst_vin.py cuts CST
+        t = len(body)
+        while t > 0 and (body[t - 1][0]['type'] in ('centered', 'unindented', 'gatha') or first(body[t - 1][0]).startswith('උද්දිට්ඨ')):
+            t -= 1
+        if t == len(body) or t == 0:
+            sys.exit(f'BJT {book} {n}: no closing lines found at the end of the page')
+        if body[t][0]['type'] == 'centered':
+            t += 1
+        body, end = body[:t], body[t:]
+    if end and end[-1][0]['type'] not in ('centered', 'gatha'):
+        sys.exit(f'BJT {book} {n}: the page does not end with a centred closing line or a summary verse')
+    if end and end[-1][0]['type'] == 'gatha' and j is None:
+        sys.exit(f'BJT {book} {n}: a kaṇḍa page that ends with a verse: not read yet')
     units = []
     for a, b in body:
         if units and not a['text'].strip() and 'title' not in a:
@@ -135,6 +164,7 @@ def page(bjt_dir, book, n):
         u['si_notes'] = _notes_of(u['si'])
     strip = lambda es: [{'type': e['type'], 'text': e['text'], 'notes': e['notes']} for e in es]
     return {'pali_title': ha['text'].strip(), 'si_title': hb['text'].strip(), 'page': ha['pg'],
+            **({'group_pali': group[0]['text'].strip(), 'group_si': group[1]['text'].strip()} if group else {}),
             'file': sorted({a['file'] for a, _ in pr}, key=cfg['bjt'].index), 'units': units,
             'end': {'pali': strip([a for a, _ in end]), 'si': strip([b for _, b in end])}}
 

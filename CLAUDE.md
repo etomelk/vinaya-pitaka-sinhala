@@ -38,7 +38,36 @@ below).
   changed or flagged point read by the lead (`AUTOPILOT_LOG.md`). CST-002, CST-003 logged (misprints in the commentary).
 - **The rest is built by the autopilot** (`AUTOPILOT.md`, `data/autopilot.json`, `AUTOPILOT_LOG.md`; branch
   `autopilot`, created 2026-12-07 from `main`; it never pushes to `main`, the owner merges). Two scheduled tasks run it (owner, 2026-12-07: "do auto
-  pilot the rest of the build"): “Vinaya Piṭaka: autopilot” (hourly at :41) and “… (second, :11)”, sharing one lock. Next step: the Bhikkhunīvibhaṅga's text setup (pages 2–15).
+  pilot the rest of the build"): “Vinaya Piṭaka: autopilot” (hourly at :41) and “… (second, :11)”, sharing one lock.
+- **Bhikkhunīvibhaṅga: text setup done 2026-12-08** (autopilot): the book heading "Bhikkhunīvibhaṅgo" confirmed in
+  `vin02m1` (seven kaṇḍas, §656–1242). The readers now take all 15 pages: a vagga page (`plan` ('title', 4, j): from
+  the vagga's title to the next, its kaṇḍa as `group`, shown in the eyebrow; the vagga's closing line "Lasuṇavaggo
+  paṭhamo." in the closing block, page 12 with the kaṇḍa's recitation formula and closing lines); the Nissaggiya's
+  "1. Pattavaggo", a subhead before the first rule's, kept as the unit's `over` (a second `h4.sih` above the rule's);
+  the Sekhiyakaṇḍa (page 14: two units, §1240 and §1241, the vagga titles "1. Parimaṇḍalavaggo" and "7. Pādukavaggo"
+  their headings; they are not rule headings, and the computed lede says "headings of CST’s", never "rules"); the
+  Adhikaraṇasamathā (page 15: one unit, no heading; its closing block opens with the recitation formula "Uddiṭṭhā
+  kho, ayyāyo, …", since no rule's closing line stands there, and holds the book's own summary and closing lines).
+  CST's markup at §691 breaks one bold passage into three runs with the space inside a run: one space of the text
+  (`cst_vin._text`). Buddha Jayanthi: vaggas are headings of level 2 (`bjt_plan` (4, j)); each vagga ends with its
+  closing line and a summary verse ("තස්සුද්දානං"), which CST does not have (shown in the closing block as given); pages
+  14 and 15 have no rule heading in Buddha Jayanthi (the closing entries are cut from the end: `bjt_vin.page`, `bare`).
+  **Its rule headings are one to one with CST's on every page** (10, 12, 10 × 7, 13, 11, 2), so every rule is anchored.
+  The whole book's Sinhala has no footnote (the files' `sinh` footnote lists are empty; the 254 footnotes are the
+  Pāli's), so `plant_test`'s footnote plant cannot be exercised in this book. `check_site` (`cst_chapter`: a vagga
+  page cut at the vagga titles in cstall and in the XML; `bjt_expected`: level-2 headings). `vin_text.comm_part`
+  reads every page's commentary: vagga pages cut at the commentary's own vagga names (it spells "Gabbhinivaggo",
+  "Kumāribhūtavaggo"); labels such as '883-6', and one heading over several rules ("1-2-3. …", "7-8-9. …"); the
+  kaṇḍa's opening verses 'intro' where they stand after the first rule's heading; **the commentary has no part on the
+  Sekhiyas and the Adhikaraṇasamathā**: six verse lines after the Pāṭidesanīya say they are explained as in the
+  Mahāvibhaṅga (the 'intro' of pages 14 and 15). New: `tools/align_view.py` (both Pāli texts of the flagged rows, for
+  reading), `plant_test.py --pages=bhi:4,…`, `BOOKS['bhi']['guides_in_progress']` (until every page has its guides).
+  A trial build of all 15 pages (not committed) gave `check_site` BAD 0, 50 of 50 planted errors caught on pages 3,
+  4, 12, 14 and 15, no horizontal overflow at 1280 and 390 px; page 1's data and page unchanged. Words of Pāli per
+  page and the aligner's flags are in `AUTOPILOT_LOG.md` (2026-12-08): on pages 2–12 the first paragraph of nearly
+  every rule after a page's first is flagged at its opening only, because Buddha Jayanthi opens with
+  "සාවත්ථිනිදානං –" where CST writes the frame out; 12 other rows are flagged. All are to be read in the text runs.
+  Next: the text of pages 2–7.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -156,10 +185,10 @@ above all):
   paragraph up to the next; a rule's subhead is the `title` of its first unit; a rule's own closing line stays in its
   last unit; the lines after the last rule's closing line (the kaṇḍa's recitation formula and closing line) are the
   page's `close`. Variant notes stand in round brackets; **CST's bold** (the rule, and the words the word-analysis
-  takes up) is kept between ⟦ ⟧ and shown bold. It stops on anything it has not been taught (a vagga title inside a
-  page, two headings in a row, a number on a verse line): **extend it at each text setup** and check that the built
-  pages' data come out unchanged. Read so far: the Bhikkhunīvibhaṅga's kaṇḍas 1, 2 and 5 (pages 1, 2, 13); it stops on
-  kaṇḍa 3 (the heading "1. Pattavaggo" before the first rule's).
+  takes up) is kept between ⟦ ⟧ and shown bold. It stops on anything it has not been taught (two headings in a row
+  other than a vagga's name before the first rule's, a number on a verse line): **extend it at each text setup** and
+  check that the built pages' data come out unchanged. Read so far: the whole Bhikkhunīvibhaṅga (2026-12-08; see
+  Status).
 - `bjt_vin.py <book> <page> --bjt=…`: a kaṇḍa is a heading of level 3 after the book's own heading; a unit is one
   pair of entries (Pāli, Sinhala); a rule's heading (level 1) is the title of its first unit; the centred ids
   ("1. 1."), the Namo line and the Piṭaka's and book's names are not shown (as on the sister sites); the entries
@@ -204,5 +233,5 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
 ## Next
 
 1. The owner merges `autopilot` into `main` when he wants its pages published.
-2. The autopilot: the Bhikkhunīvibhaṅga's text setup, then its pages 2–15, and on through the sets.
+2. The autopilot: the Bhikkhunīvibhaṅga's text, pages 2–15 (its text setup is done), and on through the sets.
 3. Source errors waiting: CST-001–003.
