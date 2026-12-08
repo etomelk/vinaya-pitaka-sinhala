@@ -1655,3 +1655,40 @@ expected text and citations. `add_sources_vin.py --check`: every quote of bhi an
 for your merge into `main`.
 
 **Next.** `prj`, step `text`, part 1: pages 1–6 (the flagged rows listed under text setup part 1).
+
+## 2026-12-08 — Pārājikapāḷi (`prj`): text, part 1 (pages 1–6)
+
+**Sources.** tipitaka-xml a397b37, tipitaka.lk ff1c05c, pitaka.lk-archive 59271ad; the data of bhi 1–15 and pct 1–12
+regenerated at the start: no change.
+
+**Built.** Pages 1–6 (`site/prj/vagga-1.html` … `-6.html`, `data/prj/`): the Verañjakaṇḍa (§1–23), the four
+pārājikas (§24–233) and the first saṅghādisesa, Sukkavissaṭṭhi (§234–268); `books.py` `built` [1–6]; the book's
+contents page; the home page links them. Computed ledes until the hand-written parts.
+
+**Every flagged row read in both Pāli texts** (`tools/align_view.py`, recorded in `tools/tr_spec.py`):
+- Page 1: nothing flagged (every row 0.98 or more).
+- **The Vinītavatthu's edge** (pages 2, 3, 4, 5, 6): CST's last paragraph before the subhead “Vinītavatthu” holds the
+  bhāṇavāra's closing line, the subhead “Vinītavatthuuddānagāthā” and the summary verse; Buddha Jayanthi puts its
+  heading “විනීතවත්ථු” on its summary verse. Where the aligner had left Buddha Jayanthi's last cases and closing line
+  of the bhāṇavāra at the head of the Vinītavatthu's first row they were moved back (`bjt_shift`: page 2 §67 +4, page
+  3 §132 +1, page 4 §180 +1); each edition's summary verse stays where it puts it, as the text setup decided. The
+  remaining low edges of §66/67, 131/132, 179/180, 222/223, 262/263 are that verse: read.
+- Page 3 §147–148: Buddha Jayanthi's paragraphs 34–35 (the fruit thieves, the monks taking the fruit as rag-robe
+  goods) are §148's first cases: `bjt_shift` §148 −2; both rows then one to one.
+- Page 4 §162–163: **one row** (`bjt_join`, a note): Buddha Jayanthi's paragraph 5 begins with §162's last sentence
+  (“Atha kho migalaṇḍiko samaṇakuttako …”) and runs on into §163.
+- The same text, other abridgements or a bracketed line: page 2 §24 (Buddha Jayanthi's “[Tatrime cattāro pārājikā
+  dhammā uddesaṃ āgacchanti]”), §42, §65, §80; page 4 §170; page 5 §205, §217, §220.
+
+**Checked.** `gen_text` (every CST paragraph and Buddha Jayanthi unit used once, every flagged row read);
+`check_site` BAD 0 (44 pages); `plant_test --pages=prj:1,prj:2,prj:4` 30 of 30 planted errors caught (the
+closing-line plant skipped on a rule page, which has no closing block; the footnote plant exercised on page 4);
+Playwright, pages 1, 2, 4, the contents and home pages at 1280 and 390 px: no horizontal overflow; page 4 looked at.
+
+**New source errors.** None.
+
+**For the owner.** Nothing to decide. `autopilot` holds the whole Bhikkhunīvibhaṅga and Pācittiyapāḷi, and now the
+Pārājikapāḷi's first six pages (text only), for your merge into `main` when you wish.
+
+**Next.** `prj`, step `text`, part 2: pages 7–12 (Kāyasaṃsagga … Vihārakāra; the flags listed under text setup
+part 1: §280–281, 287–288, 294–295, the Sañcaritta's §306–341, §346–347, §371).

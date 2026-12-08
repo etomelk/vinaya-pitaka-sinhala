@@ -282,6 +282,14 @@ below).
   one page's part. Every label carries its citation (“Samantapāsādikā, Pārājikakaṇḍa-aṭṭhakathā,
   Paṭhamapārājikavaṇṇanā §24”). **This book's keys:** the commentary `SPR<page>_<k>`, the text
   `PRJ<page>_<§>_PRJ<page>`. Next: the text of pages 1–6.
+- **Pārājikapāḷi (`prj`): text, pages 1–6 done 2026-12-08** (autopilot): the Verañjakaṇḍa, the four pārājikas and
+  the Sukkavissaṭṭhi (§1–268), every flagged row read in both Pāli texts (`tools/tr_spec.py`). At each Vinītavatthu
+  CST's paragraph before the subhead holds the bhāṇavāra's closing line and the summary verse, Buddha Jayanthi puts
+  its heading “විනීතවත්ථු” on its verse: its last cases and closing line go back to CST's row (`bjt_shift` page 2
+  §67, page 3 §132, page 4 §180), each edition's verse stays where it stands; page 3 §148 takes two entries from
+  §147 (`bjt_shift` −2); **page 4 §162–163 one row** (`bjt_join`, a note). `check_site` BAD 0 (44 pages),
+  `plant_test` 30 of 30 on pages 1, 2, 4; no overflow at 1280 and 390 px. No new source errors. Next: the text of
+  pages 7–12.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.

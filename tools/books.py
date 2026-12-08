@@ -47,7 +47,8 @@ BOOKS = {
                        + [(2, 4, {'rule': True, 'end_from': 'තස්සුද්දානං'})]
                        + [(3, j, {'rule': True}) for j in range(1, 13)]
                        + [(3, 13, {'rule': True, 'end_from': 'තස්සුද්දානං'}), (4, None, {'end_from': 'තස්සුද්දානං'})]
-                       + [(5, 1), (5, 2), (5, 3, {'end_after': 'තිංසකං නිට්ඨිතං.'})]),
+                       + [(5, 1), (5, 2), (5, 3, {'end_after': 'තිංසකං නිට්ඨිතං.'})],
+              built=[1, 2, 3, 4, 5, 6]),
     # 12 pages: the Pācittiya's nine vaggas, the Pāṭidesanīya-, Sekhiyakaṇḍa and the Adhikaraṇasamathā a page each
     'pct': _b(2, 2, 'Pācittiya', 'Pācittiyapāḷi', 'vin02m1',
               ['vp-pct.json', 'vp-pct-1-1-5.json', 'vp-pct-1-2.json'], 12, cst_a='vin02a1', bjt_start=(4, 0),

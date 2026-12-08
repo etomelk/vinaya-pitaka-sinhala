@@ -306,4 +306,62 @@ SPEC = {
     # the Burmese edition); its Sinhala closing line “භික්ඛුවිභඞ්ය නිමියේ යි.” lacks a letter (TLK-007). No join,
     # shift or note.
     ('pct', 12): {'read': {}},
+    # read 2026-12-08 (autopilot, prj text part 1) with tools/align_view.py, each row in both Pāli texts
+    # Page 1 (the Verañjakaṇḍa): nothing flagged; every row 0.98 or more.
+    ('prj', 1): {'read': {}},
+    ('prj', 2): {
+        # §66–67: CST's §66 holds the last cases (the sāmaṇera's two), the non-offence clause, the closing line
+        # “Santhatabhāṇavāro niṭṭhito.” and, under its subhead, the Vinītavatthu's summary verse; Buddha Jayanthi's
+        # paragraphs 75–77 and its closing line of the bhāṇavāra (units 140–143) had been left at the head of §67's
+        # row. Its heading “විනීතවත්ථු” stands on its summary verse (unit 144), which keeps its place in §67's row:
+        # each edition's verse where it puts it (the reading of the text setup).
+        'bjt_shift': {'67': 4},
+        'read': {
+            '24': 'Opening only: Buddha Jayanthi opens the rule with its bracketed line “[Tatrime cattāro pārājikā dhammā uddesaṃ āgacchanti]”, which CST does not have here; then the same story from “Tena kho pana samayena vesāliyā avidūre …” to “… padakkhiṇaṃ katvā pakkāmi” in both. Read 2026-12-08.',
+            '42': 'The same passage (the reproof and the rule’s second laying down), opening alike; CST gives the reproof’s end in short (“appasannānaṃ vā pasādāya…pe…”), Buddha Jayanthi writes it out and adds its bracketed “[Dutiyapaññatti]” before “Makkaṭīvatthu niṭṭhitaṃ.”. Read 2026-12-08.',
+            '65': 'The same cases (hostile monks, then kings, thieves, rogues, the uppaḷa-scented) with the same instruction to expand: CST “Yathā bhikkhupaccatthikā vitthāritā, evaṃ vitthāretabbā” before the list and “saṃkhittaṃ” after it; Buddha Jayanthi in brackets after the list, “[bhikkhu paccatthikesu viya vitthāretabbaṃ] (santhataṃ vaṇṇita meva.)”. Hence the ending. Read 2026-12-08.',
+            '66': 'After bjt_shift: Buddha Jayanthi’s paragraphs 72–77 and its line “Santhatabhāṇavāro niṭṭhito.” (units 137–143) against CST’s §66, one to one to that line; CST then has the subhead “Vinītavatthuuddānagāthā” and the summary verse, which Buddha Jayanthi gives at the head of §67’s row under its heading “විනීතවත්ථු” (hence the ending). Read 2026-12-08.',
+            '67': 'After bjt_shift: Buddha Jayanthi’s summary verse (“Makkaṭī vajjiputtā ca …”, under its heading “විනීතවත්ථු”) then its cases 1–6, against CST’s first six cases of the Vinītavatthu (the makkaṭī to the girl on the chair), one to one; the opening is the verse. Read 2026-12-08.',
+            '80': 'The same cases (Licchavi youths make a monk violate a nun, a probationer, a sāmaṇerī): CST in one paragraph with “…”, Buddha Jayanthi in two entries (its 42 the nun; 43 the other two) with “-pe-”. Read 2026-12-08.',
+        }},
+    ('prj', 3): {
+        # §131–132: as page 2's §66–67, Buddha Jayanthi's closing line “Adinnādānamhi paṭhamabhāṇavāro niṭṭhito.”
+        # (unit 106) goes to §131's row; its heading “විනීතවත්ථු” stands on its summary verse (unit 107), which stays.
+        # §147–148: Buddha Jayanthi's paragraphs 34–35 (units 151–152; the thieves of mangoes and other fruit, the
+        # monks taking them as rag-robe goods) are CST's §148's first two cases; the aligner had left them in §147's row.
+        'bjt_shift': {'132': 1, '148': -2},
+        'read': {
+            '131': 'After bjt_shift: the same non-offence clause (CST’s bracketed “khittacittassa vedanāṭṭassa” with its note; Buddha Jayanthi without brackets) and the closing line “Adinnādānamhi paṭhamabhāṇavāro niṭṭhito.” in both; then CST’s subhead and summary verse, which Buddha Jayanthi gives at the head of §132’s row under its heading “විනීතවත්ථු” (hence the ending). Read 2026-12-08.',
+            '132': 'After bjt_shift: Buddha Jayanthi’s summary verse (“Rajakehi pañca akkhātā …”) and its cases 1–5 against CST’s first five cases of the Vinītavatthu (the dyers’ goods …), one to one; the opening is the verse. Read 2026-12-08.',
+            '147': 'After bjt_shift: CST’s two cases (a monk takes another’s share as his own; one taken in his bowl) against Buddha Jayanthi’s paragraphs 32–33, one to one, the same words but for its “-pe-”. Read 2026-12-08.',
+            '148': 'After bjt_shift: CST’s five cases (mango thieves, monks taking the fruit as rag-robe goods; the other fruits; the same taken by theft “pure sāmikā passantī”; the other fruits; the Saṅgha’s fruit) against Buddha Jayanthi’s paragraphs 34–38, one to one; CST writes “…” where Buddha Jayanthi writes “-pe-”. Read 2026-12-08.',
+        }},
+    ('prj', 4): {
+        # §162–163: Buddha Jayanthi's paragraph 5 begins with §162's last sentence (“Atha kho migalaṇḍiko samaṇakuttako
+        # pattacīvarehi bhaṭo …”) and goes on into §163, so the two share one row.
+        # §179–180: as page 2's §66–67, Buddha Jayanthi's closing line “Manussaviggahapārājikamhi paṭhamabhāṇavāro
+        # niṭṭhito.” (unit 81) goes to §179's row; its heading “විනීතවත්ථු” stands on its summary verse (unit 82).
+        'bjt_join': [['162', '163']],
+        'bjt_shift': {'180': 1},
+        'notes': {'162': {'bjt': 'Buddha Jayanthi’s paragraph 5 begins with §162’s last sentence (“Atha kho migalaṇḍiko samaṇakuttako pattacīvarehi bhaṭo … yena vaggamudā nadī tenupasaṅkami”) and goes on into §163 (“Atha kho migalaṇḍikassa samaṇakuttakassa lohitakaṃ asiṃ dhovantassa …”), so the two paragraphs are shown together.'}},
+        'read': {
+            '162': 'Joined with §163 (bjt_join): Buddha Jayanthi’s unit 5 (its paragraph 5) holds §162’s last sentence and §163’s first; its paragraphs 1–4 are the rest of §162, 6–8 the rest of §163, in order. CST opens §162 with its note “(idaṃ vatthu saṃ. ni. 5.985)”. Read 2026-12-08.',
+            '163': 'See §162.',
+            '170': 'Opening only: CST “Atha kho te bhikkhū chabbaggiye bhikkhū anekapariyāyena vigarahitvā bhagavato etamatthaṃ ārocesuṃ…pe… ‘Saccaṃ kira tumhe …’”, Buddha Jayanthi “Atha kho te bhikkhū bhagavato etamatthaṃ ārocesuṃ. Atha kho bhagavā etasmiṃ nidāne … paṭipucchi: ‘Saccaṃ kira tumhe …’”; then the same reproof and rule. Read 2026-12-08.',
+            '179': 'After bjt_shift: Buddha Jayanthi’s paragraphs 30–34 (ācikkhanā, anusāsanī, saṅketakamma, nimittakamma, the non-offence clause) and its closing line of the bhāṇavāra against CST’s §179, one to one to that line; CST then has the subhead and the summary verse, which Buddha Jayanthi gives at the head of §180’s row under its heading “විනීතවත්ථු” (hence the ending). Read 2026-12-08.',
+            '180': 'After bjt_shift: Buddha Jayanthi’s summary verse (“Saṃvaṇṇanā nisīdanto …”) and its cases 1–7 against CST’s first cases of the Vinītavatthu (the sick monk praised for death …), in order; the opening is the verse. Read 2026-12-08.',
+        }},
+    ('prj', 5): {
+        'read': {
+            '205': 'The same five statements (three- to sevenfold, on the first jhāna), one to one with Buddha Jayanthi’s paragraphs 26–30; the instruction to expand in CST without brackets (“Yathā idaṃ paṭhamaṃ jhānaṃ vitthāritaṃ taṃ sabbampi vitthāretabbaṃ.”), in Buddha Jayanthi in brackets in other words (“… evaṃ sabbaṃ vitthāretabbaṃ.”). Hence the ending. Read 2026-12-08.',
+            '217': 'The same passage (one root, “mohā me cittaṃ vinīvaraṇanti vattukāmo …”): CST “…pe…” and the instruction “Yathā ekamūlakaṃ vitthāritaṃ evameva dumūlakādipi vitthāretabbaṃ.”, Buddha Jayanthi its second statement written out and the instruction in other words (“Dumūlakampi … dasamūlakampi evameva kātabbaṃ.”); both end “Idaṃ sabbamūlakaṃ”. Read 2026-12-08.',
+            '220': 'The same passage (“yo te vihāre vasi so bhikkhu paṭhamaṃ jhānaṃ samāpajji …”), Buddha Jayanthi’s paragraphs 1–6; the ending differs in the abbreviation of the last list (CST “…”, Buddha Jayanthi “-pe-” and further terms). Read 2026-12-08.',
+            '222': 'The same non-offence clause in both; CST’s row also holds the subhead “Vinītavatthuuddānagāthā” and the summary verse, which Buddha Jayanthi gives at the head of §223’s row under its heading “විනීතවත්ථු” (each edition’s place, as on pages 2–4). Read 2026-12-08.',
+            '223': 'Buddha Jayanthi’s summary verse (“Adhimānena ’raññamhi …”) and its cases 1–7 against CST’s first cases of the Vinītavatthu (overestimation …), in order; the opening is the verse. Read 2026-12-08.',
+        }},
+    ('prj', 6): {
+        'read': {
+            '262': 'The same eight statements (ceteti upakkamati muccati …) and non-offence clause, Buddha Jayanthi’s paragraphs 59–60; CST’s row also holds the subhead and the summary verse, which Buddha Jayanthi gives at the head of §263’s row under its heading “විනීතවත්ථු” (as on pages 2–5). Read 2026-12-08.',
+            '263': 'Buddha Jayanthi’s summary verse (“Supino uccārapassāvo …”) and its cases 1–11 against CST’s first cases of the Vinītavatthu (the dream …), in order; the opening is the verse. Read 2026-12-08.',
+        }},
 }
