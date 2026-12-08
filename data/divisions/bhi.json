@@ -1,12 +1,569 @@
 {
- "_note": "Our division of the Bhikkhunīvibhaṅga's pages: one part per training rule, from the rule's CST heading to its closing line (owner, 2026-12-07: each rule a section of the page with its own study guide). Drawn 2026-12-07; names read against the CST Pāli.",
+ "_note": "Our division of the Bhikkhunīvibhaṅga's pages: one part per training rule, from the rule's CST heading to its closing line (owner, 2026-12-07: each rule a section of the page with its own study guide). Drawn 2026-12-07; names read against the CST Pāli. Pages 2–14 drawn 2026-12-08 (autopilot): one part per CST rule heading on pages 2–13 (no rule above 816 words of Pāli, so none divided further; page 12's eighth part is CST's one heading over three rules, page 13's second its one heading over seven); page 14 one part per numbered paragraph, under CST's two vagga headings; page 15, one paragraph, has no division (one guide, g). Names read against each rule's own sentence in the CST Pāli.",
  "1": {
   "basis": "Four rules, each under CST's own heading (Paṭhamapārājikaṃ … Catutthapārājikaṃ): §656–663, 664–667, 668–673, 674–677.",
   "parts": [
-   {"first": "656", "name": "Consenting to a man’s touch between the collarbones and the knees"},
-   {"first": "664", "name": "Concealing another bhikkhunī’s pārājika"},
-   {"first": "668", "name": "Following a suspended bhikkhu"},
-   {"first": "674", "name": "The eight acts"}
+   {
+    "first": "656",
+    "name": "Consenting to a man’s touch between the collarbones and the knees"
+   },
+   {
+    "first": "664",
+    "name": "Concealing another bhikkhunī’s pārājika"
+   },
+   {
+    "first": "668",
+    "name": "Following a suspended bhikkhu"
+   },
+   {
+    "first": "674",
+    "name": "The eight acts"
+   }
+  ]
+ },
+ "2": {
+  "basis": "Ten rules, each under CST's own heading (Paṭhama… Dasamasaṅghādisesasikkhāpadaṃ).",
+  "parts": [
+   {
+    "first": "678",
+    "name": "Going to law with a householder, a slave, a worker or a wanderer"
+   },
+   {
+    "first": "682",
+    "name": "Knowingly ordaining a woman thief without leave"
+   },
+   {
+    "first": "687",
+    "name": "Going alone to another village, across a river, by night, or apart from the group"
+   },
+   {
+    "first": "694",
+    "name": "Restoring a suspended bhikkhunī without leave of the Saṅgha that acted"
+   },
+   {
+    "first": "699",
+    "name": "Filled with desire, eating food taken from the hand of a man filled with desire"
+   },
+   {
+    "first": "704",
+    "name": "Urging a bhikkhunī to take and eat what such a man gives"
+   },
+   {
+    "first": "709",
+    "name": "Declaring in anger that she renounces the Buddha, the Dhamma, the Saṅgha and the training"
+   },
+   {
+    "first": "715",
+    "name": "Saying, when defeated in a legal question, that the bhikkhunīs act from desire, hatred, delusion and fear"
+   },
+   {
+    "first": "721",
+    "name": "Bhikkhunīs living in company, of bad conduct, concealing one another’s faults"
+   },
+   {
+    "first": "727",
+    "name": "Telling bhikkhunīs to go on living in company"
+   }
+  ]
+ },
+ "3": {
+  "basis": "Twelve rules, each under CST's own heading.",
+  "parts": [
+   {
+    "first": "733",
+    "name": "Making a store of bowls"
+   },
+   {
+    "first": "738",
+    "name": "Having out-of-season robe-cloth distributed as in-season"
+   },
+   {
+    "first": "743",
+    "name": "Exchanging robes with a bhikkhunī and then taking her own back"
+   },
+   {
+    "first": "748",
+    "name": "Asking for one thing and then asking for another"
+   },
+   {
+    "first": "753",
+    "name": "Having one thing procured and then having another procured"
+   },
+   {
+    "first": "758",
+    "name": "Having something else procured with a requisite given to the Saṅgha for one purpose"
+   },
+   {
+    "first": "763",
+    "name": "The same, with a requisite of the Saṅgha that she herself asked for"
+   },
+   {
+    "first": "768",
+    "name": "Having something else procured with a requisite given to a group for one purpose"
+   },
+   {
+    "first": "773",
+    "name": "The same, with a requisite of a group that she herself asked for"
+   },
+   {
+    "first": "778",
+    "name": "Having something else procured with a requisite given to one bhikkhunī, that she herself asked for"
+   },
+   {
+    "first": "783",
+    "name": "A heavy cloak worth more than four kaṃsas"
+   },
+   {
+    "first": "788",
+    "name": "A light cloak worth more than two and a half kaṃsas"
+   }
+  ]
+ },
+ "4": {
+  "basis": "10 rules, each under CST's own heading (Paṭhamasikkhāpadaṃ …).",
+  "parts": [
+   {
+    "first": "793",
+    "name": "Eating garlic"
+   },
+   {
+    "first": "798",
+    "name": "Having hair removed in the private parts"
+   },
+   {
+    "first": "802",
+    "name": "The talaghātaka"
+   },
+   {
+    "first": "806",
+    "name": "The jatumaṭṭhaka"
+   },
+   {
+    "first": "810",
+    "name": "Washing with water beyond two finger joints"
+   },
+   {
+    "first": "815",
+    "name": "Attending on a bhikkhu who is eating, with drinking water or a fan"
+   },
+   {
+    "first": "820",
+    "name": "Raw grain"
+   },
+   {
+    "first": "824",
+    "name": "Throwing excrement, urine, rubbish or leftovers over a wall or fence"
+   },
+   {
+    "first": "828",
+    "name": "Throwing excrement, urine, rubbish or leftovers onto crops"
+   },
+   {
+    "first": "833",
+    "name": "Going to see dancing, singing or music"
+   }
+  ]
+ },
+ "5": {
+  "basis": "10 rules, each under CST's own heading (Paṭhamasikkhāpadaṃ …).",
+  "parts": [
+   {
+    "first": "838",
+    "name": "Standing or talking alone with a man in the dark of night, without a lamp"
+   },
+   {
+    "first": "842",
+    "name": "Standing or talking alone with a man in a screened place"
+   },
+   {
+    "first": "846",
+    "name": "Standing or talking alone with a man in the open"
+   },
+   {
+    "first": "850",
+    "name": "Alone with a man on a street, in a blind alley or at a crossroads"
+   },
+   {
+    "first": "854",
+    "name": "Leaving a family’s seat before the meal without asking the owners"
+   },
+   {
+    "first": "859",
+    "name": "Sitting or lying on a family’s seat after the meal without asking the owners"
+   },
+   {
+    "first": "864",
+    "name": "Spreading bedding in a family’s house at the wrong time without asking the owners"
+   },
+   {
+    "first": "869",
+    "name": "Making another complain over something wrongly grasped"
+   },
+   {
+    "first": "874",
+    "name": "Cursing herself or another by hell or by the holy life"
+   },
+   {
+    "first": "879",
+    "name": "Weeping, striking herself again and again"
+   }
+  ]
+ },
+ "6": {
+  "basis": "10 rules, each under CST's own heading (Paṭhamasikkhāpadaṃ …).",
+  "parts": [
+   {
+    "first": "883",
+    "name": "Bathing naked"
+   },
+   {
+    "first": "887",
+    "name": "The measure of the bathing cloth"
+   },
+   {
+    "first": "892",
+    "name": "Unsewing a bhikkhunī’s robe and not sewing it"
+   },
+   {
+    "first": "897",
+    "name": "Letting the five-day saṅghāṭicāra pass"
+   },
+   {
+    "first": "902",
+    "name": "Wearing another bhikkhunī’s robe not given or without asking (cīvarasaṅkamanīya)"
+   },
+   {
+    "first": "907",
+    "name": "Obstructing a group’s gain of robes"
+   },
+   {
+    "first": "911",
+    "name": "Holding back a legitimate distribution of robes"
+   },
+   {
+    "first": "916",
+    "name": "Giving a recluse’s robe to a householder or a wanderer"
+   },
+   {
+    "first": "920",
+    "name": "Letting the robe season pass on a weak expectation of robes"
+   },
+   {
+    "first": "925",
+    "name": "Holding back a legitimate removal of the kathina"
+   }
+  ]
+ },
+ "7": {
+  "basis": "10 rules, each under CST's own heading (Paṭhamasikkhāpadaṃ …).",
+  "parts": [
+   {
+    "first": "932",
+    "name": "Two bhikkhunīs lying down on one bed"
+   },
+   {
+    "first": "936",
+    "name": "Two bhikkhunīs lying down with one spread and cover"
+   },
+   {
+    "first": "941",
+    "name": "Causing a bhikkhunī discomfort on purpose"
+   },
+   {
+    "first": "946",
+    "name": "Not attending on a suffering co-resident"
+   },
+   {
+    "first": "950",
+    "name": "Giving a bhikkhunī a dwelling and then throwing her out in anger"
+   },
+   {
+    "first": "955",
+    "name": "Living in association with a householder or a householder’s son"
+   },
+   {
+    "first": "961",
+    "name": "Travelling without a caravan inside the realm where it is dangerous"
+   },
+   {
+    "first": "965",
+    "name": "Travelling without a caravan outside the realm where it is dangerous"
+   },
+   {
+    "first": "969",
+    "name": "Travelling during the rains"
+   },
+   {
+    "first": "973",
+    "name": "Not setting out when the rains are over"
+   }
+  ]
+ },
+ "8": {
+  "basis": "10 rules, each under CST's own heading (Paṭhamasikkhāpadaṃ …).",
+  "parts": [
+   {
+    "first": "977",
+    "name": "Going to see a king’s house, a picture gallery, a park, a garden or a lotus pond"
+   },
+   {
+    "first": "982",
+    "name": "Using an āsandī or a pallaṅka"
+   },
+   {
+    "first": "986",
+    "name": "Spinning thread"
+   },
+   {
+    "first": "990",
+    "name": "Doing household work for a lay person"
+   },
+   {
+    "first": "994",
+    "name": "Agreeing to settle a legal question and then not settling it"
+   },
+   {
+    "first": "999",
+    "name": "Giving food with her own hand to a householder or a wanderer"
+   },
+   {
+    "first": "1003",
+    "name": "Using the āvasathacīvara without handing it on"
+   },
+   {
+    "first": "1008",
+    "name": "Setting out wandering without handing over her dwelling"
+   },
+   {
+    "first": "1013",
+    "name": "Learning tiracchānavijjā"
+   },
+   {
+    "first": "1017",
+    "name": "Teaching tiracchānavijjā"
+   }
+  ]
+ },
+ "9": {
+  "basis": "10 rules, each under CST's own heading (Paṭhamasikkhāpadaṃ …).",
+  "parts": [
+   {
+    "first": "1021",
+    "name": "Entering a monastery without asking"
+   },
+   {
+    "first": "1028",
+    "name": "Reviling or threatening a bhikkhu"
+   },
+   {
+    "first": "1033",
+    "name": "Angrily abusing the group"
+   },
+   {
+    "first": "1037",
+    "name": "Eating when invited or pavāritā"
+   },
+   {
+    "first": "1042",
+    "name": "Being stingy about families"
+   },
+   {
+    "first": "1046",
+    "name": "Spending the rains in a residence without bhikkhus"
+   },
+   {
+    "first": "1050",
+    "name": "Not inviting in both Saṅghas when the rains are over"
+   },
+   {
+    "first": "1054",
+    "name": "Not going for exhortation or communion"
+   },
+   {
+    "first": "1058",
+    "name": "The two things to expect from the bhikkhu-Saṅgha every half-month"
+   },
+   {
+    "first": "1062",
+    "name": "Having a boil or wound between navel and knees treated, alone with a man, without leave"
+   }
+  ]
+ },
+ "10": {
+  "basis": "10 rules, each under CST's own heading (Paṭhamasikkhāpadaṃ …).",
+  "parts": [
+   {
+    "first": "1067",
+    "name": "Ordaining a pregnant woman"
+   },
+   {
+    "first": "1072",
+    "name": "Ordaining a woman giving suck"
+   },
+   {
+    "first": "1077",
+    "name": "Ordaining a sikkhamānā who has not trained two years in the six rules"
+   },
+   {
+    "first": "1084",
+    "name": "Ordaining a trained sikkhamānā not agreed upon by the Saṅgha"
+   },
+   {
+    "first": "1090",
+    "name": "Ordaining a gihigatā of less than twelve years"
+   },
+   {
+    "first": "1095",
+    "name": "Ordaining a gihigatā of twelve years who has not trained two years in the six rules"
+   },
+   {
+    "first": "1101",
+    "name": "Ordaining a trained gihigatā of twelve years not agreed upon by the Saṅgha"
+   },
+   {
+    "first": "1107",
+    "name": "Not helping a co-resident for two years after ordaining her"
+   },
+   {
+    "first": "1111",
+    "name": "Not attending on the preceptor for two years"
+   },
+   {
+    "first": "1115",
+    "name": "Not taking a co-resident away after ordaining her"
+   }
+  ]
+ },
+ "11": {
+  "basis": "13 rules, each under CST's own heading (Paṭhamasikkhāpadaṃ …).",
+  "parts": [
+   {
+    "first": "1119",
+    "name": "Ordaining a maiden of less than twenty years"
+   },
+   {
+    "first": "1124",
+    "name": "Ordaining a maiden of twenty years who has not trained two years in the six rules"
+   },
+   {
+    "first": "1130",
+    "name": "Ordaining a trained maiden of twenty years not agreed upon by the Saṅgha"
+   },
+   {
+    "first": "1136",
+    "name": "Ordaining when of less than twelve years"
+   },
+   {
+    "first": "1140",
+    "name": "Ordaining when of twelve years without the Saṅgha’s agreement"
+   },
+   {
+    "first": "1146",
+    "name": "Agreeing to stop ordaining for now and afterwards complaining"
+   },
+   {
+    "first": "1150",
+    "name": "Promising ordination for a robe and then not ordaining"
+   },
+   {
+    "first": "1154",
+    "name": "Promising ordination for two years’ attendance and then not ordaining"
+   },
+   {
+    "first": "1158",
+    "name": "Ordaining a sikkhamānā who keeps company with men and youths"
+   },
+   {
+    "first": "1162",
+    "name": "Ordaining a sikkhamānā without leave of parents or husband"
+   },
+   {
+    "first": "1166",
+    "name": "Ordaining by a pārivāsika giving of consent"
+   },
+   {
+    "first": "1170",
+    "name": "Ordaining every year"
+   },
+   {
+    "first": "1174",
+    "name": "Ordaining two in one year"
+   }
+  ]
+ },
+ "12": {
+  "basis": "Eleven CST headings for thirteen rules: the eighth is “8-9-10. Aṭṭhama-navama-dasamasikkhāpadaṃ” (§1210–1213), one part.",
+  "parts": [
+   {
+    "first": "1178",
+    "name": "Using a sunshade and sandals"
+   },
+   {
+    "first": "1184",
+    "name": "Going in a vehicle"
+   },
+   {
+    "first": "1190",
+    "name": "Wearing a saṅghāṇi"
+   },
+   {
+    "first": "1194",
+    "name": "Wearing a woman’s ornaments"
+   },
+   {
+    "first": "1198",
+    "name": "Bathing with scent and colouring"
+   },
+   {
+    "first": "1202",
+    "name": "Bathing with scented ground sesame"
+   },
+   {
+    "first": "1206",
+    "name": "Having herself rubbed or massaged by a bhikkhunī"
+   },
+   {
+    "first": "1210",
+    "name": "Having herself rubbed or massaged by a sikkhamānā, a sāmaṇerī or a householder woman"
+   },
+   {
+    "first": "1214",
+    "name": "Sitting down in front of a bhikkhu without asking"
+   },
+   {
+    "first": "1219",
+    "name": "Asking a question of a bhikkhu who has not given leave"
+   },
+   {
+    "first": "1224",
+    "name": "Entering a village without the saṅkaccika"
+   }
+  ]
+ },
+ "13": {
+  "basis": "CST's two headings: the first rule in full (§1228–1233), “2. Dutiyādipāṭidesanīyasikkhāpadāni” over the other seven (§1234–1239).",
+  "parts": [
+   {
+    "first": "1228",
+    "name": "Eating ghee she has asked for"
+   },
+   {
+    "first": "1234",
+    "name": "The other seven foods she has asked for"
+   }
+  ]
+ },
+ "14": {
+  "basis": "Two numbered paragraphs, §1240 under “1. Parimaṇḍalavaggo” and §1241 under “7. Pādukavaggo” (CST's vagga headings, not rule headings); each one sekhiya.",
+  "parts": [
+   {
+    "first": "1240",
+    "name": "Dressing evenly all round"
+   },
+   {
+    "first": "1241",
+    "name": "Not defecating, urinating or spitting in water"
+   }
   ]
  }
 }
