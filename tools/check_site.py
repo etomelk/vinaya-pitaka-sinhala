@@ -126,7 +126,7 @@ def cst_chapter(book, n):
     bold = len([m for m in re.finditer(r'<hi rend="bold">(.*?)</hi>', raw[a:b], re.S) if re.sub(r'<[^>]+>', '', m.group(1)).strip()])
     return (out, bold), None
 
-ID = re.compile(r'^\d+\.(\s*\d+\.)*$')
+ID = re.compile(r'^\d+\.(\s*\d+\.)*(\s*\d+\s*-\s*\d+\.)?$')   # also "4. 9. 8-10.": one id over three rules (bhi page 12)
 def bjt_expected(bjt_dir, book, n):
     """The page's Sinhala entries as tipitaka.lk gives them, read afresh: [(kind, text, [footnotes])], and a count."""
     cfg = BOOKS[book]

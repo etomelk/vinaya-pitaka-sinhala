@@ -10,18 +10,12 @@
  ],
  "book": "bhi",
  "step": "text",
- "part": 2,
+ "part": 3,
  "next_pages": [
-  8,
-  9,
-  10,
-  11,
-  12,
-  13
+  14,
+  15
  ],
  "status": "running",
- "note": "2026-12-08: text part 1 done, pages 2-7 built (check_site BAD 0). Next: text part 2, pages 8-13 (then 14-15): read every flagged row (tools/align_view.py) and record it in tools/tr_spec.py; tr_spec's SN is the note for a rule's first row flagged at its opening only; a one-line rule the aligner leaves in the row before it is divided with bjt_split (page 4); the trial's flags are in AUTOPILOT_LOG.md (first entry of 2026-12-08).",
- "lock": {
-  "since": "2026-12-08T04:42:01Z"
- }
+ "note": "2026-12-08: text part 2 done, pages 8-13 built (check_site BAD 0). Next: text part 3, pages 14-15 (the Sekhiyakaṇḍa and the Adhikaraṇasamathā; the setup's trial flagged nothing on them, lowest likeness 0.96 and 0.99); when they pass, the book's text is done and the step becomes 'parts' (hand-written parts, pages 2-7 first; pages 14-15 have no commentary part of their own, see AUTOPILOT_LOG.md 2026-12-08, first entry).",
+ "lock": null
 }

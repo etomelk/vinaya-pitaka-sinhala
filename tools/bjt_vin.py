@@ -24,7 +24,7 @@ from books import BOOKS
 
 MARK = re.compile(r'\{([^}]+)\}')
 NUM = re.compile(r'^\s*(\d+(?:\s*-\s*\d+)?)\s*\.')
-ID = re.compile(r'^\d+\.(\s*\d+\.)*$')
+ID = re.compile(r'^\d+\.(\s*\d+\.)*(\s*\d+\s*-\s*\d+\.)?$')   # also "4. 9. 8-10.": one id over three rules (bhi page 12)
 BODY = ('paragraph', 'unindented', 'gatha')
 
 def _notes(text, page, lang):

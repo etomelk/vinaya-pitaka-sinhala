@@ -1,0 +1,3450 @@
+{
+ "book": "bhi",
+ "n": 9,
+ "cst": "vin02m1",
+ "cst_head": "6. Ārāmavaggo",
+ "name": "Ārāmavaggo",
+ "labels": [
+  "1021",
+  "1022",
+  "1023",
+  "1024",
+  "1025",
+  "1026",
+  "1027",
+  "1028",
+  "1029",
+  "1030",
+  "1031",
+  "1032",
+  "1033",
+  "1034",
+  "1035",
+  "1036",
+  "1037",
+  "1038",
+  "1039",
+  "1040",
+  "1041",
+  "1042",
+  "1043",
+  "1044",
+  "1045",
+  "1046",
+  "1047",
+  "1048",
+  "1049",
+  "1050",
+  "1051",
+  "1052",
+  "1053",
+  "1054",
+  "1055",
+  "1056",
+  "1057",
+  "1058",
+  "1059",
+  "1060",
+  "1061",
+  "1062",
+  "1063",
+  "1064",
+  "1065",
+  "1066"
+ ],
+ "plk_file": null,
+ "bjt_file": [
+  "vp-pct-2-4.json"
+ ],
+ "bjt_pali_title": "6. ආරාමවග්ගො",
+ "bjt_si_title": "6. ආරාමවර්‍ගය",
+ "bjt_page": 256,
+ "cst_group": "4. Pācittiyakaṇḍaṃ (bhikkhunīvibhaṅgo)",
+ "bjt_group_si": "4. පාචිත්තිය කාණ්ඩය",
+ "rows": [
+  {
+   "labels": [
+    "1021"
+   ],
+   "likeness": [
+    0.99
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "1021",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Tena samayena buddho bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme. Tena kho pana samayena sambahulā bhikkhū gāmakāvāse ekacīvarā cīvarakammaṃ karonti. Bhikkhuniyo anāpucchā ārāmaṃ pavisitvā yena te bhikkhū tenupasaṅkamiṃsu. Bhikkhū ujjhāyanti khiyyanti vipācenti – ‘‘kathañhi nāma bhikkhuniyo anāpucchā ārāmaṃ pavisissantī’’ti…pe… saccaṃ kira, bhikkhave, bhikkhuniyo anāpucchā ārāmaṃ pavisantīti? ‘‘Saccaṃ, bhagavā’’ti. Vigarahi buddho bhagavā…pe… kathañhi nāma, bhikkhave, bhikkhuniyo anāpucchā ārāmaṃ pavisissanti! Netaṃ, bhikkhave, appasannānaṃ vā pasādāya…pe… evañca pana, bhikkhave, bhikkhuniyo imaṃ sikkhāpadaṃ uddisantu –"
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "⟦‘‘Yā pana bhikkhunī anāpucchā ārāmaṃ paviseyya, pācittiya’’⟧nti."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Evañcidaṃ bhagavatā bhikkhunīnaṃ sikkhāpadaṃ paññattaṃ hoti."
+       ]
+      ]
+     ],
+     "pts": [],
+     "title": "1. Paṭhamasikkhāpadaṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "1. තෙන සමයෙන බුද්ධො භගවා **සාවත්ථියං** විහරති **ජෙතවනෙ** අනාථපිණ්ඩිකස්ස ආරාමෙ. තෙන ඛො පන සමයෙන සම්බහුලා භික්ඛූ ගාමකාවාසෙ එකචීවරා චීවරකම්මං කරොන්ති. භික්ඛුනියො අනාපුච්ඡා ආරාමං පවිසිත්වා යෙන තෙ භික්ඛූ තෙනුපසඞ්කමිංසු. භික්ඛූ උජ්ඣායන්ති ඛීයන්ති විපාචෙන්ති:: “කථං හි නාම: භික්ඛුනියො අනාපුච්ඡා ආරාමං පවිසිස්සන්තී”ති -පෙ- සච්චං කිර භික්ඛවෙ, භික්ඛුනියො අනාපුච්ඡා ආරාමං පවිසන්තීති. සච්චං භගවා. විගරහි බුද්ධො භගවා -පෙ- කථං හි නාම: භික්ඛවෙ භික්ඛුනියො අනාපුච්ඡා ආරාමං පවිසිස්සන්ති. නෙතං භික්ඛවෙ අප්පසන්නානං වා පසාදාය -පෙ- එවඤ්ච පන භික්ඛවෙ භික්ඛුනියො ඉමං සික්ඛාපදං උද්දිසන්තු::"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. එ සමයෙහි භාග්‍යවත් බුදුහු **සැවැතැ** **ජේතවන** නම් වූ අනේපිඬු සිටුහුගේ ආරාමයෙහි වැඩැවෙසෙති. එ සමයෙහි වනාහි බොහෝ භික්‍ෂූහු ගම්බද අවසෙක්හි එක් සිවුරක් ඇතියාහු සිවුරුකම් කෙරෙත්. මෙහෙණෝ නො පිළිවිසැ අරමට පිවිස ඒ භික්‍ෂූන් වෙත එළඹියහ. භික්‍ෂූහු ලමුකොට සිතති, නුගුණ පවසති, දොස් පතුරුවත්: “කෙසේ නම් මෙහෙණෝ නො පිළිවිසැ අරමට පිවිසියාහු දැ” යි … සැබෑද මහණෙනි, මෙහෙණෝ නො පිළිවිසැ අරමට පිවිසෙත් දැ යි. සැබැවැ භාග්‍යවතුන් වහන්ස, භාග්‍යවත් බුදුහු ගැරහූ … කෙසේ නම් මහණෙනි, මෙහෙණෝ නො පිළිවිසැ අරමට පිවිසියාහු ද? මහණෙනි, මෙය අප්‍රසන්නයන්ගේ ප්‍රසාදය පිණිස හෝ නො වෙයි. … මෙසේ ද මහණෙනි, මෙහෙණෝ මේ සික පදය උදෙසත්වා:"
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "පඨමසික්ඛාපදං",
+     "si_title": "පළමු සිකපදය",
+     "si_title_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**“යා පන භික්ඛුනී අනාපුච්ඡා ආරාමං පවිසෙය්ය පාචිත්තිය”න්ති.**"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**“යම් මෙහෙණක් නො පිළිවිසැ අරමට පිවිසේ නම් පචිති වේ” යයි.**"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "එවඤ්චිදං භගවතා භික්ඛුනීනං සික්ඛාපදං පඤ්ඤත්තං හොති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "මෙසේත් භාග්‍යවතුන් විසින් මෙහෙණන්ට මේ සිකපදය පනවන ලද්දේ වෙයි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1022"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "1022",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Tena kho pana samayena te bhikkhū tamhā āvāsā pakkamiṃsu. Bhikkhuniyo – ‘‘ayyā pakkantā’’ti, ārāmaṃ nāgamaṃsu. Atha kho te bhikkhū punadeva taṃ āvāsaṃ paccāgacchiṃsu. Bhikkhuniyo – ‘‘ayyā āgatā’’ti, āpucchā ārāmaṃ pavisitvā yena te bhikkhū tenupasaṅkamiṃsu; upasaṅkamitvā te bhikkhū abhivādetvā ekamantaṃ aṭṭhaṃsu. Ekamantaṃ ṭhitā kho tā bhikkhuniyo te bhikkhū etadavocuṃ – ‘‘kissa tumhe, bhaginiyo, ārāmaṃ neva sammajjittha na pānīyaṃ paribhojanīyaṃ upaṭṭhāpitthāti? Bhagavatā, ayyā, sikkhāpadaṃ paññattaṃ (paññattaṃ hoti (ka.)) hoti – ‘‘na anāpucchā ārāmo pavisitabbo’’ti. Tena mayaṃ na āgamimhā’’ti. Bhagavato etamatthaṃ ārocesuṃ…pe… anujānāmi, bhikkhave, santaṃ bhikkhuṃ āpucchā ārāmaṃ pavisituṃ. Evañca pana, bhikkhave, bhikkhuniyo imaṃ sikkhāpadaṃ uddisantu –"
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "⟦‘‘Yā pana bhikkhunī santaṃ bhikkhuṃ anāpucchā ārāmaṃ paviseyya, pācittiya’’⟧nti."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Evañcidaṃ bhagavatā bhikkhunīnaṃ sikkhāpadaṃ paññattaṃ hoti."
+       ]
+      ]
+     ],
+     "pts": [
+      "4.0307"
+     ]
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "2. තෙන ඛො පන සමයෙන තෙ භික්ඛූ තම්හා ආවාසා පක්කමිංසු. භික්ඛුනියො “අය්යා පක්කන්තා”ති ආරාමං නාගමිංසු{1} අථ ඛො තෙ භික්ඛූ පුනදෙව තං ආවාසං පච්චාගච්ඡිංසු. භික්ඛුනියො ‘අය්යා ආගතා’ති ආපුච්ඡා ආරාමං පවිසිත්වා යෙන තෙ භික්ඛූ තෙනුපසඞ්කමිංසු; උපසඞ්කමිත්වා තෙ භික්ඛූ අභිවාදෙත්වා එකමන්තං අට්ඨංසු. එකමන්තං ඨිතා ඛො තා භික්ඛුනියො තෙ භික්ඛූ එතදවොචුං:: “කිස්ස තුම්හෙ භගිනියො ආරාමං නෙව සම්මජ්ජිත්ථ. න පානීයං පරිභොජනීයං උපට්ඨාපිත්ථා”ති. භගවතා අය්යා සික්ඛාපදං පඤ්ඤත්තං{2} හොති “න අනාපුච්ඡා ආරාමො පවිසිතබ්බො”ති. තෙන මයං න ආගමිම්හාති. භගවතො එතමත්ථං ආරොචෙසුං -පෙ- අනුජානාමි භික්ඛවෙ සන්තං භික්ඛුං ආපුච්ඡා ආරාමං පවිසිතුං.” එවඤ්ච පන භික්ඛවෙ භික්ඛුනියො ඉමං සික්ඛාපදං උද්දිසන්තු::"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. එ සමයෙහි වනාහි ඒ භික්‍ෂූහු ඒ අවසින් බැහැරැ ගියහ. මෙහෙණෝ ආර්‍ය්‍යයෝ බැහැරැ ගියාහ යි අරමට නො පැමිණියහ. එකල්හි ඒ භික්‍ෂූහු යළිත් ඒ අවසට පෙරළා ආහ. මෙහෙණෝ ආර්‍ය්‍යයෝ ආවාහ යි පිළිවිසැ අරමට පිවිස ඒ භික්‍ෂූන් වෙත එළඹියහ. එළැඹැ ඒ භික්‍ෂූන් වැඳ එකත් පසෙකැ සිටියහ. එකත් පසෙකැ සිටියාවූ ඒ මෙහෙණන්ට ඒ භික්‍ෂූහු මෙය කීහු: ‘බුහුනෙනි, තෙපි කුමක් හෙයින් අරම නො මැ හැමදූහු ද? පැන් හා පිරිබෝදිය නො මැ එළවා තැබූහු දැ’යි. ආර්‍ය්‍යයෙනි, භාග්‍යවතුන් විසින් ‘නො පිළිවිසැ අරමට නො පිවිසියයුතු’ යැ යි සිකපදයෙක් පනවන ලදී. එහෙයින් අපි නො පැමිණියම්හ යි. භාග්‍යවතුන්ට තෙල කරුණ ඇරොජූහු … ‘මහණෙනි, ඇති මහණක්හු පිළිවිසැ අරමට පිවිසෙන්නට අනුදනිමි’යි. මෙසේ ද මහණෙනි, මෙහෙණෝ මේ සික පදය උදෙසත්වා:"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**“යා පන භික්ඛුනී සන්තං භික්ඛුං අනාපුච්ඡා ආරාමං පවිසෙය්ය පාචිත්තිය”න්ති.**"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**“යම් මෙහෙණක් ඇති මහණක්හු නො පිළිවිසැ අරමට පිවිසේ නම් පචිති වේ” යයි.**"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "එවඤ්චිදං භගවතා භික්ඛුනීනං සික්ඛාපදං පඤ්ඤත්තං හොති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "මෙසේත් භාග්‍යවතුන් විසින් මෙහෙණන්ට මේ සිකපදය පනවන ලද්දේ වෙයි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1023"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "1023",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Tena kho pana samayena te bhikkhū tamhā āvāsā pakkamitvā punadeva taṃ āvāsaṃ paccāgacchiṃsu. Bhikkhuniyo – ‘‘ayyā pakkantā’’ti anāpucchā ārāmaṃ pavisiṃsu. Tāsaṃ kukkuccaṃ ahosi – ‘‘bhagavatā sikkhāpadaṃ paññattaṃ – ‘na santaṃ bhikkhuṃ anāpucchā ārāmo pavisitabbo’ti. Mayañcamhā santaṃ bhikkhuṃ anāpucchā ārāmaṃ pavisimhā. Kacci nu kho mayaṃ pācittiyaṃ āpattiṃ āpannā’’ti…pe… bhagavato etamatthaṃ ārocesuṃ. Atha kho bhagavā etasmiṃ nidāne etasmiṃ pakaraṇe dhammiṃ kathaṃ katvā bhikkhū āmantesi…pe… evañca pana, bhikkhave, bhikkhuniyo imaṃ sikkhāpadaṃ uddisantu –"
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "3",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "3. තෙන ඛො පන සමයෙන තෙ භික්ඛූ තම්හා ආවාසා පක්කමිත්වා පුනදෙව තං ආවාසං පච්චාගච්ඡිංසු. භික්ඛුනියො – “අය්යා පක්කන්තා”ති අනාපුච්ඡා ආරාමං පවිසිංසු. තාසං කුක්කුච්චං අහොසි භගවතා සික්ඛාපදං පඤ්ඤත්තං “න සන්තං භික්ඛුං අනාපුච්ඡා ආරාමො පවිසිතබ්බො”ති. මයඤ්චම්හා සන්තං භික්ඛුං අනාපුච්ඡා ආරාමං පවිසිම්හා. කච්චිනුඛො මයං පාචිත්තියං ආපත්තිං ආපන්නාති. භගවතො එතමත්ථං ආරොචෙසුං. අථ ඛො භගවා එතස්මිං නිදානෙ එතස්මිං පකරණෙ ධම්මිං කථං කත්වා භික්ඛූ ආමන්තෙසි. -පෙ- එවඤ්ච පන භික්ඛවෙ භික්ඛුනියො ඉමං සික්ඛාපදං උද්දිසන්තු::"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "3. එසමයෙහි වනාහි ඒ භික්‍ෂූහු ඒ අවසින් බැහැරැ ගොස් නැවතත් ඒ මැ අවසට පෙරළා ආහ. මෙහෙණෝ ආර්‍ය්‍යයෝ බැහැරැ ගියාහු යයි නො පිළිවිසැ අරමට පිවිසියහ. ඒ මෙහෙණන්ට කුකුසෙක් විය, භාග්‍යවතුන් විසින් ‘ඇති මහණක්හු නො පිළිවිසැ අරමට නො පිවිසියයුතු ය’යි සිකපදයෙක් පනවන ලදී. අපි ඇති මහණක්හු නො පිළිවිසැ අරමට පිවිසියෙමු. කිම? අපි පචිති ඇවැතට පැමිණියමෝ දැ යි. භාග්‍යවතුන්ට තෙල කරුණ ඇරොජූහු. එකල්හි භාග්‍යවතුන් වහන්සේ මෙ කරුණෙහි ලා මේ අවසරයෙහි ලා දැහැමි කථා කොට මහණුන් ඇමතූසේක. … මෙසේ ද මහණෙනි, මෙහෙණෝ මේ සික පදය උදෙසත්වා:"
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1024"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "1024",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦‘‘Yā pana bhikkhunī jānaṃ sabhikkhukaṃ ārāmaṃ anāpucchā paviseyya, pācittiya’’⟧nti."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**“යා පන භික්ඛුනී ජානං සභික්ඛුකං ආරාමං අනාපුච්ඡා පවිසෙය්ය පාචිත්තිය”න්ති.**"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**“යම් මෙහෙණක් දැන දැන මහණුන් සහිත අරමකට නො පිළිවිසැ පිවිසේ නම් පචිති වේ” යයි.**"
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1025"
+   ],
+   "likeness": [
+    0.99
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "1025",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Yā panā⟧ti yā yādisā…pe… ⟦bhikkhunī⟧ti…pe… ayaṃ imasmiṃ atthe adhippetā bhikkhunīti."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "⟦Jānāti⟧ nāma sāmaṃ vā jānāti, aññe vā tassā ārocenti, te vā ārocenti."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "⟦Sabhikkhuko⟧ nāma ārāmo yattha bhikkhū rukkhamūlepi vasanti."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "⟦Anāpucchā ārāmaṃ paviseyyā⟧ti bhikkhuṃ vā sāmaṇeraṃ vā ārāmikaṃ vā anāpucchā parikkhittassa ārāmassa parikkhepaṃ atikkāmentiyā āpatti pācittiyassa. Aparikkhittassa ārāmassa upacāraṃ okkamantiyā āpatti pācittiyassa."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "4",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "4. **යා පනා**ති: යා යාදිසා -පෙ- **භික්ඛුනී**ති -පෙ- අයං ඉමස්මිං අත්ථෙ අධිප්පෙතා භික්ඛුනීති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "4. **යා පන**: යම්, යම්බඳු … **භික්ඛුනී** … මෝ තොමෝ මේ අර්‍ත්‍ථයෙහි ලා අදහස් කරන ලද භික්‍ෂුණිය යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**ජානාති** නාම: සාමං වා ජානාති අඤ්ඤෙ වා තස්සා ආරොචෙන්ති තෙ වා ආරොචෙන්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**ජානාති** නම්: තොමෝ හෝ දනියි. අන්හු හෝ ඇයට ඇරොජති. ඔහු හෝ ඇරොජත්."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**සභික්ඛුකො ආරාමො** නාම: යත්ථ භික්ඛූ රුක්ඛමූලෙපි වසන්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**සභික්ඛුක ආරාම** නම්: යම් තැනෙක රුක්මුලෙක්හු දු මහණෝ වෙසෙත් ද ඒ අරම."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**අනාපුච්ඡා ආරාමං පවිසෙය්යා**ති: භික්ඛුං වා සාමණෙරං වා ආරාමිකං වා අනාපුච්ඡා පරික්ඛිත්තස්ස ආරාමස්ස පරික්ඛෙපං අතික්කාමෙන්තියා ආපත්ති පාචිත්තියස්ස. අපරික්ඛිත්තස්ස ආරාමස්ස උපචාරං ඔක්කමන්තියා ආපත්ති පාචිත්තියස්ස."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**අනාපුච්ඡා ආරාමං පවිසෙය්‍ය**: මහණක්හු හෝ හෙරණක්හු හෝ ආරාමිකයක්හු හෝ නො පිළිවිසැ පිරිකෙව් කළ අරම්හි පරික්‍ෂේපය ඉක්මවන්නියට පචිති ඇවැත් වෙයි. නො පිරිකෙව් කළ අරම්හි උවසරට බසින්නියට පචිති ඇවැත් වේ."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1026"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "1026",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Sabhikkhuke sabhikkhukasaññā santaṃ bhikkhuṃ anāpucchā ārāmaṃ pavisati, āpatti pācittiyassa. Sabhikkhuke vematikā santaṃ bhikkhuṃ anāpucchā ārāmaṃ pavisati, āpatti dukkaṭassa. Sabhikkhuke abhikkhukasaññā santaṃ bhikkhuṃ anāpucchā ārāmaṃ pavisati, anāpatti."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Abhikkhuke sabhikkhukasaññā, āpatti dukkaṭassa. Abhikkhuke vematikā, āpatti dukkaṭassa. Abhikkhuke abhikkhukasaññā, anāpatti."
+       ]
+      ]
+     ],
+     "pts": [
+      "4.0308"
+     ]
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "සභික්ඛුකෙ සභික්ඛුකසඤ්ඤා සන්තං භික්ඛුං අනාපුච්ඡා ආරාමං පවිසති ආපත්ති පාචිත්තියස්ස. සභික්ඛුකෙ වෙමතිකා සන්තං භික්ඛුං අනාපුච්ඡා ආරාමං පවිසති ආපත්ති දුක්කටස්ස. සභික්ඛුකෙ අභික්ඛුකසඤ්ඤා සන්තං භික්ඛුං අනාපුච්ඡා ආරාමං පවිසති අනාපත්ති:."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "භික්‍ෂුසහිතයෙහි භික්‍ෂුසහිත සංඥා ඇතියා ඇති මහණක්හු නො පිළිවිසැ අරමට පිවිසේ නම් පචිති ඇවැත් වෙයි. භික්‍ෂුසහිතයෙහි විමති ඇතියා ඇති මහණක්හු නො පිළිවිසැ අරමට පිවිසේ නම් දුකුළා ඇවැත් වෙයි. භික්‍ෂුසහිතයෙහි භික්‍ෂුරහිතසංඥා ඇතියා ඇති මහණක්හු නො පිළිවිසැ අරමට පිවිසේ නම් ඇවැත් නැති."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "අභික්ඛුකෙ සභික්ඛුකසඤ්ඤා ආපත්ති දුක්කටස්ස. අභික්ඛුකෙ වෙමතිකා ආපත්ති දුක්කටස්ස. අභික්ඛුකෙ අභික්ඛුකසඤ්ඤා අනාපත්ති:."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "භික්‍ෂුරහිතයෙහි භික්‍ෂුසහිතසංඥා ඇතියා නම් දුකුළා ඇවැත් වෙයි. භික්‍ෂුසහිතයෙහි විමති ඇතියා නම් දුකුළා ඇවැත් වේ. භික්‍ෂු රහිතයෙහි භික්‍ෂුරහිතසංඥා ඇතියා නම් ඇවැත් නැති."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1027"
+   ],
+   "likeness": [
+    0.94
+   ],
+   "edges": [
+    1.0,
+    0.82
+   ],
+   "cst": [
+    {
+     "label": "1027",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Anāpatti santaṃ bhikkhuṃ āpucchā pavisati, asantaṃ bhikkhuṃ anāpucchā pavisati, sīsānulokikā gacchati, yattha bhikkhuniyo sannipatitā honti tattha gacchati, ārāmena maggo hoti, gilānāya, āpadāsu, ummattikāya, ādikammikāyāti."
+       ]
+      ],
+      [
+       [
+        "centre",
+        "Paṭhamasikkhāpadaṃ niṭṭhitaṃ."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**අනාපත්ති:** සන්තං භික්ඛුං ආපුච්ඡා පවිසති අසන්තං භික්ඛුං අනාපුච්ඡා පවිසති සීසානුලොකිකා{1} ගච්ඡති, යත්ථ භික්ඛුනියො සන්නිපතිතා හොන්ති, තත්ථ ගච්ඡති ආරාමෙන මග්ගො හොති, ගිලානාය ආපදාසු උම්මත්තිකාය -පෙ- ආදිකම්මිකායාති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "ඇති මහණක්හු පිළිවිසැ පිවිසේ නම්, නැති මහණක්හු නො පිළිවිසැ පිවිසේ නම්, හිස අනුව බලමින් යේ නම්, යම් තැනෙකැ මෙහෙණෝ රැස්වූවාහු වෙත් ද එහි යේ නම්. අරම්හි මඟ වේ නම්, ගිලන්වූවාට, ආපදායෙහි, උම්මත්තිකාවට … ආදිකම්මිකාවට ඇවැත් නැති."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "පඨමසික්ඛාපදං."
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "පළමු සිකපද යි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1028"
+   ],
+   "likeness": [
+    0.98
+   ],
+   "edges": [
+    0.65,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "1028",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Tena samayena buddho bhagavā vesāliyaṃ viharati mahāvane kūṭāgārasālāyaṃ. Tena kho pana samayena āyasmato upālissa upajjhāyo āyasmā kappitako susāne viharati. Tena kho pana samayena chabbaggiyānaṃ bhikkhunīnaṃ mahattarā (mahantatarā (sī.)) bhikkhunī kālaṅkatā hoti. Chabbaggiyā bhikkhuniyo taṃ bhikkhuniṃ nīharitvā āyasmato kappitakassa vihārassa avidūre jhāpetvā thūpaṃ katvā gantvā tasmiṃ thūpe rodanti. Atha kho āyasmā kappitako tena saddena ubbāḷho taṃ thūpaṃ bhinditvā pakiresi. Chabbaggiyā bhikkhuniyo – ‘‘iminā kappitakena amhākaṃ ayyāya thūpo bhinno, handa naṃ ghātemā’’ti, mantesuṃ. Aññatarā bhikkhunī āyasmato upālissa etamatthaṃ ārocesi. Āyasmā upāli āyasmato kappitakassa etamatthaṃ ārocesi. Atha kho āyasmā kappitako vihārā nikkhamitvā nilīno acchi. Atha kho chabbaggiyā bhikkhuniyo yenāyasmato kappitakassa vihāro tenupasaṅkamiṃsu; upasaṅkamitvā āyasmato kappitakassa vihāraṃ pāsāṇehi ca leḍḍūhi ca ottharāpetvā, ‘‘mato kappitako’’ti pakkamiṃsu."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Atha kho āyasmā kappitako tassā rattiyā accayena pubbaṇhasamayaṃ nivāsetvā pattacīvaramādāya vesāliṃ piṇḍāya pāvisi. Addasaṃsu kho chabbaggiyā bhikkhuniyo āyasmantaṃ kappitakaṃ piṇḍāya carantaṃ. Disvāna evamāhaṃsu – ‘‘ayaṃ kappitako jīvati, ko nu kho amhākaṃ mantaṃ saṃharī’’ti? Assosuṃ kho chabbaggiyā bhikkhuniyo – ‘‘ayyena kira upālinā amhākaṃ manto saṃhaṭo’’ti. Tā āyasmantaṃ upāliṃ akkosiṃsu – ‘‘kathañhi nāma ayaṃ kāsāvaṭo malamajjano nihīnajacco amhākaṃ mantaṃ saṃharissatī’’ti! Yā tā bhikkhuniyo appicchā…pe… tā ujjhāyanti khiyyanti vipācenti – ‘‘kathañhi nāma chabbaggiyā bhikkhuniyo ayyaṃ upāliṃ akkosissantī’’ti…pe… saccaṃ kira, bhikkhave, chabbaggiyā bhikkhuniyo upāliṃ akkosantīti? ‘‘Saccaṃ, bhagavā’’ti. Vigarahi buddho bhagavā…pe… kathañhi nāma, bhikkhave, chabbaggiyā bhikkhuniyo upāliṃ akkosissanti! Netaṃ, bhikkhave, appasannānaṃ vā pasādāya…pe… evañca pana, bhikkhave, bhikkhuniyo imaṃ sikkhāpadaṃ uddisantu –"
+       ]
+      ]
+     ],
+     "pts": [
+      "4.0309"
+     ],
+     "title": "2. Dutiyasikkhāpadaṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "1. තෙන සමයෙන බුද්ධො භගවා **මහාවනෙ** විහරති **කූටාගාර සාලායං.** තෙන ඛො පන සමයෙන ආයස්මතො **උපාලිස්ස** උපජ්ඣායො ආයස්මා **කප්පිතකො** සුසානෙ විහරති. තෙන ඛො පන සමයෙන ඡබ්බග්ගියානං භික්ඛුනීනං මහන්තතරා{1} භික්ඛුනී කාලකතා{2} හොති. ඡබ්බග්ගියා භික්ඛුනියො තං භික්ඛුනිං නීහරිත්වා ආයස්මතො කප්පිතකස්ස විහාරස්ස අවිදූරෙ ඣාපෙත්වා ථූපං කත්වා ගන්ත්වා තස්මිං ථූපෙ රොදන්ති. අථ ඛො ආයස්මා කප්පිතකො තෙන සද්දෙන උබ්බාළ්හො තං ථූපං භින්දිත්වා පකිරෙසි. ඡබ්බග්ගියා භික්ඛුනියො “ඉමිනා කප්පිතකෙන අම්හාකං අය්යාය ථූපො භින්නො, හන්ද නං ඝාතෙමා”ති, මන්තෙසුං. අඤ්ඤතරා භික්ඛුනී ආයස්මතො උපාලිස්ස එතමත්ථං ආරොචෙසි. ආයස්මා උපාලි ආයස්මතො කප්පිතකස්ස එතමත්ථං ආරොචෙසි. අථ ඛො ආයස්මා කප්පිතකො විහාරා නික්ඛමිත්වා නිලීනො අච්ඡි. අථ ඛො ඡබ්බග්ගියා භික්ඛුනියො යෙනායස්මතො කප්පිතකස්ස විහාරො තෙනුපසඞ්කමිංසු. උපසඞ්කමිත්වා ආයස්මතො කප්පිතකස්ස විහාරං පාසාණෙහි ච ලෙඩ්ඩූහි ච ඔත්ථරාපෙත්වා මතො කප්පිතකොති පක්කමිංසු."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. එ සමයෙහි භාග්‍යවත් බුදුහු **විසල්පුරැ** **මහවෙනෙහි කුළාරහල්හි** වැඩැවෙසෙති. එසමයෙහි ආයුෂ්මත් **උපාලි** තෙරුන්ගේ උපාද්ධ්‍යාය වූ ආයුෂ්මත් **කප්පිතක** තෙරණුවෝ සොහොනෙහි වෙසෙති. එසමයෙහි වනාහි සවග මෙහෙණන් අතුරෙහි මහතෙර වූ මෙහෙණ තොමෝ කලුරිය කළා වෙයි. සවග මෙහෙණෝ ඒ මෙහෙණ ගෙන ගොස් ආයුෂ්මත් කප්පිතක තෙරුන්ගේ විහාරයට නුදුරෙහි දවා තුඹක් කොට ගොස් ඒ තුඹ ළඟැ හඬත්. එකල්හි ආයුෂ්මත් කප්පිතක තෙරණුවෝ ඒ ශබ්දයෙන් පීඩිත වූවාහු ඒ තුඹ බිඳ විසුරුවාලූහ. සවග මෙහෙණෝ “මේ කප්පිතකයා විසින් අපගේ ආර්‍ය්‍යාවගේ තුඹ බිඳින ලදී. එබැවින් ඔහු නසාලම්හ” යි මන්ත්‍රණය කළාහු යැ. එක්තරා මෙහෙණක් ආයුෂ්මත් උපාලි තෙරුන්ට තෙල කරුණ ඇරොජූහ. ආයුෂ්මත් උපාලි තෙරණුවෝ ආයුෂ්මත් කප්පිතක තෙරුන්ට තෙල කරුණ ඇරොජූහ. එකල්හි ආයුෂ්මත් කප්පිතක තෙරණුවෝ වෙහෙරින් නික්ම සැඟවී හුන්හ. එකල්හි සවග මෙහෙණෝ ආයුෂ්මත් කප්පිතක තෙරුන්ගේ විහාරයට එළඹියහ. එළැඹැ ආයුෂ්මත් කප්පිතක තෙරුන්ගේ විහාරය පහණින් ද කැටින් ද වතුරුවා කප්පිතක මෙළේ යැ යි බැහැරැ ගියහ."
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "දුතියසික්ඛාපදං",
+     "si_title": "දෙවන සිකපදය",
+     "si_title_notes": []
+    },
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "2. අථ ඛො ආයස්මා කප්පිතකො තස්සා රත්තියා අච්චයෙන පුබ්බන්හසමයං නිවාසෙත්වා පත්තචීවරමාදාය වෙසාලිං පිණ්ඩාය පාවිසි. අද්දසංසු ඛො ඡබ්බග්ගියා භික්ඛුනියො ආයස්මන්තං කප්පිතකං පිණ්ඩාය චරන්තං. දිස්වාන එවමාහංසු: “අයං කප්පිතකො ජීවති. කො නු ඛො අම්හාකං මන්තං සංහරී”ති. අස්සොසුං ඛො ඡබ්බග්ගියා භික්ඛුනියො “අය්යෙන කිර උපාලිනා අම්හාකං මන්තො සංහටො”ති. තා ආයස්මන්තං උපාලිං අක්කොසිංසු “කථං හි නාම: අයං කාසාවටො මලමජ්ජනො නිහීනජච්චො අම්හාකං මන්තං සංහරිස්සතී”ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. ඉක්බිති ආයුෂ්මත් කප්පිතක තෙරණුවෝ ඒ රැය ඇවෑමෙන් පෙරවරුහි හැඳ පෙරවැ පා සිවුරු ගෙන විසල්පුරට පිඬු පිණිස පිවිසියහ. සවග මෙහෙණෝ පිඬු පිණිස හැසිරෙන ආයුෂ්මත් කප්පිතක තෙරුන් දැක මෙසේ කීහු. “මේ කප්පිතක තෙමේ ජීවත් වෙයි, කවරෙක් අපගේ මන්ත්‍රණය ගෙන ගියේ දැ”යි. සවග මෙහෙණෝ “ආර්‍ය්‍ය උපාලි තෙරුන් විසින් අපගේ මන්ත්‍රණය ගෙන යන ලදැ” යි ඇසූහු. ඔහු ආයුෂ්මත් උපාලි තෙරුන්ට ආක්‍රෝශ කළහ: කෙසේ නම් මේ කසාවට (කහවත් හැඳ) නැහැවිකම් කළ මලහරන නිහීනජාති ඇතියේ අපගේ මන්ත්‍රණය ගෙන ගියේ දැ” යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "3",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "3. යා තා භික්ඛුනියො අප්පිච්ඡා -පෙ- තා උජ්ඣායන්ති ඛීයන්ති විපාචෙන්ති:: “කථං හි නාම: ඡබ්බග්ගියා භික්ඛුනියො අය්යං උපාලිං අක්කොසිස්සන්තී”ති. -පෙ- සච්චං කිර භික්ඛවෙ ඡබ්බග්ගියා භික්ඛුනියො උපාලිං අක්කොසන්තීති. සච්චං භගවා. විගරහි බුද්ධො භගවා -පෙ- කථං හි නාම: භික්ඛවෙ ඡබ්බග්ගියා භික්ඛුනියො උපාලිං අක්කොසිස්සන්තීති. නෙතං භික්ඛවෙ අප්පසන්නානං වා පසාදාය -පෙ- එවඤ්ච පන භික්ඛවෙ භික්ඛුනියො ඉමං සික්ඛාපදං උද්දිසන්තු::"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "3. යම් ඒ මෙහෙණ කෙනෙක් අපිස් වූවෝ … ඔහු ලමු කොට සිතති, නුගුණ පවසති, දොස් පතුරුවත්: “කෙසේ නම් සවග මෙහෙණෝ උපාලි ආර්‍ය්‍යන්ට ආක්‍රෝශ කොළෝ” දැ යි. … සැබෑ ද මහණෙනි, සවග මෙහෙණෝ උපාලිහට ආක්‍රෝශ කෙරෙත් දැ යි, සැබැවැ භාග්‍යවතුන් වහන්ස. භාග්‍යවත් බුදුහු ගැරහූ … කෙසේ නම් මහණෙනි, සවග මෙහෙණෝ උපාලිහට ආක්‍රෝශ කළෝ ද? මහණෙනි, මෙය අප්‍රසන්නයන්ගේ ප්‍රසාදය පිණිස හෝ නො වෙයි, … මෙසේ ද මහණෙනි, මෙහෙණෝ මේ සිකපදය උදෙසත්වා:"
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1029"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "1029",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦‘‘Yā pana bhikkhunī bhikkhuṃ akkoseyya vā paribhāseyya vā, pācittiya’’⟧nti."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**“යා පන භික්ඛුනී භික්ඛුං අක්කොසෙය්ය වා පරිභාසෙය්ය වා, පාචිත්තිය”න්ති.**"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**“යම් මෙහෙණක් මහණක්හට ආක්‍රෝශ කෙරේ නම් හෝ බිය එළවා නම් හෝ පචිති වේ” යයි.**"
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1030"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "1030",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Yā panā⟧ti yā yādisā…pe… ⟦bhikkhunī⟧ti…pe… ayaṃ imasmiṃ atthe adhippetā bhikkhunīti."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "⟦Bhikkhu⟧nti upasampannaṃ. ⟦Akkoseyya vā⟧ti dasahi vā akkosavatthūhi akkosati etesaṃ vā aññatarena, āpatti pācittiyassa."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "⟦Paribhāseyya vā⟧ti bhayaṃ upadaṃseti, āpatti pācittiyassa."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "4",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "4. **යා පනාති**: යා යාදිසා -පෙ- **භික්ඛුනී**ති -පෙ- අයං ඉමස්මිං අත්ථෙ අධිප්පෙතා භික්ඛුනීති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "4. **යා පන**: යම්, යම්බඳු … **භික්ඛුනී** … මෝ තොමෝ මේ අර්‍ත්‍ථයෙහි ලා අදහස් කරන ලද භික්‍ෂුණි යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**භික්ඛුන්ති**: උපසම්පන්නං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**භික්ඛුං**: උපසපනක්හු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**අක්කොසෙය්ය වාති**: දසහි වා අක්කොසවත්ථූහි අක්කොසති එතෙසං වා අඤ්ඤතරෙන ආපත්ති පාචිත්තියස්ස."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**අක්කෝසෙය්‍යවා**: දශආක්‍රොශවස්තුවෙන් හෝ ඔවුනතුරෙන් එක්තරයකින් හෝ ආක්‍රෝශ කෙරේ නම් පචිති ඇවැත් වෙයි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**පරිභාසෙය්ය වාති**: භයං උපදංසෙති ආපත්ති පාචිත්තියස්ස."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**පරිභාසෙය්‍ය වා**: බිය දක්වා නම් පචිති ඇවැත් වේ."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1031"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "1031",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Upasampanne upasampannasaññā akkosati vā paribhāsati vā, āpatti pācittiyassa. Upasampanne vematikā akkosati vā paribhāsati vā, āpatti pācittiyassa. Upasampanne anupasampannasaññā akkosati vā paribhāsati vā, āpatti pācittiyassa."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Anupasampannaṃ akkosati vā paribhāsati vā, āpatti dukkaṭassa. Anupasampanne upasampannasaññā, āpatti dukkaṭassa. Anupasampanne vematikā, āpatti dukkaṭassa. Anupasampanne anupasampannasaññā, āpatti dukkaṭassa."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "උපසම්පන්නෙ උපසම්පන්නසඤ්ඤා අක්කොසති වා පරිභාසති වා ආපත්ති පාචිත්තියස්ස. උපසම්පන්නෙ වෙමතිකා අක්කොසති වා පරිභාසති වා ආපත්ති පාචිත්තියස්ස. උපසම්පන්නෙ අනුපසම්පන්නසඤ්ඤා අක්කොසති වා පරිභාසති වා, ආපත්ති පාචිත්තියස්ස."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "උපසපනක්හු කෙරෙහි උපසපන්සන් ඇතියා ආක්‍රෝශ කෙරේ නම් හෝ බය දක්වා නම් හෝ පචිති ඇවැත් වෙයි, උපසපනක්හු කෙරෙහි විමති ඇතියා ආක්‍රෝශ කෙරේ නම් හෝ බිය දක්වා නම් හෝ පචිති ඇවැත් වෙයි, උපසපනක්හු කෙරෙහි අනුපසපන්සන් ඇතියා ආක්‍රෝශ කෙරේ නම් හෝ බිය දක්වා නම් හෝ පචිති ඇවැත් වේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "අනුපසම්පන්නං අක්කොසති වා පරිභාසති වා ආපත්ති දුක්කටස්ස. අනුපසම්පන්නෙ උපසම්පන්නසඤ්ඤා ආපත්ති දුක්කටස්ස. අනුපසම්පන්නෙ වෙමතිකා ආපත්ති දුක්කටස්ස. අනුපසම්පන්නෙ අනුපසම්පන්නසඤ්ඤා ආපත්ති දුක්කටස්ස."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "අනුපසපනක්හට ආක්‍රෝශ කෙරේ නම් හෝ බිය දක්වා නම් හෝ දුකුළා ඇවැත් වෙයි. අනුපසපනක්හු කෙරෙහි උපසපන්සන් ඇතියා නම් දුකුළා ඇවැත් වෙයි. අනුපසපනක්හු කෙරෙහි විමති ඇතියා නම් දුකුළා ඇවැත් වෙයි. අනුපසපනක්හු කෙරෙහි අනුපසපන්සන් ඇතියා නම් දුකුළා ඇවැත් වේ."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1032"
+   ],
+   "likeness": [
+    0.88
+   ],
+   "edges": [
+    1.0,
+    0.82
+   ],
+   "cst": [
+    {
+     "label": "1032",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Anāpatti atthapurekkhārāya, dhammapurekkhārāya, anusāsanipurekkhārāya, ummattikāya, ādikammikāyāti."
+       ]
+      ],
+      [
+       [
+        "centre",
+        "Dutiyasikkhāpadaṃ niṭṭhitaṃ."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**අනාපත්ති:** අත්ථපුරෙක්ඛාරාය ධම්මපුරෙක්ඛාරාය අනුසාසනිපුරෙක්ඛාරාය උම්මත්තිකාය -පෙ- ආදිකම්මිකායාති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "අර්‍ත්‍ථය පෙරටු කොට කියන්නියට, ධර්‍මය පෙරටු කොට කියන්නියට, අනුශාසනය පෙරටු කොට කියන්නියට, උම්මත්තිකාවට … ආදි කම්මිකාවට ඇවැත් නැති."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "දුතියසික්ඛාපදං."
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "දෙවන සිකපද යි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1033"
+   ],
+   "likeness": [
+    0.97
+   ],
+   "edges": [
+    0.2,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "1033",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Tena samayena buddho bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme. Tena kho pana samayena caṇḍakāḷī bhikkhunī bhaṇḍanakārikā hoti kalahakārikā vivādakārikā bhassakārikā saṅghe adhikaraṇakārikā. Thullanandā bhikkhunī tassā kamme karīyamāne paṭikkosati. Tena kho pana samayena thullanandā bhikkhunī gāmakaṃ agamāsi kenacideva karaṇīyena. Atha kho bhikkhunisaṅgho – ‘‘thullanandā bhikkhunī pakkantā’’ti caṇḍakāḷiṃ bhikkhuniṃ āpattiyā adassane ukkhipi. Thullanandā bhikkhunī gāmake taṃ karaṇīyaṃ tīretvā punadeva sāvatthiṃ paccāgacchi. Caṇḍakāḷī bhikkhunī thullanandāya bhikkhuniyā āgacchantiyā neva āsanaṃ paññapesi na pādodakaṃ pādapīṭhaṃ pādakaṭhalikaṃ upanikkhipi; na paccuggantvā pattacīvaraṃ paṭiggahesi na pānīyena āpucchi. Thullanandā bhikkhunī caṇḍakāḷiṃ bhikkhuniṃ etadavoca – ‘‘kissa tvaṃ, ayye, mayi āgacchantiyā neva āsanaṃ paññapesi na pādodakaṃ pādapīṭhaṃ pādakaṭhalikaṃ upanikkhipi; na paccuggantvā pattacīvaraṃ paṭiggahesi na pānīyena āpucchī’’ti? ‘‘Evañhetaṃ, ayye, hoti yathā taṃ anāthāyā’’ti. ‘‘Kissa pana tvaṃ, ayye, anāthā’’ti? ‘‘Imā maṃ, ayye, bhikkhuniyo – ‘‘ayaṃ anāthā appaññātā, natthi imissā kāci pativattā’’ti, āpattiyā adassane ukkhipiṃsū’’ti. Thullanandā bhikkhunī – ‘‘bālā etā abyattā etā netā jānanti kammaṃ vā kammadosaṃ vā kammavipattiṃ vā kammasampattiṃ vā’’ti, caṇḍīkatā gaṇaṃ paribhāsi. Yā tā bhikkhuniyo appicchā…pe… tā ujjhāyanti khiyyanti vipācenti – ‘‘kathañhi nāma ayyā thullanandā caṇḍīkatā gaṇaṃ paribhāsissatī’’ti…pe… saccaṃ kira, bhikkhave, thullanandā bhikkhunī caṇḍīkatā gaṇaṃ paribhāsatīti (paribhāsīti (ka.))? ‘‘Saccaṃ, bhagavā’’ti. Vigarahi buddho bhagavā …pe…kathañhi nāma, bhikkhave, thullanandā bhikkhunī caṇḍīkatā gaṇaṃ paribhāsissati! Netaṃ, bhikkhave, appasannānaṃ vā pasādāya…pe… evañca pana, bhikkhave, bhikkhuniyo imaṃ sikkhāpadaṃ uddisantu –"
+       ]
+      ]
+     ],
+     "pts": [
+      "4.0310"
+     ],
+     "title": "3. Tatiyasikkhāpadaṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "1. **සාවත්ථිනිදානං** - තෙන ඛො පන සමයෙන චණ්ඩකාළී භික්ඛුනී භණ්ඩනකාරිකා හොති කලහකාරිකා විවාදකාරිකා භස්සකාරිකා සඞ්ඝෙ අධිකරණකාරිකා. **ථුල්ලනන්දා භික්ඛුනී** තස්සා කම්මෙ කයිරමානෙ{1} පටික්කොසෙති. තෙන ඛො පන සමයෙන ථුල්ලනන්දා භික්ඛුනී ගාමකං අගමාසි කෙනචිදෙව කරණීයෙන. අථ ඛො භික්ඛුනිසඞ්ඝො “ථුල්ලනන්දා භික්ඛුනී පක්කන්තා”ති චණ්ඩකාළිං භික්ඛුනිං ආපත්තියා අදස්සනෙ උක්ඛිපි. ථුල්ලනන්දා භික්ඛුනී ගාමකෙ තං කරණීයං තීරෙත්වා පුනදෙව සාවත්ථිං පච්චාගඤ්ඡි.{2} චණ්ඩකාළී භික්ඛුනී ථුල්ලනන්දාය භික්ඛුනියා ආගච්ඡන්තියා නෙව ආසනං පඤ්ඤපෙසි. න පාදොදකං පාදපීඨං පාදකඨලිකං උපනික්ඛිපි න පච්චුග්ගන්ත්වා පත්තචීවරං පටිග්ගහෙසි. න පානීයෙන ආපුච්ඡි. ථුල්ලනන්දා භික්ඛුනී චණ්ඩකාළිං භික්ඛුනිං එතදවොච:"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. **ශ්‍රාවස්තිනිදානයි** – එසමයෙහි වනාහි **චණ්ඩකාළී** භික්‍ෂුණී තොමෝ ඩබරකරන්නී කලහකරන්නී විවාදකරන්නී දොඩමළුකම් කරන්නී සඞ්ඝයා කෙරෙහි අධිකරණ කරන්නී වෙයි. ථුල්ලනන්‍දා භික්‍ෂුණී තොමෝ ඇයට කර්‍ම කරනු ලබන කල්හි පටහැණි වැ කරුණු කියයි, එසමයෙහි වනාහි ථුල්ලනන්‍දා භික්‍ෂුණී තොමෝ කිසියම් ඇවැසි කටයුත්තකින් ගමකට ගියා යැ. එකල්හි භික්‍ෂුණීසඞ්ඝ තෙමේ ථුල්ලනන්‍දා භික්‍ෂුණී තොමෝ බැහැරැ ගියා යැ යි චණ්ඩකාළී භික්‍ෂුණියට ඇවැත් නො දැක්මෙහි උකෙව්නීකම් කෙළේ යැ. ථුල්ලනන්‍දා භික්‍ෂුණී තොමෝ ගමෙහි ඒ ඇවැසි කටයුත්ත තීරණය කොට නැවැතත් සැවැතට පෙරළා අවු යැ. චණ්ඩකාළී භික්‍ෂුණී තොමෝ එන්නා වූ ථුල්ලනන්‍දා භික්‍ෂුණියට අසුන් නො මැ පැනවූ යැ. පාදෝනාදිය දෙවූ පා තබන පුටුව නො දෙවූ පාතබන පුටුව නො මැ එළවා තැබූ යැ. පෙර ගමන් කොට පා සිවුරු නො පිළිගතු යැ. පැනින් නො පිළිවුසූ යැ. ථුල්ලනන්‍දා භික්‍ෂුණී තොමෝ චණ්ඩකාළී භික්‍ෂුණියට මෙය කිවු යැ:"
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "තතියසික්ඛාපදං",
+     "si_title": "තෙවන සිකපදය",
+     "si_title_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "“කිස්ස ත්වං අය්යෙ මයි ආගච්ඡන්තියා නෙව ආසනං පඤ්ඤාපෙසි න පාදොදකං පාදපීඨං පාදකඨලිකං උපනික්ඛිපි. න පච්චුග්ගන්ත්වා පත්තචීවරං පටිග්ගහෙසි. න පානීයෙන ආපුච්ඡී”ති. “එවං හෙතං අය්යෙ හොති යථා තං අනාථායා”ති. “කිස්ස පන ත්වං අය්යෙ අනාථා”ති. “ඉමා මං අය්යෙ භික්ඛුනියො අයං අනාථා අප්පඤ්ඤාතා නත්ථි ඉමිස්සා කාචි පටිවත්තාති{1} ආපත්තියා අදස්සනෙ උක්ඛිපිංසූ”ති. ථුල්ලනන්දා භික්ඛුනී “බාලා එතා අබ්යත්තා එතා නෙතා ජානන්ති කම්මං වා කම්මදොසං වා කම්මවිපත්තිං වා කම්මසම්පත්තිං වාති චණ්ඩීකතා ගණං පරිභාසි."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "ආර්‍ය්‍යාවෙනි, තෝ කුමක් හෙයින් මා එන කල්හි අසුන් නොමැ පැනවූ, පා දෝනාදිය දෙවූ පා තබන පුටුව නො දෙවූ පා තබන පුටුව නො මැ එළවා තැබුව, පෙර ගමන් කොට පා සිවුරු නො පිළිගතුව, පැනින් නො පිළිවුසුව යි. ආර්‍ය්‍යාවෙනි, මෙය මෙසේ මැ යි. පිළිසරණ නැතියකට මෙනි. ආර්‍ය්‍යාවෙනි, තෝ කුමක් හෙයින් පිළිසරණ නැතියෙහි ද? ආර්‍ය්‍යාවෙනි, මේ භික්‍ෂුණීහු “මෝ තොමෝ පිළිසරණ නැතියකැ අප්‍රසිද්ධ යැ, මැය පිළිබඳ වැ කිසියම් පටහැණි ව කියන්නියක් නැතැ” යි ඇවැත් නො දැක්මෙහි උකෙව්නීකම් කළහ යි, ථුල්ලනන්‍දා භික්‍ෂුණී තොමෝ මෙව්හු බාලයෝ යැ, මෙව්හු අවියත්හු යැ, මෙව්හු කර්‍මය හෝ කර්‍මදෝෂය හෝ කර්‍මවිපත්තිය හෝ කර්‍මසම්පත්තිය හෝ නො දනිති යි කළසැඬබව ඇත්තී ගණයා තැති ගැන්වූ යැ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "2. යා තා භික්ඛුනියො අප්පිච්ඡා -පෙ- තා උජ්ඣායන්ති ඛීයන්ති විපාචෙන්ති: “කථං හි නාම: අය්යා ථුල්ලනන්දා චණ්ඩීකතා ගණං පරිභාසිස්සතී”ති -පෙ- සච්චං කිර භික්ඛවෙ ථුල්ලනන්දා භික්ඛුනී චණ්ඩීකතා ගණං පරිභාසීති. සච්චං භගවා. විගරහි බුද්ධො භගවා -පෙ- කථං හි නාම: භික්ඛවෙ ථුල්ලනන්දා භික්ඛුනී චණ්ඩීකතා ගණං පරිභාසිස්සති. නෙතං භික්ඛවෙ අප්පසන්නානං වා පසාදාය -පෙ- එවඤ්ච පන භික්ඛවෙ භික්ඛුනියො ඉමං සික්ඛාපදං උද්දිසන්තු::"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. යම් ඒ මෙහෙණ කෙනෙක් අපිස් වූවෝ … ඔහු ලමු කොට සිතති, නුගුණ පවසති, දොස් පතුරුවත්: “කෙසේ නම් ආර්‍ය්‍යා ථුල්ලනන්‍දා තොමෝ කළ සැඬබව ඇත්තී ගණයා තැතිගැන්වූ” දැ යි … සැබෑද මහණෙනි, ථුල්ලනන්‍දා මෙහෙණ කළ සැඬබව ඇත්තී ගණයා තැතිගැන්වූ දැ යි, සැබැව භාග්‍යවතුන් වහන්ස. භාග්‍යවත් බුදුහු ගැරහූ … කෙසේ නම් මහණෙනි, ථුල්ලනන්‍දා මෙහෙණ කළ සැඬබව ඇත්තී ගණයා තැතිගැන්වූ ද? මහණෙනි, මෙය අප්‍රසන්නයන්ගේ ප්‍රසාදය පිණිස හෝ නො වෙයි … මෙසේ ද මහණෙනි, මෙහෙණෝ මේ සිකපදය උදෙසත්වා:"
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1034"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "1034",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦‘‘Yā pana bhikkhunī caṇḍīkatā gaṇaṃ paribhāseyya, pācittiya’’⟧nti."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**“යා පන භික්ඛුනී චණ්ඩීකතා ගණං පරිභාසෙය්ය පාචිත්තිය”**න්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**“යම් මෙහෙණක් කළ සැඬබව ඇත්තී ගණයා තැති ගන්වා නම් පචිති වේ” යි.**"
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1035"
+   ],
+   "likeness": [
+    0.99
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "1035",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Yā panā⟧ti yā yādisā…pe… ⟦bhikkhunī⟧ti…pe… ayaṃ imasmiṃ atthe adhippetā bhikkhunīti."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "⟦Caṇḍīkatā⟧ nāma kodhanā vuccati."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "⟦Gaṇo⟧ nāma bhikkhunisaṅgho vuccati."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "⟦Paribhāseyyā⟧ti ‘‘bālā etā abyattā etā netā jānanti kammaṃ vā kammadosaṃ vā kammavipattiṃ vā kammasampattiṃ vā’’ti paribhāsati, āpatti pācittiyassa. Sambahulā bhikkhuniyo vā ekaṃ bhikkhuniṃ vā anupasampannaṃ vā paribhāsati, āpatti dukkaṭassa."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "3",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "3. **යා පනාති**: යා යාදිසා -පෙ- **භික්ඛුනීති**: -පෙ- අයං ඉමස්මිං අත්ථෙ අධිප්පෙතා භික්ඛුනීති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "3. **යා පන**: යම්, යම්බඳු … භික්ඛුනී … මෝ තොමෝ මේ අර්‍ත්‍ථයෙහි ලා අදහස් කරන ලද භික්‍ෂුණි යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**චණ්ඩීකතා** නාම: කොධනා වුච්චති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**චණ්ඩිකතා** නම්: කෝධනාව කියනු ලැබෙයි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**ගණො** නාම: භික්ඛුනී සඞ්ඝො වුච්චති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**ගණ** නම්: මෙහෙණසඟ කියනු ලැබෙයි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**පරිභාසෙය්යාති**: බාලා එතා අබ්යත්තා එතා, නෙතා ජානන්ති කම්මං වා කම්මදොසං වා කම්මවිපත්තිං වා කම්මසම්පත්තිං වාති පරිභාසති ආපත්ති පාචිත්තියස්ස. සම්බහුලා භික්ඛුනියො වා එකභික්ඛුනිං{2} වා අනුපසම්පන්නං වා පරිභාසති ආපත්ති දුක්කටස්ස."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**පරිභාසෙය්‍ය**: මෙව්හු බාලයෝ යැ මෙව්හු අවියත්හු යැ මෙව්හු කර්‍මය හෝ කර්‍මදෝෂය හෝ කර්‍ම විපත්තිය හෝ කර්‍ම සම්පත්තිය හෝ නො දනිති යි තැතිගන්වා නම් පචිති ඇවැත් වෙයි. බොහෝ මෙහෙණන්ට හෝ එක් මෙහෙණකට හෝ අනුපසපනකට හෝ තැති ගන්වා නම් දුකුළා ඇවැත් වේ."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1036"
+   ],
+   "likeness": [
+    0.88
+   ],
+   "edges": [
+    1.0,
+    0.82
+   ],
+   "cst": [
+    {
+     "label": "1036",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Anāpatti atthapurekkhārāya, dhammapurekkhārāya, anusāsanipurekkhārāya, ummattikāya, ādikammikāyāti."
+       ]
+      ],
+      [
+       [
+        "centre",
+        "Tatiyasikkhāpadaṃ niṭṭhitaṃ."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**අනාපත්ති:** අත්ථපුරෙක්ඛාරාය ධම්මපුරෙක්ඛාරාය අනුසාසනිපුරෙක්ඛාරාය උම්මත්තිකාය -පෙ- ආදිකම්මිකායාති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "අර්‍ත්‍ථය පෙරටු කොට කියන්නියට, ධර්‍මය පෙරටු කොට කියන්නියට, අනුශාසනය පෙරටු කොට කියන්නියට, උම්මත්තිකාවට … ආදිකම්මිකාවට ඇවැත් නැති."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "තතියසික්ඛාපදං."
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "තෙවන සිකපදයි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1037"
+   ],
+   "likeness": [
+    0.96
+   ],
+   "edges": [
+    0.2,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "1037",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Tena samayena buddho bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme. Tena kho pana samayena aññataro brāhmaṇo bhikkhuniyo nimantetvā bhojesi. Bhikkhuniyo bhuttāvī (bhuttāvinī (ka.)) pavāritā ñātikulāni gantvā ekaccā bhuñjiṃsu ekaccā piṇḍapātaṃ ādāya agamaṃsu. Atha kho so brāhmaṇo paṭivissake etadavoca – ‘‘bhikkhuniyo mayā ayyā santappitā, etha tumhepi santappessāmī’’ti. Te evamāhaṃsu – ‘‘kiṃ tvaṃ, ayyo, amhe santappessasi! Yāpi tayā nimantitā tāpi amhākaṃ gharāni āgantvā ekaccā bhuñjiṃsu ekaccā piṇḍapātaṃ ādāya agamaṃsū’’ti. Atha kho so brāhmaṇo ujjhāyati khiyyati vipāceti – ‘‘kathañhi nāma bhikkhuniyo amhākaṃ ghare bhuñjitvā aññatra bhuñjissanti, na cāhaṃ paṭibalo yāvadatthaṃ dātu’’nti! Assosuṃ kho bhikkhuniyo tassa brāhmaṇassa ujjhāyantassa khiyyantassa vipācentassa. Yā tā bhikkhuniyo appicchā…pe… tā ujjhāyanti khiyyanti vipācenti – ‘‘kathañhi nāma bhikkhuniyo bhuttāvī (bhuttāvinī (ka.)) pavāritā aññatra bhuñjissantī’’ti…pe… saccaṃ kira, bhikkhave, bhikkhuniyo bhuttāvī pavāritā aññatra bhuñjantīti? ‘‘Saccaṃ, bhagavā’’ti. Vigarahi buddho bhagavā…pe… kathañhi nāma, bhikkhave, bhikkhuniyo bhuttāvī pavāritā aññatra bhuñjissanti! Netaṃ, bhikkhave, appasannānaṃ vā pasādāya…pe… evañca pana, bhikkhave, bhikkhuniyo imaṃ sikkhāpadaṃ uddisantu –"
+       ]
+      ]
+     ],
+     "pts": [
+      "4.0311"
+     ],
+     "title": "4. Catutthasikkhāpadaṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "1. **සාවත්ථිනිදානං** – තෙන ඛො පන සමයෙන අඤ්ඤතරො බ්රාහ්මණො භික්ඛුනියො නිමන්තෙත්වා භොජෙසි. භික්ඛුනියො භුත්තාවී පවාරිතා ඤාතිකුලානි ගන්ත්වා එකච්චා භුඤ්ජිංසු එකච්චා පිණ්ඩපාතං ආදාය අගමංසු. අථ ඛො සො බ්රාහ්මණො පටිවිස්සකෙ එතදවොච: “භික්ඛුනියො මයා අය්යා සන්තප්පිතා. එථ තුම්හෙපි සන්තප්පෙස්සාමී”ති. තෙ එවමාහංසු “කිං ත්වං අය්යෙ අම්හෙ සන්තප්පෙස්සසි. යාපි තයා නිමන්තිතා තාපි අම්හාකං ඝරානි ආගන්ත්වා එකච්චා භුඤ්ජිංසු එකච්චා පිණ්ඩපාතං ආදාය අගමංසූති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. **ශ්‍රාවස්තිනිදාන යි** – එසමයෙහි වනාහි එක්තරා බමුණෙක් මෙහෙණන් පවරා වැළඳවී යැ. වළඳා අවසන් කළ පැවරූ මෙහෙණෝ නෑ කුලයනට ගොස් ඇතැම් කෙනෙක් වැළඳූහ. ඇතැම් කෙනෙක් පිණ්ඩපාතය ගෙන ගියහ. එකල්හි ඒ බමුණු අසල්වැසියනට මෙය කී යැ. ආර්‍ය්‍යයෙනි, මා විසින් මෙහෙණෝ සතප්පනලදහ. තෙපිදු එවු සතප්පවන්නෙමි. ඔහු මෙසේ කීහු: ආර්‍ය්‍යය, කිම තෝ අප සතප්පවන්නෙයි ද? තා විසින් යම් මෙහෙණ කෙනෙක් පවරන ලදහු ද, ඔහු දු අපගේ ගෙවලට අවුත් ඇතැම් කෙනෙක් වැළඳූහ. ඇතැම් කෙනෙක් පිණ්ඩපාතය ගෙන ගියහ යි."
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "චතුත්ථසික්ඛාපදං",
+     "si_title": "සිවුවන සිකපදය",
+     "si_title_notes": []
+    },
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "2. අථ ඛො සො බ්රාහ්මණො උජ්ඣායති ඛීයති විපාචෙති: “කථං හි නාම: භික්ඛුනියො අම්හාකං ඝරෙ භුඤ්ජිත්වා අඤ්ඤත්ර භුඤ්ජිස්සන්ති න චාහං පටිබලො යාවදත්ථං දාතු”න්ති. අස්සොසුං ඛො භික්ඛුනියො තස්ස බ්රාහ්මණස්ස උජ්ඣායන්තස්ස ඛීයන්තස්ස විපාචෙන්තස්ස. යා තා භික්ඛුනියො අප්පිච්ඡා -පෙ- තා උජ්ඣායන්ති ඛීයන්ති විපාචෙන්ති:: “කථං හි නාම: භික්ඛුනියො භුත්තාවී පවාරිතා අඤ්ඤත්ර භුඤ්ජිස්සන්තී”ති -පෙ- සච්චං කිර භික්ඛවෙ භික්ඛුනියො භුත්තාවී පවාරිතා අඤ්ඤත්ර භුඤ්ජන්තී”ති. සච්චං භගවා. විගරහි බුද්ධො භගවා කථං හි නාම: භික්ඛවෙ භික්ඛුනියො භුත්තාවී පවාරිතා අඤ්ඤත්ර භුඤ්ජිස්සන්ති. නෙතං භික්ඛවෙ අප්පසන්නානං වා පසාදාය -පෙ- එවඤ්ච පන භික්ඛවෙ භික්ඛුනියො ඉමං සික්ඛාපදං උද්දිසන්තු::"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. එකල්හි ඒ බමුණු ලමු කොට සිතයි, නුගුණ පවසයි, දොස් පතුරුවයි: “කෙසේ නම් මෙහෙණෝ අපගේ ගෙහි වළඳා අන් තැනෙකැ වැළඳූහු ද? මම සෑහෙන පමණ දෙන්නට ප්‍රතිබල නො වෙම්” දැයි. භික්‍ෂුණීහු, ලමු කොට සිතන නුගුණ පවසන දොස් පතුරුවන ඒ බමුණගේ (අකීර්ත්ති ශබ්දය) ඇසූහු. යම් ඒ මෙහෙණ කෙනෙක් අපිස් වූවෝ … ඔහු ලමු කොට සිතති, නුගුණ පවසති, දොස් පතුරුවත්: “කෙසේ නම් වළඳා අවසන් කළ පැවරූ මෙහෙණෝ අන් තැනෙකැ වැළඳූහු දැ” යි. සැබෑද මහණෙනි, වළඳා අවසන් කළ පැවරූ මෙහෙණෝ අන්තැනෙකැ වළඳත් දැ යි. සැබැවැ භාග්‍යවතුන් වහන්ස, භාග්‍යවත් බුදුහු ගැරහූ … කෙසේ නම් වළඳා අවසන් කළ පැවරූ මෙහෙණෝ අන් තැනෙකැ වැළඳූහු ද? මහණෙනි, මෙය අප්‍රසන්නයන්ගේ ප්‍රසාදය පිණිස හෝ නො වෙයි. … මෙසේද මහණෙනි මෙහෙණෝ මේ සික පදය උදෙසත්වා:"
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1038"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "1038",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦‘‘Yā pana bhikkhunī nimantitā vā pavāritā vā khādanīyaṃ vā bhojanīyaṃ vā khādeyya vā bhuñjeyya vā, pācittiya’’⟧nti."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**“යා පන භික්ඛුනී නිමන්තිතා වා පවාරිතා වා ඛාදනීයං වා භොජනීයං වා ඛාදෙය්ය වා භුඤ්ජෙය්ය වා පාචිත්තිය”න්ති.**"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**“යම් මෙහෙණක් නිමතනලද්දී හෝ පවරන ලද්දී හෝ කෑ යුත්තක් හෝ බිදියයුත්තක් හෝ කා නම් බුදී නම් හෝ පචිති වේ” යයි.**"
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1039"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "1039",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Yā panā⟧ti yā yādisā…pe… ⟦bhikkhunī⟧ti…pe… ayaṃ imasmiṃ atthe adhippetā bhikkhunīti."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "⟦Nimantitā⟧ nāma pañcannaṃ bhojanānaṃ aññatarena bhojanena nimantitā."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "⟦Pavāritā⟧ nāma asanaṃ paññāyati, bhojanaṃ paññāyati, hatthapāse ṭhitā abhiharati, paṭikkhepo paññāyati."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "⟦Khādanīyaṃ⟧ nāma pañca bhojanāni – yāguṃ yāmakālikaṃ sattāhakālikaṃ yāvajīvikaṃ ṭhapetvā avasesaṃ khādanīyaṃ nāma."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "⟦Bhojanīyaṃ⟧ nāma pañca bhojanāni – odano, kummāso, sattu, maccho, maṃsaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Khādissāmi bhuñjissāmī’’ti paṭiggaṇhāti, āpatti dukkaṭassa. Ajjhohāre ajjhohāre āpatti pācittiyassa."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "3",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "3. **යා පනාති**: යා යාදිසා -පෙ- **භික්ඛුනී**ති -පෙ- අයං ඉමස්මිං අත්ථෙ අධිප්පෙතා භික්ඛුනීති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "3. **යා පන**: යම්, යම්බඳු … භික්ඛුනී … මෝ තොමෝ මේ අර්‍ත්‍ථයෙහි ලා අදහස් කරනලද භික්‍ෂුණි යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**නිමන්තිතා** නාම: පඤ්චන්නං භොජනානං අඤ්ඤතරෙන භොජනෙන නිමන්තිතා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**නිමන්තිතා** නම්: පස් බොජුන් අතුරෙන් එක්තරා බොජුනෙකින් නිමතන ලද්දී යැ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**පවාරිතා** නාම: අසනං පඤ්ඤායති භොජනං පඤ්ඤායති හත්ථපාසෙ ඨිතා අභිහරති පටික්ඛෙපො පඤ්ඤායති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**පවාරිතා** නම්: අඩාළ කළ බොජුන පැනෙයි, පැවරීමට නො පොහෝනා බොජුන පැනෙයි, අත්පස සිටියා වෙයි, කයින් එළවයි, ප්‍රතික්‍ෂේපය පැනේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**ඛාදනීයං** නාම: පඤ්චභොජනානි යාගුං යාමකාලිකං සත්තාහකාලිකං යාවජීවිකං ඨපෙත්වා අවසෙසං ඛාදනීයං නාම:."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**ඛාදනීය** නම්: පස්බොජුන, හඹු යාමකාලිකය සත්තාහකාලිකය යාවජීවකය තබා සෙස්ස ඛාදනීය නම් වේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**භොජනීයං** නාම: පඤ්ච භොජනානි. ඔදනො කුම්මාසො සත්තු මච්ඡො මංසං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**භෝජනීය** නම්: පස් බොජුනැ: බත් යැ කොමු යැ අත්සුණු යැ දියමස් යැ ගොඩමස් යැ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "ඛාදිස්සාමි භුඤ්ජිස්සාමීති පතිගණ්හාති ආපත්ති දුක්කටස්ස. අජ්ඣොහාරෙ අජ්ඣොහාරෙ ආපත්ති පාචිත්තියස්ස.{*}"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "කන්නෙමි බුදින්නෙමි යි පිළිගනී නම් දුකුළා ඇවැත් වෙයි. පරඟලායෙහි පරඟලායෙහි පචිති ඇවැත් වේ."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1040"
+   ],
+   "likeness": [
+    0.46
+   ],
+   "edges": [
+    0.07,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "1040",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Nimantite nimantitasaññā khādanīyaṃ vā bhojanīyaṃ vā khādati vā bhuñjati vā, āpatti pācittiyassa. Nimantite vematikā khādanīyaṃ vā bhojanīyaṃ vā khādati vā bhuñjati vā, āpatti pācittiyassa. Nimantite animantitasaññā khādanīyaṃ vā bhojanīyaṃ vā khādati vā bhuñjati vā, āpatti pācittiyassa."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Yāmakālikaṃ sattāhakālikaṃ yāvajīvikaṃ āhāratthāya paṭiggaṇhāti, āpatti dukkaṭassa. Ajjhohāre ajjhohāre āpatti dukkaṭassa…pe…."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "යාමකාලිකං සත්තාහකාලිකං යාවජීවිකං ආහාරත්ථාය පතිගණ්හාති ආපත්ති දුක්කටස්ස. අජ්ඣොහාරෙ අජ්ඣොහාරෙ ආපත්ති දුක්කටස්ස."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "යාමකාලිකය, සත්තාහකාලිකය, යාවජීවකය අහර පිණිස පිළිගනී නම් දුකුළා ඇවැත් වෙයි. පරඟලායෙහි පරඟලායෙහි දුකුළා ඇවැත් වේ."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1041"
+   ],
+   "likeness": [
+    0.92
+   ],
+   "edges": [
+    1.0,
+    0.82
+   ],
+   "cst": [
+    {
+     "label": "1041",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Anāpatti nimantitā appavāritā, yāguṃ pivati, sāmike apaloketvā bhuñjati, yāmakālikaṃ sattāhakālikaṃ yāvajīvikaṃ sati paccaye paribhuñjati, ummattikāya, ādikammikāyāti."
+       ]
+      ],
+      [
+       [
+        "centre",
+        "Catutthasikkhāpadaṃ niṭṭhitaṃ."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**අනාපත්ති:** නිමන්තිතා අප්පවාරිතා යාගුං පිවති, සාමිකෙ අපලොකෙත්වා භුඤ්ජති යාමකාලිකං සත්තාහකාලිකං යාවජීවිකං සති පච්චයෙ පරිභුඤ්ජති, උම්මත්තිකාය -පෙ- ආදිකම්මිකායාති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "නිමතන ලද්දී නො පවරන ලද්දී හඹු බෝ නම්, හිමියන් පිළිවිසැ වළඳා නම්, යාමකාලිකය, සත්තාහකාලිකය, යාවජීවකය කරුණක් ඇති කල්හි වළඳා නම්, ඇවැත් නැත. උම්මත්තිකාවට … ආදිකම්මිකාවට ඇවැත් නැති."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "චතුත්ථසික්ඛාපදං."
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "සිවුවන සිකපද යි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1042"
+   ],
+   "likeness": [
+    0.96
+   ],
+   "edges": [
+    0.2,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "1042",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Tena samayena buddho bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme. Tena kho pana samayena aññatarā bhikkhunī sāvatthiyaṃ aññatarissā visikhāya piṇḍāya caramānā yena aññataraṃ kulaṃ tenupasaṅkami; upasaṅkamitvā paññatte āsane nisīdi. Atha kho te manussā taṃ bhikkhuniṃ bhojetvā etadavocuṃ – ‘‘aññāpi, ayye, bhikkhuniyo āgacchantū’’ti. Atha kho sā bhikkhunī, ‘‘kathañhi nāma (kathaṃ aññā (syā.)) bhikkhuniyo nāgaccheyyu’’nti, bhikkhuniyo upasaṅkamitvā etadavoca – ‘‘amukasmiṃ, ayye, okāse vāḷā sunakhā caṇḍo balibaddo cikkhallo okāso. Mā kho tattha agamitthā’’ti. Aññatarāpi bhikkhunī tassā visikhāya piṇḍāya caramānā yena taṃ kulaṃ tenupasaṅkami; upasaṅkamitvā paññatte āsane nisīdi. Atha kho te manussā taṃ bhikkhuniṃ bhojetvā etadavocuṃ – ‘‘kissa, ayye, bhikkhuniyo na āgacchantī’’ti? Atha kho sā bhikkhunī tesaṃ manussānaṃ etamatthaṃ ārocesi. Manussā ujjhāyanti khiyyanti vipācenti – ‘‘kathañhi nāma bhikkhunī kulaṃ maccharāyissatī’’ti…pe… saccaṃ kira, bhikkhave, bhikkhunī kulaṃ maccharāyatīti? ‘‘Saccaṃ, bhagavā’’ti. Vigarahi buddho bhagavā…pe… kathañhi nāma, bhikkhave, bhikkhunī kulaṃ maccharāyissati! Netaṃ, bhikkhave, appasannānaṃ vā pasādāya…pe… evañca pana, bhikkhave, bhikkhuniyo imaṃ sikkhāpadaṃ uddisantu –"
+       ]
+      ]
+     ],
+     "pts": [
+      "4.0312"
+     ],
+     "title": "5. Pañcamasikkhāpadaṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "1. **සාවත්ථිනිදානං** – තෙන ඛො පන සමයෙන අඤ්ඤතරා භික්ඛුනී සාවත්ථියං අඤ්ඤතරිස්සා විසිඛාය පිණ්ඩාය චරමානා යෙන අඤ්ඤතරං කුලං තෙනුපසඞ්කමි. උපසඞ්කමිත්වා පඤ්ඤත්තෙ ආසනෙ නිසීදි. අථ ඛො තෙ මනුස්සා තං භික්ඛුනිං භොජෙත්වා එතදවොචුං:: “අඤ්ඤාපි අය්යෙ භික්ඛුනියො ආගච්ඡන්තූ”ති. අථ ඛො සා භික්ඛුනී “කථං හි නාම:{1} භික්ඛුනියො නාගච්ඡෙය්යු”න්ති භික්ඛුනියො උපසඞ්කමිත්වා එතදවොච: “අමුකස්මිං, අය්යෙ ඔකාසෙ වාළා සුනඛා චණ්ඩො බලිවද්දො චික්ඛල්ලො ඔකාසො, මා ඛො තත්ථ අගමිත්ථාති. අඤ්ඤතරාපි භික්ඛුනී තස්සා විසිඛාය පිණ්ඩාය චරමානා යෙන තං කුලං තෙනුපසඞ්කමි. උපසඞ්කමිත්වා පඤ්ඤත්තෙ ආසනෙ නිසීදි. අථ ඛො තෙ මනුස්සා තං භික්ඛුනිං භොජෙත්වා එතදවොචුං: “කිස්ස අය්යෙ භික්ඛුනියො න ආගච්ඡන්තී”ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. **ශ්‍රාවස්තිනිදාන යි** – එසමයෙහි වනාහි එක්තරා මෙහෙණක් සැවැතැ එක්තරා වීථියෙකැ පිඬු පිණිස හැසිරෙන්නී එක්තරා කුලයක් වෙත එළඹියා යැ. එළැඹැ පැන වූ අසුනෙහි හුනු යැ. එකල්හි ඒ මිනිස්සු ඒ මෙහෙණ වළඳවා මෙය කීහු: “ආර්‍ය්‍යාවෙනි, අන් මෙහෙණෝ ද එත්වා” යි. එකල්හි ඒ මෙහෙණ කෙසේ නම් මෙහෙණෝ නො එන්නාහු දැ යි මෙහෙණන් වෙත එළැඹැ මෙය කිවූ යැ. “ආර්‍ය්‍යාවෙනි, අසුවල් පෙදෙසෙහි ව්‍යාලශුනකයෝ යැ, සැඩ ගොන් යැ, මඬපියෙස් යැ. එහි නහමක් යව යි. එක්තරා මෙහෙණක් තොමෝත් ඒ වීථියෙහි පිඬු පිණිස හැසිරෙන්නී ඒ කුලය වෙත එළඹියා යැ. එළැඹැ පැනවූ අසුනෙහි හුනු යැ. එකල්හි ඒ මිනිස්සු ඒ මෙහෙණ වළඳවා මෙය කීහු: “ආර්‍ය්‍යාවෙනි, කුමක් හෙයින් මෙහෙණෝ නො එත් දැ” යි."
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "පඤ්චමසික්ඛාපදං",
+     "si_title": "පස්වන සිකපදය",
+     "si_title_notes": []
+    },
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "2. අථ ඛො සා භික්ඛුනී තෙසං මනුස්සානං එතමත්ථං ආරොචෙසි. මනුස්සා උජ්ඣායන්ති ඛීයන්ති විපාචෙන්ති:: “කථං හි නාම: භික්ඛුනී කුලං මච්ඡරායිස්සතී”ති. -පෙ- සච්චං කිර භික්ඛවෙ, භික්ඛුනී කුලං මච්ඡරායතීති. සච්චං භගවා. විගරහි බුද්ධො භගවා. -පෙ- කථං හි නාම: භික්ඛවෙ භික්ඛුනී කුලං මච්ඡරායිස්සති. නෙතං භික්ඛවෙ අප්පසන්නානං වා පසාදාය -පෙ- එවඤ්ච පන භික්ඛවෙ භික්ඛුනියො ඉමං සික්ඛාපදං උද්දිසන්තු::"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. එකල්හි ඒ මෙහෙණ ඒ මිනිසුන්හට තෙල කරුණ ඇරොජූ යැ. මිනිස්සු ලමු කොට සිතති, නුගුණ පවසති, දොස් පතුරුවත්: “කෙසේ නම් මෙහෙණ, කුලය කෙරෙහි මසුරුකම් කළා දැ” යි … සැබෑද මහණෙනි, මෙහෙණ, කුලය කෙරෙහි මසුරුකම් කෙරේ දැයි, සැබැව භාග්‍යවතුන් වහන්ස. භාග්‍යවත් බුදුහු ගැරහූ … කෙසේ නම් මහණෙනි, මෙහෙණ, කුලය කෙරෙහි මසුරුකම් කළා ද? මහණෙනි, මෙය අප්‍රසන්නයන්ගේ ප්‍රසාදය පිණිස හෝ නො වෙයි … මෙසේ ද මහණෙනි, මෙහෙණෝ මේ සිකපදය උදෙසත්වා:"
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1043"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "1043",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦‘‘Yā pana bhikkhunī kulamaccharinī assa, pācittiya’’⟧nti."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**“යා පන භික්ඛුනී කුලමච්ඡරිනී අස්ස පාචිත්තිය”න්ති.**"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**“යම් මෙහෙණක් වනාහි කුල මසුරුකම් කරනසුලු වූවා වේ නම් පචිති වේ” යයි.**"
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1044"
+   ],
+   "likeness": [
+    0.99
+   ],
+   "edges": [
+    1.0,
+    0.95
+   ],
+   "cst": [
+    {
+     "label": "1044",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Yā panā⟧ti yā yādisā…pe… ⟦bhikkhunī⟧ti…pe… ayaṃ imasmiṃ atthe adhippetā bhikkhunīti."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "⟦Kulaṃ⟧ nāma cattāri kulāni – khattiyakulaṃ, brāhmaṇakulaṃ, vessakulaṃ, suddakulaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "⟦Maccharinī assā⟧ti ‘‘kathaṃ bhikkhuniyo nāgaccheyyu’’nti bhikkhunīnaṃ santike kulassa avaṇṇaṃ bhāsati, āpatti pācittiyassa. Kulassa vā santike bhikkhunīnaṃ avaṇṇaṃ bhāsati, āpatti pācittiyassa."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "3",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "3. **යා පනාති**: යා යාදිසා -පෙ- **භික්ඛුනී**ති -පෙ- අයං ඉමස්මිං අත්ථෙ අධිප්පෙතා භික්ඛුනීති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "3. **යා පන**: යම්, යම්බඳු … භික්ඛුනී … මෝ තොමෝ මේ අර්‍ත්‍ථයෙහි ලා අදහස් කරන ලද භික්‍ෂුණි යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**කුලං** නාම: චත්තාරි කුලානි. ඛත්තිය කුලං බ්රාහ්මණ කුලං වෙස්සකුලං සුද්දකුලං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**කුල** නම්: ක්‍ෂත්‍රියකුල යැ, බ්‍රාහ්මණකුල යැ වෛශ්‍යකුල යැ ශුද්‍රකුල යැ යි කුල සතරෙකි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**මච්ඡරිනී අස්සාති**: “කථං භික්ඛුනියො නාගච්ඡෙය්යුන්ති. භික්ඛුනීනං සන්තිකෙ කුලස්ස අවණ්ණං භණති{1} ආපත්ති පාචිත්තියස්ස. කුලස්ස වා සන්තිකෙ භික්ඛුනීනං අවණ්ණං භණති ආපත්ති පාචිත්තියස්ස."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**මච්ඡරිනී අස්ස**: කෙසේ මෙහෙණෝ නො එන්නාහු දැ යි මෙහෙණන් වෙත කුලය පිළිබඳ නුගුණ කියා නම් පචිති ඇවැත් වෙයි. කුලය වෙත හෝ මෙහෙණන් පිළිබඳ නුගුණ කියා නම් පචිති ඇවැත් වේ."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1045"
+   ],
+   "likeness": [
+    0.87
+   ],
+   "edges": [
+    1.0,
+    0.82
+   ],
+   "cst": [
+    {
+     "label": "1045",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Anāpatti kulaṃ na maccharāyantī santaṃyeva ādīnavaṃ ācikkhati, ummattikāya, ādikammikāyāti."
+       ]
+      ],
+      [
+       [
+        "centre",
+        "Pañcamasikkhāpadaṃ niṭṭhitaṃ."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**අනාපත්ති:** කුලං න මච්ඡරායන්තී සන්තං යෙව ආදීනවං ආචික්ඛති, උම්මත්තිකාය -පෙ- ආදිකම්මිකායාති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "කුලයට මසුරුකම් නො කරන්නී ඇති මැ දොසක් කියා නම්, ඇවැත් නැත. උම්මත්තිකාවට … ආදිකම්මිකාවට ඇවැත් නැති."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "පඤ්චමසික්ඛාපදං."
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "පස්වන සිකපද යි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1046"
+   ],
+   "likeness": [
+    0.93
+   ],
+   "edges": [
+    0.2,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "1046",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Tena samayena buddho bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme. Tena kho pana samayena sambahulā bhikkhuniyo gāmakāvāse vassaṃvuṭṭhā sāvatthiṃ agamaṃsu. Bhikkhuniyo tā bhikkhuniyo etadavocuṃ – ‘‘katthāyyāyo vassaṃvuṭṭhā? Kacci ovādo iddho ahosī’’ti? ‘‘Natthayye, tattha bhikkhū; kuto ovādo iddho bhavissatī’’ti! Yā tā bhikkhuniyo appicchā…pe… tā ujjhāyanti khiyyanti vipācenti – ‘‘kathañhi nāma bhikkhuniyo abhikkhuke āvāse vassaṃ vasissantī’’ti…pe… saccaṃ kira, bhikkhave, bhikkhuniyo abhikkhuke āvāse vassaṃ vasantīti? ‘‘Saccaṃ, bhagavā’’ti. Vigarahi buddho bhagavā…pe… kathañhi nāma, bhikkhave, bhikkhuniyo abhikkhuke āvāse vassaṃ vasissanti! Netaṃ, bhikkhave, appasannānaṃ vā pasādāya…pe… evañca pana, bhikkhave, bhikkhuniyo imaṃ sikkhāpadaṃ uddisantu –"
+       ]
+      ]
+     ],
+     "pts": [
+      "4.0313"
+     ],
+     "title": "6. Chaṭṭhasikkhāpadaṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "1. **සාවත්ථිනිදානං** – තෙන ඛො පන සමයෙන සම්බහුලා භික්ඛුනියො ගාමකාවාසෙ වස්සං වුත්ථා **සාවත්ථිං** අගමංසු. භික්ඛුනියො තා භික්ඛුනියො එතදවොචුං:: “කත්ථය්යායො වස්සං වුත්ථා කච්චි ඔවාදො ඉද්ධො අහොසී”ති. නත්ථ’ය්යෙ, තත්ථ භික්ඛූ, කුතො ඔවාදො ඉද්ධො භවිස්සතීති. යා තා භික්ඛුනියො අප්පිච්ඡා -පෙ- තා උජ්ඣායන්ති ඛීයන්ති විපාචෙන්ති:: “කථං හි නාම: භික්ඛුනියො අභික්ඛුකෙ ආවාසෙ වස්සං වසිස්සන්තී”ති -පෙ- සච්චං කිර භික්ඛවෙ භික්ඛුනියො අභික්ඛුකෙ ආවාසෙ වස්සං වසන්තීති. සච්චං භගවා. විගරහි බුද්ධො භගවා -පෙ- කථං හි නාම: භික්ඛවෙ භික්ඛුනියො අභික්ඛුකෙ ආවාසෙ වස්සං වසිස්සන්ති. නෙතං භික්ඛවෙ අප්පසන්නානං වා පසාදාය -පෙ- එවඤ්ච පන භික්ඛවෙ භික්ඛුනියො ඉමං සික්ඛාපදං උද්දිසන්තු::"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. **ශ්‍රාවස්තිනිදාන යි** – එ සමයෙහි වනාහි බොහෝ මෙහෙණෝ ගම්බද අවසෙක්හි වස් වැස නිමියාහු සැවැතට ගියාහු යැ. මෙහෙණෝ ඒ මෙහෙණන්ට මෙය කීහු: ආර්‍ය්‍යාවෝ නො තැන්හි වස් වැස සිටියාහු ද? කිම, අවවාද සමෘද්ධ වී දැ යි. ආර්‍ය්‍යාවෙනි, එහි භික්‍ෂූහු නැත. කොතැනින් අවවාද සමෘද්ධ වන්නේ ද? යම් ඒ මෙහෙණ කෙනෙක් අපිස් වූවෝ … ඔහු ලමු කොට සිතති, නුගුණ පවසති, දොස් පතුරුවත්: “කෙසේ නම් මෙහෙණෝ භික්‍ෂූන් රහිත ආවාසයෙහි වස්වුසූහු දැ”යි. … සැබෑද මහණෙනි, මෙහෙණෝ භික්‍ෂූන් රහිත ආවාසයෙහි වස් වසත් දැ යි. සැබැවැ භාග්‍යවතුන් වහන්ස, භාග්‍යවත් බුදුහු ගැරහූ … කෙසේ නම් මහණෙනි, මෙහෙණෝ භික්‍ෂූන් රහිත ආවාසයෙහි වස් වුසූහු ද? මහණෙනි, මෙය අප්‍රසන්නයන්ගේ ප්‍රසාදය පිණිස හෝ නො වෙයි … මෙසේ ද වනාහි මහණෙනි, මෙහෙණෝ මේ සිකපදය උදෙසත්වා:"
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "ඡට්ඨසික්ඛාපදං",
+     "si_title": "සවන සිකපදය",
+     "si_title_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1047"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "1047",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦‘‘Yā pana bhikkhunī abhikkhuke āvāse vassaṃ vaseyya, pācittiya’’⟧nti."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**“යා පන භික්ඛුනී අභික්ඛුකෙ ආවාසෙ වස්සං වසෙය්ය පාචිත්තිය”න්ති.**"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**“යම් මෙහෙණක් භික්‍ෂූන් රහිත ආවාසයෙහි වස් වසා නම් පචිති වේ” ය යි.**"
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1048"
+   ],
+   "likeness": [
+    0.98
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "1048",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Yā panā⟧ti yā yādisā…pe… ⟦bhikkhunī⟧ti…pe… ayaṃ imasmiṃ atthe adhippetā bhikkhunīti."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "⟦Abhikkhuko⟧ nāma āvāso na sakkā hoti ovādāya vā saṃvāsāya vā gantuṃ. ‘‘Vassaṃ vasissāmī’’ti senāsanaṃ paññapeti pānīyaṃ paribhojanīyaṃ upaṭṭhapeti pariveṇaṃ sammajjati, āpatti dukkaṭassa. Saha aruṇuggamanā āpatti pācittiyassa."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "2. **යා පනාති**: යා යාදිසා -පෙ- **භික්ඛුනී**ති -පෙ- අයං ඉමස්මිං අත්ථෙ අධිප්පෙතා භික්ඛුනීති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. යා පන: යම්, යම්බඳු … භික්ඛුනී … මෝ තොමෝ මේ අර්‍ත්‍ථයෙහි ලා අදහස් කරන ලද භික්‍ෂුණි යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**අභික්ඛුකො ආවාසො **නාම: න සක්කා හොති ඔවාදාය වා සංවාසාය වා ගන්තුං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "අභික්ඛුක ආවාස නම්: සදහම් ඇසීම පිණිස හෝ පොහෝ පවුරුණු පිළිවිසීම පිණිස හෝ යන්නට නො හැක්කේ වෙයි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "වස්සං වසිස්සාමීති සෙනාසනං පඤ්ඤපෙති පානීයං පරිභොජනීයං උපට්ඨපෙති{2} පරිවෙණං සම්මජ්ජති ආපත්ති දුක්කටස්ස. සහ අරුණුග්ගමනා ආපත්ති පාචිත්තියස්ස."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "වස් වසන්නෙමි යි සෙනසුන් පනවා නම් පැන් පිරිබෝදිය එළවා තබා නම් පිරිවෙන හමදී නම් දුකුළා ඇවැත් වෙයි. අරුණ නැගීම සමග පචිති ඇවැත් වේ."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1049"
+   ],
+   "likeness": [
+    0.89
+   ],
+   "edges": [
+    0.97,
+    0.82
+   ],
+   "cst": [
+    {
+     "label": "1049",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Anāpatti vassupagatā bhikkhū pakkantā vā honti vibbhantā vā kālaṅkatā vā pakkhasaṅkantā vā, āpadāsu, ummattikāya, ādikammikāyāti."
+       ]
+      ],
+      [
+       [
+        "centre",
+        "Chaṭṭhasikkhāpadaṃ niṭṭhitaṃ."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**අනාපත්ති:** වස්සූපගතා භික්ඛූ පක්කන්තා වා හොන්ති විබ්භන්තා වා කාලකතා වා පක්ඛසඞ්කන්තා වා ආපදාසු උම්මත්තිකාය -පෙ- ආදිකම්මිකායාති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "වස් එළැඹුණු භික්‍ෂූහු බැහැරැ ගියාහු හෝ උපැවිදිවූවාහු හෝ කලුරිය කළාහු හෝ තීර්‍ත්‍ථ්‍යායතනයකට ගියාහු හෝ වෙත් නම්, ආපදායෙහි, උම්මත්තිකාවට … ආදිකම්මිකාවට ඇවැත් නැති."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "ඡට්ඨසික්ඛාපදං."
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "සවන සිකපද යි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1050"
+   ],
+   "likeness": [
+    0.91
+   ],
+   "edges": [
+    0.2,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "1050",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Tena samayena buddho bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme. Tena kho pana samayena sambahulā bhikkhuniyo gāmakāvāse vassaṃvuṭṭhā sāvatthiṃ agamaṃsu. Bhikkhuniyo tā bhikkhuniyo etadavocuṃ – ‘‘katthāyyāyo vassaṃvuṭṭhā; kattha (kacci (syā.)) bhikkhusaṅgho pavārito’’ti? ‘‘Na mayaṃ, ayye, bhikkhusaṅghaṃ pavāremā’’ti. Yā tā bhikkhuniyo appicchā…pe… tā ujjhāyanti khiyyanti vipācenti – ‘‘kathañhi nāma bhikkhuniyo vassaṃvuṭṭhā bhikkhusaṅghaṃ na pavāressantī’’ti…pe… saccaṃ kira, bhikkhave, bhikkhuniyo vassaṃvuṭṭhā bhikkhusaṅghaṃ na pavārentīti? ‘‘Saccaṃ, bhagavā’’ti. Vigarahi buddho bhagavā…pe… kathañhi nāma, bhikkhave, bhikkhuniyo vassaṃvuṭṭhā bhikkhusaṅghaṃ na pavāressanti! Netaṃ, bhikkhave, appasannānaṃ vā pasādāya…pe… evañca pana, bhikkhave, bhikkhuniyo imaṃ sikkhāpadaṃ uddisantu –"
+       ]
+      ]
+     ],
+     "pts": [
+      "4.0314"
+     ],
+     "title": "7. Sattamasikkhāpadaṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "1. **සාවත්ථිනිදානං** – තෙන ඛො පන සමයෙන සම්බහුලා භික්ඛුනියො ගාමකාවාසෙ වස්සං වුත්ථා **සාවත්ථිං** අගමංසු. භික්ඛුනියො තා භික්ඛුනියො එතදවොචුං:: “කත්ථය්යායො වස්සං වුත්ථා කත්ථ{1} භික්ඛුසඞ්ඝො පවාරිතො”ති. න මයං අය්යෙ භික්ඛුසඞ්ඝං පවාරෙමාති. යා තා භික්ඛුනියො අප්පිච්ඡා -පෙ- තා උජ්ඣායන්ති, ඛීයන්ති, විපාචෙන්ති:: “කථං හි නාම: භික්ඛුනියො වස්සං වුත්ථා භික්ඛුසඞ්ඝං නප්පවාරෙස්සන්තී”ති. -පෙ- සච්චං කිර භික්ඛවෙ භික්ඛු යො වස්සං වුත්ථා භික්ඛුසඞ්ඝං නප්පවාරෙන්තීති. සච්චං භගවා. විගරහි බුද්ධො භගවා. -පෙ- කථං හි නාම: භික්ඛවෙ භික්ඛුනියො වස්සං වුත්ථා භික්ඛුසඞ්ඝං නප්පවාරෙස්සන්ති. නෙතං භික්ඛවෙ අප්පසන්නානං වා පසාදාය -පෙ- එවඤ්ච පන භික්ඛවෙ භික්ඛුනියො ඉමං සික්ඛාපදං උද්දිසන්තු::"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. **ශ්‍රාවස්තිනිදාන යි** – එසමයෙහි වනාහි බොහෝ මෙහෙණෝ ගම්බද අවසෙක්හි වස් වැස සිටියාහු සැවැතට ගියාහු ය. මෙහෙණෝ ඒ මෙහෙණන්ට මෙය කීහු: ආර්‍ය්‍යාවෝ කොතැන්හි වස් වැස නිමියාහු ද, කොතැන්හි භික්‍ෂුසඞ්ඝ තෙමේ පවරනලද්දේ දැ යි. ආර්‍ය්‍යාවෙනි, අපි භික්‍ෂුසඞ්ඝයා නො පවරමු, යම් ඒ මෙහෙණ කෙනෙක් අපිස් වූවෝ … ඔහු ලමු කොට සිතති, නුගුණ පවසති, දොස් පවරත්: “කෙසේ නම් මෙහෙණෝ වස් වැස නිමියාහු භික්‍ෂුසඞ්ඝයා නො පැවැරූහු දැ” යි. … සැබෑද මහණෙනි, මෙහෙණෝ වස් වැස නිමියාහු භික්‍ෂුසඞ්ඝයා නො පවරත් දැ යි. සැබැවැ භාග්‍යවතුන් වහන්ස, භාග්‍යවත් බුදුහු ගැරහූ … කෙසේ නම් මහණෙනි, මෙහෙණෝ වස් වැස නිමියාහු භික්‍ෂුසඞ්ඝයා නො පැවැරූහු ද? මහණෙනි, මෙය අප්‍රසන්නයන්ගේ ප්‍රසාදය පිණිස හෝ නො වෙයි. … මෙසේ ද මහණෙනි, මෙහෙණෝ මේ සිකපදය උදෙසත්වා:"
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "සත්තමසික්ඛාපදං.",
+     "si_title": "සත්වන සිකපදය",
+     "si_title_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1051"
+   ],
+   "likeness": [
+    0.96
+   ],
+   "edges": [
+    0.95,
+    0.97
+   ],
+   "cst": [
+    {
+     "label": "1051",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦‘‘Yā⟧ ⟦pana bhikkhunī vassaṃvuṭṭhā ubhatosaṅghe tīhi ṭhānehi na pavāreyya diṭṭhena vā sutena vā parisaṅkāya vā, pācittiya’’⟧nti."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**“යා පන භික්ඛුනී වස්සං වුත්ථා උභතො සඞ්ඝෙ තීහි ඨානෙහි නප්පවාරෙය්ය දිට්ඨෙන වා සුතෙන වා පරිසංකාය වා පාචිත්තිය”න්ති.**"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**“යම් මෙහෙණක් වස් වැස නිමියාහු දෙසඟුන් කෙරෙහි දැකීමෙන් හෝ ඇසීමෙන් හෝ සැකයෙන් හෝ (යන) තුන් කරුණෙන් නො පවරා නම් පචිති වේ” යයි.**"
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1052"
+   ],
+   "likeness": [
+    0.98
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "1052",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Yā panā⟧ti yā yādisā…pe… ⟦bhikkhunī⟧ti…pe… ayaṃ imasmiṃ atthe adhippetā bhikkhunīti."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "⟦Vassaṃvuṭṭhā⟧ nāma purimaṃ vā temāsaṃ pacchimaṃ vā temāsaṃ vuṭṭhā. Ubhatosaṅghe tīhi ṭhānehi na pavāressāmi diṭṭhena vā sutena vā parisaṅkāya vā’’ti dhuraṃ nikkhittamatte āpatti pācittiyassa."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "2. **යා පනා**ති: යා යාදිසා -පෙ- **භික්ඛුනීති**: -පෙ- අයං ඉමස්මිං අත්ථෙ අධිප්පෙතා භික්ඛුනීති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. **යා පන**: යම්, යම්බඳු … **භික්ඛුනී** … මෝ තොමෝ මේ අර්‍ත්‍ථයෙහි ලා අදහස් කරන ලද භික්‍ෂුණි යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**වස්සං වුත්ථා** නාම: පුරිමං වා තෙමාසං පච්ඡිමං වා තෙමාසං වුත්ථා උභතොසඞ්ඝෙ තීහි ඨානෙහි නප්පවාරෙස්සාමි දිට්ඨෙන වා සුතෙන වා පරිසඞ්කාය වාති ධුරං නික්ඛිත්තමත්තෙ ආපත්ති පාචිත්තියස්ස."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**වස්සං වුත්‍ථා** නම්: පළමු තෙමස හෝ පැසුළු තෙමස හෝ වැස නිමියාහු දෙසඟුන් කෙරෙහි දැකීමෙන් හෝ ඇසීමෙන් හෝ සැකයෙන් හෝ යන තුන් කරුණෙන් නො පවරන්නෙමි යි ධුරනික්‍ෂේපය කළ කෙණෙහි පචිති ඇවැත් වේ."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1053"
+   ],
+   "likeness": [
+    0.88
+   ],
+   "edges": [
+    1.0,
+    0.82
+   ],
+   "cst": [
+    {
+     "label": "1053",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Anāpatti sati antarāye, pariyesitvā na labhati, gilānāya, āpadāsu, ummattikāya, ādikammikāyāti."
+       ]
+      ],
+      [
+       [
+        "centre",
+        "Sattamasikkhāpadaṃ niṭṭhitaṃ."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**අනාපත්ති:** සති අන්තරායෙ පරියෙසිත්වා න ලභති, ගිලානාය ආපදාසු උම්මත්තිකාය -පෙ- ආදිකම්මිකායාති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**අනාපත්ති**: අනතුරක් ඇති කල්හි, සොයා නො ලබා නම්, ගිලන් වූවාට ආපදායෙහි, උම්මත්තිකාවට … ආදිකම්මිකාවට ඇවැත් නැති."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "සත්තමසික්ඛාපදං."
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "සත්වන සිකපද යි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1054"
+   ],
+   "likeness": [
+    0.98
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "1054",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Tena samayena buddho bhagavā sakkesu viharati kapilavatthusmiṃ nigrodhārāme. Tena kho pana samayena chabbaggiyā bhikkhū bhikkhunupassayaṃ upasaṅkamitvā chabbaggiyā bhikkhuniyo ovadanti. Bhikkhuniyo chabbaggiyā bhikkhuniyo etadavocuṃ – ‘‘ethāyye ovādaṃ gamissāmā’’ti. ‘‘Yampi mayaṃ, ayye, gaccheyyāma ovādassa kāraṇā, ayyā chabbaggiyā idheva āgantvā amhe ovadantī’’ti. Yā tā bhikkhuniyo appicchā…pe… tā ujjhāyanti khiyyanti vipācenti – ‘‘kathañhi nāma chabbaggiyā bhikkhuniyo ovādaṃ na gacchissantī’’ti…pe… saccaṃ kira, bhikkhave, chabbaggiyā bhikkhuniyo ovādaṃ na gacchantīti? ‘‘Saccaṃ, bhagavā’’ti. Vigarahi buddho bhagavā…pe… kathañhi nāma, bhikkhave, chabbaggiyā bhikkhuniyo ovādaṃ na gacchissanti! Netaṃ, bhikkhave, appasannānaṃ vā pasādāya…pe… evañca pana, bhikkhave, bhikkhuniyo imaṃ sikkhāpadaṃ uddisantu –"
+       ]
+      ]
+     ],
+     "pts": [
+      "4.0315"
+     ],
+     "title": "8. Aṭṭhamasikkhāpadaṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "1. තෙන සමයෙන බුද්ධො භගවා **සක්කෙසු** විහරති **කපිලවත්ථුස්මිං නිග්රොධාරාමෙ**. තෙන ඛො පන සමයෙන ඡබ්බග්ගියා භික්ඛූ භික්ඛුනූපස්සයං උපසඞ්කමිත්වා ඡබ්බග්ගියා භික්ඛුනියො ඔවදන්ති. භික්ඛුනියො ඡබ්බග්ගියා භික්ඛුනියො එතදවොචුං: “එථ’ය්යෙ ඔවාදං ගමිස්සාමා”ති. යම්පි මයං අය්යෙ ගච්ඡෙය්යාම ඔවාදස්ස කාරණා අය්යා ඡබ්බග්ගියා ඉධෙව අම්හෙ{1} ඔවදන්තීති. යා තා භික්ඛුනියො අප්පිච්ඡා -පෙ- තා උජ්ඣායන්ති ඛීයන්ති විපාචෙන්ති: “කථං හි නාම: ඡබ්බග්ගියා භික්ඛුනියො ඔවාදං න ගච්ඡිස්සන්තී”ති -පෙ- සච්චං කිර භික්ඛවෙ ඡබ්බග්ගියා භික්ඛුනියො ඔවාදං න ගච්ඡන්තීති. සච්චං භගවා. විගරහි බුද්ධො භගවා -පෙ- කථං හි නාම: භික්ඛවෙ ඡබ්බග්ගියා භික්ඛුනියො ඔවාදං න ගච්ඡිස්සන්ති. නෙතං භික්ඛවෙ අප්පසන්නානං වා පසාදාය -පෙ- එවඤ්ච පන භික්ඛවෙ භික්ඛුනියො ඉමං සික්ඛාපදං උද්දිසන්තු:"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. එ සමයෙහි භාග්‍යවත් බුදුහු **ශාක්‍ය ජනපදයෙහි** **කිඹුල්වතැ** **නුගඅරම්හි** වැඩවෙසෙති. එසමයෙහි වනාහි සවග මහණෝ මෙහෙණ වරට එළැඹැ සවග මෙහෙණන්ට අවවාද කෙරෙති. මෙහෙණෝ සවග මෙහෙණන්ට මෙය කීහු: ආර්‍ය්‍යාවෙනි, එවු, අවවාදයට යම්හයි. ආර්‍ය්‍යාවෙනි, අපි යම් තැනකටදු අවවාද හේතුවෙන් යන්නමෝ නම් සවග ආර්‍ය්‍යයෝ මෙහි මැ අපට අවවාද කෙරෙති යි. යම් ඒ මෙහෙණ කෙනෙක් අපිස් වූවෝ … ඔහු ලමු කොට සිතති, නුගුණ පවසති, දොස් පතුරුවත්: “කෙසේ නම් සවග මෙහෙණෝ අවවාදයට නො ගියාහු දැ” යි … සැබෑද මහණෙනි, සවග මෙහෙණෝ අවවාදයට නො යෙත් දැ යි. සැබැව භාග්‍යවතුන් වහන්ස, භාග්‍යවත් බුදුහු ගැරහූ … කෙසේ නම් මහණෙනි, සවග මෙහෙණෝ අවවාදයට නො ගියාහු ද? මහණෙනි, මෙය අප්‍රසන්නයන්ගේ ප්‍රසාදය පිණිස හෝ නො වෙයි. … මෙසේ ද මහණෙනි, මෙහෙණෝ මේ සිකපදය උදෙසත්වා:"
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "අට්ඨමසික්ඛාපදං",
+     "si_title": "අටවන සිකපදය",
+     "si_title_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1055"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "1055",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦‘‘Yā⟧ ⟦pana bhikkhunī ovādāya vā saṃvāsāya vā na gaccheyya, pācittiya’’⟧nti."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**“යා පන භික්ඛුනී ඔවාදාය වා සංවාසාය වා න ගච්ඡෙය්ය පාචිත්තිය”න්ති.**"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**“යම් මෙහෙණක් ගරුදහම් ඇසීම පිණිස හෝ පොහෝපවුරුණු පිළිවිසීම පිණිස හෝ නො යේ නම් පචිති වේ” යයි.**"
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1056"
+   ],
+   "likeness": [
+    0.99
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "1056",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Yā⟧ ⟦panā⟧ti yā yādisā…pe… ⟦bhikkhunī⟧ti…pe… ayaṃ imasmiṃ atthe adhippetā bhikkhunīti."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "⟦Ovādo⟧ nāma aṭṭha garudhammā."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "⟦Saṃvāso⟧ nāma ekakammaṃ ekuddeso samasikkhatā. Ovādāya vā saṃvāsāya vā na gacchissāmīti dhuraṃ nikkhittamatte āpatti pācittiyassa."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "2. **යා පනාති**: යා යාදිසා -පෙ- **භික්ඛුනී**ති -පෙ- අයං ඉමස්මිං අත්ථෙ අධිප්පෙතා භික්ඛුනීති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. **යා පන**: යම්, යම්බඳු … **භික්ඛුනී** … මෝ තොමෝ මේ අර්‍ත්‍ථයෙහි ලා අදහස් කරනලද භික්‍ෂුණි යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**ඔවාදො** නාම: අට්ඨ ගරුධම්මා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**ඕවාද** නම්: අෂ්ට ගරුධර්‍මයෝ යැ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**සංවාසා **නාම: එකකම්මං එකුද්දෙසො සමසික්ඛතා. ඔවාදාය වා සංවාසාය වා න ගච්ඡිස්සාමීති ධුරං නික්ඛිත්තමත්තෙ ආපත්ති පාචිත්තියස්ස."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**සංවාස** නම්: ඒකකර්‍ම යැ, ඒකෝද්දේශ යැ, සමශික්‍ෂතා යැ, ගරුදහම් ඇසීම පිණිස හෝ පොහෝ පවුරුණු පිළිවිසීම පිණිස හෝ නො යන්නෙමි යි ධුරනික්‍ෂේපය කළ කෙණෙහි පචිති ඇවැත් වේ."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1057"
+   ],
+   "likeness": [
+    0.9
+   ],
+   "edges": [
+    1.0,
+    0.82
+   ],
+   "cst": [
+    {
+     "label": "1057",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Anāpatti sati antarāye, pariyesitvā dutiyikaṃ bhikkhuniṃ na labhati, gilānāya, āpadāsu, ummattikāya, ādikammikāyāti."
+       ]
+      ],
+      [
+       [
+        "centre",
+        "Aṭṭhamasikkhāpadaṃ niṭṭhitaṃ."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**අනාපත්ති:** සති අන්තරායෙ, පරියෙසිත්වා දුතියිකං භික්ඛුනිං න ලභති, ගිලානාය ආපදාසු උම්මත්තිකාය -පෙ- ආදිකම්මිකායාති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "අනතුරක් ඇති කල්හි, සොයා දෙවැනි මෙහෙණක නො ලබා නම්, ගිලන්වූවාට, ආපදායෙහි, උම්මත්තිකාවට … ආදිකම්මිකාවට ඇවැත් නැති."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "අට්ඨමසික්ඛාපදං."
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "අටවන සිකපද යි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1058"
+   ],
+   "likeness": [
+    0.93
+   ],
+   "edges": [
+    0.2,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "1058",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Tena samayena buddho bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme. Tena kho pana samayena bhikkhuniyo uposathampi na pucchanti ovādampi na yācanti. Bhikkhū ujjhāyanti khiyyanti vipācenti – ‘‘kathañhi nāma bhikkhuniyo uposathampi na pucchissanti ovādampi na yācissantī’’ti…pe… saccaṃ kira, bhikkhave, bhikkhuniyo ‘‘uposathampi na pucchanti ovādampi na yācantī’’ti? ‘‘Saccaṃ, bhagavā’’ti. Vigarahi buddho bhagavā…pe… kathañhi nāma, bhikkhave, bhikkhuniyo uposathampi na pucchissanti ovādampi na yācissanti! Netaṃ, bhikkhave, appasannānaṃ vā pasādāya…pe… evañca pana, bhikkhave, bhikkhuniyo imaṃ sikkhāpadaṃ uddisantu –"
+       ]
+      ]
+     ],
+     "pts": [],
+     "title": "9. Navamasikkhāpadaṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "1. **සාවත්ථිනිදානං** – තෙන ඛො පන සමයෙන භික්ඛුනියො උපොසථම්පි න පුච්ඡන්ති ඔවාදම්පි න යාචන්ති. භික්ඛූ උජ්ඣායන්ති ඛීයන්ති විපාචෙන්ති: “කථං හි නාම: භික්ඛුනියො උපොසථම්පි න පුච්ඡිස්සන්ති ඔවාදම්පි න යාචිස්සන්තී”ති, -පෙ- සච්චං කිර භික්ඛවෙ භික්ඛුනියො උපොසථම්පි න පුච්ඡන්ති ඔවාදම්පි න යාචන්තීති. සච්චං භගවා. විගරහි බුද්ධො භගවා -පෙ- කථං හි නාම: භික්ඛවෙ භික්ඛුනියො උපොසථම්පි න පුච්ඡිස්සන්ති ඔවාදම්පි න යාචිස්සන්ති. නෙතං භික්ඛවෙ අප්පසන්නානං වා පසාදාය -පෙ- එවඤ්ච පන භික්ඛවෙ භික්ඛුනියො ඉමං සික්ඛාපදං උද්දිසන්තු:"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. **ශ්‍රාවස්තිනිදාන යි** – එසමයෙහි වනාහි මෙහෙණෝ පොහොය ද නො පිළිවිසිති. අවවාදය ද නො යදිත්. භික්‍ෂුහු ලමු කොට සිතති, නුගුණ පවසති, දොස් පතුරුවත්: “කෙසේ නම් මෙහෙණෝ පොහොයත් නො පිළිවුසූහු ද? අවවාදයත් නො යැදූහු දැ යි … සැබෑද මහණෙනි, මෙහෙණෝ පොහොයත් නො පිළිවිසිත් ද අවවාදත් නො යදිත් දැ යි. සැබැවැ භාග්‍යවතුන් වහන්ස, භාග්‍යවත් බුදුහු ගැරහූ … කෙසේ නම් මහණෙනි, මෙහෙණෝ පොහොයත් නො පිළිවුසූහු ද? අවවාදයත් නො යැදූහු ද? මහණෙනි, මෙය අප්‍රසන්නයන්ගේ ප්‍රසාදය පිණිස හෝ නො වෙයි … මෙසේ ද මහණෙනි, මෙහෙණෝ මේ සිකපදය උදෙසත්වා:"
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "නවමසික්ඛාපදං",
+     "si_title": "නවවන සිකපදය",
+     "si_title_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1059"
+   ],
+   "likeness": [
+    0.97
+   ],
+   "edges": [
+    1.0,
+    0.97
+   ],
+   "cst": [
+    {
+     "label": "1059",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦‘‘Anvaddhamāsaṃ bhikkhuniyā bhikkhusaṅghato dve dhammā paccāsīsitabbā – uposathapucchakañca ovādūpasaṅkamanañca. Taṃ atikkāmentiyā pācittiya’’⟧nti."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**“අන්වද්ධමාසං භික්ඛුනියා භික්ඛුසඞ්ඝතො ද්වෙ ධම්මා පච්චාසිංසිතබ්බා – උපොසථපුච්ඡකඤ්ච ඔවාදූපසංකමනඤ්ච තං අතික්කාමෙන්තියා පාචිත්තිය”න්ති.**"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**“අඩමසක් පාසා මෙහෙණක විසින් භික්‍ෂුසඞ්ඝයා වෙතින් පොහොය පිළිවිසීම ද අවවාදය පිණිස එළඹීම දැ යි දෙදහම්හු බලාපොරොත්තු විය යුත්තාහ. එය ඉක්මවන්නියට පචිති වේ” යයි.**"
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1060"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "1060",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Anvaddhamāsa⟧nti anuposathikaṃ. ⟦Uposatho⟧ nāma dve uposathā – cātuddasiko ca pannarasiko ca."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "⟦Ovādo⟧ nāma aṭṭha garudhammā. ‘‘Uposathampi na pucchissāmi ovādampi na yācissāmī’’ti dhuraṃ nikkhittamatte āpatti pācittiyassa."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "2. **අන්වද්ධමාසන්ති**: අනුපොසථිකං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. **අනවද්ධමාසං**: පොහොයක් පාසා."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**උපොසථො** නාම: ද්වෙ උපොසථා ;චාතුද්දසිකො ච පන්නරසිකො ච."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**උපෝසථ** නම්: තුදුස්වක යැ, පසළොස්වක දැ යි දෙ පොහොයකි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**ඔවාදො** නාම: අට්ඨගරුධම්මා. උපොසථම්පි න පුච්ඡිස්සාමි ඔවාදම්පි න යාචිස්සාමීති ධුරං නික්ඛිත්තමත්තෙ ආපත්ති පාචිත්තියස්ස."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**ඕවාද** නම්: අෂ්ටගරුධර්‍මයෝ යැ. පොහොයත් නොපිළිවිසින්නෙමි. අවවාදයත් නො යදින්නෙමි යි ධුරනික්‍ෂේපය කළ කෙණෙහි පචිති ඇවැත් වේ."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1061"
+   ],
+   "likeness": [
+    0.9
+   ],
+   "edges": [
+    1.0,
+    0.82
+   ],
+   "cst": [
+    {
+     "label": "1061",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Anāpatti sati antarāye, pariyesitvā dutiyikaṃ bhikkhuniṃ na labhati, gilānāya, āpadāsu, ummattikāya, ādikammikāyāti."
+       ]
+      ],
+      [
+       [
+        "centre",
+        "Navamasikkhāpadaṃ niṭṭhitaṃ."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**අනාපත්ති**: සති අන්තරායෙ, පරියෙසිත්වා දුතියිකං භික්ඛුනිං න ලභති, ගිලානාය, ආපදාසු, උම්මත්තිකාය -පෙ- ආදිකම්මිකායාති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "අනතුරක් ඇති කල්හි, සොයා දෙවන මෙහෙණක නො ලබා නම්, ගිලන් වූවාට, ආපදායෙහි උම්මත්තිකාවට … ආදිකම්මිකාවට ඇවැත් නැති."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "නවමසික්ඛාපදං."
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "නවවන සිකපද යි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1062"
+   ],
+   "likeness": [
+    0.95
+   ],
+   "edges": [
+    0.2,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "1062",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Tena samayena buddho bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme. Tena kho pana samayena aññatarā bhikkhunī pasākhe jātaṃ gaṇḍaṃ purisena saddhiṃ ekenekā bhedāpesi. Atha kho so puriso taṃ bhikkhuniṃ dūsetuṃ upakkami. Sā vissaramakāsi. Bhikkhuniyo upadhāvitvā taṃ bhikkhuniṃ etadavocuṃ – ‘‘kissa tvaṃ, ayye, vissaramakāsī’’ti? Atha kho sā bhikkhunī bhikkhunīnaṃ etamatthaṃ ārocesi. Yā tā bhikkhuniyo appicchā…pe… tā ujjhāyanti khiyyanti vipācenti – ‘‘kathañhi nāma bhikkhunī pasākhe jātaṃ gaṇḍaṃ purisena saddhiṃ ekenekā bhedāpessatī’’ti…pe… saccaṃ kira, bhikkhave, bhikkhunī pasākhe jātaṃ gaṇḍaṃ purisena saddhiṃ ekenekā bhedāpetīti (bhedāpesīti (ka.))? ‘‘Saccaṃ, bhagavā’’ti. Vigarahi buddho bhagavā…pe… kathañhi nāma, bhikkhave, bhikkhunī pasākhe jātaṃ gaṇḍaṃ purisena saddhiṃ ekenekā bhedāpessati! Netaṃ, bhikkhave, appasannānaṃ vā pasādāya…pe… evañca pana, bhikkhave, bhikkhuniyo imaṃ sikkhāpadaṃ uddisantu –"
+       ]
+      ]
+     ],
+     "pts": [
+      "4.0316"
+     ],
+     "title": "10. Dasamasikkhāpadaṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "1. **සාවත්ථිනිදානං** – තෙන ඛො පන සමයෙන අඤ්ඤතරා භික්ඛුනී පසාඛෙ ජාතං ගණ්ඩං පුරිසෙන සද්ධිං එකෙනෙකා භෙදාපෙසි. අථ ඛො සො පුරිසො තං භික්ඛුනිං දූසෙතුං උපක්කමි. සා විස්සරමකාසි, භික්ඛුනියො උපධාවිත්වා තං භික්ඛුනිං එතදවොචුං: “කිස්ස ත්වං අය්යෙ විස්සරමකාසීති. අථ ඛො සා භික්ඛුනී භික්ඛුනීනං එතමත්ථං ආරොචෙසි."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. **ශ්‍රාවස්තිනිදාන යි** – එසමයෙහි වනාහි එක්තරා මෙහෙණක් (සිරුරැ) යට පෙදෙසැ හටගත් ගඩක් හුදෙකලා වූ පිරිමිනියකු ලවා හුදෙකලා වූවා බිඳවූ යැ. එකල්හි ඒ පුරුෂ තෙමේ ඒ මෙහෙණ දූෂණය කරන්නට වෑයම් කෙළේ යැ. ඕ තොමෝ වියරුහඬක් කළා යැ. මෙහෙණෝ වෙතැ දුවැ අවුත් ඒ මෙහෙණට මෙය කීහු: ආර්‍ය්‍යාවෙනි, කුමක් හෙයින් තෝ වියරුහඬක් කෙළෙහි දැ යි. එකල්හි ඒ මෙහෙණ තොමෝ මෙහෙණන්ට තෙල කරුණ ඇරොජූ යැ."
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "දසමසික්ඛාපදං",
+     "si_title": "දසවන සිකපදය",
+     "si_title_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "යා තා භික්ඛුනියො අප්පිච්ඡා -පෙ- තා උජ්ඣායන්ති ඛීයන්ති විපාචෙන්ති: “කථං හි නාම: භික්ඛුනී පසාඛෙ ජාතං ගණ්ඩං පුරිසෙන සද්ධිං එකෙනෙකා භෙදාපෙස්සතී”ති -පෙ- සච්චං කිර භික්ඛවෙ භික්ඛුනී පසාඛෙ ජාතං ගණ්ඩං පුරිසෙන සද්ධිං එකෙනෙකා භෙදාපෙසීති. සච්චං භගවා. විගරහි බුද්ධො භගවා -පෙ- කථං හි නාම:,භික්ඛවෙ භික්ඛුනී පසාඛෙ ජාතං ගණ්ඩං පුරිසෙන සද්ධිං එකෙනෙකා භෙදාපෙස්සති. නෙතං භික්ඛවෙ අප්පසන්නානං වා පසාදාය -පෙ- එවඤ්ච පන භික්ඛවෙ භික්ඛුනියො ඉමං සික්ඛාපදං උද්දිසන්තු:"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "යම් ඒ මෙහෙණ කෙනෙක් අපිස් වූවෝ … ඔහු ලමු කොට සිතති, නුගුණ පවසති, දොස් පතුරුවත්: “කෙසේ නම් මෙහෙණක් (සිරුරැ) යට පෙදෙසැ හටගත් ගඬක් හුදෙකලා වූ පිරිමිනියකු ලවා හුදෙකලා වූවා බිඳවූ දැ” යි. … සැබෑද මහණෙනි, මෙහෙණක් (සිරුරැ) යට පෙදෙසැ හටගත් ගඬක් හුදකලා වූ පිරිමිනියකු ලවා හුදෙකලා වූවා බිඳ වූ දැ යි. සැබැවැ භාග්‍යවතුන් වහන්ස, භාග්‍යවත් බුදුහු ගැරහූ … කෙසේ නම් මහණෙනි, මෙහෙණක් තොමෝ (සිරුරැ) යට පෙදෙසැ හටගත් ගඬක් හුදෙකලා වූ පිරිමිනියකු ලවා හුදෙකලා වූවා බිඳවූ ද? මහණෙනි, මෙය අප්‍රසන්නයන්ගේ ප්‍රසාදය පිණිස හෝ නො වෙයි … මෙසේ ද මහණෙනි, මෙහෙණෝ මේ සිකපදය උදෙසත්වා:"
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1063"
+   ],
+   "likeness": [
+    0.99
+   ],
+   "edges": [
+    0.97,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "1063",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦‘‘Yā pana bhikkhunī pasākhe jātaṃ gaṇḍaṃ vā rudhitaṃ vā anapaloketvā saṅghaṃ vā gaṇaṃ vā purisena saddhiṃ ekenekā bhedāpeyya vā phālāpeyya vā dhovāpeyya vā ālimpāpeyya vā bandhāpeyya vā mocāpeyya vā, pācittiya’’⟧nti."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**“යා පන භික්ඛුනී පසාඛෙ ජාතං ගණ්ඩං වා රුහිතං{1} වා අනපලොකෙත්වා සඞ්ඝං වා ගණං වා පුරිසෙන සද්ධිං එකෙනෙකා භෙදාපෙය්ය වා ඵාලාපෙය්ය වා ධොවාපෙය්ය වා ආලිම්පාපෙය්ය වා බන්ධාපෙය්ය වා මොචාපෙය්ය වා පාචිත්තිය”න්ති.**"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**“යම් මෙහෙණක් (සිරුරැ) යට පෙදෙසැ හටගත් ගඬක් හෝ වණයක් හෝ සඞ්ඝයා හෝ ගණයා හෝ නො පිළිවිසැ හුදෙකලා වූ පිරිමිනියකු ලවා හුදෙකලා වූවා බිඳවා නම් හෝ පළවා නම් හෝ දොවවා නම් හෝ අලෙව් දෙවා නම් හෝ බඳවා නම් හෝ මුදවා නම් හෝ පචිති වේ” යයි.**"
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1064"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "1064",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Yā⟧ ⟦panā⟧ti yā yādisā…pe… ⟦bhikkhunī⟧ti…pe… ayaṃ imasmiṃ atthe adhippetā bhikkhunīti."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "⟦Pasākhaṃ⟧ nāma adhonābhi ubbhajāṇumaṇḍalaṃ. ⟦Jāta⟧nti tattha jātaṃ. ⟦Gaṇḍo⟧ nāma yo koci gaṇḍo. ⟦Rudhitaṃ⟧ nāma yaṃ kiñci vaṇaṃ. ⟦Anapaloketvā⟧ti anāpucchā. ⟦Saṅgho⟧ nāma bhikkhunisaṅgho vuccati. ⟦Gaṇo⟧ nāma sambahulā bhikkhuniyo vuccanti. ⟦Puriso⟧ nāma manussapuriso, na yakkho, na peto, na tiracchānagato, viññū paṭibalo dūsetuṃ. ⟦Saddhi⟧nti ekato. ⟦Ekenekā⟧ti puriso ceva hoti bhikkhunī ca."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "2. **යා පනාති**: යා යාදිසා -පෙ- **භික්ඛුනී**ති -පෙ- අයං ඉමස්මිං අත්ථෙ අධිප්පෙතා භික්ඛුනීති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. **යා පන**: යම්, යම්බඳු … **භික්ඛුනී** … මෝ තොමෝ මේ අර්‍ත්‍ථයෙහි ලා අදහස් කරන ලද භික්‍ෂුණි යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**පසාඛං** නාම: අධොනාභි උබ්භජාණුමණ්ඩලං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**පසාඛ** නම්: නැබෙන් යට දණමඬලෙන් මතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**ජාත**න්ති: තත්ථ ජාතං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**ජාතං**: එහි හටගත්."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**ගණ්ඩො** නාම: යො කොචි ගණ්ඩො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**ගණ්ඩ** නම්: යම්කිසි ගඬෙකි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**රුහිතං** නාම: යං කිඤ්චි වණං.{2}"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**රුහිත** නම්: යම්කිසි වණයෙකි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**අනපලොකෙත්වා**ති අනාපුච්ඡා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**අනපලෝකෙත්‍වා**: නො පිළිවිසැ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**සඞ්ඝො** නාම: භික්ඛුනිසඞ්ඝො වුච්චති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**සඞ්ඝ** නම්: භික්‍ෂුණී සඞ්ඝ තෙමේ කියනු ලැබේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**ගණො** නාම: සම්බහුලා භික්ඛුනියො වුච්චන්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**ගණ** නම්: බොහෝ මෙහෙණෝ කියනු ලැබෙත්."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**පුරිසො** නාම: මනුස්සපුරිසො. න යක්ඛො න පෙතො න තිරච්ඡානගතො විඤ්ඤූ පටිබලො දූසෙතුං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**පුරිස** නම්: මිනිස් පිරිම්නියෙකි. යකෙක් නො වෙයි. ප්‍රේතයෙක් නො වෙයි. තිරිසනෙක් නො වෙයි. දූෂණය කරන්නට දැනුමැති ප්‍රතිබලයෙකි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**සද්ධි**න්ති: එකතො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**සද්ධිං**: එක් වැ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**එකෙනෙකාති**: පුරිසො චෙව හොති භික්ඛුනී ච."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "**එකෙනෙකා**: පිරිම්නියෙක් ද වෙයි. මෙහෙණක් ද වේ."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1065"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "1065",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "‘‘Bhindā’’ti āṇāpeti, āpatti dukkaṭassa. Bhinne āpatti pācittiyassa. ‘‘Phālehī’’ti āṇāpeti, āpatti dukkaṭassa. Phālite āpatti pācittiyassa. ‘‘Dhovā’’ti āṇāpeti, āpatti dukkaṭassa. Dhovite (dhote (syā.)) āpatti pācittiyassa. ‘‘Ālimpā’’ti āṇāpeti, āpatti dukkaṭassa. Litte (ālitte (syā.)) āpatti pācittiyassa. ‘‘Bandhāhī’’ti āṇāpeti, āpatti dukkaṭassa. Baddhe āpatti pācittiyassa. ‘‘Mocehī’’ti āṇāpeti, āpatti dukkaṭassa. Mutte āpatti pācittiyassa."
+       ]
+      ]
+     ],
+     "pts": [
+      "4.0317"
+     ]
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "භින්දාති ආණාපෙති ආපත්ති දුක්කටස්ස. භින්නෙ ආපත්ති පාචිත්තියස්ස. ඵාලෙහීති ආණාපෙති ආපත්ති දුක්කටස්ස. ඵාලිතෙ ආපත්ති පාචිත්තියස්ස. ධොවාති ආණාපෙති ආපත්ති දුක්කටස්ස. ධොවිතෙ{1} ආපත්ති පාචිත්තියස්ස. ආලිම්පාති ආණාපෙති ආපත්ති දුක්කටස්ස. ලිත්තෙ{2} ආපත්ති පාචිත්තියස්ස. බන්ධාහීති ආණාපෙති ආපත්ති දුක්කටස්ස. බද්ධෙ ආපත්ති පාචිත්තියස්ස. මොචෙහීති ආණාපෙති ආපත්ති දුක්කටස්ස. මුත්තෙ ආපත්ති පාචිත්තියස්ස."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "‘බිඳුවයි’ අණ කෙරේ නම් දුකුළා ඇවැත් වෙයි. බුන් කල්හි පචිති ඇවැත් වෙයි. ‘පළව’යි යි අණ කෙරේ නම් දුකුළා ඇවැත් වෙයි. පැළුණු කල්හි පචිති ඇවැත් වෙයි. ‘දොවව’යි යි අණ කෙරේ නම් දුකුළා ඇවැත් වෙයි. දෙවූ කල්හි පචිති ඇවැත් වෙයි. ‘ආලේපනය කරව’යි. අණ කෙරේ නම් දුකුළා ඇවැත් වෙයි. ආලේපනය කළ කල්හි පචිති ඇවැත් වෙයි. ‘බඳුව’ යි අණ කෙරේ නම් දුකුළා ඇවැත් වෙයි. බැඳි කල්හි පචිති ඇවැත් වෙයි. ‘මුදව’ යි අණ කෙරේ නම් දුකුළා ඇවැත් වෙයි. මිදුණු කල්හි පචිති ඇවැත් වේ."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "1066"
+   ],
+   "likeness": [
+    0.93
+   ],
+   "edges": [
+    1.0,
+    0.82
+   ],
+   "cst": [
+    {
+     "label": "1066",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Anāpatti apaloketvā bhedāpeti vā phālāpeti vā dhovāpeti vā ālimpāpeti vā bandhāpeti vā mocāpeti vā, yā kāci viññū dutiyikā (yā kāci viññū dutiyā (syā.), yo koci viññū dutiyo (ka.)) hoti, ummattikāya, ādikammikāyāti."
+       ]
+      ],
+      [
+       [
+        "centre",
+        "Dasamasikkhāpadaṃ niṭṭhitaṃ."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "**අනාපත්ති**: අපලොකෙත්වා භෙදාපෙති වා ඵාලාපෙති වා ධොවාපෙති වා ආලිම්පාපෙති වා බන්ධාපෙති වා මොචාපෙති වා, යා කාචි විඤ්ඤූ දුතියිකා{3} හොති, උම්මත්තිකාය -පෙ- ආදිකම්මිකායාති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "පිළිවිසැ බිඳුවා නම්, හෝ පළවා නම් හෝ දොවවා නම් හෝ ආලේප කරවා නම් හෝ බඳවා නම් හෝ මුදවා නම් හෝ යම්කිසි නුවණැති දෙවැන්නක් වේ නම් ඇවැත් නැත. උම්මත්තිකාවට … ආදිකම්මිකාවට ඇවැත් නැති."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "දසමසික්ඛාපදං."
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "දසවන සිකපද යි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  }
+ ],
+ "end": {
+  "pali": [
+   "Ārāmavaggo chaṭṭho."
+  ],
+  "apz": [],
+  "bjt": [
+   {
+    "type": "centered",
+    "text": "ෂෂ්ඨ ආරාම වර්‍ග යි."
+   },
+   {
+    "type": "unindented",
+    "text": "**එහි උද්දානය:**"
+   },
+   {
+    "type": "paragraph",
+    "text": "ආරාම යැ අක්කෝස යැ චණ්ඩිකත යැ භුඤ්ජන යැ කුලමච්ඡරී යැ වස්ස යැ පවාරණ යැ ඕවාද යැ ද්වෙ ධම්ම යැ පාසාඛයෙන් දැ යි වර්‍ගය වේ."
+   }
+  ],
+  "bjt_notes": []
+ },
+ "report": {
+  "joined": [],
+  "low": [
+   [
+    [
+     "1033"
+    ],
+    [
+     0.97
+    ],
+    [
+     0.2,
+     1.0
+    ]
+   ],
+   [
+    [
+     "1037"
+    ],
+    [
+     0.96
+    ],
+    [
+     0.2,
+     1.0
+    ]
+   ],
+   [
+    [
+     "1040"
+    ],
+    [
+     0.46
+    ],
+    [
+     0.07,
+     1.0
+    ]
+   ],
+   [
+    [
+     "1042"
+    ],
+    [
+     0.96
+    ],
+    [
+     0.2,
+     1.0
+    ]
+   ],
+   [
+    [
+     "1046"
+    ],
+    [
+     0.93
+    ],
+    [
+     0.2,
+     1.0
+    ]
+   ],
+   [
+    [
+     "1050"
+    ],
+    [
+     0.91
+    ],
+    [
+     0.2,
+     1.0
+    ]
+   ],
+   [
+    [
+     "1058"
+    ],
+    [
+     0.93
+    ],
+    [
+     0.2,
+     1.0
+    ]
+   ],
+   [
+    [
+     "1062"
+    ],
+    [
+     0.95
+    ],
+    [
+     0.2,
+     1.0
+    ]
+   ]
+  ]
+ }
+}

@@ -168,3 +168,51 @@ divided rows of page 4 looked at. Page 1's data unchanged by the tool change.
 notes or guides yet); merging can wait until the book is finished.
 
 **Next.** `bhi`, step `text`, part 2: pages 8–13.
+
+## 2026-12-08 — Bhikkhunīvibhaṅga: text, part 2 (pages 8–13 built)
+
+**Sources.** tipitaka-xml 6e7f625, tipitaka.lk 8961e64 (unchanged). The data of pages 1–7 regenerated: no change
+(also after the tool change below).
+
+**Built.** `site/bhi/vagga-8.html` … `vagga-13.html`: the Pācittiya's Cittāgāra-, Ārāma-, Gabbhinī-, Kumārībhūta- and
+Chattupāhanavagga (§977–1020, 44 rows; §1021–1066, 46; §1067–1118, 52; §1119–1177, 59; §1178–1227, 50, with the
+kaṇḍa's closing lines) and the Pāṭidesanīyakaṇḍa (§1228–1239, 12 rows), every paragraph a row of its own, with the
+computed ledes; contents and home page.
+
+**Tool change.** Buddha Jayanthi gives the Chattupāhanavagga's rules 8–10 one centred id, "4. 9. 8-10.", which the
+id pattern did not know, so it stood as a line at the end of §1209's row; `bjt_vin.ID` and `check_site.ID` now take a
+range in an id's last place (not shown, as the other ids).
+
+**Every flagged row read in both Pāli texts** (`tools/align_view.py`; recorded in `tools/tr_spec.py`):
+- 44 first rows of a rule flagged at the opening only (pages 8–12): each opening read; Buddha Jayanthi's
+  "සාවත්ථිනිදානං –" for CST's written-out frame, the same story from "Tena kho pana samayena …", the row before
+  ending with the rule's closing line in both (`tr_spec.SN`).
+- Page 9 §1040 (0.46): CST's paragraph opens with three sentences on perception ("nimantite nimantitasaññā …") that
+  Buddha Jayanthi has only in its footnote to the entry before, as of the Burmese edition ("– මඡසං"); its entry is
+  the paragraph's second part. Rightly lined up; a note under the row.
+- Page 10 §1090 (0.53): read whole; the same story sentence by sentence. The low figure is the measure's, on a text
+  that repeats a long list three times.
+- Page 11 §1177 (0.69): the same non-offence clause; in Buddha Jayanthi's Pāli the words "ekaṃ vassaṃ" stand after
+  "ummattikāya" (TLK-002).
+- Page 12 §1197, §1213: the non-offence clauses ("-pe-" in Buddha Jayanthi, closing lines without "niṭṭhitaṃ").
+  §1211 (opening 0.55): the rule itself; CST has "(sikkhamānāya…pe… sāmaṇeriyā…pe…)" in round brackets of its own,
+  which the measure leaves out as it does variant notes.
+- Page 13 §1237 (ending 0.5): Buddha Jayanthi's last Pāli entry of the row ends with §1238's first sentence, which
+  stands again at the head of its next entry; its Sinhala has the sentence once (TLK-001). No note: the page shows
+  the Sinhala, which is one to one.
+- Also looked at, though not flagged (likeness below 0.86 or an edge below 0.8, 15 rows): 13 non-offence clauses
+  with the rule's closing line (as above; §1157 Buddha Jayanthi without "āpadāsu"); §1028 (Buddha Jayanthi's frame
+  "mahāvane viharati kūṭāgārasālāyaṃ" without "vesāliyaṃ": shown as given, not logged, since its Pāli is not on the
+  page and the printed edition was not seen); §1223 (TLK-003).
+
+**Checks.** `check_site` BAD 0 (18 pages). `plant_test --pages=bhi:8,bhi:9,bhi:12,bhi:13`: 44 of 44 planted errors
+caught. Playwright, pages 8, 9, 12, 13 at 1280 and 390 px: no horizontal overflow; the note under §1040 looked at.
+
+**New source errors.** TLK-001 (§1237: a sentence twice in Buddha Jayanthi's Pāli), TLK-002 (§1177: "ekaṃ vassaṃ"
+out of place in its Pāli), TLK-003 (§1223: its Pāli closing line "දසමසික්ඛාපදං." for the twelfth rule; its Sinhala
+says twelfth). All three are in the Pāli of `vp-pct-2-4.json`, which the pages do not show; `data/source_errors/
+tipitaka.lk.json` is new.
+
+**For the owner.** Nothing to decide. Pages 2–13 are on `autopilot` with their texts only.
+
+**Next.** `bhi`, step `text`, part 3: pages 14–15; then the hand-written parts.

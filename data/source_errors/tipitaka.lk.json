@@ -1,0 +1,55 @@
+{
+ "errors": [
+  {
+   "id": "TLK-001",
+   "book": "bhi",
+   "cst": "1237",
+   "file": "public/static/text/vp-pct-2-4.json",
+   "where": "Bhikkhunīvibhaṅga, Pāṭidesanīyakaṇḍa, the second rule (Buddha Jayanthi’s paragraph 4, its Pāli): the entry that ends the offences for asking, before the entry of the three cases of perception",
+   "given": "අගිලානා අත්තනො අත්ථාය විඤ්ඤාපෙති පයොගෙ දුක්කටං. පටිලාභෙන භුඤ්ජිස්සාමීති පටිගණ්හාති ආපත්ති දුක්කටස්ස. අජ්ඣොහාරෙ අජ්ඣොහාරෙ ආපත්ති පාටිදෙසනීයස්ස. අගිලානා අගිලානසඤ්ඤා දධිං විඤ්ඤාපෙත්වා භුඤ්ජති ආපත්ති පාටිදෙසනීයස්ස.",
+   "expected": "The entry should end at “… අජ්ඣොහාරෙ අජ්ඣොහාරෙ ආපත්ති පාටිදෙසනීයස්ස.”: its last sentence, “අගිලානා අගිලානසඤ්ඤා දධිං විඤ්ඤාපෙත්වා භුඤ්ජති ආපත්ති පාටිදෙසනීයස්ස.”, is the first sentence of the next Pāli entry, where it stands again; the Sinhala of this entry does not translate it and the Sinhala of the next has it once. A reading: the printed edition was not seen.",
+   "note": "Not shown on the page (the page shows Buddha Jayanthi’s Sinhala, which has the sentence once); the row of §1237 is lined up with this entry as given.",
+   "check": {
+    "count": 1,
+    "text": "අජ්ඣොහාරෙ අජ්ඣොහාරෙ ආපත්ති පාටිදෙසනීයස්ස. අගිලානා අගිලානසඤ්ඤා දධිං විඤ්ඤාපෙත්වා භුඤ්ජති ආපත්ති පාටිදෙසනීයස්ස."
+   },
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "TLK-002",
+   "book": "bhi",
+   "cst": "1177",
+   "file": "public/static/text/vp-pct-2-4.json",
+   "where": "Bhikkhunīvibhaṅga, Pācittiyakaṇḍa, Kumārībhūtavagga, the thirteenth rule, the non-offence clause (its Pāli)",
+   "given": "**අනාපත්ති**: එකං වුට්ඨාපෙති, උම්මත්තිකාය එකං වස්සං -පෙ- ආදිකම්මිකායාති.",
+   "expected": "Probably “එකං වස්සං එකං වුට්ඨාපෙති, උම්මත්තිකාය -පෙ- ආදිකම්මිකායාති.”: the words “එකං වස්සං” stand after “උම්මත්තිකාය”, though the entry’s own Sinhala reads “එක්වසැ එකක උපසපන් කරවා නම් ඇවැත් නැත. උම්මත්තිකාවට ... ආදිකම්මිකාවට ඇවැත් නැති.” (CST reads “ekantarikaṃ ekaṃ vuṭṭhāpeti, ummattikāya, ādikammikāyāti”). A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given.",
+   "check": {
+    "count": 1,
+    "text": "එකං වුට්ඨාපෙති, උම්මත්තිකාය එකං වස්සං -පෙ- ආදිකම්මිකායාති."
+   },
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "TLK-003",
+   "book": "bhi",
+   "cst": "1223",
+   "file": "public/static/text/vp-pct-2-4.json",
+   "where": "Bhikkhunīvibhaṅga, Pācittiyakaṇḍa, Chattupāhanavagga, the twelfth rule’s closing line (its Pāli), the centred entry after the non-offence clause “… අනොදිස්ස ඔකාසං කාරාපෙත්වා යත්ථ කත්ථචි පුච්ඡති, උම්මත්තිකාය -පෙ- ආදිකම්මිකායාති.”: the 9th of the file’s 9 entries with this text",
+   "given": "දසමසික්ඛාපදං.",
+   "expected": "“ද්වාදසමසික්ඛාපදං.”: the rule is the vagga’s twelfth (its heading and the lines before and after, “එකාදසමසික්ඛාපදං.” and “තෙරසමසික්ඛාපදං.”), and the entry’s own Sinhala reads “දොළොස්වැනි ශික්‍ෂාපද යි.” (CST: “Dvādasamasikkhāpadaṃ niṭṭhitaṃ.”).",
+   "note": "Shown on the page as given.",
+   "check": {
+    "count": 9,
+    "text": "\"text\": \"දසමසික්ඛාපදං.\""
+   },
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  }
+ ]
+}

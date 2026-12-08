@@ -93,4 +93,75 @@ SPEC = {
             '952': 'Joined with §953 (bjt_join): BJT unit 47 holds §952’s last line (“nikkaḍḍhāpeyyāti …”) and the first three sentences of §953. Read 2026-12-08.',
             '953': 'See §952.',
         }},
+    # read 2026-12-08 (autopilot, text part 2) with tools/align_view.py, each row in both Pāli texts
+    ('bhi', 8): {
+        'read': {
+            '982': SN,
+            '986': SN,
+            '990': SN,
+            '994': SN,
+            '999': SN,
+            '1003': SN,
+            '1008': SN,
+            '1013': SN,
+            '1017': SN,
+        }},
+    ('bhi', 9): {
+        'notes': {'1040': {'cst': 'CST’s first three sentences here (“Nimantite nimantitasaññā … nimantite animantitasaññā … āpatti pācittiyassa”) are not in Buddha Jayanthi’s text: it gives them in its footnote to the paragraph before (§1039), as found in the Burmese Chaṭṭhasaṅgīti edition.'}},
+        'read': {
+            '1033': SN,
+            '1037': SN,
+            '1042': SN,
+            '1046': SN,
+            '1050': SN,
+            '1058': SN,
+            '1062': SN,
+            '1040': 'CST’s paragraph has two parts: the three sentences on perception (“nimantite nimantitasaññā … vematikā … animantitasaññā … āpatti pācittiyassa”) and “Yāmakālikaṃ sattāhakālikaṃ yāvajīvikaṃ … āpatti dukkaṭassa…pe…”. Buddha Jayanthi’s entry is the second part only (ending 1.0); it gives the three sentences in its footnote {*} to the entry before (§1039’s last), “– මඡසං”, as of the Burmese edition. Rightly lined up; a note on the row. Read 2026-12-08.',
+        }},
+    ('bhi', 10): {
+        'read': {
+            '1072': SN,
+            '1077': SN,
+            '1084': SN,
+            '1095': SN,
+            '1101': SN,
+            '1107': SN,
+            '1111': SN,
+            '1115': SN,
+            '1090': 'The rule’s first row, read whole in both texts: opening as the other rules’ (Buddha Jayanthi “සාවත්ථිනිදානං –” for CST’s frame), then the same story sentence by sentence to “… imaṃ sikkhāpadaṃ uddisantu” (spellings differ: gihigataṃ/gihīgataṃ, sarīsapa/siriṃsapa, anadhivāsaka-/anadhivāsika-; CST’s two variant notes). The low likeness (0.53) is the measure’s, on a text that repeats the list of hardships three times. Read 2026-12-08.',
+        }},
+    ('bhi', 11): {
+        'read': {
+            '1124': SN,
+            '1130': SN,
+            '1136': SN,
+            '1140': SN,
+            '1146': SN,
+            '1150': SN,
+            '1154': SN,
+            '1158': SN,
+            '1162': SN,
+            '1170': SN,
+            '1174': SN,
+            '1177': 'The same non-offence clause and closing line. CST “ekantarikaṃ ekaṃ vuṭṭhāpeti, ummattikāya, ādikammikāyāti”; Buddha Jayanthi “ekaṃ vuṭṭhāpeti, ummattikāya ekaṃ vassaṃ -pe- ādikammikāyāti” (the words “ekaṃ vassaṃ” after “ummattikāya”: TLK-002), closing line without “niṭṭhitaṃ”. Read 2026-12-08.',
+        }},
+    ('bhi', 12): {
+        'read': {
+            '1184': SN,
+            '1190': SN,
+            '1194': SN,
+            '1198': SN,
+            '1202': SN,
+            '1206': SN,
+            '1210': SN,
+            '1214': SN,
+            '1219': SN,
+            '1197': 'The same non-offence clause; Buddha Jayanthi has “-pe-” after “ummattikāya” and its closing line has no “niṭṭhitaṃ”. Read 2026-12-08.',
+            '1211': 'The rule itself, the same in both: CST puts “(sikkhamānāya…pe… sāmaṇeriyā…pe…)” in round brackets of its own, which the likeness measure leaves out as it does variant notes; Buddha Jayanthi has the words without brackets (“sikkhamānāya -pe- sāmaṇerāya -pe- gihīniyā”). Read 2026-12-08.',
+            '1213': 'The same non-offence clause (CST with a variant note in brackets); Buddha Jayanthi has “-pe-” after “ummattikāya”; closing line “Aṭṭhama navama dasama sikkhāpadāni” without “niṭṭhitāni”. Read 2026-12-08.',
+        }},
+    ('bhi', 13): {
+        'read': {
+            '1237': 'Ending only (0.5): Buddha Jayanthi’s last Pāli entry of the row ends with a sentence more, “Agilānā agilānasaññā dadhiṃ viññāpetvā bhuñjati āpatti pāṭidesanīyassa”, which is §1238’s first sentence and stands again at the head of its next entry; its Sinhala gives the sentence once, in the next entry (TLK-001). The entry cannot be divided, and the rest is one to one. No note on the row: the page shows Buddha Jayanthi’s Sinhala, which is one to one. Read 2026-12-08.',
+        }},
 }

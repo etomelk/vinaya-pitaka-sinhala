@@ -75,6 +75,13 @@ below).
   Jayanthi gives as a centred entry is left by the aligner in the row before it (centred entries are not measured);
   read, it gets its own row (page 4 §802–803, §806–807). `check_site` BAD 0 (12 pages), `plant_test` 44 of 44 on
   pages 2, 3, 4, 7; no overflow at 1280 and 390 px. No new source errors. Next: the text of pages 8–13.
+- **Bhikkhunīvibhaṅga: text, pages 8–13 done 2026-12-08** (autopilot): the Pācittiya's last five vaggas and the
+  Pāṭidesanīyakaṇḍa (§977–1239), every paragraph a row of its own, every flagged row read (`tools/tr_spec.py`): 44
+  rule openings (`SN`); §1040 (page 9): CST's three sentences on perception are only in Buddha Jayanthi's footnote, as
+  of the Burmese edition (a note under the row); §1090, 1177, 1197, 1211, 1213, 1237 the same text. Buddha Jayanthi's
+  id "4. 9. 8-10." (one id over three rules) is now read as an id (`bjt_vin.ID`, `check_site.ID`). `check_site` BAD 0
+  (18 pages), `plant_test` 44 of 44 on pages 8, 9, 12, 13; no overflow at 1280 and 390 px. TLK-001–003 logged (all in
+  Buddha Jayanthi's Pāli, which the pages do not show). Next: the text of pages 14–15.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -241,5 +248,5 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
 ## Next
 
 1. The owner merges `autopilot` into `main` when he wants its pages published.
-2. The autopilot: the Bhikkhunīvibhaṅga's text, pages 8–15 (pages 1–7 are built), and on through the sets.
-3. Source errors waiting: CST-001–003.
+2. The autopilot: the Bhikkhunīvibhaṅga's text, pages 14–15 (pages 1–13 are built), and on through the sets.
+3. Source errors waiting: CST-001–003, TLK-001–003.
