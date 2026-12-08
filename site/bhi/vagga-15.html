@@ -245,6 +245,59 @@ body.bd-off .bdd{display:none}
 
 .pane.bjt{display:block}.joinnote.bjt{display:block}
 h1,.sub{overflow-wrap:anywhere}
+
+h2.sec .bd-chip{font-size:11px;padding:4px 10px;min-height:26px;font-weight:400}
+.bd-chip{margin-left:auto;align-self:center;font-family:var(--f-latin);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);background:var(--surface);border:1px solid var(--accent);border-radius:999px;padding:5px 12px;min-height:30px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.bd-chip:hover{background:var(--accent-soft)}
+.bd-chip span{font:inherit;color:inherit;letter-spacing:inherit}
+.bd-chip .bd-arr::before{content:"▾"}
+.bd-chip[aria-expanded="true"] .bd-arr::before{content:"▴"}
+.bd{width:100%;box-sizing:border-box;margin:16px 0 4px;padding:22px 26px 14px;background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:0 4px 4px 0;font-family:var(--f-latin);color:var(--ink);font-size:16px;line-height:1.6}
+.bd[hidden]{display:none}
+.bd-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin-bottom:6px}
+.bd-kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.bd-title{font-size:20px;font-weight:600}
+.bd-draft{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8A5E08;background:var(--gold-soft);border:1px solid var(--gold);border-radius:999px;padding:0 9px}
+.bd h4{margin:18px 0 6px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:500}
+.bd h5{margin:0 0 6px;font-size:15px;font-weight:600;color:var(--accent)}
+.bd .bd-p,.bd-short p{margin:0}
+.bd-pali{font-family:var(--f-si);color:var(--muted);overflow-wrap:anywhere;display:inline-block;max-width:100%}
+.bd-items,.bd-readings{list-style:none;margin:0;padding:0}
+.bd-items li{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:0 10px;align-items:baseline;padding:4px 0;border-bottom:1px dotted var(--rule)}
+.bd-items li:last-child{border-bottom:0}
+.bd-n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.bd-n a{color:var(--accent);text-decoration:none;font-weight:600}
+.bd-n a:hover{text-decoration:underline}
+.bd-body{min-width:0}
+.bd-items .bd-t{margin-right:4px}
+.bd-flow{margin:0;padding-left:1.4em}
+.bd-flow li{padding:3px 0}
+.bd-flow li b{font-weight:600;margin-right:8px}
+.bd-flow .bd-t{margin-right:6px}
+.bd-gloss{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 32px}
+/* a meaning always starts in the meanings column: beside its key word when the word fits the word column, otherwise
+   on the next line (hanging indent). The script marks a row "wrap" when its word is wider than the column, measured on
+   the reader's screen (owner, 2026-10-25); a word breaks only if wider than the panel */
+.bd-gloss div{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;padding:3px 0 3px calc(7em + 10px);border-bottom:1px dotted var(--rule)}
+.bd-gloss dt{flex:0 0 auto;min-width:7em;max-width:calc(100% + 7em + 10px);margin-left:calc(-7em - 10px);overflow-wrap:anywhere;font-weight:600}
+.bd-gloss dd{flex:1 1 9em;margin:0;color:var(--muted)}
+.bd-gloss div.wrap dd{flex-basis:100%}
+.bd-short{background:var(--bg);border:1px solid var(--rule);border-radius:4px;padding:12px 16px}
+.bd-readings li{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;padding:3px 0}
+.bd .xb-type{font-family:var(--f-latin);font-size:12px;letter-spacing:.1em;text-transform:uppercase;border:1px solid currentColor;border-radius:999px;padding:0 8px}
+.bd .xb-reading{color:var(--accent)}
+.bd-cmp{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:0 20px}
+.bd-col{display:grid;grid-template-rows:subgrid;grid-row:span var(--r)}
+.bd-cell{padding:6px 0;border-top:1px dotted var(--rule)}
+.bd-cell .bd-lab{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+.bd-cell.bd-hl{color:var(--good)}
+.bd-cell.bd-hl .bd-t{font-weight:600}
+.bd-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;margin:18px 0 0;padding-top:10px;border-top:1px solid var(--rule);font-size:13px;font-style:italic;color:var(--faint)}
+.bd-close{font-family:var(--f-latin);font-style:normal;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);background:none;border:1px solid var(--rule);border-radius:999px;padding:4px 12px;min-height:30px;cursor:pointer}
+.bd-close:hover{border-color:var(--accent)}
+.row .bdwrap{grid-column:1 / -1}
+body.bd-off .bd-chip,body.bd-off .bd{display:none}
+@media (max-width:480px){.bd-en{display:none}.bd{padding:16px 14px 10px}.bd-items li{grid-template-columns:4.4em minmax(0,1fr)}.bd-gloss{grid-template-columns:1fr}.bd-cmp{display:block}.bd-col{display:block;margin-top:14px;padding:10px 14px;background:var(--bg);border:1px solid var(--rule);border-radius:4px}}
 </style>
 <style id="ux-nav">
 .site-bar .srch{gap:6px}
@@ -308,13 +361,52 @@ h1,.sub{overflow-wrap:anywhere}
     <p class="lede">The text announces the seven adhikaraṇasamathas in one paragraph, without occasion, word-analysis or cases. For the settling and stilling of legal issues (adhikaraṇa) whenever they arise, seven things are named: a verdict in the presence (sammukhāvinaya) is to be given, a verdict of mindfulness (sativinaya) is to be given, a verdict of one not deluded (amūḷhavinaya) is to be given, it is to be dealt with by admission (paṭiññāya kāretabbaṃ), then yebhuyyasikā, tassapāpiyasikā and tiṇavatthāraka (§1242). The closing formula says that the seven have been recited and asks three times whether the ladies are pure in them. The recitation is then summed up: the introduction, eight pārājikas, seventeen saṅghādisesas, thirty nissaggiya pācittiyas, one hundred and sixty-six pācittiyas, eight pāṭidesanīyas, the sekhiyas and the seven adhikaraṇasamathas; this much comes up for recitation every half-month, and all are to train in it united, in concord, without dispute.</p>
   </div>
   <nav class="tools" aria-label="Page">
-    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button>
+    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button><button type="button" id="bd-toggle" data-on="true">Hide English guides</button>
   </nav>
   
 </header>
 
 <div class="textlist" id="text">
 <!-- BEGIN TEXT -->
+<p class="bd0"><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">The seven adhikaraṇasamathas</strong></div>
+<h4>The main idea</h4><p class="bd-p">The text says that seven adhikaraṇasamatha rules come up for recitation, and then, in one sentence, states their purpose and names them: for the settling and stilling of adhikaraṇas whenever they have arisen, three are “to be given”, one says that it “is to be dealt with by admission”, and the last three are named only (§1242). The text names the seven and does not explain them.</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p1242">§1242</a></span><span class="bd-body"><span class="bd-t">The opening: “These seven adhikaraṇasamatha rules, ayyāyo, come up for recitation.”</span> <span class="bd-pali" lang="pi">ඉමෙ ඛො පනාය්‍යායො සත්ත අධිකරණසමථා</span></span></li>
+<li><span class="bd-n"><a href="#p1242">§1242</a></span><span class="bd-body"><span class="bd-t">The purpose: for the settling (samatha), for the stilling (vūpasama), of adhikaraṇas whenever they have arisen.</span> <span class="bd-pali" lang="pi">උප්පන්නුප්පන්නානං අධිකරණානං සමථාය වූපසමාය</span></span></li>
+<li><span class="bd-n"><a href="#p1242">§1242</a></span><span class="bd-body"><span class="bd-t">First: sammukhāvinaya is to be given.</span> <span class="bd-pali" lang="pi">සම්මුඛාවිනයො දාතබ්බො</span></span></li>
+<li><span class="bd-n"><a href="#p1242">§1242</a></span><span class="bd-body"><span class="bd-t">Second: sativinaya is to be given.</span> <span class="bd-pali" lang="pi">සතිවිනයො දාතබ්බො</span></span></li>
+<li><span class="bd-n"><a href="#p1242">§1242</a></span><span class="bd-body"><span class="bd-t">Third: amūḷhavinaya is to be given.</span> <span class="bd-pali" lang="pi">අමූළ්හවිනයො දාතබ්බො</span></span></li>
+<li><span class="bd-n"><a href="#p1242">§1242</a></span><span class="bd-body"><span class="bd-t">Fourth: it is to be dealt with by admission (paṭiññā).</span> <span class="bd-pali" lang="pi">පටිඤ්ඤාය කාරෙතබ්බං</span></span></li>
+<li><span class="bd-n"><a href="#p1242">§1242</a></span><span class="bd-body"><span class="bd-t">Fifth, sixth and seventh: yebhuyyasikā, tassapāpiyasikā, tiṇavatthāraka.</span> <span class="bd-pali" lang="pi">යෙභුය්‍යසිකා, තස්සපාපියසිකා</span></span></li>
+</ul>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>The opening</b><span class="bd-t">Seven adhikaraṇasamatha rules come up for recitation (§1242).</span> <span class="bd-pali" lang="pi">ධම්මා උද්දෙසං ආගච්ඡන්ති</span></li>
+<li><b>The purpose</b><span class="bd-t">For settling and stilling adhikaraṇas whenever they have arisen (§1242).</span> <span class="bd-pali" lang="pi">සමථාය වූපසමාය</span></li>
+<li><b>Three to be given</b><span class="bd-t">Sammukhāvinaya, sativinaya, amūḷhavinaya (§1242).</span> <span class="bd-pali" lang="pi">සම්මුඛාවිනයො දාතබ්බො, සතිවිනයො දාතබ්බො, අමූළ්හවිනයො දාතබ්බො</span></li>
+<li><b>One to be dealt with</b><span class="bd-t">By admission (§1242).</span> <span class="bd-pali" lang="pi">පටිඤ්ඤාය කාරෙතබ්බං</span></li>
+<li><b>Three named</b><span class="bd-t">Yebhuyyasikā, tassapāpiyasikā, tiṇavatthāraka (§1242).</span> <span class="bd-pali" lang="pi">යෙභුය්‍යසිකා, තස්සපාපියසිකා</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">අධිකරණසමථ</span></dt><dd>way of settling of a dispute; method of resolving a legal issue</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උද්දෙස</span></dt><dd>recitation; chanting (lit. pointing up)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උප්පන්නුප්පන්න</span></dt><dd>whatever arisen; any appeared</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අධිකරණ</span></dt><dd>(vinaya) issue; legal action; disciplinary proceedings (lit. higher doing)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සමථ</span></dt><dd>(vinaya) settlement (of)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">වූපසම</span></dt><dd>(vinaya) settling; appeasement (of)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සම්මුඛාවිනය</span></dt><dd>(vinaya) verdict in the presence (of) (lit. with face leading out)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">දාතබ්බ</span></dt><dd>should be given; to be provided (lit. to be given)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සතිවිනය</span></dt><dd>(vinaya) settlement by mindfulness (lit. memory leading out)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අමූළ්හවිනය</span></dt><dd>(vinaya) verdict of past insanity; settlement by restored sanity (lit. not insane removal)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පටිඤ්ඤා</span></dt><dd>(vinaya) admission; acknowledgement</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කාරෙතබ්බ</span></dt><dd>(vinaya) should be made to do (by); should be dealt with (lit. to cause to be made)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">යෙභුය්‍යසිකා</span></dt><dd>majority vote (lit. according to whoever is more)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">තස්සපාපියසිකා</span></dt><dd>(vinaya) verdict of aggravated misconduct (lit. according to worse for him)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">තිණවත්ථාරක</span></dt><dd>(vinaya) covering with grass</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>Seven adhikaraṇasamathas are named for settling and stilling adhikaraṇas whenever they have arisen: sammukhāvinaya, sativinaya and amūḷhavinaya are “to be given”; it “is to be dealt with by admission”; and yebhuyyasikā, tassapāpiyasikā and tiṇavatthāraka are named. The text gives the names only.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row" id="p1242">
   <div class="gut"><a class="pn" href="#p1242" aria-label="Paragraph 1242">1242</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p class="ctr">ඉමෙ ඛො පනාය්‍යායො සත්ත අධිකරණසමථා</p><p class="ctr">ධම්මා උද්දෙසං ආගච්ඡන්ති.</p><p>උප්පන්නුප්පන්නානං අධිකරණානං සමථාය වූපසමාය සම්මුඛාවිනයො දාතබ්බො, සතිවිනයො දාතබ්බො, අමූළ්හවිනයො දාතබ්බො, පටිඤ්ඤාය කාරෙතබ්බං, යෙභුය්‍යසිකා, තස්සපාපියසිකා, තිණවත්ථාරකොති.</p></div>
@@ -367,6 +459,30 @@ h1,.sub{overflow-wrap:anywhere}
     var id=location.hash.slice(1);if(!id)return;var el=document.getElementById(id);
     if(el&&el.classList.contains("anc")){var r=el.closest(".row");if(r)r.classList.add("hit");}}
   window.addEventListener("hashchange",hit);hit();
+})();
+</script>
+<script>
+(function(){
+  var K="kn-bd-shown",chips=document.querySelectorAll(".bd-chip"),tog=document.getElementById("bd-toggle");
+  function panel(b){return document.getElementById(b.getAttribute("aria-controls"));}
+  function open(b,on){var s=panel(b);if(!s)return;b.setAttribute("aria-expanded",String(on));s.hidden=!on;}
+  chips.forEach(function(b){open(b,false);b.addEventListener("click",function(){open(b,b.getAttribute("aria-expanded")!=="true");});});
+  document.querySelectorAll(".bd-close").forEach(function(c){c.addEventListener("click",function(){
+    var id=c.getAttribute("aria-controls");chips.forEach(function(b){if(b.getAttribute("aria-controls")===id){open(b,false);b.focus();}});});});
+  if(tog){
+    function set(on){document.body.classList.toggle("bd-off",!on);tog.setAttribute("data-on",String(on));
+      tog.textContent=on?"Hide English guides":"Show English guides";if(!on)chips.forEach(function(b){open(b,false);});}
+    var v=true;try{v=localStorage.getItem(K)!=="0";}catch(e){}
+    set(v);
+    tog.addEventListener("click",function(){var on=tog.getAttribute("data-on")!=="true";set(on);try{localStorage.setItem(K,on?"1":"0");}catch(e){}});
+  }
+  /* key words wider than the word column put their meaning on the next line, in the meanings column; measured when a
+     panel opens, when the fonts arrive and when the window changes size */
+  var gl=document.querySelectorAll(".bd-gloss dt");
+  function fit(dt){var m=parseFloat(getComputedStyle(dt).minWidth)||0,w=dt.getBoundingClientRect().width;
+    if(w>0)dt.parentNode.classList.toggle("wrap",w>m+1);}
+  if(window.ResizeObserver){var ro=new ResizeObserver(function(es){es.forEach(function(e){fit(e.target);});});
+    gl.forEach(function(d){ro.observe(d);});}else gl.forEach(fit);
 })();
 </script>
 <script id="ux-nav-js">

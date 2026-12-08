@@ -9,17 +9,10 @@
   "pv"
  ],
  "book": "bhi",
- "step": "guides",
- "part": 5,
- "next_pages": [
-  12,
-  13,
-  14,
-  15
- ],
+ "step": "maps",
+ "part": 1,
+ "next_pages": [],
  "status": "running",
- "note": "2026-12-08: guides, part 4 done: 23 guides for pages 10-11 (independent review; reviewed true; three part names changed; wording harmonised by the lead; check_site BAD 0; plant_test 22 of 22; no new source errors). 109 of 125 guides. Next: guides, part 5: pages 12-15 (16 guides; bd_vin.py dpd bhi first); then the maps (gen_maps.py bhi stops since page 2 was built: maps_bhi.WHO covers page 1 only; the first maps run also ports the mind map).",
- "lock": {
-  "since": "2026-12-08T09:11:59Z"
- }
+ "note": "2026-12-08: guides done: part 5, 16 guides for pages 12-15 (independent review; reviewed true; two part names changed; check_site BAD 0; plant_test 39 of 39; no new source errors). All 125 guides of the Bhikkhunīvibhaṅga are built; guides_in_progress removed. Next: the maps (gen_maps.py bhi stops since page 2 was built: maps_bhi.WHO covers page 1 only; extend maps_bhi.py to all 15 pages, port the mind map from the Khuddaka site, add mind-map.html to MAPS and the book's maps; independent review; Playwright with the full-screen views).",
+ "lock": null
 }

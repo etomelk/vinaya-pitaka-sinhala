@@ -141,6 +141,15 @@ below).
   years”, “the laying down of the responsibility (dhura)”. Three part names changed to the rules' own words (page
   10 g9; page 11 g8, g9). One `readings` entry (10 g9, “vuṭṭhāpitaṃ pavattiniṃ”). No new source errors;
   `cst.json` holds eight misprints twice (listed in the log), to be merged before reporting. Next: pages 12–15.
+- **Bhikkhunīvibhaṅga: guides done 2026-12-08** (autopilot): pages 12–15, 16 guides (the Chattupāhanavagga's
+  eleven, one per CST heading; the Pāṭidesanīya's two; the Sekhiya's two, one per numbered paragraph, titled by CST's
+  vagga headings; the Adhikaraṇasamathā's one, `g`, titled by the page's CST heading), drafted by three agents and
+  reviewed by four fresh ones (about 47 changes, all narrowings or alignments); **125 guides in all**,
+  `guides_in_progress` removed. Two part names changed to the rules' own words (page 12 g7, g8: “Having rubbing or
+  massaging done by …”; the causatives name no object). In the guides assatiyā is “through not remembering
+  (assatiyā)”; the edition's own abridgement of a rule in round brackets without sigla (§1211, §1236) is “in short”;
+  a guide makes no remark on the wording or grammar of the Pāli; page 15's guide only names the seven. No new source
+  errors. Next: the maps.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -307,6 +316,5 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
 ## Next
 
 1. The owner merges `autopilot` into `main` when he wants its pages published.
-2. The autopilot: the Bhikkhunīvibhaṅga's guides (pages 1–11 have theirs; pages 12–15 to come), then its maps, and
-   on through the sets.
+2. The autopilot: the Bhikkhunīvibhaṅga's maps (all 15 pages have their guides), then on through the sets.
 3. Source errors waiting: CST-001–027, TLK-001–003.

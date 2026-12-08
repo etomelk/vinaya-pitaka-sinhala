@@ -716,3 +716,79 @@ hand-written parts' runs and again by the guides' runs); they should be merged b
 run did not change them. The maps are still page 1's.
 
 **Next.** `bhi`, step `guides`, part 5: pages 12–15 (16 guides); then the maps.
+
+## 2026-12-08 — Bhikkhunīvibhaṅga: guides, part 5 (16 guides, pages 12–15; every page now has its guides)
+
+**Sources.** tipitaka-xml 6e7f625, tipitaka.lk 8961e64 (unchanged). The data of all 15 pages regenerated: no change.
+
+**Built.** 16 study guides: page 12 (the Chattupāhanavagga, §1178–1227, `data/breakdowns/bhi/12/g1`–`g11.json`, one
+per CST rule heading; g8 under the one heading of the eighth, ninth and tenth rules), page 13 (the Pāṭidesanīyakaṇḍa,
+§1228–1239, `13/g1`, `g2`; g2 under CST's one heading over the other seven rules), page 14 (the Sekhiyakaṇḍa,
+§1240–1241, `14/g1`, `g2`, one per numbered paragraph, titled by CST's vagga headings) and page 15 (the
+Adhikaraṇasamathā, §1242, `15/g.json`, titled by the page's CST heading), all `reviewed: true`. **All 125 guides of
+the book are done**; `BOOKS['bhi']['guides_in_progress']` removed, so `bd_vin.py check` now fails a unit without a
+guide. Drafted by three agents from `docs/GUIDE_BRIEF.md` against the reviewed guides of pages 8, 9 and 11, each in a
+private scratch directory, each reading its units' whole Pāli and the dictionary lists (parallel rules to one agent:
+12 g5–g6, g7–g8, g9–g10; 13 g1–g2). Each file passed `bd_vin.py checkfile`. No compare tables, no `readings`.
+
+**Independent reviews** (four fresh agents, `docs/REVIEW_BRIEF.md`, grouped across the drafters, each reading the
+whole Pāli of its units; none found an offence assigned to the wrong act; every change read by the lead):
+- Page 12 g1–g4, 5 changes: g1 §1181 “circle-bound (maṇḍalabaddha), rib-bound (salākabaddha)” (was “bound to the
+  circular rim, bound to the ribs”); §1183 “in the ārāma, in the vicinity of the ārāma” (no “or” in the Pāli) and the
+  inShort's exceptions kept apart; g3 one `pali` value was the Blessed One's rebuke beside the bhikkhunīs' complaint
+  (now the complaint's own words, §1190); glossary chinna trimmed.
+- Page 12 g5–g8, 13 changes: g6 the glossary's gandhavāsitaka replaced by vāsita “scented; perfumed”, and the
+  inShort gives §1204's definition as a definition; g7–g8 “have rubbing / massaging done by” for the causatives,
+  which name no object (was “have themselves / herself rubbed”), the rule's word parimaddāpeti given with its gloss
+  sambāhāpeti; g8 §1210 “After the first and after the second the text marks an abridgement” (the clause is written
+  out for all three).
+- Page 12 g9–g11 and page 13 g1, 9 changes: 12 g9 “without having asked leave (anapaloketvā)”; g10 anodissa's
+  meaning trimmed; g11 the saṅkaccika's definition in the text's two clauses, the mainIdea says the text assigns the
+  pācittiya at the enclosure or the upacāra (it does not define “entered”), “on a road”; 13 g1 “from those who have
+  invited … with her own means” (as page 3 g11–g12).
+- Page 13 g2, pages 14–15, about 20 changes: 13 g2's shared sentences aligned to g1, tela “oil”, the milk sentence
+  as §1237's one sentence; 14 g1 “letting it hang down” (the Pāli names no object), three remarks on the wording
+  deleted (“The sentence gives no number”, “The Pāli does not name the garment”, an inference from “saṃkhittaṃ”),
+  the glossary's parimaṇḍalaṃ (the indeclinable); 14 g2's inShort no longer lists two of the four stock persons; 15 g
+  four grammatical remarks deleted and four glossary meanings trimmed.
+- The lead, after the four reports and after reading §1210–1213, §1236 and §1242: the round brackets in §1211 and
+  §1236 (“(sikkhamānāya…pe… sāmaṇeriyā…pe…)”, “(telaṃ…pe… … khīraṃ…pe…)”) carry no sigla and are the edition's own
+  abridgement of the rule, so the guides say “in short” there and nothing of brackets; 13 g2 took g1's “from those
+  who have invited … with her own means”; assatiyā is “through not remembering (assatiyā)” on pages 12 and 14 alike
+  (14 g1, g2 had “when not mindful”); 15 g “it is to be dealt with by admission”, as the page's lede; 12 g6 the
+  glossary's vāsitaka removed (the dictionary has only the noun “perfumed powder”, the rule's analysis uses it of the
+  ground sesame); **two part names changed** in `data/divisions/bhi.json` (and the guides' `titleEnglish`): page 12
+  g7 “Having rubbing or massaging done by a bhikkhunī”, g8 “Having rubbing or massaging done by a sikkhamānā, a
+  sāmaṇerī or a householder woman” (were “Having herself rubbed or massaged by …”: the rules name no object).
+- Left as readings, for the owner if he wishes: §1178 dhāreti “use” (of sunshade and sandals); §1181 whether
+  maṇḍalabaddhaṃ, salākabaddhaṃ describe the leaf sunshade alone; §1187 the six vehicles left in Pāli; §1190
+  “vissaro me bhavissati” “there will be an outcry for me”, “Tassā rathikāya suttake chinne vippakiriyiṃsu” without
+  “her” or a named subject; §1192, 1196 kaṭūpaga and the five “-ūpago” words “what goes on the hip …”; §1200 vaṇṇaka
+  “colouring” (the glossary has the dictionary's “make-up …”); §1205 pakatipiññāka “ordinary ground sesame”; §1208,
+  1212 “rubbing” for ummaddāpeti and “massaging” for parimaddāpeti; §1212 gihinī “householder woman”; §1221
+  suttanta, vinaya, abhidhamma left in Pāli (abhidhamma not in the glossary); §1223 “yattha katthaci” “on anything
+  whatever”; §1224 “sundarā ayyāya thanudarā”; §1229 “whether it is bearable” for the two questions; §1237 “Maccho
+  nāma odako vuccati” “what is of the water is so called”, madhukatela “madhuka oil”; §1240 “the circle of the navel
+  and the circle of the knees”; §1241 “thale kato udakaṃ ottharati” “it is done on dry land and spreads over into
+  the water”; §1242 the glossary keeps the dictionary's meanings of the seven names (amūḷhavinaya “verdict of past
+  insanity”, yebhuyyasikā “majority vote”, tassapāpiyasikā “verdict of aggravated misconduct”), which say more than
+  the text, which only names them, and differ in wording from the page's lede; the items number the seven “First …
+  Seventh” in the text's order; the page-12 summary (`src/bhi/vagga-12.json`) still says “being massaged”.
+
+**Checks.** `bd_vin.py check bhi` 0 problems (125 guides, none pending); `check_site` BAD 0 (20 pages);
+`plant_test --pages=bhi:12,bhi:13,bhi:14,bhi:15` 39 of 39 planted errors caught; Playwright, pages 12–15 at 1280 and
+390 px with every guide opened (11, 2, 2 and 1 panels): no horizontal overflow; page 15's guide looked at on a phone.
+The credits page already has its dictionary section.
+
+**New source errors.** None. Noticed and not logged (punctuation, spacing and quotation marks only): §1184, 1190
+“appicchā…pe. … tā” (a full stop inside the mark); §1190 “dhāretī’’ti” a closing mark without an opening one; §1194 a
+space before “…pe…”; §1210 the bhikkhunīs' complaint without marks; §1228 “chabbaggiyā, bhikkhuniyo” a comma; §1229,
+1235 double marks inside double marks; §1230 no comma before “taṃ paṭidesemī”; §1234 “evañca pana bhikkhave” without
+a comma; §1236 “bhuñjeyya , paṭidesetabbaṃ” a space before the comma; §1238 “Gilānā gilānasaññā anāpatti” without a
+comma. Spellings left unjudged: §1197 “ābādhapaccayā” beside §1193's “ābādhappaccayā” (both are dictionary forms);
+§1240 the singular participle “olambentī” with the plural “bhikkhuniyo … nivāsenti”.
+
+**For the owner.** Nothing to decide. The maps are still page 1's; the next run builds the book's maps, after which
+the Bhikkhunīvibhaṅga is finished and can be merged into `main`.
+
+**Next.** `bhi`, step `maps` (extend `tools/maps_bhi.py` to all 15 pages; port the mind map).

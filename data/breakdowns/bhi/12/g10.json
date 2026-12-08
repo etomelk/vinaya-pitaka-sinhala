@@ -1,0 +1,156 @@
+{
+ "id": "12-g10",
+ "book": "bhi",
+ "page": 12,
+ "section": "g10",
+ "paras": [
+  "1219",
+  "1223"
+ ],
+ "title": "12. Dvādasamasikkhāpadaṃ",
+ "titleEnglish": "Asking a question of a bhikkhu who has not given leave",
+ "reviewed": true,
+ "mainIdea": "Bhikkhunīs ask a question of a bhikkhu who has not given leave, and the bhikkhus complain (§1219). The rule makes it a pācittiya for a bhikkhunī to ask a question of a bhikkhu who has not given leave (§1220). The word-analysis explains the words and gives three cases of leave obtained for one thing and a question asked on another (§1221); §1222 grades the cases by perception, and §1223 lists what is no offence.",
+ "items": [
+  {
+   "text": "The Blessed One is staying at Sāvatthī, in the Jeta Grove. Bhikkhunīs ask a question of a bhikkhu who has not given leave (anokāsakata).",
+   "pali": "bhikkhuniyo anokāsakataṃ bhikkhuṃ pañhaṃ pucchanti",
+   "paras": "1219"
+  },
+  {
+   "text": "The bhikkhus complain: how can bhikkhunīs ask a question of a bhikkhu who has not given leave! The Blessed One asks whether it is true, rebukes it, and has the rule recited. The text gives the stock passages in short.",
+   "pali": "Bhikkhū ujjhāyanti khiyyanti vipācenti",
+   "paras": "1219"
+  },
+  {
+   "text": "The rule: whatever bhikkhunī should ask a question of a bhikkhu who has not given leave commits a pācittiya.",
+   "pali": "Yā pana bhikkhunī anokāsakataṃ bhikkhuṃ pañhaṃ puccheyya",
+   "paras": "1220"
+  },
+  {
+   "text": "“Whatever”, “bhikkhunī”: the text gives the stock explanations in short. “Who has not given leave” (anokāsakata): without asking (anāpucchā). “A bhikkhu”: one who is ordained (upasampanna).",
+   "pali": "Anokāsakatanti anāpucchā. Bhikkhunti upasampannaṃ",
+   "paras": "1221"
+  },
+  {
+   "text": "“Should ask a question”: having had leave given for the suttanta, she asks about the vinaya or the abhidhamma: a pācittiya.",
+   "pali": "suttante okāsaṃ kārāpetvā vinayaṃ vā abhidhammaṃ vā pucchati, āpatti pācittiyassa",
+   "paras": "1221"
+  },
+  {
+   "text": "Having had leave given for the vinaya, she asks about the suttanta or the abhidhamma: a pācittiya. Having had leave given for the abhidhamma, she asks about the suttanta or the vinaya: a pācittiya.",
+   "pali": "Abhidhamme okāsaṃ kārāpetvā suttantaṃ vā vinayaṃ vā pucchati, āpatti pācittiyassa",
+   "paras": "1221"
+  },
+  {
+   "text": "When it has not been asked (anāpucchite): she asks a question perceiving it as not asked, a pācittiya; she asks in doubt, a pācittiya; she asks perceiving it as asked, a pācittiya.",
+   "pali": "Anāpucchite āpucchitasaññā pañhaṃ pucchati, āpatti pācittiyassa",
+   "paras": "1222"
+  },
+  {
+   "text": "When it has been asked (āpucchite): perceiving it as not asked, a dukkaṭa; in doubt, a dukkaṭa; perceiving it as asked, no offence.",
+   "pali": "Āpucchite vematikā, āpatti dukkaṭassa. Āpucchite āpucchitasaññā, anāpatti",
+   "paras": "1222"
+  },
+  {
+   "text": "No offence: she asks having had leave given; having had leave given without specifying (anodissa), she asks on anything whatever (yattha katthaci); for one who is insane, and for the first offender.",
+   "pali": "Anāpatti okāsaṃ kārāpetvā pucchati, anodissa okāsaṃ kārāpetvā yattha katthaci pucchati",
+   "paras": "1223"
+  }
+ ],
+ "flow": [
+  {
+   "step": "The occasion",
+   "text": "Bhikkhunīs ask a question of a bhikkhu who has not given leave (§1219).",
+   "pali": "anokāsakataṃ bhikkhuṃ pañhaṃ pucchanti"
+  },
+  {
+   "step": "The complaint",
+   "text": "The bhikkhus, then the Blessed One’s rebuke (§1219).",
+   "pali": "Vigarahi buddho bhagavā"
+  },
+  {
+   "step": "The rule",
+   "text": "Asking a question of a bhikkhu who has not given leave (§1220).",
+   "pali": "anokāsakataṃ bhikkhuṃ pañhaṃ puccheyya"
+  },
+  {
+   "step": "The words",
+   "text": "“Who has not given leave”, “a bhikkhu”; leave for one of suttanta, vinaya and abhidhamma and a question on another (§1221).",
+   "pali": "Vinaye okāsaṃ kārāpetvā suttantaṃ vā abhidhammaṃ vā pucchati"
+  },
+  {
+   "step": "The cases",
+   "text": "Not asked: a pācittiya in all three perceptions. Asked: two dukkaṭas and no offence (§1222).",
+   "pali": "Āpucchite anāpucchitasaññā, āpatti dukkaṭassa"
+  },
+  {
+   "step": "No offence",
+   "text": "The exceptions (§1223).",
+   "pali": "Anāpatti okāsaṃ kārāpetvā pucchati"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "anokāsakata",
+   "meaning": "not given permission; not allowed (lit. not made space)"
+  },
+  {
+   "pali": "pañha",
+   "meaning": "question; enquiry"
+  },
+  {
+   "pali": "pucchati",
+   "meaning": "asks; enquires; questions (somebody about)"
+  },
+  {
+   "pali": "okāsa",
+   "meaning": "permission; consent"
+  },
+  {
+   "pali": "kārāpetvā",
+   "meaning": "having caused to do"
+  },
+  {
+   "pali": "suttanta",
+   "meaning": "discourse; teaching; instruction"
+  },
+  {
+   "pali": "vinaya",
+   "meaning": "monastic law; code of monastic disciplinary rules (lit. leading out)"
+  },
+  {
+   "pali": "anodissa",
+   "meaning": "not specially; not particularly (lit. not pointing down)"
+  },
+  {
+   "pali": "anāpucchā",
+   "meaning": "having not asked permission; having not informed (somebody about)"
+  },
+  {
+   "pali": "anāpucchita",
+   "meaning": "not asked for permission; not taken leave"
+  },
+  {
+   "pali": "āpucchita",
+   "meaning": "asked for permission; taken leave"
+  },
+  {
+   "pali": "anāpucchitasañña",
+   "meaning": "perceiving as not having asked permission; regarding (oneself) as not having taken leave"
+  },
+  {
+   "pali": "āpucchitasañña",
+   "meaning": "perceiving as having asked permission; regarding (oneself) as having taken leave"
+  },
+  {
+   "pali": "vematika",
+   "meaning": "doubtful; unsure; uncertain (lit. thinking apart)"
+  },
+  {
+   "pali": "upasampanna",
+   "meaning": "(vinaya) ordained as a monastic (lit. gone near together)"
+  }
+ ],
+ "inShort": "A bhikkhunī who asks a question of a bhikkhu who has not given leave commits a pācittiya, whether she perceives it as not asked, is in doubt, or perceives it as asked; so too when leave was given for one of suttanta, vinaya and abhidhamma and she asks on another. When it has been asked, perceiving it as not asked or being in doubt is a dukkaṭa. There is no offence when she asks having had leave given, or, with leave given without specifying, asks on anything whatever; for one who is insane, and for the first offender."
+}
