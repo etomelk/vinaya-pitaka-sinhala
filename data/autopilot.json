@@ -10,18 +10,19 @@
  ],
  "book": "prj",
  "step": "guides",
- "part": 2,
+ "part": 3,
  "next_pages": [
-  4,
-  5,
-  6,
-  7,
-  8,
-  9
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18
  ],
  "status": "running",
- "note": "2026-12-08: prj guides part 1 done: data/divisions/prj.json drawn for all 22 pages (109 guides; pages 2–18 above about 1,200 words divided at their own turns, pages 8, 9, 12, 14–17 one guide g, pages 19–22 one per rule), guides_in_progress set; 26 guides for pages 1–3, drafted by five agents and reviewed by five fresh ones; CST-131–132 logged; check_site BAD 0 (60 pages), plant_test 22 of 22. Next: guides part 2, pages 4–9 (27 guides; bd_vin.py dpd prj 4 5 6 7 8 9 first). Note: checkfile wants a unit's `title` to be CST's section subhead where the unit falls under one (Sudinnabhāṇavāro, Vinītavatthu …), else the rule's heading.",
- "lock": {
-  "since": "2026-12-08T21:42:02Z"
- }
+ "note": "2026-12-08: prj guides part 2 done: 27 guides for pages 4–9 (the third and fourth pārājika, the Sukkavissaṭṭhi, Kāyasaṃsagga, Duṭṭhullavācā, Attakāmapāricariya), drafted by six agents and reviewed by six fresh ones; five part names changed (page 4 g3, page 5 g4–g5, page 7 g1, g3); check_site BAD 0 (60 pages), plant_test 21 of 21. Next: guides part 3, pages 10–18 (24 guides; bd_vin.py dpd prj 10 … 18 first).",
+ "lock": null
 }

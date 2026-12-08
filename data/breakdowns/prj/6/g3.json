@@ -1,0 +1,308 @@
+{
+ "id": "6-g3",
+ "book": "prj",
+ "page": 6,
+ "section": "g3",
+ "paras": [
+  "244",
+  "262"
+ ],
+ "title": "1. Sukkavissaṭṭhisikkhāpadaṃ",
+ "titleEnglish": "The ten colours; intending one and emitting another; the non-offences",
+ "reviewed": true,
+ "mainIdea": "The ten colours are combined as the purposes were: two at a time, three at a time and on to all ten, each a saṅghādisesa (§244–247); then purposes and colours together, increasing on both sides up to all ten of each (§248). Next, one who intends “I shall emit blue” and emits another colour commits a saṅghādisesa, and so on through every pair of colours (§249–261). Finally the grading by intending, making an effort and emitting: all three a saṅghādisesa, the first two without emission a thullaccaya, the rest no offence; and the non-offences (§262). The paragraph closes with the summary verse of the cases decided.",
+ "items": [
+  {
+   "text": "Blue with yellow, blue with red … blue with ghee-coloured: one intends, makes an effort, it is emitted: a saṅghādisesa (mostly in short).",
+   "pali": "Nīlañca pītakañca ceteti upakkamati muccati, āpatti saṅghādisesassa",
+   "paras": "244"
+  },
+  {
+   "text": "Yellow with each colour after it, then with blue: a saṅghādisesa each.",
+   "pali": "Pītakañca nīlañca ceteti upakkamati muccati",
+   "paras": "245"
+  },
+  {
+   "text": "So on for red to ghee-coloured, each with the colours after it and then those before it: a saṅghādisesa each. Then three colours at a time, given in short; three to nine roots “to be expanded in the same way”.",
+   "pali": "Sappivaṇṇañca dadhivaṇṇañca ceteti upakkamati muccati, āpatti saṅghādisesassa",
+   "paras": "246"
+  },
+  {
+   "text": "All ten colours together: one intends, makes an effort, it is emitted: a saṅghādisesa.",
+   "pali": "Nīlañca pītakañca lohitakañca odātañca takkavaṇṇañca dakavaṇṇañca telavaṇṇañca khīravaṇṇañca dadhivaṇṇañca sappivaṇṇañca ceteti upakkamati muccati",
+   "paras": "247"
+  },
+  {
+   "text": "The mixed wheel: health with blue; health and pleasure with blue and yellow; health, pleasure and medicine with blue, yellow and red; “increasing on both sides” in the same way, up to all ten purposes with all ten colours: a saṅghādisesa each.",
+   "pali": "Ubhato vaḍḍhakaṃ evameva vaḍḍhetabbaṃ",
+   "paras": "248"
+  },
+  {
+   "text": "Intending “I shall emit blue”, one makes an effort and yellow is emitted: a saṅghādisesa; so too red … ghee-coloured (mostly in short).",
+   "pali": "Nīlaṃ mocessāmīti ceteti upakkamati pītakaṃ muccati, āpatti saṅghādisesassa",
+   "paras": "249"
+  },
+  {
+   "text": "Intending yellow, red is emitted, and so on (in short) to blue: a saṅghādisesa; the rest of this wheel is given in short (“Baddhacakkamūlaṃ saṃkhittaṃ”). Intending ghee-coloured, blue … curd-coloured is emitted: a saṅghādisesa; so ends the “belly wheel”.",
+   "pali": "Sappivaṇṇaṃ mocessāmīti ceteti upakkamati nīlaṃ muccati, āpatti saṅghādisesassa",
+   "paras": "250–251"
+  },
+  {
+   "text": "The back wheel, in ten goings: in each, one intends each of the other nine colours in turn and one colour is emitted (blue in the first going, yellow in the second … ghee-coloured in the tenth): a saṅghādisesa each.",
+   "pali": "Pītakaṃ mocessāmīti ceteti upakkamati nīlaṃ muccati, āpatti saṅghādisesassa",
+   "paras": "252–261"
+  },
+  {
+   "text": "The grading: intends, makes an effort, it is emitted: a saṅghādisesa. Intends, makes an effort, it is not emitted: a thullaccaya. Intends, makes no effort, it is emitted, or is not: no offence. Does not intend, whether or not one makes an effort and whether or not it is emitted: no offence.",
+   "pali": "Ceteti upakkamati na muccati, āpatti thullaccayassa",
+   "paras": "262"
+  },
+  {
+   "text": "No offence: in a dream; for one not intending to emit; for the insane, the deranged in mind, one overcome by pain, the first offender.",
+   "pali": "Anāpatti supinantena, namocanādhippāyassa, ummattakassa, khittacittassa, vedanāṭṭassa",
+   "paras": "262"
+  },
+  {
+   "text": "The summary verse of the cases decided (“Vinītavatthuuddānagāthā”): dream, excrement, urine, thought, hot water, medicine, scratching, the road … sand, mud, sprinkling, the bed, the thumb.",
+   "pali": "Supinoccārapassāvo, vitakkuṇhodakena ca",
+   "paras": "262"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Intends",
+   "Makes an effort",
+   "Emitted",
+   "Ruling"
+  ],
+  "rows": [
+   {
+    "label": "1",
+    "cells": [
+     {
+      "text": "yes"
+     },
+     {
+      "text": "yes"
+     },
+     {
+      "text": "yes"
+     },
+     {
+      "text": "saṅghādisesa",
+      "pali": "Ceteti upakkamati muccati, āpatti saṅghādisesassa",
+      "highlight": true
+     }
+    ]
+   },
+   {
+    "label": "2",
+    "cells": [
+     {
+      "text": "yes"
+     },
+     {
+      "text": "yes"
+     },
+     {
+      "text": "no"
+     },
+     {
+      "text": "thullaccaya",
+      "pali": "Ceteti upakkamati na muccati, āpatti thullaccayassa"
+     }
+    ]
+   },
+   {
+    "label": "3",
+    "cells": [
+     {
+      "text": "yes"
+     },
+     {
+      "text": "no"
+     },
+     {
+      "text": "yes"
+     },
+     {
+      "text": "no offence"
+     }
+    ]
+   },
+   {
+    "label": "4",
+    "cells": [
+     {
+      "text": "yes"
+     },
+     {
+      "text": "no"
+     },
+     {
+      "text": "no"
+     },
+     {
+      "text": "no offence"
+     }
+    ]
+   },
+   {
+    "label": "5",
+    "cells": [
+     {
+      "text": "no"
+     },
+     {
+      "text": "yes"
+     },
+     {
+      "text": "yes"
+     },
+     {
+      "text": "no offence"
+     }
+    ]
+   },
+   {
+    "label": "6",
+    "cells": [
+     {
+      "text": "no"
+     },
+     {
+      "text": "yes"
+     },
+     {
+      "text": "no"
+     },
+     {
+      "text": "no offence"
+     }
+    ]
+   },
+   {
+    "label": "7",
+    "cells": [
+     {
+      "text": "no"
+     },
+     {
+      "text": "no"
+     },
+     {
+      "text": "yes"
+     },
+     {
+      "text": "no offence"
+     }
+    ]
+   },
+   {
+    "label": "8",
+    "cells": [
+     {
+      "text": "no"
+     },
+     {
+      "text": "no"
+     },
+     {
+      "text": "no"
+     },
+     {
+      "text": "no offence",
+      "pali": "Na ceteti na upakkamati na muccati, anāpatti"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Colours combined",
+   "text": "Two, three … all ten colours: a saṅghādisesa (§244–247).",
+   "pali": "Ekamūlakassa khaṇḍacakkaṃ niṭṭhitaṃ"
+  },
+  {
+   "step": "Mixed",
+   "text": "Purposes and colours together, up to all ten of each (§248).",
+   "pali": "Missakacakkaṃ niṭṭhitaṃ"
+  },
+  {
+   "step": "One meant, another emitted",
+   "text": "Intending one colour, another emitted: a saṅghādisesa (§249–251).",
+   "pali": "Kucchicakkaṃ niṭṭhitaṃ"
+  },
+  {
+   "step": "The back wheel",
+   "text": "Ten goings through every pair (§252–261).",
+   "pali": "Piṭṭhicakkaṃ niṭṭhitaṃ"
+  },
+  {
+   "step": "The grading",
+   "text": "Saṅghādisesa, thullaccaya, or no offence (§262).",
+   "pali": "Ceteti na upakkamati muccati, anāpatti"
+  },
+  {
+   "step": "Non-offences",
+   "text": "Dream, not intending to emit, the insane and the others (§262).",
+   "pali": "Anāpatti supinantena"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "ceteti",
+   "meaning": "intends; wills"
+  },
+  {
+   "pali": "upakkamati",
+   "meaning": "makes an effort; undertakes"
+  },
+  {
+   "pali": "muccati",
+   "meaning": "is released (here: is emitted)"
+  },
+  {
+   "pali": "moceti",
+   "meaning": "emits; ejaculates"
+  },
+  {
+   "pali": "khaṇḍacakka",
+   "meaning": "disconnected cycle (lit. broken wheel)"
+  },
+  {
+   "pali": "baddhacakka",
+   "meaning": "connected cycle (lit. bound wheel)"
+  },
+  {
+   "pali": "missakacakka",
+   "meaning": "mixed cycle (lit. mixed wheel)"
+  },
+  {
+   "pali": "kucchicakka",
+   "meaning": "core cycle (lit. belly wheel)"
+  },
+  {
+   "pali": "piṭṭhicakka",
+   "meaning": "outer cycle (lit. back wheel)"
+  },
+  {
+   "pali": "gamana",
+   "meaning": "going (here: one round of the cycle)"
+  },
+  {
+   "pali": "vaḍḍhaka",
+   "meaning": "(of a contracted text) expanding"
+  },
+  {
+   "pali": "sabbamūlaka",
+   "meaning": "based on all items"
+  },
+  {
+   "pali": "supinanta",
+   "meaning": "dream; dreaming"
+  }
+ ],
+ "inShort": "Whatever colours are meant, singly or combined, with or without purposes, and even if another colour comes out than the one meant: intending, making an effort and emitting is a saṅghādisesa; intending and making an effort without emission is a thullaccaya; otherwise no offence, nor in a dream or for one not intending to emit, the insane, the deranged, one overcome by pain or the first offender."
+}

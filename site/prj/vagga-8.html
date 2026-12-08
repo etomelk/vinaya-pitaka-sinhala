@@ -245,6 +245,59 @@ body.bd-off .bdd{display:none}
 
 .pane.bjt{display:block}.joinnote.bjt{display:block}
 h1,.sub{overflow-wrap:anywhere}
+
+h2.sec .bd-chip{font-size:11px;padding:4px 10px;min-height:26px;font-weight:400}
+.bd-chip{margin-left:auto;align-self:center;font-family:var(--f-latin);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);background:var(--surface);border:1px solid var(--accent);border-radius:999px;padding:5px 12px;min-height:30px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.bd-chip:hover{background:var(--accent-soft)}
+.bd-chip span{font:inherit;color:inherit;letter-spacing:inherit}
+.bd-chip .bd-arr::before{content:"▾"}
+.bd-chip[aria-expanded="true"] .bd-arr::before{content:"▴"}
+.bd{width:100%;box-sizing:border-box;margin:16px 0 4px;padding:22px 26px 14px;background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:0 4px 4px 0;font-family:var(--f-latin);color:var(--ink);font-size:16px;line-height:1.6}
+.bd[hidden]{display:none}
+.bd-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin-bottom:6px}
+.bd-kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.bd-title{font-size:20px;font-weight:600}
+.bd-draft{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8A5E08;background:var(--gold-soft);border:1px solid var(--gold);border-radius:999px;padding:0 9px}
+.bd h4{margin:18px 0 6px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:500}
+.bd h5{margin:0 0 6px;font-size:15px;font-weight:600;color:var(--accent)}
+.bd .bd-p,.bd-short p{margin:0}
+.bd-pali{font-family:var(--f-si);color:var(--muted);overflow-wrap:anywhere;display:inline-block;max-width:100%}
+.bd-items,.bd-readings{list-style:none;margin:0;padding:0}
+.bd-items li{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:0 10px;align-items:baseline;padding:4px 0;border-bottom:1px dotted var(--rule)}
+.bd-items li:last-child{border-bottom:0}
+.bd-n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.bd-n a{color:var(--accent);text-decoration:none;font-weight:600}
+.bd-n a:hover{text-decoration:underline}
+.bd-body{min-width:0}
+.bd-items .bd-t{margin-right:4px}
+.bd-flow{margin:0;padding-left:1.4em}
+.bd-flow li{padding:3px 0}
+.bd-flow li b{font-weight:600;margin-right:8px}
+.bd-flow .bd-t{margin-right:6px}
+.bd-gloss{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 32px}
+/* a meaning always starts in the meanings column: beside its key word when the word fits the word column, otherwise
+   on the next line (hanging indent). The script marks a row "wrap" when its word is wider than the column, measured on
+   the reader's screen (owner, 2026-10-25); a word breaks only if wider than the panel */
+.bd-gloss div{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;padding:3px 0 3px calc(7em + 10px);border-bottom:1px dotted var(--rule)}
+.bd-gloss dt{flex:0 0 auto;min-width:7em;max-width:calc(100% + 7em + 10px);margin-left:calc(-7em - 10px);overflow-wrap:anywhere;font-weight:600}
+.bd-gloss dd{flex:1 1 9em;margin:0;color:var(--muted)}
+.bd-gloss div.wrap dd{flex-basis:100%}
+.bd-short{background:var(--bg);border:1px solid var(--rule);border-radius:4px;padding:12px 16px}
+.bd-readings li{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;padding:3px 0}
+.bd .xb-type{font-family:var(--f-latin);font-size:12px;letter-spacing:.1em;text-transform:uppercase;border:1px solid currentColor;border-radius:999px;padding:0 8px}
+.bd .xb-reading{color:var(--accent)}
+.bd-cmp{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:0 20px}
+.bd-col{display:grid;grid-template-rows:subgrid;grid-row:span var(--r)}
+.bd-cell{padding:6px 0;border-top:1px dotted var(--rule)}
+.bd-cell .bd-lab{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+.bd-cell.bd-hl{color:var(--good)}
+.bd-cell.bd-hl .bd-t{font-weight:600}
+.bd-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;margin:18px 0 0;padding-top:10px;border-top:1px solid var(--rule);font-size:13px;font-style:italic;color:var(--faint)}
+.bd-close{font-family:var(--f-latin);font-style:normal;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);background:none;border:1px solid var(--rule);border-radius:999px;padding:4px 12px;min-height:30px;cursor:pointer}
+.bd-close:hover{border-color:var(--accent)}
+.row .bdwrap{grid-column:1 / -1}
+body.bd-off .bd-chip,body.bd-off .bd{display:none}
+@media (max-width:480px){.bd-en{display:none}.bd{padding:16px 14px 10px}.bd-items li{grid-template-columns:4.4em minmax(0,1fr)}.bd-gloss{grid-template-columns:1fr}.bd-cmp{display:block}.bd-col{display:block;margin-top:14px;padding:10px 14px;background:var(--bg);border:1px solid var(--rule);border-radius:4px}}
 </style>
 <style id="ux-nav">
 .site-bar .srch{gap:6px}
@@ -308,13 +361,79 @@ h1,.sub{overflow-wrap:anywhere}
     <p class="lede">At Sāvatthī, Udāyī, living in the forest, shows his dwelling to a group of women and, referring to their two private parts, praises and disparages them, requests, begs, asks, questions again, explains, instructs and reviles; the shameless women laugh and jest with him, the modest ones complain to the bhikkhus, and the Buddha lays down the rule (§283): a bhikkhu who, overcome, with an altered mind, addresses a woman with lewd words, as a young man would a young woman, words bearing on sexual intercourse, commits a saṅghādisesa (§284). The word-analysis explains the rule’s words, the woman being one able to tell lewd from not lewd, and the nine ways of speaking, each with its examples (§285). The cases grade the speech by the part of the body referred to (§286); the non-offences (§287) and the Vinītavatthu (§288–289) close the page.</p>
   </div>
   <nav class="tools" aria-label="Page">
-    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button>
+    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button><button type="button" id="bd-toggle" data-on="true">Hide English guides</button>
   </nav>
   
 </header>
 
 <div class="textlist" id="text">
 <!-- BEGIN TEXT -->
+<p class="bd0"><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">Addressing a woman with lewd words</strong></div>
+<h4>The main idea</h4><p class="bd-p">The occasion: the venerable Udāyī shows women his dwelling and speaks to them with reference to their private parts, in praise and dispraise, requests and questions; the modest women complain, and the Blessed One lays down the rule (§283): a bhikkhu who, overcome, with a changed mind, addresses a woman with lewd words, as a young man would a young woman, in words connected with sexual intercourse, falls into a saṅghādisesa (§284). The word-analysis explains the words and the nine ways of speaking (§285); the cases are graded by what the words refer to (§286); then the non-offences (§287) and the cases decided (§288–289).</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p283">§283</a></span><span class="bd-body"><span class="bd-t">The Blessed One is staying at Sāvatthī, in the Jeta Grove, Anāthapiṇḍika’s park. The venerable Udāyī lives in a forest, in a handsome dwelling. Many women come to the monastery to see it; he shows them round and then, with reference to their anus and vagina, speaks in praise and in dispraise, requests, entreats, asks, questions, explains, instructs and abuses.</span> <span class="bd-pali" lang="pi">තාසං ඉත්ථීනං වච්චමග්ගං පස්සාවමග්ගං ආදිස්ස වණ්ණම්පි භණති අවණ්ණම්පි භණති</span></span></li>
+<li><span class="bd-n"><a href="#p283">§283</a></span><span class="bd-body"><span class="bd-t">The wanton, shameless women smile, chat, laugh aloud and tease with him; the modest ones go out and stir the bhikkhus to complain: “This is not proper, not fitting; we would not want to be spoken to like this even by our husbands, let alone by ayya Udāyī.” The bhikkhus complain and report it; the Blessed One questions Udāyī, rebukes him and lays down the rule.</span> <span class="bd-pali" lang="pi">සාමිකෙනපි මයං එවං වුත්තා න ඉච්ඡෙය්‍යාම</span></span></li>
+<li><span class="bd-n"><a href="#p284">§284</a></span><span class="bd-body"><span class="bd-t">The rule: should any bhikkhu, overcome, with a changed mind, address a woman with lewd words, as a young man would a young woman, in words connected with sexual intercourse: a saṅghādisesa.</span> <span class="bd-pali" lang="pi">මාතුගාමං දුට්ඨුල්ලාහි වාචාහි ඔභාසෙය්‍ය යථා තං යුවා යුවතිං මෙථුනුපසංහිතාහි</span></span></li>
+<li><span class="bd-n"><a href="#p285">§285</a></span><span class="bd-body"><span class="bd-t">“Overcome” is lustful, intent, with a mind bound to her. “Changed”: a lustful, a hating and a deluded mind are each changed, but here the lustful mind is meant. “Woman” is a human woman, not a female yakkha, peta or animal, who is intelligent and able to understand what is well and badly said, lewd and not lewd.</span> <span class="bd-pali" lang="pi">විඤ්ඤූ පටිබලා සුභාසිතදුබ්භාසිතං දුට්ඨුල්ලාදුට්ඨුල්ලං ආජානිතුං</span></span></li>
+<li><span class="bd-n"><a href="#p285">§285</a></span><span class="bd-body"><span class="bd-t">“Lewd words” are words connected with the anus, the vagina and sexual intercourse. “Addresses” is called misconduct. “As a young man a young woman”: a youth a girl, a young man a young woman, a man who enjoys sense pleasures a woman who does. “Connected with sexual intercourse”: concerned with sexual intercourse.</span> <span class="bd-pali" lang="pi">දුට්ඨුල්ලා නාම වාචා වච්චමග්ගපස්සාවමග්ගමෙථුනධම්මප්පටිසංයුත්තා වාචා</span></span></li>
+<li><span class="bd-n"><a href="#p285">§285</a></span><span class="bd-body"><span class="bd-t">The nine ways, each with reference to the two paths: speaking in praise (he extols, praises, commends the two paths); in dispraise (he disparages, despises, censures them); requests (“Give to me; you should give to me”); entreats (“When will your mother be pleased, your father, the deities, when will be the good moment, the good time, the auspicious time, when will I get sexual intercourse with you?”).</span> <span class="bd-pali" lang="pi">යාචති නාම දෙහි මෙ, අරහසි මෙ දාතුන්ති</span></span></li>
+<li><span class="bd-n"><a href="#p285">§285</a></span><span class="bd-body"><span class="bd-t">Asks (“How do you give to your husband, to your lover?”); questions (“So this is how you give to your husband, to your lover?”); explains (asked, he says “Give like this; giving like this you will be dear and pleasing to your husband”); instructs (unasked, he says the same); abuses (eleven names, from “you are without a sign” (animittā) to “you are a hermaphrodite” (ubhatobyañjanā)).</span> <span class="bd-pali" lang="pi">අනුසාසති නාම අපුට්ඨො භණති</span></span></li>
+<li><span class="bd-n"><a href="#p286">§286</a></span><span class="bd-body"><span class="bd-t">The cases: a woman perceived as a woman, the bhikkhu lustful; each case ends in short. Speaking in these ways with reference to her anus and vagina: a saṅghādisesa; to two women: two saṅghādisesas; to a woman and a paṇḍaka: a saṅghādisesa with a dukkaṭa.</span> <span class="bd-pali" lang="pi">භික්ඛු ච නං ඉත්ථියා වච්චමග්ගං පස්සාවමග්ගං ආදිස්ස වණ්ණම්පි භණති</span></span></li>
+<li><span class="bd-n"><a href="#p286">§286</a></span><span class="bd-body"><span class="bd-t">Leaving aside the anus and vagina, with reference to the body below the collarbone and above the knee: a thullaccaya; two thullaccayas; a thullaccaya with a dukkaṭa. Above the collarbone and below the knee: a dukkaṭa; two dukkaṭas; two dukkaṭas. With reference to what is connected to her body: the same, a dukkaṭa; two dukkaṭas; two dukkaṭas.</span> <span class="bd-pali" lang="pi">වච්චමග්ගං පස්සාවමග්ගං ඨපෙත්වා අධක්ඛකං උබ්භජාණුමණ්ඩලං ආදිස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p287">§287</a></span><span class="bd-body"><span class="bd-t">No offence for one who puts the meaning first, who puts the Dhamma first, who puts the instruction first; for the insane; for the first offender. A summary verse lists the cases decided.</span> <span class="bd-pali" lang="pi">අනාපත්ති අත්ථපුරෙක්ඛාරස්ස, ධම්මපුරෙක්ඛාරස්ස, අනුසාසනිපුරෙක්ඛාරස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p288">§288</a></span><span class="bd-body"><span class="bd-t">Cases decided. With lust a bhikkhu says to a woman wearing a newly dyed blanket “Yours is red (lohitaṃ), sister”; she does not understand: “Yes, ayya, a newly dyed blanket.” He is anxious and tells the Blessed One: no saṅghādisesa; a dukkaṭa. So too to women in a coarse blanket (“Yours has coarse hair”), a newly woven blanket (“Yours has thick hair”), a coarse blanket (“Yours has rough hair”), a cloak (“Yours has long hair”): each time she does not understand; a dukkaṭa.</span> <span class="bd-pali" lang="pi">ලොහිතං ඛො තෙ, භගිනී</span></span></li>
+<li><span class="bd-n"><a href="#p289">§289</a></span><span class="bd-body"><span class="bd-t">To a woman coming back from having a field sown: “Yours is sown (vāpitaṃ), sister?” She does not understand: “Yes, ayya, but not sown again” (no ca kho paṭivuttaṃ): a dukkaṭa. To a woman wanderer seen on the road: “Sister, is the path sinking (saṃsīdati)?” She does not understand: “Yes, bhikkhu, you will make your way” (paṭipajjissasi): a thullaccaya.</span> <span class="bd-pali" lang="pi">කච්චි, භගිනි, මග්ගො සංසීදතී</span></span></li>
+<li><span class="bd-n"><a href="#p289">§289</a></span><span class="bd-body"><span class="bd-t">“You are faithful, sister; but what you give your husband, you do not give us.” “What, bhante?” “Sexual intercourse”: a saṅghādisesa. The same with “the highest gift” (aggadāna): a saṅghādisesa. To a woman at work: “Stand, sister, I will do it … sit … lie down, I will do it”; she does not understand: a dukkaṭa.</span> <span class="bd-pali" lang="pi">යං සාමිකස්ස දෙසි තං නාම්හාකං දෙසී</span></span></li>
+</ul>
+<h4>Side by side</h4><div class="bd-cmp" style="--n:3">
+<div class="bd-col" style="--r:5"><h5>One woman</h5>
+<div class="bd-cell"><span class="bd-lab">The anus and vagina (§286)</span><span class="bd-t">saṅghādisesa</span></div>
+<div class="bd-cell"><span class="bd-lab">Below the collarbone, above the knee, the two paths aside (§286)</span><span class="bd-t">thullaccaya</span></div>
+<div class="bd-cell"><span class="bd-lab">Above the collarbone, below the knee (§286)</span><span class="bd-t">dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">What is connected to her body (§286)</span><span class="bd-t">dukkaṭa</span></div>
+</div>
+<div class="bd-col" style="--r:5"><h5>Two women</h5>
+<div class="bd-cell"><span class="bd-lab">The anus and vagina (§286)</span><span class="bd-t">two saṅghādisesas</span></div>
+<div class="bd-cell"><span class="bd-lab">Below the collarbone, above the knee, the two paths aside (§286)</span><span class="bd-t">two thullaccayas</span></div>
+<div class="bd-cell"><span class="bd-lab">Above the collarbone, below the knee (§286)</span><span class="bd-t">two dukkaṭas</span></div>
+<div class="bd-cell"><span class="bd-lab">What is connected to her body (§286)</span><span class="bd-t">two dukkaṭas</span></div>
+</div>
+<div class="bd-col" style="--r:5"><h5>A woman and a paṇḍaka</h5>
+<div class="bd-cell"><span class="bd-lab">The anus and vagina (§286)</span><span class="bd-t">saṅghādisesa with a dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">Below the collarbone, above the knee, the two paths aside (§286)</span><span class="bd-t">thullaccaya with a dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">Above the collarbone, below the knee (§286)</span><span class="bd-t">two dukkaṭas</span></div>
+<div class="bd-cell"><span class="bd-lab">What is connected to her body (§286)</span><span class="bd-t">two dukkaṭas</span></div>
+</div>
+</div>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>The occasion</b><span class="bd-t">Udāyī speaks lewdly to women visiting his dwelling; the modest complain (§283).</span> <span class="bd-pali" lang="pi">යා පන තා ඉත්ථියො හිරිමනා</span></li>
+<li><b>The rule</b><span class="bd-t">Lewd words to a woman, connected with sexual intercourse: a saṅghādisesa (§284).</span> <span class="bd-pali" lang="pi">දුට්ඨුල්ලාහි වාචාහි ඔභාසෙය්‍ය</span></li>
+<li><b>The words</b><span class="bd-t">The rule’s words and the nine ways of speaking (§285).</span> <span class="bd-pali" lang="pi">ද්වෙ මග්ගෙ ආදිස්ස වණ්ණම්පි භණති</span></li>
+<li><b>The grading</b><span class="bd-t">By what the words refer to (§286).</span> <span class="bd-pali" lang="pi">උබ්භක්ඛකං අධොජාණුමණ්ඩලං ආදිස්ස</span></li>
+<li><b>No offence</b><span class="bd-t">Meaning, Dhamma or instruction put first; the insane; the first offender (§287).</span> <span class="bd-pali" lang="pi">උම්මත්තකස්ස, ආදිකම්මිකස්සාති</span></li>
+<li><b>Cases decided</b><span class="bd-t">Words she does not understand: a dukkaṭa, once a thullaccaya; naming sexual intercourse when asked what he means: a saṅghādisesa (§288–289).</span> <span class="bd-pali" lang="pi">සා න පටිවිජානි</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">දුට්ඨුල්ල</span></dt><dd>(of speech) lewd; obscene; coarse</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඔභාසති</span></dt><dd>speaks lewdly (to); talks suggestively</dd></div>
+<div><dt><span class="bd-pali" lang="pi">මෙථුනුපසංහිත</span></dt><dd>connected with sexual intercourse</dd></div>
+<div><dt><span class="bd-pali" lang="pi">යුවතී</span></dt><dd>young woman</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කාමභොගී</span></dt><dd>who enjoys sense pleasures</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ආයාචති</span></dt><dd>entreats; begs</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අක්කොසති</span></dt><dd>abuses; insults</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ථොමෙති</span></dt><dd>praises</dd></div>
+<div><dt><span class="bd-pali" lang="pi">වම්භෙති</span></dt><dd>despises; disparages</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අධක්ඛක</span></dt><dd>below the collarbone</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උබ්භජාණුමණ්ඩල</span></dt><dd>above the kneecap</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අත්ථපුරෙක්ඛාර</span></dt><dd>putting the meaning first</dd></div>
+<div><dt><span class="bd-pali" lang="pi">නවරත්ත</span></dt><dd>newly dyed</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අග්ගදාන</span></dt><dd>the highest gift</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පරිබ්බාජිකා</span></dt><dd>woman wanderer; female ascetic</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>Lewd words to a woman with reference to her anus and vagina, spoken with lust in any of the nine ways, are a saṅghādisesa; to the body between collarbone and knee, a thullaccaya; to the rest of the body or what is connected to it, a dukkaṭa. Putting the meaning, the Dhamma or the instruction first is no offence. Asking a woman for what she gives her husband, or for the highest gift, and naming it as sexual intercourse, is a saṅghādisesa; words she did not understand were judged a dukkaṭa or, once, a thullaccaya.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row" id="p283">
   <div class="gut"><a class="pn" href="#p283" aria-label="Paragraph 283">283</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>තෙන සමයෙන බුද්ධො භගවා සාවත්ථියං විහරති ජෙතවනෙ අනාථපිණ්ඩිකස්ස ආරාමෙ. තෙන ඛො පන සමයෙන ආයස්මා උදායී අරඤ්ඤෙ විහරති. තස්සායස්මතො විහාරො අභිරූපො හොති දස්සනීයො පාසාදිකො. තෙන ඛො පන සමයෙන සම්බහුලා ඉත්ථියො ආරාමං ආගමංසු විහාරපෙක්ඛිකායො. අථ ඛො තා ඉත්ථියො යෙනායස්මා උදායී තෙනුපසඞ්කමිංසු; උපසඞ්කමිත්වා ආයස්මන්තං උදායිං එතදවොචුං – ‘‘ඉච්ඡාම මයං, භන්තෙ, අය්‍යස්ස විහාරං පෙක්ඛිතු’’න්ති. අථ ඛො ආයස්මා උදායී තා ඉත්ථියො විහාරං පෙක්ඛාපෙත්වා තාසං ඉත්ථීනං වච්චමග්ගං පස්සාවමග්ගං ආදිස්ස වණ්ණම්පි භණති අවණ්ණම්පි භණති යාචතිපි ආයාචතිපි පුච්ඡතිපි පටිපුච්ඡතිපි ආචික්ඛතිපි අනුසාසතිපි අක්කොසතිපි. යා තා ඉත්ථියො ඡින්නිකා ධුත්තිකා අහිරිකායො තා ආයස්මතා උදායිනා සද්ධිං උහසන්තිපි උල්ලපන්තිපි උජ්ජග්ඝන්තිපි උප්පණ්ඩෙන්තිපි. යා පන තා ඉත්ථියො හිරිමනා තා නික්ඛමිත්වා භික්ඛූ උජ්ඣාපෙන්ති – ‘‘ඉදං, භන්තෙ, නච්ඡන්නං නප්පතිරූපං. සාමිකෙනපි මයං එවං වුත්තා න ඉච්ඡෙය්‍යාම, කිං පනාය්‍යෙන උදායිනා’’ති. යෙ තෙ භික්ඛූ අප්පිච්ඡා…පෙ… තෙ උජ්ඣායන්ති ඛිය්‍යන්ති විපාචෙන්ති – ‘‘කථඤ්හි නාම ආයස්මා උදායී මාතුගාමං දුට්ඨුල්ලාහි වාචාහි ඔභාසිස්සතී’’ති! අථ ඛො තෙ භික්ඛූ ආයස්මන්තං උදායිං අනෙකපරියායෙන විගරහිත්වා භගවතො එතමත්ථං ආරොචෙසුං. අථ ඛො භගවා එතස්මිං නිදානෙ එතස්මිං පකරණෙ භික්ඛුසඞ්ඝං සන්නිපාතාපෙත්වා ආයස්මන්තං උදායිං පටිපුච්ඡි – ‘‘සච්චං කිර ත්වං, උදායි, මාතුගාමං දුට්ඨුල්ලාහි වාචාහි ඔභාසසී’’ති? ‘‘සච්චං, භගවා’’ති. විගරහි බුද්ධො භගවා – ‘‘අනනුච්ඡවිකං, මොඝපුරිස, අනනුලොමිකං අප්පතිරූපං අස්සාමණකං අකප්පියං අකරණීයං. කථඤ්හි නාම ත්වං, මොඝපුරිස, මාතුගාමං දුට්ඨුල්ලාහි වාචාහි ඔභාසිස්සසි! නනු මයා, මොඝපුරිස, අනෙකපරියායෙන විරාගාය ධම්මො දෙසිතො නො සරාගාය…පෙ… කාමපරිළාහානං වූපසමො අක්ඛාතො. නෙතං, මොඝපුරිස, අප්පසන්නානං වා පසාදාය…පෙ… එවඤ්ච පන, භික්ඛවෙ, ඉමං සික්ඛාපදං උද්දිසෙය්‍යාථ –</p></div>
@@ -410,6 +529,30 @@ h1,.sub{overflow-wrap:anywhere}
     var id=location.hash.slice(1);if(!id)return;var el=document.getElementById(id);
     if(el&&el.classList.contains("anc")){var r=el.closest(".row");if(r)r.classList.add("hit");}}
   window.addEventListener("hashchange",hit);hit();
+})();
+</script>
+<script>
+(function(){
+  var K="kn-bd-shown",chips=document.querySelectorAll(".bd-chip"),tog=document.getElementById("bd-toggle");
+  function panel(b){return document.getElementById(b.getAttribute("aria-controls"));}
+  function open(b,on){var s=panel(b);if(!s)return;b.setAttribute("aria-expanded",String(on));s.hidden=!on;}
+  chips.forEach(function(b){open(b,false);b.addEventListener("click",function(){open(b,b.getAttribute("aria-expanded")!=="true");});});
+  document.querySelectorAll(".bd-close").forEach(function(c){c.addEventListener("click",function(){
+    var id=c.getAttribute("aria-controls");chips.forEach(function(b){if(b.getAttribute("aria-controls")===id){open(b,false);b.focus();}});});});
+  if(tog){
+    function set(on){document.body.classList.toggle("bd-off",!on);tog.setAttribute("data-on",String(on));
+      tog.textContent=on?"Hide English guides":"Show English guides";if(!on)chips.forEach(function(b){open(b,false);});}
+    var v=true;try{v=localStorage.getItem(K)!=="0";}catch(e){}
+    set(v);
+    tog.addEventListener("click",function(){var on=tog.getAttribute("data-on")!=="true";set(on);try{localStorage.setItem(K,on?"1":"0");}catch(e){}});
+  }
+  /* key words wider than the word column put their meaning on the next line, in the meanings column; measured when a
+     panel opens, when the fonts arrive and when the window changes size */
+  var gl=document.querySelectorAll(".bd-gloss dt");
+  function fit(dt){var m=parseFloat(getComputedStyle(dt).minWidth)||0,w=dt.getBoundingClientRect().width;
+    if(w>0)dt.parentNode.classList.toggle("wrap",w>m+1);}
+  if(window.ResizeObserver){var ro=new ResizeObserver(function(es){es.forEach(function(e){fit(e.target);});});
+    gl.forEach(function(d){ro.observe(d);});}else gl.forEach(fit);
 })();
 </script>
 <script id="ux-nav-js">

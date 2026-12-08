@@ -245,6 +245,59 @@ body.bd-off .bdd{display:none}
 
 .pane.bjt{display:block}.joinnote.bjt{display:block}
 h1,.sub{overflow-wrap:anywhere}
+
+h2.sec .bd-chip{font-size:11px;padding:4px 10px;min-height:26px;font-weight:400}
+.bd-chip{margin-left:auto;align-self:center;font-family:var(--f-latin);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);background:var(--surface);border:1px solid var(--accent);border-radius:999px;padding:5px 12px;min-height:30px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.bd-chip:hover{background:var(--accent-soft)}
+.bd-chip span{font:inherit;color:inherit;letter-spacing:inherit}
+.bd-chip .bd-arr::before{content:"▾"}
+.bd-chip[aria-expanded="true"] .bd-arr::before{content:"▴"}
+.bd{width:100%;box-sizing:border-box;margin:16px 0 4px;padding:22px 26px 14px;background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:0 4px 4px 0;font-family:var(--f-latin);color:var(--ink);font-size:16px;line-height:1.6}
+.bd[hidden]{display:none}
+.bd-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin-bottom:6px}
+.bd-kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.bd-title{font-size:20px;font-weight:600}
+.bd-draft{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8A5E08;background:var(--gold-soft);border:1px solid var(--gold);border-radius:999px;padding:0 9px}
+.bd h4{margin:18px 0 6px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:500}
+.bd h5{margin:0 0 6px;font-size:15px;font-weight:600;color:var(--accent)}
+.bd .bd-p,.bd-short p{margin:0}
+.bd-pali{font-family:var(--f-si);color:var(--muted);overflow-wrap:anywhere;display:inline-block;max-width:100%}
+.bd-items,.bd-readings{list-style:none;margin:0;padding:0}
+.bd-items li{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:0 10px;align-items:baseline;padding:4px 0;border-bottom:1px dotted var(--rule)}
+.bd-items li:last-child{border-bottom:0}
+.bd-n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.bd-n a{color:var(--accent);text-decoration:none;font-weight:600}
+.bd-n a:hover{text-decoration:underline}
+.bd-body{min-width:0}
+.bd-items .bd-t{margin-right:4px}
+.bd-flow{margin:0;padding-left:1.4em}
+.bd-flow li{padding:3px 0}
+.bd-flow li b{font-weight:600;margin-right:8px}
+.bd-flow .bd-t{margin-right:6px}
+.bd-gloss{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 32px}
+/* a meaning always starts in the meanings column: beside its key word when the word fits the word column, otherwise
+   on the next line (hanging indent). The script marks a row "wrap" when its word is wider than the column, measured on
+   the reader's screen (owner, 2026-10-25); a word breaks only if wider than the panel */
+.bd-gloss div{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;padding:3px 0 3px calc(7em + 10px);border-bottom:1px dotted var(--rule)}
+.bd-gloss dt{flex:0 0 auto;min-width:7em;max-width:calc(100% + 7em + 10px);margin-left:calc(-7em - 10px);overflow-wrap:anywhere;font-weight:600}
+.bd-gloss dd{flex:1 1 9em;margin:0;color:var(--muted)}
+.bd-gloss div.wrap dd{flex-basis:100%}
+.bd-short{background:var(--bg);border:1px solid var(--rule);border-radius:4px;padding:12px 16px}
+.bd-readings li{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;padding:3px 0}
+.bd .xb-type{font-family:var(--f-latin);font-size:12px;letter-spacing:.1em;text-transform:uppercase;border:1px solid currentColor;border-radius:999px;padding:0 8px}
+.bd .xb-reading{color:var(--accent)}
+.bd-cmp{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:0 20px}
+.bd-col{display:grid;grid-template-rows:subgrid;grid-row:span var(--r)}
+.bd-cell{padding:6px 0;border-top:1px dotted var(--rule)}
+.bd-cell .bd-lab{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+.bd-cell.bd-hl{color:var(--good)}
+.bd-cell.bd-hl .bd-t{font-weight:600}
+.bd-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;margin:18px 0 0;padding-top:10px;border-top:1px solid var(--rule);font-size:13px;font-style:italic;color:var(--faint)}
+.bd-close{font-family:var(--f-latin);font-style:normal;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);background:none;border:1px solid var(--rule);border-radius:999px;padding:4px 12px;min-height:30px;cursor:pointer}
+.bd-close:hover{border-color:var(--accent)}
+.row .bdwrap{grid-column:1 / -1}
+body.bd-off .bd-chip,body.bd-off .bd{display:none}
+@media (max-width:480px){.bd-en{display:none}.bd{padding:16px 14px 10px}.bd-items li{grid-template-columns:4.4em minmax(0,1fr)}.bd-gloss{grid-template-columns:1fr}.bd-cmp{display:block}.bd-col{display:block;margin-top:14px;padding:10px 14px;background:var(--bg);border:1px solid var(--rule);border-radius:4px}}
 </style>
 <style id="ux-nav">
 .site-bar .srch{gap:6px}
@@ -308,13 +361,52 @@ h1,.sub{overflow-wrap:anywhere}
     <p class="lede">The text announces thirteen saṅghādisesas; this is the first (§234). At Sāvatthī, Udāyī advises Seyyasaka, who lives the holy life discontented, to eat, sleep and bathe as much as he likes and, when lust assails his mind, to emit semen by hand; Seyyasaka does so, the bhikkhus complain, and the Buddha lays down the rule (§234). After bhikkhus emit semen in dreams and become anxious, it is amended (§235–236): intentional emission of semen, except in a dream, is a saṅghādisesa. The word-analysis explains the rule’s words, the name saṅghādisesa and ten kinds of semen, and lists the means of emitting, what makes the organ ready, the purposes and the colours (§237–239). The cases combine them, each a saṅghādisesa (§240–261); intending and making an effort without emission is a thullaccaya, the other six combinations no offence (§262). The non-offences (§262) and the Vinītavatthu (§263–268) close the page.</p>
   </div>
   <nav class="tools" aria-label="Page">
-    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button>
+    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button><button type="button" id="bd-toggle" data-on="true">Hide English guides</button>
   </nav>
   
 </header>
 
 <div class="textlist" id="text">
 <!-- BEGIN TEXT -->
+<p class="bd0"><span class="bd0-h">The thirteen saṅghādisesas; the occasion and the rule · §234–236</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g1">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g1" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">The thirteen saṅghādisesas; the occasion and the rule</strong></div>
+<h4>The main idea</h4><p class="bd-p">The chapter opens: these thirteen saṅghādisesa rules come up for recitation (§234). Then the occasion of the first: the Venerable Seyyasaka, discontented in the holy life, is told by the Venerable Udāyī to eat, sleep and bathe as much as he likes and, when discontent and lust trouble his mind, to emit semen by hand; he does so and looks well; his friends ask why, the bhikkhus of few wishes complain, and the Blessed One rebukes him and lays down the rule: intentional emission of semen is a saṅghādisesa (§234). Bhikkhus who emit semen in a dream worry that there is intention in it; the Blessed One says there is, but it is negligible, and adds “except in a dream” to the rule (§235–236).</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p234">§234</a></span><span class="bd-body"><span class="bd-t">The kaṇḍa opens: “These thirteen saṅghādisesa rules, venerables, come up for recitation.”</span> <span class="bd-pali" lang="pi">ඉමෙ ඛො පනායස්මන්තො තෙරස සඞ්ඝාදිසෙසා ධම්මා උද්දෙසං ආගච්ඡන්ති</span></span></li>
+<li><span class="bd-n"><a href="#p234">§234</a></span><span class="bd-body"><span class="bd-t">The Blessed One is staying at Sāvatthī, in the Jeta Grove, Anāthapiṇḍika’s park. The Venerable Seyyasaka lives the holy life discontented, and becomes thin, rough, ugly, very pale, his limbs covered in veins.</span> <span class="bd-pali" lang="pi">ආයස්මා සෙය්‍යසකො අනභිරතො බ්‍රහ්මචරියං චරති</span></span></li>
+<li><span class="bd-n"><a href="#p234">§234</a></span><span class="bd-body"><span class="bd-t">The Venerable Udāyī sees him, asks whether he is discontented, and, hearing yes, tells him to eat, sleep and bathe as much as he likes, and whenever discontent arises and lust assails his mind, to make an effort with his hand and emit semen. Asked whether such a thing is allowable, Udāyī answers: “Yes, friend. I do it too.”</span> <span class="bd-pali" lang="pi">තදා හත්ථෙන උපක්කමිත්වා අසුචිං මොචෙහී</span></span></li>
+<li><span class="bd-n"><a href="#p234">§234</a></span><span class="bd-body"><span class="bd-t">Seyyasaka does so, and later has a good colour, a happy look, a bright face and clear skin. His friend bhikkhus ask whether he takes medicine; he tells them what he does. They ask: “With the very hand with which you eat what is given in faith, you emit semen?” “Yes, friend.”</span> <span class="bd-pali" lang="pi">යෙනෙව හත්ථෙන සද්ධාදෙය්‍යං භුඤ්ජසි තෙනෙව හත්ථෙන උපක්කමිත්වා අසුචිං මොචෙසී</span></span></li>
+<li><span class="bd-n"><a href="#p234">§234</a></span><span class="bd-body"><span class="bd-t">The bhikkhus of few wishes (in short) complain and tell the Blessed One. He has the Saṅgha assembled, asks Seyyasaka, who admits it, and rebukes him: the Dhamma was taught for dispassion, not passion; for unbinding, not binding; for non-grasping, not grasping; he has spoken in many ways of abandoning sensual pleasures and calming their fever; this does not inspire those without faith nor increase it in those with it.</span> <span class="bd-pali" lang="pi">අනෙකපරියායෙන විරාගාය ධම්මො දෙසිතො නො සරාගාය</span></span></li>
+<li><span class="bd-n"><a href="#p234">§234</a></span><span class="bd-body"><span class="bd-t">After the rebuke (in short), the rule as first laid down: “Intentional emission of semen is a saṅghādisesa.”</span> <span class="bd-pali" lang="pi">සඤ්චෙතනිකා සුක්කවිස්සට්ඨි සඞ්ඝාදිසෙසො</span></span></li>
+<li><span class="bd-n"><a href="#p235">§235</a></span><span class="bd-body"><span class="bd-t">Bhikkhus who have eaten fine food fall asleep forgetful and not clearly aware, and semen is emitted in a dream. They worry: “There is intention here: have we fallen into a saṅghādisesa?” The Blessed One: “There is that intention, bhikkhus, but it is negligible.”</span> <span class="bd-pali" lang="pi">අත්ථෙසා, භික්ඛවෙ, චෙතනා; සා ච ඛො</span></span></li>
+<li><span class="bd-n"><a href="#p236">§236</a></span><span class="bd-body"><span class="bd-t">The rule as finally laid down: “Intentional emission of semen, except in a dream, is a saṅghādisesa.”</span> <span class="bd-pali" lang="pi">සඤ්චෙතනිකා සුක්කවිස්සට්ඨි අඤ්ඤත්‍ර සුපිනන්තා සඞ්ඝාදිසෙසො</span></span></li>
+</ul>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>The thirteen</b><span class="bd-t">The chapter of the thirteen saṅghādisesas opens (§234).</span> <span class="bd-pali" lang="pi">තෙරස සඞ්ඝාදිසෙසා</span></li>
+<li><b>Udāyī’s advice</b><span class="bd-t">Seyyasaka, discontented, is told to emit semen by hand, and does (§234).</span> <span class="bd-pali" lang="pi">අහම්පි එවං කරොමී</span></li>
+<li><b>Complaint and rebuke</b><span class="bd-t">The bhikkhus complain; the Blessed One rebukes him (§234).</span> <span class="bd-pali" lang="pi">විගරහි බුද්ධො භගවා</span></li>
+<li><b>The rule</b><span class="bd-t">Intentional emission of semen: a saṅghādisesa (§234).</span> <span class="bd-pali" lang="pi">සඤ්චෙතනිකා සුක්කවිස්සට්ඨි</span></li>
+<li><b>Dreams</b><span class="bd-t">Emission in a dream: the intention is negligible; “except in a dream” is added (§235–236).</span> <span class="bd-pali" lang="pi">අඤ්ඤත්‍ර සුපිනන්තා</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">අනභිරත</span></dt><dd>dissatisfied; discontented</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කිස</span></dt><dd>thin; lean</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උප්පණ්ඩුප්පණ්ඩුකජාත</span></dt><dd>extremely pale</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ධමනිසන්ථතගත්ත</span></dt><dd>with limbs covered in veins</dd></div>
+<div><dt><span class="bd-pali" lang="pi">යාවදත්ථං</span></dt><dd>as much as one likes</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අසුචි</span></dt><dd>impurity (here: semen)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">මොචෙති</span></dt><dd>emits; ejaculates (lit. causes release)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පීණින්ද්‍රිය</span></dt><dd>joyful in appearance</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සද්ධාදෙය්‍ය</span></dt><dd>offered with faith</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සඤ්චෙතනික</span></dt><dd>intentional; wilful</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සුපිනන්ත</span></dt><dd>dream; dreaming</dd></div>
+<div><dt><span class="bd-pali" lang="pi">චෙතනා</span></dt><dd>intending; intention</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අබ්බොහාරික</span></dt><dd>negligible; can be disregarded</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අසම්පජාන</span></dt><dd>not clearly aware</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>Emitting semen by one’s own effort and with intention is a saṅghādisesa; the rule was laid down after Seyyasaka did so on Udāyī’s advice, and emission in a dream was then excepted, since the intention in it is negligible.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g1">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row" id="p234">
   <div class="gut"><a class="pn" href="#p234" aria-label="Paragraph 234">234</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p class="ctr">ඉමෙ ඛො පනායස්මන්තො තෙරස සඞ්ඝාදිසෙසා</p><p class="ctr">ධම්මා උද්දෙසං ආගච්ඡන්ති.</p><p>තෙන සමයෙන බුද්ධො භගවා සාවත්ථියං විහරති ජෙතවනෙ අනාථපිණ්ඩිකස්ස ආරාමෙ. තෙන ඛො පන සමයෙන ආයස්මා සෙය්‍යසකො අනභිරතො බ්‍රහ්මචරියං චරති. සො තෙන කිසො හොති ලූඛො දුබ්බණ්ණො උප්පණ්ඩුප්පණ්ඩුකජාතො ධමනිසන්ථතගත්තො. අද්දස ඛො ආයස්මා උදායී ආයස්මන්තං සෙය්‍යසකං කිසං ලූඛං දුබ්බණ්ණං උප්පණ්ඩුප්පණ්ඩුකජාතං ධමනිසන්ථතගත්තං. දිස්වාන ආයස්මන්තං සෙය්‍යසකං එතදවොච – ‘‘කිස්ස ත්වං, ආවුසො සෙය්‍යසක, කිසො ලූඛො දුබ්බණ්ණො උප්පණ්ඩුප්පණ්ඩුකජාතො ධමනිසන්ථතගත්තො? කච්චි නො ත්වං, ආවුසො සෙය්‍යසක, අනභිරතො බ්‍රහ්මචරියං චරසී’’ති? ‘‘එවමාවුසො’’ති. ‘‘තෙන හි ත්වං, ආවුසො සෙය්‍යසක, යාවදත්ථං භුඤ්ජ යාවදත්ථං සුප යාවදත්ථං න්හාය. යාවදත්ථං භුඤ්ජිත්වා යාවදත්ථං සුපිත්වා යාවදත්ථං න්හායිත්වා යදා තෙ අනභිරති උප්පජ්ජති රාගො චිත්තං අනුද්ධංසෙති තදා හත්ථෙන උපක්කමිත්වා අසුචිං මොචෙහී’’ති. ‘‘කිං නු ඛො, ආවුසො, කප්පති එවරූපං කාතු’’න්ති? ‘‘ආම, ආවුසො. අහම්පි එවං කරොමී’’ති.</p><p>අථ ඛො ආයස්මා සෙය්‍යසකො යාවදත්ථං භුඤ්ජි යාවදත්ථං සුපි යාවදත්ථං න්හායි. යාවදත්ථං භුඤ්ජිත්වා යාවදත්ථං සුපිත්වා යාවදත්ථං න්හායිත්වා යදා අනභිරති උප්පජ්ජති රාගො චිත්තං අනුද්ධංසෙති තදා හත්ථෙන උපක්කමිත්වා අසුචිං මොචෙසි. අථ ඛො ආයස්මා සෙය්‍යසකො අපරෙන සමයෙන වණ්ණවා අහොසි පීණින්ද්‍රියො පසන්නමුඛවණ්ණො විප්පසන්නඡවිවණ්ණො. අථ ඛො ආයස්මතො සෙය්‍යසකස්ස සහායකා භික්ඛූ ආයස්මන්තං සෙය්‍යසකං එතදවොචුං – ‘‘පුබ්බෙ ඛො ත්වං, ආවුසො සෙය්‍යසක, කිසො අහොසි ලූඛො දුබ්බණ්ණො උප්පණ්ඩුප්පණ්ඩුකජාතො ධමනිසන්ථතගත්තො. සො දානි ත්වං එතරහි වණ්ණවා පීණින්ද්‍රියො පසන්නමුඛවණ්ණො විප්පසන්නඡවිවණ්ණො. කිං නු ඛො ත්වං, ආවුසො සෙය්‍යසක, භෙසජ්ජං කරොසී’’ති? ‘‘න ඛො අහං, ආවුසො, භෙසජ්ජං කරොමි. අපිචාහං යාවදත්ථං භුඤ්ජාමි යාවදත්ථං සුපාමි යාවදත්ථං න්හායාමි. යාවදත්ථං භුඤ්ජිත්වා යාවදත්ථං සුපිත්වා යාවදත්ථං න්හායිත්වා යදා මෙ අනභිරති උප්පජ්ජති රාගො චිත්තං අනුද්ධංසෙති තදා හත්ථෙන උපක්කමිත්වා අසුචිං මොචෙමී’’ති. ‘‘කිං පන ත්වං, ආවුසො සෙය්‍යසක, යෙනෙව හත්ථෙන සද්ධාදෙය්‍යං භුඤ්ජසි තෙනෙව හත්ථෙන උපක්කමිත්වා අසුචිං මොචෙසී’’ති? ‘‘එවමාවුසො’’ති. යෙ තෙ භික්ඛූ අප්පිච්ඡා…පෙ… තෙ උජ්ඣායන්ති ඛිය්‍යන්ති විපාචෙන්ති – ‘‘කථඤ්හි නාම ආයස්මා සෙය්‍යසකො හත්ථෙන උපක්කමිත්වා අසුචිං මොචෙස්සතී’’ති!</p><p>අථ ඛො තෙ භික්ඛූ ආයස්මන්තං සෙය්‍යසකං අනෙකපරියායෙන විගරහිත්වා භගවතො එතමත්ථං ආරොචෙසුං. අථ ඛො භගවා එතස්මිං නිදානෙ එතස්මිං පකරණෙ භික්ඛුසඞ්ඝං සන්නිපාතාපෙත්වා ආයස්මන්තං සෙය්‍යසකං පටිපුච්ඡි – ‘‘සච්චං කිර ත්වං, සෙය්‍යසක, හත්ථෙන උපක්කමිත්වා අසුචිං මොචෙසී’’ති? ‘‘සච්චං, භගවා’’ති. විගරහි බුද්ධො භගවා – ‘‘අනනුච්ඡවිකං, මොඝපුරිස, අනනුලොමිකං අප්පතිරූපං අස්සාමණකං අකප්පියං අකරණීයං. කථඤ්හි නාම ත්වං, මොඝපුරිස, හත්ථෙන උපක්කමිත්වා අසුචිං මොචෙස්සසි! නනු මයා, මොඝපුරිස, අනෙකපරියායෙන විරාගාය ධම්මො දෙසිතො නො සරාගාය, විසඤ්ඤොගාය ධම්මො දෙසිතො නො සඤ්ඤොගාය, අනුපාදානාය ධම්මො දෙසිතො නො සඋපාදානාය! තත්ථ නාම ත්වං, මොඝපුරිස, මයා විරාගාය ධම්මෙ දෙසිතෙ සරාගාය චෙතෙස්සසි, විසඤ්ඤොගාය ධම්මෙ දෙසිතෙ සඤ්ඤොගාය චෙතෙස්සසි, අනුපාදානාය ධම්මෙ දෙසිතෙ සඋපාදානාය චෙතෙස්සසි! නනු මයා, මොඝපුරිස, අනෙකපරියායෙන රාගවිරාගාය ධම්මො දෙසිතො, මදනිම්මදනාය පිපාසවිනයාය ආලයසමුග්ඝාතාය වට්ටුපච්ඡෙදාය තණ්හක්ඛයාය විරාගාය නිරොධාය නිබ්බානාය ධම්මො දෙසිතො? නනු මයා, මොඝපුරිස, අනෙකපරියායෙන කාමානං පහානං අක්ඛාතං, කාමසඤ්ඤානං පරිඤ්ඤා අක්ඛාතා, කාමපිපාසානං පටිවිනයො අක්ඛාතො, කාමවිතක්කානං සමුග්ඝාතො අක්ඛාතො, කාමපරිළාහානං වූපසමො අක්ඛාතො? නෙතං, මොඝපුරිස, අප්පසන්නානං වා පසාදාය, පසන්නානං වා භිය්‍යොභාවාය. අථ ඛ්වෙතං, මොඝපුරිස, අප්පසන්නානඤ්චෙව අප්පසාදාය, පසන්නානඤ්ච එකච්චානං අඤ්ඤථත්තායා’’ති. අථ ඛො භගවා ආයස්මන්තං සෙය්‍යසකං අනෙකපරියායෙන විගරහිත්වා දුබ්භරතාය…පෙ… ‘‘එවඤ්ච පන, භික්ඛවෙ, ඉමං සික්ඛාපදං උද්දිසෙය්‍යාථ –</p><p><b>‘‘සඤ්චෙතනිකා සුක්කවිස්සට්ඨි</b> (විසට්ඨි (සී. ස්‍යා.)) <b>සඞ්ඝාදිසෙසො’’</b>ති.</p><p>එවඤ්චිදං භගවතා භික්ඛූනං සික්ඛාපදං පඤ්ඤත්තං හොති.</p></div>
@@ -330,6 +422,50 @@ h1,.sub{overflow-wrap:anywhere}
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p><b>‘‘සඤ්චෙතනිකා සුක්කවිස්සට්ඨි අඤ්ඤත්‍ර සුපිනන්තා සඞ්ඝාදිසෙසො’’</b>ති.</p></div>
   <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p><b>“සිහින විනා ව්‍යතික්‍රම චේතනා ඇති සුකුරු මිදුම සඟවෙසෙස් වේ.”</b></p><p class="ctr">(දෙවනපැණවීමයි.)</p></div>
 </div>
+<p class="bd0"><span class="bd0-h">The words of the rule; the ten purposes and their combinations · §237–243</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g2">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g2" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">The words of the rule; the ten purposes and their combinations</strong></div>
+<h4>The main idea</h4><p class="bd-p">The rule’s words are explained: intentional, semen (ten kinds named by colour), emission, “except in a dream”, saṅghādisesa (§237). Then the text lists where, when and for what one emits: in a form internal, external or both, or shaking the hips in the air; when the organ is stiff from lust, excrement, urine, wind or a caterpillar’s bite; for ten purposes; and the ten colours (§237–239). For each, one who intends, makes an effort and emits commits a saṅghādisesa (§240); the same holds for the purposes taken two at a time, three at a time and so on (most of it in short), and for all ten together (§240–243).</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p237">§237</a></span><span class="bd-body"><span class="bd-t">“Intentional”: knowing, perceiving, having intended and made up one’s mind, the transgression. “Semen”: ten kinds: blue, yellow, red, white, the colour of buttermilk, of water, of oil, of milk, of curd, of ghee.</span> <span class="bd-pali" lang="pi">ජානන්තො සඤ්ජානන්තො චෙච්ච අභිවිතරිත්වා වීතික්කමො</span></span></li>
+<li><span class="bd-n"><a href="#p237">§237</a></span><span class="bd-body"><span class="bd-t">“Emission”: moving from its place is called emission. “Except in a dream”: leaving aside a dream.</span> <span class="bd-pali" lang="pi">ඨානතො චාවනා වුච්චති</span></span></li>
+<li><span class="bd-n"><a href="#p237">§237</a></span><span class="bd-body"><span class="bd-t">“Saṅghādisesa”: only the Saṅgha gives probation (parivāsa) for that offence, sends back to the beginning, gives mānatta and rehabilitates; not several, not one person. It is also the name of that class of offence.</span> <span class="bd-pali" lang="pi">සඞ්ඝොව තස්සා ආපත්තියා පරිවාසං දෙති, මූලාය පටිකස්සති, මානත්තං දෙති, අබ්භෙති</span></span></li>
+<li><span class="bd-n"><a href="#p237">§237</a></span><span class="bd-body"><span class="bd-t">The list: one emits in an internal form, an external form, both, or shaking the hips in the air; when the organ is stiff from lust, from excrement, from urine, from wind, or from the bite of a hairy caterpillar; for health, pleasure, medicine, a gift, merit, a sacrifice, heaven, seed, investigation, or play; one emits blue, yellow … ghee-coloured.</span> <span class="bd-pali" lang="pi">ආකාසෙ කටිං කම්පෙන්තො මොචෙති</span></span></li>
+<li><span class="bd-n"><a href="#p238">§238</a></span><span class="bd-body"><span class="bd-t">The words of the list: internal form, a grasped (upādinna) form within; external form, a form outside, grasped or not grasped; both. Shaking the hips in the air: the organ of one who strives in the air becomes ready. Stiff from lust, excrement, urine or wind: the organ of one oppressed by it becomes ready; from a caterpillar’s bite: it becomes ready by the bite of a hairy caterpillar.</span> <span class="bd-pali" lang="pi">ආකාසෙ වායමන්තස්ස අඞ්ගජාතං කම්මනියං හොති</span></span></li>
+<li><span class="bd-n"><a href="#p239">§239</a></span><span class="bd-body"><span class="bd-t">The ten purposes: health (“I shall be healthy”), pleasure (“I shall produce a pleasant feeling”), medicine (“it will be medicine”), a gift (“I shall give a gift”), merit (“there will be merit”), a sacrifice (“I shall offer a sacrifice”), heaven (“I shall go to heaven”), seed (“there will be seed”), investigation (“it will be blue … ghee-coloured”), play (with the intention of play).</span> <span class="bd-pali" lang="pi">සුඛත්ථායාති සුඛං වෙදනං උප්පාදෙස්සාමි</span></span></li>
+<li><span class="bd-n"><a href="#p240">§240</a></span><span class="bd-body"><span class="bd-t">For each item of the list one by one (the purposes and colours mostly in short): one intends, makes an effort, and it is emitted: a saṅghādisesa. This closes “the plain series” (suddhika).</span> <span class="bd-pali" lang="pi">අජ්ඣත්තරූපෙ චෙතෙති උපක්කමති මුච්චති, ආපත්ති සඞ්ඝාදිසෙසස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p240">§240</a></span><span class="bd-body"><span class="bd-t">The purposes two at a time, each with the one after it: health with pleasure, health with medicine … health with play (the “broken wheel” of one root, mostly in short): a saṅghādisesa each.</span> <span class="bd-pali" lang="pi">ආරොග්‍යත්ථඤ්ච සුඛත්ථඤ්ච චෙතෙති උපක්කමති මුච්චති, ආපත්ති සඞ්ඝාදිසෙසස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p241">§241</a></span><span class="bd-body"><span class="bd-t">The “bound wheel” of one root begins: pleasure with each purpose after it, then with health: a saṅghādisesa each (mostly in short).</span> <span class="bd-pali" lang="pi">සුඛත්ථඤ්ච ආරොග්‍යත්ථඤ්ච චෙතෙති උපක්කමති මුච්චති</span></span></li>
+<li><span class="bd-n"><a href="#p242">§242</a></span><span class="bd-body"><span class="bd-t">So on for medicine, gift, merit, sacrifice, heaven, seed, investigation and play, each with the purposes after it and then with those before it (the rest of the “bound wheel” of one root, mostly in short): a saṅghādisesa each. Then three purposes at a time (“two roots”), given in short with a few cases written out; three to nine roots “to be expanded in the same way”.</span> <span class="bd-pali" lang="pi">තිමූලකම්පි චතුමූලකම්පි පඤ්චමූලකම්පි ඡමූලකම්පි සත්තමූලකම්පි අට්ඨමූලකම්පි නවමූලකම්පි එවමෙව විත්ථාරෙතබ්බං</span></span></li>
+<li><span class="bd-n"><a href="#p243">§243</a></span><span class="bd-body"><span class="bd-t">All ten purposes together: one intends, makes an effort, it is emitted: a saṅghādisesa.</span> <span class="bd-pali" lang="pi">වීමංසත්ථඤ්ච දවත්ථඤ්ච චෙතෙති උපක්කමති මුච්චති, ආපත්ති සඞ්ඝාදිසෙසස්ස. සබ්බමූලකං නිට්ඨිතං</span></span></li>
+</ul>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>The words</b><span class="bd-t">Intentional, semen of ten colours, emission, except in a dream, saṅghādisesa (§237).</span> <span class="bd-pali" lang="pi">දස සුක්කානි</span></li>
+<li><b>The list</b><span class="bd-t">Forms, the hips, five kinds of stiffness, ten purposes, ten colours (§237–239).</span> <span class="bd-pali" lang="pi">රාගූපත්ථම්භෙ මොචෙති</span></li>
+<li><b>One at a time</b><span class="bd-t">Intends, makes an effort, emitted: a saṅghādisesa (§240).</span> <span class="bd-pali" lang="pi">සුද්ධිකං නිට්ඨිතං</span></li>
+<li><b>Two at a time</b><span class="bd-t">Each purpose with each other (§240–242).</span> <span class="bd-pali" lang="pi">එකමූලකස්ස බද්ධචක්කං නිට්ඨිතං</span></li>
+<li><b>More at a time</b><span class="bd-t">Three purposes at a time (“two roots”) in short; three to nine roots to be expanded in the same way (§242).</span> <span class="bd-pali" lang="pi">දුමූලකං නිට්ඨිතං</span></li>
+<li><b>All ten</b><span class="bd-t">All ten purposes together: a saṅghādisesa (§243).</span> <span class="bd-pali" lang="pi">සබ්බමූලකං නිට්ඨිතං</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">සඤ්චෙතනික</span></dt><dd>intentional; wilful</dd></div>
+<div><dt><span class="bd-pali" lang="pi">චෙච්ච</span></dt><dd>intentionally; purposefully</dd></div>
+<div><dt><span class="bd-pali" lang="pi">වීතික්කම</span></dt><dd>transgression</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සුක්ක</span></dt><dd>semen (lit. bright, pure)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">විස්සට්ඨි</span></dt><dd>discharge; emission</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පරිවාස</span></dt><dd>(vinaya) probation</dd></div>
+<div><dt><span class="bd-pali" lang="pi">මානත්ත</span></dt><dd>penance imposed for saṅghādisesa offences</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අබ්භෙති</span></dt><dd>(vinaya) rehabilitates; readmits</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උපාදින්න</span></dt><dd>grasped; taken as one’s own</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කටි</span></dt><dd>hip; pelvis</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කම්මනිය</span></dt><dd>ready for work; fit for use</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උපක්කමති</span></dt><dd>makes an effort; undertakes</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඛිඩ්ඩාධිප්පාය</span></dt><dd>for fun; with the intention of play</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඛණ්ඩචක්ක</span></dt><dd>disconnected cycle (lit. broken wheel)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">බද්ධචක්ක</span></dt><dd>connected cycle (lit. bound wheel)</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>Whatever the form, the cause of stiffness, the purpose or the colour, and whether one purpose is meant or several or all ten: one who intends, makes an effort and emits semen commits a saṅghādisesa.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g2">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row" id="p237">
   <div class="gut"><a class="pn" href="#p237" aria-label="Paragraph 237">237</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p><b>සඤ්චෙතනිකා</b>ති ජානන්තො සඤ්ජානන්තො චෙච්ච අභිවිතරිත්වා වීතික්කමො.</p><p><b>සුක්ක</b>න්ති දස සුක්කානි – නීලං පීතකං ලොහිතකං ඔදාතං තක්කවණ්ණං දකවණ්ණං තෙලවණ්ණං ඛීරවණ්ණං දධිවණ්ණං සප්පිවණ්ණං.</p><p><b>විස්සට්ඨී</b>ති ඨානතො චාවනා වුච්චති විස්සට්ඨීති.</p><p><b>අඤ්ඤත්‍ර සුපිනන්තා</b>ති ඨපෙත්වා සුපිනන්තං.</p><p><b>සඞ්ඝාදිසෙසො</b>ති සඞ්ඝොව තස්සා ආපත්තියා පරිවාසං දෙති, මූලාය පටිකස්සති, මානත්තං දෙති, අබ්භෙති; න සම්බහුලා, න එකපුග්ගලො. තෙන වුච්චති – ‘‘සඞ්ඝාදිසෙසො’’ති. තස්සෙව ආපත්තිනිකායස්ස නාමකම්මං අධිවචනං. තෙනපි වුච්චති – ‘‘සඞ්ඝාදිසෙසො’’ති.</p><p>අජ්ඣත්තරූපෙ මොචෙති, බහිද්ධාරූපෙ මොචෙති, අජ්ඣත්තබහිද්ධාරූපෙ මොචෙති, ආකාසෙ කටිං කම්පෙන්තො මොචෙති; රාගූපත්ථම්භෙ මොචෙති, වච්චූපත්ථම්භෙ මොචෙති, පස්සාවූපත්ථම්භෙ මොචෙති, වාතූපත්ථම්භෙ මොචෙති, උච්චාලිඞ්ගපාණකදට්ඨූපත්ථම්භෙ මොචෙති; ආරොග්‍යත්ථාය මොචෙති, සුඛත්ථාය මොචෙති, භෙසජ්ජත්ථාය මොචෙති, දානත්ථාය මොචෙති, පුඤ්ඤත්ථාය මොචෙති, යඤ්ඤත්ථාය මොචෙති, සග්ගත්ථාය මොචෙති, බීජත්ථාය මොචෙති, වීමංසත්ථාය මොචෙති, දවත්ථාය මොචෙති; නීලං මොචෙති, පීතකං මොචෙති, ලොහිතකං මොචෙති, ඔදාතං මොචෙති, තක්කවණ්ණං මොචෙති, දකවණ්ණං මොචෙති, තෙලවණ්ණං මොචෙති, ඛීරවණ්ණං මොචෙති, දධිවණ්ණං මොචෙති, සප්පිවණ්ණං මොචෙති.</p></div>
@@ -365,6 +501,90 @@ h1,.sub{overflow-wrap:anywhere}
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>ආරොග්‍යත්ථඤ්ච සුඛත්ථඤ්ච භෙසජ්ජත්ථඤ්ච දානත්ථඤ්ච පුඤ්ඤත්ථඤ්ච යඤ්ඤත්ථඤ්ච සග්ගත්ථඤ්ච බීජත්ථඤ්ච වීමංසත්ථඤ්ච දවත්ථඤ්ච චෙතෙති උපක්කමති මුච්චති, ආපත්ති සඞ්ඝාදිසෙසස්ස.</p><p class="ctr">සබ්බමූලකං නිට්ඨිතං.</p></div>
   <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>28. ආරෝග්‍යය පිණිස ද සුවය පිණිස ද බෙහෙත් පිණිස ද දන් පිණිස ද පින් පිණිස ද යාගය පිණිස ද සග පිණිස ද ගැබ් පිණිස ද විමංසනය පිණිස ද කෙළි පිණිස ද සිතයි නම්, වෑයම් කෙරෙයි නම්, මිදෙයි නම් සඟ වෙසෙස් ඇවැත් වේ.</p><p class="ctr">සබ්බමූලකය නිමි.</p><p class="ctr">චක්කපෙය්‍යාලය නිමි.</p></div>
 </div>
+<p class="bd0"><span class="bd0-h">The ten colours; intending one and emitting another; the non-offences · §244–262</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g3">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g3" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">The ten colours; intending one and emitting another; the non-offences</strong></div>
+<h4>The main idea</h4><p class="bd-p">The ten colours are combined as the purposes were: two at a time, three at a time and on to all ten, each a saṅghādisesa (§244–247); then purposes and colours together, increasing on both sides up to all ten of each (§248). Next, one who intends “I shall emit blue” and emits another colour commits a saṅghādisesa, and so on through every pair of colours (§249–261). Finally the grading by intending, making an effort and emitting: all three a saṅghādisesa, the first two without emission a thullaccaya, the rest no offence; and the non-offences (§262). The paragraph closes with the summary verse of the cases decided.</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p244">§244</a></span><span class="bd-body"><span class="bd-t">Blue with yellow, blue with red … blue with ghee-coloured: one intends, makes an effort, it is emitted: a saṅghādisesa (mostly in short).</span> <span class="bd-pali" lang="pi">නීලඤ්ච පීතකඤ්ච චෙතෙති උපක්කමති මුච්චති, ආපත්ති සඞ්ඝාදිසෙසස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p245">§245</a></span><span class="bd-body"><span class="bd-t">Yellow with each colour after it, then with blue: a saṅghādisesa each.</span> <span class="bd-pali" lang="pi">පීතකඤ්ච නීලඤ්ච චෙතෙති උපක්කමති මුච්චති</span></span></li>
+<li><span class="bd-n"><a href="#p246">§246</a></span><span class="bd-body"><span class="bd-t">So on for red to ghee-coloured, each with the colours after it and then those before it: a saṅghādisesa each. Then three colours at a time, given in short; three to nine roots “to be expanded in the same way”.</span> <span class="bd-pali" lang="pi">සප්පිවණ්ණඤ්ච දධිවණ්ණඤ්ච චෙතෙති උපක්කමති මුච්චති, ආපත්ති සඞ්ඝාදිසෙසස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p247">§247</a></span><span class="bd-body"><span class="bd-t">All ten colours together: one intends, makes an effort, it is emitted: a saṅghādisesa.</span> <span class="bd-pali" lang="pi">නීලඤ්ච පීතකඤ්ච ලොහිතකඤ්ච ඔදාතඤ්ච තක්කවණ්ණඤ්ච දකවණ්ණඤ්ච තෙලවණ්ණඤ්ච ඛීරවණ්ණඤ්ච දධිවණ්ණඤ්ච සප්පිවණ්ණඤ්ච චෙතෙති උපක්කමති මුච්චති</span></span></li>
+<li><span class="bd-n"><a href="#p248">§248</a></span><span class="bd-body"><span class="bd-t">The mixed wheel: health with blue; health and pleasure with blue and yellow; health, pleasure and medicine with blue, yellow and red; “increasing on both sides” in the same way, up to all ten purposes with all ten colours: a saṅghādisesa each.</span> <span class="bd-pali" lang="pi">උභතො වඩ්ඪකං එවමෙව වඩ්ඪෙතබ්බං</span></span></li>
+<li><span class="bd-n"><a href="#p249">§249</a></span><span class="bd-body"><span class="bd-t">Intending “I shall emit blue”, one makes an effort and yellow is emitted: a saṅghādisesa; so too red … ghee-coloured (mostly in short).</span> <span class="bd-pali" lang="pi">නීලං මොචෙස්සාමීති චෙතෙති උපක්කමති පීතකං මුච්චති, ආපත්ති සඞ්ඝාදිසෙසස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p250">§250</a>–251</span><span class="bd-body"><span class="bd-t">Intending yellow, red is emitted, and so on (in short) to blue: a saṅghādisesa; the rest of this wheel is given in short (“Baddhacakkamūlaṃ saṃkhittaṃ”). Intending ghee-coloured, blue … curd-coloured is emitted: a saṅghādisesa; so ends the “belly wheel”.</span> <span class="bd-pali" lang="pi">සප්පිවණ්ණං මොචෙස්සාමීති චෙතෙති උපක්කමති නීලං මුච්චති, ආපත්ති සඞ්ඝාදිසෙසස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p252">§252</a>–261</span><span class="bd-body"><span class="bd-t">The back wheel, in ten goings: in each, one intends each of the other nine colours in turn and one colour is emitted (blue in the first going, yellow in the second … ghee-coloured in the tenth): a saṅghādisesa each.</span> <span class="bd-pali" lang="pi">පීතකං මොචෙස්සාමීති චෙතෙති උපක්කමති නීලං මුච්චති, ආපත්ති සඞ්ඝාදිසෙසස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p262">§262</a></span><span class="bd-body"><span class="bd-t">The grading: intends, makes an effort, it is emitted: a saṅghādisesa. Intends, makes an effort, it is not emitted: a thullaccaya. Intends, makes no effort, it is emitted, or is not: no offence. Does not intend, whether or not one makes an effort and whether or not it is emitted: no offence.</span> <span class="bd-pali" lang="pi">චෙතෙති උපක්කමති න මුච්චති, ආපත්ති ථුල්ලච්චයස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p262">§262</a></span><span class="bd-body"><span class="bd-t">No offence: in a dream; for one not intending to emit; for the insane, the deranged in mind, one overcome by pain, the first offender.</span> <span class="bd-pali" lang="pi">අනාපත්ති සුපිනන්තෙන, නමොචනාධිප්පායස්ස, උම්මත්තකස්ස, ඛිත්තචිත්තස්ස, වෙදනාට්ටස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p262">§262</a></span><span class="bd-body"><span class="bd-t">The summary verse of the cases decided (“Vinītavatthuuddānagāthā”): dream, excrement, urine, thought, hot water, medicine, scratching, the road … sand, mud, sprinkling, the bed, the thumb.</span> <span class="bd-pali" lang="pi">සුපිනොච්චාරපස්සාවො, විතක්කුණ්හොදකෙන ච</span></span></li>
+</ul>
+<h4>Side by side</h4><div class="bd-cmp" style="--n:4">
+<div class="bd-col" style="--r:9"><h5>Intends</h5>
+<div class="bd-cell"><span class="bd-lab">1</span><span class="bd-t">yes</span></div>
+<div class="bd-cell"><span class="bd-lab">2</span><span class="bd-t">yes</span></div>
+<div class="bd-cell"><span class="bd-lab">3</span><span class="bd-t">yes</span></div>
+<div class="bd-cell"><span class="bd-lab">4</span><span class="bd-t">yes</span></div>
+<div class="bd-cell"><span class="bd-lab">5</span><span class="bd-t">no</span></div>
+<div class="bd-cell"><span class="bd-lab">6</span><span class="bd-t">no</span></div>
+<div class="bd-cell"><span class="bd-lab">7</span><span class="bd-t">no</span></div>
+<div class="bd-cell"><span class="bd-lab">8</span><span class="bd-t">no</span></div>
+</div>
+<div class="bd-col" style="--r:9"><h5>Makes an effort</h5>
+<div class="bd-cell"><span class="bd-lab">1</span><span class="bd-t">yes</span></div>
+<div class="bd-cell"><span class="bd-lab">2</span><span class="bd-t">yes</span></div>
+<div class="bd-cell"><span class="bd-lab">3</span><span class="bd-t">no</span></div>
+<div class="bd-cell"><span class="bd-lab">4</span><span class="bd-t">no</span></div>
+<div class="bd-cell"><span class="bd-lab">5</span><span class="bd-t">yes</span></div>
+<div class="bd-cell"><span class="bd-lab">6</span><span class="bd-t">yes</span></div>
+<div class="bd-cell"><span class="bd-lab">7</span><span class="bd-t">no</span></div>
+<div class="bd-cell"><span class="bd-lab">8</span><span class="bd-t">no</span></div>
+</div>
+<div class="bd-col" style="--r:9"><h5>Emitted</h5>
+<div class="bd-cell"><span class="bd-lab">1</span><span class="bd-t">yes</span></div>
+<div class="bd-cell"><span class="bd-lab">2</span><span class="bd-t">no</span></div>
+<div class="bd-cell"><span class="bd-lab">3</span><span class="bd-t">yes</span></div>
+<div class="bd-cell"><span class="bd-lab">4</span><span class="bd-t">no</span></div>
+<div class="bd-cell"><span class="bd-lab">5</span><span class="bd-t">yes</span></div>
+<div class="bd-cell"><span class="bd-lab">6</span><span class="bd-t">no</span></div>
+<div class="bd-cell"><span class="bd-lab">7</span><span class="bd-t">yes</span></div>
+<div class="bd-cell"><span class="bd-lab">8</span><span class="bd-t">no</span></div>
+</div>
+<div class="bd-col" style="--r:9"><h5>Ruling</h5>
+<div class="bd-cell bd-hl"><span class="bd-lab">1</span><span class="bd-t">saṅghādisesa</span> <span class="bd-pali" lang="pi">චෙතෙති උපක්කමති මුච්චති, ආපත්ති සඞ්ඝාදිසෙසස්ස</span></div>
+<div class="bd-cell"><span class="bd-lab">2</span><span class="bd-t">thullaccaya</span> <span class="bd-pali" lang="pi">චෙතෙති උපක්කමති න මුච්චති, ආපත්ති ථුල්ලච්චයස්ස</span></div>
+<div class="bd-cell"><span class="bd-lab">3</span><span class="bd-t">no offence</span></div>
+<div class="bd-cell"><span class="bd-lab">4</span><span class="bd-t">no offence</span></div>
+<div class="bd-cell"><span class="bd-lab">5</span><span class="bd-t">no offence</span></div>
+<div class="bd-cell"><span class="bd-lab">6</span><span class="bd-t">no offence</span></div>
+<div class="bd-cell"><span class="bd-lab">7</span><span class="bd-t">no offence</span></div>
+<div class="bd-cell"><span class="bd-lab">8</span><span class="bd-t">no offence</span> <span class="bd-pali" lang="pi">න චෙතෙති න උපක්කමති න මුච්චති, අනාපත්ති</span></div>
+</div>
+</div>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>Colours combined</b><span class="bd-t">Two, three … all ten colours: a saṅghādisesa (§244–247).</span> <span class="bd-pali" lang="pi">එකමූලකස්ස ඛණ්ඩචක්කං නිට්ඨිතං</span></li>
+<li><b>Mixed</b><span class="bd-t">Purposes and colours together, up to all ten of each (§248).</span> <span class="bd-pali" lang="pi">මිස්සකචක්කං නිට්ඨිතං</span></li>
+<li><b>One meant, another emitted</b><span class="bd-t">Intending one colour, another emitted: a saṅghādisesa (§249–251).</span> <span class="bd-pali" lang="pi">කුච්ඡිචක්කං නිට්ඨිතං</span></li>
+<li><b>The back wheel</b><span class="bd-t">Ten goings through every pair (§252–261).</span> <span class="bd-pali" lang="pi">පිට්ඨිචක්කං නිට්ඨිතං</span></li>
+<li><b>The grading</b><span class="bd-t">Saṅghādisesa, thullaccaya, or no offence (§262).</span> <span class="bd-pali" lang="pi">චෙතෙති න උපක්කමති මුච්චති, අනාපත්ති</span></li>
+<li><b>Non-offences</b><span class="bd-t">Dream, not intending to emit, the insane and the others (§262).</span> <span class="bd-pali" lang="pi">අනාපත්ති සුපිනන්තෙන</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">චෙතෙති</span></dt><dd>intends; wills</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උපක්කමති</span></dt><dd>makes an effort; undertakes</dd></div>
+<div><dt><span class="bd-pali" lang="pi">මුච්චති</span></dt><dd>is released (here: is emitted)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">මොචෙති</span></dt><dd>emits; ejaculates</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඛණ්ඩචක්ක</span></dt><dd>disconnected cycle (lit. broken wheel)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">බද්ධචක්ක</span></dt><dd>connected cycle (lit. bound wheel)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">මිස්සකචක්ක</span></dt><dd>mixed cycle (lit. mixed wheel)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කුච්ඡිචක්ක</span></dt><dd>core cycle (lit. belly wheel)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පිට්ඨිචක්ක</span></dt><dd>outer cycle (lit. back wheel)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ගමන</span></dt><dd>going (here: one round of the cycle)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">වඩ්ඪක</span></dt><dd>(of a contracted text) expanding</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සබ්බමූලක</span></dt><dd>based on all items</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සුපිනන්ත</span></dt><dd>dream; dreaming</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>Whatever colours are meant, singly or combined, with or without purposes, and even if another colour comes out than the one meant: intending, making an effort and emitting is a saṅghādisesa; intending and making an effort without emission is a thullaccaya; otherwise no offence, nor in a dream or for one not intending to emit, the insane, the deranged, one overcome by pain or the first offender.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g3">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row" id="p244">
   <div class="gut"><a class="pn" href="#p244" aria-label="Paragraph 244">244</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>නීලඤ්ච පීතකඤ්ච චෙතෙති උපක්කමති මුච්චති, ආපත්ති සඞ්ඝාදිසෙසස්ස.</p><p>නීලඤ්ච ලොහිතකඤ්ච…පෙ… නීලඤ්ච ඔදාතඤ්ච… නීලඤ්ච තක්කවණ්ණඤ්ච… නීලඤ්ච දකවණ්ණඤ්ච… නීලඤ්ච තෙලවණ්ණඤ්ච… නීලඤ්ච ඛීරවණ්ණඤ්ච… නීලඤ්ච දධිවණ්ණඤ්ච… නීලඤ්ච සප්පිවණ්ණඤ්ච චෙතෙති උපක්කමති මුච්චත්ති, ආපත්ති සඞ්ඝාදිසෙසස්ස.</p><p class="ctr">එකමූලකස්ස ඛණ්ඩචක්කං නිට්ඨිතං.</p></div>
@@ -460,6 +680,110 @@ h1,.sub{overflow-wrap:anywhere}
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>චෙතෙති උපක්කමති මුච්චති, ආපත්ති සඞ්ඝාදිසෙසස්ස.</p><p>චෙතෙති උපක්කමති න මුච්චති, ආපත්ති ථුල්ලච්චයස්ස.</p><p>චෙතෙති න උපක්කමති මුච්චති, අනාපත්ති.</p><p>චෙතෙති න උපක්කමති න මුච්චති, අනාපත්ති.</p><p>න චෙතෙති උපක්කමති මුච්චති, අනාපත්ති.</p><p>න චෙතෙති උපක්කමති න මුච්චති, අනාපත්ති.</p><p>න චෙතෙති න උපක්කමති මුච්චති, අනාපත්ති.</p><p>න චෙතෙති න උපක්කමති න මුච්චති, අනාපත්ති.</p><p>අනාපත්ති සුපිනන්තෙන, නමොචනාධිප්පායස්ස, උම්මත්තකස්ස, ඛිත්තචිත්තස්ස, වෙදනාට්ටස්ස, ආදිකම්මිකස්සාති.</p><p class="ctr">විනීතවත්ථුඋද්දානගාථා</p><p class="g gs">සුපිනොච්චාරපස්සාවො, විතක්කුණ්හොදකෙන ච;</p><p class="g">භෙසජ්ජං කණ්ඩුවං මග්ගො, වත්ථි ජන්තාඝරුපක්කමො (ජන්තග්ගුපක්කමො (සී.), ජන්තාඝරං ඌරු (ස්‍යා.)).</p><p class="g gs">සාමණෙරො ච සුත්තො ච, ඌරු මුට්ඨිනා පීළයි;</p><p class="g">ආකාසෙ ථම්භං නිජ්ඣායි, ඡිද්දං කට්ඨෙන ඝට්ටයි.</p><p class="g gs">සොතො උදඤ්ජලං ධාවං, පුප්ඵාවලියං පොක්ඛරං;</p><p class="g">වාලිකා කද්දමුස්සෙකො (කද්දමොසෙකො (?)), සයනඞ්ගුට්ඨකෙන චාති.</p></div>
   <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>59. සිතයි නම්, වෑයම් කෙරෙයි නම්, මිදෙයි නම්, සඟවෙසෙස් ඇවැත් වේ.</p><p>සිතයි නම්, වෑයම් කෙරෙයි නම්, නො මිදේ නම්, ථුලැසිඇවැත් වේ.</p><p>සිතයි නම්, වෑයම් නො කෙරෙයි නම්, මිදෙයි නම්, ඇවැත් නො වේ.</p><p>සිතයි නම්, වෑයම් නො කෙරෙයි නම්, නො මිදේ නම්, ඇවැත් නො වේ.</p><p>නො සිතයි නම්, වෑයම් කෙරෙයි නම්, මිදේ නම්, ඇවැත් නො වේ.</p><p>නො සිතයි නම්, වෑයම් කෙරෙයි නම්, නො මිදේ නම්, ඇවැත් නො වේ.</p><p>නො සිතයි නම්, වෑයම් නො කෙරෙයි නම්, මිදෙයි නම්, ඇවැත් නො වේ.</p><p>නො සිතයි නම්, වෑයම් නො කෙරෙයි නම්, නො මිදේ නම්, ඇවැත් නො වේ.</p><p>60. සිහිනෙන් ද, නො මුදන අදහස් ඇත්තහුට ද, උමතුවූවහුට ද, වික්‍ෂිප්ත සිත් ඇත්තහුට ද, වේදනාවෙන් පෙළෙන්නහුට ද, ආදි කර්‍මමිකයාට ද ඇවැත් නො වේ.</p></div>
 </div>
+<p class="bd0"><span class="bd0-h">Cases decided: dreams, walking, touching, and the lotus pond · §263–268</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g4">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g4" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">Cases decided: dreams, walking, touching, and the lotus pond</strong></div>
+<h4>The main idea</h4><p class="bd-p">Cases decided: in each, semen is emitted (or, with intent, sometimes not), the bhikkhu worries and tells the Blessed One, who rules. In a dream there is no offence; nor for one thinking a sensual thought; nor where one did not intend to emit (at stool, bathing, walking, playing in water and the like). Where one intended to emit, the text rules a saṅghādisesa where semen was emitted in two cases (bathing in hot water, the novice told to take hold), and “no saṅghādisesa, a thullaccaya” where it was not emitted; in the other such cases it gives the emitted case only in short. Taking hold of a sleeping novice’s organ is a dukkaṭa; gazing with lust at a woman’s organ is no saṅghādisesa, but gazing is forbidden, a dukkaṭa (§263–268).</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p263">§263</a></span><span class="bd-body"><span class="bd-t">Semen is emitted in a dream: “No offence, bhikkhu, in a dream.” Emitted while defecating: asked “With what mind?”, the bhikkhu answers that he did not intend to emit: “No offence for one not intending to emit.” So too while urinating (in short).</span> <span class="bd-pali" lang="pi">නාහං, භගවා, මොචනාධිප්පායො</span></span></li>
+<li><span class="bd-n"><a href="#p263">§263</a></span><span class="bd-body"><span class="bd-t">Emitted while thinking a sensual thought: no offence for one thinking.</span> <span class="bd-pali" lang="pi">කාමවිතක්කං විතක්කෙන්තස්ස අසුචි මුච්චි</span></span></li>
+<li><span class="bd-n"><a href="#p263">§263</a></span><span class="bd-body"><span class="bd-t">Bathing in hot water: not intending to emit, emitted: no offence; intending to emit, emitted: a saṅghādisesa; intending to emit, not emitted: no saṅghādisesa, a thullaccaya.</span> <span class="bd-pali" lang="pi">මොචනාධිප්පායස්ස උණ්හොදකෙන න්හායන්තස්ස අසුචි න මුච්චි</span></span></li>
+<li><span class="bd-n"><a href="#p263">§263</a></span><span class="bd-body"><span class="bd-t">A sore on the organ anointed with medicine, and a testicle scratched: not intending to emit: no offence; intending to emit: emitted (in short) … not emitted: no saṅghādisesa, a thullaccaya.</span> <span class="bd-pali" lang="pi">අණ්ඩං කණ්ඩුවන්තස්ස අසුචි මුච්චි</span></span></li>
+<li><span class="bd-n"><a href="#p264">§264</a></span><span class="bd-body"><span class="bd-t">Walking along a road; urinating holding the vatthi; warming the belly in the steam room; massaging the preceptor’s back in the steam room: each not intending to emit: no offence; intending to emit: emitted (in short) … not emitted: no saṅghādisesa, a thullaccaya.</span> <span class="bd-pali" lang="pi">ජන්තාඝරෙ උපජ්ඣායස්ස පිට්ඨිපරිකම්මං කරොන්තස්ස අසුචි මුච්චි</span></span></li>
+<li><span class="bd-n"><a href="#p265">§265</a></span><span class="bd-body"><span class="bd-t">Having the thigh rubbed: the same two rulings. A bhikkhu intending to emit says to a novice “Come, friend novice, take hold of my organ”; the novice does, and semen is emitted: a saṅghādisesa. A bhikkhu takes hold of the organ of a sleeping novice, and semen is emitted: no saṅghādisesa, a dukkaṭa.</span> <span class="bd-pali" lang="pi">සුත්තස්ස සාමණෙරස්ස අඞ්ගජාතං අග්ගහෙසි</span></span></li>
+<li><span class="bd-n"><a href="#p266">§266</a></span><span class="bd-body"><span class="bd-t">Intending to emit, pressing the organ with the thighs, or with the fist, or shaking the hips in the air: emitted (in short) … not emitted: no saṅghādisesa, a thullaccaya. Stiffening the body: not intending: no offence; intending: the same.</span> <span class="bd-pali" lang="pi">මුට්ඨිනා අඞ්ගජාතං පීළෙන්තස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p266">§266</a></span><span class="bd-body"><span class="bd-t">A bhikkhu full of lust gazes at a woman’s organ, and semen is emitted: no saṅghādisesa; but one full of lust should not gaze at a woman’s organ; whoever gazes: a dukkaṭa.</span> <span class="bd-pali" lang="pi">න ච, භික්ඛවෙ, සාරත්තෙන මාතුගාමස්ස අඞ්ගජාතං උපනිජ්ඣායිතබ්බං</span></span></li>
+<li><span class="bd-n"><a href="#p267">§267</a></span><span class="bd-body"><span class="bd-t">Intending to emit, putting the organ into a keyhole, or rubbing it with a stick: emitted (in short) … not emitted: no saṅghādisesa, a thullaccaya. Bathing against the current, playing in muddy water, running in water, playing at pupphāvali: not intending: no offence; intending: the same.</span> <span class="bd-pali" lang="pi">තාළච්ඡිද්දං අඞ්ගජාතං පවෙසෙන්තස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p268">§268</a></span><span class="bd-body"><span class="bd-t">Running in a lotus pond and sprinkling the organ with water: not intending: no offence; intending: emitted (in short) … not emitted: no saṅghādisesa, a thullaccaya. Intending to emit, putting the organ into sand or mud, rubbing it on a bed or with the thumb: the same. The rule’s closing line: the Sukkavissaṭṭhi rule, the first, is finished.</span> <span class="bd-pali" lang="pi">අඞ්ගුට්ඨෙන අඞ්ගජාතං ඝට්ටෙන්තස්ස අසුචි මුච්චි</span></span></li>
+</ul>
+<h4>Side by side</h4><div class="bd-cmp" style="--n:2">
+<div class="bd-col" style="--r:29"><h5>Not intending to emit</h5>
+<div class="bd-cell"><span class="bd-lab">Defecating (§263)</span><span class="bd-t">no offence</span></div>
+<div class="bd-cell"><span class="bd-lab">Urinating (§263)</span><span class="bd-t">no offence</span></div>
+<div class="bd-cell"><span class="bd-lab">Thinking sensual thoughts (§263)</span><span class="bd-t">no offence for one thinking</span> <span class="bd-pali" lang="pi">කාමවිතක්කං විතක්කෙන්තස්ස අසුචි මුච්චි</span></div>
+<div class="bd-cell"><span class="bd-lab">Bathing in hot water (§263)</span><span class="bd-t">no offence</span></div>
+<div class="bd-cell"><span class="bd-lab">Anointing a sore on the organ with medicine (§263)</span><span class="bd-t">no offence</span></div>
+<div class="bd-cell"><span class="bd-lab">Scratching a testicle (§263)</span><span class="bd-t">no offence</span></div>
+<div class="bd-cell"><span class="bd-lab">Walking along a road (§264)</span><span class="bd-t">no offence</span></div>
+<div class="bd-cell"><span class="bd-lab">Urinating holding the vatthi (§264)</span><span class="bd-t">no offence</span></div>
+<div class="bd-cell"><span class="bd-lab">Warming the belly in the steam room (§264)</span><span class="bd-t">no offence</span></div>
+<div class="bd-cell"><span class="bd-lab">Massaging the preceptor’s back in the steam room (§264)</span><span class="bd-t">no offence</span></div>
+<div class="bd-cell"><span class="bd-lab">Having the thigh rubbed (§265)</span><span class="bd-t">no offence</span></div>
+<div class="bd-cell"><span class="bd-lab">Telling a novice to take hold of his organ (§265)</span><span class="bd-t">not given</span></div>
+<div class="bd-cell"><span class="bd-lab">Pressing the organ with the thighs (§266)</span><span class="bd-t">not given</span></div>
+<div class="bd-cell"><span class="bd-lab">Pressing the organ with the fist (§266)</span><span class="bd-t">not given</span></div>
+<div class="bd-cell"><span class="bd-lab">Shaking the hips in the air (§266)</span><span class="bd-t">not given</span></div>
+<div class="bd-cell"><span class="bd-lab">Stiffening the body (§266)</span><span class="bd-t">no offence</span></div>
+<div class="bd-cell"><span class="bd-lab">Putting the organ into a keyhole (§267)</span><span class="bd-t">not given</span></div>
+<div class="bd-cell"><span class="bd-lab">Rubbing the organ with a stick (§267)</span><span class="bd-t">not given</span></div>
+<div class="bd-cell"><span class="bd-lab">Bathing against the current (§267)</span><span class="bd-t">no offence</span></div>
+<div class="bd-cell"><span class="bd-lab">Playing in muddy water (§267)</span><span class="bd-t">no offence</span></div>
+<div class="bd-cell"><span class="bd-lab">Running in water (§267)</span><span class="bd-t">no offence</span></div>
+<div class="bd-cell"><span class="bd-lab">Playing at pupphāvali (§267)</span><span class="bd-t">no offence</span></div>
+<div class="bd-cell"><span class="bd-lab">Running in a lotus pond (§268)</span><span class="bd-t">no offence</span></div>
+<div class="bd-cell"><span class="bd-lab">Putting the organ into sand (§268)</span><span class="bd-t">not given</span></div>
+<div class="bd-cell"><span class="bd-lab">Putting the organ into mud (§268)</span><span class="bd-t">not given</span></div>
+<div class="bd-cell"><span class="bd-lab">Sprinkling the organ with water (§268)</span><span class="bd-t">no offence</span></div>
+<div class="bd-cell"><span class="bd-lab">Rubbing the organ on a bed (§268)</span><span class="bd-t">not given</span></div>
+<div class="bd-cell"><span class="bd-lab">Rubbing the organ with the thumb (§268)</span><span class="bd-t">not given</span></div>
+</div>
+<div class="bd-col" style="--r:29"><h5>Intending to emit</h5>
+<div class="bd-cell"><span class="bd-lab">Defecating (§263)</span><span class="bd-t">not given</span></div>
+<div class="bd-cell"><span class="bd-lab">Urinating (§263)</span><span class="bd-t">not given</span></div>
+<div class="bd-cell"><span class="bd-lab">Thinking sensual thoughts (§263)</span><span class="bd-t">not given</span></div>
+<div class="bd-cell"><span class="bd-lab">Bathing in hot water (§263)</span><span class="bd-t">emitted: a saṅghādisesa; not emitted: no saṅghādisesa, a thullaccaya</span></div>
+<div class="bd-cell"><span class="bd-lab">Anointing a sore on the organ with medicine (§263)</span><span class="bd-t">emitted: given in short; not emitted: no saṅghādisesa, a thullaccaya</span></div>
+<div class="bd-cell"><span class="bd-lab">Scratching a testicle (§263)</span><span class="bd-t">emitted: given in short; not emitted: no saṅghādisesa, a thullaccaya</span></div>
+<div class="bd-cell"><span class="bd-lab">Walking along a road (§264)</span><span class="bd-t">emitted: given in short; not emitted: no saṅghādisesa, a thullaccaya</span></div>
+<div class="bd-cell"><span class="bd-lab">Urinating holding the vatthi (§264)</span><span class="bd-t">emitted: given in short; not emitted: no saṅghādisesa, a thullaccaya</span></div>
+<div class="bd-cell"><span class="bd-lab">Warming the belly in the steam room (§264)</span><span class="bd-t">emitted: given in short; not emitted: no saṅghādisesa, a thullaccaya</span></div>
+<div class="bd-cell"><span class="bd-lab">Massaging the preceptor’s back in the steam room (§264)</span><span class="bd-t">emitted: given in short; not emitted: no saṅghādisesa, a thullaccaya</span></div>
+<div class="bd-cell"><span class="bd-lab">Having the thigh rubbed (§265)</span><span class="bd-t">emitted: given in short; not emitted: no saṅghādisesa, a thullaccaya</span></div>
+<div class="bd-cell"><span class="bd-lab">Telling a novice to take hold of his organ (§265)</span><span class="bd-t">emitted: a saṅghādisesa</span></div>
+<div class="bd-cell"><span class="bd-lab">Pressing the organ with the thighs (§266)</span><span class="bd-t">emitted: given in short; not emitted: no saṅghādisesa, a thullaccaya</span></div>
+<div class="bd-cell"><span class="bd-lab">Pressing the organ with the fist (§266)</span><span class="bd-t">emitted: given in short; not emitted: no saṅghādisesa, a thullaccaya</span></div>
+<div class="bd-cell"><span class="bd-lab">Shaking the hips in the air (§266)</span><span class="bd-t">emitted: given in short; not emitted: no saṅghādisesa, a thullaccaya</span></div>
+<div class="bd-cell"><span class="bd-lab">Stiffening the body (§266)</span><span class="bd-t">emitted: given in short; not emitted: no saṅghādisesa, a thullaccaya</span></div>
+<div class="bd-cell"><span class="bd-lab">Putting the organ into a keyhole (§267)</span><span class="bd-t">emitted: given in short; not emitted: no saṅghādisesa, a thullaccaya</span></div>
+<div class="bd-cell"><span class="bd-lab">Rubbing the organ with a stick (§267)</span><span class="bd-t">emitted: given in short; not emitted: no saṅghādisesa, a thullaccaya</span></div>
+<div class="bd-cell"><span class="bd-lab">Bathing against the current (§267)</span><span class="bd-t">emitted: given in short; not emitted: no saṅghādisesa, a thullaccaya</span></div>
+<div class="bd-cell"><span class="bd-lab">Playing in muddy water (§267)</span><span class="bd-t">emitted: given in short; not emitted: no saṅghādisesa, a thullaccaya</span></div>
+<div class="bd-cell"><span class="bd-lab">Running in water (§267)</span><span class="bd-t">emitted: given in short; not emitted: no saṅghādisesa, a thullaccaya</span></div>
+<div class="bd-cell"><span class="bd-lab">Playing at pupphāvali (§267)</span><span class="bd-t">emitted: given in short; not emitted: no saṅghādisesa, a thullaccaya</span></div>
+<div class="bd-cell"><span class="bd-lab">Running in a lotus pond (§268)</span><span class="bd-t">emitted: given in short; not emitted: no saṅghādisesa, a thullaccaya</span></div>
+<div class="bd-cell"><span class="bd-lab">Putting the organ into sand (§268)</span><span class="bd-t">emitted: given in short; not emitted: no saṅghādisesa, a thullaccaya</span></div>
+<div class="bd-cell"><span class="bd-lab">Putting the organ into mud (§268)</span><span class="bd-t">emitted: given in short; not emitted: no saṅghādisesa, a thullaccaya</span></div>
+<div class="bd-cell"><span class="bd-lab">Sprinkling the organ with water (§268)</span><span class="bd-t">emitted: given in short; not emitted: no saṅghādisesa, a thullaccaya</span></div>
+<div class="bd-cell"><span class="bd-lab">Rubbing the organ on a bed (§268)</span><span class="bd-t">emitted: given in short; not emitted: no saṅghādisesa, a thullaccaya</span></div>
+<div class="bd-cell"><span class="bd-lab">Rubbing the organ with the thumb (§268)</span><span class="bd-t">emitted: given in short; not emitted: no saṅghādisesa, a thullaccaya</span></div>
+</div>
+</div>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>Worry and report</b><span class="bd-t">Each bhikkhu worries and tells the Blessed One (§263–268).</span> <span class="bd-pali" lang="pi">තස්ස කුක්කුච්චං අහොසි</span></li>
+<li><b>No intention</b><span class="bd-t">In a dream; not intending to emit, at stool, bathing, walking, play: no offence (§263–268).</span> <span class="bd-pali" lang="pi">අනාපත්ති, භික්ඛු, නමොචනාධිප්පායස්සා</span></li>
+<li><b>Intention, emitted</b><span class="bd-t">Hot water, the novice asked to hold: a saṅghādisesa (§263, 265).</span> <span class="bd-pali" lang="pi">ආපත්තිං ත්වං, භික්ඛු, ආපන්නො</span></li>
+<li><b>Intention, not emitted</b><span class="bd-t">No saṅghādisesa, a thullaccaya (§263–268).</span> <span class="bd-pali" lang="pi">අනාපත්ති, භික්ඛු, සඞ්ඝාදිසෙසස්ස; ආපත්ති ථුල්ලච්චයස්සා</span></li>
+<li><b>Dukkaṭas</b><span class="bd-t">A sleeping novice’s organ; gazing with lust at a woman’s organ (§265–266).</span> <span class="bd-pali" lang="pi">යො උපනිජ්ඣායෙය්‍ය, ආපත්ති දුක්කටස්සා</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">මොචනාධිප්පාය</span></dt><dd>intending to emit</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උණ්හොදක</span></dt><dd>hot water</dd></div>
+<div><dt><span class="bd-pali" lang="pi">වණ</span></dt><dd>wound; sore</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අණ්ඩ</span></dt><dd>testicle</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ජන්තාඝර</span></dt><dd>steam room; sauna</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උදරවට්ටි</span></dt><dd>belly</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පිට්ඨිපරිකම්ම</span></dt><dd>back massage</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඌරු</span></dt><dd>thigh</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සාමණෙර</span></dt><dd>novice</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සාරත්ත</span></dt><dd>full of lust; infatuated</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උපනිජ්ඣායති</span></dt><dd>looks; gazes (at)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">තාළච්ඡිද්ද</span></dt><dd>keyhole</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පටිසොත</span></dt><dd>against the current</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උදඤ්ජල</span></dt><dd>muddy water</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පොක්ඛරවන</span></dt><dd>lotus pond; lotus grove</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>Without the intention to emit there is no offence, whatever the bhikkhu was doing; with it, the text rules a saṅghādisesa where semen was emitted (§263, §265; elsewhere that case is given in short) and a thullaccaya where it was not; taking hold of a sleeping novice’s organ and gazing with lust at a woman’s organ are dukkaṭas.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g4">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row rule" id="p263">
   <div class="gut"><a class="pn" href="#p263" aria-label="Paragraph 263">263</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">විනීතවත්ථු</h4><p>තෙන ඛො පන සමයෙන අඤ්ඤතරස්ස භික්ඛුනො සුපිනන්තෙන අසුචි මුච්චි. තස්ස කුක්කුච්චං අහොසි – ‘‘භගවතා සික්ඛාපදං පඤ්ඤත්තං, කච්චි නු ඛො අහං සඞ්ඝාදිසෙසං ආපත්තිං ආපන්නො’’ති? භගවතො එතමත්ථං ආරොචෙසි. ‘‘අනාපත්ති, භික්ඛු, සුපිනන්තෙනා’’ති.</p><p>තෙන ඛො පන සමයෙන අඤ්ඤතරස්ස භික්ඛුනො උච්චාරං කරොන්තස්ස අසුචි මුච්චි. තස්ස කුක්කුච්චං අහොසි…පෙ… ‘‘කිංචිත්තො ත්වං, භික්ඛූ’’ති? ‘‘නාහං, භගවා, මොචනාධිප්පායො’’ති. ‘‘අනාපත්ති, භික්ඛු, නමොචනාධිප්පායස්සා’’ති.</p><p>තෙන ඛො පන සමයෙන අඤ්ඤතරස්ස භික්ඛුනො පස්සාවං කරොන්තස්ස අසුචි මුච්චි. තස්ස කුක්කුච්චං අහොසි…පෙ… ‘‘අනාපත්ති, භික්ඛු, නමොචනාධිප්පායස්සා’’ති.</p><p>තෙන ඛො පන සමයෙන අඤ්ඤතරස්ස භික්ඛුනො කාමවිතක්කං විතක්කෙන්තස්ස අසුචි මුච්චි. තස්ස කුක්කුච්චං අහොසි…පෙ… ‘‘අනාපත්ති, භික්ඛු, විතක්කෙන්තස්සා’’ති.</p><p>තෙන ඛො පන සමයෙන අඤ්ඤතරස්ස භික්ඛුනො උණ්හොදකෙන න්හායන්තස්ස අසුචි මුච්චි. තස්ස කුක්කුච්චං අහොසි…පෙ… ‘‘කිංචිත්තො ත්වං, භික්ඛූ’’ති? ‘‘නාහං, භගවා, මොචනාධිප්පායො’’ති. ‘‘අනාපත්ති, භික්ඛු, නමොචනාධිප්පායස්සා’’ති.</p><p>තෙන ඛො පන සමයෙන අඤ්ඤතරස්ස භික්ඛුනො මොචනාධිප්පායස්ස උණ්හොදකෙන න්හායන්තස්ස අසුචි මුච්චි. තස්ස කුක්කුච්චං අහොසි…පෙ… ‘‘ආපත්තිං ත්වං, භික්ඛු, ආපන්නො සඞ්ඝාදිසෙස’’න්ති.</p><p>තෙන ඛො පන සමයෙන අඤ්ඤතරස්ස භික්ඛුනො මොචනාධිප්පායස්ස උණ්හොදකෙන න්හායන්තස්ස අසුචි න මුච්චි. තස්ස කුක්කුච්චං අහොසි…පෙ… ‘‘අනාපත්ති, භික්ඛු, සඞ්ඝාදිසෙසස්ස; ආපත්ති ථුල්ලච්චයස්සා’’ති.</p><p>තෙන ඛො පන සමයෙන අඤ්ඤතරස්ස භික්ඛුනො අඞ්ගජාතෙ වණො හොති. භෙසජ්ජෙන (තස්ස භෙසජ්ජෙන (?)) ආලිම්පෙන්තස්ස අසුචි මුච්චි. තස්ස කුක්කුච්චං අහොසි…පෙ… ‘‘අනාපත්ති, භික්ඛු, නමොචනාධිප්පායස්සා’’ති.</p><p>තෙන ඛො පන සමයෙන අඤ්ඤතරස්ස භික්ඛුනො අඞ්ගජාතෙ වණො හොති. මොචනාධිප්පායස්ස (තස්ස මොචනාමිප්පායස්ස (ස්‍යා.)) භෙසජ්ජෙන ආලිම්පෙන්තස්ස අසුචි මුච්චි…පෙ… අසුචි න මුච්චි. තස්ස කුක්කුච්චං අහොසි…පෙ… ‘‘අනාපත්ති, භික්ඛු, සඞ්ඝාදිසෙසස්ස; ආපත්ති ථුල්ලච්චයස්සා’’ති.</p><p>තෙන ඛො පන සමයෙන අඤ්ඤතරස්ස භික්ඛුනො අණ්ඩං කණ්ඩුවන්තස්ස අසුචි මුච්චි. තස්ස කුක්කුච්චං අහොසි…පෙ… ‘‘අනාපත්ති, භික්ඛු, නමොචනාධිප්පායස්සා’’ති.</p><p>තෙන ඛො පන සමයෙන අඤ්ඤතරස්ස භික්ඛුනො මොචනාධිප්පායස්ස අණ්ඩං කණ්ඩුවන්තස්ස (කණ්ඩූවන්තස්ස (සී.)) අසුචි මුච්චි…පෙ… අසුචි න මුච්චි. තස්ස කුක්කුච්චං අහොසි…පෙ… ‘‘අනාපත්ති, භික්ඛු, සඞ්ඝාදිසෙසස්ස; ආපත්ති ථුල්ලච්චයස්සා’’ති.</p></div>
@@ -550,6 +874,30 @@ h1,.sub{overflow-wrap:anywhere}
     var id=location.hash.slice(1);if(!id)return;var el=document.getElementById(id);
     if(el&&el.classList.contains("anc")){var r=el.closest(".row");if(r)r.classList.add("hit");}}
   window.addEventListener("hashchange",hit);hit();
+})();
+</script>
+<script>
+(function(){
+  var K="kn-bd-shown",chips=document.querySelectorAll(".bd-chip"),tog=document.getElementById("bd-toggle");
+  function panel(b){return document.getElementById(b.getAttribute("aria-controls"));}
+  function open(b,on){var s=panel(b);if(!s)return;b.setAttribute("aria-expanded",String(on));s.hidden=!on;}
+  chips.forEach(function(b){open(b,false);b.addEventListener("click",function(){open(b,b.getAttribute("aria-expanded")!=="true");});});
+  document.querySelectorAll(".bd-close").forEach(function(c){c.addEventListener("click",function(){
+    var id=c.getAttribute("aria-controls");chips.forEach(function(b){if(b.getAttribute("aria-controls")===id){open(b,false);b.focus();}});});});
+  if(tog){
+    function set(on){document.body.classList.toggle("bd-off",!on);tog.setAttribute("data-on",String(on));
+      tog.textContent=on?"Hide English guides":"Show English guides";if(!on)chips.forEach(function(b){open(b,false);});}
+    var v=true;try{v=localStorage.getItem(K)!=="0";}catch(e){}
+    set(v);
+    tog.addEventListener("click",function(){var on=tog.getAttribute("data-on")!=="true";set(on);try{localStorage.setItem(K,on?"1":"0");}catch(e){}});
+  }
+  /* key words wider than the word column put their meaning on the next line, in the meanings column; measured when a
+     panel opens, when the fonts arrive and when the window changes size */
+  var gl=document.querySelectorAll(".bd-gloss dt");
+  function fit(dt){var m=parseFloat(getComputedStyle(dt).minWidth)||0,w=dt.getBoundingClientRect().width;
+    if(w>0)dt.parentNode.classList.toggle("wrap",w>m+1);}
+  if(window.ResizeObserver){var ro=new ResizeObserver(function(es){es.forEach(function(e){fit(e.target);});});
+    gl.forEach(function(d){ro.observe(d);});}else gl.forEach(fit);
 })();
 </script>
 <script id="ux-nav-js">

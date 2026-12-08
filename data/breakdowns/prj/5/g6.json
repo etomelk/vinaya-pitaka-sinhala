@@ -1,0 +1,179 @@
+{
+ "id": "5-g6",
+ "book": "prj",
+ "page": 5,
+ "section": "g6",
+ "paras": [
+  "215",
+  "219"
+ ],
+ "title": "4. Catutthapārājikaṃ",
+ "titleEnglish": "Meaning to say one state and saying another",
+ "reviewed": true,
+ "mainIdea": "The claims of a superhuman state are run through once more, now for one who means to say one state and, telling a deliberate lie, says another: meaning to say “I attained the first jhāna”, he says “I attained the second jhāna”, and so on through the list. In every case, in three to seven ways, if it is understood the offence is a pārājika, if it is not understood a thullaccaya (§215–219). The text sets the cases out first one state against one other (the “single-root”, §215–217), then the whole list together against the one state left out (the “all-root”, §218–219); the cases in between are only named, to be filled out in the same way.",
+ "items": [
+  {
+   "text": "In three ways: meaning to say “I attained the first jhāna”, saying, a deliberate lie, “I attained the second jhāna”: if it is understood, a pārājika; if it is not understood, a thullaccaya. The same with “the third jhāna” and “the fourth jhāna”, written out.",
+   "pali": "Tīhākārehi paṭhamaṃ jhānaṃ samāpajjinti vattukāmo dutiyaṃ jhānaṃ",
+   "paras": "215"
+  },
+  {
+   "text": "Then in short, from three ways to seven ways, meaning to say “I attained the first jhāna” and saying instead any of the other states: the emptiness, signless and undirected liberation, concentration and attainment; the three knowledges; the four establishments of mindfulness, four right efforts, four bases of power; the five faculties, five powers; the seven factors of awakening; the noble eightfold path; the fruit of stream-entry, once-returning, non-returning; arahantship; “lust, hatred, delusion is given up by me … ”; “my mind is free of obstacles from lust, from hatred, from delusion”. Understood: a pārājika; not understood: a thullaccaya.",
+   "pali": "sattahākārehi paṭhamaṃ jhānaṃ samāpajjinti vattukāmo suññataṃ vimokkhaṃ",
+   "paras": "215"
+  },
+  {
+   "text": "The ways are stated: beforehand it occurs to one “I shall lie”; while lying, “I am lying”; having lied, “I have lied”; concealing one’s view, concealing one’s acceptance, concealing one’s preference, concealing one’s state. The paragraph closes “the broken wheel of the single-root for one who shifts the subject is finished”.",
+   "pali": "Vatthuvisārakassa ekamūlakassa khaṇḍacakkaṃ niṭṭhitaṃ",
+   "paras": "215"
+  },
+  {
+   "text": "Meaning to say “I attained the second jhāna”, saying “I attained the third jhāna”, then “the fourth jhāna” and on in short to “my mind is free of obstacles from delusion”; and, in three to seven ways, meaning to say the second jhāna and saying “I attained the first jhāna”: understood, a pārājika; not understood, a thullaccaya. The paragraph closes “the connected wheel of the single-root for one who shifts the subject”, then “the root is abridged”.",
+   "pali": "sattahākārehi dutiyaṃ jhānaṃ samāpajjinti vattukāmo paṭhamaṃ jhānaṃ",
+   "paras": "216"
+  },
+  {
+   "text": "At the last state of the list: meaning to say “my mind is free of obstacles from delusion”, saying “I attained the first jhāna”; and in short, in three to seven ways, saying “my mind is free of obstacles from hatred”: understood, a pārājika; not understood, a thullaccaya. The single-root is finished; the two-root and the rest are to be filled out as the single-root was.",
+   "pali": "Yathā ekamūlakaṃ vitthāritaṃ evameva dumūlakādipi vitthāretabbaṃ",
+   "paras": "217"
+  },
+  {
+   "text": "The all-root: in three to seven ways, meaning to say the whole list together, from the first jhāna to “my mind is free of obstacles from lust … from hatred”, and saying “my mind is free of obstacles from delusion”: understood, a pārājika; not understood, a thullaccaya.",
+   "pali": "dosā ca me cittaṃ vinīvaraṇanti vattukāmo mohā me cittaṃ",
+   "paras": "218"
+  },
+  {
+   "text": "Meaning to say the whole list from the second jhāna on, with “from delusion”, and saying “I attained the first jhāna”; meaning to say the list from the third jhāna on with the first jhāna, and saying “I attained the second jhāna”; and in short, meaning to say “from delusion” with the first to fourth jhāna and the rest down to “from lust”, and saying “my mind is free of obstacles from hatred”: in each case understood, a pārājika; not understood, a thullaccaya. The seven ways are stated again.",
+   "pali": "mohā ca me cittaṃ vinīvaraṇanti vattukāmo paṭhamaṃ jhānaṃ",
+   "paras": "219"
+  },
+  {
+   "text": "The closing lines: the all-root for one who shifts the subject is finished; the wheel-repetition for one who shifts the subject is finished; the account of the section “meaning to say” is finished.",
+   "pali": "Vatthuvisārakassa cakkapeyyālaṃ niṭṭhitaṃ",
+   "paras": "219"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Understood",
+   "Not understood"
+  ],
+  "rows": [
+   {
+    "label": "Meaning to say one state, saying another (single-root, §215–217)",
+    "cells": [
+     {
+      "text": "pārājika"
+     },
+     {
+      "text": "thullaccaya"
+     }
+    ]
+   },
+   {
+    "label": "Meaning to say the whole list, saying the state left out (all-root, §218–219)",
+    "cells": [
+     {
+      "text": "pārājika"
+     },
+     {
+      "text": "thullaccaya"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "First jhāna meant",
+   "text": "Another state said instead, from the second jhāna to the last of the list (§215).",
+   "pali": "paṭivijānantassa āpatti pārājikassa"
+  },
+  {
+   "step": "Second jhāna meant",
+   "text": "The others said, and the first jhāna (§216).",
+   "pali": "Tīhākārehi dutiyaṃ jhānaṃ samāpajjinti vattukāmo tatiyaṃ jhānaṃ"
+  },
+  {
+   "step": "Last state meant",
+   "text": "The first jhāna and the others said; two-root and the rest to be filled out (§217).",
+   "pali": "Vatthuvisārakassa ekamūlakaṃ niṭṭhitaṃ"
+  },
+  {
+   "step": "All meant",
+   "text": "The whole list meant, the one state left out said (§218–219).",
+   "pali": "Vatthuvisārakassa sabbamūlakaṃ niṭṭhitaṃ"
+  },
+  {
+   "step": "The ruling",
+   "text": "Understood: pārājika; not understood: thullaccaya (§215–219).",
+   "pali": "na paṭivijānantassa āpatti thullaccayassa"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "vattukāma",
+   "meaning": "wanting to speak; meaning to say"
+  },
+  {
+   "pali": "sampajānamusā",
+   "meaning": "deliberate lying"
+  },
+  {
+   "pali": "paṭivijānanta",
+   "meaning": "understanding"
+  },
+  {
+   "pali": "tīhākārehi",
+   "meaning": "in three ways"
+  },
+  {
+   "pali": "sattahākārehi",
+   "meaning": "in seven ways"
+  },
+  {
+   "pali": "vinidhāya",
+   "meaning": "concealing; misrepresenting"
+  },
+  {
+   "pali": "ruci",
+   "meaning": "preference; liking"
+  },
+  {
+   "pali": "vinīvaraṇa",
+   "meaning": "unobstructed; free from hindrances"
+  },
+  {
+   "pali": "paṭinissaṭṭha",
+   "meaning": "given up; renounced"
+  },
+  {
+   "pali": "vatthuvisāraka",
+   "meaning": "with an expanding (shifting) subject matter"
+  },
+  {
+   "pali": "ekamūlaka",
+   "meaning": "based on one item"
+  },
+  {
+   "pali": "sabbamūlaka",
+   "meaning": "based on all items"
+  },
+  {
+   "pali": "khaṇḍacakka",
+   "meaning": "disconnected cycle (lit. broken wheel)"
+  },
+  {
+   "pali": "baddhacakka",
+   "meaning": "connected cycle (lit. bound wheel)"
+  },
+  {
+   "pali": "vitthāretabba",
+   "meaning": "to be filled out in full"
+  }
+ ],
+ "inShort": "Meaning to say one superhuman state and, as a deliberate lie, saying another: if what is said is understood, a pārājika; if not, a thullaccaya, whichever state is meant and whichever is said.",
+ "readings": [
+  "“If it is understood” renders paṭivijānantassa; it is usually read as the one spoken to understanding what is said."
+ ]
+}

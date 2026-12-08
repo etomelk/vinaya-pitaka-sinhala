@@ -2127,3 +2127,54 @@ Playwright, pages 1–3 at 1280 and 390 px with every guide open: no horizontal 
 **For the owner.** Nothing to decide.
 
 **Next.** `prj`, step `guides`, part 2: pages 4–9 (27 guides).
+
+## 2026-12-08 — Pārājikapāḷi (`prj`): guides, part 2 (pages 4–9)
+
+**Sources.** tipitaka-xml a397b37, tipitaka.lk ff1c05c, pitaka.lk-archive 59271ad; the data of bhi 1–15, pct 1–12 and
+prj 1–22 regenerated at the start: no change.
+
+**Guides.** 27 (`data/breakdowns/prj/4–9/`): the third pārājika's seven parts, the fourth's ten, the Sukkavissaṭṭhi's
+four, the Kāyasaṃsagga's four, the Duṭṭhullavācā and Attakāmapāricariya one guide `g` each (titled “Addressing a woman
+with lewd words”, “Praising to a woman the service of one’s own desire”). Drafted by six agents (private scratch
+directories), every file passing `bd_vin.py checkfile`.
+
+**Part names changed** (`data/divisions/prj.json` and the guides' `titleEnglish`), to what the units hold: page 4 g3
+“The words of the rule; killing with one’s own hand or by command; praising death” (§174 explains only sāmaṃ and
+adhiṭṭhāya; “messenger” only in §175); page 5 g4 “Each superhuman state alone; the first and second jhānas paired with
+the others” (§207 takes each state alone, “Suddhikaṃ”), g5 “The further pairs, and the states taken together up to
+seven ways”; page 7 g1 “Udāyī, the brahmin and the brahmin woman; the rule and its words” (§269: one brahmin and his
+wife), g3 “Touching with what is connected to the body; being touched by a woman” (the unit's order).
+
+**Independent reviews** (six fresh agents, `docs/REVIEW_BRIEF.md` §3; every change read by the lead):
+- Page 4 g1–4, 2 changes: §179 the arrangement and sign cases given as printed (no offence for the instigator when
+  done before or after); §174's second chain, both commands a dukkaṭa. Settled: satthahāraka “deadly weapon” (§172's
+  list); §176's grading table cell by cell.
+- Page 4 g5–7, 5 changes: §182 “the Āḷavī bhikkhus' building site” (not a place); a table row removed that put the
+  §183 throwing cases under “not intending death”; §187 maddassu “press it”; §192 no posture invented; a flow step
+  renamed. The abridged “kālamakāsi…pe… na kālamakāsi” cases give only the printed ruling throughout.
+- Page 5 g1–5, about 12 changes: vinidhāya bhāvaṃ “concealing state” (not “intention”; DPD bhāva), carried by the lead
+  to g6–g7; “(yet saying)” removed (§198); ukkheṭita/samukkheṭita “driven off” (DPD); §198 both “Whoever” and “bhikkhu”
+  in short; pubbevassa hoti “it occurs to the speaker beforehand”.
+- Page 5 g6–10, 11 changes: §222's summary verse followed in its own order; §227 abhirati “delight”; §230 the four
+  further sights only “in short” (the text prints the Kassapa sentence for the bhikkhu and the sāmaṇerī alone); the
+  “mine too” cases' reading made the standard one (the bhikkhu who answered); a sick bhikkhu's boast a thullaccaya.
+- Page 6, 11 changes: the bound wheel begins at §241; purposes and roots no longer confused (§242); §250–251 only what
+  is printed; g4: a saṅghādisesa for emission stated only where the text prints it (§263 hot water, §265), elsewhere
+  “given in short”; dream, sensual thought and not intending as three separate rulings.
+- Pages 7–9, about 20 changes: sāratto (masculine) the bhikkhu's lust, not the woman's; every abridged perception run
+  marked “in short”; §275's two paṇḍaka cells (two thullaccayas) in the inShort; §279 āviñchi “pulled”; §282
+  bāhāparamparāya “by the arm”, paṇāmeti “pushes away”; §289 “not sown again”, the saṅghādisesa only where sexual
+  intercourse is named; page 9's animal row a dukkaṭa as printed after its run, the man's run no offence printed.
+- Left as they are: §181 paṭikkamanaṃ haritvā “brings it back” (perhaps “to the dining hall”); §219
+  “Vatthukāmavārakathā” read as “meaning to say”; §265 whose emission (kept neutral); §295 vijāyinī “able to bear”;
+  page 6's highlighted saṅghādisesa cell.
+
+**Checks.** `bd_vin check` 0 problems; `check_site` BAD 0 (60 pages); `plant_test --pages=prj:5,prj:8` 21 of 21;
+Playwright, pages 4–9 at 1280 and 390 px with the guides shown: no horizontal overflow (7, 10, 4, 4, 1, 1 guides).
+
+**New source errors.** None (§211 “Tīkārehi” is logged already; §182 “anāpati” and §174 “voropetti” noticed by the
+drafters, not yet checked for a log entry: to be read in the source by the maps run).
+
+**For the owner.** Nothing to decide.
+
+**Next.** `prj`, step `guides`, part 3: pages 10–18 (24 guides).

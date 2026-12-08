@@ -1,0 +1,212 @@
+{
+ "id": "4-g5",
+ "book": "prj",
+ "page": 4,
+ "section": "g5",
+ "paras": [
+  "180",
+  "182"
+ ],
+ "title": "Vinītavatthu",
+ "titleEnglish": "Cases decided (1): the sick, choking, the building site",
+ "reviewed": true,
+ "mainIdea": "Cases decided under the third pārājika, each put to the Blessed One after remorse: praising death to a sick bhikkhu, a child sat on, a falling pestle and mortar-stand, a father pushed by his son (§180); a blow to free meat stuck in the throat, poisoned alms food, poison given to test (§181); and stones and bricks falling at the Āḷavī bhikkhus’ building site (§182). In case after case the ruling turns on the mind: without intending death, or unknowing, no offence; intending death and the other dies, a pārājika; intending death and the other does not die, or giving poison to test, no pārājika but a thullaccaya.",
+ "items": [
+  {
+   "text": "A bhikkhu is sick. Bhikkhus, out of compassion, praise death to him, and he dies. They become remorseful and tell the Blessed One. The ruling: “You have fallen into an offence, bhikkhus, a pārājika.”",
+   "pali": "Tassa bhikkhū kāruññena maraṇavaṇṇaṃ saṃvaṇṇesuṃ",
+   "paras": "180"
+  },
+  {
+   "text": "A bhikkhu going for alms sits down on a stool where a boy lies covered with a cloth, and crushes and kills him. The ruling: no pārājika; but one is not to sit on a seat without checking it; whoever does so commits a dukkaṭa.",
+   "pali": "Na ca, bhikkhave, appaṭivekkhitvā āsane nisīditabbaṃ",
+   "paras": "180"
+  },
+  {
+   "text": "A bhikkhu laying out seats in a refectory inside a house takes one pestle from pestles set upright; the second pestle falls on the head of a boy, who dies. Asked “What was your mind?”, he says “Unintentionally, Blessed One”: no offence for one acting unintentionally. So too a bhikkhu laying out seats who steps on the mortar-stand and rolls it over, crushing and killing a boy: no offence, unintentionally.",
+   "pali": "Asañcicca ahaṃ, bhagavā",
+   "paras": "180"
+  },
+  {
+   "text": "A father and son have gone forth among the bhikkhus. When the time is announced, the son says to the father “Go, venerable sir, the Saṅgha is waiting for you”, takes him by the back and pushes him; he falls and dies. Not intending death: no offence. The same push made intending death, and he dies: a pārājika. Made intending death, and he falls but does not die: no pārājika, a thullaccaya.",
+   "pali": "gaccha, bhante, saṅgho taṃ patimānetī",
+   "paras": "180"
+  },
+  {
+   "text": "Meat sticks in the throat of a bhikkhu who is eating. Another bhikkhu strikes him a blow on the neck; the meat falls out with blood, and the bhikkhu dies. Not intending death: no offence. The blow struck intending death, and he dies: a pārājika; struck intending death, and he does not die: no pārājika, a thullaccaya.",
+   "pali": "Aññataro bhikkhu maraṇādhippāyo tassa bhikkhuno gīvāyaṃ pahāraṃ adāsi",
+   "paras": "181"
+  },
+  {
+   "text": "A bhikkhu going for alms receives poisoned alms food, brings it back and gives the bhikkhus the first portion; they die. He says “I did not know, Blessed One”: no offence for one who does not know.",
+   "pali": "Anāpatti, bhikkhu, ajānantassā",
+   "paras": "181"
+  },
+  {
+   "text": "A bhikkhu, intending to test, gives poison to another bhikkhu, who dies. He says “I meant to test, Blessed One”: no pārājika, a thullaccaya.",
+   "pali": "Vīmaṃsādhippāyo ahaṃ, bhagavā",
+   "paras": "181"
+  },
+  {
+   "text": "The Āḷavī bhikkhus are making the site of a dwelling. A bhikkhu below lifts up a stone; badly held by the bhikkhu above, it falls on the head of the bhikkhu below, who dies: no offence, unintentionally. The bhikkhu above, intending death, lets the stone go onto the head of the one below: the case where he dies and the case where he does not die are given in short, and the ruling printed after them is no pārājika but a thullaccaya.",
+   "pali": "Uparimo bhikkhu maraṇādhippāyo heṭṭhimassa bhikkhuno matthake silaṃ muñci",
+   "paras": "182"
+  },
+  {
+   "text": "The same with a brick, as the Āḷavī bhikkhus raise the wall of a dwelling: a brick badly held by the bhikkhu above falls and kills the one below: no offence, unintentionally; the bhikkhu above lets the brick go intending death: the two outcomes again in short, and the ruling printed after them is no pārājika but a thullaccaya.",
+   "pali": "Uparimo bhikkhu maraṇādhippāyo heṭṭhimassa bhikkhuno matthake iṭṭhakaṃ muñci",
+   "paras": "182"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Case",
+   "Not intending death",
+   "Intending death, the other dies",
+   "Intending death, the other does not die"
+  ],
+  "rows": [
+   {
+    "label": "Son pushes father (§180)",
+    "cells": [
+     {
+      "text": "Pushes him"
+     },
+     {
+      "text": "no offence"
+     },
+     {
+      "text": "pārājika"
+     },
+     {
+      "text": "thullaccaya"
+     }
+    ]
+   },
+   {
+    "label": "Blow to the neck (§181)",
+    "cells": [
+     {
+      "text": "Strikes him"
+     },
+     {
+      "text": "no offence"
+     },
+     {
+      "text": "pārājika"
+     },
+     {
+      "text": "thullaccaya"
+     }
+    ]
+   },
+   {
+    "label": "Stone or brick (§182)",
+    "cells": [
+     {
+      "text": "Held badly above, or let go"
+     },
+     {
+      "text": "no offence (unintentionally)"
+     },
+     {
+      "text": "in short"
+     },
+     {
+      "text": "thullaccaya (the ruling printed)"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Praising death",
+   "text": "Praise of death to a sick bhikkhu, out of compassion, and he dies: a pārājika (§180).",
+   "pali": "maraṇavaṇṇaṃ saṃvaṇṇesuṃ"
+  },
+  {
+   "step": "Carelessness",
+   "text": "Sitting on a covered boy: no pārājika, but sitting without checking is a dukkaṭa (§180).",
+   "pali": "yo nisīdeyya, āpatti dukkaṭassā"
+  },
+  {
+   "step": "Unintended",
+   "text": "Falling pestle, rolled mortar-stand, badly held stone or brick: no offence (§180, §182).",
+   "pali": "Anāpatti, bhikkhu, asañciccā"
+  },
+  {
+   "step": "Intending death",
+   "text": "The push, the blow: if the other dies a pārājika, if not a thullaccaya (§180–181).",
+   "pali": "So papatitvā na kālamakāsi"
+  },
+  {
+   "step": "Not knowing, testing",
+   "text": "Poisoned food given unknowing: no offence; poison given to test: a thullaccaya (§181).",
+   "pali": "Aññataro bhikkhu vīmaṃsādhippāyo aññatarassa bhikkhuno visaṃ adāsi"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "maraṇavaṇṇa",
+   "meaning": "praise of death"
+  },
+  {
+   "pali": "kāruñña",
+   "meaning": "compassion; pity"
+  },
+  {
+   "pali": "kālamakāsi",
+   "meaning": "died (lit. did time)"
+  },
+  {
+   "pali": "appaṭivekkhitvā",
+   "meaning": "without checking"
+  },
+  {
+   "pali": "musala",
+   "meaning": "pestle"
+  },
+  {
+   "pali": "udukkhalabhaṇḍikā",
+   "meaning": "mortar-stand; the mortar and its parts"
+  },
+  {
+   "pali": "asañcicca",
+   "meaning": "unintentionally"
+  },
+  {
+   "pali": "kiṃcitta",
+   "meaning": "of what mind?; with what intention?"
+  },
+  {
+   "pali": "patimāneti",
+   "meaning": "waits for; awaits"
+  },
+  {
+   "pali": "maraṇādhippāya",
+   "meaning": "intending death; aiming to kill"
+  },
+  {
+   "pali": "namaraṇādhippāya",
+   "meaning": "not intending death"
+  },
+  {
+   "pali": "visagata",
+   "meaning": "poisoned"
+  },
+  {
+   "pali": "aggakārikā",
+   "meaning": "first portion; first taste"
+  },
+  {
+   "pali": "vīmaṃsādhippāya",
+   "meaning": "intending to test"
+  },
+  {
+   "pali": "thullaccaya",
+   "meaning": "(vinaya) grave offence"
+  }
+ ],
+ "inShort": "The ruling follows the mind behind the act: praising death so that a sick bhikkhu dies is a pārājika; without intending death, unintentionally or unknowing, there is no offence; intending death, a pārājika if the other dies and a thullaccaya if he does not; giving poison to test, a thullaccaya; sitting down without checking the seat, a dukkaṭa."
+}

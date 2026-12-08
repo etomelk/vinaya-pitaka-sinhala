@@ -1,0 +1,200 @@
+{
+ "id": "7-g4",
+ "book": "prj",
+ "page": 7,
+ "section": "g4",
+ "paras": [
+  "279",
+  "282"
+ ],
+ "title": "2. Kāyasaṃsaggasikkhāpadaṃ",
+ "titleEnglish": "Wish for contact, the non-offences, and the cases decided",
+ "reviewed": true,
+ "mainIdea": "Eight combinations of intention, bodily effort and contact felt are graded: intent on contact, with effort and the contact felt, a saṅghādisesa; with effort but no contact felt, a dukkaṭa; with no effort, and with the intention to get free in every case, no offence (§279). Then the non-offences and the summary verse of the cases (§280), and the cases decided (§281–282): touching relatives out of affection, a former wife, a yakkhinī, a paṇḍaka, a sleeping or a dead woman, a female animal, a wooden doll; and shaking what a woman has stepped onto or climbed, pulling what she holds, striking, pushing with a bowl, lifting a foot, and trying without touching.",
+ "items": [
+  {
+   "text": "Intent on contact (sevanādhippāyo): effort with the body and the contact felt: a saṅghādisesa; effort with the body, the contact not felt: a dukkaṭa; no effort with the body, the contact felt or not felt: no offence.",
+   "pali": "Sevanādhippāyo kāyena vāyamati, na ca phassaṃ paṭivijānāti, āpatti dukkaṭassa",
+   "paras": "279"
+  },
+  {
+   "text": "Intent on getting free (mokkhādhippāyo): with or without effort, with or without the contact felt: no offence in all four cases.",
+   "pali": "Mokkhādhippāyo kāyena vāyamati, phassaṃ paṭivijānāti, anāpatti",
+   "paras": "279"
+  },
+  {
+   "text": "No offence: unintentionally, through not remembering (asatiyā), for one who does not know, for one who does not consent, for one who is insane, for one deranged, for one overcome by pain, for the first offender.",
+   "pali": "Anāpatti asañcicca, asatiyā, ajānantassa, asādiyantassa, ummattakassa, khittacittassa, vedanāṭṭassa",
+   "paras": "280"
+  },
+  {
+   "text": "A summary verse lists the cases decided: mother, daughter, sister, wife, yakkhī, paṇḍaka; sleeping, dead, animal, wooden doll; squeezing, bridge, road, tree, boat, rope, stick, bowl, bowing, effort without touching.",
+   "pali": "Mātā dhītā bhaginī ca, jāyā yakkhī ca paṇḍako",
+   "paras": "280"
+  },
+  {
+   "text": "Cases decided. A bhikkhu touches his mother out of love for his mother; another his daughter out of love for a daughter, his sister out of love for a sister (in short). Each is anxious (“the Blessed One has laid down a rule: have I fallen into a saṅghādisesa?”) and tells the Blessed One: no saṅghādisesa; a dukkaṭa.",
+   "pali": "aññataro bhikkhu mātuyā mātupemena āmasi",
+   "paras": "281"
+  },
+  {
+   "text": "Bodily contact with his former wife: a saṅghādisesa. With a yakkhinī: a thullaccaya. With a paṇḍaka: a thullaccaya. With a sleeping woman: a saṅghādisesa. With a dead woman: a thullaccaya. With a female animal: a dukkaṭa. With a wooden doll: a dukkaṭa.",
+   "pali": "aññataro bhikkhu purāṇadutiyikāya kāyasaṃsaggaṃ samāpajji",
+   "paras": "281"
+  },
+  {
+   "text": "Many women press round a bhikkhu and lead him along by the arms. Asked “Did you consent?”, he says he did not: no offence for one who does not consent.",
+   "pali": "sambahulā itthiyo aññataraṃ bhikkhuṃ sampīḷetvā bāhāparamparāya ānesuṃ",
+   "paras": "282"
+  },
+  {
+   "text": "With lust, a bhikkhu shakes a bridge a woman has stepped onto, a tree she has climbed, a boat she has boarded: a dukkaṭa each. He pulls a rope or a stick a woman is holding: a thullaccaya each. He pushes a woman away with his bowl (pattena paṇāmesi): a thullaccaya.",
+   "pali": "itthiyā abhirūḷhaṃ saṅkamaṃ sāratto sañcālesi",
+   "paras": "282"
+  },
+  {
+   "text": "Seeing a woman coming on the road, with lust, he strikes her with his shoulder: a saṅghādisesa. As a woman bows to him, with lust, he lifts his foot: a saṅghādisesa.",
+   "pali": "itthiṃ paṭipathe passitvā sāratto aṃsakūṭena pahāraṃ adāsi",
+   "paras": "282"
+  },
+  {
+   "text": "Thinking “I will take hold of the woman”, he makes the effort but does not touch her: no saṅghādisesa; a dukkaṭa.",
+   "pali": "itthiṃ gahessāmīti vāyamitvā na chupi",
+   "paras": "282"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Effort, contact felt",
+   "Effort, contact not felt",
+   "No effort, contact felt",
+   "No effort, contact not felt"
+  ],
+  "rows": [
+   {
+    "label": "Intent on contact (§279)",
+    "cells": [
+     {
+      "text": "saṅghādisesa"
+     },
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "no offence"
+     },
+     {
+      "text": "no offence"
+     }
+    ]
+   },
+   {
+    "label": "Intent on getting free (§279)",
+    "cells": [
+     {
+      "text": "no offence"
+     },
+     {
+      "text": "no offence"
+     },
+     {
+      "text": "no offence"
+     },
+     {
+      "text": "no offence"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Intention and effort",
+   "text": "Eight combinations graded (§279).",
+   "pali": "Sevanādhippāyo kāyena vāyamati phassaṃ paṭivijānāti, āpatti saṅghādisesassa"
+  },
+  {
+   "step": "No offence",
+   "text": "Unintentional, not remembering, not knowing, not consenting, the insane, the deranged, those in pain, the first offender (§280).",
+   "pali": "ummattakassa, khittacittassa, vedanāṭṭassa"
+  },
+  {
+   "step": "Whom he touches",
+   "text": "Relatives, former wife, yakkhinī, paṇḍaka, sleeping or dead woman, animal, doll (§281).",
+   "pali": "yakkhiniyā kāyasaṃsaggaṃ samāpajji"
+  },
+  {
+   "step": "Indirect contact",
+   "text": "Being led along; bridge, tree, boat; rope, stick, bowl (§282).",
+   "pali": "itthiyā gahitaṃ rajjuṃ sāratto"
+  },
+  {
+   "step": "Direct, and attempted",
+   "text": "Shoulder and foot: a saṅghādisesa; trying without touching: a dukkaṭa (§282).",
+   "pali": "itthiyā vandantiyā sāratto pādaṃ uccāresi"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "sevanādhippāya",
+   "meaning": "intending to make contact"
+  },
+  {
+   "pali": "mokkhādhippāya",
+   "meaning": "intending to get free"
+  },
+  {
+   "pali": "asañcicca",
+   "meaning": "unintentionally"
+  },
+  {
+   "pali": "asādiyanta",
+   "meaning": "not consenting"
+  },
+  {
+   "pali": "vedanāṭṭa",
+   "meaning": "afflicted with pain"
+  },
+  {
+   "pali": "khittacitta",
+   "meaning": "deranged; mentally unbalanced"
+  },
+  {
+   "pali": "ādikammika",
+   "meaning": "(vinaya) first offender"
+  },
+  {
+   "pali": "mātupema",
+   "meaning": "love for one’s mother"
+  },
+  {
+   "pali": "purāṇadutiyikā",
+   "meaning": "former wife"
+  },
+  {
+   "pali": "yakkhinī",
+   "meaning": "female yakkha"
+  },
+  {
+   "pali": "dārudhītalikā",
+   "meaning": "wooden doll"
+  },
+  {
+   "pali": "bāhāparamparāya",
+   "meaning": "(leading) by the arm; taking by the arm"
+  },
+  {
+   "pali": "saṅkama",
+   "meaning": "bridge"
+  },
+  {
+   "pali": "aṃsakūṭa",
+   "meaning": "shoulder"
+  },
+  {
+   "pali": "āviñchi",
+   "meaning": "pulled; tugged"
+  }
+ ],
+ "inShort": "Only the intention to make contact, with effort and the contact felt, is a saṅghādisesa; effort without the contact felt is a dukkaṭa, and no effort, or the intention to get free, no offence. In the cases decided, a former wife, a sleeping woman, a shoulder-blow and a lifted foot are saṅghādisesas; a yakkhinī, a paṇḍaka, a dead woman, a rope, a stick or a bowl thullaccayas; relatives out of affection, an animal, a doll, shaking what she stands on, and trying without touching, dukkaṭas; being led along without consenting, no offence."
+}

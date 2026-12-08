@@ -344,6 +344,12 @@ below).
   `checkfile` requires. In the guides tapassī is “an ascetic” (tapanīya states abandoned, §9), apagabbha “free of the
   womb”, §36's “ubho” “the two of them (ubho)”, §54's ravāya “as a cry”; §58's stages of consent are given as the
   text sets them out. CST-131, CST-132 logged. Next: pages 4–9.
+- **Pārājikapāḷi (`prj`): guides, pages 4–9 done 2026-12-08** (autopilot): 27 guides (the third pārājika's seven
+  parts, the fourth's ten, the first and second saṅghādisesa's four each, pages 8 and 9 one `g` each; 53 of the book's
+  109), drafted by six agents and reviewed by six fresh ones (about 60 changes). Five part names changed to what the
+  units hold (page 4 g3, page 5 g4–g5, page 7 g1, g3). In the guides vinidhāya bhāvaṃ is “concealing state”, sāratto
+  (masculine) the bhikkhu's lust, an abridged run (…pe…) gives only the ruling printed after it, “in short”. Next:
+  pages 10–18.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.

@@ -1,0 +1,192 @@
+{
+ "id": "4-g6",
+ "book": "prj",
+ "page": 4,
+ "section": "g6",
+ "paras": [
+  "183",
+  "185"
+ ],
+ "title": "Vinītavatthu",
+ "titleEnglish": "Cases decided (2): falling materials and the sick bhikkhu",
+ "reviewed": true,
+ "mainIdea": "More cases decided under the third pārājika: an adze and a rafter falling at the Āḷavī bhikkhus’ building work, a fall from a scaffold, a fall coming down from a roof, a bhikkhu who throws himself from Gijjhakūṭa, a stone thrown for fun (§183); and a sick bhikkhu who dies after being sweated, given treatment through the nose, massaged, bathed, anointed with oil (§184), raised up, laid down, given food or given drink (§185). Done without intending death, these are no offence; done intending death, the text gives the outcomes in short and prints the ruling: no pārājika but a thullaccaya. Throwing oneself down and throwing a stone for fun are each a dukkaṭa.",
+ "items": [
+  {
+   "text": "At the Āḷavī bhikkhus’ building work a bhikkhu below lifts up an adze; badly held by the bhikkhu above, it falls on the head of the one below, who dies: no offence, unintentionally. The bhikkhu above lets the adze go onto his head intending death: the case where he dies and the case where he does not die are given in short, and the ruling printed after them is no pārājika but a thullaccaya. The same with a rafter.",
+   "pali": "Uparimo bhikkhu maraṇādhippāyo heṭṭhimassa bhikkhuno matthake vāsiṃ muñci",
+   "paras": "183"
+  },
+  {
+   "text": "Tying a scaffold, a bhikkhu says to another “Friend, stand here and tie”; standing there and tying, he falls and dies: “I was not intending death” — no offence. Said intending death: the case where he dies and the case where he does not die are given in short, and the ruling printed after them is no pārājika but a thullaccaya.",
+   "pali": "āvuso, atraṭṭhito bandhāhī",
+   "paras": "183"
+  },
+  {
+   "text": "A bhikkhu, having roofed a dwelling, is coming down; another bhikkhu says “Friend, come down from here”; coming down that way he falls and dies: no offence, not intending death. Said intending death: the case where he dies and the case where he does not die are given in short, and the ruling printed after them is no pārājika but a thullaccaya.",
+   "pali": "āvuso, ito otarāhī",
+   "paras": "183"
+  },
+  {
+   "text": "A bhikkhu, oppressed by discontent, climbs the Gijjhakūṭa mountain and, falling from the precipice, falls on a basket-maker and kills him. The ruling: no pārājika; but one is not to throw oneself down; whoever does so commits a dukkaṭa.",
+   "pali": "Na ca, bhikkhave, attānaṃ pātetabbaṃ",
+   "paras": "183"
+  },
+  {
+   "text": "The group-of-six bhikkhus climb Gijjhakūṭa and throw a stone for fun; it falls on a cowherd and kills him. The ruling: no pārājika; but a stone is not to be thrown for fun; whoever throws one commits a dukkaṭa.",
+   "pali": "Na ca, bhikkhave, davāya silā pavijjhitabbā",
+   "paras": "183"
+  },
+  {
+   "text": "A bhikkhu is sick; bhikkhus sweat him, and he dies: no offence, not intending death. They sweat him intending death: the case where he dies and the case where he does not die are given in short, and the ruling printed after them is no pārājika but a thullaccaya. So too, case by case, when a bhikkhu with a severe headache is given treatment through the nose, and when a sick bhikkhu is massaged, bathed or anointed with oil.",
+   "pali": "Taṃ bhikkhū maraṇādhippāyā sedesuṃ",
+   "paras": "184"
+  },
+  {
+   "text": "The same when a sick bhikkhu is raised up, laid down, given food or given drink: not intending death, no offence; intending death, the outcomes in short and the ruling printed after them no pārājika but a thullaccaya.",
+   "pali": "Tassa bhikkhū maraṇādhippāyā annaṃ adaṃsu",
+   "paras": "185"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Case",
+   "Not intending death",
+   "Intending death (outcomes in short)"
+  ],
+  "rows": [
+   {
+    "label": "Adze, rafter (§183)",
+    "cells": [
+     {
+      "text": "Held badly above, or let go"
+     },
+     {
+      "text": "no offence (unintentionally)"
+     },
+     {
+      "text": "thullaccaya (the ruling printed)"
+     }
+    ]
+   },
+   {
+    "label": "Scaffold, roof (§183)",
+    "cells": [
+     {
+      "text": "“Stand here”, “come down from here”"
+     },
+     {
+      "text": "no offence"
+     },
+     {
+      "text": "thullaccaya (the ruling printed)"
+     }
+    ]
+   },
+   {
+    "label": "Care of the sick (§184–185)",
+    "cells": [
+     {
+      "text": "Sweating, nose, massage, bath, oil, raising, laying down, food, drink"
+     },
+     {
+      "text": "no offence"
+     },
+     {
+      "text": "thullaccaya (the ruling printed)"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Building work",
+   "text": "Adze and rafter badly held: no offence; let go intending death: a thullaccaya as printed (§183).",
+   "pali": "Uparimena bhikkhunā duggahitā vāsī heṭṭhimassa bhikkhuno matthake avatthāsi"
+  },
+  {
+   "step": "Words that lead to a fall",
+   "text": "“Stand here and tie”, “come down from here” (§183).",
+   "pali": "So tatraṭṭhito bandhanto paripatitvā kālamakāsi"
+  },
+  {
+   "step": "Throwing",
+   "text": "Oneself or a stone for fun from Gijjhakūṭa: no pārājika, a dukkaṭa (§183).",
+   "pali": "gijjhakūṭaṃ pabbataṃ abhiruhitvā"
+  },
+  {
+   "step": "The sick",
+   "text": "Treatments and care given to a sick bhikkhu (§184–185).",
+   "pali": "Taṃ bhikkhū sambāhesuṃ"
+  },
+  {
+   "step": "The rulings",
+   "text": "Not intending death: no offence; intending death: no pārājika but a thullaccaya, as printed.",
+   "pali": "anāpatti, bhikkhave, pārājikassa; āpatti thullaccayassā"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "navakamma",
+   "meaning": "building work; construction"
+  },
+  {
+   "pali": "vāsi",
+   "meaning": "adze; axe"
+  },
+  {
+   "pali": "gopānasī",
+   "meaning": "rafter"
+  },
+  {
+   "pali": "duggahita",
+   "meaning": "badly held"
+  },
+  {
+   "pali": "aṭṭaka",
+   "meaning": "scaffold; raised platform"
+  },
+  {
+   "pali": "otarati",
+   "meaning": "comes down; descends"
+  },
+  {
+   "pali": "anabhirati",
+   "meaning": "discontent; dissatisfaction"
+  },
+  {
+   "pali": "papāta",
+   "meaning": "precipice; cliff"
+  },
+  {
+   "pali": "vilīvakāra",
+   "meaning": "basket-maker"
+  },
+  {
+   "pali": "davāya",
+   "meaning": "for fun; for sport"
+  },
+  {
+   "pali": "gopālaka",
+   "meaning": "cowherd"
+  },
+  {
+   "pali": "sīsābhitāpa",
+   "meaning": "severe headache"
+  },
+  {
+   "pali": "sambāhesi",
+   "meaning": "massaged"
+  },
+  {
+   "pali": "abbhañji",
+   "meaning": "anointed"
+  },
+  {
+   "pali": "nipātesi",
+   "meaning": "laid down; made lie down"
+  }
+ ],
+ "inShort": "Where materials fall or a bhikkhu is told to stand or come down somewhere, and where a sick bhikkhu is treated, moved or fed, the act is no offence without the intention of death; with it the text gives the outcomes in short and prints no pārājika but a thullaccaya. Throwing oneself from a precipice, or a stone for fun, is no pārājika but a dukkaṭa."
+}

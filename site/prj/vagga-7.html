@@ -245,6 +245,59 @@ body.bd-off .bdd{display:none}
 
 .pane.bjt{display:block}.joinnote.bjt{display:block}
 h1,.sub{overflow-wrap:anywhere}
+
+h2.sec .bd-chip{font-size:11px;padding:4px 10px;min-height:26px;font-weight:400}
+.bd-chip{margin-left:auto;align-self:center;font-family:var(--f-latin);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);background:var(--surface);border:1px solid var(--accent);border-radius:999px;padding:5px 12px;min-height:30px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.bd-chip:hover{background:var(--accent-soft)}
+.bd-chip span{font:inherit;color:inherit;letter-spacing:inherit}
+.bd-chip .bd-arr::before{content:"▾"}
+.bd-chip[aria-expanded="true"] .bd-arr::before{content:"▴"}
+.bd{width:100%;box-sizing:border-box;margin:16px 0 4px;padding:22px 26px 14px;background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:0 4px 4px 0;font-family:var(--f-latin);color:var(--ink);font-size:16px;line-height:1.6}
+.bd[hidden]{display:none}
+.bd-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin-bottom:6px}
+.bd-kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.bd-title{font-size:20px;font-weight:600}
+.bd-draft{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8A5E08;background:var(--gold-soft);border:1px solid var(--gold);border-radius:999px;padding:0 9px}
+.bd h4{margin:18px 0 6px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:500}
+.bd h5{margin:0 0 6px;font-size:15px;font-weight:600;color:var(--accent)}
+.bd .bd-p,.bd-short p{margin:0}
+.bd-pali{font-family:var(--f-si);color:var(--muted);overflow-wrap:anywhere;display:inline-block;max-width:100%}
+.bd-items,.bd-readings{list-style:none;margin:0;padding:0}
+.bd-items li{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:0 10px;align-items:baseline;padding:4px 0;border-bottom:1px dotted var(--rule)}
+.bd-items li:last-child{border-bottom:0}
+.bd-n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.bd-n a{color:var(--accent);text-decoration:none;font-weight:600}
+.bd-n a:hover{text-decoration:underline}
+.bd-body{min-width:0}
+.bd-items .bd-t{margin-right:4px}
+.bd-flow{margin:0;padding-left:1.4em}
+.bd-flow li{padding:3px 0}
+.bd-flow li b{font-weight:600;margin-right:8px}
+.bd-flow .bd-t{margin-right:6px}
+.bd-gloss{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 32px}
+/* a meaning always starts in the meanings column: beside its key word when the word fits the word column, otherwise
+   on the next line (hanging indent). The script marks a row "wrap" when its word is wider than the column, measured on
+   the reader's screen (owner, 2026-10-25); a word breaks only if wider than the panel */
+.bd-gloss div{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;padding:3px 0 3px calc(7em + 10px);border-bottom:1px dotted var(--rule)}
+.bd-gloss dt{flex:0 0 auto;min-width:7em;max-width:calc(100% + 7em + 10px);margin-left:calc(-7em - 10px);overflow-wrap:anywhere;font-weight:600}
+.bd-gloss dd{flex:1 1 9em;margin:0;color:var(--muted)}
+.bd-gloss div.wrap dd{flex-basis:100%}
+.bd-short{background:var(--bg);border:1px solid var(--rule);border-radius:4px;padding:12px 16px}
+.bd-readings li{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;padding:3px 0}
+.bd .xb-type{font-family:var(--f-latin);font-size:12px;letter-spacing:.1em;text-transform:uppercase;border:1px solid currentColor;border-radius:999px;padding:0 8px}
+.bd .xb-reading{color:var(--accent)}
+.bd-cmp{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:0 20px}
+.bd-col{display:grid;grid-template-rows:subgrid;grid-row:span var(--r)}
+.bd-cell{padding:6px 0;border-top:1px dotted var(--rule)}
+.bd-cell .bd-lab{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+.bd-cell.bd-hl{color:var(--good)}
+.bd-cell.bd-hl .bd-t{font-weight:600}
+.bd-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;margin:18px 0 0;padding-top:10px;border-top:1px solid var(--rule);font-size:13px;font-style:italic;color:var(--faint)}
+.bd-close{font-family:var(--f-latin);font-style:normal;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);background:none;border:1px solid var(--rule);border-radius:999px;padding:4px 12px;min-height:30px;cursor:pointer}
+.bd-close:hover{border-color:var(--accent)}
+.row .bdwrap{grid-column:1 / -1}
+body.bd-off .bd-chip,body.bd-off .bd{display:none}
+@media (max-width:480px){.bd-en{display:none}.bd{padding:16px 14px 10px}.bd-items li{grid-template-columns:4.4em minmax(0,1fr)}.bd-gloss{grid-template-columns:1fr}.bd-cmp{display:block}.bd-col{display:block;margin-top:14px;padding:10px 14px;background:var(--bg);border:1px solid var(--rule);border-radius:4px}}
 </style>
 <style id="ux-nav">
 .site-bar .srch{gap:6px}
@@ -308,13 +361,84 @@ h1,.sub{overflow-wrap:anywhere}
     <p class="lede">At Sāvatthī, Udāyī, living in the forest, shows his dwelling to a brahmin and his wife and, coming up behind her, touches her limbs; she tells her husband, who complains, and the Buddha lays down the rule (§269): a bhikkhu who, overcome, with an altered mind, comes into bodily contact with a woman, holding her hand or braid or touching any of her limbs, commits a saṅghādisesa (§270). The word-analysis explains the rule’s words, a woman being a human female, even a girl born that day, and twelve ways of touching (§271–272). The cases grade the touching by whom he touches and how he perceives them (§273–275) and by touching what is connected to the body or a thing thrown (§276); a woman then touches the bhikkhu (§277–278), and eight combinations of intention, effort and feeling the contact follow (§279). The non-offences (§280) and the Vinītavatthu (§281–282) close the page.</p>
   </div>
   <nav class="tools" aria-label="Page">
-    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button>
+    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button><button type="button" id="bd-toggle" data-on="true">Hide English guides</button>
   </nav>
   
 </header>
 
 <div class="textlist" id="text">
 <!-- BEGIN TEXT -->
+<p class="bd0"><span class="bd0-h">Udāyī, the brahmin and the brahmin woman; the rule and its words · §269–272</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g1">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g1" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">Udāyī, the brahmin and the brahmin woman; the rule and its words</strong></div>
+<h4>The main idea</h4><p class="bd-p">The occasion: the venerable Udāyī, who lives in a forest, shows a brahmin and his wife his dwelling and strokes the woman’s limbs; she tells her husband, who complains, and the Blessed One lays down the rule (§269): a bhikkhu who, overcome, with a changed mind, engages in bodily contact with a woman, holding her hand or her braid or stroking any part of her body, falls into a saṅghādisesa (§270). The word-analysis explains the rule’s words (§271) and names twelve kinds of contact, each defined (§272).</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p269">§269</a></span><span class="bd-body"><span class="bd-t">The Blessed One is staying at Sāvatthī, in the Jeta Grove, Anāthapiṇḍika’s park. The venerable Udāyī lives in a forest; his dwelling is handsome, with an inner room in the middle and a veranda all round, the beds and chairs well laid out, water set out, the surroundings well swept, and many people come to look at it.</span> <span class="bd-pali" lang="pi">බහූ මනුස්සා ආයස්මතො උදායිස්ස විහාරපෙක්ඛකා ආගච්ඡන්ති</span></span></li>
+<li><span class="bd-n"><a href="#p269">§269</a></span><span class="bd-body"><span class="bd-t">A brahmin with his wife asks to see it. Udāyī takes the key, opens the door and goes in; the brahmin follows, and the brahmin woman behind him. Opening some windows and shutting others, Udāyī goes round the inner room, comes up from behind and strokes the brahmin woman’s limbs.</span> <span class="bd-pali" lang="pi">පිට්ඨිතො ආගන්ත්වා තස්සා බ්‍රාහ්මණියා අඞ්ගමඞ්ගානි පරාමසි</span></span></li>
+<li><span class="bd-n"><a href="#p269">§269</a></span><span class="bd-body"><span class="bd-t">The brahmin leaves pleased and praises Udāyī for living in such a forest. His wife answers that Udāyī stroked her limbs just as he does. The brahmin complains that the Sakyan recluses are shameless, and that women of good family cannot go to a monastery or dwelling without being molested.</span> <span class="bd-pali" lang="pi">යථෙව මෙ ත්වං අඞ්ගමඞ්ගානි පරාමසි එවමෙව මෙ සමණො උදායී අඞ්ගමඞ්ගානි</span></span></li>
+<li><span class="bd-n"><a href="#p269">§269</a></span><span class="bd-body"><span class="bd-t">The bhikkhus hear him and complain that Udāyī engages in bodily contact with a woman. The Blessed One has the Saṅgha gathered, asks Udāyī, who admits it, rebukes him and lays down the rule.</span> <span class="bd-pali" lang="pi">සච්චං කිර ත්වං, උදායි, මාතුගාමෙන සද්ධිං කායසංසග්ගං සමාපජ්ජසී</span></span></li>
+<li><span class="bd-n"><a href="#p270">§270</a></span><span class="bd-body"><span class="bd-t">The rule: should any bhikkhu, overcome (otiṇṇo), with a changed mind (vipariṇatena cittena), engage in bodily contact with a woman, holding her hand or holding her braid or stroking any part of her body: a saṅghādisesa.</span> <span class="bd-pali" lang="pi">හත්ථග්ගාහං වා වෙණිග්ගාහං වා අඤ්ඤතරස්ස වා අඤ්ඤතරස්ස වා අඞ්ගස්ස පරාමසනං</span></span></li>
+<li><span class="bd-n"><a href="#p271">§271</a></span><span class="bd-body"><span class="bd-t">“Overcome” is lustful, intent, with a mind bound to her. “Changed”: a lustful mind, a hating mind and a deluded mind are each changed, but here the lustful mind is meant.</span> <span class="bd-pali" lang="pi">ඔතිණ්ණො නාම සාරත්තො අපෙක්ඛවා පටිබද්ධචිත්තො</span></span></li>
+<li><span class="bd-n"><a href="#p271">§271</a></span><span class="bd-body"><span class="bd-t">“Woman” is a human woman, not a female yakkha, a female peta or a female animal; even a girl born that very day, still more an older one. “With” means together. “Engages in bodily contact” is called misconduct (ajjhācāro).</span> <span class="bd-pali" lang="pi">අන්තමසො තදහුජාතාපි දාරිකා, පගෙව මහත්තරී</span></span></li>
+<li><span class="bd-n"><a href="#p271">§271</a></span><span class="bd-body"><span class="bd-t">“Hand”: from the elbow to the tips of the nails. “Braid”: hair alone, or mixed with thread, garlands, money (hirañña), gold, pearls or gems. “Part of the body”: every part apart from the hand and the braid.</span> <span class="bd-pali" lang="pi">අඞ්ගං නාම හත්ථඤ්ච වෙණිඤ්ච ඨපෙත්වා අවසෙසං අඞ්ගං නාම</span></span></li>
+<li><span class="bd-n"><a href="#p272">§272</a></span><span class="bd-body"><span class="bd-t">The twelve kinds of contact, each defined in the text (see the table): touching, stroking, moving down, moving up, bending down, raising up, pulling, pushing away, taking hold, pressing, grasping and contacting. “Saṅghādisesa” is explained (in short).</span> <span class="bd-pali" lang="pi">ආමසනා, පරාමසනා, ඔමසනා, උම්මසනා, ඔලඞ්ඝනා, උල්ලඞ්ඝනා, ආකඩ්ඪනා, පතිකඩ්ඪනා, අභිනිග්ගණ්හනා, අභිනිප්පීළනා, ගහණං, ඡුපනං</span></span></li>
+</ul>
+<h4>Side by side</h4><div class="bd-cmp" style="--n:2">
+<div class="bd-col" style="--r:13"><h5>The kind of contact</h5>
+<div class="bd-cell"><span class="bd-lab">Touching</span> <span class="bd-pali" lang="pi">ආමසනා</span></div>
+<div class="bd-cell"><span class="bd-lab">Stroking</span> <span class="bd-pali" lang="pi">පරාමසනා</span></div>
+<div class="bd-cell"><span class="bd-lab">Moving down</span> <span class="bd-pali" lang="pi">ඔමසනා</span></div>
+<div class="bd-cell"><span class="bd-lab">Moving up</span> <span class="bd-pali" lang="pi">උම්මසනා</span></div>
+<div class="bd-cell"><span class="bd-lab">Bending down</span> <span class="bd-pali" lang="pi">ඔලඞ්ඝනා</span></div>
+<div class="bd-cell"><span class="bd-lab">Raising up</span> <span class="bd-pali" lang="pi">උල්ලඞ්ඝනා</span></div>
+<div class="bd-cell"><span class="bd-lab">Pulling</span> <span class="bd-pali" lang="pi">ආකඩ්ඪනා</span></div>
+<div class="bd-cell"><span class="bd-lab">Pushing away</span> <span class="bd-pali" lang="pi">පතිකඩ්ඪනා</span></div>
+<div class="bd-cell"><span class="bd-lab">Taking hold</span> <span class="bd-pali" lang="pi">අභිනිග්ගණ්හනා</span></div>
+<div class="bd-cell"><span class="bd-lab">Pressing</span> <span class="bd-pali" lang="pi">අභිනිප්පීළනා</span></div>
+<div class="bd-cell"><span class="bd-lab">Grasping</span> <span class="bd-pali" lang="pi">ගහණං</span></div>
+<div class="bd-cell"><span class="bd-lab">Contacting</span> <span class="bd-pali" lang="pi">ඡුපනං</span></div>
+</div>
+<div class="bd-col" style="--r:13"><h5>Defined as</h5>
+<div class="bd-cell"><span class="bd-lab">Touching</span><span class="bd-t">merely touching</span> <span class="bd-pali" lang="pi">ආමට්ඨමත්තා</span></div>
+<div class="bd-cell"><span class="bd-lab">Stroking</span><span class="bd-t">moving this way and that</span> <span class="bd-pali" lang="pi">ඉතොචිතො ච සංචොපනා</span></div>
+<div class="bd-cell"><span class="bd-lab">Moving down</span><span class="bd-t">bringing downwards</span> <span class="bd-pali" lang="pi">හෙට්ඨා ඔරොපනා</span></div>
+<div class="bd-cell"><span class="bd-lab">Moving up</span><span class="bd-t">raising upwards</span> <span class="bd-pali" lang="pi">උද්ධං උච්චාරණා</span></div>
+<div class="bd-cell"><span class="bd-lab">Bending down</span><span class="bd-t">bending downwards</span> <span class="bd-pali" lang="pi">හෙට්ඨා ඔනමනා</span></div>
+<div class="bd-cell"><span class="bd-lab">Raising up</span><span class="bd-t">raising upwards</span> <span class="bd-pali" lang="pi">උද්ධං උච්චාරණා</span></div>
+<div class="bd-cell"><span class="bd-lab">Pulling</span><span class="bd-t">pulling</span> <span class="bd-pali" lang="pi">ආවිඤ්ඡනා</span></div>
+<div class="bd-cell"><span class="bd-lab">Pushing away</span><span class="bd-t">pushing back</span> <span class="bd-pali" lang="pi">පතිප්පණාමනා</span></div>
+<div class="bd-cell"><span class="bd-lab">Taking hold</span><span class="bd-t">taking hold of a part of the body and pressing</span> <span class="bd-pali" lang="pi">අඞ්ගං ගහෙත්වා නිප්පීළනා</span></div>
+<div class="bd-cell"><span class="bd-lab">Pressing</span><span class="bd-t">pressing together with something</span> <span class="bd-pali" lang="pi">කෙනචි සහ නිප්පීළනා</span></div>
+<div class="bd-cell"><span class="bd-lab">Grasping</span><span class="bd-t">merely taking hold</span> <span class="bd-pali" lang="pi">ගහිතමත්තං</span></div>
+<div class="bd-cell"><span class="bd-lab">Contacting</span><span class="bd-t">merely contacting</span> <span class="bd-pali" lang="pi">ඵුට්ඨමත්තං</span></div>
+</div>
+</div>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>The dwelling</b><span class="bd-t">People come to see Udāyī’s handsome forest dwelling; a brahmin and his wife among them (§269).</span> <span class="bd-pali" lang="pi">ඉච්ඡාම මයං භොතො උදායිස්ස විහාරං</span></li>
+<li><b>The act</b><span class="bd-t">Udāyī strokes the brahmin woman’s limbs from behind (§269).</span> <span class="bd-pali" lang="pi">ගබ්භං අනුපරිගන්ත්වා පිට්ඨිතො ආගන්ත්වා</span></li>
+<li><b>Complaint and rule</b><span class="bd-t">The brahmin complains, the bhikkhus report it, the Blessed One rebukes Udāyī and lays down the rule (§269–270).</span> <span class="bd-pali" lang="pi">මාතුගාමෙන සද්ධිං කායසංසග්ගං සමාපජ්ජෙය්‍ය</span></li>
+<li><b>The words</b><span class="bd-t">Overcome, changed, woman, bodily contact, hand, braid, part of the body (§271).</span> <span class="bd-pali" lang="pi">කායසංසග්ගං සමාපජ්ජෙය්‍යාති අජ්ඣාචාරො වුච්චති</span></li>
+<li><b>Twelve kinds</b><span class="bd-t">From touching to contacting, each defined (§272).</span> <span class="bd-pali" lang="pi">ආමසනා නාම ආමට්ඨමත්තා</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">කායසංසග්ග</span></dt><dd>physical contact; touching the body</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඔතිණ්ණ</span></dt><dd>overcome; beset (here: lustful, intent, with a mind bound)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">විපරිණත</span></dt><dd>changed; altered</dd></div>
+<div><dt><span class="bd-pali" lang="pi">මාතුගාම</span></dt><dd>woman; womankind</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සාරත්ත</span></dt><dd>lustful; infatuated</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පටිබද්ධචිත්ත</span></dt><dd>with a mind bound (to); infatuated</dd></div>
+<div><dt><span class="bd-pali" lang="pi">තදහුජාත</span></dt><dd>born that very day</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අජ්ඣාචාර</span></dt><dd>misconduct; transgression</dd></div>
+<div><dt><span class="bd-pali" lang="pi">හත්ථග්ගාහ</span></dt><dd>taking hold of the hand</dd></div>
+<div><dt><span class="bd-pali" lang="pi">වෙණිග්ගාහ</span></dt><dd>taking hold of a braid of hair</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කප්පර</span></dt><dd>elbow</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අඞ්ගමඞ්ගානි</span></dt><dd>limb by limb; all the limbs</dd></div>
+<div><dt><span class="bd-pali" lang="pi">වාතපාන</span></dt><dd>window</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අවාපුරණ</span></dt><dd>key</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඡුපන</span></dt><dd>touching; contacting</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>Udāyī strokes a brahmin woman’s limbs while showing her his dwelling, and the Blessed One lays down the rule: a bhikkhu who, lustful and with a changed mind, engages in bodily contact with a human woman (even a girl born that day), by her hand, her braid or any part of her body, falls into a saṅghādisesa. Twelve kinds of contact are named and defined.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g1">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row" id="p269">
   <div class="gut"><a class="pn" href="#p269" aria-label="Paragraph 269">269</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>තෙන සමයෙන බුද්ධො භගවා සාවත්ථියං විහරති ජෙතවනෙ අනාථපිණ්ඩිකස්ස ආරාමෙ. තෙන ඛො පන සමයෙන ආයස්මා උදායී අරඤ්ඤෙ විහරති. තස්සායස්මතො විහාරො අභිරූපො හොති දස්සනීයො පාසාදිකො, මජ්ඣෙගබ්භො, සමන්තාපරියාගාරො, සුපඤ්ඤත්තං මඤ්චපීඨං භිසිබිම්බොහනං, පානීයං පරිභොජනීයං සුපට්ඨිතං, පරිවෙණං සුසම්මට්ඨං. බහූ මනුස්සා ආයස්මතො උදායිස්ස විහාරපෙක්ඛකා ආගච්ඡන්ති. අඤ්ඤතරොපි බ්‍රාහ්මණො සපජාපතිකො යෙනායස්මා උදායී තෙනුපසඞ්කමි; උපසඞ්කමිත්වා ආයස්මන්තං උදායිං එතදවොච – ‘‘ඉච්ඡාම මයං භොතො උදායිස්ස විහාරං පෙක්ඛිතු’’න්ති. ‘‘තෙන හි, බ්‍රාහ්මණ, පෙක්ඛස්සූ’’ති, අවාපුරණං (අපාපුරණං (ස්‍යා.)) ආදාය ඝටිකං උග්ඝාටෙත්වා කවාටං පණාමෙත්වා විහාරං පාවිසි. සොපි ඛො බ්‍රාහ්මණො ආයස්මතො උදායිස්ස පිට්ඨිතො පාවිසි. සාපි ඛො බ්‍රාහ්මණී තස්ස බ්‍රාහ්මණස්ස පිට්ඨිතො පාවිසි. අථ ඛො ආයස්මා උදායී එකච්චෙ වාතපානෙ විවරන්තො එකච්චෙ වාතපානෙ ථකෙන්තො ගබ්භං අනුපරිගන්ත්වා පිට්ඨිතො ආගන්ත්වා තස්සා බ්‍රාහ්මණියා අඞ්ගමඞ්ගානි පරාමසි. අථ ඛො සො බ්‍රාහ්මණො ආයස්මතා උදායිනා සද්ධිං පටිසම්මොදිත්වා අගමාසි. අථ ඛො සො බ්‍රාහ්මණො අත්තමනො අත්තමනවාචං නිච්ඡාරෙසි – ‘‘උළාරා ඉමෙ සමණා සක්‍යපුත්තියා යෙ ඉමෙ එවරූපෙ අරඤ්ඤෙ විහරන්ති. භවම්පි උදායී උළාරො යො එවරූපෙ අරඤ්ඤෙ විහරතී’’ති.</p><p>එවං වුත්තෙ සා බ්‍රාහ්මණී තං බ්‍රාහ්මණං එතදවොච – ‘‘කුතො තස්ස උළාරත්තතා! යථෙව මෙ ත්වං අඞ්ගමඞ්ගානි පරාමසි එවමෙව මෙ සමණො උදායී අඞ්ගමඞ්ගානි පරාමසී’’ති. අථ ඛො සො බ්‍රාහ්මණො උජ්ඣායති ඛිය්‍යති විපාචෙති – ‘‘අලජ්ජිනො ඉමෙ සමණා සක්‍යපුත්තියා දුස්සීලා මුසාවාදිනො. ඉමෙ හි නාම ධම්මචාරිනො සමචාරිනො බ්‍රහ්මචාරිනො සච්චවාදිනො සීලවන්තො කල්‍යාණධම්මා පටිජානිස්සන්ති! නත්ථි ඉමෙසං සාමඤ්ඤං නත්ථි ඉමෙසං බ්‍රහ්මඤ්ඤං, නට්ඨං ඉමෙසං සාමඤ්ඤං නට්ඨං ඉමෙසං බ්‍රහ්මඤ්ඤං, කුතො ඉමෙසං සාමඤ්ඤං කුතො ඉමෙසං බ්‍රහ්මඤ්ඤං, අපගතා ඉමෙ සාමඤ්ඤා අපගතා ඉමෙ බ්‍රහ්මඤ්ඤා. කථඤ්හි නාම සමණො උදායී මම භරියාය අඞ්ගමඞ්ගානි පරාමසිස්සති! න හි සක්කා කුලිත්ථීහි කුලධීතාහි කුලකුමාරීහි කුලසුණ්හාහි කුලදාසීහි ආරාමං වා විහාරං වා ගන්තුං. සචෙ (සචෙ හි (ස්‍යා.)) කුලිත්ථියො කුලධීතරො (කුලධීතායො (සී. ස්‍යා.)) කුලකුමාරියො කුලසුණ්හායො කුලදාසියො ආරාමං වා විහාරං වා ගච්ඡෙය්‍යුං, තාපි සමණා සක්‍යපුත්තියා දූසෙය්‍යු’’න්ති!</p><p>අස්සොසුං ඛො භික්ඛු තස්ස බ්‍රාහ්මණස්ස උජ්ඣායන්තස්ස ඛිය්‍යන්තස්ස විපාචෙන්තස්ස. යෙ තෙ භික්ඛූ අප්පිච්ඡා…පෙ… තෙ උජ්ඣායන්ති ඛිය්‍යන්ති විපාචෙන්ති – ‘‘කථඤ්හි නාම ආයස්මා උදායී මාතුගාමෙන සද්ධිං කායසංසග්ගං සමාපජ්ජිස්සතී’’ති! අථ ඛො තෙ භික්ඛූ ආයස්මන්තං උදායිං අනෙකපරියායෙන විගරහිත්වා භගවතො එතමත්ථං ආරොචෙසුං. අථ ඛො භගවා එතස්මිං නිදානෙ එතස්මිං පකරණෙ භික්ඛුසඞ්ඝං සන්නිපාතාපෙත්වා ආයස්මන්තං උදායිං පටිපුච්ඡි – ‘‘සච්චං කිර ත්වං, උදායි, මාතුගාමෙන සද්ධිං කායසංසග්ගං සමාපජ්ජසී’’ති? ‘‘සච්චං, භගවා’’ති. විගරහි බුද්ධො භගවා – ‘‘අනනුච්ඡවිකං, මොඝපුරිස, අනනුලොමිකං අප්පතිරූපං අස්සාමණකං අකප්පියං අකරණීයං. කථඤ්හි නාම ත්වං, මොඝපුරිස, මාතුගාමෙන සද්ධිං කායසංසග්ගං සමාපජ්ජිස්සසි! නනු මයා, මොඝපුරිස, අනෙකපරියායෙන විරාගාය ධම්මො දෙසිතො නො සරාගාය…පෙ… කාමපරිළාහානං වූපසමො අක්ඛාතො. නෙතං, මොඝපුරිස, අප්පසන්නානං වා පසාදාය…පෙ… එවඤ්ච පන, භික්ඛවෙ, ඉමං සික්ඛාපදං උද්දිසෙය්‍යාථ –</p></div>
@@ -335,6 +459,123 @@ h1,.sub{overflow-wrap:anywhere}
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>ආමසනා, පරාමසනා, ඔමසනා, උම්මසනා, ඔලඞ්ඝනා, උල්ලඞ්ඝනා, ආකඩ්ඪනා, පතිකඩ්ඪනා, අභිනිග්ගණ්හනා, අභිනිප්පීළනා, ගහණං, ඡුපනං.</p><p><b>ආමසනා</b> නාම ආමට්ඨමත්තා.</p><p><b>පරාමසනා</b> නාම ඉතොචිතො ච සංචොපනා.</p><p><b>ඔමසනා</b> නාම හෙට්ඨා ඔරොපනා.</p><p><b>උම්මසනා</b> නාම උද්ධං උච්චාරණා.</p><p><b>ඔලඞ්ඝනා</b> නාම හෙට්ඨා ඔනමනා.</p><p><b>උල්ලඞ්ඝනා</b> නාම උද්ධං උච්චාරණා.</p><p><b>ආකඩ්ඪනා</b> නාම ආවිඤ්ඡනා (ආවිඤ්ජනා (සී. ස්‍යා.)).</p><p><b>පතිකඩ්ඪනා</b> නාම පතිප්පණාමනා.</p><p><b>අභිනිග්ගණ්හනා</b> නාම අඞ්ගං ගහෙත්වා නිප්පීළනා.</p><p><b>අභිනිප්පීළනා</b> නාම කෙනචි සහ නිප්පීළනා.</p><p><b>ගහණං</b> නාම ගහිතමත්තං.</p><p><b>ඡුපනං</b> නාම ඵුට්ඨමත්තං.</p><p><b>සඞ්ඝාදිසෙසො</b>ති…පෙ… තෙනපි වුච්චති සඞ්ඝාදිසෙසොති.</p></div>
   <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>8. ආමසනා, පරාමසනා, ඔමසනා, උම්මසනා, ඔලඞ්ඝනා, උල්ලඞ්ඝනා, ආකඩ්ඪනා, පතිකඩ්ඪනා, අභිනිග්ගණ්හනා, අභිනිප්පීළනා, ගහණ, ජුපන යන මේ දත යුතු ය.</p><p><b>ආමසනා</b> නම් ආමර්‍ශන මාත්‍ර ය (අත ගෑම ය.)</p><p><b>පරාමසනා</b> නම් ඔබ මොබ පිරිමැදීම ය.</p><p><b>ඔමසනා</b> නම් යටට පිරිමැදීම ය.</p><p><b>උම්මසනා</b> නම් උඩට පිරිමැදීම ය.</p><p><b>ඔලඞ්ඝනා</b> නම් යටට නැමීම ය.</p><p><b>උල්ලඞ්ඝනා</b> නම් උඩට නැමීම ය.</p><p><b>ආකඩ්ඪනා</b> නම් ලංකර ගැණීම (ඇද ගැණීම) ය.</p><p><b>පතිකඞ්ඪනා</b> නම් තමන් කරා හරවා ගැණීම ය.</p><p><b>අභිනිග්ගණ්හනා</b> නම් අවයවයක් ගෙණ මැඩීම ය.</p><p><b>අභිනිප්පීළනා</b> නම් කිසිවක් හා මැඩීම ය.</p><p><b>ගහණ</b> නම් ගැණීම් මාත්‍ර ය.</p><p><b>ජුපන</b> නම් ස්පර්‍ශ කිරීම් මාත්‍ර ය.</p><p><b>සඞ්ඝාදිසේසො</b> යනු ... ඒ කරණ කොට ගෙණ ද සඟවෙසෙස් ය යි කියනු ලැබේ.</p></div>
 </div>
+<p class="bd0"><span class="bd0-h">Touching a woman, two women, a woman and a paṇḍaka: perception and offence · §273–275</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g2">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g2" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">Touching a woman, two women, a woman and a paṇḍaka: perception and offence</strong></div>
+<h4>The main idea</h4><p class="bd-p">The cases of the rule. In each, the one touched is of one kind (a woman, a paṇḍaka, a man or an animal), the bhikkhu is lustful and perceives that one as a woman, is in doubt, or perceives a paṇḍaka, a man or an animal, and with his body he touches the body in any of the twelve ways. The text goes through one being (§273, “based on one”), two beings of the same kind (§274) and two beings of different kinds (§275, “based on two”), and gives the offence for each perception: only a woman perceived as a woman is a saṅghādisesa. Where the text runs through several perceptions in short (…pe…), the offence it prints at the end of the run is given for each.</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p273">§273</a></span><span class="bd-body"><span class="bd-t">One woman, perceived as a woman; the bhikkhu lustful; with his body he touches her body, strokes, moves down, moves up, bends down, raises up, pulls, pushes away, takes hold, presses, grasps or contacts: a saṅghādisesa.</span> <span class="bd-pali" lang="pi">නං ඉත්ථියා කායෙන කායං ආමසති පරාමසති ඔමසති උම්මසති ඔලඞ්ඝෙති උල්ලඞ්ඝෙති ආකඩ්ඪති පතිකඩ්ඪති අභිනිග්ගණ්හාති අභිනිප්පීළෙති ගණ්හාති ඡුපති, ආපත්ති සඞ්ඝාදිසෙසස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p273">§273</a></span><span class="bd-body"><span class="bd-t">A woman about whom he is in doubt, or whom he perceives as a paṇḍaka, a man or an animal: a thullaccaya.</span> <span class="bd-pali" lang="pi">ඉත්ථී ච හොති වෙමතිකො සාරත්තො ච</span></span></li>
+<li><span class="bd-n"><a href="#p273">§273</a></span><span class="bd-body"><span class="bd-t">A paṇḍaka perceived as a paṇḍaka: a thullaccaya; a paṇḍaka about whom he is in doubt, or whom he perceives as a man, an animal or a woman: a dukkaṭa.</span> <span class="bd-pali" lang="pi">පණ්ඩකො ච හොති පණ්ඩකසඤ්ඤී සාරත්තො ච</span></span></li>
+<li><span class="bd-n"><a href="#p273">§273</a></span><span class="bd-body"><span class="bd-t">A man, perceived as a man, or (in short) in doubt, or perceived as an animal, a woman or a paṇḍaka: a dukkaṭa. An animal likewise, perceived as an animal, or (in short) in doubt, or perceived as a woman, a paṇḍaka or a man: a dukkaṭa. The text closes this part: “Based on one, finished.”</span> <span class="bd-pali" lang="pi">තිරච්ඡානගතො ච හොති තිරච්ඡානගතසඤ්ඤී සාරත්තො ච</span></span></li>
+<li><span class="bd-n"><a href="#p274">§274</a></span><span class="bd-body"><span class="bd-t">Two women, perceived as women: two saṅghādisesas; in doubt: two thullaccayas; perceived as paṇḍakas, men or animals (in short): two thullaccayas. Two paṇḍakas perceived as paṇḍakas: two thullaccayas; in doubt, or perceived as men, animals or women (in short): two dukkaṭas. Two men, or two animals, however perceived (in short): two dukkaṭas.</span> <span class="bd-pali" lang="pi">ආපත්ති ද්වින්නං සඞ්ඝාදිසෙසානං</span></span></li>
+<li><span class="bd-n"><a href="#p275">§275</a></span><span class="bd-body"><span class="bd-t">A woman and a paṇḍaka, both perceived as women: a saṅghādisesa with a dukkaṭa; in doubt: a thullaccaya with a dukkaṭa; both perceived as paṇḍakas: two thullaccayas; as men or as animals: a thullaccaya with a dukkaṭa.</span> <span class="bd-pali" lang="pi">ඉත්ථී ච පණ්ඩකො ච උභින්නං ඉත්ථිසඤ්ඤී සාරත්තො ච</span></span></li>
+<li><span class="bd-n"><a href="#p275">§275</a></span><span class="bd-body"><span class="bd-t">A woman and a man, or a woman and an animal, both perceived as women: a saṅghādisesa with a dukkaṭa; in doubt, or perceived as paṇḍakas, men or animals (in short): a thullaccaya with a dukkaṭa.</span> <span class="bd-pali" lang="pi">ආපත්ති සඞ්ඝාදිසෙසෙන දුක්කටස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p275">§275</a></span><span class="bd-body"><span class="bd-t">A paṇḍaka and a man, or a paṇḍaka and an animal, both perceived as paṇḍakas: a thullaccaya with a dukkaṭa; in doubt, or perceived as men, animals or women (in short): two dukkaṭas. A man and an animal, however perceived (in short): two dukkaṭas. The text closes this part: “Based on two, finished.”</span> <span class="bd-pali" lang="pi">පණ්ඩකො ච තිරච්ඡානගතො ච උභින්නං පණ්ඩකසඤ්ඤී සාරත්තො ච</span></span></li>
+</ul>
+<h4>Side by side</h4><div class="bd-cmp" style="--n:5">
+<div class="bd-col" style="--r:15"><h5>Perceived as a woman</h5>
+<div class="bd-cell"><span class="bd-lab">One woman (§273)</span><span class="bd-t">saṅghādisesa</span></div>
+<div class="bd-cell"><span class="bd-lab">One paṇḍaka (§273)</span><span class="bd-t">dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">One man (§273, in short)</span><span class="bd-t">dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">One animal (§273, in short)</span><span class="bd-t">dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">Two women (§274)</span><span class="bd-t">two saṅghādisesas</span></div>
+<div class="bd-cell"><span class="bd-lab">Two paṇḍakas (§274)</span><span class="bd-t">two dukkaṭas</span></div>
+<div class="bd-cell"><span class="bd-lab">Two men (§274)</span><span class="bd-t">two dukkaṭas</span></div>
+<div class="bd-cell"><span class="bd-lab">Two animals (§274)</span><span class="bd-t">two dukkaṭas</span></div>
+<div class="bd-cell"><span class="bd-lab">A woman and a paṇḍaka (§275)</span><span class="bd-t">saṅghādisesa with a dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">A woman and a man (§275)</span><span class="bd-t">saṅghādisesa with a dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">A woman and an animal (§275)</span><span class="bd-t">saṅghādisesa with a dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">A paṇḍaka and a man (§275)</span><span class="bd-t">two dukkaṭas</span></div>
+<div class="bd-cell"><span class="bd-lab">A paṇḍaka and an animal (§275)</span><span class="bd-t">two dukkaṭas</span></div>
+<div class="bd-cell"><span class="bd-lab">A man and an animal (§275)</span><span class="bd-t">two dukkaṭas</span></div>
+</div>
+<div class="bd-col" style="--r:15"><h5>In doubt</h5>
+<div class="bd-cell"><span class="bd-lab">One woman (§273)</span><span class="bd-t">thullaccaya</span></div>
+<div class="bd-cell"><span class="bd-lab">One paṇḍaka (§273)</span><span class="bd-t">dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">One man (§273, in short)</span><span class="bd-t">dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">One animal (§273, in short)</span><span class="bd-t">dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">Two women (§274)</span><span class="bd-t">two thullaccayas</span></div>
+<div class="bd-cell"><span class="bd-lab">Two paṇḍakas (§274)</span><span class="bd-t">two dukkaṭas</span></div>
+<div class="bd-cell"><span class="bd-lab">Two men (§274)</span><span class="bd-t">two dukkaṭas</span></div>
+<div class="bd-cell"><span class="bd-lab">Two animals (§274)</span><span class="bd-t">two dukkaṭas</span></div>
+<div class="bd-cell"><span class="bd-lab">A woman and a paṇḍaka (§275)</span><span class="bd-t">thullaccaya with a dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">A woman and a man (§275)</span><span class="bd-t">thullaccaya with a dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">A woman and an animal (§275)</span><span class="bd-t">thullaccaya with a dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">A paṇḍaka and a man (§275)</span><span class="bd-t">two dukkaṭas</span></div>
+<div class="bd-cell"><span class="bd-lab">A paṇḍaka and an animal (§275)</span><span class="bd-t">two dukkaṭas</span></div>
+<div class="bd-cell"><span class="bd-lab">A man and an animal (§275)</span><span class="bd-t">two dukkaṭas</span></div>
+</div>
+<div class="bd-col" style="--r:15"><h5>Perceived as a paṇḍaka</h5>
+<div class="bd-cell"><span class="bd-lab">One woman (§273)</span><span class="bd-t">thullaccaya</span></div>
+<div class="bd-cell"><span class="bd-lab">One paṇḍaka (§273)</span><span class="bd-t">thullaccaya</span></div>
+<div class="bd-cell"><span class="bd-lab">One man (§273, in short)</span><span class="bd-t">dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">One animal (§273, in short)</span><span class="bd-t">dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">Two women (§274)</span><span class="bd-t">two thullaccayas</span></div>
+<div class="bd-cell"><span class="bd-lab">Two paṇḍakas (§274)</span><span class="bd-t">two thullaccayas</span></div>
+<div class="bd-cell"><span class="bd-lab">Two men (§274)</span><span class="bd-t">two dukkaṭas</span></div>
+<div class="bd-cell"><span class="bd-lab">Two animals (§274)</span><span class="bd-t">two dukkaṭas</span></div>
+<div class="bd-cell"><span class="bd-lab">A woman and a paṇḍaka (§275)</span><span class="bd-t">two thullaccayas</span></div>
+<div class="bd-cell"><span class="bd-lab">A woman and a man (§275)</span><span class="bd-t">thullaccaya with a dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">A woman and an animal (§275)</span><span class="bd-t">thullaccaya with a dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">A paṇḍaka and a man (§275)</span><span class="bd-t">thullaccaya with a dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">A paṇḍaka and an animal (§275)</span><span class="bd-t">thullaccaya with a dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">A man and an animal (§275)</span><span class="bd-t">two dukkaṭas</span></div>
+</div>
+<div class="bd-col" style="--r:15"><h5>Perceived as a man</h5>
+<div class="bd-cell"><span class="bd-lab">One woman (§273)</span><span class="bd-t">thullaccaya</span></div>
+<div class="bd-cell"><span class="bd-lab">One paṇḍaka (§273)</span><span class="bd-t">dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">One man (§273, in short)</span><span class="bd-t">dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">One animal (§273, in short)</span><span class="bd-t">dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">Two women (§274)</span><span class="bd-t">two thullaccayas</span></div>
+<div class="bd-cell"><span class="bd-lab">Two paṇḍakas (§274)</span><span class="bd-t">two dukkaṭas</span></div>
+<div class="bd-cell"><span class="bd-lab">Two men (§274)</span><span class="bd-t">two dukkaṭas</span></div>
+<div class="bd-cell"><span class="bd-lab">Two animals (§274)</span><span class="bd-t">two dukkaṭas</span></div>
+<div class="bd-cell"><span class="bd-lab">A woman and a paṇḍaka (§275)</span><span class="bd-t">thullaccaya with a dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">A woman and a man (§275)</span><span class="bd-t">thullaccaya with a dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">A woman and an animal (§275)</span><span class="bd-t">thullaccaya with a dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">A paṇḍaka and a man (§275)</span><span class="bd-t">two dukkaṭas</span></div>
+<div class="bd-cell"><span class="bd-lab">A paṇḍaka and an animal (§275)</span><span class="bd-t">two dukkaṭas</span></div>
+<div class="bd-cell"><span class="bd-lab">A man and an animal (§275)</span><span class="bd-t">two dukkaṭas</span></div>
+</div>
+<div class="bd-col" style="--r:15"><h5>Perceived as an animal</h5>
+<div class="bd-cell"><span class="bd-lab">One woman (§273)</span><span class="bd-t">thullaccaya</span></div>
+<div class="bd-cell"><span class="bd-lab">One paṇḍaka (§273)</span><span class="bd-t">dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">One man (§273, in short)</span><span class="bd-t">dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">One animal (§273, in short)</span><span class="bd-t">dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">Two women (§274)</span><span class="bd-t">two thullaccayas</span></div>
+<div class="bd-cell"><span class="bd-lab">Two paṇḍakas (§274)</span><span class="bd-t">two dukkaṭas</span></div>
+<div class="bd-cell"><span class="bd-lab">Two men (§274)</span><span class="bd-t">two dukkaṭas</span></div>
+<div class="bd-cell"><span class="bd-lab">Two animals (§274)</span><span class="bd-t">two dukkaṭas</span></div>
+<div class="bd-cell"><span class="bd-lab">A woman and a paṇḍaka (§275)</span><span class="bd-t">thullaccaya with a dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">A woman and a man (§275)</span><span class="bd-t">thullaccaya with a dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">A woman and an animal (§275)</span><span class="bd-t">thullaccaya with a dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">A paṇḍaka and a man (§275)</span><span class="bd-t">two dukkaṭas</span></div>
+<div class="bd-cell"><span class="bd-lab">A paṇḍaka and an animal (§275)</span><span class="bd-t">two dukkaṭas</span></div>
+<div class="bd-cell"><span class="bd-lab">A man and an animal (§275)</span><span class="bd-t">two dukkaṭas</span></div>
+</div>
+</div>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>One being</b><span class="bd-t">A woman, a paṇḍaka, a man or an animal, under each perception (§273).</span> <span class="bd-pali" lang="pi">එකමූලකං නිට්ඨිතං</span></li>
+<li><b>Two of a kind</b><span class="bd-t">Two women, two paṇḍakas, two men, two animals: the offence counted twice (§274).</span> <span class="bd-pali" lang="pi">ද්වෙ ඉත්ථියො ද්වින්නං ඉත්ථීනං ඉත්ථිසඤ්ඤී සාරත්තො ච</span></li>
+<li><b>Two of different kinds</b><span class="bd-t">Each pair of the four kinds: the two offences named together (§275).</span> <span class="bd-pali" lang="pi">දුමූලකං නිට්ඨිතං</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">ඉත්ථිසඤ්ඤී</span></dt><dd>perceiving as a woman</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පුරිසසඤ්ඤී</span></dt><dd>perceiving as a man</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පණ්ඩකසඤ්ඤී</span></dt><dd>perceiving as a paṇḍaka</dd></div>
+<div><dt><span class="bd-pali" lang="pi">තිරච්ඡානගතසඤ්ඤී</span></dt><dd>perceiving as an animal</dd></div>
+<div><dt><span class="bd-pali" lang="pi">වෙමතික</span></dt><dd>in doubt; uncertain</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පණ්ඩක</span></dt><dd>asexual; neuter (a paṇḍaka)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">තිරච්ඡානගත</span></dt><dd>animal</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සාරත්ත</span></dt><dd>lustful; infatuated</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ථුල්ලච්චය</span></dt><dd>(vinaya) heavy offence; grave transgression</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඡුපති</span></dt><dd>touches; contacts</dd></div>
+<div><dt><span class="bd-pali" lang="pi">එකමූලක</span></dt><dd>based on one item</dd></div>
+<div><dt><span class="bd-pali" lang="pi">දුමූලක</span></dt><dd>based on two items</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>Touching a woman, perceived as a woman, with lust, body to body, is a saṅghādisesa; a woman otherwise perceived, or a paṇḍaka perceived as a paṇḍaka, a thullaccaya; everything else a dukkaṭa. With two beings the offences are counted for each, and with a woman and another being the saṅghādisesa or thullaccaya comes with a dukkaṭa (but a woman and a paṇḍaka both perceived as paṇḍakas: two thullaccayas).</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g2">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row" id="p273">
   <div class="gut"><a class="pn" href="#p273" aria-label="Paragraph 273">273</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>ඉත්ථී ච හොති ඉත්ථිසඤ්ඤී සාරත්තො ච භික්ඛු ච. නං ඉත්ථියා කායෙන කායං ආමසති පරාමසති ඔමසති උම්මසති ඔලඞ්ඝෙති උල්ලඞ්ඝෙති ආකඩ්ඪති පතිකඩ්ඪති අභිනිග්ගණ්හාති අභිනිප්පීළෙති ගණ්හාති ඡුපති, ආපත්ති සඞ්ඝාදිසෙසස්ස.</p><p>ඉත්ථී ච හොති වෙමතිකො සාරත්තො ච. භික්ඛු ච නං ඉත්ථියා කායෙන කායං ආමසති පරාමසති…පෙ… ගණ්හාති ඡුපති, ආපත්ති ථුල්ලච්චයස්ස.</p><p>ඉත්ථී ච හොති පණ්ඩකසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං ඉත්ථියා කායෙන කායං ආමසති පරාමසති…පෙ… ගණ්හාති ඡුපති, ආපත්ති ථුල්ලච්චයස්ස.</p><p>ඉත්ථී ච හොති පුරිසසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං ඉත්ථියා කායෙන කායං ආමසති පරාමසති…පෙ… ගණ්හාති ඡුපති, ආපත්ති ථුල්ලච්චයස්ස.</p><p>ඉත්ථී ච හොති තිරච්ඡානගතසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං ඉත්ථියා කායෙන කායං ආමසති පරාමසති…පෙ… ගණ්හාති ඡුපති, ආපත්ති ථුල්ලච්චයස්ස.</p><p>පණ්ඩකො ච හොති පණ්ඩකසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං පණ්ඩකස්ස කායෙන කායං ආමසති පරාමසති…පෙ… ගණ්හාති ඡුපති, ආපත්ති ථුල්ලච්චයස්ස.</p><p>පණ්ඩකො ච හොති වෙමතිකො සාරත්තො ච. භික්ඛු ච නං පණ්ඩකස්ස කායෙන කායං ආමසති පරාමසති…පෙ… ගණ්හාති ඡුපති, ආපත්ති දුක්කටස්ස.</p><p>පණ්ඩකො ච හොති පුරිසසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං පණ්ඩකස්ස කායෙන කායං ආමසති පරාමසති…පෙ… ගණ්හාති ඡුපති, ආපත්ති දුක්කටස්ස.</p><p>පණ්ඩකො ච හොති තිරච්ඡානගතසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං පණ්ඩකස්ස කායෙන කායං ආමසති පරාමසති…පෙ… ගණ්හාති ඡුපති, ආපත්ති දුක්කටස්ස.</p><p>පණ්ඩකො ච හොති ඉත්ථිසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං පණ්ඩකස්ස කායෙන කායං ආමසති පරාමසති…පෙ… ගණ්හාති ඡුපති, ආපත්ති දුක්කටස්ස.</p><p>පුරිසො ච හොති පුරිසසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං පුරිසස්ස කායෙන කායං ආමසති පරාමසති…පෙ… ගණ්හාති ඡුපති, ආපත්ති දුක්කටස්ස.</p><p>පුරිසො ච හොති වෙමතිකො…පෙ… පුරිසො ච හොති තිරච්ඡානගතසඤ්ඤී… පුරිසො ච හොති ඉත්ථිසඤ්ඤී… පුරිසො ච හොති පණ්ඩකසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං පුරිසස්ස කායෙන කායං ආමසති පරාමසති…පෙ… ගණ්හාති ඡුපති, ආපත්ති දුක්කටස්ස.</p><p>තිරච්ඡානගතො ච හොති තිරච්ඡානගතසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං තිරච්ඡානගතස්ස කායෙන කායං ආමසති පරාමසති…පෙ… ගණ්හාති ඡුපති, ආපත්ති දුක්කටස්ස.</p><p>තිරච්ඡානගතො ච හොති වෙමතිකො…පෙ… තිරච්ඡානගතො ච හොති ඉත්ථිසඤ්ඤී… තිරච්ඡානගතො ච හොති පණ්ඩකසඤ්ඤී… තිරච්ඡානගතො ච හොති. පුරිසසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං තිරච්ඡානගතස්ස කායෙන කායං ආමසති පරාමසති…පෙ… ගණ්හාති ඡුපති, ආපත්ති දුක්කටස්ස.</p><p class="ctr">එකමූලකං නිට්ඨිතං.</p></div>
@@ -350,6 +591,87 @@ h1,.sub{overflow-wrap:anywhere}
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>ඉත්ථී ච පණ්ඩකො ච උභින්නං ඉත්ථිසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං උභින්නං කායෙන කායං ආමසති පරාමසති…පෙ… ගණ්හාති ඡුපති, ආපත්ති සඞ්ඝාදිසෙසෙන දුක්කටස්ස.</p><p>ඉත්ථී ච පණ්ඩකො ච උභින්නං වෙමතිකො සාරත්තො ච. භික්ඛු ච නං උභින්නං කායෙන කායං ආමසති පරාමසති…පෙ… ගණ්හාති ඡුපති, ආපත්ති ථුල්ලච්චයෙන දුක්කටස්ස.</p><p>ඉත්ථී ච පණ්ඩකො ච උභින්නං පණ්ඩකසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං උභින්නං කායෙන කායං ආමසති පරාමසති…පෙ… ගණ්හාති ඡුපති, ආපත්ති ද්වින්නං ථුල්ලච්චයානං.</p><p>ඉත්ථී ච පණ්ඩකො ච උභින්නං පුරිසසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං උභින්නං කායෙන කායං ආමසති පරාමසති…පෙ… ගණ්හාති ඡුපති, ආපත්ති ථුල්ලච්චයෙන දුක්කටස්ස.</p><p>ඉත්ථී ච පණ්ඩකො ච උභින්නං තිරච්ඡානගතසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං උභින්නං කායෙන කායං ආමසති පරාමසති…පෙ… ගණ්හාති ඡුපති, ආපත්ති ථුල්ලච්චයෙන දුක්කටස්ස.</p><p>ඉත්ථී ච පුරිසො ච උභින්නං ඉත්ථිසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං උභින්නං කායෙන කායං ආමසති පරාමසති…පෙ… ගණ්හාති ඡුපති, ආපත්ති සඞ්ඝාදිසෙසෙන දුක්කටස්ස.</p><p>ඉත්ථී ච පුරිසො ච උභින්නං වෙමතිකො…පෙ… පණ්ඩකසඤ්ඤී… පුරිසසඤ්ඤී… තිරච්ඡානගතසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං උභින්නං කායෙන කායං ආමසති පරාමසති…පෙ… ගණ්හාති ඡුපති, ආපත්ති ථුල්ලච්චයෙන දුක්කටස්ස.</p><p>ඉත්ථී ච තිරච්ඡානගතො ච උභින්නං ඉත්ථිසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං උභින්නං කායෙන කායං ආමසති පරාමසති…පෙ… ගණ්හාති ඡුපති, ආපත්ති සඞ්ඝාදිසෙසෙන දුක්කටස්ස.</p><p>ඉත්ථී ච තිරච්ඡානගතො ච උභින්නං වෙමතිකො…පෙ… පණ්ඩකසඤ්ඤී… පුරිසසඤ්ඤී … තිරච්ඡානගතසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං උභින්නං කායෙන කායං ආමසති පරාමසති…පෙ… ගණ්හාති ඡුපති, ආපත්ති ථුල්ලච්චයෙන දුක්කටස්ස.</p><p>පණ්ඩකො ච පුරිසො ච උභින්නං පණ්ඩකසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං උභින්නං කායෙන කායං ආමසති පරාමසති…පෙ… ගණ්හාති ඡුපති, ආපත්ති ථුල්ලච්චයෙන දුක්කටස්ස.</p><p>පණ්ඩකො ච පුරිසො ච උභින්නං වෙමතිකො…පෙ… පුරිසසඤ්ඤී… තිරච්ඡානගතසඤ්ඤී… ඉත්ථිසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං උභින්නං කායෙන කායං ආමසති පරාමසති…පෙ… ගණ්හාති ඡුපති, ආපත්ති ද්වින්නං දුක්කටානං.</p><p>පණ්ඩකො ච තිරච්ඡානගතො ච උභින්නං පණ්ඩකසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං උභින්නං කායෙන කායං ආමසති පරාමසති…පෙ… ගණ්හාති ඡුපති, ආපත්ති ථුල්ලච්චයෙන දුක්කටස්ස.</p><p>පණ්ඩකො ච තිරච්ඡානගතො ච උභින්නං වෙමතිකො…පෙ… පුරිසසඤ්ඤී… තිරච්ඡානගතසඤ්ඤී… ඉත්ථිසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං උභින්නං කායෙන කායං ආමසති පරාමසති…පෙ… ගණ්හාති ඡුපති, ආපත්ති ද්වින්නං දුක්කටානං.</p><p>පුරිසො ච තිරච්ඡානගතො ච උභින්නං පුරිසසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං උභින්නං කායෙන කායං ආමසති පරාමසති…පෙ… ගණ්හාති ඡුපති, ආපත්ති ද්වින්නං දුක්කටානං.</p><p>පුරිසො ච තිරච්ඡානගතො ච උභින්නං වෙමතිකො…පෙ… තිරච්ඡානගතසඤ්ඤී… ඉත්ථිසඤ්ඤී… පණ්ඩකසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං උභින්නං කායෙන කායං ආමසති පරාමසති…පෙ… ගණ්හාති ඡුපති, ආපත්ති ද්වින්නං දුක්කටානං.</p><p class="ctr">දුමූලකං නිට්ඨිතං.</p></div>
   <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>10. ස්ත්‍රියකුදු පණ්ඩකයෙකුදු වෙත්, දෙදෙනා පිළිබඳ ස්ත්‍රියක යන හැඟීම් ඇත්තේ, සංරක්තත් වෙයි, මහණ තෙමේත් තමාගේ කයින් දෙදෙනාගේ කය ආමර්‍ශනය කෙරෙයි ද, පරාමර්‍ශනය කෙරෙයි ද, ... ගණියි ද, ස්පර්‍ශ කෙරෙයි ද, සඟවෙසෙස් හා දුකුළාඇවැත් වේ.</p><p>11. ස්ත්‍රියකුදු පණ්ඩකයෙකුදු වෙත්, දෙදෙනා පිළිබඳව විමති ඇත්තේ, සංරක්තත් වෙයි, මහණ තෙමේත් තමාගේ කයින් දෙදෙනාගේ කය ආමර්‍ශනය කෙරෙයි ද, පරාමර්‍ශනය කෙරෙයි ද, ... ගණියි ද, ස්පර්‍ශ කෙරෙයි ද, ථුලැසියක් හා දුකුළාඇවැත් වේ.</p><p>12. ස්ත්‍රියකුදු පණ්ඩකයෙකුදු වෙත්, දෙදෙනා පිළිබඳ ව පණ්ඩක ය යන හැඟීම් ඇත්තේ, සංරක්තත් වෙයි, ඒ මහණ තෙමේත් තමාගේ කයින් දෙදෙනාගේ කය ආමර්‍ශනය කෙරෙයි ද, පරාමර්‍ශනය කෙරෙයි ද, ... ගණියි ද, ස්පර්‍ශ කෙරෙයි ද, ථුලැසිඇවැත් දෙකෙකි.</p><p>13. ස්ත්‍රියකුදු පණ්ඩකයෙකුදු වෙත්, දෙදෙනා පිළිබඳව පුරුෂ ය යන හැඟීම් ඇත්තේ, සංරක්තත් වෙයි, ඒ මහණ තෙමේත් තමාගේ කයින් දෙදෙනාගේ කය ආමර්‍ශනය කෙරෙයි ද, පරාමර්‍ශනය කෙරෙයි ද, ... ගණියි ද, ස්පර්‍ශ කෙරෙයි ද ථුලැසි හා දුකුළාඇවැත් වේ.</p><p>14. ස්ත්‍රියකුදු පණ්ඩකයෙකුදු වෙත්, දෙදෙනා පිළිබඳ තිරිසන්ය යන හැඟීම් ඇත්තේ, සංරක්තත් වේ, ඒ මහණ තෙමේත් තමාගේ කයින් දෙදෙනාගේ කය ආමර්‍ශනය කෙරෙයි ද, පරාමර්‍ශනය කෙරෙයි ද, ... ගණියි ද, ස්පර්‍ශ කෙරෙයි ද, ථුලැසි හා දුකුළාඇවැත් වේ.</p><p>15. ස්ත්‍රියකුදු පුරුෂයෙකුදු වෙත්, දෙදෙනා පිළිබඳ ව ස්ත්‍රිය යන හැඟීම් ඇත්තේ, සංරක්තත් වෙයි, ඒ මහණ තෙමේත් තමාගේ කයින් දෙදෙනාගේ කය ආමර්‍ශනය කෙරෙයි ද, පරාමර්‍ශනය කෙරෙයි ද, ... ගණියි ද, ස්පර්‍ශ කෙරෙයි ද, සඟවෙසෙස් හා දුකුළාඇවැත් වේ.</p><p>16. ස්ත්‍රියකුදු පුරුෂයෙකුදු වෙත්, දෙදෙනා පිළිබඳ ව විමති ඇත්තේ ... පණ්ඩකය යන හැඟීම් ඇත්තේ, ... පුරුෂය යන හැඟීම් ඇත්තේ ... තිරිසන් ය යන හැඟීම් ඇත්තේ, සංරක්තත් වෙයි, මහණ තෙමේත් තමාගේ කයින් දෙදෙනාගේ කය ආමර්‍ශනය කෙරෙයි ද, පරාමර්‍ශනය කෙරෙයි ද, ... ගණියි ද, ස්පර්‍ශ කෙරෙයි ද, ථුලැසි හා දුකුළාඇවැත් වේ.</p><p>17. ස්ත්‍රියකුදු තිරිසනෙකුදු වෙත්, දෙදෙනා පිළිබඳ ස්ත්‍රීහු ය යන හැඟීම් ඇත්තේ, සංරක්තත් වෙයි, මහණ තෙමේත් තමාගේ කයින් දෙදෙනාගේ කය ආමර්‍ශනය කෙරෙයි ද, පරාමර්‍ශනය කෙරෙයි ද, ... ස්පර්‍ශ කෙරෙයි ද, සඟවෙසෙස් හා දුකුළාඇවැත් වේ.</p><p>18. ස්ත්‍රියකුදු තිරිසනෙකුදු වෙත්, දෙදෙනා පිළිබඳව විමති ඇත්තේ, ... පණ්ඩක ය යන හැඟීම් ඇත්තේ, ... පුරුෂය යන හැඟීම් ඇත්තේ, ... තිරිසන් ය යන හැඟීම් ඇත්තේ, ... සංරක්තත් වෙයි, මහණ තෙමේත් තමාගේ කයින් දෙදෙනාගේ කය ආමර්‍ශනය කෙරෙයි ද, පරාමර්‍ශනය කෙරෙයි ද, ගණියි ද, ස්පර්‍ශ කෙරෙයි ද, ථුලැසි හා දුකුළාඇවැත් වේ.</p><p>19. පණ්ඩකයෙකුදු පුරුෂයෙකුදු වෙත්, දෙදෙනා පිළිබඳ ව පණ්ඩක ය යන හැඟීම් ඇත්තේ, සංරක්තත් වෙයි, මහණ තෙමේත් තමාගේ කයින් දෙදෙනාගේ කය ආමර්‍ශනය කෙරෙයි ද, පරාමර්‍ශනය කෙරෙයි ද, ... ගණියි ද, ස්පර්‍ශ කෙරෙයි ද, ථුලැසි හා දුකුළාඇවැත් වේ.</p><p>20. පණ්ඩකයෙකුදු පුරුෂයෙකුදු වෙත්, දෙදෙනා පිළිබඳව විමති ඇත්තේ ... පුරුෂ ය යන හැඟීම් ඇත්තේ, ... තිරිසන්ගතය යන හැඟීම් ඇත්තේ, ... ස්ත්‍රී ය යන හැඟීම් ඇත්තේ, සංරක්තත් වෙයි, මහණ තෙමේත් තමාගේ කයින් දෙදෙනාගේ කය ආමර්‍ශනය කෙරෙයි ද, පරාමර්‍ශනය කෙරෙයි ද, ... ගණියි ද, ස්පර්‍ශ කෙරෙයි ද, දුකුළාඇවැත් දෙකෙකි.</p><p>21. පණ්ඩකයෙකුදු තිරිසනෙකුදු වෙත්, මහණ තෙමේ දෙදෙනා පිළිබඳ ව පණ්ඩක ය යන හැඟීම් ඇත්තේ, සංරක්තත් වෙයි, මහණ තෙමේත් තමාගේ කයින් දෙදෙනාගේ කය ආමර්‍ශනය කෙරෙයි ද, පරාමර්‍ශනය කෙරෙයි ද, ... ගණියි ද, ස්පර්‍ශ කෙරෙයි ද, ථුලැසි හා දුකුළාඇවැත් වේ.</p><p>22. පණ්ඩකයෙකුදු තිරිසනෙකුදු වෙත්, මහණ තෙමේ දෙදෙනා පිළිබඳ ව විමති ඇත්තේ, ... පුරුෂ ය යන හැඟීම් ඇත්තේ ... තිරිසන් ය යන හැඟීම් ඇත්තේ ... ස්ත්‍රී ය යන හැඟීම් ඇත්තේ, සංරක්තත් වෙයි, මහණ තෙමේත් තමාගේ කයින් දෙදෙනාගේ කය ආමර්‍ශනය කෙරෙයි ද, පරාමර්‍ශනය කෙරෙයි ද, ... ගණියි ද, ස්පර්‍ශ කෙරෙයි ද, දුකුළාඇවැත් දෙකෙකි.</p><p>23. පුරුෂයෙකුදු තිරිසනෙකුදු වෙත්, දෙදෙනා පිළිබඳ ව පුරුෂ ය යන හැඟීම් ඇත්තේ සංරක්තත් වෙයි, මහණ තෙමේත් තමාගේ කයින් දෙදෙනාගේ කය ආමර්‍ශනය කෙරෙයි ද, පරාමර්‍ශනය කෙරෙයි ද, ... ගණියි ද ස්පර්‍ශ කෙරෙයි ද, දුකුළාඇවැත් දෙකෙකි.</p><p>24. පුරුෂයෙකුදු තිරිසන්ගතයෙකුදු වෙත්, දෙදෙනා පිළිබඳ ව විමති ඇත්තේ, ... තිරිසන්ගත ය යන හැඟීම් ඇත්තේ ... ස්ත්‍රී ය යන හැඟීම් ඇත්තේ, ... පණ්ඩක ය යන හැඟීම් ඇත්තේ, සංරක්තත් වෙයි, මහණ තෙමේත් තමාගේ කයින් දෙදෙනාගේ කය ආමර්‍ශනය කෙරෙයි ද, පරාමර්‍ශනය කෙරෙයි ද, ... ගණියි ද, ස්පර්‍ශ කෙරෙයි ද, දුකුළාඇවැත් දෙකෙකි.</p><p class="ctr">ද්විමූලකය නිමි.</p></div>
 </div>
+<p class="bd0"><span class="bd0-h">Touching with what is connected to the body; being touched by a woman · §276–278</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g3">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g3" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">Touching with what is connected to the body; being touched by a woman</strong></div>
+<h4>The main idea</h4><p class="bd-p">Two further series, each given for one woman, two women, and a woman with a paṇḍaka, always with a woman perceived as a woman and the bhikkhu lustful (itthisaññī sāratto ca, said of him); each case ends in short. First the bhikkhu touches, not body to body, but through what is connected to the body or with a thing let go (nissaggiya) (§276, “the series on the bhikkhu”). Then the woman touches the bhikkhu, and the offence falls where, intent on contact, there is effort with the body and the contact is felt (§277–278). In this part body to body comes only where the woman touches, and it is a saṅghādisesa; what is connected to a body on one side is a thullaccaya; the rest dukkaṭas.</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p276">§276</a></span><span class="bd-body"><span class="bd-t">A woman, perceived as a woman, with lust: the bhikkhu with his body touches (and so on, in short) what is connected to her body: a thullaccaya; two women: two thullaccayas; a woman and a paṇḍaka, both perceived as women: a thullaccaya with a dukkaṭa.</span> <span class="bd-pali" lang="pi">භික්ඛු ච නං ඉත්ථියා කායෙන කායපටිබද්ධං ආමසති</span></span></li>
+<li><span class="bd-n"><a href="#p276">§276</a></span><span class="bd-body"><span class="bd-t">With what is connected to his body he touches her body: the same, a thullaccaya; two thullaccayas; a thullaccaya with a dukkaṭa.</span> <span class="bd-pali" lang="pi">භික්ඛු ච නං ඉත්ථියා කායපටිබද්ධෙන කායං ආමසති</span></span></li>
+<li><span class="bd-n"><a href="#p276">§276</a></span><span class="bd-body"><span class="bd-t">With what is connected to his body he touches what is connected to hers: a dukkaṭa; two women: two dukkaṭas; a woman and a paṇḍaka: two dukkaṭas.</span> <span class="bd-pali" lang="pi">කායපටිබද්ධෙන කායපටිබද්ධං</span></span></li>
+<li><span class="bd-n"><a href="#p276">§276</a></span><span class="bd-body"><span class="bd-t">With a thing let go (nissaggiya) he touches her body, or what is connected to her body, or a thing let go: in each case a dukkaṭa; two women: two dukkaṭas; a woman and a paṇḍaka: two dukkaṭas. Here the text names only touching (āmasati). It closes: “The series on the bhikkhu, finished.”</span> <span class="bd-pali" lang="pi">භික්ඛු ච නං ඉත්ථියා නිස්සග්ගියෙන කායං ආමසති ආපත්ති දුක්කටස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p277">§277</a></span><span class="bd-body"><span class="bd-t">Now a woman, perceived as a woman, the bhikkhu being lustful (sāratto): she with her body touches (strokes … contacts) the bhikkhu’s body; intent on contact, there is effort with the body and the contact is felt: a saṅghādisesa; two women: two saṅghādisesas; a woman and a paṇḍaka, both touching: a saṅghādisesa with a dukkaṭa.</span> <span class="bd-pali" lang="pi">ඉත්ථී ච නං භික්ඛුස්ස කායෙන කායං ආමසති</span></span></li>
+<li><span class="bd-n"><a href="#p277">§277</a></span><span class="bd-body"><span class="bd-t">She touches with her body what is connected to his body, or with what is connected to her body his body; with the same intention, effort and contact felt: a thullaccaya; two women: two thullaccayas; a woman and a paṇḍaka: a thullaccaya with a dukkaṭa.</span> <span class="bd-pali" lang="pi">සෙවනාධිප්පායො කායෙන වායමති ඵස්සං පටිවිජානාති, ආපත්ති ථුල්ලච්චයස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p278">§278</a></span><span class="bd-body"><span class="bd-t">Connected to connected, or with a thing let go to his body, or to what is connected to his body, with the same intention, effort and contact felt: a dukkaṭa; two women: two dukkaṭas; a woman and a paṇḍaka: two dukkaṭas.</span> <span class="bd-pali" lang="pi">ඉත්ථී ච නං භික්ඛුස්ස කායපටිබද්ධෙන කායපටිබද්ධං ආමසති</span></span></li>
+<li><span class="bd-n"><a href="#p278">§278</a></span><span class="bd-body"><span class="bd-t">With a thing let go she touches a thing let go; intent on contact, there is effort with the body, but the contact is not felt: a dukkaṭa; two women: two dukkaṭas; a woman and a paṇḍaka: two dukkaṭas.</span> <span class="bd-pali" lang="pi">සෙවනාධිප්පායො කායෙන වායමති, න ච ඵස්සං පටිවිජානාති, ආපත්ති දුක්කටස්ස</span></span></li>
+</ul>
+<h4>Side by side</h4><div class="bd-cmp" style="--n:3">
+<div class="bd-col" style="--r:14"><h5>One woman</h5>
+<div class="bd-cell"><span class="bd-lab">Bhikkhu touches: body to what is connected to her body (§276)</span><span class="bd-t">thullaccaya</span></div>
+<div class="bd-cell"><span class="bd-lab">Bhikkhu touches: what is connected to his body to her body (§276)</span><span class="bd-t">thullaccaya</span></div>
+<div class="bd-cell"><span class="bd-lab">Bhikkhu touches: connected to connected (§276)</span><span class="bd-t">dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">Bhikkhu touches: with a thing let go, to her body (§276)</span><span class="bd-t">dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">Bhikkhu touches: with a thing let go, to what is connected (§276)</span><span class="bd-t">dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">Bhikkhu touches: thing let go to thing let go (§276)</span><span class="bd-t">dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">Touched by her (them): body to his body (§277)</span><span class="bd-t">saṅghādisesa</span></div>
+<div class="bd-cell"><span class="bd-lab">Touched by her (them): body to what is connected to his body (§277)</span><span class="bd-t">thullaccaya</span></div>
+<div class="bd-cell"><span class="bd-lab">Touched by her (them): what is connected to her body to his body (§277)</span><span class="bd-t">thullaccaya</span></div>
+<div class="bd-cell"><span class="bd-lab">Touched by her (them): connected to connected (§278)</span><span class="bd-t">dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">Touched by her (them): with a thing let go, to his body (§278)</span><span class="bd-t">dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">Touched by her (them): with a thing let go, to what is connected (§278)</span><span class="bd-t">dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">Touched by her (them): thing let go to thing let go, contact not felt (§278)</span><span class="bd-t">dukkaṭa</span></div>
+</div>
+<div class="bd-col" style="--r:14"><h5>Two women</h5>
+<div class="bd-cell"><span class="bd-lab">Bhikkhu touches: body to what is connected to her body (§276)</span><span class="bd-t">two thullaccayas</span></div>
+<div class="bd-cell"><span class="bd-lab">Bhikkhu touches: what is connected to his body to her body (§276)</span><span class="bd-t">two thullaccayas</span></div>
+<div class="bd-cell"><span class="bd-lab">Bhikkhu touches: connected to connected (§276)</span><span class="bd-t">two dukkaṭas</span></div>
+<div class="bd-cell"><span class="bd-lab">Bhikkhu touches: with a thing let go, to her body (§276)</span><span class="bd-t">two dukkaṭas</span></div>
+<div class="bd-cell"><span class="bd-lab">Bhikkhu touches: with a thing let go, to what is connected (§276)</span><span class="bd-t">two dukkaṭas</span></div>
+<div class="bd-cell"><span class="bd-lab">Bhikkhu touches: thing let go to thing let go (§276)</span><span class="bd-t">two dukkaṭas</span></div>
+<div class="bd-cell"><span class="bd-lab">Touched by her (them): body to his body (§277)</span><span class="bd-t">two saṅghādisesas</span></div>
+<div class="bd-cell"><span class="bd-lab">Touched by her (them): body to what is connected to his body (§277)</span><span class="bd-t">two thullaccayas</span></div>
+<div class="bd-cell"><span class="bd-lab">Touched by her (them): what is connected to her body to his body (§277)</span><span class="bd-t">two thullaccayas</span></div>
+<div class="bd-cell"><span class="bd-lab">Touched by her (them): connected to connected (§278)</span><span class="bd-t">two dukkaṭas</span></div>
+<div class="bd-cell"><span class="bd-lab">Touched by her (them): with a thing let go, to his body (§278)</span><span class="bd-t">two dukkaṭas</span></div>
+<div class="bd-cell"><span class="bd-lab">Touched by her (them): with a thing let go, to what is connected (§278)</span><span class="bd-t">two dukkaṭas</span></div>
+<div class="bd-cell"><span class="bd-lab">Touched by her (them): thing let go to thing let go, contact not felt (§278)</span><span class="bd-t">two dukkaṭas</span></div>
+</div>
+<div class="bd-col" style="--r:14"><h5>A woman and a paṇḍaka</h5>
+<div class="bd-cell"><span class="bd-lab">Bhikkhu touches: body to what is connected to her body (§276)</span><span class="bd-t">thullaccaya with a dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">Bhikkhu touches: what is connected to his body to her body (§276)</span><span class="bd-t">thullaccaya with a dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">Bhikkhu touches: connected to connected (§276)</span><span class="bd-t">two dukkaṭas</span></div>
+<div class="bd-cell"><span class="bd-lab">Bhikkhu touches: with a thing let go, to her body (§276)</span><span class="bd-t">two dukkaṭas</span></div>
+<div class="bd-cell"><span class="bd-lab">Bhikkhu touches: with a thing let go, to what is connected (§276)</span><span class="bd-t">two dukkaṭas</span></div>
+<div class="bd-cell"><span class="bd-lab">Bhikkhu touches: thing let go to thing let go (§276)</span><span class="bd-t">two dukkaṭas</span></div>
+<div class="bd-cell"><span class="bd-lab">Touched by her (them): body to his body (§277)</span><span class="bd-t">saṅghādisesa with a dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">Touched by her (them): body to what is connected to his body (§277)</span><span class="bd-t">thullaccaya with a dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">Touched by her (them): what is connected to her body to his body (§277)</span><span class="bd-t">thullaccaya with a dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">Touched by her (them): connected to connected (§278)</span><span class="bd-t">two dukkaṭas</span></div>
+<div class="bd-cell"><span class="bd-lab">Touched by her (them): with a thing let go, to his body (§278)</span><span class="bd-t">two dukkaṭas</span></div>
+<div class="bd-cell"><span class="bd-lab">Touched by her (them): with a thing let go, to what is connected (§278)</span><span class="bd-t">two dukkaṭas</span></div>
+<div class="bd-cell"><span class="bd-lab">Touched by her (them): thing let go to thing let go, contact not felt (§278)</span><span class="bd-t">two dukkaṭas</span></div>
+</div>
+</div>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>The bhikkhu touches</b><span class="bd-t">Through what is connected to a body, or with a thing let go (§276).</span> <span class="bd-pali" lang="pi">භික්ඛුපෙය්‍යාලො නිට්ඨිතො</span></li>
+<li><b>She touches, body to body</b><span class="bd-t">Intent on contact, effort and contact felt: a saṅghādisesa (§277).</span> <span class="bd-pali" lang="pi">ඉත්ථී ච නං භික්ඛුස්ස කායෙන කායං ආමසති</span></li>
+<li><b>Through what is connected</b><span class="bd-t">One side connected: a thullaccaya (§277).</span> <span class="bd-pali" lang="pi">ඉත්ථී ච නං භික්ඛුස්ස කායෙන කායපටිබද්ධං ආමසති</span></li>
+<li><b>The rest</b><span class="bd-t">Connected to connected, or a thing let go: a dukkaṭa (§278).</span> <span class="bd-pali" lang="pi">ඉත්ථී ච නං භික්ඛුස්ස නිස්සග්ගියෙන නිස්සග්ගියං ආමසති</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">කායපටිබද්ධ</span></dt><dd>connected to the body</dd></div>
+<div><dt><span class="bd-pali" lang="pi">නිස්සග්ගිය</span></dt><dd>(here) something that can be thrown; a thing let go (lit. to be relinquished)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සෙවනාධිප්පාය</span></dt><dd>intending to make contact</dd></div>
+<div><dt><span class="bd-pali" lang="pi">වායමති</span></dt><dd>makes an effort</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඵස්ස</span></dt><dd>contact; touch</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පටිවිජානාති</span></dt><dd>knows; feels (here, the contact)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">භික්ඛුපෙය්‍යාල</span></dt><dd>repetition series on the bhikkhu</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උභො</span></dt><dd>both</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඉත්ථිසඤ්ඤී</span></dt><dd>perceiving as a woman</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සාරත්ත</span></dt><dd>lustful; infatuated</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>If the bhikkhu touches through what is connected to a body on one side, it is a thullaccaya; connected to connected, or with a thing let go, a dukkaṭa. If a woman touches him and, intent on contact, there is effort with the body and the contact is felt, body to body is a saṅghādisesa, one side connected a thullaccaya, the rest dukkaṭas; two women double the offence, and a paṇḍaka with a woman adds a dukkaṭa or makes two dukkaṭas.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g3">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row" id="p276">
   <div class="gut"><a class="pn" href="#p276" aria-label="Paragraph 276">276</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>ඉත්ථී ච හොති ඉත්ථිසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං ඉත්ථියා කායෙන කායපටිබද්ධං ආමසති පරාමසති…පෙ… ගණ්හාති ඡුපති, ආපත්ති ථුල්ලච්චයස්ස…පෙ….</p><p>ද්වෙ ඉත්ථියො ද්වින්නං ඉත්ථීනං ඉත්ථිසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං ද්වින්නං ඉත්ථීනං කායෙන කායපටිබද්ධං ආමසති පරාමසති…පෙ… ගණ්හාති ඡුපති, ආපත්ති ද්වින්නං ථුල්ලච්චයානං …පෙ….</p><p>ඉත්ථී ච පණ්ඩකො ච උභින්නං ඉත්ථිසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං උභින්නං කායෙන කායපටිබද්ධං ආමසති පරාමසති…පෙ… ගණ්හාති ඡුපති, ආපත්ති ථුල්ලච්චයෙන දුක්කටස්ස…පෙ….</p><p>ඉත්ථී ච හොති ඉත්ථිසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං ඉත්ථියා කායපටිබද්ධෙන කායං ආමසති පරාමසති…පෙ… ගණ්හාති ඡුපති, ආපත්ති ථුල්ලච්චයස්ස…පෙ….</p><p>ද්වෙ ඉත්ථියො ද්වින්නං ඉත්ථීනං ඉත්ථිසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං ද්වින්නං ඉත්ථීනං කායපටිබද්ධෙන කායං ආමසති පරාමසති…පෙ… ගණ්හාති ඡුපති, ආපත්ති ද්වින්නං ථුල්ලච්චයානං…පෙ….</p><p>ඉත්ථී ච පණ්ඩකො ච උභින්නං ඉත්ථිසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං උභින්නං කායපටිබද්ධෙන කායං ආමසති පරාමසති…පෙ… ගණ්හාති ඡුපති, ආපත්ති ථුල්ලච්චයෙන දුක්කටස්ස…පෙ….</p><p>ඉත්ථී ච හොති ඉත්ථිසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං ඉත්ථියා කායපටිබද්ධෙන කායපටිබද්ධං ආමසති පරාමසති…පෙ… ගණ්හාති ඡුපති, ආපත්ති දුක්කටස්ස…පෙ….</p><p>ද්වෙ ඉත්ථියො ද්වින්නං ඉත්ථීනං ඉත්ථිසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං ද්වින්නං ඉත්ථීනං කායපටිබද්ධෙන කායපටිබද්ධං ආමසති පරාමසති…පෙ… ගණ්හාති ඡුපති, ආපත්ති ද්වින්නං දුක්කටානං…පෙ….</p><p>ඉත්ථී ච පණ්ඩකො ච උභින්නං ඉත්ථිසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං උභින්නං කායපටිබද්ධෙන කායපටිබද්ධං ආමසති පරාමසති…පෙ… ගණ්හාති ඡුපති, ආපත්ති ද්වින්නං දුක්කටානං…පෙ….</p><p>ඉත්ථී ච හොති ඉත්ථිසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං ඉත්ථියා නිස්සග්ගියෙන කායං ආමසති ආපත්ති දුක්කටස්ස…පෙ….</p><p>ද්වෙ ඉත්ථියො ද්වින්නං ඉත්ථීනං ඉත්ථිසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං ද්වින්නං ඉත්ථීනං නිස්සග්ගියෙන කායං ආමසති, ආපත්ති ද්වින්නං දුක්කටානං…පෙ….</p><p>ඉත්ථී ච පණ්ඩකො ච උභින්නං ඉත්ථිසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං උභින්නං නිස්සග්ගියෙන කායං ආමසති, ආපත්ති ද්වින්නං දුක්කටානං…පෙ….</p><p>ඉත්ථී ච හොති ඉත්ථිසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං ඉත්ථියා නිස්සග්ගියෙන කායපටිබද්ධං ආමසති, ආපත්ති දුක්කටස්ස…පෙ….</p><p>ද්වෙ ඉත්ථියො ද්වින්නං ඉත්ථීනං ඉත්ථිසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං ද්වින්නං ඉත්ථීනං නිස්සග්ගියෙන කායපටිබද්ධං ආමසති, ආපත්ති ද්වින්නං දුක්කටානං…පෙ….</p><p>ඉත්ථී ච පණ්ඩකො ච උභින්නං ඉත්ථිසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං උභින්නං නිස්සග්ගියෙන කායපටිබද්ධං ආමසති, ආපත්ති ද්වින්නං දුක්කටානං…පෙ….</p><p>ඉත්ථී ච හොති ඉත්ථිසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං ඉත්ථියා නිස්සග්ගියෙන නිස්සග්ගියං ආමසති, ආපත්ති දුක්කටස්ස…පෙ….</p><p>ද්වෙ ඉත්ථියො ද්වින්නං ඉත්ථීනං ඉත්ථිසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං ද්වින්නං ඉත්ථීනං නිස්සග්ගියෙන නිස්සග්ගියං ආමසති, ආපත්ති ද්වින්නං දුක්කටානං…පෙ….</p><p>ඉත්ථී ච පණ්ඩකො ච උභින්නං ඉත්ථිසඤ්ඤී සාරත්තො ච. භික්ඛු ච නං උභින්නං නිස්සග්ගියෙන නිස්සග්ගියං ආමසති, ආපත්ති ද්වින්නං දුක්කටානං…පෙ….</p><p class="ctr">භික්ඛුපෙය්‍යාලො නිට්ඨිතො.</p></div>
@@ -365,6 +687,66 @@ h1,.sub{overflow-wrap:anywhere}
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>ඉත්ථී ච හොති ඉත්ථිසඤ්ඤී සාරත්තො ච. ඉත්ථී ච නං භික්ඛුස්ස කායපටිබද්ධෙන කායපටිබද්ධං ආමසති පරාමසති…පෙ… ගණ්හාති ඡුපති, සෙවනාධිප්පායො කායෙන වායමති ඵස්සං පටිවිජානාති, ආපත්ති දුක්කටස්ස…පෙ….</p><p>ද්වෙ ඉත්ථියො ද්වින්නං ඉත්ථීනං ඉත්ථිසඤ්ඤී සාරත්තො ච. ඉත්ථියො ච නං භික්ඛුස්ස කායපටිබද්ධෙන කායපටිබද්ධං ආමසන්ති පරාමසන්ති…පෙ… ගණ්හන්ති ඡුපන්ති, සෙවනාධිප්පායො කායෙන වායමති ඵස්සං පටිවිජානාති, ආපත්ති ද්වින්නං දුක්කටානං…පෙ….</p><p>ඉත්ථී ච පණ්ඩකො ච උභින්නං ඉත්ථිසඤ්ඤී සාරත්තො ච. උභො ච නං භික්ඛුස්ස කායපටිබද්ධෙන කායපටිබද්ධං ආමසන්ති පරාමසන්ති…පෙ… ගණ්හන්ති ඡුපන්ති, සෙවනාධිප්පායො කායෙන වායමති ඵස්සං පටිවිජානාති, ආපත්ති ද්වින්නං දුක්කටානං…පෙ….</p><p>ඉත්ථී ච හොති ඉත්ථිසඤ්ඤී සාරත්තො ච. ඉත්ථී ච නං භික්ඛුස්ස නිස්සග්ගියෙන කායං ආමසති. සෙවනාධිප්පායො කායෙන වායමති ඵස්සං පටිවිජානාති, ආපත්ති දුක්කටස්ස…පෙ….</p><p>ද්වෙ ඉත්ථියො ද්වින්නං ඉත්ථීනං ඉත්ථිසඤ්ඤී සාරත්තො ච. ඉත්ථියො ච නං භික්ඛුස්ස නිස්සග්ගියෙන කායං ආමසන්ති. සෙවනාධිප්පායො කායෙන වායමති ඵස්සං පටිවිජානාති, ආපත්ති ද්වින්නං දුක්කටානං…පෙ….</p><p>ඉත්ථී ච පණ්ඩකො ච උභින්නං ඉත්ථිසඤ්ඤී සාරත්තො ච. උභො ච නං භික්ඛුස්ස නිස්සග්ගියෙන කායං ආමසන්ති. සෙවනාධිප්පායො කායෙන වායමති ඵස්සං පටිවිජානාති, ආපත්ති ද්වින්නං දුක්කටානං…පෙ….</p><p>ඉත්ථී ච හොති ඉත්ථිසඤ්ඤී සාරත්තො ච. ඉත්ථී ච නං භික්ඛුස්ස නිස්සග්ගියෙන කායපටිබද්ධං ආමසති. සෙවනාධිප්පායො කායෙන වායමති ඵස්සං පටිවිජානාති, ආපත්ති දුක්කටස්ස…පෙ….</p><p>ද්වෙ ඉත්ථියො ද්වින්නං ඉත්ථීනං ඉත්ථිසඤ්ඤී සාරත්තො ච. ඉත්ථියො ච නං භික්ඛුස්ස නිස්සග්ගියෙන කායපටිබද්ධං ආමසන්ති. සෙවනාධිප්පායො කායෙන වායමති ඵස්සං පටිවිජානාති, ආපත්ති ද්වින්නං දුක්කටානං…පෙ….</p><p>ඉත්ථී ච පණ්ඩකො ච උභින්නං ඉත්ථිසඤ්ඤී සාරත්තො ච. උභො ච නං භික්ඛුස්ස නිස්සග්ගියෙන කායපටිබද්ධං ආමසන්ති. සෙවනාධිප්පායො කායෙන වායමති ඵස්සං පටිවිජානාති, ආපත්ති ද්වින්නං දුක්කටානං…පෙ….</p><p>ඉත්ථී ච හොති ඉත්ථිසඤ්ඤී සාරත්තො ච. ඉත්ථී ච නං භික්ඛුස්ස නිස්සග්ගියෙන නිස්සග්ගියං ආමසති. සෙවනාධිප්පායො කායෙන වායමති, න ච ඵස්සං පටිවිජානාති, ආපත්ති දුක්කටස්ස…පෙ….</p><p>ද්වෙ ඉත්ථියො ද්වින්නං ඉත්ථීනං ඉත්ථිසඤ්ඤී සාරත්තො ච. ඉත්ථියො ච නං භික්ඛුස්ස නිස්සග්ගියෙන නිස්සග්ගියං ආමසන්ති. සෙවනාධිප්පායො කායෙන වායමති, න ච ඵස්සං පටිවිජානාති, ආපත්ති ද්වින්නං දුක්කටානං…පෙ….</p><p>ඉත්ථී ච පණ්ඩකො ච උභින්නං ඉත්ථිසඤ්ඤී සාරත්තො ච. උභො ච නං භික්ඛුස්ස නිස්සග්ගියෙන නිස්සග්ගියං ආමසන්ති. සෙවනාධිප්පායො කායෙන වායමති, න ච ඵස්සං පටිවිජානාති, ආපත්ති ද්වින්නං දුක්කටානං…පෙ….</p></div>
   <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>10. ස්ත්‍රියකුදු වෙයි, ස්ත්‍රිය යන හැඟීම් ඇත්තේ සංරක්තත් වෙයි, තමාගේ කය පිළිබඳ වූවකින් මහණහුගේ කය පිළිබඳ වූවක් ආමර්‍ශනය කෙරෙයි ද, පරාමර්‍ශනය කෙරෙයි ද, ... ගණියි ද, ස්පර්‍ශ කෙරෙයි ද, සෙවුනා අදහස් ඇත්තේ කයින් වෑයම් කෙරෙයි ද, ස්පර්‍ශය දැන ගණියි ද, දුකුළාඇවැත් වේ. ...</p><p>11. ස්ත්‍රීහු දෙදෙනෙක් වෙත්, ඒ ස්ත්‍රීන් දෙදෙනා පිළිබඳ ව ස්ත්‍රීහු ය යන හැඟීම් ඇත්තේ, සංරක්තත් වෙයි, ස්ත්‍රීහු තමන්ගේ කය පිළිබඳ වූවකින් මහණහුගේ කය පිළිබඳ වූවක් ආමර්‍ශනය කෙරෙත් ද, පරාමර්‍ශනය කෙරෙත් ද, ... ගණිත් ද, ස්පර්‍ශ කෙරෙත් ද, මහණ තෙම සෙවුනා අදහස් ඇත්තේ කයින් වෑයම් කෙරෙයි ද, ස්පර්‍ශය දැන ගණියි ද, දුකුළාඇවැත් දෙකෙකි. ...</p><p>12. ස්ත්‍රියකුදු පණ්ඩකයෙකුදු වෙත්, ඒ දෙදෙනා පිළිබඳ ව ස්ත්‍රීහුය යන හැඟීම් ඇත්තේ, සංරක්තත් වෙයි, දෙදෙනා තමන්ගේ කය පිළිබඳ වූවකින් මහණහුගේ කය පිළිබඳ වූවක් ආමර්‍ශනය කෙරෙත් ද, පරාමර්‍ශනය කෙරෙත් ද, ... ගණිත් ද, ස්පර්‍ශ කෙරෙත් ද, මහණ තෙම සෙවුනා අදහස් ඇත්තේ කයින් වෑයම් කෙරෙයි ද, ස්පර්‍ශය දැන ගණියි ද, දුකුළාඇවැත් දෙකෙකි.</p><p>13. ස්ත්‍රියකුදු වෙයි, ස්ත්‍රියක යන හැඟීම් ඇත්තේ, සංරක්තත් වෙයි, ස්ත්‍රිය දමාලූ දෙයින් මහණහුගේ කය ආමර්‍ශනය කෙරෙයි ද, සෙවුනා අදහස් ඇත්තේ කයින් වෑයම් කෙරෙයි ද, ස්පර්‍ශය දැන ගණියි ද, දුකුළාඇවැත් වේ. ...</p><p>14. ස්ත්‍රීහු දෙදෙනෙක් වෙත්, ඒ ස්ත්‍රීන් දෙදෙනා පිළිබඳ ව ස්ත්‍රීහු ය යන හැඟීම් ඇත්තේ සංරක්තත් වෙයි, ස්ත්‍රීහු ද මුදාලූවකින් මහණහුගේ කය ආමර්‍ශනය කෙරෙත් ද, මහණ සෙවුනා අදහස් ඇත්තේ කයින් වෑයම් කෙරෙයි ද, ස්පර්‍ශය දැන ගණියි ද, දුකුළාඇවැත් දෙකෙකි. ...</p><p>15. ස්ත්‍රියකුදු පණ්ඩකයෙකුදු වෙත්, ඒ දෙදෙනා පිළිබඳව ස්ත්‍රීහුය යන හැඟීම් ඇත්තේ සංරක්තත් වෙයි, දෙදෙනා මුදාලූවකින් මහණහුගේ කය ආමර්‍ශනය කෙරෙත් ද, සෙවුනා අදහස් ඇත්තේ කයින් වෑයම් කෙරෙයි ද, ස්පර්‍ශය දැන ගණියි ද, දුකුළාඇවැත් දෙකෙකි. ...</p><p>16. ස්ත්‍රියකුදු වෙයි, ස්ත්‍රිය යන හැඟීම් ඇත්තේ, සංරක්තත් වෙයි, ස්ත්‍රීත් මුදාලූවකින් මහණහුගේ කය පිළිබඳ වූවක් ආමර්‍ශනය කෙරෙයි ද, සෙවුනා අදහස් ඇත්තේ කයින් වෑයම් කෙරෙයි ද, ස්පර්‍ශය දැන ගණියි ද, දුකුළාඇවැත් වේ. ...</p><p>17. ස්ත්‍රීහු දෙදෙනෙක් වෙත්, ස්ත්‍රීන් දෙදෙනා පිළිබඳ ස්ත්‍රීහුය යන හැඟීම් ඇත්තේ සංරක්තත් වෙයි, ස්ත්‍රීහුත් මුදාලූවකින් මහණහුගේ කය පිළිබඳ වූවක් ආමර්‍ශනය කෙරෙත් ද, මහණ තෙමේත් සෙවුනා අදහස් ඇත්තේ කයින් වෑයම් කෙරෙයි ද, ස්පර්‍ශය දැන ගණියි ද, දුකුළාඇවැත් දෙකෙකි. ...</p><p>18. ස්ත්‍රියකුදු පණ්ඩකයකුදු වෙත්, දෙදෙනා පිළිබඳව ස්ත්‍රීහු ය යන හැඟීම් ඇත්තේ සංරක්තත් වෙයි, දෙදෙන මුදාලූවකින් මහණහුගේ කය පිළිබඳ වූවක් ආමර්‍ශනය කෙරෙත් ද, සෙවුනා අදහස් ඇත්තේ, එ මහණත් කයින් වෑයම් කෙරෙයි ද, ස්පර්‍ශය දැන ගණියි ද, දුකුළාඇවැත් දෙකෙකි. ...</p><p>19. ස්ත්‍රියක් වෙයි, ස්ත්‍රිය යන හැඟීම් ඇත්තේ සංරක්තත් වෙයි, ස්ත්‍රිය ද මහණහු පිළිබඳ මුදාලූවකින් මුදාලූවක් ආමර්‍ශනය කෙරෙයි ද, සෙවුනා අදහස් ඇත්තේ කයින් වෑයම් කෙරෙයි ද, පහස නොදනියි ද, දුකුළාඇවැත් වේ. ...</p><p>20. ස්ත්‍රීහු දෙදෙනෙක් වෙත්, ස්ත්‍රීන් දෙදෙනා පිළිබඳ ව ස්ත්‍රීහුය යන හැඟීම් ඇත්තේ සංරක්තත් වෙයි, ස්ත්‍රීහුත් මුදාලූවකින් මහණහු පිළිබඳ මුදාලූවක් ආමර්‍ශනය කෙරෙත් ද, ඒ මහණ තෙමේ සෙවුනා අදහස් ඇත්තේ කයින් වෑයම් කෙරෙයි ද, ස්පර්‍ශය නො ම දනියි ද, දුකුළැඇවැත් දෙකෙකි. ...</p><p>21. ස්ත්‍රියකුදු පණ්ඩකයෙකුදු වෙත්, දෙදෙනා පිළිබඳ ව ස්ත්‍රීහු ය යන හැඟීම් ඇත්තේ සංරක්තත් වෙයි ද, දෙදෙනා ම මුදාලූවකින් මහණහු පිළිබඳ මුදාලූවක් ආමර්‍ශනය කෙරෙත් ද, සෙවුනා අදහස් ඇත්තේ කයින් වෑයම් කෙරෙයි ද, ස්පර්‍ශය නො ම දනියි ද, දුකුළාඇවැත් දෙකෙකි. ...</p></div>
 </div>
+<p class="bd0"><span class="bd0-h">Wish for contact, the non-offences, and the cases decided · §279–282</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g4">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g4" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">Wish for contact, the non-offences, and the cases decided</strong></div>
+<h4>The main idea</h4><p class="bd-p">Eight combinations of intention, bodily effort and contact felt are graded: intent on contact, with effort and the contact felt, a saṅghādisesa; with effort but no contact felt, a dukkaṭa; with no effort, and with the intention to get free in every case, no offence (§279). Then the non-offences and the summary verse of the cases (§280), and the cases decided (§281–282): touching relatives out of affection, a former wife, a yakkhinī, a paṇḍaka, a sleeping or a dead woman, a female animal, a wooden doll; and shaking what a woman has stepped onto or climbed, pulling what she holds, striking, pushing with a bowl, lifting a foot, and trying without touching.</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p279">§279</a></span><span class="bd-body"><span class="bd-t">Intent on contact (sevanādhippāyo): effort with the body and the contact felt: a saṅghādisesa; effort with the body, the contact not felt: a dukkaṭa; no effort with the body, the contact felt or not felt: no offence.</span> <span class="bd-pali" lang="pi">සෙවනාධිප්පායො කායෙන වායමති, න ච ඵස්සං පටිවිජානාති, ආපත්ති දුක්කටස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p279">§279</a></span><span class="bd-body"><span class="bd-t">Intent on getting free (mokkhādhippāyo): with or without effort, with or without the contact felt: no offence in all four cases.</span> <span class="bd-pali" lang="pi">මොක්ඛාධිප්පායො කායෙන වායමති, ඵස්සං පටිවිජානාති, අනාපත්ති</span></span></li>
+<li><span class="bd-n"><a href="#p280">§280</a></span><span class="bd-body"><span class="bd-t">No offence: unintentionally, through not remembering (asatiyā), for one who does not know, for one who does not consent, for one who is insane, for one deranged, for one overcome by pain, for the first offender.</span> <span class="bd-pali" lang="pi">අනාපත්ති අසඤ්චිච්ච, අසතියා, අජානන්තස්ස, අසාදියන්තස්ස, උම්මත්තකස්ස, ඛිත්තචිත්තස්ස, වෙදනාට්ටස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p280">§280</a></span><span class="bd-body"><span class="bd-t">A summary verse lists the cases decided: mother, daughter, sister, wife, yakkhī, paṇḍaka; sleeping, dead, animal, wooden doll; squeezing, bridge, road, tree, boat, rope, stick, bowl, bowing, effort without touching.</span> <span class="bd-pali" lang="pi">මාතා ධීතා භගිනී ච, ජායා යක්ඛී ච පණ්ඩකො</span></span></li>
+<li><span class="bd-n"><a href="#p281">§281</a></span><span class="bd-body"><span class="bd-t">Cases decided. A bhikkhu touches his mother out of love for his mother; another his daughter out of love for a daughter, his sister out of love for a sister (in short). Each is anxious (“the Blessed One has laid down a rule: have I fallen into a saṅghādisesa?”) and tells the Blessed One: no saṅghādisesa; a dukkaṭa.</span> <span class="bd-pali" lang="pi">අඤ්ඤතරො භික්ඛු මාතුයා මාතුපෙමෙන ආමසි</span></span></li>
+<li><span class="bd-n"><a href="#p281">§281</a></span><span class="bd-body"><span class="bd-t">Bodily contact with his former wife: a saṅghādisesa. With a yakkhinī: a thullaccaya. With a paṇḍaka: a thullaccaya. With a sleeping woman: a saṅghādisesa. With a dead woman: a thullaccaya. With a female animal: a dukkaṭa. With a wooden doll: a dukkaṭa.</span> <span class="bd-pali" lang="pi">අඤ්ඤතරො භික්ඛු පුරාණදුතියිකාය කායසංසග්ගං සමාපජ්ජි</span></span></li>
+<li><span class="bd-n"><a href="#p282">§282</a></span><span class="bd-body"><span class="bd-t">Many women press round a bhikkhu and lead him along by the arms. Asked “Did you consent?”, he says he did not: no offence for one who does not consent.</span> <span class="bd-pali" lang="pi">සම්බහුලා ඉත්ථියො අඤ්ඤතරං භික්ඛුං සම්පීළෙත්වා බාහාපරම්පරාය ආනෙසුං</span></span></li>
+<li><span class="bd-n"><a href="#p282">§282</a></span><span class="bd-body"><span class="bd-t">With lust, a bhikkhu shakes a bridge a woman has stepped onto, a tree she has climbed, a boat she has boarded: a dukkaṭa each. He pulls a rope or a stick a woman is holding: a thullaccaya each. He pushes a woman away with his bowl (pattena paṇāmesi): a thullaccaya.</span> <span class="bd-pali" lang="pi">ඉත්ථියා අභිරූළ්හං සඞ්කමං සාරත්තො සඤ්චාලෙසි</span></span></li>
+<li><span class="bd-n"><a href="#p282">§282</a></span><span class="bd-body"><span class="bd-t">Seeing a woman coming on the road, with lust, he strikes her with his shoulder: a saṅghādisesa. As a woman bows to him, with lust, he lifts his foot: a saṅghādisesa.</span> <span class="bd-pali" lang="pi">ඉත්ථිං පටිපථෙ පස්සිත්වා සාරත්තො අංසකූටෙන පහාරං අදාසි</span></span></li>
+<li><span class="bd-n"><a href="#p282">§282</a></span><span class="bd-body"><span class="bd-t">Thinking “I will take hold of the woman”, he makes the effort but does not touch her: no saṅghādisesa; a dukkaṭa.</span> <span class="bd-pali" lang="pi">ඉත්ථිං ගහෙස්සාමීති වායමිත්වා න ඡුපි</span></span></li>
+</ul>
+<h4>Side by side</h4><div class="bd-cmp" style="--n:4">
+<div class="bd-col" style="--r:3"><h5>Effort, contact felt</h5>
+<div class="bd-cell"><span class="bd-lab">Intent on contact (§279)</span><span class="bd-t">saṅghādisesa</span></div>
+<div class="bd-cell"><span class="bd-lab">Intent on getting free (§279)</span><span class="bd-t">no offence</span></div>
+</div>
+<div class="bd-col" style="--r:3"><h5>Effort, contact not felt</h5>
+<div class="bd-cell"><span class="bd-lab">Intent on contact (§279)</span><span class="bd-t">dukkaṭa</span></div>
+<div class="bd-cell"><span class="bd-lab">Intent on getting free (§279)</span><span class="bd-t">no offence</span></div>
+</div>
+<div class="bd-col" style="--r:3"><h5>No effort, contact felt</h5>
+<div class="bd-cell"><span class="bd-lab">Intent on contact (§279)</span><span class="bd-t">no offence</span></div>
+<div class="bd-cell"><span class="bd-lab">Intent on getting free (§279)</span><span class="bd-t">no offence</span></div>
+</div>
+<div class="bd-col" style="--r:3"><h5>No effort, contact not felt</h5>
+<div class="bd-cell"><span class="bd-lab">Intent on contact (§279)</span><span class="bd-t">no offence</span></div>
+<div class="bd-cell"><span class="bd-lab">Intent on getting free (§279)</span><span class="bd-t">no offence</span></div>
+</div>
+</div>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>Intention and effort</b><span class="bd-t">Eight combinations graded (§279).</span> <span class="bd-pali" lang="pi">සෙවනාධිප්පායො කායෙන වායමති ඵස්සං පටිවිජානාති, ආපත්ති සඞ්ඝාදිසෙසස්ස</span></li>
+<li><b>No offence</b><span class="bd-t">Unintentional, not remembering, not knowing, not consenting, the insane, the deranged, those in pain, the first offender (§280).</span> <span class="bd-pali" lang="pi">උම්මත්තකස්ස, ඛිත්තචිත්තස්ස, වෙදනාට්ටස්ස</span></li>
+<li><b>Whom he touches</b><span class="bd-t">Relatives, former wife, yakkhinī, paṇḍaka, sleeping or dead woman, animal, doll (§281).</span> <span class="bd-pali" lang="pi">යක්ඛිනියා කායසංසග්ගං සමාපජ්ජි</span></li>
+<li><b>Indirect contact</b><span class="bd-t">Being led along; bridge, tree, boat; rope, stick, bowl (§282).</span> <span class="bd-pali" lang="pi">ඉත්ථියා ගහිතං රජ්ජුං සාරත්තො</span></li>
+<li><b>Direct, and attempted</b><span class="bd-t">Shoulder and foot: a saṅghādisesa; trying without touching: a dukkaṭa (§282).</span> <span class="bd-pali" lang="pi">ඉත්ථියා වන්දන්තියා සාරත්තො පාදං උච්චාරෙසි</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">සෙවනාධිප්පාය</span></dt><dd>intending to make contact</dd></div>
+<div><dt><span class="bd-pali" lang="pi">මොක්ඛාධිප්පාය</span></dt><dd>intending to get free</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අසඤ්චිච්ච</span></dt><dd>unintentionally</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අසාදියන්ත</span></dt><dd>not consenting</dd></div>
+<div><dt><span class="bd-pali" lang="pi">වෙදනාට්ට</span></dt><dd>afflicted with pain</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඛිත්තචිත්ත</span></dt><dd>deranged; mentally unbalanced</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ආදිකම්මික</span></dt><dd>(vinaya) first offender</dd></div>
+<div><dt><span class="bd-pali" lang="pi">මාතුපෙම</span></dt><dd>love for one’s mother</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පුරාණදුතියිකා</span></dt><dd>former wife</dd></div>
+<div><dt><span class="bd-pali" lang="pi">යක්ඛිනී</span></dt><dd>female yakkha</dd></div>
+<div><dt><span class="bd-pali" lang="pi">දාරුධීතලිකා</span></dt><dd>wooden doll</dd></div>
+<div><dt><span class="bd-pali" lang="pi">බාහාපරම්පරාය</span></dt><dd>(leading) by the arm; taking by the arm</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සඞ්කම</span></dt><dd>bridge</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අංසකූට</span></dt><dd>shoulder</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ආවිඤ්ඡි</span></dt><dd>pulled; tugged</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>Only the intention to make contact, with effort and the contact felt, is a saṅghādisesa; effort without the contact felt is a dukkaṭa, and no effort, or the intention to get free, no offence. In the cases decided, a former wife, a sleeping woman, a shoulder-blow and a lifted foot are saṅghādisesas; a yakkhinī, a paṇḍaka, a dead woman, a rope, a stick or a bowl thullaccayas; relatives out of affection, an animal, a doll, shaking what she stands on, and trying without touching, dukkaṭas; being led along without consenting, no offence.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g4">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row" id="p279">
   <div class="gut"><a class="pn" href="#p279" aria-label="Paragraph 279">279</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>සෙවනාධිප්පායො කායෙන වායමති ඵස්සං පටිවිජානාති, ආපත්ති සඞ්ඝාදිසෙසස්ස.</p><p>සෙවනාධිප්පායො කායෙන වායමති, න ච ඵස්සං පටිවිජානාති, ආපත්ති දුක්කටස්ස.</p><p>සෙවනාධිප්පායො න ච කායෙන වායමති, ඵස්සං පටිවිජානාති, අනාපත්ති.</p><p>සෙවනාධිප්පායො න ච කායෙන වායමති, න ච ඵස්සං පටිවිජානාති, අනාපත්ති.</p><p>මොක්ඛාධිප්පායො කායෙන වායමති, ඵස්සං පටිවිජානාති, අනාපත්ති.</p><p>මොක්ඛාධිප්පායො කායෙන වායමති, න ච ඵස්සං පටිවිජානාති, අනාපත්ති.</p><p>මොක්ඛාධිප්පායො න ච කායෙන වායමති, ඵස්සං පටිවිජානාති, අනාපත්ති.</p><p>මොක්ඛාධිප්පායො න ච කායෙන වායමති, න ච ඵස්සං පටිවිජානාති, අනාපත්ති.</p></div>
@@ -445,6 +827,30 @@ h1,.sub{overflow-wrap:anywhere}
     var id=location.hash.slice(1);if(!id)return;var el=document.getElementById(id);
     if(el&&el.classList.contains("anc")){var r=el.closest(".row");if(r)r.classList.add("hit");}}
   window.addEventListener("hashchange",hit);hit();
+})();
+</script>
+<script>
+(function(){
+  var K="kn-bd-shown",chips=document.querySelectorAll(".bd-chip"),tog=document.getElementById("bd-toggle");
+  function panel(b){return document.getElementById(b.getAttribute("aria-controls"));}
+  function open(b,on){var s=panel(b);if(!s)return;b.setAttribute("aria-expanded",String(on));s.hidden=!on;}
+  chips.forEach(function(b){open(b,false);b.addEventListener("click",function(){open(b,b.getAttribute("aria-expanded")!=="true");});});
+  document.querySelectorAll(".bd-close").forEach(function(c){c.addEventListener("click",function(){
+    var id=c.getAttribute("aria-controls");chips.forEach(function(b){if(b.getAttribute("aria-controls")===id){open(b,false);b.focus();}});});});
+  if(tog){
+    function set(on){document.body.classList.toggle("bd-off",!on);tog.setAttribute("data-on",String(on));
+      tog.textContent=on?"Hide English guides":"Show English guides";if(!on)chips.forEach(function(b){open(b,false);});}
+    var v=true;try{v=localStorage.getItem(K)!=="0";}catch(e){}
+    set(v);
+    tog.addEventListener("click",function(){var on=tog.getAttribute("data-on")!=="true";set(on);try{localStorage.setItem(K,on?"1":"0");}catch(e){}});
+  }
+  /* key words wider than the word column put their meaning on the next line, in the meanings column; measured when a
+     panel opens, when the fonts arrive and when the window changes size */
+  var gl=document.querySelectorAll(".bd-gloss dt");
+  function fit(dt){var m=parseFloat(getComputedStyle(dt).minWidth)||0,w=dt.getBoundingClientRect().width;
+    if(w>0)dt.parentNode.classList.toggle("wrap",w>m+1);}
+  if(window.ResizeObserver){var ro=new ResizeObserver(function(es){es.forEach(function(e){fit(e.target);});});
+    gl.forEach(function(d){ro.observe(d);});}else gl.forEach(fit);
 })();
 </script>
 <script id="ux-nav-js">

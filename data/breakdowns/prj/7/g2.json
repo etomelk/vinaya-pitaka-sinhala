@@ -1,0 +1,415 @@
+{
+ "id": "7-g2",
+ "book": "prj",
+ "page": 7,
+ "section": "g2",
+ "paras": [
+  "273",
+  "275"
+ ],
+ "title": "2. Kāyasaṃsaggasikkhāpadaṃ",
+ "titleEnglish": "Touching a woman, two women, a woman and a paṇḍaka: perception and offence",
+ "reviewed": true,
+ "mainIdea": "The cases of the rule. In each, the one touched is of one kind (a woman, a paṇḍaka, a man or an animal), the bhikkhu is lustful and perceives that one as a woman, is in doubt, or perceives a paṇḍaka, a man or an animal, and with his body he touches the body in any of the twelve ways. The text goes through one being (§273, “based on one”), two beings of the same kind (§274) and two beings of different kinds (§275, “based on two”), and gives the offence for each perception: only a woman perceived as a woman is a saṅghādisesa. Where the text runs through several perceptions in short (…pe…), the offence it prints at the end of the run is given for each.",
+ "items": [
+  {
+   "text": "One woman, perceived as a woman; the bhikkhu lustful; with his body he touches her body, strokes, moves down, moves up, bends down, raises up, pulls, pushes away, takes hold, presses, grasps or contacts: a saṅghādisesa.",
+   "pali": "Naṃ itthiyā kāyena kāyaṃ āmasati parāmasati omasati ummasati olaṅgheti ullaṅgheti ākaḍḍhati patikaḍḍhati abhiniggaṇhāti abhinippīḷeti gaṇhāti chupati, āpatti saṅghādisesassa",
+   "paras": "273"
+  },
+  {
+   "text": "A woman about whom he is in doubt, or whom he perceives as a paṇḍaka, a man or an animal: a thullaccaya.",
+   "pali": "Itthī ca hoti vematiko sāratto ca",
+   "paras": "273"
+  },
+  {
+   "text": "A paṇḍaka perceived as a paṇḍaka: a thullaccaya; a paṇḍaka about whom he is in doubt, or whom he perceives as a man, an animal or a woman: a dukkaṭa.",
+   "pali": "Paṇḍako ca hoti paṇḍakasaññī sāratto ca",
+   "paras": "273"
+  },
+  {
+   "text": "A man, perceived as a man, or (in short) in doubt, or perceived as an animal, a woman or a paṇḍaka: a dukkaṭa. An animal likewise, perceived as an animal, or (in short) in doubt, or perceived as a woman, a paṇḍaka or a man: a dukkaṭa. The text closes this part: “Based on one, finished.”",
+   "pali": "Tiracchānagato ca hoti tiracchānagatasaññī sāratto ca",
+   "paras": "273"
+  },
+  {
+   "text": "Two women, perceived as women: two saṅghādisesas; in doubt: two thullaccayas; perceived as paṇḍakas, men or animals (in short): two thullaccayas. Two paṇḍakas perceived as paṇḍakas: two thullaccayas; in doubt, or perceived as men, animals or women (in short): two dukkaṭas. Two men, or two animals, however perceived (in short): two dukkaṭas.",
+   "pali": "āpatti dvinnaṃ saṅghādisesānaṃ",
+   "paras": "274"
+  },
+  {
+   "text": "A woman and a paṇḍaka, both perceived as women: a saṅghādisesa with a dukkaṭa; in doubt: a thullaccaya with a dukkaṭa; both perceived as paṇḍakas: two thullaccayas; as men or as animals: a thullaccaya with a dukkaṭa.",
+   "pali": "Itthī ca paṇḍako ca ubhinnaṃ itthisaññī sāratto ca",
+   "paras": "275"
+  },
+  {
+   "text": "A woman and a man, or a woman and an animal, both perceived as women: a saṅghādisesa with a dukkaṭa; in doubt, or perceived as paṇḍakas, men or animals (in short): a thullaccaya with a dukkaṭa.",
+   "pali": "āpatti saṅghādisesena dukkaṭassa",
+   "paras": "275"
+  },
+  {
+   "text": "A paṇḍaka and a man, or a paṇḍaka and an animal, both perceived as paṇḍakas: a thullaccaya with a dukkaṭa; in doubt, or perceived as men, animals or women (in short): two dukkaṭas. A man and an animal, however perceived (in short): two dukkaṭas. The text closes this part: “Based on two, finished.”",
+   "pali": "Paṇḍako ca tiracchānagato ca ubhinnaṃ paṇḍakasaññī sāratto ca",
+   "paras": "275"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Perceived as a woman",
+   "In doubt",
+   "Perceived as a paṇḍaka",
+   "Perceived as a man",
+   "Perceived as an animal"
+  ],
+  "rows": [
+   {
+    "label": "One woman (§273)",
+    "cells": [
+     {
+      "text": "saṅghādisesa"
+     },
+     {
+      "text": "thullaccaya"
+     },
+     {
+      "text": "thullaccaya"
+     },
+     {
+      "text": "thullaccaya"
+     },
+     {
+      "text": "thullaccaya"
+     }
+    ]
+   },
+   {
+    "label": "One paṇḍaka (§273)",
+    "cells": [
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "thullaccaya"
+     },
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "dukkaṭa"
+     }
+    ]
+   },
+   {
+    "label": "One man (§273, in short)",
+    "cells": [
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "dukkaṭa"
+     }
+    ]
+   },
+   {
+    "label": "One animal (§273, in short)",
+    "cells": [
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "dukkaṭa"
+     },
+     {
+      "text": "dukkaṭa"
+     }
+    ]
+   },
+   {
+    "label": "Two women (§274)",
+    "cells": [
+     {
+      "text": "two saṅghādisesas"
+     },
+     {
+      "text": "two thullaccayas"
+     },
+     {
+      "text": "two thullaccayas"
+     },
+     {
+      "text": "two thullaccayas"
+     },
+     {
+      "text": "two thullaccayas"
+     }
+    ]
+   },
+   {
+    "label": "Two paṇḍakas (§274)",
+    "cells": [
+     {
+      "text": "two dukkaṭas"
+     },
+     {
+      "text": "two dukkaṭas"
+     },
+     {
+      "text": "two thullaccayas"
+     },
+     {
+      "text": "two dukkaṭas"
+     },
+     {
+      "text": "two dukkaṭas"
+     }
+    ]
+   },
+   {
+    "label": "Two men (§274)",
+    "cells": [
+     {
+      "text": "two dukkaṭas"
+     },
+     {
+      "text": "two dukkaṭas"
+     },
+     {
+      "text": "two dukkaṭas"
+     },
+     {
+      "text": "two dukkaṭas"
+     },
+     {
+      "text": "two dukkaṭas"
+     }
+    ]
+   },
+   {
+    "label": "Two animals (§274)",
+    "cells": [
+     {
+      "text": "two dukkaṭas"
+     },
+     {
+      "text": "two dukkaṭas"
+     },
+     {
+      "text": "two dukkaṭas"
+     },
+     {
+      "text": "two dukkaṭas"
+     },
+     {
+      "text": "two dukkaṭas"
+     }
+    ]
+   },
+   {
+    "label": "A woman and a paṇḍaka (§275)",
+    "cells": [
+     {
+      "text": "saṅghādisesa with a dukkaṭa"
+     },
+     {
+      "text": "thullaccaya with a dukkaṭa"
+     },
+     {
+      "text": "two thullaccayas"
+     },
+     {
+      "text": "thullaccaya with a dukkaṭa"
+     },
+     {
+      "text": "thullaccaya with a dukkaṭa"
+     }
+    ]
+   },
+   {
+    "label": "A woman and a man (§275)",
+    "cells": [
+     {
+      "text": "saṅghādisesa with a dukkaṭa"
+     },
+     {
+      "text": "thullaccaya with a dukkaṭa"
+     },
+     {
+      "text": "thullaccaya with a dukkaṭa"
+     },
+     {
+      "text": "thullaccaya with a dukkaṭa"
+     },
+     {
+      "text": "thullaccaya with a dukkaṭa"
+     }
+    ]
+   },
+   {
+    "label": "A woman and an animal (§275)",
+    "cells": [
+     {
+      "text": "saṅghādisesa with a dukkaṭa"
+     },
+     {
+      "text": "thullaccaya with a dukkaṭa"
+     },
+     {
+      "text": "thullaccaya with a dukkaṭa"
+     },
+     {
+      "text": "thullaccaya with a dukkaṭa"
+     },
+     {
+      "text": "thullaccaya with a dukkaṭa"
+     }
+    ]
+   },
+   {
+    "label": "A paṇḍaka and a man (§275)",
+    "cells": [
+     {
+      "text": "two dukkaṭas"
+     },
+     {
+      "text": "two dukkaṭas"
+     },
+     {
+      "text": "thullaccaya with a dukkaṭa"
+     },
+     {
+      "text": "two dukkaṭas"
+     },
+     {
+      "text": "two dukkaṭas"
+     }
+    ]
+   },
+   {
+    "label": "A paṇḍaka and an animal (§275)",
+    "cells": [
+     {
+      "text": "two dukkaṭas"
+     },
+     {
+      "text": "two dukkaṭas"
+     },
+     {
+      "text": "thullaccaya with a dukkaṭa"
+     },
+     {
+      "text": "two dukkaṭas"
+     },
+     {
+      "text": "two dukkaṭas"
+     }
+    ]
+   },
+   {
+    "label": "A man and an animal (§275)",
+    "cells": [
+     {
+      "text": "two dukkaṭas"
+     },
+     {
+      "text": "two dukkaṭas"
+     },
+     {
+      "text": "two dukkaṭas"
+     },
+     {
+      "text": "two dukkaṭas"
+     },
+     {
+      "text": "two dukkaṭas"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "One being",
+   "text": "A woman, a paṇḍaka, a man or an animal, under each perception (§273).",
+   "pali": "Ekamūlakaṃ niṭṭhitaṃ"
+  },
+  {
+   "step": "Two of a kind",
+   "text": "Two women, two paṇḍakas, two men, two animals: the offence counted twice (§274).",
+   "pali": "Dve itthiyo dvinnaṃ itthīnaṃ itthisaññī sāratto ca"
+  },
+  {
+   "step": "Two of different kinds",
+   "text": "Each pair of the four kinds: the two offences named together (§275).",
+   "pali": "Dumūlakaṃ niṭṭhitaṃ"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "itthisaññī",
+   "meaning": "perceiving as a woman"
+  },
+  {
+   "pali": "purisasaññī",
+   "meaning": "perceiving as a man"
+  },
+  {
+   "pali": "paṇḍakasaññī",
+   "meaning": "perceiving as a paṇḍaka"
+  },
+  {
+   "pali": "tiracchānagatasaññī",
+   "meaning": "perceiving as an animal"
+  },
+  {
+   "pali": "vematika",
+   "meaning": "in doubt; uncertain"
+  },
+  {
+   "pali": "paṇḍaka",
+   "meaning": "asexual; neuter (a paṇḍaka)"
+  },
+  {
+   "pali": "tiracchānagata",
+   "meaning": "animal"
+  },
+  {
+   "pali": "sāratta",
+   "meaning": "lustful; infatuated"
+  },
+  {
+   "pali": "thullaccaya",
+   "meaning": "(vinaya) heavy offence; grave transgression"
+  },
+  {
+   "pali": "chupati",
+   "meaning": "touches; contacts"
+  },
+  {
+   "pali": "ekamūlaka",
+   "meaning": "based on one item"
+  },
+  {
+   "pali": "dumūlaka",
+   "meaning": "based on two items"
+  }
+ ],
+ "inShort": "Touching a woman, perceived as a woman, with lust, body to body, is a saṅghādisesa; a woman otherwise perceived, or a paṇḍaka perceived as a paṇḍaka, a thullaccaya; everything else a dukkaṭa. With two beings the offences are counted for each, and with a woman and another being the saṅghādisesa or thullaccaya comes with a dukkaṭa (but a woman and a paṇḍaka both perceived as paṇḍakas: two thullaccayas)."
+}
