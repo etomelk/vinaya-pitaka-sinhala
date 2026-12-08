@@ -311,6 +311,11 @@ below).
   §662 Buddha Jayanthi adds a bracketed summary verse. `plant_test`'s rule-heading plant now plants “ග” where the
   heading already has “ක”. `check_site` BAD 0 (60 pages), `plant_test` 33 of 33 on pages 19, 21, 22; no overflow.
   TLK-008, TLK-009 logged. Next: the hand-written parts, pages 1–6.
+- **Pārājikapāḷi (`prj`): hand-written parts, pages 1–6 done 2026-12-08** (autopilot): titles (“The Chapter at Verañjā
+  (Verañjakaṇḍa)”, “The First Pārājika: Sexual Intercourse (Paṭhamapārājika)” … “The First Saṅghādisesa: Emission of
+  Semen (Sukkavissaṭṭhisikkhāpada)”), ledes, summaries and bands (`src/prj/`, quotes `tools/q/prj1.py` … `prj6.py`, 57
+  quotes; four blocks a page, all **close**), drafted by four agents and reviewed by four fresh ones (20 changes; the
+  lead 2 more). CST-068–082 logged. Next: pages 7–12.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -482,4 +487,4 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
    ready: 15 pages, 125 guides, three maps; so is the Pācittiyapāḷi's bhikkhus' part: 12 pages, 109 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
    all 12 pages with guides and maps (finished 2026-12-08); next the Pārājikapāḷi (`prj`), then on through the sets.
-3. Source errors waiting: CST-001–067, TLK-001–009.
+3. Source errors waiting: CST-001–082, TLK-001–009.

@@ -1821,3 +1821,65 @@ pages of the Pārājikapāḷi (text only), for your merge into `main` when you 
 
 **Next.** `prj`, step `parts`, part 1: the hand-written parts of pages 1–6 (the Verañjakaṇḍa, the four pārājikas and
 the Sukkavissaṭṭhi; quotes `tools/q/prj<n>.py`, keys `SPR<n>_<k>` and `PRJ<n>_<§>_PRJ<n>`).
+
+## 2026-12-08 — Pārājikapāḷi (`prj`): hand-written parts, part 1 (pages 1–6, the Verañjakaṇḍa, the four pārājikas and the Sukkavissaṭṭhi)
+
+**Sources.** tipitaka-xml a397b37, tipitaka.lk ff1c05c, pitaka.lk-archive 59271ad; the data of bhi 1–15, pct 1–12 and
+prj 1–22 regenerated at the start: no change.
+
+**Built.** For pages 1–6 the English title, lede and summary (`src/prj/vagga-1.json` … `vagga-6.json`) and the notes
+band (`src/prj/band-1.html` … `band-6.html`: four blocks each, all **close**), with 57 quotes copied by
+`tools/add_sources_vin.py` from `tools/q/prj1.py` … `prj6.py` (310 in `sources.json`; keys `SPR<n>_<k>` and
+`PRJ<n>_<§>_PRJ<n>`). Titles: “The Chapter at Verañjā (Verañjakaṇḍa)”, “The First Pārājika: Sexual Intercourse
+(Paṭhamapārājika)”, “The Second Pārājika: Taking What Is Not Given (Dutiyapārājika)”, “The Third Pārājika: Taking a
+Human Life (Tatiyapārājika)”, “The Fourth Pārājika: Claiming Superhuman States (Catutthapārājika)”, “The First
+Saṅghādisesa: Emission of Semen (Sukkavissaṭṭhisikkhāpada)”. Ledes 137–150 words, summaries 26–30. Drafted by four
+agents from `docs/BRIEF.md` (pages 1+4, 2, 3, 5+6), each reading its pages' whole Pāli and the commentary labels used.
+The bands' points: page 1 the famine words (§16), a pattha of pulaka and why the bhikkhus pounded it, why Buddhas
+question, the āsavaṭṭhānīyā dhammā and when a rule is laid down (§21); page 2 wishing to give up the training is not
+giving it up (§45, §51), a sesame seed's size (§55), consent at any of four moments (§58), the half-eaten corpse and
+the thera Upatissa (§59–60, §73); page 3 what a pāda is (§88, §92), the six words for taking and the groups of five,
+a deposit kept back (§112), taking on trust (on §131, §146); page 4 the human being from the kalala on (§172), the six
+means of killing, two not in the text (on §172, §173–174), the pit and which volition decides, with the
+Mahāaṭṭhakathā's, Mahāpaccarī's and the elders Upatissa's and Phussadeva's views as theirs (§176), praise of death
+out of compassion (§180, the qualification quoted); page 5 overestimation (§196), when the offence falls (§198), the
+aspects of the lie (§200), claims not made of oneself (§220, §223); page 6 the intention in a dream (§235), emission as
+moving from its place and the three teachers (§237, the qualification quoted), two thousand offences (on §240), the
+three factors (§262).
+
+**Independent reviews** (four fresh agents, `docs/REVIEW_BRIEF.md`, each reading the whole Pāli of its pages and every
+quoted label in full; every change read by the lead against the Pāli or the quote):
+- Pages 1 and 4, 13 changes: lede 1 drops “before any rule is laid down” (an inference), “some five hundred”
+  (pañcamattehi), “that one’s head would split” without “in the world”, Uttarakuru “for alms” (§17), the holy life of
+  some Buddhas lasting long “and others’ not” (§18–20); lede 4 “cases with and without the intention to kill” (not all
+  end in death); band 1 dvīhitikā as striving (īhita) going two ways, the crop “even when well prepared”, “tickets
+  (salākā)”, §21's four greatnesses as parallel, the blame falling on the teacher not the rule, the intro's
+  “greatness in seniority”; band 4 the yakkha/peta case is of a pit dug for no one in particular.
+- Page 2, 3 changes: the lede gives all the final rule adds (sikkhāsājīvasamāpanno too); block 3 “enemies
+  (bhikkhupaccatthikā)” left neutral (the commentary takes them as bhikkhus, not quoted); block 4 “Further on in the
+  same passage the commentary sums up” (the quoted sentence does not end its discussion).
+- Page 3, 1 change: “twenty-five takings” dropped (the count stands outside the quoted words).
+- Pages 5 and 6, 3 changes: lede 5 “the hearer’s dwelling or requisites” (§220–221, “yo te vihāre vasi”), one word cut
+  to stay at 150; lede 6's first sentence plainer.
+- The lead, 2 more: lede and summary 4 “weapon-bringer (satthahāraka)” for “knife-bringer” (§172 glosses it as sword,
+  spear, stone, poison, rope …); lede 1 “to let the Saṅgha go to Uttarakuru” (Moggallāna's own words).
+- Left as they are: SPR4_02, SPR6_03, SPR6_04 and SPR3_06 cited under the commentary's own label (172, 240, 131) beside
+  the paragraph the note names; page 5's lede “claims misspoken” for §215–219 (a lie naming another state than meant);
+  page 6 block 2's reading of the run-on sentence “sā ca kho nimitte upakkamantasseva …” (the natural reading).
+
+**Checks.** `check_site` BAD 0 (60 pages; it re-copies every quote); every key of `tools/q/prj1–6.py` used in its band
+and no other; `plant_test --pages=prj:2,prj:5` 22 of 22 planted errors caught; Playwright, pages 1–6 at 1280 and 390
+px: no horizontal overflow, four blocks and 8–11 quotes on each.
+
+**New source errors** (logged, not fixed, not reported; each counted once in the XML): in `vin01m` CST-068 (§71
+“parājika’’nti”), CST-069 (§125 “dukkaṭasa”), CST-070 (§160 “orocesuṃ”), CST-071 (§88 “brāhmacārino”), CST-072 (§174
+“voropetti”), CST-073 (§182 “anāpati”), CST-074, CST-075 (§184, §185 “bhikkhu” with a plural verb; readings), CST-076
+(§211 “Tīkārehi”), CST-077 (§244 “muccatti”); in `vin01a` CST-078 (on §55 “Yo nittena”), CST-079 (on §200
+“taṃññaṇatā”), CST-080 (on §238 “payaogena”), CST-081 (on §240 “samevekkhitvā”), CST-082 (on §138
+“paacchannāvahāra”). None touches a quoted claim. Noticed and not logged: missing spaces in the commentary (on §220,
+225, 226, 236–237), a missing comma at §58, §104's stray comma, §146 “kiṃ citto”, §256 “nīla…”.
+
+**For the owner.** Nothing to decide. `autopilot` holds the whole Bhikkhunīvibhaṅga and Pācittiyapāḷi, and the
+Pārājikapāḷi's 22 pages (pages 1–6 with their English parts), for your merge into `main` when you wish.
+
+**Next.** `prj`, step `parts`, part 2: pages 7–12 (Kāyasaṃsagga … Vihārakāra).

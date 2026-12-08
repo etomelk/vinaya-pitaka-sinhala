@@ -10,18 +10,16 @@
  ],
  "book": "prj",
  "step": "parts",
- "part": 1,
+ "part": 2,
  "next_pages": [
-  1,
-  2,
-  3,
-  4,
-  5,
-  6
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
  ],
  "status": "running",
- "note": "2026-12-08: prj text done: all 22 pages built (part 4: pages 19–22, the Aniyatakaṇḍa and the Nissaggiya's three vaggas; every row's ends read, every flagged row read in both Pāli texts, tools/tr_spec.py; §585–586 one row, bjt_join); check_site BAD 0 (60 pages), plant_test 33 of 33; TLK-008, TLK-009 logged. Next: the hand-written parts, pages 1–6 (keys SPR<n>_<k>, PRJ<n>_<§>_PRJ<n>; commentary by vin_text.prj_part).",
- "lock": {
-  "since": "2026-12-08T19:12:01Z"
- }
+ "note": "2026-12-08: prj hand-written parts, pages 1–6 done (titles, ledes, summaries, bands; quotes tools/q/prj1–6.py, 57 quotes; four blocks a page, all close); drafted by four agents, reviewed by four fresh ones (20 changes, the lead 2 more); CST-068–082 logged; check_site BAD 0 (60 pages), plant_test 22 of 22. Next: the hand-written parts, pages 7–12.",
+ "lock": null
 }

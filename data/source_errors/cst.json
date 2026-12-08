@@ -1138,6 +1138,261 @@
    "status": "waiting",
    "found": "2026-12-08",
    "reported": null
+  },
+  {
+   "id": "CST-068",
+   "cst": "71",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Paṭhamapārājika §71 (page 2), the first case of the Vinītavatthu (the mudupiṭṭhika)",
+   "given": "āpanno parājika",
+   "expected": "“āpanno pārājika’’nti”, as in every other case of the Vinītavatthu.",
+   "note": "Shown on the page as given.",
+   "check": {
+    "count": 1,
+    "text": "āpanno parājika"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-069",
+   "cst": "125",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Dutiyapārājika §125 (page 3)",
+   "given": "dukkaṭasa",
+   "expected": "“dukkaṭassa”.",
+   "note": "Shown on the page as given.",
+   "check": {
+    "count": 1,
+    "text": "dukkaṭasa"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-070",
+   "cst": "160",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Dutiyapārājika §160 (page 3)",
+   "given": "orocesuṃ",
+   "expected": "“ārocesuṃ” (“Bhikkhū bhagavato etamatthaṃ ārocesuṃ”, as elsewhere).",
+   "note": "Shown on the page as given.",
+   "check": {
+    "count": 1,
+    "text": "orocesuṃ"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-071",
+   "cst": "88",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Dutiyapārājika §88 (page 3)",
+   "given": "brāhmacārino",
+   "expected": "“brahmacārino”, as at §86.",
+   "note": "Shown on the page as given.",
+   "check": {
+    "count": 1,
+    "text": "brāhmacārino"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-072",
+   "cst": "174",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Tatiyapārājika §174 (page 4)",
+   "given": "voropetti",
+   "expected": "“voropeti”.",
+   "note": "Shown on the page as given.",
+   "check": {
+    "count": 1,
+    "text": "voropetti"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-073",
+   "cst": "182",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Tatiyapārājika §182 (page 4), the Buddha's ruling",
+   "given": "anāpati, bhikkhu",
+   "expected": "“anāpatti, bhikkhu”.",
+   "note": "Shown on the page as given.",
+   "check": {
+    "count": 1,
+    "text": "anāpati, bhikkhu"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-074",
+   "cst": "184",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Tatiyapārājika §184 (page 4)",
+   "given": "Taṃ bhikkhu nhāpesuṃ",
+   "expected": "“Taṃ bhikkhū nhāpesuṃ” (plural verb). A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given.",
+   "check": {
+    "count": 1,
+    "text": "Taṃ bhikkhu nhāpesuṃ"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-075",
+   "cst": "185",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Tatiyapārājika §185 (page 4)",
+   "given": "Tassa bhikkhu pānaṃ",
+   "expected": "“Tassa bhikkhū pānaṃ adaṃsu” (plural verb). A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given.",
+   "check": {
+    "count": 1,
+    "text": "Tassa bhikkhu pānaṃ"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-076",
+   "cst": "211",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Catutthapārājika §211 (page 5)",
+   "given": "Tīkārehi",
+   "expected": "“Tīhākārehi”.",
+   "note": "Shown on the page as given.",
+   "check": {
+    "count": 1,
+    "text": "Tīkārehi"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-077",
+   "cst": "244",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Sukkavissaṭṭhisikkhāpada §244 (page 6)",
+   "given": "muccatti",
+   "expected": "“muccati”.",
+   "note": "Shown on the page as given.",
+   "check": {
+    "count": 1,
+    "text": "muccatti"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-078",
+   "cst": "55",
+   "file": "vin01a.att.xml",
+   "where": "Samantapāsādikā, Paṭhamapārājikavaṇṇanā §55 (page 2), the lemma",
+   "given": "Yo nittena",
+   "expected": "“Yo nimittena nimittanti…”, the lemma of §55’s “yo nimittena nimittaṃ”.",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "Yo nittena"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-079",
+   "cst": "200",
+   "file": "vin01a.att.xml",
+   "where": "Samantapāsādikā, Catutthapārājikavaṇṇanā §200 (page 5)",
+   "given": "taṃññaṇatā",
+   "expected": "“taṃñāṇatā”.",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "taṃññaṇatā"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-080",
+   "cst": "238",
+   "file": "vin01a.att.xml",
+   "where": "Samantapāsādikā, Sukkavissaṭṭhisikkhāpadavaṇṇanā §238 (page 6)",
+   "given": "payaogena",
+   "expected": "“payogena” (“kaṭikampanapayogena”).",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "payaogena"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-081",
+   "cst": "240",
+   "file": "vin01a.att.xml",
+   "where": "Samantapāsādikā, Sukkavissaṭṭhisikkhāpadavaṇṇanā §240 (page 6)",
+   "given": "samevekkhitvā",
+   "expected": "“samavekkhitvā”.",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "samevekkhitvā"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-082",
+   "cst": "138",
+   "file": "vin01a.att.xml",
+   "where": "Samantapāsādikā, Dutiyapārājikavaṇṇanā §138 (page 3)",
+   "given": "paacchannāvahāra",
+   "expected": "“paṭicchannāvahāra”.",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "paacchannāvahāra"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
   }
  ]
 }
