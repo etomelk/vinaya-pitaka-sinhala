@@ -1682,6 +1682,278 @@
    "status": "waiting",
    "found": "2026-12-08",
    "reported": null
+  },
+  {
+   "id": "CST-100",
+   "cst": "380",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Duṭṭhadosasikkhāpada §380 (page 13)",
+   "given": "anupattaṃ",
+   "expected": "“anuppattaṃ” (sabbaṃ mayā anuppattaṃ).",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "anupattaṃ"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-101",
+   "cst": "426",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Dubbacasikkhāpada §426 (page 17)",
+   "given": "Bhikkhū paneva dubbacajātiko",
+   "expected": "“Bhikkhu paneva dubbacajātiko”, as the rule at §425.",
+   "note": "Inside the quote PRJ17_426_PRJ17; it does not touch the claim.",
+   "check": {
+    "count": 1,
+    "text": "Bhikkhū paneva dubbacajātiko"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-102",
+   "cst": "425",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Dubbacasikkhāpada §425 (page 17)",
+   "given": "Evañca so bhikkhuṃ bhikkhūhi vuccamāno",
+   "expected": "“Evañca so bhikkhu bhikkhūhi vuccamāno” (the subject).",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "Evañca so bhikkhuṃ bhikkhūhi vuccamāno"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-103",
+   "cst": "406",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Dutiyaduṭṭhadosasikkhāpada §406 (page 14) and Sañcarittasikkhāpada (page 10)",
+   "given": "kātuna",
+   "expected": "“kātūna” (perhaps; the absolutive), in “Ekekaṃ mūlaṃ kātuna”.",
+   "note": "Not quoted. A reading: both places have the same form.",
+   "check": {
+    "count": 2,
+    "text": "mūlaṃ kātuna"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-104",
+   "cst": "433",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Kuladūsakasikkhāpada §433 (page 18)",
+   "given": "sañcissantipi",
+   "expected": "“siñcissantipi”.",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "sañcissantipi"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-105",
+   "cst": "433",
+   "file": "vin01m.mul.xml",
+   "where": "Pārājikapāḷi, Kuladūsakasikkhāpada §433 (page 18)",
+   "given": "akāsepi kīḷissanti",
+   "expected": "“ākāsepi kīḷissanti”, as §431.",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "akāsepi kīḷissanti"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-106",
+   "cst": "380, 383",
+   "file": "vin01a.att.xml",
+   "where": "Samantapāsādikā, Paṭhamaduṭṭhadosasikkhāpadavaṇṇanā on §380 and §383 (page 13)",
+   "given": "mettiyabhumajak-",
+   "expected": "“mettiyabhūmajak-” (mettiyabhumajakānaṃ once, mettiyabhumajake twice), as the mūla.",
+   "note": "Not quoted (SPR14_01 is cut to leave it out).",
+   "check": {
+    "count": 3,
+    "text": "mettiyabhumajak"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-107",
+   "cst": "380",
+   "file": "vin01a.att.xml",
+   "where": "Samantapāsādikā, Paṭhamaduṭṭhadosasikkhāpadavaṇṇanā §380 (page 13)",
+   "given": "senāsenāni",
+   "expected": "“senāsanāni”.",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "senāsenāni"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-108",
+   "cst": "383",
+   "file": "vin01a.att.xml",
+   "where": "Samantapāsādikā, Paṭhamaduṭṭhadosasikkhāpadavaṇṇanā §383 (page 13)",
+   "given": "mandapuñatāya",
+   "expected": "“mandapuññatāya”.",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "mandapuñatāya"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-109",
+   "cst": "385-6",
+   "file": "vin01a.att.xml",
+   "where": "Samantapāsādikā, Paṭhamaduṭṭhadosasikkhāpadavaṇṇanā §385–386 (page 13)",
+   "given": "aññaṃ bhikkhu āṇāpeti",
+   "expected": "“aññaṃ bhikkhuṃ āṇāpeti”.",
+   "note": "Inside the quote SPR13_04; it does not touch the claim.",
+   "check": {
+    "count": 1,
+    "text": "aññaṃ bhikkhu āṇāpeti"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-110",
+   "cst": "385-6",
+   "file": "vin01a.att.xml",
+   "where": "Samantapāsādikā, Paṭhamaduṭṭhadosasikkhāpadavaṇṇanā §385–386 (page 13)",
+   "given": "sabbappakāreṇāpi",
+   "expected": "“sabbappakārenāpi”.",
+   "note": "Inside the quote SPR13_03; it does not touch the claim.",
+   "check": {
+    "count": 1,
+    "text": "sabbappakāreṇāpi"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-111",
+   "cst": "385-6",
+   "file": "vin01a.att.xml",
+   "where": "Samantapāsādikā, Paṭhamaduṭṭhadosasikkhāpadavaṇṇanā §385–386 (page 13)",
+   "given": "Esava nayo",
+   "expected": "“Eseva nayo”.",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "Esava nayo"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-112",
+   "cst": "387",
+   "file": "vin01a.att.xml",
+   "where": "Samantapāsādikā, Paṭhamaduṭṭhadosasikkhāpadavaṇṇanā §387 (page 13)",
+   "given": "ubhatobyañjanakaosī",
+   "expected": "“ubhatobyañjanakosi”.",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "ubhatobyañjanakaosī"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-113",
+   "cst": "431",
+   "file": "vin01a.att.xml",
+   "where": "Samantapāsādikā, Kuladūsakasikkhāpadavaṇṇanā §431 (page 18)",
+   "given": "ganthānādīsu",
+   "expected": "“ganthanādīsu”.",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "ganthānādīsu"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-114",
+   "cst": "436-7",
+   "file": "vin01a.att.xml",
+   "where": "Samantapāsādikā, Kuladūsakasikkhāpadavaṇṇanā §436–437 (page 18)",
+   "given": "Mātāpitūnnaṃ",
+   "expected": "“Mātāpitūnaṃ”.",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "Mātāpitūnnaṃ"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-115",
+   "cst": "436-7",
+   "file": "vin01a.att.xml",
+   "where": "Samantapāsādikā, Kuladūsakasikkhāpadavaṇṇanā §436–437 (page 18)",
+   "given": "mātāpitūnaṃñca",
+   "expected": "“mātāpitūnañca”.",
+   "note": "Not quoted.",
+   "check": {
+    "count": 1,
+    "text": "mātāpitūnaṃñca"
+   },
+   "book": "prj",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
   }
  ]
 }

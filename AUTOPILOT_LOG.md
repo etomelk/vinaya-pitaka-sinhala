@@ -1947,3 +1947,74 @@ line before “Akāsi” (§341); `vin01m` §300 “taṃ vasiṃ” (perhaps fo
 Pārājikapāḷi's 22 pages (pages 1–12 with their English parts), for your merge into `main` when you wish.
 
 **Next.** `prj`, step `parts`, part 3: pages 13–18 (Duṭṭhadosa … Kuladūsaka).
+
+## 2026-12-08 — Pārājikapāḷi (`prj`): hand-written parts, part 3 (pages 13–18, the Duṭṭhadosa … Kuladūsaka)
+
+**Sources.** tipitaka-xml a397b37, tipitaka.lk ff1c05c, pitaka.lk-archive 59271ad; the data of bhi 1–15, pct 1–12 and
+prj 1–22 regenerated at the start: no change.
+
+**Built.** For pages 13–18 the English title, lede and summary (`src/prj/vagga-13.json` … `vagga-18.json`) and the
+notes band (`src/prj/band-13.html` … `band-18.html`: four blocks each but page 17's three; all **close** but page 16's
+last, a **reading**), with 52 quotes copied by `tools/add_sources_vin.py` from `tools/q/prj13.py` … `prj18.py` (412 in
+`sources.json`). Titles: “The Eighth Saṅghādisesa: A Groundless Charge from Hatred (Duṭṭhadosasikkhāpada)”, “The Ninth
+Saṅghādisesa: The Second Charge from Hatred (Dutiyaduṭṭhadosasikkhāpada)”, “The Tenth Saṅghādisesa: Splitting the
+Saṅgha (Saṅghabhedasikkhāpada)”, “The Eleventh Saṅghādisesa: Following One Who Splits the Saṅgha
+(Bhedānuvattakasikkhāpada)”, “The Twelfth Saṅghādisesa: Being Difficult to Admonish (Dubbacasikkhāpada)”, “The
+Thirteenth Saṅghādisesa: Corrupting Families (Kuladūsakasikkhāpada)”. Ledes 145–149 words, summaries 25–30. Drafted by
+four agents (pages 13, 14+16, 15+17, 18), each reading its pages' whole Pāli and every commentary label it used. The
+bands' points: page 13 duṭṭho/doso (corrupted and corrupting), groundless from the accuser's side, accusing and having
+another accuse (by messenger or letter not the full offence), the seven intentions and speaking without leave; page 14
+how the accusers were questioned, the goat as a matter of another class, point and pretext (the pretext of birth), the
+pretext of offence; page 15 why the five points were refused, fish and meat pure in three ways, united in mind and body,
+how far the duty of those who hear reaches (the half-yojana rule reported from the Aṭṭhakathā); page 16 followers and
+partisans, why one, two or three, the partisans' words and the reply, the lesser offences that subside (page 15's
+commentary on §414, `SPR15_414_PRJ16`, with both elders' views); page 17 “ours is the Buddha”, the qualities that make
+one difficult to admonish, the recitation and speaking in accordance with the Dhamma; page 18 the resident bhikkhus of
+Kīṭāgiri (āvāsika against nevāsika), how families are corrupted (a flower given is a dukkaṭa), what the admonition is
+about, paṭhamāpattikā and yāvatatiyakā.
+
+**Citation of §442.** `vin_text.prj_part` puts the commentary on the recitation formula (§442, under its own heading
+“Nigamanavaṇṇanā” after the Kuladūsaka's closing line) into page 18's part and would cite it as
+“Kuladūsakasikkhāpadavaṇṇanā §442”; the two §442 quotes carry their own citations (“Pārājika, Saṅghādisesakaṇḍa §442”,
+“Samantapāsādikā, Pārājikakaṇḍa-aṭṭhakathā, Saṅghādisesakaṇḍa, Nigamanavaṇṇanā §442”). The same holds for page 5's
+§233 (not quoted); a later run may teach `prj_part` the Nigamanavaṇṇanā.
+
+**Independent reviews** (four fresh agents, `docs/REVIEW_BRIEF.md`; every change read by the lead):
+- Page 13, 5 changes in the lede (latecomers lodged by the light of the fire element, §382, the blazing finger dropped;
+  “served poorly”; “admit urging her”; the rule's “questioned or not”, not “found”; §389 graded by intent too) and one
+  in the band (“alone has it, for each utterance”, the commentary's codāpakasseva).
+- Pages 14 and 16: page 14 unchanged; page 16 lede “takes up their wish and preference, knows and speaks for them, and
+  they accept it” (§418's own words; “knows their wishes” was the commentary's gloss), three trims; band block 3 “it is
+  acceptable to them too”, “let us do so”; block 4 relabelled **reading** (“the first rule” read as the tenth
+  saṅghādisesa, the comment on §414 taken to hold here).
+- Pages 15 and 17: page 15 lede, the refusal gives both sides of each pair (§409), two trims; band intro “bhikkhus who
+  hear of one striving to split the Saṅgha”; page 17 block 3 “leads to what is pleasing” (pāsādikabhāva-).
+- Page 18: lede “a bhikkhu who spent the rains in Kāsī”, “sends word through him”, three trims.
+- The lead, 1 more: page 16's lede named Kokālika, Kaṭamodakatissaka, Khaṇḍadeviyā's son and Samuddadatta as four;
+  “kaṭamodakatissako khaṇḍadeviyā putto samuddadatto” may be three persons (Samuddadatta Khaṇḍadevī's son), so “Kokālika
+  and his companions”, as page 15's lede.
+- Left as they are: page 15 and 17 commentary labels one off from the mūla paragraphs they discuss (cited by the
+  commentary's own labels, as always); page 17's lede gives one of Channa's two similes; page 18's lede leaves out the
+  many bhikkhus with Sāriputta and Moggallāna (§433) and those who leave or disrobe (§435); page 14 §395 “seen and the
+  like” for diṭṭhādino.
+
+**Checks.** `check_site` BAD 0 (60 pages; it re-copies every quote); every key of `tools/q/prj13–18.py` used in its
+band; `plant_test --pages=prj:13,prj:16` 18 of 18 planted errors caught; Playwright, pages 13–18 at 1280 and 390 px: no
+horizontal overflow, 3–4 blocks and 6–11 quotes on each.
+
+**New source errors** (logged, not fixed, not reported; each counted in the XML): in `vin01m` CST-100 (§380
+“anupattaṃ”), CST-101 (§426 “Bhikkhū paneva”, inside PRJ17_426_PRJ17), CST-102 (§425 “bhikkhuṃ” as subject), CST-103
+(“kātuna”, twice: §406 and page 10; a reading), CST-104 (§433 “sañcissantipi”), CST-105 (§433 “akāsepi”); in `vin01a`
+CST-106 (“mettiyabhumajak-”, three times), CST-107 (“senāsenāni”), CST-108 (“mandapuñatāya”), CST-109 (“aññaṃ bhikkhu
+āṇāpeti”, inside SPR13_04), CST-110 (“sabbappakāreṇāpi”, inside SPR13_03), CST-111 (“Esava nayo”), CST-112
+(“ubhatobyañjanakaosī”), CST-113 (“ganthānādīsu”), CST-114 (“Mātāpitūnnaṃ”), CST-115 (“mātāpitūnaṃñca”). None touches a
+quoted claim. Noticed and not logged (spacing, quotation marks or uncertain): `vin01m` §380 quotation marks, §389
+“anajjhāpanno tañce”, §405 “brahmacariyācāveyyanti” (not found as one string in the XML), §411 “paggaṇheyya ,”, §427 a
+stray ‘‘; `vin01a` “kattā dhāsi” (§384), “ehīti” (§385–6), “hetthādhippāyabheda” (§389), “aññaṃpaṭicaraṇatā” (§425–6),
+“vanatthāyaca”, “pave setvā” (§431, 435), §433 and §414 unmatched quotation marks, “abhietabbo” (§442), “Bāhulikoti”
+(§410), “āpattaññabhāgiyañca” (§406).
+
+**For the owner.** Nothing to decide. `autopilot` holds the whole Bhikkhunīvibhaṅga and Pācittiyapāḷi, and the
+Pārājikapāḷi's 22 pages (pages 1–18 with their English parts), for your merge into `main` when you wish.
+
+**Next.** `prj`, step `parts`, part 4: pages 19–22 (the Aniyatakaṇḍa and the Nissaggiya's three vaggas).

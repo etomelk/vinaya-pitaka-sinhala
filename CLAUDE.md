@@ -321,6 +321,13 @@ below).
   (Vihārakārasikkhāpada)”), ledes, summaries and bands (quotes `tools/q/prj7.py` … `prj12.py`, 50 quotes, 107 in the
   book; four blocks a page, all **close**, page 12's last with one sentence said to be our reading), drafted by four
   agents and reviewed by four fresh ones (14 changes; the lead 3 more). CST-083–099 logged. Next: pages 13–18.
+- **Pārājikapāḷi (`prj`): hand-written parts, pages 13–18 done 2026-12-08** (autopilot): titles (“The Eighth
+  Saṅghādisesa: A Groundless Charge from Hatred (Duṭṭhadosasikkhāpada)” … “The Thirteenth Saṅghādisesa: Corrupting
+  Families (Kuladūsakasikkhāpada)”), ledes, summaries and bands (quotes `tools/q/prj13.py` … `prj18.py`, 52 quotes, 159
+  in the book; four blocks a page but page 17's three, all **close** but page 16's last, a **reading**), drafted by four
+  agents and reviewed by four fresh ones (about 25 changes; the lead 1 more). `vin_text.prj_part` cites the commentary
+  on a recitation formula (§233, §442, under “Nigamanavaṇṇanā”) by the rule before it: page 18's §442 quotes carry
+  their own citations. CST-100–115 logged. Next: pages 19–22.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -492,4 +499,4 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
    ready: 15 pages, 125 guides, three maps; so is the Pācittiyapāḷi's bhikkhus' part: 12 pages, 109 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
    all 12 pages with guides and maps (finished 2026-12-08); next the Pārājikapāḷi (`prj`), then on through the sets.
-3. Source errors waiting: CST-001–099, TLK-001–009.
+3. Source errors waiting: CST-001–115, TLK-001–009.
