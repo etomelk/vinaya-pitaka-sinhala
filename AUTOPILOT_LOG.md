@@ -426,3 +426,74 @@ notes; the guides and the maps are still to come (the maps on the site are page 
 
 **Next.** `bhi`, step `guides`, part 1: `data/divisions/bhi.json` for the rest of the book (page 1 has its four),
 then up to 30 guides from page 2 on; the dictionary credit on `site/credits.html` if it is still missing.
+
+## 2026-12-08 — Bhikkhunīvibhaṅga: guides, part 1 (divisions for pages 2–14; 22 guides, pages 2–3)
+
+**Sources.** tipitaka-xml 6e7f625, tipitaka.lk 8961e64 (unchanged). The data of all 15 pages regenerated: no change.
+
+**Divisions.** `data/divisions/bhi.json` drawn for pages 2–14: one part per CST rule heading on pages 2–13 (10, 12,
+10 × 6, 10, 13, 11, 2), page 14 one part per numbered paragraph (2), page 15 no division (one guide `g`): 121 guides
+to come, 125 in the book with page 1's four. No rule is above 816 words of Pāli, so none is divided further (the
+limit is about 1,200). Page 12's eighth part is CST's one heading over three rules, page 13's second its one heading
+over seven. Every name was read against the rule's own sentence in the page data (a script printed each rule's bold
+sentence); the names of pages 4–14 may still be sharpened by the runs that draft their guides (as three of pages 2–3
+were here, below).
+
+**Built.** 22 study guides, one per rule: page 2 (`data/breakdowns/bhi/2/g1`–`g10.json`, the ten saṅghādisesas,
+§678–732) and page 3 (`3/g1`–`g12.json`, the twelve nissaggiya pācittiyas, §733–792), all `reviewed: true`. Drafted
+by four agents from `docs/GUIDE_BRIEF.md` against page 1's guides, each reading its rules' whole Pāli and the
+dictionary lists (`bd_vin.py dpd bhi`); each file passed `bd_vin.py checkfile`. 9–10 items, 5–6 flow steps and about
+12 glossary words a guide; no compare tables; one `readings` entry (page 2 g10). The dictionary credit is already on
+`site/credits.html`.
+
+**Independent reviews** (four fresh agents, `docs/REVIEW_BRIEF.md`, each reading the whole Pāli of its rules; they
+found no offence assigned to the wrong act, and narrowed wording; every change read by the lead):
+- Page 2 g1–g5, about 20 changes: g1 Thullanandā only reports the man, the judges act (§678); the judges' exchange
+  given as the text has it; “accāvadatha” kept in Pāli; the rule “lives as an ussayavādikā”; g2 “she tells (sā vā
+  āroceti)” left open, vajjhā kept in Pāli; g3 the two violations of §688 with the text's own subjects, the
+  non-offence for a companion gone away, left the order, died or gone over; g4 all five terms of §694, paṭivattā
+  kept in Pāli; g5 “food from the hand of a yakkha, a peta, a paṇḍaka or an animal in human form” for “not a human
+  man”, the offences named in the inShort.
+- Page 2 g6–g10, 13 changes: g6 the condition “when one side is filled with desire (ekatoavassute)” added to §707
+  and the four stages of §706 named in the inShort without a person; g7–g10 the saṅghādisesa falls “at the end of
+  the announcement (kammavācāpariyosāne)”, not “when the third announcement ends”; g9 §723–724 two glosses made
+  literal; g10 the Saṅgha's five grounds (§727), the definition's “for that reason too” (§730), and a `readings`
+  entry saying that “saṅghena samanubhaṭṭhā” is taken with the bhikkhunīs she speaks to.
+- Page 3 g1–g6, about 22 changes: g1 the forfeited bowl “is to be given” (dātabbo), not “given back”; a bracketed
+  remark on what the text leaves out replaced by the single-bhikkhunī procedure as the text has it; the non-offences
+  of §737 as one list, so that “before dawn” is not limited to three of them; “rebukes” without an object where the
+  text has none (g2–g5); g3 “telling her to take back her own, takes it away”; g5 the lay follower says he will
+  deposit a kahāpaṇa; g6 aññadatthika/aññuddisika worded one way, by the word-analysis (“for another purpose”).
+- Page 3 g7–g12, about 30 changes: “to be put to use as it was given (yathādāne)” without a subject; “also asking
+  themselves” (sayampi yācitvā has no object); the inShorts give the rule's own qualifiers; “a certain pūga’s
+  pariveṇa-dwelling bhikkhunīs” (§768, 773: the genitive left open); g10 “for … Thullanandā’s pariveṇa”, “breaking
+  up (undriyati)”; g11–g12 kambala and khoma kept in Pāli (“wrapped in a costly woollen / linen cloth”), “procured
+  beyond the limit of four / two and a half kaṃsas”, “where one wishes to have a costly one procured” (subject not
+  stated).
+- The lead, after reading §704–708, §727, §743–744, §758–763 and the reviewers' doubts: three part names changed
+  (and the guides' `titleEnglish` with them): page 2 g6 “Urging a bhikkhunī to take food from a man’s hand and eat
+  it, since she herself is not filled with desire” (the rule's words are “avassuto vā anavassuto vā”; the old name
+  said “such a man”), and its inShort to match; page 3 g7 and g9 made self-standing (they began “The same, …”). Page
+  3 harmonised: the forfeiture formula keeps “ayye” in all twelve guides, upaneti is “puts to use” and āpadāsu “in
+  emergencies (āpadāsu)” throughout.
+- Left as readings, for the owner if he wishes: §678 “daṇḍāpesuṃ” as “had him punished” (it may mean fined) and the
+  mahāmattas as “judges”; §680 “looks for a second”, “informs one / a second” (the text does not say of whom);
+  §684, 686 kappa left in Pāli; §701 the definition of khādanīya read in the usual way; §735 “three sizes” of bowl
+  (the text defines them by capacity); §745 “six kinds of robe-cloth”; §752, 757 “having shown the benefit”
+  (ānisaṃsaṃ dassetvā); §787, 792 “from relatives; from those who have invited” (bare genitives); saññācika (the
+  text does not settle whether the requisite itself was asked for or more was asked for besides); page 3's part
+  names say “for one purpose” where the guides' items follow the word-analysis (“for another purpose”); a few
+  glossary meanings are the dictionary's general sense (gāmantara, pakkhasaṅkanta, kaya, kathina, mahāmatta, aḍḍa).
+
+**Checks.** `bd_vin.py check bhi` 0 problems (26 guides; 99 units pending under `guides_in_progress`); `check_site`
+BAD 0 (20 pages); `plant_test --pages=bhi:2,bhi:3` 22 of 22 planted errors caught; Playwright, pages 2 and 3 at 1280
+and 390 px with every guide opened (10 and 12 panels): no horizontal overflow; page 3's first guide looked at on a
+phone.
+
+**New source errors.** None logged. Noticed and not logged: §727 CST prints “thullanandā bhikkhunīsaṅghena
+samanubhaṭṭhā” as one word (it may be “thullanandā bhikkhunī saṅghena”, as the rule's analysis in §730 has
+“saṅghena samanubhaṭṭhā”; or the compound may be meant); §719 “saṅghādisessa” is already CST-004.
+
+**For the owner.** Nothing to decide. The maps are still page 1's.
+
+**Next.** `bhi`, step `guides`, part 2: pages 4–6 (30 guides); then pages 7–9, 10–11 (23), 12–15 (16); then the maps.

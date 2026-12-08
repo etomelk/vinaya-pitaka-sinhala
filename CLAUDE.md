@@ -109,6 +109,14 @@ below).
   (page 14) and `m655` (page 15), **under the bhikkhus' paragraph numbers**, cited “Samantapāsādikā,
   Bhikkhuvibhaṅgavaṇṇanā, Sekhiyakaṇḍa, Parimaṇḍalavaggavaṇṇanā §576”; the notes say whose rule the comment is on.
   A second or third quote from one paragraph of a page is keyed `BHI14_1240b_BHI14`. Next: the guides.
+- **Bhikkhunīvibhaṅga: guides, pages 2–3 done 2026-12-08** (autopilot): `data/divisions/bhi.json` drawn for pages
+  2–14 (one part per CST rule heading; page 14 one per numbered paragraph; page 15 one guide `g`; no rule above 816
+  words, none divided further; 125 guides in the book). 22 guides (page 2's ten saṅghādisesas, page 3's twelve
+  nissaggiya pācittiyas), drafted by four agents and reviewed by four fresh ones (about 85 changes, all narrowings;
+  the lead three part names and three harmonised wordings). In the guides the forfeiture formula keeps “ayye”,
+  upaneti is “puts to use”, āpadāsu “in emergencies (āpadāsu)”, and a saṅghādisesa after admonition falls “at the
+  end of the announcement (kammavācāpariyosāne)”. A `pali` value cannot end on a word fused with “ti/nti”
+  (“pācittiya’’nti”): rule quotations stop at the verb. Next: pages 4–6.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -275,6 +283,6 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
 ## Next
 
 1. The owner merges `autopilot` into `main` when he wants its pages published.
-2. The autopilot: the Bhikkhunīvibhaṅga's guides (its text and hand-written parts are done), then its maps, and on
+2. The autopilot: the Bhikkhunīvibhaṅga's guides (pages 1–3 have theirs; pages 4–15 to come), then its maps, and on
    through the sets.
 3. Source errors waiting: CST-001–019, TLK-001–003.

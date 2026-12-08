@@ -10,13 +10,13 @@
  ],
  "book": "bhi",
  "step": "guides",
- "part": 1,
+ "part": 2,
  "next_pages": [
-  2
+  4,
+  5,
+  6
  ],
  "status": "running",
- "note": "2026-12-08: hand-written parts done: pages 14-15 have title, lede, summary and notes band (13 quotes, 136 in all; independent review; check_site BAD 0), so all 15 pages have theirs. Next: guides, part 1: draw data/divisions/bhi.json for pages 2-15 (page 1 has its four guides), then up to 30 guides from page 2 on (bd_vin.py dpd bhi first); add the dictionary credit to site/credits.html if missing. gen_maps.py bhi stops since page 2 was built (maps_bhi.WHO covers page 1 only): for the maps run.",
- "lock": {
-  "since": "2026-12-08T07:12:03Z"
- }
+ "note": "2026-12-08: guides, part 1 done: data/divisions/bhi.json drawn for pages 2-14 (page 15 one guide g); 22 guides for pages 2-3 (independent review; reviewed true; check_site BAD 0; plant_test 22 of 22). Next: guides, part 2: pages 4-6 (30 guides; bd_vin.py dpd bhi first); then 7-9, 10-11, 12-15; then the maps (gen_maps.py bhi stops since page 2 was built: maps_bhi.WHO covers page 1 only; the first maps run also ports the mind map).",
+ "lock": null
 }
