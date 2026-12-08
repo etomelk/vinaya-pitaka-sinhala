@@ -566,3 +566,72 @@ form stands four times in the file); §810 two quotation marks missing or unpair
 **For the owner.** Nothing to decide. The maps are still page 1's.
 
 **Next.** `bhi`, step `guides`, part 3: pages 7–9 (30 guides); then pages 10–11 (23), 12–15 (16); then the maps.
+
+## 2026-12-08 — Bhikkhunīvibhaṅga: guides, part 3 (30 guides, pages 7–9)
+
+**Sources.** tipitaka-xml 6e7f625, tipitaka.lk 8961e64 (unchanged). The data of all 15 pages regenerated: no change.
+
+**Built.** 30 study guides, one per rule: page 7 (the Tuvaṭṭavagga, §932–976), page 8 (the Cittāgāravagga,
+§977–1020) and page 9 (the Ārāmavagga, §1021–1066), `data/breakdowns/bhi/7`–`9/g1`–`g10.json`, all `reviewed: true`;
+86 of the book's 125 guides are done. Drafted by four agents from `docs/GUIDE_BRIEF.md` against the reviewed guides
+of pages 4–6, each reading its rules' whole Pāli and the dictionary lists; each file passed `bd_vin.py checkfile`.
+Two drafting agents used the same file names in the shared scratch directory and one ran the other's script once;
+the files' times show pages 9 g4–g10 were written last by their own agent's final script, and every file was then
+read whole by a reviewer. Later runs should tell each agent to work in a private directory.
+
+**Independent reviews** (four fresh agents, `docs/REVIEW_BRIEF.md`, each reading the whole Pāli of its rules; none
+found an offence assigned to the wrong act; every change read by the lead):
+- Page 7 g1–g7, 14 changes: g3 and g5 “able (paṭṭā) to give a Dhamma talk”; g3's mainIdea no longer says “because”
+  (§941 only tells the order in which people attend); g4 and g7 “in emergencies (āpadāsu)”; g5 the quarrel-maker of
+  §954 given with all five words (“quarrels, strife, disputes, talk and legal questions in the Saṅgha”), and the
+  inShort's dukkaṭas “throwing out, or having thrown out” (§953); g6 the words to be said “with a householder and a
+  householder’s son” (-pi … -pi, §956), the word-analysis's “That bhikkhunī” added, “for one who is not admonished,
+  for one who gives it up”, “the bhikkhunīs who see and who hear”, “the offences (§958)”.
+- Page 7 g8–g10 and page 8 g1–g5, 11 changes: 7 g10 and 8 g5 “the duty (dhura) is laid down”; 7 g10 glossary gimha
+  dropped (“heat; warmth”); 8 g1 “go to see the picture gallery”; 8 g2 “A pallaṅka is one made with āharima vāḷa”
+  (both words left in Pāli, neither in the glossary), āsandi and abhinisīdati dropped from the glossary; 8 g4's
+  mainIdea neutral on whether the washing is for a householder (§992 does not repeat agārikassa); 8 g5's flow in
+  §994's own terms and its inShort with §997's first line, which has no perception word.
+- Page 8 g6–g10 and page 9 g1–g3, about 20 changes: 8 g6 “telling them to speak her praise” (an imperative); 8 g7
+  “other menstruating bhikkhunīs”, pariyāya “turn”, and the inShort's triad completed (§1006); 8 g8 “the goods”,
+  “the dwelling”, triad completed (§1011); 9 g1 “or they (te) tell”; 9 g2 “A senior (mahattarā) bhikkhunī”, “gave
+  away our counsel (manta)”, “shows a fear (bhaya)”, paribhāsati dropped from the glossary (§1030 defines it as
+  showing a fear; the dictionary has only “abuses”); 9 g2–g3 “who puts the meaning (attha) first”; 9 g3 “an act
+  (kamma) is being done to her”, pādakaṭhalikā left in Pāli, “to speak up (pativattā)”, the mainIdea's dukkaṭas
+  named as §1035 has them.
+- Page 9 g4–g10, 7 changes: g4 the brahmin's words without a supplied “with what” and kept under “kathañhi nāma”
+  (§1037); g5 the people's “let other bhikkhunīs come too” as said, and her thought added to the items (§1042); g6
+  vibbhantā “gone back to lay life”; g8 “then” removed; g10 “there is both the man and the bhikkhunī”.
+- The lead, after reading §952, §961, §965, §1008–1009, §1054 and the reviewers' doubts: “Rogues molest (dūsenti)” in
+  7 g7 as in 7 g8 (both reviewers judged it the fairer; no object, as the Pāli); page 8 g8's part name changed in
+  `data/divisions/bhi.json` to “Setting out wandering without handing over the dwelling” (was “her dwelling”: the
+  rule has only āvasathaṃ), and the guide's wording with it; 9 g8 “the ayyas of the group of six (ayyā chabbaggiyā)
+  come right here” (masculine: §1054 opens with the chabbaggiyā bhikkhū coming to exhort; “the ayyā” read as nuns).
+- Left as readings, for the owner if he wishes: §941, 950, 999 paṭṭā “able” and “saññattibahulā viññattibahulā” as
+  “persuading a lot and informing a lot” (or “asking a lot”); §963, 967 hatā “struck (down)” (or “killed”) and
+  “kukkuṭasampāte gāme” as “where the villages are a cock’s flight apart”; §969 “haritāni tiṇāni ca” as “the green
+  grass”; §973 āhundarikā; §977 “uyyāne cittāgāre” as “the picture gallery in the king’s garden”; §981 ārāma left in
+  Pāli; §984 āharima vāḷa left in Pāli; §1001 nissaggiyena “with something let go”; §1015, 1019 bāhiraka's glossary
+  meaning (“outsider; non-Buddhist”) beside the items' “outside”; §1028 bhaya “fear” (or “danger”); §1033 pativattā
+  (not in the dictionary list); §1049 pakkhasaṅkanta's glossary meaning (“joined another religion”) beside the
+  items' “gone over to another side”; §1050 pavāreti's glossary meaning (“celebrates the Pavāraṇa”) beside “invite”;
+  §957 gahapatiputta's glossary meaning beside the rule's own definition; §952: the guide follows CST's printed
+  main text (a pācittiya for “aññaṃ āṇāpeti”) and, as the rules require, says nothing of the edition's bracketed
+  note there, which says the reading was corrected; the page shows the note as CST gives it.
+
+**Checks.** `bd_vin.py check bhi` 0 problems (86 guides; 39 units pending under `guides_in_progress`); `check_site`
+BAD 0 (20 pages); `plant_test --pages=bhi:7,bhi:8,bhi:9` 33 of 33 planted errors caught; Playwright, pages 7, 8 and
+9 at 1280 and 390 px with every guide opened (10 panels each): no horizontal overflow; page 8's first guide looked
+at on a phone.
+
+**New source errors** (all in `vin02m1`, each counted once in the file; shown on the pages as given, not quoted in
+the guides): CST-025 §966, the rule, “pācattiya”; CST-026 §980 “āpatti pacittiyassa”; CST-027 §957
+“vivekaññevabhaginiyā” as one word (§956 and earlier in §957 two words). Noticed and not logged (quotation marks and
+spacing only): §994 “‘ehāyye’, imaṃ adhikaraṇaṃ …” a stray closing mark; §1022 the question without a closing mark
+and the answer without an opening one; §1033 an inner quotation in double marks, “bhagavā …pe…kathañhi”; §1052 a
+closing mark without an opening one; §952 “idisesu” inside the edition's own bracketed note; §1022 a variant note
+that repeats the text's reading.
+
+**For the owner.** Nothing to decide. The maps are still page 1's.
+
+**Next.** `bhi`, step `guides`, part 4: pages 10–11 (23 guides); then pages 12–15 (16); then the maps.

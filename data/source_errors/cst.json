@@ -407,6 +407,57 @@
    "status": "waiting",
    "found": "2026-12-08",
    "reported": null
+  },
+  {
+   "id": "CST-025",
+   "book": "bhi",
+   "cst": "966",
+   "file": "vin02m1.mul.xml",
+   "where": "Bhikkhunīvibhaṅga, Tuvaṭṭavaggo §966 (page 7)",
+   "given": "careyya, pācattiya",
+   "expected": "“pācittiya”, as every other rule of the kaṇḍa prints it. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; not quoted in the guides.",
+   "check": {
+    "count": 1,
+    "text": "pācattiya"
+   },
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-026",
+   "book": "bhi",
+   "cst": "980",
+   "file": "vin02m1.mul.xml",
+   "where": "Bhikkhunīvibhaṅga, Cittāgāravaggo §980 (page 8)",
+   "given": "Yattha ṭhitā passati, āpatti pacittiyassa",
+   "expected": "“āpatti pācittiyassa”, as the same sentence earlier in §980 prints it. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; not quoted in the guides.",
+   "check": {
+    "count": 1,
+    "text": "pacittiyassa"
+   },
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-027",
+   "book": "bhi",
+   "cst": "957",
+   "file": "vin02m1.mul.xml",
+   "where": "Bhikkhunīvibhaṅga, Tuvaṭṭavaggo §957 (page 7)",
+   "given": "vivekaññevabhaginiyā saṅgho vaṇṇetī",
+   "expected": "“vivekaññeva bhaginiyā”, two words, as the rule (§956) and the first quotation in §957 print it. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; not quoted in the guides.",
+   "check": {
+    "count": 1,
+    "text": "vivekaññevabhaginiyā"
+   },
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
   }
  ]
 }

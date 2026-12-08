@@ -125,6 +125,13 @@ below).
   In the guides a sentence without a subject stays so (“Ordered once, even much is thrown: a pācittiya”, §826, 830),
   and an occasion opens “The Blessed One is staying at Sāvatthī, in the Jeta Grove.” (the story itself is not
   placed there). CST-020–024 logged (misprints in `vin02m1`). Next: pages 7–9.
+- **Bhikkhunīvibhaṅga: guides, pages 7–9 done 2026-12-08** (autopilot): 30 guides, one per rule (the Tuvaṭṭa-,
+  Cittāgāra- and Ārāmavagga, §932–1066; 86 of the book's 125), drafted by four agents and reviewed by four fresh ones
+  (about 50 changes, all narrowings or harmonisations). One part name changed: page 8 g8 “… without handing over the
+  dwelling” (the rule has only āvasathaṃ). In the guides “Dhuttā dūsenti” is “Rogues molest” (no object, as the
+  Pāli), paṭṭā is “able (paṭṭā)”, atthapurekkhārāya “who puts the meaning (attha) first”, a masculine “ayyā” is
+  “the ayyas” with the Pāli beside it (§1054), and §952 follows CST's printed text. Drafting agents must use a
+  private scratch directory (two collided in the shared one; no file was lost). CST-025–027 logged. Next: pages 10–11.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -291,6 +298,6 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
 ## Next
 
 1. The owner merges `autopilot` into `main` when he wants its pages published.
-2. The autopilot: the Bhikkhunīvibhaṅga's guides (pages 1–6 have theirs; pages 7–15 to come), then its maps, and on
+2. The autopilot: the Bhikkhunīvibhaṅga's guides (pages 1–9 have theirs; pages 10–15 to come), then its maps, and on
    through the sets.
-3. Source errors waiting: CST-001–024, TLK-001–003.
+3. Source errors waiting: CST-001–027, TLK-001–003.

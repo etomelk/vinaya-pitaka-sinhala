@@ -10,15 +10,12 @@
  ],
  "book": "bhi",
  "step": "guides",
- "part": 3,
+ "part": 4,
  "next_pages": [
-  7,
-  8,
-  9
+  10,
+  11
  ],
  "status": "running",
- "note": "2026-12-08: guides, part 2 done: 30 guides for pages 4-6 (independent review; reviewed true; three part names changed; check_site BAD 0; plant_test 33 of 33; CST-020-024). 56 of 125 guides. Next: guides, part 3: pages 7-9 (30 guides; bd_vin.py dpd bhi first); then 10-11 (23), 12-15 (16); then the maps (gen_maps.py bhi stops since page 2 was built: maps_bhi.WHO covers page 1 only; the first maps run also ports the mind map).",
- "lock": {
-  "since": "2026-12-08T08:12:00Z"
- }
+ "note": "2026-12-08: guides, part 3 done: 30 guides for pages 7-9 (independent review; reviewed true; one part name changed; check_site BAD 0; plant_test 33 of 33; CST-025-027). 86 of 125 guides. Next: guides, part 4: pages 10-11 (23 guides; bd_vin.py dpd bhi first); then 12-15 (16); then the maps (gen_maps.py bhi stops since page 2 was built: maps_bhi.WHO covers page 1 only; the first maps run also ports the mind map).",
+ "lock": null
 }
