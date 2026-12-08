@@ -245,6 +245,59 @@ body.bd-off .bdd{display:none}
 
 .pane.bjt{display:block}.joinnote.bjt{display:block}
 h1,.sub{overflow-wrap:anywhere}
+
+h2.sec .bd-chip{font-size:11px;padding:4px 10px;min-height:26px;font-weight:400}
+.bd-chip{margin-left:auto;align-self:center;font-family:var(--f-latin);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);background:var(--surface);border:1px solid var(--accent);border-radius:999px;padding:5px 12px;min-height:30px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.bd-chip:hover{background:var(--accent-soft)}
+.bd-chip span{font:inherit;color:inherit;letter-spacing:inherit}
+.bd-chip .bd-arr::before{content:"▾"}
+.bd-chip[aria-expanded="true"] .bd-arr::before{content:"▴"}
+.bd{width:100%;box-sizing:border-box;margin:16px 0 4px;padding:22px 26px 14px;background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:0 4px 4px 0;font-family:var(--f-latin);color:var(--ink);font-size:16px;line-height:1.6}
+.bd[hidden]{display:none}
+.bd-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin-bottom:6px}
+.bd-kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.bd-title{font-size:20px;font-weight:600}
+.bd-draft{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8A5E08;background:var(--gold-soft);border:1px solid var(--gold);border-radius:999px;padding:0 9px}
+.bd h4{margin:18px 0 6px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:500}
+.bd h5{margin:0 0 6px;font-size:15px;font-weight:600;color:var(--accent)}
+.bd .bd-p,.bd-short p{margin:0}
+.bd-pali{font-family:var(--f-si);color:var(--muted);overflow-wrap:anywhere;display:inline-block;max-width:100%}
+.bd-items,.bd-readings{list-style:none;margin:0;padding:0}
+.bd-items li{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:0 10px;align-items:baseline;padding:4px 0;border-bottom:1px dotted var(--rule)}
+.bd-items li:last-child{border-bottom:0}
+.bd-n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.bd-n a{color:var(--accent);text-decoration:none;font-weight:600}
+.bd-n a:hover{text-decoration:underline}
+.bd-body{min-width:0}
+.bd-items .bd-t{margin-right:4px}
+.bd-flow{margin:0;padding-left:1.4em}
+.bd-flow li{padding:3px 0}
+.bd-flow li b{font-weight:600;margin-right:8px}
+.bd-flow .bd-t{margin-right:6px}
+.bd-gloss{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 32px}
+/* a meaning always starts in the meanings column: beside its key word when the word fits the word column, otherwise
+   on the next line (hanging indent). The script marks a row "wrap" when its word is wider than the column, measured on
+   the reader's screen (owner, 2026-10-25); a word breaks only if wider than the panel */
+.bd-gloss div{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;padding:3px 0 3px calc(7em + 10px);border-bottom:1px dotted var(--rule)}
+.bd-gloss dt{flex:0 0 auto;min-width:7em;max-width:calc(100% + 7em + 10px);margin-left:calc(-7em - 10px);overflow-wrap:anywhere;font-weight:600}
+.bd-gloss dd{flex:1 1 9em;margin:0;color:var(--muted)}
+.bd-gloss div.wrap dd{flex-basis:100%}
+.bd-short{background:var(--bg);border:1px solid var(--rule);border-radius:4px;padding:12px 16px}
+.bd-readings li{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;padding:3px 0}
+.bd .xb-type{font-family:var(--f-latin);font-size:12px;letter-spacing:.1em;text-transform:uppercase;border:1px solid currentColor;border-radius:999px;padding:0 8px}
+.bd .xb-reading{color:var(--accent)}
+.bd-cmp{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:0 20px}
+.bd-col{display:grid;grid-template-rows:subgrid;grid-row:span var(--r)}
+.bd-cell{padding:6px 0;border-top:1px dotted var(--rule)}
+.bd-cell .bd-lab{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+.bd-cell.bd-hl{color:var(--good)}
+.bd-cell.bd-hl .bd-t{font-weight:600}
+.bd-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;margin:18px 0 0;padding-top:10px;border-top:1px solid var(--rule);font-size:13px;font-style:italic;color:var(--faint)}
+.bd-close{font-family:var(--f-latin);font-style:normal;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);background:none;border:1px solid var(--rule);border-radius:999px;padding:4px 12px;min-height:30px;cursor:pointer}
+.bd-close:hover{border-color:var(--accent)}
+.row .bdwrap{grid-column:1 / -1}
+body.bd-off .bd-chip,body.bd-off .bd{display:none}
+@media (max-width:480px){.bd-en{display:none}.bd{padding:16px 14px 10px}.bd-items li{grid-template-columns:4.4em minmax(0,1fr)}.bd-gloss{grid-template-columns:1fr}.bd-cmp{display:block}.bd-col{display:block;margin-top:14px;padding:10px 14px;background:var(--bg);border:1px solid var(--rule);border-radius:4px}}
 </style>
 <style id="ux-nav">
 .site-bar .srch{gap:6px}
@@ -308,13 +361,52 @@ h1,.sub{overflow-wrap:anywhere}
     <p class="lede">Ten pācittiya rules, each with its occasion at Sāvatthī, rule, word-analysis and non-offences. A bhikkhunī is not to stand or talk alone with a man in the dark without a lamp (§838–841), in a screened place (§842–845) or in the open (§846–849; in all three, Bhaddā Kāpilānī’s pupil and a kinsman); or on a street, in a blind alley or at a crossroads, nor whisper in his ear or send her companion away (§850–853: Thullanandā). Visiting families, she is not to sit on a seat before the meal and leave without asking the owners (§854–858); sit or lie on a seat after the meal unasked (§859–863: Thullanandā); or after sunset, unasked, on bedding she spreads (§864–868). She is not to make another complain over something wrongly grasped (§869–873), curse herself or another by hell or the holy life (§874–878), or weep, striking herself again and again (§879–882: Caṇḍakāḷī in both).</p>
   </div>
   <nav class="tools" aria-label="Page">
-    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button>
+    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button><button type="button" id="bd-toggle" data-on="true">Hide English guides</button>
   </nav>
   <nav aria-label="Rules on this page"><ol class="rules"><li><a href="#p838"><i>§838</i><span lang="pi">1. පඨමසික්ඛාපදං</span></a></li><li><a href="#p842"><i>§842</i><span lang="pi">2. දුතියසික්ඛාපදං</span></a></li><li><a href="#p846"><i>§846</i><span lang="pi">3. තතියසික්ඛාපදං</span></a></li><li><a href="#p850"><i>§850</i><span lang="pi">4. චතුත්ථසික්ඛාපදං</span></a></li><li><a href="#p854"><i>§854</i><span lang="pi">5. පඤ්චමසික්ඛාපදං</span></a></li><li><a href="#p859"><i>§859</i><span lang="pi">6. ඡට්ඨසික්ඛාපදං</span></a></li><li><a href="#p864"><i>§864</i><span lang="pi">7. සත්තමසික්ඛාපදං</span></a></li><li><a href="#p869"><i>§869</i><span lang="pi">8. අට්ඨමසික්ඛාපදං</span></a></li><li><a href="#p874"><i>§874</i><span lang="pi">9. නවමසික්ඛාපදං</span></a></li><li><a href="#p879"><i>§879</i><span lang="pi">10. දසමසික්ඛාපදං</span></a></li></ol></nav>
 </header>
 
 <div class="textlist" id="text">
 <!-- BEGIN TEXT -->
+<p class="bd0"><span class="bd0-h">Standing or talking alone with a man in the dark of night, without a lamp · §838–841</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g1">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g1" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">Standing or talking alone with a man in the dark of night, without a lamp</strong></div>
+<h4>The main idea</h4><p class="bd-p">A bhikkhunī stands and talks with a kinsman, alone, in the dark of night without a lamp (§838). The rule makes standing or talking alone with a man in such darkness a pācittiya (§839). The word-analysis defines the darkness, the man and “alone”, and assigns the offences by the man’s hatthapāsa and by who the other is (§840); §841 lists what is no offence.</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p838">§838</a></span><span class="bd-body"><span class="bd-t">The Blessed One is staying at Sāvatthī, in the Jeta Grove. A kinsman of a bhikkhunī who is a pupil of Bhaddā Kāpilānī comes from a village to Sāvatthī on some business. That bhikkhunī stands and talks with that man, alone, one with one, in the dark of night, without a lamp.</span> <span class="bd-pali" lang="pi">රත්තන්ධකාරෙ අප්පදීපෙ එකෙනෙකා සන්තිට්ඨතිපි සල්ලපතිපි</span></span></li>
+<li><span class="bd-n"><a href="#p838">§838</a></span><span class="bd-body"><span class="bd-t">The bhikkhunīs of few wishes complain: how can a bhikkhunī stand and talk alone with a man in the dark of night, without a lamp! The matter reaches the Blessed One, the doing is confirmed, and he rebukes it. The text gives the stock passages in short.</span> <span class="bd-pali" lang="pi">කථඤ්හි නාම භික්ඛුනී රත්තන්ධකාරෙ අප්පදීපෙ පුරිසෙන සද්ධිං එකෙනෙකා</span></span></li>
+<li><span class="bd-n"><a href="#p839">§839</a></span><span class="bd-body"><span class="bd-t">The rule: whatever bhikkhunī should stand or talk with a man, alone, one with one, in the dark of night, without a lamp, commits a pācittiya.</span> <span class="bd-pali" lang="pi">යා පන භික්ඛුනී රත්තන්ධකාරෙ අප්පදීපෙ පුරිසෙන සද්ධිං එකෙනෙකා සන්තිට්ඨෙය්‍ය වා සල්ලපෙය්‍ය වා</span></span></li>
+<li><span class="bd-n"><a href="#p840">§840</a></span><span class="bd-body"><span class="bd-t">“In the dark of night” means when the sun has gone down. “Without a lamp” means without light.</span> <span class="bd-pali" lang="pi">රත්තන්ධකාරෙති ඔග්ගතෙ සූරියෙ. අප්පදීපෙති අනාලොකෙ</span></span></li>
+<li><span class="bd-n"><a href="#p840">§840</a></span><span class="bd-body"><span class="bd-t">“A man” is a human male, not a yakkha, not a peta, not an animal, one of understanding, able to stand and to talk. “With” means together. “Alone, one with one” means there is just the man and the bhikkhunī.</span> <span class="bd-pali" lang="pi">එකෙනෙකාති පුරිසො චෙව හොති භික්ඛුනී ච</span></span></li>
+<li><span class="bd-n"><a href="#p840">§840</a></span><span class="bd-body"><span class="bd-t">“Should stand”: she stands within the man’s hatthapāsa (hand’s reach): a pācittiya. “Should talk”: standing within the man’s hatthapāsa she talks: a pācittiya.</span> <span class="bd-pali" lang="pi">සල්ලපෙය්‍ය වාති පුරිසස්ස හත්ථපාසෙ ඨිතා සල්ලපති, ආපත්ති පාචිත්තියස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p840">§840</a></span><span class="bd-body"><span class="bd-t">Having left the hatthapāsa she stands or talks: a dukkaṭa. She stands or talks with a yakkha, a peta, a paṇḍaka or an animal in human form: a dukkaṭa.</span> <span class="bd-pali" lang="pi">හත්ථපාසං විජහිත්වා සන්තිට්ඨති වා සල්ලපති වා</span></span></li>
+<li><span class="bd-n"><a href="#p841">§841</a></span><span class="bd-body"><span class="bd-t">No offence: any second person of understanding is present; she is not seeking privacy; she stands or talks while occupied with something else; for one who is insane, and for the first offender.</span> <span class="bd-pali" lang="pi">අඤ්ඤවිහිතා සන්තිට්ඨති වා සල්ලපති වා</span></span></li>
+</ul>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>The occasion</b><span class="bd-t">A pupil of Bhaddā Kāpilānī and her kinsman, alone in the dark of night without a lamp (§838).</span> <span class="bd-pali" lang="pi">ඤාතකො පුරිසො ගාමකා සාවත්ථිං අගමාසි</span></li>
+<li><b>The complaint</b><span class="bd-t">The bhikkhunīs of few wishes, then the Blessed One’s rebuke (§838).</span> <span class="bd-pali" lang="pi">විගරහි බුද්ධො භගවා</span></li>
+<li><b>The rule</b><span class="bd-t">Standing or talking alone with a man in the dark of night, without a lamp (§839).</span> <span class="bd-pali" lang="pi">සන්තිට්ඨෙය්‍ය වා සල්ලපෙය්‍ය වා</span></li>
+<li><b>The words</b><span class="bd-t">The darkness, the man, “alone”; the offences within and beyond the hatthapāsa, and with a non-human or a paṇḍaka (§840).</span> <span class="bd-pali" lang="pi">සන්තිට්ඨෙය්‍ය වාති පුරිසස්ස හත්ථපාසෙ තිට්ඨති</span></li>
+<li><b>No offence</b><span class="bd-t">The exceptions (§841).</span> <span class="bd-pali" lang="pi">අනාපත්ති යො කොචි විඤ්ඤූ දුතියො</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">රත්තන්ධකාර</span></dt><dd>dark of night</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අප්පදීප</span></dt><dd>with no light; without a lamp</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඔග්ගත</span></dt><dd>(of the sun) gone down; set (lit. went down)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අනාලොක</span></dt><dd>without light; light-free; dark</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඤාතක</span></dt><dd>kin; kinsman; relative; relation; family member (lit. who is known)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අන්තෙවාසිනී</span></dt><dd>(who is) a (resident) pupil; apprentice</dd></div>
+<div><dt><span class="bd-pali" lang="pi">එකෙනෙකා</span></dt><dd>alone with a man (lit. one woman with one man)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සන්තිට්ඨති</span></dt><dd>remains still; stands still (lit. stands together)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සල්ලපති</span></dt><dd>talks; speaks; converses; chats together (with)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">මනුස්සපුරිස</span></dt><dd>male human</dd></div>
+<div><dt><span class="bd-pali" lang="pi">විඤ්ඤූ</span></dt><dd>wise; intelligent; discerning; knowledgeable</dd></div>
+<div><dt><span class="bd-pali" lang="pi">හත්ථපාස</span></dt><dd>hand's reach; arm's length; vicinity (of) (lit. hand's throw)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අරහොපෙක්ඛ</span></dt><dd>not looking for privacy; not seeking solitude</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අඤ්ඤවිහිත</span></dt><dd>engaged with something else; preoccupied with another activity</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>Standing or talking alone with a human man, after sunset and without light, within his hand’s reach, is a pācittiya; beyond his hand’s reach, or with a yakkha, a peta, a paṇḍaka or an animal in human form, it is a dukkaṭa. There is no offence when a second person of understanding is present, when she is not seeking privacy, or when she is occupied with something else.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g1">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row rule" id="p838">
   <div class="gut"><a class="pn" href="#p838" aria-label="Paragraph 838">838</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">1. පඨමසික්ඛාපදං</h4><p>තෙන සමයෙන බුද්ධො භගවා සාවත්ථියං විහරති ජෙතවනෙ අනාථපිණ්ඩිකස්ස ආරාමෙ. තෙන ඛො පන සමයෙන භද්දාය කාපිලානියා අන්තෙවාසිනියා භික්ඛුනියා ඤාතකො පුරිසො ගාමකා සාවත්ථිං අගමාසි කෙනචිදෙව කරණීයෙන. අථ ඛො සා භික්ඛුනී තෙන පුරිසෙන සද්ධිං රත්තන්ධකාරෙ අප්පදීපෙ එකෙනෙකා සන්තිට්ඨතිපි සල්ලපතිපි. යා තා භික්ඛුනියො අප්පිච්ඡා…පෙ… තා උජ්ඣායන්ති ඛිය්‍යන්ති විපාචෙන්ති – ‘‘කථඤ්හි නාම භික්ඛුනී රත්තන්ධකාරෙ අප්පදීපෙ පුරිසෙන සද්ධිං එකෙනෙකා සන්තිට්ඨිස්සතිපි සල්ලපිස්සතිපී’’ති…පෙ… සච්චං කිර, භික්ඛවෙ, භික්ඛුනී රත්තන්ධකාරෙ අප්පදීපෙ පුරිසෙන සද්ධිං එකෙනෙකා සන්තිට්ඨතිපි සල්ලපතිපීති? ‘‘සච්චං, භගවා’’ති. විගරහි බුද්ධො භගවා…පෙ… කථඤ්හි නාම, භික්ඛවෙ, භික්ඛුනී රත්තන්ධකාරෙ අප්පදීපෙ පුරිසෙන සද්ධිං එකෙනෙකා සන්තිට්ඨිස්සතිපි සල්ලපිස්සතිපි! නෙතං, භික්ඛවෙ, අප්පසන්නානං වා පසාදාය…පෙ… එවඤ්ච පන, භික්ඛවෙ, භික්ඛුනියො ඉමං සික්ඛාපදං උද්දිසන්තු –</p></div>
@@ -335,6 +427,46 @@ h1,.sub{overflow-wrap:anywhere}
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>අනාපත්ති යො කොචි විඤ්ඤූ දුතියො (යා කාචි විඤ්ඤූ දුතියා (ස්‍යා.)) හොති, අරහොපෙක්ඛා, අඤ්ඤවිහිතා සන්තිට්ඨති වා සල්ලපති වා, උම්මත්තිකාය, ආදිකම්මිකායාති.</p><p class="ctr">පඨමසික්ඛාපදං නිට්ඨිතං.</p></div>
   <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>යම් කිසි දැනුමැති දෙවැන්නෙක් වේ නම්, නොරඹුරෙහි රිසි නැතියා, අන්‍යවිහිත වූවා වෙතැ සිටී නම් හෝ සල්ලාප කෙරේ නම් හෝ ඇවැත් නොවේ. උම්මත්තිකාවට ... ආදිකම්මිකාවට ඇවැත් නැති.</p><p class="ctr">පළමුවන සිකපද යි.</p></div>
 </div>
+<p class="bd0"><span class="bd0-h">Standing or talking alone with a man in a screened place · §842–845</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g2">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g2" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">Standing or talking alone with a man in a screened place</strong></div>
+<h4>The main idea</h4><p class="bd-p">The same bhikkhunī, thinking that the Blessed One has forbidden standing and talking alone with a man in the dark of night without a lamp, stands and talks alone with the same man in a screened place (§842). The rule makes this a pācittiya (§843). The word-analysis defines a screened place, the man and “alone”, and assigns the offences by the man’s hatthapāsa and by who the other is (§844); §845 lists what is no offence.</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p842">§842</a></span><span class="bd-body"><span class="bd-t">The Blessed One is staying at Sāvatthī, in the Jeta Grove. A kinsman of a bhikkhunī who is a pupil of Bhaddā Kāpilānī comes from a village to Sāvatthī on some business. That bhikkhunī thinks: “The Blessed One has forbidden standing and talking alone with a man in the dark of night, without a lamp”, and stands and talks with that same man, alone, one with one, in a screened place.</span> <span class="bd-pali" lang="pi">තෙනෙව පුරිසෙන සද්ධිං පටිච්ඡන්නෙ ඔකාසෙ එකෙනෙකා සන්තිට්ඨතිපි සල්ලපතිපි</span></span></li>
+<li><span class="bd-n"><a href="#p842">§842</a></span><span class="bd-body"><span class="bd-t">The bhikkhunīs of few wishes complain: how can a bhikkhunī stand and talk alone with a man in a screened place! The matter reaches the Blessed One, the doing is confirmed, and he rebukes it. The text gives the stock passages in short.</span> <span class="bd-pali" lang="pi">කථඤ්හි නාම භික්ඛුනී පටිච්ඡන්නෙ ඔකාසෙ පුරිසෙන සද්ධිං එකෙනෙකා</span></span></li>
+<li><span class="bd-n"><a href="#p843">§843</a></span><span class="bd-body"><span class="bd-t">The rule: whatever bhikkhunī should stand or talk with a man, alone, one with one, in a screened place, commits a pācittiya.</span> <span class="bd-pali" lang="pi">යා පන භික්ඛුනී පටිච්ඡන්නෙ ඔකාසෙ පුරිසෙන සද්ධිං එකෙනෙකා සන්තිට්ඨෙය්‍ය වා සල්ලපෙය්‍ය වා</span></span></li>
+<li><span class="bd-n"><a href="#p844">§844</a></span><span class="bd-body"><span class="bd-t">A screened place is a place screened by a wall, a door, a mat, a screen-wall, a tree, a pillar or a kotthaḷī, or by anything whatever.</span> <span class="bd-pali" lang="pi">පටිච්ඡන්නො නාම ඔකාසො කුට්ටෙන වා කවාටෙන වා කිලඤ්ජෙන වා සාණිපාකාරෙන වා රුක්ඛෙන වා ථම්භෙන වා කොත්ථළියා වා යෙන කෙනචි පටිච්ඡන්නො හොති</span></span></li>
+<li><span class="bd-n"><a href="#p844">§844</a></span><span class="bd-body"><span class="bd-t">“A man” is a human male, not a yakkha, not a peta, not an animal, one of understanding, able to stand and to talk. “With” means together. “Alone, one with one” means there is just the man and the bhikkhunī.</span> <span class="bd-pali" lang="pi">එකෙනෙකාති පුරිසො චෙව හොති භික්ඛුනී ච</span></span></li>
+<li><span class="bd-n"><a href="#p844">§844</a></span><span class="bd-body"><span class="bd-t">“Should stand”: she stands within the man’s hatthapāsa (hand’s reach): a pācittiya. “Should talk”: standing within the man’s hatthapāsa she talks: a pācittiya.</span> <span class="bd-pali" lang="pi">සල්ලපෙය්‍ය වාති පුරිසස්ස හත්ථපාසෙ ඨිතා සල්ලපති, ආපත්ති පාචිත්තියස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p844">§844</a></span><span class="bd-body"><span class="bd-t">Having left the hatthapāsa she stands or talks: a dukkaṭa. She stands or talks with a yakkha, a peta, a paṇḍaka or an animal in human form: a dukkaṭa.</span> <span class="bd-pali" lang="pi">හත්ථපාසං විජහිත්වා සන්තිට්ඨති වා සල්ලපති වා</span></span></li>
+<li><span class="bd-n"><a href="#p845">§845</a></span><span class="bd-body"><span class="bd-t">No offence: any second person of understanding is present; she is not seeking privacy; she stands or talks while occupied with something else; for one who is insane, and for the first offender.</span> <span class="bd-pali" lang="pi">අඤ්ඤවිහිතා සන්තිට්ඨති වා සල්ලපති වා</span></span></li>
+</ul>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>The occasion</b><span class="bd-t">The pupil of Bhaddā Kāpilānī and her kinsman again, now in a screened place (§842).</span> <span class="bd-pali" lang="pi">භගවතා පටික්ඛිත්තං රත්තන්ධකාරෙ අප්පදීපෙ</span></li>
+<li><b>The complaint</b><span class="bd-t">The bhikkhunīs of few wishes, then the Blessed One’s rebuke (§842).</span> <span class="bd-pali" lang="pi">විගරහි බුද්ධො භගවා</span></li>
+<li><b>The rule</b><span class="bd-t">Standing or talking alone with a man in a screened place (§843).</span> <span class="bd-pali" lang="pi">පටිච්ඡන්නෙ ඔකාසෙ පුරිසෙන සද්ධිං එකෙනෙකා</span></li>
+<li><b>The words</b><span class="bd-t">What screens a place; the man, “alone”; the offences within and beyond the hatthapāsa, and with a non-human or a paṇḍaka (§844).</span> <span class="bd-pali" lang="pi">සන්තිට්ඨෙය්‍ය වාති පුරිසස්ස හත්ථපාසෙ තිට්ඨති</span></li>
+<li><b>No offence</b><span class="bd-t">The exceptions (§845).</span> <span class="bd-pali" lang="pi">අනාපත්ති යො කොචි විඤ්ඤූ දුතියො හොති</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">පටිච්ඡන්න</span></dt><dd>concealed; hidden; screened (lit. covered back)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පටික්ඛිත්ත</span></dt><dd>forbidden; not allowed; prohibited (by) (lit. thrown back)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කුට්ට</span></dt><dd>wall (made of wattle and daub)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කවාට</span></dt><dd>door</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කිලඤ්ජ</span></dt><dd>reed mat; bamboo screen</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සාණිපාකාර</span></dt><dd>folding screen; screen wall; room divider (lit. hemp enclosure)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කොත්ථළී</span></dt><dd>surrounding wall; interior wall</dd></div>
+<div><dt><span class="bd-pali" lang="pi">එකෙනෙකා</span></dt><dd>alone with a man (lit. one woman with one man)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සන්තිට්ඨති</span></dt><dd>remains still; stands still (lit. stands together)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සල්ලපති</span></dt><dd>talks; speaks; converses; chats together (with)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">මනුස්සපුරිස</span></dt><dd>male human</dd></div>
+<div><dt><span class="bd-pali" lang="pi">විඤ්ඤූ</span></dt><dd>wise; intelligent; discerning; knowledgeable</dd></div>
+<div><dt><span class="bd-pali" lang="pi">හත්ථපාස</span></dt><dd>hand's reach; arm's length; vicinity (of) (lit. hand's throw)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අරහොපෙක්ඛ</span></dt><dd>not looking for privacy; not seeking solitude</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අඤ්ඤවිහිත</span></dt><dd>engaged with something else; preoccupied with another activity</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>Standing or talking alone with a human man in a place screened by a wall, a door, a mat or anything else, within his hand’s reach, is a pācittiya; beyond his hand’s reach, or with a yakkha, a peta, a paṇḍaka or an animal in human form, it is a dukkaṭa. There is no offence when a second person of understanding is present, when she is not seeking privacy, or when she is occupied with something else.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g2">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row rule" id="p842">
   <div class="gut"><a class="pn" href="#p842" aria-label="Paragraph 842">842</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">2. දුතියසික්ඛාපදං</h4><p>තෙන සමයෙන බුද්ධො භගවා සාවත්ථියං විහරති ජෙතවනෙ අනාථපිණ්ඩිකස්ස ආරාමෙ. තෙන ඛො පන සමයෙන භද්දාය කාපිලානියා අන්තෙවාසිනියා භික්ඛුනියා ඤාතකො පුරිසො ගාමකා සාවත්ථිං අගමාසි කෙනචිදෙව කරණීයෙන. අථ ඛො සා භික්ඛුනී – ‘‘භගවතා පටික්ඛිත්තං රත්තන්ධකාරෙ අප්පදීපෙ පුරිසෙන සද්ධිං එකෙනෙකා සන්තිට්ඨිතුං සල්ලපිතු’’න්ති තෙනෙව පුරිසෙන සද්ධිං පටිච්ඡන්නෙ ඔකාසෙ <b>එකෙනෙකා සන්තිට්ඨතිපි සල්ලපතිපි. යා තා භික්ඛුනියො අප්පිච්ඡා…පෙ… තා</b> උජ්ඣායන්ති ඛිය්‍යන්ති විපාචෙන්ති – ‘‘කථඤ්හි නාම භික්ඛුනී පටිච්ඡන්නෙ ඔකාසෙ පුරිසෙන සද්ධිං එකෙනෙකා සන්තිට්ඨිස්සතිපි සල්ලපිස්සතිපී’’ති…පෙ… සච්චං කිර, භික්ඛවෙ, භික්ඛුනී පටිච්ඡන්නෙ ඔකාසෙ පුරිසෙන සද්ධිං එකෙනෙකා සන්තිට්ඨතිපි සල්ලපතිපීති? ‘‘සච්චං, භගවා’’ති. විගරහි බුද්ධො භගවා…පෙ… කථඤ්හි නාම, භික්ඛවෙ, භික්ඛුනී පටිච්ඡන්නෙ ඔකාසෙ පුරිසෙන සද්ධිං එකෙනෙකා සන්තිට්ඨිස්සතිපි සල්ලපිස්සතිපි! නෙතං, භික්ඛවෙ, අප්පසන්නානං වා පසාදාය…පෙ… එවඤ්ච පන, භික්ඛවෙ, භික්ඛුනියො ඉමං සික්ඛාපදං උද්දිසන්තු –</p></div>
@@ -355,6 +487,46 @@ h1,.sub{overflow-wrap:anywhere}
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>අනාපත්ති යො කොචි විඤ්ඤූ දුතියො හොති, අරහොපෙක්ඛා, අඤ්ඤවිහිතා සන්තිට්ඨති වා සල්ලපති වා, උම්මත්තිකාය, ආදිකම්මිකායාති.</p><p class="ctr">දුතියසික්ඛාපදං නිට්ඨිතං.</p></div>
   <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>යම් කිසි දැනුමැති දෙවැන්නෙක් වේ නම්, නොරඹුරෙහි රිසි ඇතියා අන්‍යවිහිත වැ වෙතැ සිටී නම් හෝ සල්ලාප කෙරේ නම් හෝ ඇවැත් නො වේ. උම්මත්තිකාවට ... ආදිකම්මිකාවට ඇවැත් නැති.</p><p class="ctr">දෙවන සිකපද යි.</p></div>
 </div>
+<p class="bd0"><span class="bd0-h">Standing or talking alone with a man in the open · §846–849</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g3">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g3" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">Standing or talking alone with a man in the open</strong></div>
+<h4>The main idea</h4><p class="bd-p">The same bhikkhunī, thinking that the Blessed One has forbidden standing and talking alone with a man in a screened place, stands and talks alone with the same man in the open (§846). The rule makes this a pācittiya (§847). The word-analysis defines the open, the man and “alone”, and assigns the offences by the man’s hatthapāsa and by who the other is (§848); §849 lists what is no offence.</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p846">§846</a></span><span class="bd-body"><span class="bd-t">The Blessed One is staying at Sāvatthī, in the Jeta Grove. A kinsman of a bhikkhunī who is a pupil of Bhaddā Kāpilānī comes from a village to Sāvatthī on some business. That bhikkhunī thinks: “The Blessed One has forbidden standing and talking alone with a man in a screened place”, and stands and talks with that same man, alone, one with one, in the open.</span> <span class="bd-pali" lang="pi">තෙනෙව පුරිසෙන සද්ධිං අජ්ඣොකාසෙ එකෙනෙකා සන්තිට්ඨතිපි සල්ලපතිපි</span></span></li>
+<li><span class="bd-n"><a href="#p846">§846</a></span><span class="bd-body"><span class="bd-t">The bhikkhunīs of few wishes complain: how can a bhikkhunī stand and talk alone with a man in the open! The matter reaches the Blessed One, the doing is confirmed, and he rebukes it. The text gives the stock passages in short.</span> <span class="bd-pali" lang="pi">කථඤ්හි නාම භික්ඛුනී අජ්ඣොකාසෙ පුරිසෙන සද්ධිං එකෙනෙකා</span></span></li>
+<li><span class="bd-n"><a href="#p847">§847</a></span><span class="bd-body"><span class="bd-t">The rule: whatever bhikkhunī should stand or talk with a man, alone, one with one, in the open, commits a pācittiya.</span> <span class="bd-pali" lang="pi">යා පන භික්ඛුනී අජ්ඣොකාසෙ පුරිසෙන සද්ධිං එකෙනෙකා සන්තිට්ඨෙය්‍ය වා සල්ලපෙය්‍ය වා</span></span></li>
+<li><span class="bd-n"><a href="#p848">§848</a></span><span class="bd-body"><span class="bd-t">The open is what is not screened by a wall, a door, a mat, a screen-wall, a tree, a pillar or a kotthaḷī, not screened by anything whatever.</span> <span class="bd-pali" lang="pi">අජ්ඣොකාසො නාම අප්පටිච්ඡන්නො හොති කුට්ටෙන වා කවාටෙන වා කිලඤ්ජෙන වා සාණිපාකාරෙන වා රුක්ඛෙන වා ථම්භෙන වා කොත්ථළියා වා</span></span></li>
+<li><span class="bd-n"><a href="#p848">§848</a></span><span class="bd-body"><span class="bd-t">“A man” is a human male, not a yakkha, not a peta, not an animal, one of understanding, able to stand and to talk. “With” means together. “Alone, one with one” means there is just the man and the bhikkhunī.</span> <span class="bd-pali" lang="pi">එකෙනෙකාති පුරිසො චෙව හොති භික්ඛුනී ච</span></span></li>
+<li><span class="bd-n"><a href="#p848">§848</a></span><span class="bd-body"><span class="bd-t">“Should stand”: she stands within the man’s hatthapāsa (hand’s reach): a pācittiya. “Should talk”: standing within the man’s hatthapāsa she talks: a pācittiya.</span> <span class="bd-pali" lang="pi">සල්ලපෙය්‍ය වාති පුරිසස්ස හත්ථපාසෙ ඨිතා සල්ලපති, ආපත්ති පාචිත්තියස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p848">§848</a></span><span class="bd-body"><span class="bd-t">Having left the hatthapāsa she stands or talks: a dukkaṭa. She stands or talks with a yakkha, a peta, a paṇḍaka or an animal in human form: a dukkaṭa.</span> <span class="bd-pali" lang="pi">හත්ථපාසං විජහිත්වා සන්තිට්ඨති වා සල්ලපති වා</span></span></li>
+<li><span class="bd-n"><a href="#p849">§849</a></span><span class="bd-body"><span class="bd-t">No offence: any second person of understanding is present; she is not seeking privacy; she stands or talks while occupied with something else; for one who is insane, and for the first offender.</span> <span class="bd-pali" lang="pi">අඤ්ඤවිහිතා සන්තිට්ඨති වා සල්ලපති වා</span></span></li>
+</ul>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>The occasion</b><span class="bd-t">The pupil of Bhaddā Kāpilānī and her kinsman once more, now in the open (§846).</span> <span class="bd-pali" lang="pi">භගවතා පටික්ඛිත්තං පටිච්ඡන්නෙ ඔකාසෙ</span></li>
+<li><b>The complaint</b><span class="bd-t">The bhikkhunīs of few wishes, then the Blessed One’s rebuke (§846).</span> <span class="bd-pali" lang="pi">විගරහි බුද්ධො භගවා</span></li>
+<li><b>The rule</b><span class="bd-t">Standing or talking alone with a man in the open (§847).</span> <span class="bd-pali" lang="pi">අජ්ඣොකාසෙ පුරිසෙන සද්ධිං එකෙනෙකා</span></li>
+<li><b>The words</b><span class="bd-t">What the open is; the man, “alone”; the offences within and beyond the hatthapāsa, and with a non-human or a paṇḍaka (§848).</span> <span class="bd-pali" lang="pi">සන්තිට්ඨෙය්‍ය වාති පුරිසස්ස හත්ථපාසෙ තිට්ඨති</span></li>
+<li><b>No offence</b><span class="bd-t">The exceptions (§849).</span> <span class="bd-pali" lang="pi">අනාපත්ති යො කොචි විඤ්ඤූ දුතියො හොති</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">අජ්ඣොකාස</span></dt><dd>open air; outside</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අප්පටිච්ඡන්න</span></dt><dd>unconcealed; not hidden (by) (lit. not covered back)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කුට්ට</span></dt><dd>wall (made of wattle and daub)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කවාට</span></dt><dd>door</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කිලඤ්ජ</span></dt><dd>reed mat; bamboo screen</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සාණිපාකාර</span></dt><dd>folding screen; screen wall; room divider (lit. hemp enclosure)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කොත්ථළී</span></dt><dd>surrounding wall; interior wall</dd></div>
+<div><dt><span class="bd-pali" lang="pi">එකෙනෙකා</span></dt><dd>alone with a man (lit. one woman with one man)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සන්තිට්ඨති</span></dt><dd>remains still; stands still (lit. stands together)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සල්ලපති</span></dt><dd>talks; speaks; converses; chats together (with)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">මනුස්සපුරිස</span></dt><dd>male human</dd></div>
+<div><dt><span class="bd-pali" lang="pi">විඤ්ඤූ</span></dt><dd>wise; intelligent; discerning; knowledgeable</dd></div>
+<div><dt><span class="bd-pali" lang="pi">හත්ථපාස</span></dt><dd>hand's reach; arm's length; vicinity (of) (lit. hand's throw)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අරහොපෙක්ඛ</span></dt><dd>not looking for privacy; not seeking solitude</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අඤ්ඤවිහිත</span></dt><dd>engaged with something else; preoccupied with another activity</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>Standing or talking alone with a human man in the open, a place screened by nothing, within his hand’s reach, is a pācittiya; beyond his hand’s reach, or with a yakkha, a peta, a paṇḍaka or an animal in human form, it is a dukkaṭa. There is no offence when a second person of understanding is present, when she is not seeking privacy, or when she is occupied with something else.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g3">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row rule" id="p846">
   <div class="gut"><a class="pn" href="#p846" aria-label="Paragraph 846">846</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">3. තතියසික්ඛාපදං</h4><p>තෙන සමයෙන බුද්ධො භගවා සාවත්ථියං විහරති ජෙතවනෙ අනාථපිණ්ඩිකස්ස ආරාමෙ. තෙන ඛො පන සමයෙන භද්දාය කාපිලානියා අන්තෙවාසිනියා භික්ඛුනියා ඤාතකො පුරිසො ගාමකා සාවත්ථිං අගමාසි කෙනචිදෙව කරණීයෙන. අථ ඛො සා භික්ඛුනී – ‘‘භගවතා පටික්ඛිත්තං පටිච්ඡන්නෙ ඔකාසෙ පුරිසෙන සද්ධිං එකෙනෙකා සන්තිට්ඨිතුං සල්ලපිතු’’න්ති තෙනෙව පුරිසෙන සද්ධිං අජ්ඣොකාසෙ එකෙනෙකා සන්තිට්ඨතිපි සල්ලපතිපි. යා තා භික්ඛුනියො අප්පිච්ඡා…පෙ… තා උජ්ඣායන්ති ඛිය්‍යන්ති විපාචෙන්ති – ‘‘කථඤ්හි නාම භික්ඛුනී අජ්ඣොකාසෙ පුරිසෙන සද්ධිං එකෙනෙකා සන්තිට්ඨිස්සතිපි සල්ලපිස්සතිපී’’ති…පෙ… සච්චං කිර, භික්ඛවෙ, භික්ඛුනී අජ්ඣොකාසෙ පුරිසෙන සද්ධිං එකෙනෙකා සන්තිට්ඨතිපි සල්ලපතිපීති? ‘‘සච්චං, භගවා’’ති. විගරහි බුද්ධො භගවා…පෙ… කථඤ්හි නාම, භික්ඛවෙ, භික්ඛුනී අජ්ඣොකාසෙ පුරිසෙන සද්ධිං එකෙනෙකා සන්තිට්ඨිස්සතිපි සල්ලපිස්සතිපි! නෙතං, භික්ඛවෙ, අප්පසන්නානං වා පසාදාය…පෙ… එවඤ්ච පන, භික්ඛවෙ, භික්ඛුනියො ඉමං සික්ඛාපදං උද්දිසන්තු –</p></div>
@@ -375,6 +547,46 @@ h1,.sub{overflow-wrap:anywhere}
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>අනාපත්ති යො කොචි විඤ්ඤූ දුතියො හොති, අරහොපෙක්ඛා, අඤ්ඤවිහිතා සන්තිට්ඨති වා සල්ලපති වා, උම්මත්තිකාය, ආදිකම්මිකායාති.</p><p class="ctr">තතියසික්ඛාපදං නිට්ඨිතං.</p></div>
   <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>යම් කිසි දැනුමැති දෙවැන්නෙක් වේ නම්, නො රඹුරෙහි රිසි ඇතියා, අන්‍යවිහිත වැ වෙතැ සිටී නම් හෝ සල්ලාප කෙරේ නම් හෝ ඇවැත් නො වේ. උම්මත්තිකාවට ... ආදිකම්මිකාවට ඇවැත් නැති.</p><p class="ctr">තෙවන සිකපද යි.</p></div>
 </div>
+<p class="bd0"><span class="bd0-h">Alone with a man on a street, in a blind alley or at a crossroads · §850–853</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g4">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g4" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">Alone with a man on a street, in a blind alley or at a crossroads</strong></div>
+<h4>The main idea</h4><p class="bd-p">Thullanandā stands and talks alone with a man on a street, in a blind alley and at a crossroads, whispers in the ear, and sends away the bhikkhunī who is her companion (§850). The rule makes each of these a pācittiya (§851). The word-analysis defines the three places, the man and “alone”, and assigns the offences for standing, talking, whispering and sending the companion away (§852); §853 lists what is no offence.</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p850">§850</a></span><span class="bd-body"><span class="bd-t">The Blessed One is staying at Sāvatthī, in the Jeta Grove. The bhikkhunī Thullanandā stands and talks with a man, alone, one with one, on a street, in a blind alley and at a crossroads; she also whispers in the ear, and she sends away the bhikkhunī who is her companion.</span> <span class="bd-pali" lang="pi">නිකණ්ණිකම්පි ජප්පෙති දුතියිකම්පි භික්ඛුනිං උය්‍යොජෙති</span></span></li>
+<li><span class="bd-n"><a href="#p850">§850</a></span><span class="bd-body"><span class="bd-t">The bhikkhunīs of few wishes complain: how can the ayyā Thullanandā do this! The matter reaches the Blessed One, the doing is confirmed, and he rebukes it. The text gives the stock passages in short.</span> <span class="bd-pali" lang="pi">කථඤ්හි නාම අය්‍යා ථුල්ලනන්දා රථිකායපි බ්‍යූහෙපි සිඞ්ඝාටකෙපි පුරිසෙන සද්ධිං එකෙනෙකා</span></span></li>
+<li><span class="bd-n"><a href="#p851">§851</a></span><span class="bd-body"><span class="bd-t">The rule: whatever bhikkhunī, on a street or in a blind alley or at a crossroads, should stand or talk with a man, alone, one with one, or whisper in the ear, or send away the bhikkhunī who is her companion, commits a pācittiya.</span> <span class="bd-pali" lang="pi">නිකණ්ණිකං වා ජප්පෙය්‍ය දුතියිකං වා භික්ඛුනිං උය්‍යොජෙය්‍ය</span></span></li>
+<li><span class="bd-n"><a href="#p852">§852</a></span><span class="bd-body"><span class="bd-t">The three places: rathikā is what is called a racchā (a road); a byūha is where they go out by the very way they go in; a siṅghāṭaka is what is called a caccara (a crossroads).</span> <span class="bd-pali" lang="pi">බ්‍යූහං නාම යෙනෙව පවිසන්ති තෙනෙව නික්ඛමන්ති</span></span></li>
+<li><span class="bd-n"><a href="#p852">§852</a></span><span class="bd-body"><span class="bd-t">“A man” is a human male, not a yakkha, not a peta, not an animal, one of understanding, able to stand and to talk. “With” means together. “Alone, one with one” means there is just the man and the bhikkhunī.</span> <span class="bd-pali" lang="pi">එකෙනෙකාති පුරිසො චෙව හොති භික්ඛුනී ච</span></span></li>
+<li><span class="bd-n"><a href="#p852">§852</a></span><span class="bd-body"><span class="bd-t">“Should stand”: she stands within the man’s hatthapāsa (hand’s reach): a pācittiya. “Should talk”: standing within the man’s hatthapāsa she talks: a pācittiya.</span> <span class="bd-pali" lang="pi">සල්ලපෙය්‍ය වාති පුරිසස්ස හත්ථපාසෙ ඨිතා සල්ලපති, ආපත්ති පාචිත්තියස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p852">§852</a></span><span class="bd-body"><span class="bd-t">“Or should whisper in the ear”: she tells something close to the man’s ear: a pācittiya.</span> <span class="bd-pali" lang="pi">නිකණ්ණිකං වා ජප්පෙය්‍යාති පුරිසස්ස උපකණ්ණකෙ ආරොචෙති, ආපත්ති පාචිත්තියස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p852">§852</a></span><span class="bd-body"><span class="bd-t">“Or should send away the bhikkhunī who is her companion”: wishing to engage in misconduct she sends the companion bhikkhunī away: a dukkaṭa. For her who is leaving the range of sight or the range of hearing: a dukkaṭa. When it has been left: a pācittiya.</span> <span class="bd-pali" lang="pi">දස්සනූපචාරං වා සවනූපචාරං වා විජහන්තියා ආපත්ති දුක්කටස්ස. විජහිතෙ ආපත්ති පාචිත්තියස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p852">§852</a></span><span class="bd-body"><span class="bd-t">Having left the hatthapāsa she stands or talks: a dukkaṭa. She stands or talks with a yakkha, a peta, a paṇḍaka or an animal in human form: a dukkaṭa.</span> <span class="bd-pali" lang="pi">හත්ථපාසං විජහිත්වා සන්තිට්ඨති වා සල්ලපති වා</span></span></li>
+<li><span class="bd-n"><a href="#p853">§853</a></span><span class="bd-body"><span class="bd-t">No offence: any second person of understanding is present; she is not seeking privacy; she stands or talks while occupied with something else; she is not wishing to engage in misconduct; she sends the companion bhikkhunī away when there is something to be done; for one who is insane, and for the first offender.</span> <span class="bd-pali" lang="pi">අඤ්ඤවිහිතා සන්තිට්ඨති වා සල්ලපති වා</span></span></li>
+</ul>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>The occasion</b><span class="bd-t">Thullanandā with a man on a street, in a blind alley, at a crossroads; the whispering, and the companion sent away (§850).</span> <span class="bd-pali" lang="pi">ථුල්ලනන්දා භික්ඛුනී රථිකායපි බ්‍යූහෙපි සිඞ්ඝාටකෙපි</span></li>
+<li><b>The complaint</b><span class="bd-t">The bhikkhunīs of few wishes, then the Blessed One’s rebuke (§850).</span> <span class="bd-pali" lang="pi">විගරහි බුද්ධො භගවා</span></li>
+<li><b>The rule</b><span class="bd-t">Standing, talking, whispering in the ear, or sending the companion away (§851).</span> <span class="bd-pali" lang="pi">රථිකාය වා බ්‍යූහෙ වා සිඞ්ඝාටකෙ වා</span></li>
+<li><b>The words</b><span class="bd-t">The three places, the man, “alone”; the offence for each act, and with a non-human or a paṇḍaka (§852).</span> <span class="bd-pali" lang="pi">රථිකා නාම රච්ඡා වුච්චති</span></li>
+<li><b>No offence</b><span class="bd-t">The exceptions (§853).</span> <span class="bd-pali" lang="pi">සති කරණීයෙ දුතියිකං භික්ඛුනිං උය්‍යොජෙති</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">රථිකා</span></dt><dd>main road; carriage road (lit. related to carriages)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">බ්‍යූහ</span></dt><dd>alley; alleyway; cul-de-sac (lit. carried apart)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සිඞ්ඝාටක</span></dt><dd>crossroads; intersection</dd></div>
+<div><dt><span class="bd-pali" lang="pi">නිකණ්ණිකං</span></dt><dd>in the ear; in whispers</dd></div>
+<div><dt><span class="bd-pali" lang="pi">දුතියිකා</span></dt><dd>female companion (lit. second)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උය්‍යොජෙති</span></dt><dd>dismisses; sends away; sends off (lit. causes to up yoke)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උපකණ්ණකෙ</span></dt><dd>whispering in the ear; secretly; in secret (lit. near the ear)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අනාචාර</span></dt><dd>misconduct; wrongdoing; bad behaviour; unsuitable behaviour</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සවනූපචාර</span></dt><dd>field of hearing; listening range (lit. neighbourhood of hearing)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">දස්සනූපචාර</span></dt><dd>field of vision; range of sight (lit. neighbourhood of seeing)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">එකෙනෙකා</span></dt><dd>alone with a man (lit. one woman with one man)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">හත්ථපාස</span></dt><dd>hand's reach; arm's length; vicinity (of) (lit. hand's throw)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අරහොපෙක්ඛ</span></dt><dd>not looking for privacy; not seeking solitude</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>On a street, in a blind alley or at a crossroads, standing or talking alone with a human man within his hand’s reach, or telling him something close to his ear, is a pācittiya. Sending the companion bhikkhunī away, wishing to engage in misconduct, is a dukkaṭa; for her who is leaving the range of sight or of hearing, a dukkaṭa; when it has been left, a pācittiya. Beyond the man’s hand’s reach, or with a yakkha, a peta, a paṇḍaka or an animal in human form, standing or talking is a dukkaṭa. There is no offence when a second person of understanding is present, when she is not seeking privacy, when she is occupied with something else, when she is not wishing to engage in misconduct, or when she sends the companion away because there is something to be done.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g4">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row rule" id="p850">
   <div class="gut"><a class="pn" href="#p850" aria-label="Paragraph 850">850</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">4. චතුත්ථසික්ඛාපදං</h4><p>තෙන සමයෙන බුද්ධො භගවා සාවත්ථියං විහරති ජෙතවනෙ අනාථපිණ්ඩිකස්ස ආරාමෙ. තෙන ඛො පන සමයෙන ථුල්ලනන්දා භික්ඛුනී රථිකායපි බ්‍යූහෙපි සිඞ්ඝාටකෙපි පුරිසෙන සද්ධිං එකෙනෙකා සන්තිට්ඨතිපි සල්ලපතිපි නිකණ්ණිකම්පි ජප්පෙති දුතියිකම්පි භික්ඛුනිං උය්‍යොජෙති. යා තා භික්ඛුනියො අප්පිච්ඡා…පෙ… තා උජ්ඣායන්ති ඛිය්‍යන්ති විපාචෙන්ති – ‘‘කථඤ්හි නාම අය්‍යා ථුල්ලනන්දා රථිකායපි බ්‍යූහෙපි සිඞ්ඝාටකෙපි පුරිසෙන සද්ධිං එකෙනෙකා සන්තිට්ඨිස්සතිපි සල්ලපිස්සතිපි නිකණ්ණිකම්පි ජප්පිස්සති දුතියිකම්පි භික්ඛුනිං උය්‍යොජෙස්සතී’’ති…පෙ… සච්චං කිර, භික්ඛවෙ, ථුල්ලනන්දා භික්ඛුනී රථිකායපි බ්‍යූහෙපි සිඞ්ඝාටකෙපි පුරිසෙන සද්ධිං එකෙනෙකා සන්තිට්ඨතිපි සල්ලපතිපි නිකණ්ණිකම්පි ජප්පෙති දුතියිකම්පි භික්ඛුනිං උය්‍යොජෙතීති? ‘‘සච්චං, භගවා’’ති. විගරහි බුද්ධො භගවා…පෙ… කථඤ්හි නාම, භික්ඛවෙ, ථුල්ලනන්දා භික්ඛුනී රථිකායපි බ්‍යූහෙපි සිඞ්ඝාටකෙපි පුරිසෙන සද්ධිං එකෙනෙකා සන්තිට්ඨිස්සතිපි සල්ලපිස්සතිපි නිකණ්ණිකම්පි ජප්පිස්සති දුතියිකම්පි භික්ඛුනිං උය්‍යොජෙස්සති! නෙතං, භික්ඛවෙ, අප්පසන්නානං වා පසාදාය…පෙ… එවඤ්ච පන, භික්ඛවෙ, භික්ඛුනියො ඉමං සික්ඛාපදං උද්දිසන්තු –</p></div>
@@ -395,6 +607,46 @@ h1,.sub{overflow-wrap:anywhere}
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>අනාපත්ති යො කොචි විඤ්ඤූ දුතියො හොති, අරහොපෙක්ඛා, අඤ්ඤවිහිතා සන්තිට්ඨති වා සල්ලපති වා, න අනාචාරං ආචරිතුකාමා, සති කරණීයෙ දුතියිකං භික්ඛුනිං උය්‍යොජෙති, උම්මත්තිකාය, ආදිකම්මිකායාති.</p><p class="ctr">චතුත්ථසික්ඛාපදං නිට්ඨිතං.</p></div>
   <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>යම් කිසි දැනුමැති දෙවැන්නෙක් වේ නම්, නො රඹුරෙහි රිසි ඇතියා අන්‍යවිහිත වැ වෙතැ සිටී නම් හෝ සල්ලාප කෙරේ නම් හෝ අනාචාරයෙහි නො හැසිරෙනු කැමැතියා ඇවැසි කටයුත්තක් ඇති කල්හි දෙවන මෙහෙණක නඟා යවා නම්, ඇවැත් නැත. උම්මත්තිකාවහට ... ආදිකම්මිකාවහට ඇවැත් නැති.</p><p class="ctr">සතරවන සිකපදය යි.</p></div>
 </div>
+<p class="bd0"><span class="bd0-h">Leaving a family’s seat before the meal without asking the owners · §854–858</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g5">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g5" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">Leaving a family’s seat before the meal without asking the owners</strong></div>
+<h4>The main idea</h4><p class="bd-p">A bhikkhunī who has a constant meal at a family’s house sits on a seat there and leaves without asking the owners; the seat is mislaid and she is blamed for it (§854). The rule makes leaving in this way, before the meal, a pācittiya (§855). The word-analysis defines the time, the family, the seat and the point at which leaving is an offence (§856); the cases are graded by perception (§857), and §858 lists what is no offence.</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p854">§854</a></span><span class="bd-body"><span class="bd-t">At Sāvatthī, in the Jeta Grove, a certain bhikkhunī is a regular visitor to a certain family and has a constant meal there. In the forenoon she dresses, takes bowl and robe, goes to that family, sits down on a seat, and leaves without asking the owners.</span> <span class="bd-pali" lang="pi">ආසනෙ නිසීදිත්වා සාමිකෙ අනාපුච්ඡා පක්කාමි</span></span></li>
+<li><span class="bd-n"><a href="#p854">§854</a></span><span class="bd-body"><span class="bd-t">The family’s maidservant, sweeping the house, puts the seat among the vessels. The people, not seeing the seat, ask the bhikkhunī where it is; she says she does not see it. Saying “Give that seat, ayye”, they scold her and cut off the constant meal. Later, cleaning the house, they see the seat among the vessels, ask the bhikkhunī’s pardon and set up the constant meal again.</span> <span class="bd-pali" lang="pi">තං ආසනං භාජනන්තරිකාය පස්සිත්වා තං භික්ඛුනිං ඛමාපෙත්වා නිච්චභත්තං පට්ඨපෙසුං</span></span></li>
+<li><span class="bd-n"><a href="#p854">§854</a></span><span class="bd-body"><span class="bd-t">The bhikkhunī tells the bhikkhunīs. Those of few wishes complain, the matter reaches the Blessed One, the doing is confirmed, and he rebukes it. The text gives the stock passages in short.</span> <span class="bd-pali" lang="pi">අථ ඛො සා භික්ඛුනී භික්ඛුනීනං එතමත්ථං ආරොචෙසි</span></span></li>
+<li><span class="bd-n"><a href="#p855">§855</a></span><span class="bd-body"><span class="bd-t">The rule: whatever bhikkhunī, having gone to families before the meal and having sat down on a seat, should leave without asking the owners commits a pācittiya.</span> <span class="bd-pali" lang="pi">යා පන භික්ඛුනී පුරෙභත්තං කුලානි උපසඞ්කමිත්වා ආසනෙ නිසීදිත්වා සාමිකෙ අනාපුච්ඡා පක්කමෙය්‍ය</span></span></li>
+<li><span class="bd-n"><a href="#p856">§856</a></span><span class="bd-body"><span class="bd-t">“Before the meal” means from the rise of dawn until midday. A family is one of four: a khattiya family, a brahmin family, a vessa family, a sudda family. “Having gone to” means having gone there.</span> <span class="bd-pali" lang="pi">පුරෙභත්තං නාම අරුණුග්ගමනං උපාදාය යාව මජ්ඣන්හිකා</span></span></li>
+<li><span class="bd-n"><a href="#p856">§856</a></span><span class="bd-body"><span class="bd-t">A seat is what is called the space for a pallaṅka. “Having sat down” means having sat down on it.</span> <span class="bd-pali" lang="pi">ආසනං නාම පල්ලඞ්කස්ස ඔකාසො වුච්චති</span></span></li>
+<li><span class="bd-n"><a href="#p856">§856</a></span><span class="bd-body"><span class="bd-t">“Should leave without asking the owners”: without asking whichever person of understanding there is in that family, for her going beyond the place sheltered from the rain: a pācittiya. In the open, for her going beyond the vicinity: a pācittiya.</span> <span class="bd-pali" lang="pi">අනොවස්සකං අතික්කාමෙන්තියා ආපත්ති පාචිත්තියස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p857">§857</a></span><span class="bd-body"><span class="bd-t">The cases. Not asked, perceiving it as not asked, she leaves: a pācittiya; not asked, in doubt: a pācittiya; not asked, perceiving it as asked: a pācittiya. Where it is not the space for a pallaṅka: a dukkaṭa. Asked, perceiving it as not asked: a dukkaṭa; asked, in doubt: a dukkaṭa; asked, perceiving it as asked: no offence.</span> <span class="bd-pali" lang="pi">පල්ලඞ්කස්ස අනොකාසෙ ආපත්ති දුක්කටස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p858">§858</a></span><span class="bd-body"><span class="bd-t">No offence: she goes having asked; in the case of what is immovable; for one who is sick; in emergencies; for one who is insane, and for the first offender.</span> <span class="bd-pali" lang="pi">අනාපත්ති ආපුච්ඡා ගච්ඡති, අසංහාරිමෙ, ගිලානාය, ආපදාසු</span></span></li>
+</ul>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>The occasion</b><span class="bd-t">A bhikkhunī leaves a family’s seat without asking; the seat is mislaid, her constant meal cut off and then restored (§854).</span> <span class="bd-pali" lang="pi">කුලූපිකා හොති නිච්චභත්තිකා</span></li>
+<li><b>The complaint</b><span class="bd-t">The bhikkhunīs of few wishes, then the Blessed One’s rebuke (§854).</span> <span class="bd-pali" lang="pi">විගරහි බුද්ධො භගවා</span></li>
+<li><b>The rule</b><span class="bd-t">Before the meal, sitting on a seat in a family’s house and leaving without asking the owners (§855).</span> <span class="bd-pali" lang="pi">සාමිකෙ අනාපුච්ඡා පක්කමෙය්‍ය</span></li>
+<li><b>The words</b><span class="bd-t">The time, the family, the seat, and where leaving becomes an offence (§856).</span> <span class="bd-pali" lang="pi">අජ්ඣොකාසෙ උපචාරං අතික්කාමෙන්තියා</span></li>
+<li><b>The cases</b><span class="bd-t">Graded by whether she has asked and how she perceives it (§857).</span> <span class="bd-pali" lang="pi">අනාපුච්ඡිතෙ අනාපුච්ඡිතසඤ්ඤා පක්කමති</span></li>
+<li><b>No offence</b><span class="bd-t">The exceptions (§858).</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">පුරෙභත්තං</span></dt><dd>before the meal</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කුලූපිකා</span></dt><dd>(being) a family associate; (one) dependent on, intimate with, household or several households</dd></div>
+<div><dt><span class="bd-pali" lang="pi">නිච්චභත්ත</span></dt><dd>ongoing invitation for meals</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ආසන</span></dt><dd>seat; chair (lit. sitting)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සාමික</span></dt><dd>owner</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අනාපුච්ඡා</span></dt><dd>having not asked permission; having not informed (somebody about)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පක්කමති</span></dt><dd>goes; goes away; leaves (from) (lit. goes forward)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">භාජනන්තරිකා</span></dt><dd>space between some vessels</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අරුණුග්ගමන</span></dt><dd>dawn-rise (lit. arising of red light)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පල්ලඞ්ක</span></dt><dd>cross-legged sitting position</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අනොවස්සක</span></dt><dd>place sheltered from the rain (lit. not raining down)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උපචාර</span></dt><dd>vicinity; neighbourhood (of); area surrounding; precinct (lit. approach)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අසංහාරිම</span></dt><dd>immovable (lit. not to be carried together)</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>Between dawn and midday, a bhikkhunī who has sat on a seat in a family’s house and leaves without asking is in a pācittiya once she passes beyond the sheltered place, or, in the open, beyond the vicinity; this holds whether she perceives it as not asked, is in doubt, or perceives it as asked. If she has asked but perceives otherwise or is in doubt, it is a dukkaṭa.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g5">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row rule" id="p854">
   <div class="gut"><a class="pn" href="#p854" aria-label="Paragraph 854">854</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">5. පඤ්චමසික්ඛාපදං</h4><p>තෙන සමයෙන බුද්ධො භගවා සාවත්ථියං විහරති ජෙතවනෙ අනාථපිණ්ඩිකස්ස ආරාමෙ. තෙන ඛො පන සමයෙන අඤ්ඤතරා භික්ඛුනී අඤ්ඤතරස්ස කුලස්ස කුලූපිකා හොති නිච්චභත්තිකා. අථ ඛො සා භික්ඛුනී පුබ්බණ්හසමයං නිවාසෙත්වා පත්තචීවරමාදාය යෙන තං කුලං තෙනුපසඞ්කමි; උපසඞ්කමිත්වා ආසනෙ නිසීදිත්වා සාමිකෙ අනාපුච්ඡා පක්කාමි. තස්ස කුලස්ස දාසී ඝරං සම්මජ්ජන්තී තං ආසනං භාජනන්තරිකාය පක්ඛිපි. මනුස්සා තං ආසනං අපස්සන්තා තං භික්ඛුනිං එතදවොචුං – ‘‘කහං තං, අය්‍යෙ, ආසන’’න්ති? ‘‘නාහං තං, ආවුසො, ආසනං පස්සාමී’’ති. ‘‘දෙථාය්‍යෙ, තං ආසන’’න්ති පරිභාසිත්වා නිච්චභත්තං පච්ඡින්දිංසු. අථ ඛො තෙ මනුස්සා ඝරං සොධෙන්තා තං ආසනං භාජනන්තරිකාය පස්සිත්වා තං භික්ඛුනිං ඛමාපෙත්වා නිච්චභත්තං පට්ඨපෙසුං. අථ ඛො සා භික්ඛුනී භික්ඛුනීනං එතමත්ථං ආරොචෙසි. යා තා භික්ඛුනියො අප්පිච්ඡා…පෙ… තා උජ්ඣායන්ති ඛිය්‍යන්ති විපාචෙන්ති – ‘‘කථඤ්හි නාම භික්ඛුනී පුරෙභත්තං කුලානි උපසඞ්කමිත්වා ආසනෙ නිසීදිත්වා සාමිකෙ අනාපුච්ඡා පක්කමිස්සතී’’ති…පෙ… සච්චං කිර, භික්ඛවෙ, භික්ඛුනී පුරෙභත්තං කුලානි උපසඞ්කමිත්වා ආසනෙ නිසීදිත්වා සාමිකෙ අනාපුච්ඡා පක්කමතීති (පක්කමීති (ක.))? ‘‘සච්චං, භගවා’’ති. විගරහි බුද්ධො භගවා…පෙ… කථඤ්හි නාම, භික්ඛවෙ භික්ඛුනී පුරෙභත්තං කුලානි උපසඞ්කමිත්වා ආසනෙ නිසීදිත්වා සාමිකෙ අනාපුච්ඡා පක්කමිස්සති! නෙතං, භික්ඛවෙ, අප්පසන්නානං වා පසාදාය…පෙ… එවඤ්ච පන, භික්ඛවෙ, භික්ඛුනියො ඉමං සික්ඛාපදං උද්දිසන්තු –</p></div>
@@ -420,6 +672,44 @@ h1,.sub{overflow-wrap:anywhere}
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>අනාපත්ති ආපුච්ඡා ගච්ඡති, අසංහාරිමෙ, ගිලානාය, ආපදාසු, උම්මත්තිකාය, ආදිකම්මිකායාති.</p><p class="ctr">පඤ්චමසික්ඛාපදං නිට්ඨිතං.</p></div>
   <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>පිළිවිසැ යා නම්, නො ගෙනැ යා හැකි අස්නෙහි නම්, ඇවැත් නැත. ගිලන් වූවාට, ආපදායෙහි, උම්මත්තිකාවට ආදිකම්මිකාවට ඇවැත් නැති.</p><p class="ctr">පස්වන සිකපදය යි.</p></div>
 </div>
+<p class="bd0"><span class="bd0-h">Sitting or lying on a family’s seat after the meal without asking the owners · §859–863</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g6">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g6" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">Sitting or lying on a family’s seat after the meal without asking the owners</strong></div>
+<h4>The main idea</h4><p class="bd-p">Thullanandā goes to families after the meal and sits and lies down on a seat without asking the owners, so that the people themselves do not use it (§859). The rule makes this a pācittiya (§860). The word-analysis defines the time, the family, the owner to be asked and the seat (§861); the cases are graded by perception (§862), and §863 lists what is no offence.</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p859">§859</a></span><span class="bd-body"><span class="bd-t">At Sāvatthī, in the Jeta Grove, the bhikkhunī Thullanandā goes to families after the meal and, without asking the owners, sits down and lies down on a seat. The people, being shy before the bhikkhunī Thullanandā, neither sit nor lie down on the seat.</span> <span class="bd-pali" lang="pi">මනුස්සා ථුල්ලනන්දං භික්ඛුනිං හිරීයමානා ආසනෙ නෙව අභිනිසීදන්ති න අභිනිපජ්ජන්ති</span></span></li>
+<li><span class="bd-n"><a href="#p859">§859</a></span><span class="bd-body"><span class="bd-t">The people complain: how can the ayyā Thullanandā do this! The bhikkhunīs hear them; those of few wishes complain in turn, the matter reaches the Blessed One, the doing is confirmed, and he rebukes it. The text gives the stock passages in short.</span> <span class="bd-pali" lang="pi">කථඤ්හි නාම අය්‍යා ථුල්ලනන්දා පච්ඡාභත්තං කුලානි උපසඞ්කමිත්වා සාමිකෙ අනාපුච්ඡා</span></span></li>
+<li><span class="bd-n"><a href="#p860">§860</a></span><span class="bd-body"><span class="bd-t">The rule: whatever bhikkhunī, having gone to families after the meal, should sit down or lie down on a seat without asking the owners commits a pācittiya.</span> <span class="bd-pali" lang="pi">යා පන භික්ඛුනී පච්ඡාභත්තං කුලානි උපසඞ්කමිත්වා සාමිකෙ අනාපුච්ඡා ආසනෙ අභිනිසීදෙය්‍ය වා අභිනිපජ්ජෙය්‍ය වා</span></span></li>
+<li><span class="bd-n"><a href="#p861">§861</a></span><span class="bd-body"><span class="bd-t">“After the meal” means when midday has passed, until the sun has set. A family is one of four: a khattiya family, a brahmin family, a vessa family, a sudda family. “Having gone to” means having gone there.</span> <span class="bd-pali" lang="pi">පච්ඡාභත්තං නාම මජ්ඣන්හිකෙ වීතිවත්තෙ යාව අත්ථඞ්ගතෙ සූරියෙ</span></span></li>
+<li><span class="bd-n"><a href="#p861">§861</a></span><span class="bd-body"><span class="bd-t">“Without asking the owners”: without asking the person in that family who is the owner to give. A seat is what is called the space for a pallaṅka.</span> <span class="bd-pali" lang="pi">සාමිකෙ අනාපුච්ඡාති යො තස්මිං කුලෙ මනුස්සො සාමිකො දාතුං, තං අනාපුච්ඡා</span></span></li>
+<li><span class="bd-n"><a href="#p861">§861</a></span><span class="bd-body"><span class="bd-t">“Should sit down”: she sits down on it: a pācittiya. “Should lie down”: she lies down on it: a pācittiya.</span> <span class="bd-pali" lang="pi">අභිනිපජ්ජෙය්‍යාති තස්මිං අභිනිපජ්ජති, ආපත්ති පාචිත්තියස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p862">§862</a></span><span class="bd-body"><span class="bd-t">The cases. Not asked, perceiving it as not asked, she sits down or lies down on a seat: a pācittiya; not asked, in doubt: a pācittiya; not asked, perceiving it as asked: a pācittiya. Where it is not the space for a pallaṅka: a dukkaṭa. Asked, perceiving it as not asked: a dukkaṭa; asked, in doubt: a dukkaṭa; asked, perceiving it as asked: no offence.</span> <span class="bd-pali" lang="pi">අනාපුච්ඡිතෙ වෙමතිකා ආසනෙ අභිනිසීදති වා අභිනිපජ්ජති වා, ආපත්ති පාචිත්තියස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p863">§863</a></span><span class="bd-body"><span class="bd-t">No offence: she sits down or lies down on a seat having asked; on one that is permanently laid out; for one who is sick; in emergencies; for one who is insane, and for the first offender.</span> <span class="bd-pali" lang="pi">අනාපත්ති ආපුච්ඡා ආසනෙ අභිනිසීදති වා අභිනිපජ්ජති වා, ධුවපඤ්ඤත්තෙ</span></span></li>
+</ul>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>The occasion</b><span class="bd-t">Thullanandā sits and lies on families’ seats after the meal without asking; the people do not use the seat (§859).</span> <span class="bd-pali" lang="pi">පච්ඡාභත්තං කුලානි උපසඞ්කමිත්වා</span></li>
+<li><b>The complaint</b><span class="bd-t">The people, the bhikkhunīs of few wishes, then the Blessed One’s rebuke (§859).</span> <span class="bd-pali" lang="pi">මනුස්සා උජ්ඣායන්ති ඛිය්‍යන්ති විපාචෙන්ති</span></li>
+<li><b>The rule</b><span class="bd-t">After the meal, sitting or lying on a seat in a family’s house without asking the owners (§860).</span> <span class="bd-pali" lang="pi">අභිනිසීදෙය්‍ය වා අභිනිපජ්ජෙය්‍ය වා</span></li>
+<li><b>The words</b><span class="bd-t">The time, the family, the owner, the seat; sitting and lying (§861).</span> <span class="bd-pali" lang="pi">ආසනං නාම පල්ලඞ්කස්ස ඔකාසො වුච්චති</span></li>
+<li><b>The cases</b><span class="bd-t">Graded by whether she has asked and how she perceives it (§862).</span> <span class="bd-pali" lang="pi">අනාපුච්ඡිතෙ අනාපුච්ඡිතසඤ්ඤා</span></li>
+<li><b>No offence</b><span class="bd-t">The exceptions (§863).</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">පච්ඡාභත්තං</span></dt><dd>after eating; after the meal</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සාමික</span></dt><dd>owner</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අනාපුච්ඡා</span></dt><dd>having not asked permission; having not informed (somebody about)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ආසන</span></dt><dd>seat; chair (lit. sitting)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අභිනිසීදති</span></dt><dd>sits down hard; sits heavily; sits forcibly (on)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අභිනිපජ්ජති</span></dt><dd>lies down on; sleeps (on) (lit. goes down fully)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">හිරීයමාන</span></dt><dd>feeling shy</dd></div>
+<div><dt><span class="bd-pali" lang="pi">වීතිවත්ත</span></dt><dd>gone past; passed by (lit. completely gone beyond)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අත්ථඞ්ගත</span></dt><dd>(of the sun) set; gone down (lit. gone home)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පල්ලඞ්ක</span></dt><dd>cross-legged sitting position</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ධුවපඤ්ඤත්ත</span></dt><dd>permanently prepared; always laid out</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ආපදා</span></dt><dd>adversity; misfortune; distress; calamity</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>Between midday and sunset, sitting or lying down on a seat in a family’s house without asking the owner is a pācittiya, whether she perceives it as not asked, is in doubt, or perceives it as asked. If she has asked but perceives otherwise or is in doubt, it is a dukkaṭa. A seat permanently laid out, sickness and emergencies are no offence.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g6">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row rule" id="p859">
   <div class="gut"><a class="pn" href="#p859" aria-label="Paragraph 859">859</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">6. ඡට්ඨසික්ඛාපදං</h4><p>තෙන සමයෙන බුද්ධො භගවා සාවත්ථියං විහරති ජෙතවනෙ අනාථපිණ්ඩිකස්ස ආරාමෙ. තෙන ඛො පන සමයෙන ථුල්ලනන්දා භික්ඛුනී පච්ඡාභත්තං කුලානි උපසඞ්කමිත්වා සාමිකෙ අනාපුච්ඡා ආසනෙ අභිනිසීදතිපි අභිනිපජ්ජතිපි. මනුස්සා ථුල්ලනන්දං භික්ඛුනිං හිරීයමානා ආසනෙ නෙව අභිනිසීදන්ති න අභිනිපජ්ජන්ති. මනුස්සා උජ්ඣායන්ති ඛිය්‍යන්ති විපාචෙන්ති – ‘‘කථඤ්හි නාම අය්‍යා ථුල්ලනන්දා පච්ඡාභත්තං කුලානි උපසඞ්කමිත්වා සාමිකෙ අනාපුච්ඡා ආසනෙ අභිනිසීදිස්සතිපි අභිනිපජ්ජිස්සතිපී’’ති! අස්සොසුං ඛො භික්ඛුනියො තෙසං මනුස්සානං උජ්ඣායන්තානං ඛිය්‍යන්තානං විපාචෙන්තානං. යා තා භික්ඛුනියො අප්පිච්ඡා…පෙ… තා උජ්ඣායන්ති ඛිය්‍යන්ති විපාචෙන්ති – ‘‘කථඤ්හි නාම අය්‍යා ථුල්ලනන්දා පච්ඡාභත්තං කුලානි උපසඞ්කමිත්වා සාමිකෙ අනාපුච්ඡා ආසනෙ අභිනිසීදිස්සතිපි අභිනිපජ්ජිස්සතිපී’’ති…පෙ… සච්චං කිර, භික්ඛවෙ, ථුල්ලනන්දා භික්ඛුනී පච්ඡාභත්තං කුලානි උපසඞ්කමිත්වා සාමිකෙ අනාපුච්ඡා ආසනෙ අභිනිසීදතිපි අභිනිපජ්ජතිපීති? ‘‘සච්චං, භගවා’’ති. විගරහි බුද්ධො භගවා…පෙ… කථඤ්හි නාම, භික්ඛවෙ, ථුල්ලනන්දා භික්ඛුනී පච්ඡාභත්තං කුලානි උපසඞ්කමිත්වා සාමිකෙ අනාපුච්ඡා ආසනෙ අභිනිසීදිස්සතිපි අභිනිපජ්ජිස්සතිපි! නෙතං, භික්ඛවෙ, අප්පසන්නානං වා පසාදාය…පෙ… එවඤ්ච පන, භික්ඛවෙ, භික්ඛුනියො ඉමං සික්ඛාපදං උද්දිසන්තු –</p></div>
@@ -445,6 +735,46 @@ h1,.sub{overflow-wrap:anywhere}
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>අනාපත්ති ආපුච්ඡා ආසනෙ අභිනිසීදති වා අභිනිපජ්ජති වා, ධුවපඤ්ඤත්තෙ, ගිලානාය, ආපදාසු, උම්මත්තිකාය, ආදිකම්මිකායාති.</p><p class="ctr">ඡට්ඨසික්ඛාපදං නිට්ඨිතං.</p></div>
   <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>පිළිවිසි අසුනෙහි හිඳී නම් හෝ වැද හොවී නම් හෝ ඇවැත් නැති. නිති පැනවූයෙහි, ගිලන් වූවාට, ආපදායෙහි, උම්මත්තිකාවට ... ආදිකම්මිකාවට ඇවැත් නැති.</p><p class="ctr">සවන සිකපද යි.</p></div>
 </div>
+<p class="bd0"><span class="bd0-h">Sitting or lying on bedding spread in a family’s house at the wrong time without asking the owners · §864–868</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g7">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g7" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">Sitting or lying on bedding spread in a family’s house at the wrong time without asking the owners</strong></div>
+<h4>The main idea</h4><p class="bd-p">Bhikkhunīs travelling to Sāvatthī ask a brahmin family for room in the evening, are told to wait for the brahmin, spread bedding and sit or lie down, and are thrown out when he comes home at night (§864). The Blessed One lays down the rule (§865). Its words are explained (§866), the cases are graded by whether there was asking and how it is perceived (§867), and what is no offence is listed (§868).</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p864">§864</a></span><span class="bd-body"><span class="bd-t">Several bhikkhunīs, going to Sāvatthī in the Kosalan country, reach a certain village in the evening, go to a certain brahmin family and ask for room. The brahmin lady says: “Wait, ayye, until the brahmin comes.”</span> <span class="bd-pali" lang="pi">ආගමෙථ, අය්‍යෙ, යාව බ්‍රාහ්මණො ආගච්ඡතී</span></span></li>
+<li><span class="bd-n"><a href="#p864">§864</a></span><span class="bd-body"><span class="bd-t">The bhikkhunīs, with the words “until the brahmin comes”, spread bedding; some sit down, some lie down.</span> <span class="bd-pali" lang="pi">සෙය්‍යං සන්ථරිත්වා එකච්චා නිසීදිංසු එකච්චා නිපජ්ජිංසු</span></span></li>
+<li><span class="bd-n"><a href="#p864">§864</a></span><span class="bd-body"><span class="bd-t">The brahmin comes at night and asks the brahmin lady who they are. “Bhikkhunīs.” He says “Throw out these shaven bandhakinīs” and has them thrown out of the house. They go to Sāvatthī and tell the bhikkhunīs; the bhikkhunīs of few wishes complain, and the Blessed One asks whether it is true and rebukes.</span> <span class="bd-pali" lang="pi">ඝරතො නික්කඩ්ඪාපෙසි</span></span></li>
+<li><span class="bd-n"><a href="#p865">§865</a></span><span class="bd-body"><span class="bd-t">The rule: whatever bhikkhunī, having gone to families at the wrong time, without asking the owners, having spread bedding or had it spread, should sit down or lie down on it: a pācittiya.</span> <span class="bd-pali" lang="pi">යා පන භික්ඛුනී විකාලෙ කුලානි උපසඞ්කමිත්වා සාමිකෙ අනාපුච්ඡා සෙය්‍යං සන්ථරිත්වා වා සන්ථරාපෙත්වා වා අභිනිසීදෙය්‍ය වා අභිනිපජ්ජෙය්‍ය</span></span></li>
+<li><span class="bd-n"><a href="#p866">§866</a></span><span class="bd-body"><span class="bd-t">“The wrong time”: from when the sun has set until dawn rises. “Family”: the four families, khattiya, brahmin, vessa and sudda.</span> <span class="bd-pali" lang="pi">විකාලො නාම අත්ථඞ්ගතෙ සූරියෙ යාව අරුණුග්ගමනා</span></span></li>
+<li><span class="bd-n"><a href="#p866">§866</a></span><span class="bd-body"><span class="bd-t">“Without asking the owners”: without asking the person in that family who is the owner to give. “Bedding”: even a spread of leaves. “Having spread”: having spread it herself; “having had it spread”: having made another spread it.</span> <span class="bd-pali" lang="pi">යො තස්මිං කුලෙ මනුස්සො සාමිකො දාතුං, තං අනාපුච්ඡා</span></span></li>
+<li><span class="bd-n"><a href="#p866">§866</a></span><span class="bd-body"><span class="bd-t">She sits down on it: a pācittiya. She lies down on it: a pācittiya.</span> <span class="bd-pali" lang="pi">තස්මිං අභිනිපජ්ජති, ආපත්ති පාචිත්තියස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p867">§867</a></span><span class="bd-body"><span class="bd-t">The cases. Not asked, perceiving it as not asked, she spreads bedding or has it spread and sits or lies down: a pācittiya; in doubt: a pācittiya; perceiving it as asked: a pācittiya. Asked, perceiving it as not asked: a dukkaṭa; in doubt: a dukkaṭa; perceiving it as asked: no offence.</span> <span class="bd-pali" lang="pi">ආපුච්ඡිතෙ අනාපුච්ඡිතසඤ්ඤා, ආපත්ති දුක්කටස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p868">§868</a></span><span class="bd-body"><span class="bd-t">No offence: having asked, she spreads bedding or has it spread and sits or lies down; for one who is sick; in emergencies; for one who is insane, and for the first offender.</span> <span class="bd-pali" lang="pi">අනාපත්ති ආපුච්ඡා සෙය්‍යං සන්ථරිත්වා වා සන්ථරාපෙත්වා වා අභිනිසීදති වා අභිනිපජ්ජති වා</span></span></li>
+</ul>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>The occasion</b><span class="bd-t">Bhikkhunīs on the road ask a brahmin family for room in the evening and spread bedding while waiting for the brahmin (§864).</span> <span class="bd-pali" lang="pi">ඔකාසං යාචිංසු</span></li>
+<li><b>The complaint</b><span class="bd-t">The brahmin has them thrown out; the bhikkhunīs of few wishes complain; the Blessed One rebukes (§864).</span> <span class="bd-pali" lang="pi">නික්කඩ්ඪථ ඉමා මුණ්ඩා බන්ධකිනියො</span></li>
+<li><b>The rule</b><span class="bd-t">Sitting or lying on bedding spread in a family’s house at the wrong time without asking the owners (§865).</span> <span class="bd-pali" lang="pi">සාමිකෙ අනාපුච්ඡා</span></li>
+<li><b>The words</b><span class="bd-t">The wrong time, family, the owners, bedding (§866).</span> <span class="bd-pali" lang="pi">සෙය්‍යං නාම අන්තමසො පණ්ණසන්ථාරොපි</span></li>
+<li><b>The cases</b><span class="bd-t">Graded by asking and perception (§867).</span> <span class="bd-pali" lang="pi">අනාපුච්ඡිතෙ අනාපුච්ඡිතසඤ්ඤා</span></li>
+<li><b>No offence</b><span class="bd-t">The exceptions (§868).</span> <span class="bd-pali" lang="pi">ගිලානාය, ආපදාසු</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">විකාලෙ</span></dt><dd>at the wrong time; at an improper time</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කුල</span></dt><dd>family; house; household</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සාමික</span></dt><dd>owner</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අනාපුච්ඡා</span></dt><dd>having not asked permission; having not informed (somebody about)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සෙය්‍යා</span></dt><dd>bed; bedding; couch</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සන්ථරිත්වා</span></dt><dd>having put out; having laid out (lit. having spread)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සන්ථරාපෙත්වා</span></dt><dd>having caused to put out (lit. having caused to spread)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අභිනිසීදති</span></dt><dd>sits down hard; sits heavily; sits forcibly (on)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අභිනිපජ්ජති</span></dt><dd>lies down on; sleeps (on)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පණ්ණසන්ථාර</span></dt><dd>leaf mat (lit. spread of leaves)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">නික්කඩ්ඪාපෙති</span></dt><dd>causes to expel; makes throw out (from) (lit. causes to drag out)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අරුණුග්ගමන</span></dt><dd>dawn-rise (lit. arising of red light)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ආපදා</span></dt><dd>adversity; misfortune; distress; calamity</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>Going to a family between sunset and dawn and, without asking the owner, sitting or lying on bedding she has spread or had spread is a pācittiya, whatever she perceives about the asking. Where there was asking but she perceives otherwise or doubts, a dukkaṭa.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g7">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row rule" id="p864">
   <div class="gut"><a class="pn" href="#p864" aria-label="Paragraph 864">864</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">7. සත්තමසික්ඛාපදං</h4><p>තෙන සමයෙන බුද්ධො භගවා සාවත්ථියං විහරති ජෙතවනෙ අනාථපිණ්ඩිකස්ස ආරාමෙ. තෙන ඛො පන සමයෙන සම්බහුලා භික්ඛුනියො කොසලෙසු ජනපදෙ සාවත්ථිං ගච්ඡන්තියො සායං අඤ්ඤතරං ගාමං උපගන්ත්වා අඤ්ඤතරං බ්‍රාහ්මණකුලං උපසඞ්කමිත්වා ඔකාසං යාචිංසු. අථ ඛො සා බ්‍රාහ්මණී තා භික්ඛුනියො එතදවොච – ‘‘ආගමෙථ, අය්‍යෙ, යාව බ්‍රාහ්මණො ආගච්ඡතී’’ති. භික්ඛුනියො – ‘‘යාව බ්‍රාහ්මණො ආගච්ඡතී’’ති සෙය්‍යං සන්ථරිත්වා එකච්චා නිසීදිංසු එකච්චා නිපජ්ජිංසු. අථ ඛො සො බ්‍රාහ්මණො රත්තිං ආගන්ත්වා තං බ්‍රාහ්මණිං එතදවොච – ‘‘කා ඉමා’’ති? ‘‘භික්ඛුනියො, අය්‍යා’’ති. ‘‘නික්කඩ්ඪථ ඉමා මුණ්ඩා බන්ධකිනියො’’ති, ඝරතො නික්කඩ්ඪාපෙසි. අථ ඛො තා භික්ඛුනියො සාවත්ථිං ගන්ත්වා භික්ඛුනීනං එතමත්ථං ආරොචෙසුං. යා තා භික්ඛුනියො අප්පිච්ඡා…පෙ… තා උජ්ඣායන්ති ඛිය්‍යන්ති විපාචෙන්ති – ‘‘කථඤ්හි නාම භික්ඛුනියො විකාලෙ කුලානි උපසඞ්කමිත්වා සාමිකෙ අනාපුච්ඡා සෙය්‍යං සන්ථරිත්වා අභිනිසීදිස්සන්තිපි අභිනිපජ්ජිස්සන්තිපී’’ති…පෙ… සච්චං කිර, භික්ඛවෙ, භික්ඛුනියො විකාලෙ කුලානි උපසඞ්කමිත්වා සාමිකෙ අනාපුච්ඡා සෙය්‍යං සන්ථරිත්වා අභිනිසීදන්තිපි අභිනිපජ්ජන්තිපීති? ‘‘සච්චං, භගවා’’ති. විගරහි බුද්ධො භගවා…පෙ… කථඤ්හි නාම, භික්ඛවෙ, භික්ඛුනියො විකාලෙ කුලානි උපසඞ්කමිත්වා සාමිකෙ අනාපුච්ඡා සෙය්‍යං සන්ථරිත්වා අභිනිසීදිස්සන්තිපි අභිනිපජ්ජිස්සන්තිපි! නෙතං, භික්ඛවෙ, අප්පසන්නානං වා පසාදාය…පෙ… එවඤ්ච පන, භික්ඛවෙ, භික්ඛුනියො ඉමං සික්ඛාපදං උද්දිසන්තු –</p></div>
@@ -470,6 +800,44 @@ h1,.sub{overflow-wrap:anywhere}
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>අනාපත්ති ආපුච්ඡා සෙය්‍යං සන්ථරිත්වා වා සන්ථරාපෙත්වා වා අභිනිසීදති වා අභිනිපජ්ජති වා, ගිලානාය, ආපදාසු, උම්මත්තිකාය, ආදිකම්මිකායාති.</p><p class="ctr">සත්තමසික්ඛාපදං නිට්ඨිතං.</p></div>
   <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>පිළිවිසැ ශය්‍යාව අතුරා හෝ අතුරුවා හෝ හිඳී නම් හෝ වැද හොවී නම් හෝ, ඇවැත් නැත. ගිලන්වූවාට, ආපදායෙහි, උම්මත්තිකාවට ... ආදිකම්මිකාවට ඇවැත් නැති.</p><p class="ctr">සත්වන සිකපදයි.</p></div>
 </div>
+<p class="bd0"><span class="bd0-h">Making another complain over something wrongly grasped · §869–873</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g8">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g8" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">Making another complain over something wrongly grasped</strong></div>
+<h4>The main idea</h4><p class="bd-p">A bhikkhunī who is a pupil of Bhaddā Kāpilānī attends on her carefully, and Bhaddā Kāpilānī tells the bhikkhunīs she will give her a robe; that bhikkhunī, through what was wrongly grasped and wrongly considered, makes another complain (§869). The Blessed One lays down the rule (§870). Its words are explained (§871), the cases are graded by whether the other is ordained (§872), and what is no offence is listed (§873).</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p869">§869</a></span><span class="bd-body"><span class="bd-t">At Sāvatthī a bhikkhunī who is a pupil of Bhaddā Kāpilānī attends on Bhaddā Kāpilānī carefully. Bhaddā Kāpilānī says to the bhikkhunīs: “This bhikkhunī, ayye, attends on me carefully; I will give her a robe.”</span> <span class="bd-pali" lang="pi">ඉමිස්සාහං චීවරං දස්සාමී</span></span></li>
+<li><span class="bd-n"><a href="#p869">§869</a></span><span class="bd-body"><span class="bd-t">That bhikkhunī, through what was wrongly grasped and wrongly considered, makes another complain: “It seems, ayye, I do not attend on the ayyā carefully; it seems the ayyā will not give me a robe.”</span> <span class="bd-pali" lang="pi">න කිර මෙ අය්‍යා චීවරං දස්සතී</span></span></li>
+<li><span class="bd-n"><a href="#p869">§869</a></span><span class="bd-body"><span class="bd-t">The bhikkhunīs of few wishes complain; the Blessed One asks whether it is true, rebukes, and has the rule recited.</span> <span class="bd-pali" lang="pi">කථඤ්හි නාම භික්ඛුනී දුග්ගහිතෙන දූපධාරිතෙන පරං උජ්ඣාපෙස්සතී</span></span></li>
+<li><span class="bd-n"><a href="#p870">§870</a></span><span class="bd-body"><span class="bd-t">The rule: whatever bhikkhunī, through what was wrongly grasped and wrongly considered, should make another complain: a pācittiya.</span> <span class="bd-pali" lang="pi">යා පන භික්ඛුනී දුග්ගහිතෙන දූපධාරිතෙන පරං උජ්ඣාපෙය්‍ය</span></span></li>
+<li><span class="bd-n"><a href="#p871">§871</a></span><span class="bd-body"><span class="bd-t">“Wrongly grasped”: grasped otherwise. “Wrongly considered”: considered otherwise.</span> <span class="bd-pali" lang="pi">දූපධාරිතෙනාති අඤ්ඤථා උපධාරිතෙන</span></span></li>
+<li><span class="bd-n"><a href="#p871">§871</a></span><span class="bd-body"><span class="bd-t">“Another”: she makes one who is ordained complain: a pācittiya.</span> <span class="bd-pali" lang="pi">පරන්ති උපසම්පන්නං උජ්ඣාපෙති, ආපත්ති පාචිත්තියස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p872">§872</a></span><span class="bd-body"><span class="bd-t">The cases. One who is ordained, perceiving her as ordained, she makes complain: a pācittiya; in doubt: a pācittiya; perceiving her as not ordained: a pācittiya.</span> <span class="bd-pali" lang="pi">උපසම්පන්නාය වෙමතිකා උජ්ඣාපෙති, ආපත්ති පාචිත්තියස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p872">§872</a></span><span class="bd-body"><span class="bd-t">She makes one who is not ordained complain: a dukkaṭa. One who is not ordained, perceiving her as ordained: a dukkaṭa; in doubt: a dukkaṭa; perceiving her as not ordained: a dukkaṭa.</span> <span class="bd-pali" lang="pi">අනුපසම්පන්නං උජ්ඣාපෙති, ආපත්ති දුක්කටස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p873">§873</a></span><span class="bd-body"><span class="bd-t">No offence: for one who is insane, and for the first offender.</span> <span class="bd-pali" lang="pi">අනාපත්ති උම්මත්තිකාය, ආදිකම්මිකායාති</span></span></li>
+</ul>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>The occasion</b><span class="bd-t">Bhaddā Kāpilānī says she will give a robe to the pupil who attends on her (§869).</span> <span class="bd-pali" lang="pi">සක්කච්චං උපට්ඨෙති</span></li>
+<li><b>The complaint</b><span class="bd-t">The pupil, having grasped it wrongly, makes another complain; the Blessed One rebukes (§869).</span> <span class="bd-pali" lang="pi">දුග්ගහිතෙන දූපධාරිතෙන පරං උජ්ඣාපෙසි</span></li>
+<li><b>The rule</b><span class="bd-t">Making another complain through what was wrongly grasped and wrongly considered (§870).</span> <span class="bd-pali" lang="pi">පරං උජ්ඣාපෙය්‍ය</span></li>
+<li><b>The words</b><span class="bd-t">Wrongly grasped, wrongly considered, another (§871).</span> <span class="bd-pali" lang="pi">දුග්ගහිතෙනාති අඤ්ඤථා ගහිතෙන</span></li>
+<li><b>The cases</b><span class="bd-t">A pācittiya with one who is ordained, a dukkaṭa with one who is not (§872).</span> <span class="bd-pali" lang="pi">උපසම්පන්නාය උපසම්පන්නසඤ්ඤා උජ්ඣාපෙති</span></li>
+<li><b>No offence</b><span class="bd-t">The insane and the first offender (§873).</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">දුග්ගහිත</span></dt><dd>incorrectly understood; taken in the wrong way (lit. badly grasped)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">දූපධාරිත</span></dt><dd>misconceived; misunderstood (lit. badly carried near)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උජ්ඣාපෙති</span></dt><dd>causes (others) to find fault; provokes complaint (lit. causes to think down)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අන්තෙවාසිනී</span></dt><dd>(who is) a (resident) pupil; apprentice</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සක්කච්චං</span></dt><dd>respectfully; carefully; thoroughly; properly</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උපට්ඨෙති</span></dt><dd>stands near in order to serve, serves, attends; tends</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අඤ්ඤථා</span></dt><dd>differently; otherwise</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උපධාරිත</span></dt><dd>understood; reflected on; considered (lit. carried near)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උපසම්පන්න</span></dt><dd>(vinaya) ordained as a monastic (lit. gone near together)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අනුපසම්පන්න</span></dt><dd>unordained; who is not a higher-ordained</dd></div>
+<div><dt><span class="bd-pali" lang="pi">වෙමතික</span></dt><dd>doubtful; unsure; uncertain</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>Making one who is ordained complain, through what was grasped otherwise and considered otherwise, is a pācittiya under every perception; with one who is not ordained it is a dukkaṭa. No offence for one who is insane, and for the first offender.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g8">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row rule" id="p869">
   <div class="gut"><a class="pn" href="#p869" aria-label="Paragraph 869">869</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">8. අට්ඨමසික්ඛාපදං</h4><p>තෙන සමයෙන බුද්ධො භගවා සාවත්ථියං විහරති ජෙතවනෙ අනාථපිණ්ඩිකස්ස ආරාමෙ. තෙන ඛො පන සමයෙන භද්දාය කාපිලානියා අන්තෙවාසිනී භික්ඛුනී භද්දං කාපිලානිං සක්කච්චං උපට්ඨෙති. භද්දා කාපිලානී භික්ඛුනියො එතදවොච – ‘‘අයං මං, අය්‍යෙ, භික්ඛුනී සක්කචං උපට්ඨෙති, ඉමිස්සාහං චීවරං දස්සාමී’’ති. අථ ඛො සා භික්ඛුනී දුග්ගහිතෙන දූපධාරිතෙන පරං උජ්ඣාපෙසි – ‘‘අහං කිරාය්‍යෙ, අය්‍යං න සක්කච්චං උපට්ඨෙමි, න කිර මෙ අය්‍යා චීවරං දස්සතී’’ති. යා තා භික්ඛුනියො අප්පිච්ඡා…පෙ… තා උජ්ඣායන්ති ඛිය්‍යන්ති විපාචෙන්ති – ‘‘කථඤ්හි නාම භික්ඛුනී දුග්ගහිතෙන දූපධාරිතෙන පරං උජ්ඣාපෙස්සතී’’ති…පෙ… සච්චං කිර, භික්ඛවෙ, භික්ඛුනී දුග්ගහිතෙන දූපධාරිතෙන පරං උජ්ඣාපෙතීති (උජ්ඣාපෙසීති (ක.))? ‘‘සච්චං, භගවා’’ති. විගරහි බුද්ධො භගවා…පෙ… කථඤ්හි නාම, භික්ඛවෙ, භික්ඛුනී දුග්ගහිතෙන දූපධාරිතෙන පරං උජ්ඣාපෙස්සති! නෙතං, භික්ඛවෙ, අප්පසන්නානං වා පසාදාය…පෙ… එවඤ්ච පන, භික්ඛවෙ, භික්ඛුනියො ඉමං සික්ඛාපදං උද්දිසන්තු –</p></div>
@@ -495,6 +863,46 @@ h1,.sub{overflow-wrap:anywhere}
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>අනාපත්ති උම්මත්තිකාය, ආදිකම්මිකායාති.</p><p class="ctr">අට්ඨමසික්ඛාපදං නිට්ඨිතං.</p></div>
   <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>උම්මත්තිකාවට ... ආදිකම්මිකාවට ඇවැත් නැති.</p><p class="ctr">අටවන සිකපද යි.</p></div>
 </div>
+<p class="bd0"><span class="bd0-h">Cursing herself or another by hell or by the holy life · §874–878</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g9">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g9" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">Cursing herself or another by hell or by the holy life</strong></div>
+<h4>The main idea</h4><p class="bd-p">Bhikkhunīs who do not see their goods ask the bhikkhunī Caṇḍakāḷī whether she has seen them; she complains and curses herself and whoever speaks falsely of her (§874). The Blessed One lays down the rule (§875). Its words are explained (§876), the cases are graded by what the curse names and by whether the other is ordained (§877), and what is no offence is listed (§878).</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p874">§874</a></span><span class="bd-body"><span class="bd-t">At Sāvatthī, bhikkhunīs who do not see their own goods say to the bhikkhunī Caṇḍakāḷī: “Ayye, might you have seen our goods?” Caṇḍakāḷī complains: “So I am surely the thief, I am surely the shameless one, since the ayyās who do not see their goods say this to me.”</span> <span class="bd-pali" lang="pi">අහමෙව නූන චොරී, අහමෙව නූන අලජ්ජිනී</span></span></li>
+<li><span class="bd-n"><a href="#p874">§874</a></span><span class="bd-body"><span class="bd-t">She goes on: “If I take your goods, ayye, I am no recluse, I fall from the holy life, I am reborn in hell; and whoever says this of me falsely, may she too be no recluse, fall from the holy life, be reborn in hell.”</span> <span class="bd-pali" lang="pi">සාපි අස්සමණී හොතු, බ්‍රහ්මචරියා චවතු, නිරයං උපපජ්ජතූ</span></span></li>
+<li><span class="bd-n"><a href="#p874">§874</a></span><span class="bd-body"><span class="bd-t">The bhikkhunīs of few wishes complain that the ayyā Caṇḍakāḷī curses both herself and another, both by hell and by the holy life; the Blessed One asks whether it is true and rebukes.</span> <span class="bd-pali" lang="pi">අත්තානම්පි පරම්පි නිරයෙනපි බ්‍රහ්මචරියෙනපි අභිසපිස්සතී</span></span></li>
+<li><span class="bd-n"><a href="#p875">§875</a></span><span class="bd-body"><span class="bd-t">The rule: whatever bhikkhunī should curse herself or another by hell or by the holy life: a pācittiya.</span> <span class="bd-pali" lang="pi">යා පන භික්ඛුනී අත්තානං වා පරං වා නිරයෙන වා බ්‍රහ්මචරියෙන වා අභිසපෙය්‍ය</span></span></li>
+<li><span class="bd-n"><a href="#p876">§876</a></span><span class="bd-body"><span class="bd-t">“Herself”: her own self. “Another”: one who is ordained. She curses by hell or by the holy life: a pācittiya.</span> <span class="bd-pali" lang="pi">අත්තානන්ති පච්චත්තං. පරන්ති උපසම්පන්නං</span></span></li>
+<li><span class="bd-n"><a href="#p877">§877</a></span><span class="bd-body"><span class="bd-t">The cases. One who is ordained, perceiving her as ordained, she curses by hell or by the holy life: a pācittiya; in doubt: a pācittiya; perceiving her as not ordained: a pācittiya.</span> <span class="bd-pali" lang="pi">උපසම්පන්නාය අනුපසම්පන්නසඤ්ඤා නිරයෙන වා බ්‍රහ්මචරියෙන වා අභිසපති, ආපත්ති පාචිත්තියස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p877">§877</a></span><span class="bd-body"><span class="bd-t">She curses by the animal realm, by the ghost realm or by human misfortune: a dukkaṭa.</span> <span class="bd-pali" lang="pi">තිරච්ඡානයොනියා වා පෙත්තිවිසයෙන වා මනුස්සදොභග්ගෙන වා අභිසපති, ආපත්ති දුක්කටස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p877">§877</a></span><span class="bd-body"><span class="bd-t">She curses one who is not ordained: a dukkaṭa. One who is not ordained, perceiving her as ordained: a dukkaṭa; in doubt: a dukkaṭa; perceiving her as not ordained: a dukkaṭa.</span> <span class="bd-pali" lang="pi">අනුපසම්පන්නං අභිසපති, ආපත්ති දුක්කටස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p878">§878</a></span><span class="bd-body"><span class="bd-t">No offence: for one who puts the meaning (attha) first, for one who puts the Dhamma first, for one who puts instruction first; for one who is insane, and for the first offender.</span> <span class="bd-pali" lang="pi">අනාපත්ති අත්ථපුරෙක්ඛාරාය, ධම්මපුරෙක්ඛාරාය, අනුසාසනිපුරෙක්ඛාරාය</span></span></li>
+</ul>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>The occasion</b><span class="bd-t">Bhikkhunīs ask Caṇḍakāḷī whether she has seen their goods (§874).</span> <span class="bd-pali" lang="pi">අත්තනො භණ්ඩකං අපස්සන්තියො</span></li>
+<li><b>The curse</b><span class="bd-t">She curses herself and whoever speaks falsely of her; the bhikkhunīs complain; the Blessed One rebukes (§874).</span> <span class="bd-pali" lang="pi">යා පන මං අභූතෙන එවමාහ</span></li>
+<li><b>The rule</b><span class="bd-t">Cursing herself or another by hell or by the holy life (§875).</span> <span class="bd-pali" lang="pi">අභිසපෙය්‍ය</span></li>
+<li><b>The words</b><span class="bd-t">Herself, another; the pācittiya (§876).</span> <span class="bd-pali" lang="pi">නිරයෙන වා බ්‍රහ්මචරියෙන වා අභිසපති, ආපත්ති පාචිත්තියස්ස</span></li>
+<li><b>The cases</b><span class="bd-t">By perception of the ordained; the other curses; one who is not ordained (§877).</span> <span class="bd-pali" lang="pi">උපසම්පන්නාය උපසම්පන්නසඤ්ඤා</span></li>
+<li><b>No offence</b><span class="bd-t">The exceptions (§878).</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">අභිසපති</span></dt><dd>curses; puts a hex (on); damns to hell</dd></div>
+<div><dt><span class="bd-pali" lang="pi">නිරය</span></dt><dd>hell; hell realm</dd></div>
+<div><dt><span class="bd-pali" lang="pi">බ්‍රහ්මචරිය</span></dt><dd>spiritual path; spiritual practice; holy life</dd></div>
+<div><dt><span class="bd-pali" lang="pi">භණ්ඩක</span></dt><dd>items; implements; goods; wares; stuff</dd></div>
+<div><dt><span class="bd-pali" lang="pi">චොරී</span></dt><dd>female thief</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අලජ්ජී</span></dt><dd>shameless; without conscience</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අස්සමණී</span></dt><dd>not a nun; no longer a monastic</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අභූතෙන</span></dt><dd>falsely; untruthfully (lit. with something nonexistent)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පච්චත්තං</span></dt><dd>for oneself; individually; personally</dd></div>
+<div><dt><span class="bd-pali" lang="pi">තිරච්ඡානයොනි</span></dt><dd>animal realm; animal birth (lit. animal womb)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පෙත්තිවිසය</span></dt><dd>ghost realm; world of the forefathers; realm of the ancestors</dd></div>
+<div><dt><span class="bd-pali" lang="pi">මනුස්සදොභග්ග</span></dt><dd>wretched human state; human misfortune</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අනුසාසනිපුරෙක්ඛාර</span></dt><dd>giving precedence to advice; explaining the instruction (lit. making advice in front)</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>Cursing herself or one who is ordained by hell or by the holy life is a pācittiya. A curse by the animal realm, the ghost realm or human misfortune, and a curse on one who is not ordained, is a dukkaṭa.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g9">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row rule" id="p874">
   <div class="gut"><a class="pn" href="#p874" aria-label="Paragraph 874">874</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">9. නවමසික්ඛාපදං</h4><p>තෙන සමයෙන බුද්ධො භගවා සාවත්ථියං විහරති ජෙතවනෙ අනාථපිණ්ඩිකස්ස ආරාමෙ. තෙන ඛො පන සමයෙන භික්ඛුනියො අත්තනො භණ්ඩකං අපස්සන්තියො චණ්ඩකාළිං භික්ඛුනිං එතදවොචුං – ‘‘අපාය්‍යෙ, අම්හාකං, භණ්ඩකං පස්සෙය්‍යාසී’’ති? චණ්ඩකාළී භික්ඛුනී උජ්ඣායති ඛිය්‍යති විපාචෙති – ‘‘අහමෙව නූන චොරී, අහමෙව නූන අලජ්ජිනී, යා අය්‍යායො අත්තනො භණ්ඩකං අපස්සන්තියො තා මං එවමාහංසු – ‘අපාය්‍යෙ, අම්හාකං භණ්ඩකං පස්සෙය්‍යාසී’ති? සචාහං, අය්‍යෙ, තුම්හාකං භණ්ඩකං ගණ්හාමි, අස්සමණී හොමි, බ්‍රහ්මචරියා චවාමි, නිරයං උපපජ්ජාමි; යා පන මං අභූතෙන එවමාහ සාපි අස්සමණී හොතු, බ්‍රහ්මචරියා චවතු, නිරයං උපපජ්ජතූ’’ති. යා තා භික්ඛුනියො අප්පිච්ඡා…පෙ… තා උජ්ඣායන්ති ඛිය්‍යන්ති විපාචෙන්ති – ‘‘කථඤ්හි නාම අය්‍යා චණ්ඩකාළී අත්තානම්පි පරම්පි නිරයෙනපි බ්‍රහ්මචරියෙනපි අභිසපිස්සතී’’ති…පෙ… සච්චං කිර, භික්ඛවෙ, චණ්ඩකාළී භික්ඛුනී අත්තානම්පි පරම්පි නිරයෙනපි බ්‍රහ්මචරියෙනපි අභිසපතීති? ‘‘සච්චං, භගවා’’ති. විගරහි බුද්ධො භගවා…පෙ… කථඤ්හි නාම, භික්ඛවෙ, චණ්ඩකාළී භික්ඛුනී අත්තානම්පි පරම්පි නිරයෙනපි බ්‍රහ්මචරියෙනපි අභිසපිස්සති! නෙතං, භික්ඛවෙ, අප්පසන්නානං වා පසාදාය…පෙ… එවඤ්ච පන, භික්ඛවෙ, භික්ඛුනියො ඉමං සික්ඛාපදං උද්දිසන්තු –</p></div>
@@ -520,6 +928,39 @@ h1,.sub{overflow-wrap:anywhere}
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>අනාපත්ති අත්ථපුරෙක්ඛාරාය, ධම්මපුරෙක්ඛාරාය, අනුසාසනිපුරෙක්ඛාරාය, උම්මත්තිකාය, ආදිකම්මිකායාති.</p><p class="ctr">නවමසික්ඛාපදං නිට්ඨිතං.</p></div>
   <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>අර්‍ත්‍ථය පෙරටු කොට කියන්නියට, ධර්‍මය පෙරටු කොට කියන්නියට, අනුශාසනය පෙරටු කොට කියන්නියට, උම්මත්තිකාවට ... ආදිකම්මිකාවට ඇවැත් නැති.</p><p class="ctr">නවවන සිකපද යි.</p></div>
 </div>
+<p class="bd0"><span class="bd0-h">Weeping, striking herself again and again · §879–882</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g10">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g10" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">Weeping, striking herself again and again</strong></div>
+<h4>The main idea</h4><p class="bd-p">The bhikkhunī Caṇḍakāḷī, having quarrelled with the bhikkhunīs, weeps, striking herself again and again (§879). The Blessed One lays down the rule (§880). Its words are explained and the three cases graded (§881), and what is no offence is listed (§882).</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p879">§879</a></span><span class="bd-body"><span class="bd-t">At Sāvatthī the bhikkhunī Caṇḍakāḷī, having quarrelled with the bhikkhunīs, weeps, striking herself again and again.</span> <span class="bd-pali" lang="pi">භික්ඛුනීහි සද්ධිං භණ්ඩිත්වා අත්තානං වධිත්වා වධිත්වා රොදති</span></span></li>
+<li><span class="bd-n"><a href="#p879">§879</a></span><span class="bd-body"><span class="bd-t">The bhikkhunīs of few wishes complain; the Blessed One asks whether it is true, rebukes, and has the rule recited.</span> <span class="bd-pali" lang="pi">කථඤ්හි නාම අය්‍යා චණ්ඩකාළී අත්තානං වධිත්වා වධිත්වා රොදිස්සතී</span></span></li>
+<li><span class="bd-n"><a href="#p880">§880</a></span><span class="bd-body"><span class="bd-t">The rule: whatever bhikkhunī should weep, striking herself again and again: a pācittiya.</span> <span class="bd-pali" lang="pi">යා පන භික්ඛුනී අත්තානං වධිත්වා වධිත්වා රොදෙය්‍ය</span></span></li>
+<li><span class="bd-n"><a href="#p881">§881</a></span><span class="bd-body"><span class="bd-t">“Herself”: her own self.</span> <span class="bd-pali" lang="pi">අත්තානන්ති පච්චත්තං</span></span></li>
+<li><span class="bd-n"><a href="#p881">§881</a></span><span class="bd-body"><span class="bd-t">She weeps, striking again and again: a pācittiya.</span> <span class="bd-pali" lang="pi">වධිත්වා වධිත්වා රොදති, ආපත්ති පාචිත්තියස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p881">§881</a></span><span class="bd-body"><span class="bd-t">She strikes and does not weep: a dukkaṭa. She weeps and does not strike: a dukkaṭa.</span> <span class="bd-pali" lang="pi">වධති න රොදති, ආපත්ති දුක්කටස්ස. රොදති න වධති, ආපත්ති දුක්කටස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p882">§882</a></span><span class="bd-body"><span class="bd-t">No offence: touched by loss of relatives, loss of property or loss by illness, she weeps and does not strike; for one who is insane, and for the first offender.</span> <span class="bd-pali" lang="pi">ඤාතිබ්‍යසනෙන වා භොගබ්‍යසනෙන වා රොගබ්‍යසනෙන වා ඵුට්ඨා රොදති න වධති</span></span></li>
+</ul>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>The occasion</b><span class="bd-t">Caṇḍakāḷī quarrels with the bhikkhunīs and weeps, striking herself (§879).</span> <span class="bd-pali" lang="pi">භණ්ඩිත්වා</span></li>
+<li><b>The complaint</b><span class="bd-t">The bhikkhunīs of few wishes; the Blessed One’s rebuke (§879).</span> <span class="bd-pali" lang="pi">විගරහි බුද්ධො භගවා</span></li>
+<li><b>The rule</b><span class="bd-t">Weeping, striking herself again and again (§880).</span> <span class="bd-pali" lang="pi">රොදෙය්‍ය</span></li>
+<li><b>The cases</b><span class="bd-t">Both together a pācittiya; one without the other a dukkaṭa (§881).</span> <span class="bd-pali" lang="pi">වධති න රොදති</span></li>
+<li><b>No offence</b><span class="bd-t">Weeping without striking under a loss; the insane; the first offender (§882).</span> <span class="bd-pali" lang="pi">අනාපත්ති</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">වධිත්වා</span></dt><dd>having hit; having beaten; having hurt</dd></div>
+<div><dt><span class="bd-pali" lang="pi">වධති</span></dt><dd>strikes; destroys</dd></div>
+<div><dt><span class="bd-pali" lang="pi">රොදති</span></dt><dd>cries (about); weeps (over); wails</dd></div>
+<div><dt><span class="bd-pali" lang="pi">භණ්ඩිත්වා</span></dt><dd>having quarrelled; having argued (with)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පච්චත්තං</span></dt><dd>for oneself; individually; personally</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඤාතිබ්‍යසන</span></dt><dd>family tragedy; loss of relatives</dd></div>
+<div><dt><span class="bd-pali" lang="pi">භොගබ්‍යසන</span></dt><dd>financial disaster; loss of wealth</dd></div>
+<div><dt><span class="bd-pali" lang="pi">රොගබ්‍යසන</span></dt><dd>health crisis; loss of health (lit. disease disaster)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඵුට්ඨ</span></dt><dd>afflicted (with); suffering (from) (lit. touched (by))</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>Weeping while striking herself again and again is a pācittiya; striking without weeping, or weeping without striking, is a dukkaṭa. Weeping without striking when touched by loss of relatives, property or health is no offence.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g10">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row rule" id="p879">
   <div class="gut"><a class="pn" href="#p879" aria-label="Paragraph 879">879</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">10. දසමසික්ඛාපදං</h4><p>තෙන සමයෙන බුද්ධො භගවා සාවත්ථියං විහරති ජෙතවනෙ අනාථපිණ්ඩිකස්ස ආරාමෙ. තෙන ඛො පන සමයෙන චණ්ඩකාළී භික්ඛුනී භික්ඛුනීහි සද්ධිං භණ්ඩිත්වා අත්තානං වධිත්වා වධිත්වා රොදති. යා තා භික්ඛුනියො අප්පිච්ඡා…පෙ… තා උජ්ඣායන්ති ඛිය්‍යන්ති විපාචෙන්ති – ‘‘කථඤ්හි නාම අය්‍යා චණ්ඩකාළී අත්තානං වධිත්වා වධිත්වා රොදිස්සතී’’ති…පෙ… සච්චං කිර, භික්ඛවෙ, චණ්ඩකාළී භික්ඛුනී අත්තානං වධිත්වා වධිත්වා රොදතීති? ‘‘සච්චං, භගවා’’ති. විගරහි බුද්ධො භගවා…පෙ… කථඤ්හි නාම, භික්ඛවෙ, චණ්ඩකාළී භික්ඛුනී අත්තානං වධිත්වා වධිත්වා රොදිස්සති! නෙතං, භික්ඛවෙ, අප්පසන්නානං වා පසාදාය…පෙ… එවඤ්ච පන, භික්ඛවෙ, භික්ඛුනියො ඉමං සික්ඛාපදං උද්දිසන්තු –</p></div>
@@ -599,6 +1040,30 @@ h1,.sub{overflow-wrap:anywhere}
     var id=location.hash.slice(1);if(!id)return;var el=document.getElementById(id);
     if(el&&el.classList.contains("anc")){var r=el.closest(".row");if(r)r.classList.add("hit");}}
   window.addEventListener("hashchange",hit);hit();
+})();
+</script>
+<script>
+(function(){
+  var K="kn-bd-shown",chips=document.querySelectorAll(".bd-chip"),tog=document.getElementById("bd-toggle");
+  function panel(b){return document.getElementById(b.getAttribute("aria-controls"));}
+  function open(b,on){var s=panel(b);if(!s)return;b.setAttribute("aria-expanded",String(on));s.hidden=!on;}
+  chips.forEach(function(b){open(b,false);b.addEventListener("click",function(){open(b,b.getAttribute("aria-expanded")!=="true");});});
+  document.querySelectorAll(".bd-close").forEach(function(c){c.addEventListener("click",function(){
+    var id=c.getAttribute("aria-controls");chips.forEach(function(b){if(b.getAttribute("aria-controls")===id){open(b,false);b.focus();}});});});
+  if(tog){
+    function set(on){document.body.classList.toggle("bd-off",!on);tog.setAttribute("data-on",String(on));
+      tog.textContent=on?"Hide English guides":"Show English guides";if(!on)chips.forEach(function(b){open(b,false);});}
+    var v=true;try{v=localStorage.getItem(K)!=="0";}catch(e){}
+    set(v);
+    tog.addEventListener("click",function(){var on=tog.getAttribute("data-on")!=="true";set(on);try{localStorage.setItem(K,on?"1":"0");}catch(e){}});
+  }
+  /* key words wider than the word column put their meaning on the next line, in the meanings column; measured when a
+     panel opens, when the fonts arrive and when the window changes size */
+  var gl=document.querySelectorAll(".bd-gloss dt");
+  function fit(dt){var m=parseFloat(getComputedStyle(dt).minWidth)||0,w=dt.getBoundingClientRect().width;
+    if(w>0)dt.parentNode.classList.toggle("wrap",w>m+1);}
+  if(window.ResizeObserver){var ro=new ResizeObserver(function(es){es.forEach(function(e){fit(e.target);});});
+    gl.forEach(function(d){ro.observe(d);});}else gl.forEach(fit);
 })();
 </script>
 <script id="ux-nav-js">

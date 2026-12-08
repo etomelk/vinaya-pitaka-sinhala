@@ -117,6 +117,14 @@ below).
   upaneti is “puts to use”, āpadāsu “in emergencies (āpadāsu)”, and a saṅghādisesa after admonition falls “at the
   end of the announcement (kammavācāpariyosāne)”. A `pali` value cannot end on a word fused with “ti/nti”
   (“pācittiya’’nti”): rule quotations stop at the verb. Next: pages 4–6.
+- **Bhikkhunīvibhaṅga: guides, pages 4–6 done 2026-12-08** (autopilot): 30 guides, one per rule (the Lasuṇa-,
+  Andhakāra- and Naggavagga, §793–931; 56 of the book's 125), drafted by four agents and reviewed by four fresh ones
+  (about 60 changes, all narrowings). Three part names changed where the rule's own words differ: page 4 g2 “… in
+  the sambādha” (§800 defines it as both armpits and the muttakaraṇa), g8 “over a wall (kuṭṭa) or an enclosing wall
+  (pākāra)”, page 5 g7 “Sitting or lying on bedding spread …” (the pācittiya falls on sitting or lying down, §866).
+  In the guides a sentence without a subject stays so (“Ordered once, even much is thrown: a pācittiya”, §826, 830),
+  and an occasion opens “The Blessed One is staying at Sāvatthī, in the Jeta Grove.” (the story itself is not
+  placed there). CST-020–024 logged (misprints in `vin02m1`). Next: pages 7–9.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -283,6 +291,6 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
 ## Next
 
 1. The owner merges `autopilot` into `main` when he wants its pages published.
-2. The autopilot: the Bhikkhunīvibhaṅga's guides (pages 1–3 have theirs; pages 4–15 to come), then its maps, and on
+2. The autopilot: the Bhikkhunīvibhaṅga's guides (pages 1–6 have theirs; pages 7–15 to come), then its maps, and on
    through the sets.
-3. Source errors waiting: CST-001–019, TLK-001–003.
+3. Source errors waiting: CST-001–024, TLK-001–003.

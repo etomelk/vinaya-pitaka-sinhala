@@ -497,3 +497,72 @@ samanubhaṭṭhā” as one word (it may be “thullanandā bhikkhunī saṅghe
 **For the owner.** Nothing to decide. The maps are still page 1's.
 
 **Next.** `bhi`, step `guides`, part 2: pages 4–6 (30 guides); then pages 7–9, 10–11 (23), 12–15 (16); then the maps.
+
+## 2026-12-08 — Bhikkhunīvibhaṅga: guides, part 2 (30 guides, pages 4–6)
+
+**Sources.** tipitaka-xml 6e7f625, tipitaka.lk 8961e64 (unchanged). The data of all 15 pages regenerated: no change.
+
+**Built.** 30 study guides, one per rule: page 4 (the Lasuṇavagga, §793–837), page 5 (the Andhakāravagga, §838–882)
+and page 6 (the Naggavagga, §883–931), `data/breakdowns/bhi/4`–`6/g1`–`g10.json`, all `reviewed: true`; 56 of the
+book's 125 guides are done. Drafted by four agents from `docs/GUIDE_BRIEF.md` against the reviewed guides of pages
+2–3, each reading its rules' whole Pāli and the dictionary lists; each file passed `bd_vin.py checkfile`. 6–10
+items, 5–6 flow steps and 8–14 glossary words a guide; no compare tables, no `readings`.
+
+**Independent reviews** (four fresh agents, `docs/REVIEW_BRIEF.md`, each reading the whole Pāli of its rules; none
+found an offence assigned to the wrong act; every change read by the lead):
+- Page 4 g1–g7, 7 changes: g3 “The matter is told to the bhikkhunīs” (§802 names no subject), the glossary's
+  sampadussati dropped (the dictionary's only sense, “corrupts”, misleads here); g5 glossary dhovana “washing” for
+  dhovanā “(an instrument) for washing”; g6 “throws the drinking-water cup down on his head and gives him a blow
+  with the fan” for “empties the water cup over his head and strikes him” (§815, three places), bhattavissagga
+  dropped from the glossary.
+- Page 4 g8–g10 and page 5 g1–g4, about 25 changes: g8 and g9 give §826/§830's third sentence alike and without a
+  subject (“Ordered once, even much is thrown: a pācittiya”; g9 had supplied one in square brackets, g8's flow and
+  inShort had left the sentence out); g9's inShort keeps §830's grading apart from §831's (“throws or has thrown”: a
+  pācittiya under all three perceptions); g9 “after asking the owners and giving them notice (āpucchitvā
+  apaloketvā)” for “getting their leave”; g10 “paṭipathaṃ gacchantī” by the dictionary's sense with the Pāli beside
+  it, and an inShort rewritten to §836's own steps; pages 4–5, five occasions: “The Blessed One is staying at
+  Sāvatthī, in the Jeta Grove.” as a sentence of its own (the drafts had placed the story in the Jeta Grove); 5 g2
+  “only” removed (§842 does not say it); 5 g4 the dukkaṭa “for her who is leaving the range of sight or of hearing”
+  (§852) was missing from the inShort, and its non-offences added.
+- Page 5 g5–g10 and page 6 g1–g2, 15 changes: 5 g6 a supplied word in brackets removed (§861); 5 g7 inShort
+  “bedding she has spread or had spread”; 5 g8 a sentence of comment removed and the inShort brought to §871's own
+  word (aññathā, “otherwise”); 5 g9 Caṇḍakāḷī's oath in the indicative, as the Pāli has it for herself (§874),
+  “the meaning (attha)”; 6 g1 “not clothed (anivatthā) or not covered (apārutā)” (the text names no lower or upper
+  garment), “both aims will be gained”; 6 g2 appamāṇikāyo “not made to a measure”; pallaṅka's glossary meaning
+  trimmed of “meditation posture”.
+- Page 6 g3–g10, 13 changes: g6 and g9 “having shown a benefit, she prevents (nivāreti)” (no object in the text);
+  g6 “at that time the family's house burns” (no sequence in §907); g7 and g10 “perceiving it as legitimate” for
+  “knowing it to be”; g8 “able (paṭṭā) to give a Dhamma talk”; g9's inShort in §923's own terms with its no-offence
+  case; g10 the act's wording of §926 given in full (“should be silent”, not “is silent”).
+- The lead, after reading §799–800, §825–826, §831–832, §837, §852, §865–866, §916, §923 and the reviewers' doubts:
+  three part names changed in `data/divisions/bhi.json` (and the guides' `titleEnglish` with them): page 4 g2
+  “Having hair removed in the sambādha” (was “in the private parts”: §800 defines sambādha as both armpits and the
+  muttakaraṇa); page 4 g8 “… over a wall (kuṭṭa) or an enclosing wall (pākāra)” (was “wall or fence”: §826 gives
+  three kinds of each, of brick, stone and wood), and its rule item to match; page 5 g7 “Sitting or lying on bedding
+  spread in a family's house at the wrong time without asking the owners” (was “Spreading bedding …”: the pācittiya
+  falls on sitting or lying down, §866).
+- Left as readings, for the owner if he wishes: §793 “one feather at a time” (or “a feather to each”); §804
+  talaghātaka and §899 saṅghāṭicāra, whose glossary meanings are the dictionary's while the items give the rule's
+  own definitions; §806 the present-tense question told in the past; §832 three non-offences (CST's punctuation
+  would also allow two) and §853 two (could be one); §856, 861 pallaṅka left in Pāli (“cross-legged sitting
+  position” or “couch”); §878 attha as “meaning” (or “benefit”); §916 “able (paṭṭā)” is our rendering (the
+  dictionary list has no fitting sense), and the five kinds of “performers” are named by the dictionary's uncertain
+  meanings; §922 “vācā bhinnā hoti” as “the words have been spoken”; §909 “pacchimaṃ” as “at the least”; the
+  summary of page 4 (`src/bhi/vagga-4.json`) still says “three on the private parts”.
+
+**Checks.** `bd_vin.py check bhi` 0 problems (56 guides; 69 units pending under `guides_in_progress`); `check_site`
+BAD 0 (20 pages); `plant_test --pages=bhi:4,bhi:5,bhi:6` 33 of 33 planted errors caught; Playwright, pages 4, 5 and
+6 at 1280 and 390 px with every guide opened (10 panels each): no horizontal overflow; page 5's first guide looked
+at on a phone.
+
+**New source errors** (all in `vin02m1`, each counted once in the file; shown on the pages as given):
+CST-020 §848 “tiracchāgatamanussaviggahena” (§840, 844, 852 “tiracchānagata-”); CST-021 §875, the rule,
+“pācittiyya”; CST-022 §869 “sakkacaṃ upaṭṭheti” (“sakkaccaṃ” twice in the same paragraph); CST-023 §913
+“Dhammikonāma” as one word (§929 “Dhammiko nāma”); CST-024 §931 “anisaṃsaṃ” (§910, 915, 924 “ānisaṃsaṃ”).
+Noticed and not logged: §795 “‘‘Khādissāmīti paṭiggaṇhā’’ti”, the closing quotation mark inside the verb (the same
+form stands four times in the file); §810 two quotation marks missing or unpaired; §866 “vessakulaṃ suddakulaṃ” and
+§832 “… chaḍḍeti sāmike …” without a comma; §828 “bhikkhunūpassayaṃ” beside §824 “bhikkhunupassayaṃ”.
+
+**For the owner.** Nothing to decide. The maps are still page 1's.
+
+**Next.** `bhi`, step `guides`, part 3: pages 7–9 (30 guides); then pages 10–11 (23), 12–15 (16); then the maps.
