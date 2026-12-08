@@ -1280,3 +1280,63 @@ the formula of the specified kinds.
 
 **Next.** `pct`, step `guides`, part 2: pages 3–5 (30 guides); then 6–8 (32: one run may take 30, so pages 6–7 and
 8 with 9), 9–12; then the maps.
+
+## 2026-12-08 — Pācittiyapāḷi (`pct`): guides, part 2 (30 guides, pages 3–5)
+
+**Sources.** tipitaka-xml a397b37, tipitaka.lk ff1c05c (a newer head than 8961e64; the shallow clone has no history
+between them), pitaka.lk-archive 59271ad; the data of bhi 1–15 and pct 1–12 regenerated at the start: no change.
+
+**Built.** 30 study guides, `reviewed: true`: page 3 (`data/breakdowns/pct/3/g1`–`g10.json`, the Ovādavagga,
+§144–202), page 4 (`4/g1`–`g10`, the Bhojanavagga, §203–268), page 5 (`5/g1`–`g10`, the Acelakavagga, §269–325).
+Drafted by five agents from `docs/GUIDE_BRIEF.md` (private scratch directories; parallel rules to one agent: page 3
+g10 with page 5 g4–g5, page 4 g2–g3, g7–g8, page 5 g8–g10), each reading the whole Pāli of its units; each file passed
+`bd_vin.py checkfile`. (A first agent was started with an empty prompt by the lead's mistake; it read the lock, changed
+nothing and stopped.) The lead removed the one `readings` entry drafted (page 4 g10: the four mahāvikatas named from
+another part of the Vinaya; the guides bring nothing in from other rules).
+
+**Independent reviews** (five fresh agents, given the drafters' doubtful points; every change read by the lead):
+- Page 3 g1–g5, 9 changes: g1 §149 “the garudhammas are to be recited” (osāretabbā), the first garudhamma as a duty
+  (“is to bow to …”, kātabbaṃ), “from the third to the seventh” given in short, §147 “a woman who went forth”
+  (pabbajitāya); g2 §153 “rises into the air speaking the udāna …” for “shows wonders”; g3 §158 smoothed; g5 §169
+  “what is or is not”, the Blessed One asks “whether it is true, and whether she is a relative”.
+- Page 3 g6–g10, page 5 g4–g5, 7 changes: g6 inShort the per-stitch pācittiya only for sewing oneself (§177); g7, g8
+  the arranging exchanges paired as the text pairs them (§183, §189); g9 an item's paras 193–194; the three privacy
+  guides' non-offences completed (“standing and not sitting, not seeking privacy, or sitting while occupied with
+  something else”) and worded alike; 5 g5 viññū “of understanding”. §287 two items, §292 the compound: each as its
+  own text.
+- Page 4 g1–g5, 6 changes: g2 “seven further occasions” (§210–216); g2, g3 pāṭipadika “the first day of the
+  fortnight”; g4 inShort the non-offences of §235 completed; g5 “night-time, seven-day and lifelong things … for the
+  sake of food” for “tonics”, its non-offences as §241.
+- Page 4 g6–g10, page 5 g1–g3, 13 changes: g6 the food brought from the relatives' family (§242), “that one tells him”;
+  g8 inShort the lifelong things (§256); g9 the non-offences as §262; g10 maññe “it seems”, §266 ṭhito with the
+  receiver; 5 g2 kalisāsana with no object, the four wishes of §276, the leaving of the range neutral, the dukkaṭas as
+  given twice in §277; 5 g3 anikkhantā added. Two changes undone by the lead: §260 “Fish: what is called aquatic
+  (udaka)” back to the drafter's “Fish is defined too” (the word is doubtful, a variant note
+  stands beside it; not logged), and §263 “sturdy” (thera read as an adjective) dropped: “This bhikkhu is stout (vaṭhara) …”.
+- Page 5 g6–g10, 4 changes: g6 paṭikkamana “dining hall”; g8 the three acts done “each one singly” all dukkaṭa
+  (§315); g10 uyyodhika “battlefield” for “sham fight” (§324 defines it “where fighting is seen”), anīka “unit”.
+  The lead changed g6's divā “late in the day” to “by day (divā)” (DPD has only “by day”).
+- **Two part names changed** (`data/divisions/pct.json` and the guides' `titleEnglish`): page 5 g3 “Sitting down,
+  intruding, in a family with a couple present (sabhojana)” (§281 defines sabhojana by the woman and the man, not by
+  a meal), g10 “Going to a battlefield (uyyodhika), a muster, an array or a review while staying with an army”.
+- Left as readings, for the owner if he wishes: §147 “garudhamma” kept in Pāli (a heavy offence here); §158 “Yampi
+  mayaṃ … ” rendered freely; §164 “na bahukatā” “do not set much store by”; §168 pakatiyā “by habit”; §169 santaṃ vā
+  asantaṃ vā; §222 cittarūpaṃ; §230 the cakes for Kāṇā to take back to her husband (from “kismiṃ viya rittahatthaṃ
+  gantuṃ”); §244 anuccāritakata “not lifted up”; §256 yāvakālika “until midday” (DPD); §274, §302 paṭikkamana “dining
+  hall”; §295 ussāriyittha “taken back”; §310 “ñātakānaṃ pavāritānaṃ” as two cases; page 5 g7's part name (“beyond four
+  months”; the rule's “tato ce uttari” is defined by the invitation's own limits too).
+
+**Checks.** `bd_vin.py check` 0 problems (pct: 54 guides, 53 units pending under `guides_in_progress`); `check_site`
+BAD 0 (34 pages); `plant_test --pages=pct:3,pct:4,pct:5` 33 of 33 planted errors caught; Playwright, pages 3–5 at
+1280 and 390 px with every guide opened: no horizontal overflow.
+
+**New source errors** (logged, not fixed, not reported): CST-059 (§215 a stray “0” after a page-break tag, “Tena 0
+kho”), CST-060 (§230 “rittahattaṃ”), CST-061 (§233 “paṭigaṇheyyā”), CST-062 (§289 “pāsādāya”). Already logged: §165
+(CST-047), §191 (CST-032), §196 (CST-048). Not logged: §260 “Maccho nāma udako” (a variant note beside it; doubtful
+rather than certainly wrong); quotation marks that do not pair (§239, §248, §258, §275); spellings that vary (§150
+bhikkhunīsaṅghaṃ, §183/§189 addha-/aḍḍhayojane, §203/§205/§207 uttari/uttariṃ); §182 a space before a full stop;
+§293 a missing comma.
+
+**For the owner.** Nothing to decide. The Bhikkhunīvibhaṅga still waits for your merge into `main`.
+
+**Next.** `pct`, step `guides`, part 3: pages 6–7 (20 guides); then 8–9 (22), 10–12 (13); then the maps.

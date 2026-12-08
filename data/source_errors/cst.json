@@ -985,6 +985,74 @@
    "status": "waiting",
    "found": "2026-12-08",
    "reported": null
+  },
+  {
+   "id": "CST-059",
+   "cst": "215",
+   "file": "vin02m1.mul.xml",
+   "where": "Pācittiyapāḷi §215 (page 4, Gaṇabhojanasikkhāpada, the occasion of the journey)",
+   "given": "Tena <pb ed=\"M\" n=\"0.0100\" />0 kho pana samayena",
+   "expected": "“Tena kho pana samayena”: a stray “0” after the page-break tag, shown in the text as “Tena 0 kho”.",
+   "note": "Shown on the page as given; not quoted in the guides.",
+   "check": {
+    "count": 1,
+    "text": "Tena <pb ed=\"M\" n=\"0.0100\" />0 kho"
+   },
+   "book": "pct",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-060",
+   "cst": "230",
+   "file": "vin02m1.mul.xml",
+   "where": "Pācittiyapāḷi §230 (page 4, Kāṇamātusikkhāpada, the occasion)",
+   "given": "‘‘kismiṃ viya rittahattaṃ gantu’’nti",
+   "expected": "“rittahatthaṃ”, as the same words read twice more in the paragraph.",
+   "note": "Shown on the page as given; not quoted in the guides.",
+   "check": {
+    "count": 1,
+    "text": "rittahattaṃ gantu"
+   },
+   "book": "pct",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-061",
+   "cst": "233",
+   "file": "vin02m1.mul.xml",
+   "where": "Pācittiyapāḷi §233 (page 4, Kāṇamātusikkhāpada, the word-analysis)",
+   "given": "Tato ce uttari paṭigaṇheyyāti",
+   "expected": "“paṭiggaṇheyyāti”, as the rule in §232 reads.",
+   "note": "Shown on the page as given; not quoted in the guides.",
+   "check": {
+    "count": 1,
+    "text": "paṭigaṇheyyā"
+   },
+   "book": "pct",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
+  },
+  {
+   "id": "CST-062",
+   "cst": "289",
+   "file": "vin02m1.mul.xml",
+   "where": "Pācittiyapāḷi §289 (page 5, Dutiyarahonisajjasikkhāpada, the rebuke)",
+   "given": "appasannānaṃ vā pāsādāya…pe…",
+   "expected": "“pasādāya”, as the stock rebuke reads everywhere else.",
+   "note": "Shown on the page as given; not quoted in the guides.",
+   "check": {
+    "count": 1,
+    "text": "vā pāsādāya"
+   },
+   "book": "pct",
+   "status": "waiting",
+   "found": "2026-12-08",
+   "reported": null
   }
  ]
 }
