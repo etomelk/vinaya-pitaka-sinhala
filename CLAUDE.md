@@ -397,6 +397,13 @@ below).
   overflow at 1280 and 390 px; bhi, pct and prj unchanged. The aligner's flags (one row of thirteen CST paragraphs on
   page 6, §215–227) are listed in `AUTOPILOT_LOG.md`, to be read in the text runs. Next: text setup part 2, the
   commentary (`vin_text` for `vin02a3`).
+- **Cūḷavagga (`cv`): text setup done 2026-12-09** (autopilot, part 2): the commentary, the Cūḷavagga-aṭṭhakathā
+  (`vin02a3`), read by `vin_text.cv_part` for all 14 pages: chapter headings the mūla's; its own section headings
+  ("Tajjanīyakammakathā" …, each closed "… niṭṭhitā.") kept in the text, a label's `rule` the section open at its
+  number; the Samuccayakkhandhaka's pages cut at the first number of each page's range; **102 stands twice** (the
+  second is the label '102#2'); every label carries its citation (“Samantapāsādikā, Cūḷavagga-aṭṭhakathā,
+  Kammakkhandhakavaṇṇanā, Tajjanīyakammakathā §1”); every line of the file but its front matter and chapter headings in
+  exactly one page's part. CST-146 logged. Next: the text of pages 1–5.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -569,5 +576,5 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
    and the Pārājikapāḷi: 22 pages, 109 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
    all 12 pages with guides and maps (finished 2026-12-08); the Pārājikapāḷi (`prj`) is finished (2026-12-09); next
-   the Cūḷavagga (`cv`, text setup part 1 done 2026-12-09), then on through the sets.
-3. Source errors waiting: CST-001–145, TLK-001–009.
+   the Cūḷavagga (`cv`, text setup done 2026-12-09), then on through the sets.
+3. Source errors waiting: CST-001–146, TLK-001–009.

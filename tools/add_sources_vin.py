@@ -32,7 +32,8 @@ COMM_NAME = {'vin01a': 'Samantapāsādikā', 'vin02a1': 'Samantapāsādikā', 'v
              'vin02a3': 'Samantapāsādikā', 'vin02a4': 'Samantapāsādikā'}
 COMM_BOOK = {'bhi': 'Bhikkhunīvibhaṅgavaṇṇanā',
              'pct': 'Bhikkhuvibhaṅgavaṇṇanā',     # its own closing line: "Bhikkhuvibhaṅgavaṇṇanā niṭṭhitā." (vin02a1)
-             'prj': 'Pārājikakaṇḍa-aṭṭhakathā'}   # vin01a's own heading; every prj label carries its citation (vin_text.prj_part)
+             'prj': 'Pārājikakaṇḍa-aṭṭhakathā',   # vin01a's own heading; every prj label carries its citation (vin_text.prj_part)
+             'cv': 'Cūḷavagga-aṭṭhakathā'}        # vin02a3's own heading; every cv label carries its citation (vin_text.cv_part)
 _c = {}
 
 def flat(s):

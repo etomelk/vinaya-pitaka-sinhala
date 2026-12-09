@@ -2464,6 +2464,23 @@
    "status": "waiting",
    "found": "2026-12-08",
    "reported": null
+  },
+  {
+   "id": "CST-146",
+   "book": "cv",
+   "cst": "324",
+   "file": "vin02a3.att.xml",
+   "where": "Samantapāsādikā, Cūḷavagga-aṭṭhakathā, Senāsanakkhandhakavaṇṇanā, the section heading before the comment numbered 324 (page 8)",
+   "given": "Aññatrapaṭibhogapaṭikkhepādikathā",
+   "expected": "Aññatraparibhogapaṭikkhepādikathā, as the section's own closing line reads (“Aññatraparibhogapaṭikkhepādikathā niṭṭhitā.”) and as the mūla's heading over §324 reads (“Aññatraparibhogapaṭikkhepādi”). A reading: the printed edition was not seen.",
+   "note": "Not shown on the pages (the commentary is not shown); tools/vin_text.py CV_SEC_SAME reads the heading and its closing line as one section.",
+   "check": {
+    "count": 1,
+    "text": "Aññatrapaṭibhogapaṭikkhepādikathā"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
   }
  ]
 }

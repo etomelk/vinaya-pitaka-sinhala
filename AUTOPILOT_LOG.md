@@ -2421,3 +2421,42 @@ the row's break, or a passage one edition abridges.
 **For the owner.** Nothing to decide.
 
 **Next.** `cv`, text setup part 2: the commentary (`vin_text.comm_head`/`comm_part` for `vin02a3`), then the text runs.
+
+## 2026-12-09 — Cūḷavagga (`cv`): text setup, part 2 (the commentary)
+
+**Sources.** tipitaka-xml 0b50d33, tipitaka.lk ff1c05c, pitaka.lk-archive 59271ad; the data of bhi 1–15, pct 1–12 and
+prj 1–22 regenerated at the start: no change.
+
+**The commentary.** `vin02a3` heads itself "Cūḷavagga-aṭṭhakathā" (after the Namo line and "Vinayapiṭake"); its twelve
+chapter headings are the mūla's own ("1. Kammakkhandhakaṃ" … "12. Sattasatikakkhandhakaṃ", each found once, in order),
+each chapter closed by "<name>vaṇṇanā niṭṭhitā."; the last stands after "Samantapāsādikāya vinayasaṃvaṇṇanāya" and is
+followed by the book's two verses and "Cūḷavagga-aṭṭhakathā niṭṭhitā." (page 14's 'end'). Inside a chapter it has its
+own section headings ("Tajjanīyakammakathā" …, subheads in the XML), each closed by "<heading> niṭṭhitā."; they are not
+the mūla's headings. The Sukkavissaṭṭhikathā (page 3) holds three others and closes "Sukkavissaṭṭhikathā ca
+niṭṭhitā."; "Iti sabbākārena paccayabhājanīyakathā niṭṭhitā." (page 8) closes no heading. Its numbers are the mūla's
+(one range, "186-187"); every label's numbers were checked to be CST unit labels of its page. **102 stands twice** in
+the Samuccayakkhandhaka: first over a long account of parivāsa and mānatta (2,741 words), then again ("Idāni yā tāva
+ayaṃ paṭicchannāya ekissā āpattiyā vasena pāḷi vuttā, sā uttānatthāva."): the second is the label '102#2' (cited
+"… §102 (the second comment so numbered)"); not logged as an error, the edition numbers by the mūla paragraph commented
+on.
+
+**`vin_text.cv_part`** (`comm_part('cv', n)`): a page's part is its chapter's text, the Samuccayakkhandhaka's three pages
+cut at the first number of each page's range with the section headings standing straight before it (page 3 §97–125
+with '102#2'; page 4 §134–156; page 5 §160–184); labels 'intro', the numbers, 'end'; each label's 'rule' is the
+section heading open at its number (the innermost), and each carries its citation ("Samantapāsādikā,
+Cūḷavagga-aṭṭhakathā, Kammakkhandhakavaṇṇanā, Tajjanīyakammakathā §1"). It stops on a section left open, a closing
+line with no open heading, a number twice (but 102), out of order or outside the page. Checked by script: every
+non-blank line of the file but the three lines of front matter and the twelve chapter headings stands in exactly one
+page's part. `comm_head('cv')` is the mūla's heading; `add_sources_vin.COMM_BOOK['cv']`. A trial `--dry` of quotes on
+'102#2' and page 14's 'end' gave the passages and citations as above (not committed). bhi, pct and prj quotes:
+`add_sources_vin --check` "every quote is copied exactly".
+
+**Checks.** `check_site` BAD 0 (63 pages); `plant_test` 11 of 11 (bhi 1).
+
+**New source errors.** CST-146 (vin02a3, the section heading "Aññatrapaṭibhogapaṭikkhepādikathā" for
+"Aññatraparibhoga-", as its own closing line and the mūla's heading over §324 read; `CV_SEC_SAME` reads them as one
+section).
+
+**For the owner.** Nothing to decide.
+
+**Next.** `cv`, text part 1: pages 1–5 (page 1, 13,675 words, counts as two).
