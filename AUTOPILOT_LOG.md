@@ -2905,3 +2905,48 @@ were already logged by the hand-written parts' run (CST-155–160, 163: §297 �
 **For the owner.** Nothing to decide.
 
 **Next.** `cv`, guides, part 5: page 9 g15 and pages 10–12 (30 guides).
+
+## 2026-12-09 — Cūḷavagga (`cv`): guides, part 5 (page 9 g15, pages 10–12)
+
+**Sources.** tipitaka-xml 0b50d33, tipitaka.lk ff1c05c, pitaka.lk-archive 59271ad (as the last run); the data of bhi
+1–15, pct 1–12, prj 1–22 and cv 1–14 regenerated at the start: no change.
+
+**Built.** 30 guides: page 9 g15 (§355, Upāli's questions on who is doomed), page 10 g1–g11 (the Vattakkhandhaka,
+§356–382), page 11 g1–g7 (the Pātimokkhaṭṭhapanakkhandhaka, §383–401), page 12 g1–g11 (the Bhikkhunikkhandhaka,
+§402–436); 140 of the book's 150. Drafted by seven agents (private scratch directories; the four parallel sets of
+duties, page 10 g8–g11, from one template) and reviewed by five fresh ones (`docs/REVIEW_BRIEF.md`; about 110 changes,
+all narrowings, corrections or harmonisations), every file passing `bd_vin.py checkfile`.
+- Part names changed (guide and `data/divisions/cv.json`) to what the units hold, as the reviewers proposed: 12 g5
+  “Muddy water and exposure, and the exhortation” (§411 opens with them); 12 g6 “Accepting the exhortation, bhikkhunīs’
+  dress and ornaments, and the requisites of the dying” (§414–415, §419).
+- Reviewers' main changes, read by the lead: the book's settled wordings applied (niyassa “dependence”, lomaṃ pāteti
+  “is subdued”, netthāraṃ vattati “works for his release”, sammannati “appoints” of an appointed bhikkhu or bhikkhunī);
+  12 g5 §411: a dukkaṭa only where the text prints one (splashing with muddy water; in the exposure list only
+  “Yo sampayojeyya”), read in the Pāli; 9 g15 §355: the doomed cases as the text lists them, the bracketed case
+  included, no count; 10 g8–g11: the shared passages worded as g6, anabhirati “vūpakāsetabbo” (masculine, §376, 378,
+  382) “is to take him away”, §380's feminine “vūpakāsetabbā” “is to remove it”; 11 g3 §386 a `pali` value shortened
+  to “Yo suṇeyya, āpatti dukkaṭassa” (the old one lacked its “Na”); 11 g5 harmonised with g3–g4; 12 g1 Ānanda asks for
+  women's going forth, the four fruits named; 12 g2 sampanne “flourishing”, not “ripe”; 12 g7 §421 no longer says who
+  receives the bhikkhunīs' stored food (see CST-192); 12 g6 a `pali` value removed from a table cell it did not fit.
+- The lead: 12 g9 §426 “keep back all but eight” → “keep to seniority for eight bhikkhunīs only (aṭṭheva)”, as the
+  Pāli; the formal posture ukkuṭikaṃ nisīditvā is “squats” in 12 g8 and g9, as in 12 g4–g5 and page 1 (the reviewers'
+  “on tiptoe” is the Sekhiyas' ukkuṭikā; the review brief had given it too widely).
+- Left as drafted: words of unclear sense in Pāli (saguṇaṃ katvā, pādakathalika, ubbhajitvā, uhatā, masāragalla,
+  kammappatta, aṭṭhilla, mahāraṅga …); §367 “Kenajja, bhante, yuttaṃ?” untranslated; §376/§380 uddisitabbo,
+  paripucchitabbo in Pāli; §413 “pāsādikena bhikkhunisaṅgho sampādetu” rendered with the Pāli beside it; §431 “na
+  sammati” “does not work out”.
+
+**Checks.** Every file `bd_vin.py checkfile` ok; `bd_vin.py check` 0 problems. `check_site` BAD 0 (78 pages).
+`plant_test --pages=cv:10,cv:12`: **21 of 21** caught. Playwright, page 12 with guide g6 open at 1280 and 390 px: no
+horizontal overflow.
+
+**New source errors.** CST-185 (§364 “nisīditabba.”), CST-186 (§364 “piṇḍipāto”), CST-187 (§368 “Sace kaṭacchu vā”),
+CST-188 (§380 “pamajitvā”), CST-189 (§399 “Saṃviñjati”), CST-190 (§402 “mahapajāpati”), CST-191 (§403 “sāvassā. Hotu
+upasampadā.”), CST-192 (§421 the main text “bhikkhūhi bhikkhunīhi” the same as its variant note, against the
+bhikkhus' clause), each counted in the XML. Already logged: §356 “pānīyenipi”, §358 “kiraṃ”, §385 “sannipūtitvā”. Not
+logged: §385 “arahataphala-” (a spelling), §401 “katīhākārehi”, §366 “paññāpessāmi”, §370 “paripphositvā
+pariphositvā”, §413 “bhikkhunīsaṅgho”, §393 a missing full stop.
+
+**For the owner.** Nothing to decide.
+
+**Next.** `cv`, guides, part 6: pages 13–14 (10 guides); then `guides_in_progress` removed and the maps.

@@ -1,0 +1,102 @@
+{
+ "id": "11-g7",
+ "book": "cv",
+ "page": 11,
+ "section": "g7",
+ "paras": ["400", "401"],
+ "title": "9. Codakenaupaṭṭhāpetabbadhammā",
+ "titleEnglish": "What an accuser should establish, and accuser and accused",
+ "reviewed": true,
+ "mainIdea": "Upāli's further questions. An accuser should establish five things in himself before accusing: to speak at the right time, of what is true, gently, of what is beneficial, with a mind of loving-kindness (§400). Remorse is to be raised in an accuser who accuses not in accordance with the Dhamma, and non-remorse in one accused not in accordance with the Dhamma; non-remorse in an accuser in accordance with the Dhamma, and remorse in one accused in accordance with it, each in five ways. An accuser should keep five things in mind; the accused should stand firm in two: truth and the unshakeable (§401).",
+ "items": [
+  {
+   "text": "An accuser who wishes to accuse another should establish five things in himself: “I will speak at the right time, not at the wrong time; of what is true, not of what is untrue; gently, not harshly; of what is beneficial, not of what is not beneficial; with a mind of loving-kindness, not with anger inside.”",
+   "pali": "kālena vakkhāmi, no akālena; bhūtena vakkhāmi, no abhūtena; saṇhena vakkhāmi, no pharusena",
+   "paras": "400"
+  },
+  {
+   "text": "In a bhikkhu who accuses not in accordance with the Dhamma, remorse is to be raised in five ways: “You accused at the wrong time, not at the right time; of what is untrue; harshly; of what is not beneficial; with anger inside, not with a mind of loving-kindness: enough for your remorse.”",
+   "pali": "akālenāyasmā codesi, no kālena, alaṃ te vippaṭisārāya",
+   "paras": "401"
+  },
+  {
+   "text": "Why? So that another bhikkhu too would not think one should accuse of what is untrue.",
+   "pali": "Yathā na aññopi bhikkhu abhūtena codetabbaṃ maññeyyā",
+   "paras": "401"
+  },
+  {
+   "text": "In a bhikkhu accused not in accordance with the Dhamma, non-remorse is to be raised in five ways: “You were accused at the wrong time …, with anger inside: enough for your non-remorse.”",
+   "pali": "akālenāyasmā cudito, no kālena, alaṃ te avippaṭisārāya",
+   "paras": "401"
+  },
+  {
+   "text": "In a bhikkhu who accuses in accordance with the Dhamma, non-remorse is to be raised in five ways: “You accused at the right time, of what is true, gently, of what is beneficial, with a mind of loving-kindness: enough for your non-remorse.” Why? So that another bhikkhu too would think one should accuse of what is true.",
+   "pali": "Yathā aññopi bhikkhu bhūtena codetabbaṃ maññeyyā",
+   "paras": "401"
+  },
+  {
+   "text": "In a bhikkhu accused in accordance with the Dhamma, remorse is to be raised in five ways: “You were accused at the right time …, with a mind of loving-kindness: enough for your remorse.”",
+   "pali": "kālenāyasmā cudito, no akālena, alaṃ te vippaṭisārāya",
+   "paras": "401"
+  },
+  {
+   "text": "An accuser should keep five things in mind before accusing: compassion, seeking welfare, sympathy, rehabilitation from offences, and giving the Vinaya first place.",
+   "pali": "kāruññatā, hitesitā, anukampitā",
+   "paras": "401"
+  },
+  {
+   "text": "In how many things should the accused stand firm? In two: in truth and in the unshakeable. The second recitation section (bhāṇavāra) ends.",
+   "pali": "Cuditenupāli, bhikkhunā dvīsu dhammesu patiṭṭhātabbaṃ",
+   "paras": "401"
+  }
+ ],
+ "compare": {
+  "columns": ["Who", "What is to be raised"],
+  "rows": [
+   {"label": "§401", "cells": [{"text": "accuser not in accordance with the Dhamma", "pali": "Adhammacodakassa"}, {"text": "remorse", "pali": "vippaṭisāro upadahātabbo"}]},
+   {"label": "§401", "cells": [{"text": "accused not in accordance with the Dhamma", "pali": "Adhammacuditassa"}, {"text": "non-remorse", "pali": "avippaṭisāro upadahātabbo"}]},
+   {"label": "§401", "cells": [{"text": "accuser in accordance with the Dhamma", "pali": "Dhammacodakassa"}, {"text": "non-remorse"}]},
+   {"label": "§401", "cells": [{"text": "accused in accordance with the Dhamma", "pali": "Dhammacuditassa"}, {"text": "remorse"}]}
+  ]
+ },
+ "flow": [
+  {
+   "step": "Five to establish",
+   "text": "Right time, truth, gentleness, benefit, loving-kindness (§400).",
+   "pali": "pañca dhamme ajjhattaṃ upaṭṭhāpetvā paro codetabbo"
+  },
+  {
+   "step": "Remorse and non-remorse",
+   "text": "Raised in accuser and accused by the same five, as the accusation was or was not in accordance with the Dhamma (§401).",
+   "pali": "pañcahākārehi vippaṭisāro upadahātabbo"
+  },
+  {
+   "step": "Five to keep in mind",
+   "text": "Compassion, seeking welfare, sympathy, rehabilitation from offences, the Vinaya first (§401).",
+   "pali": "pañca dhamme ajjhattaṃ manasi karitvā paro codetabbo"
+  },
+  {
+   "step": "The accused",
+   "text": "Stands firm in truth and the unshakeable (§401).",
+   "pali": "sacce ca akuppe"
+  }
+ ],
+ "glossary": [
+  {"pali": "codaka", "meaning": "accuser"},
+  {"pali": "cudita", "meaning": "accused"},
+  {"pali": "saṇha", "meaning": "(of speech) gentle; smooth"},
+  {"pali": "pharusa", "meaning": "(of speech) harsh"},
+  {"pali": "atthasaṃhita", "meaning": "beneficial"},
+  {"pali": "dosantara", "meaning": "with anger inside"},
+  {"pali": "vippaṭisāra", "meaning": "remorse"},
+  {"pali": "avippaṭisāra", "meaning": "non-remorse"},
+  {"pali": "adhammacodaka", "meaning": "accuser not in accordance with the Dhamma"},
+  {"pali": "dhammacudita", "meaning": "accused in accordance with the Dhamma"},
+  {"pali": "kāruññatā", "meaning": "compassion"},
+  {"pali": "hitesitā", "meaning": "seeking welfare"},
+  {"pali": "āpattivuṭṭhānatā", "meaning": "rehabilitation from offences"},
+  {"pali": "vinayapurekkhāratā", "meaning": "giving the Vinaya first place"},
+  {"pali": "akuppa", "meaning": "unshakeable"}
+ ],
+ "inShort": "An accuser speaks at the right time, of what is true, gently, of what is beneficial and with loving-kindness, and keeps in mind compassion, welfare, sympathy, rehabilitation and the Vinaya. One who accuses wrongly, and one rightly accused, are to be brought to remorse; one wrongly accused, and one who accuses rightly, to non-remorse. The accused stands firm in truth and the unshakeable."
+}

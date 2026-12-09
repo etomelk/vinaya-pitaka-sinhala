@@ -470,6 +470,11 @@ below).
   drafted by six agents and reviewed by five fresh ones; ten part names fitted to what their units hold. caya is
   “facing”, sammannati “honours (with requisites)”, “not to be kept back from the order of seniority”; building and
   furniture words of unclear sense stay in Pāli. CST-182–184 logged. Next: page 9 g15, pages 10–12.
+- **Cūḷavagga (`cv`): guides, page 9 g15 and pages 10–12 done 2026-12-09** (autopilot): 30 guides (Upāli's last
+  questions, the Vatta-, Pātimokkhaṭṭhapana- and Bhikkhunikkhandhaka; 140 of 150), drafted by seven agents and reviewed
+  by five fresh ones; two part names fitted to their units (page 12 g5, g6). The formal posture ukkuṭikaṃ nisīditvā is
+  “squats” (the Sekhiyas' ukkuṭikā “on tiptoe”); sammannati of an appointed person “appoints”. CST-185–192 logged.
+  Next: pages 13–14.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -643,4 +648,4 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
    all 12 pages with guides and maps (finished 2026-12-08); the Pārājikapāḷi (`prj`) is finished (2026-12-09); next
    the Cūḷavagga (`cv`, text done 2026-12-09; its English parts, guides and maps next), then on through the sets.
-3. Source errors waiting: CST-001–184, TLK-001–009.
+3. Source errors waiting: CST-001–192, TLK-001–009.

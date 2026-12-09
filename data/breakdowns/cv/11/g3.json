@@ -1,0 +1,278 @@
+{
+ "id": "11-g3",
+ "book": "cv",
+ "page": 11,
+ "section": "g3",
+ "paras": [
+  "386",
+  "387"
+ ],
+ "title": "4. Pātimokkhasavanāraho",
+ "titleEnglish": "Who may hear the pātimokkha, and suspending it validly and invalidly",
+ "reviewed": true,
+ "mainIdea": "The Blessed One will no longer hold the uposatha or recite the pātimokkha: the bhikkhus are to do so. One with an offence is not to listen to the pātimokkha (a dukkaṭa), and his pātimokkha may be suspended by a formal statement in the Saṅgha. When the group of six suspend it for pure bhikkhus without grounds, suspending it so is made a dukkaṭa (§386). The Blessed One then sets out the ways of suspending the pātimokkha, one to ten, each invalid way beside a valid one (§387).",
+ "items": [
+  {
+   "text": "From now on the Blessed One will not do the uposatha or recite the pātimokkha; from now on the bhikkhus are to do the uposatha and recite the pātimokkha. It is impossible, there is no occasion, that the Tathāgata should do the uposatha and recite the pātimokkha with an impure assembly.",
+   "pali": "Tumhevadāni, bhikkhave, ito paraṃ uposathaṃ kareyyātha, pātimokkhaṃ uddiseyyātha",
+   "paras": "386"
+  },
+  {
+   "text": "The pātimokkha is not to be listened to by one with an offence; whoever listens, a dukkaṭa.",
+   "pali": "Yo suṇeyya, āpatti dukkaṭassa",
+   "paras": "386"
+  },
+  {
+   "text": "The Blessed One allows the pātimokkha to be suspended for one with an offence who listens to it. It is to be done thus: on the uposatha day, the fourteenth or the fifteenth, with that person present, it is to be stated in the midst of the Saṅgha: “Let the Saṅgha hear me, venerable sirs. Such-and-such a person has an offence; I suspend the pātimokkha for him; the pātimokkha is not to be recited in his presence.” The pātimokkha is suspended.",
+   "pali": "Itthannāmo puggalo sāpattiko, tassa pātimokkhaṃ ṭhapemi",
+   "paras": "386"
+  },
+  {
+   "text": "The group of six bhikkhus, thinking “nobody knows about us”, listen to the pātimokkha while they have offences. Elder bhikkhus who know the minds of others tell the bhikkhus, and the group of six hear of it.",
+   "pali": "Therā bhikkhū paracittaviduno bhikkhūnaṃ ārocenti",
+   "paras": "386"
+  },
+  {
+   "text": "Thinking that the well-behaved bhikkhus would suspend the pātimokkha against them first, the group of six beforehand suspend the pātimokkha for pure bhikkhus without offence, without grounds and without reason. The bhikkhus of few wishes complain; the matter is told to the Blessed One, who rebukes them.",
+   "pali": "paṭikacceva suddhānaṃ bhikkhūnaṃ anāpattikānaṃ avatthusmiṃ akāraṇe pātimokkhaṃ ṭhapenti",
+   "paras": "386"
+  },
+  {
+   "text": "The pātimokkha is not to be suspended for pure bhikkhus without offence, without grounds and without reason; whoever suspends it, a dukkaṭa.",
+   "pali": "na, bhikkhave, suddhānaṃ bhikkhūnaṃ anāpattikānaṃ avatthusmiṃ akāraṇe pātimokkhaṃ ṭhapetabbaṃ. Yo ṭhapeyya, āpatti dukkaṭassa",
+   "paras": "386"
+  },
+  {
+   "text": "There is one invalid suspension of the pātimokkha and one valid, and so on to ten invalid and ten valid (see the table).",
+   "pali": "Ekaṃ, bhikkhave, adhammikaṃ pātimokkhaṭṭhapanaṃ",
+   "paras": "387"
+  },
+  {
+   "text": "From one to nine, an invalid suspension is made on account of a groundless failure or offence, a valid one on account of a grounded one. In the sixes, eights and nines each failure is taken as not done (akatāya) and done (katāya), and in the nines also as done and not done (katākatāya).",
+   "pali": "Amūlikāya sīlavipattiyā pātimokkhaṃ ṭhapeti – idaṃ ekaṃ adhammikaṃ pātimokkhaṭṭhapanaṃ",
+   "paras": "387"
+  },
+  {
+   "text": "The ten invalid suspensions: no one guilty of a pārājika is sitting in that assembly, and no talk about a pārājika is left unfinished; no one who has renounced the training is sitting there, and no talk about renouncing it is unfinished; one joins in a valid concord, does not take back a valid concord, and no talk about taking it back is unfinished; one is not seen, heard or suspected of failure in virtue, of failure in conduct, or of failure in view.",
+   "pali": "Na pārājiko tassaṃ parisāyaṃ nisinno hoti, na pārājikakathā vippakatā hoti",
+   "paras": "387"
+  },
+  {
+   "text": "The ten valid suspensions are the same ten the other way: one guilty of a pārājika is sitting in that assembly, talk about a pārājika is unfinished, and so on, to: one is seen, heard or suspected of failure in view.",
+   "pali": "Pārājiko tassaṃ parisāyaṃ nisinno hoti, pārājikakathā vippakatā hoti",
+   "paras": "387"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Number",
+   "Each way made on account of (groundless: invalid; grounded: valid)"
+  ],
+  "rows": [
+   {
+    "label": "One",
+    "cells": [
+     {
+      "text": "one"
+     },
+     {
+      "text": "failure in virtue",
+      "pali": "sīlavipattiyā"
+     }
+    ]
+   },
+   {
+    "label": "Two",
+    "cells": [
+     {
+      "text": "two"
+     },
+     {
+      "text": "failure in virtue, failure in conduct",
+      "pali": "ācāravipattiyā"
+     }
+    ]
+   },
+   {
+    "label": "Three",
+    "cells": [
+     {
+      "text": "three"
+     },
+     {
+      "text": "failure in virtue, in conduct, in view",
+      "pali": "diṭṭhivipattiyā"
+     }
+    ]
+   },
+   {
+    "label": "Four",
+    "cells": [
+     {
+      "text": "four"
+     },
+     {
+      "text": "failure in virtue, in conduct, in view, in livelihood",
+      "pali": "ājīvavipattiyā"
+     }
+    ]
+   },
+   {
+    "label": "Five",
+    "cells": [
+     {
+      "text": "five"
+     },
+     {
+      "text": "a pārājika, saṅghādisesa, pācittiya, pāṭidesanīya, dukkaṭa (in short)",
+      "pali": "amūlakena pārājikena"
+     }
+    ]
+   },
+   {
+    "label": "Six",
+    "cells": [
+     {
+      "text": "six"
+     },
+     {
+      "text": "failure in virtue, in conduct, in view, each not done and done",
+      "pali": "akatāya"
+     }
+    ]
+   },
+   {
+    "label": "Seven",
+    "cells": [
+     {
+      "text": "seven"
+     },
+     {
+      "text": "a pārājika, saṅghādisesa, thullaccaya, pācittiya, pāṭidesanīya, dukkaṭa, dubbhāsita",
+      "pali": "thullaccayena pācittiyena pāṭidesanīyena dukkaṭena dubbhāsitena"
+     }
+    ]
+   },
+   {
+    "label": "Eight",
+    "cells": [
+     {
+      "text": "eight"
+     },
+     {
+      "text": "failure in virtue, in conduct, in view, in livelihood, each not done and done"
+     }
+    ]
+   },
+   {
+    "label": "Nine",
+    "cells": [
+     {
+      "text": "nine"
+     },
+     {
+      "text": "failure in virtue, in conduct, in view, each not done, done, and done and not done",
+      "pali": "katākatāya"
+     }
+    ]
+   },
+   {
+    "label": "Ten",
+    "cells": [
+     {
+      "text": "ten"
+     },
+     {
+      "text": "the ten matters of the assembly (a pārājika, renouncing the training, concord, the three failures seen, heard or suspected): where they are not, invalid; where they are, valid",
+      "pali": "diṭṭhasutaparisaṅkito"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Handed over",
+   "text": "The bhikkhus are to hold the uposatha and recite the pātimokkha themselves (§386).",
+   "pali": "nadānāhaṃ, bhikkhave, ito paraṃ uposathaṃ karissāmi"
+  },
+  {
+   "step": "One with an offence",
+   "text": "He is not to listen (dukkaṭa); the pātimokkha may be suspended for him in his presence (§386).",
+   "pali": "Anujānāmi, bhikkhave, yo sāpattiko pātimokkhaṃ suṇāti, tassa pātimokkhaṃ ṭhapetuṃ"
+  },
+  {
+   "step": "Misuse",
+   "text": "Suspending it for pure bhikkhus without grounds: a dukkaṭa (§386).",
+   "pali": "avatthusmiṃ akāraṇe pātimokkhaṃ ṭhapetabbaṃ"
+  },
+  {
+   "step": "Invalid and valid",
+   "text": "One to ten ways each, groundless against grounded, and the ten matters of the assembly (§387).",
+   "pali": "dasa adhammikāni pātimokkhaṭṭhapanāni, dasa dhammikāni"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "sāpattika",
+   "meaning": "having an offence"
+  },
+  {
+   "pali": "pātimokkhaṭṭhapana",
+   "meaning": "suspending the pātimokkha"
+  },
+  {
+   "pali": "anavakāsa",
+   "meaning": "impossibility; no occasion"
+  },
+  {
+   "pali": "paracittavidū",
+   "meaning": "who know the minds of others"
+  },
+  {
+   "pali": "pesala",
+   "meaning": "well-behaved"
+  },
+  {
+   "pali": "avatthu",
+   "meaning": "without grounds"
+  },
+  {
+   "pali": "dhammika",
+   "meaning": "valid; in accordance with the Dhamma"
+  },
+  {
+   "pali": "adhammika",
+   "meaning": "invalid; not in accordance with the Dhamma"
+  },
+  {
+   "pali": "amūlaka",
+   "meaning": "groundless; unfounded"
+  },
+  {
+   "pali": "samūlaka",
+   "meaning": "grounded; with a basis"
+  },
+  {
+   "pali": "sīlavipatti",
+   "meaning": "failure in virtue"
+  },
+  {
+   "pali": "ājīvavipatti",
+   "meaning": "failure in livelihood"
+  },
+  {
+   "pali": "vippakata",
+   "meaning": "unfinished"
+  },
+  {
+   "pali": "paccādiyati",
+   "meaning": "takes back; revokes"
+  },
+  {
+   "pali": "diṭṭhasutaparisaṅkita",
+   "meaning": "seen, heard or suspected"
+  }
+ ],
+ "inShort": "The bhikkhus now recite the pātimokkha themselves; one with an offence is not to listen to it (a dukkaṭa) and it may be suspended for him, but suspending it for pure bhikkhus without grounds is also a dukkaṭa; the suspensions are invalid when made on groundless charges and valid when grounded, set out from one to ten."
+}

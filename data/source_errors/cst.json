@@ -3127,6 +3127,142 @@
    "status": "waiting",
    "found": "2026-12-09",
    "reported": null
+  },
+  {
+   "id": "CST-185",
+   "book": "cv",
+   "cst": "364",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Vattakkhandhaka §364, the duties in the dining hall",
+   "given": "appasaddena antaraghare nisīditabba.",
+   "expected": "“nisīditabbaṃ”, as the sentence before it. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "nisīditabba."
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-186",
+   "book": "cv",
+   "cst": "364",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Vattakkhandhaka §364, the duties in the dining hall",
+   "given": "Na thūpakato omadditvā piṇḍipāto bhuñjitabbo",
+   "expected": "“piṇḍapāto”, as everywhere else in the paragraph. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "piṇḍipāto"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-187",
+   "book": "cv",
+   "cst": "368",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Vattakkhandhaka §368, the wilderness dweller walking for alms",
+   "given": "Sace kaṭacchu vā parāmasati",
+   "expected": "“kaṭacchuṃ”, as the same sentence in §366 and earlier in §368. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "Sace kaṭacchu vā"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-188",
+   "book": "cv",
+   "cst": "380",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Vattakkhandhaka §380, duties to the teacher",
+   "given": "cīvararajjuṃ vā pamajitvā",
+   "expected": "“pamajjitvā”, as the parallel passages in §370, §376 and §378. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "pamajitvā"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-189",
+   "book": "cv",
+   "cst": "399",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Pātimokkhaṭṭhapanakkhandhaka §399, what an accuser should consider",
+   "given": "Saṃviñjati nu kho me eso dhammo",
+   "expected": "“Saṃvijjati”, as the same question four times earlier in the paragraph. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "Saṃviñjati"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-190",
+   "book": "cv",
+   "cst": "402",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Bhikkhunikkhandhaka §402, Mahāpajāpatī's third request",
+   "given": "tatiyampi kho mahapajāpati gotamī",
+   "expected": "“mahāpajāpati”, as the name everywhere else. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "mahapajāpati"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-191",
+   "book": "cv",
+   "cst": "403",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Bhikkhunikkhandhaka §403, the end of the paragraph",
+   "given": "sāvassā. Hotu upasampadā.",
+   "expected": "“sāvassā hotu upasampadā.” (one sentence), as the same words earlier in the paragraph. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "sāvassā. Hotu upasampadā."
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-192",
+   "book": "cv",
+   "cst": "421",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Bhikkhunikkhandhaka §421, the bhikkhunīs' stored food",
+   "given": "bhikkhunīnaṃ sannidhiṃ bhikkhūhi bhikkhunīhi <note>bhikkhūhi bhikkhunīhi (sī.)</note>",
+   "expected": "“bhikkhūhi” alone, its note “bhikkhūhi bhikkhunīhi (sī.)”: the main text repeats the note's reading, against the bhikkhus' clause “bhikkhunīhi <note>bhikkhunīhi bhikkhūhi (sī.)</note>”. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "sannidhiṃ bhikkhūhi bhikkhunīhi <note>"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
   }
  ]
 }
