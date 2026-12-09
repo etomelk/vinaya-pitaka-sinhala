@@ -1,0 +1,292 @@
+{
+ "id": "1-g2",
+ "book": "cv",
+ "page": 1,
+ "section": "g2",
+ "paras": [
+  "4",
+  "5"
+ ],
+ "title": "Adhammakammadvādasakaṃ",
+ "titleEnglish": "The act of censure: twelve invalid acts and twelve valid acts",
+ "reviewed": true,
+ "mainIdea": "Twelve sets of three factors make an act of censure an invalid act (adhammakamma), an act contrary to the discipline, and badly settled (§4); twelve matching sets make it a valid act (dhammakamma), an act in accordance with the discipline, and well settled (§5). Sets 1–3 each join three conditions of the procedure; in sets 4–12 each of those nine conditions is joined with “not in accordance with the Dhamma (adhammena)” and “by an incomplete group” (vaggena), or, for the valid act, with “in accordance with the Dhamma (dhammena)” and “by a complete group” (samaggena).",
+ "items": [
+  {
+   "text": "The frame of each invalid set: an act of censure possessed of three factors is an invalid act, an act contrary to the discipline, and badly settled.",
+   "pali": "Tīhi, bhikkhave, aṅgehi samannāgataṃ tajjanīyakammaṃ adhammakammañca",
+   "paras": "4"
+  },
+  {
+   "text": "Sets 1–3: it is done not face to face, without questioning, without his acknowledgement; it is done for no offence, for an offence not to be remedied by confession, for an offence already confessed; it is done without accusing him, without reminding him, without charging him with the offence.",
+   "pali": "Acodetvā kataṃ hoti, asāretvā kataṃ hoti, āpattiṃ anāropetvā kataṃ hoti",
+   "paras": "4"
+  },
+  {
+   "text": "Sets 4–12: each of those nine conditions in turn, with “it is done not in accordance with the Dhamma (adhammena), it is done by an incomplete group”.",
+   "pali": "asammukhā kataṃ hoti, adhammena kataṃ hoti, vaggena kataṃ hoti",
+   "paras": "4"
+  },
+  {
+   "text": "The frame of each valid set: an act of censure possessed of three factors is a valid act, an act in accordance with the discipline, and well settled.",
+   "pali": "Tīhi, bhikkhave, aṅgehi samannāgataṃ tajjanīyakammaṃ dhammakammañca hoti, vinayakammañca, suvūpasantañca",
+   "paras": "5"
+  },
+  {
+   "text": "Sets 1–3: it is done face to face, with questioning, with his acknowledgement; it is done for an offence, for an offence to be remedied by confession, for an offence not yet confessed; it is done having accused him, having reminded him, having charged him with the offence.",
+   "pali": "Codetvā kataṃ hoti, sāretvā kataṃ hoti, āpattiṃ āropetvā kataṃ hoti",
+   "paras": "5"
+  },
+  {
+   "text": "Sets 4–12: each of those nine conditions in turn, with “it is done in accordance with the Dhamma (dhammena), it is done by a complete group”.",
+   "pali": "sammukhā kataṃ hoti, dhammena kataṃ hoti, samaggena kataṃ hoti",
+   "paras": "5"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Invalid act (adhammakamma)",
+   "Valid act (dhammakamma)"
+  ],
+  "rows": [
+   {
+    "label": "Set 1",
+    "cells": [
+     {
+      "text": "done not face to face, without questioning, without his acknowledgement",
+      "pali": "Asammukhā kataṃ hoti, appaṭipucchā kataṃ hoti, appaṭiññāya kataṃ hoti"
+     },
+     {
+      "text": "done face to face, with questioning, with his acknowledgement",
+      "pali": "Sammukhā kataṃ hoti, paṭipucchā kataṃ hoti, paṭiññāya kataṃ hoti"
+     }
+    ]
+   },
+   {
+    "label": "Set 2",
+    "cells": [
+     {
+      "text": "done for no offence, for an offence not to be remedied by confession, for an offence already confessed",
+      "pali": "Anāpattiyā kataṃ hoti, adesanāgāminiyā āpattiyā kataṃ hoti, desitāya āpattiyā kataṃ hoti"
+     },
+     {
+      "text": "done for an offence, for an offence to be remedied by confession, for an offence not yet confessed",
+      "pali": "Āpattiyā kataṃ hoti, desanāgāminiyā āpattiyā kataṃ hoti, adesitāya āpattiyā kataṃ hoti"
+     }
+    ]
+   },
+   {
+    "label": "Set 3",
+    "cells": [
+     {
+      "text": "done without accusing him, without reminding him, without charging him with the offence",
+      "pali": "Acodetvā kataṃ hoti, asāretvā kataṃ hoti, āpattiṃ anāropetvā kataṃ hoti"
+     },
+     {
+      "text": "done having accused him, having reminded him, having charged him with the offence",
+      "pali": "Codetvā kataṃ hoti, sāretvā kataṃ hoti, āpattiṃ āropetvā kataṃ hoti"
+     }
+    ]
+   },
+   {
+    "label": "Set 4",
+    "cells": [
+     {
+      "text": "done not face to face, not in accordance with the Dhamma, by an incomplete group",
+      "pali": "asammukhā kataṃ hoti, adhammena kataṃ hoti, vaggena kataṃ hoti"
+     },
+     {
+      "text": "done face to face, in accordance with the Dhamma, by a complete group",
+      "pali": "sammukhā kataṃ hoti, dhammena kataṃ hoti, samaggena kataṃ hoti"
+     }
+    ]
+   },
+   {
+    "label": "Set 5",
+    "cells": [
+     {
+      "text": "done without questioning, not in accordance with the Dhamma, by an incomplete group",
+      "pali": "appaṭipucchā kataṃ hoti, adhammena kataṃ hoti"
+     },
+     {
+      "text": "done with questioning, in accordance with the Dhamma, by a complete group",
+      "pali": "paṭipucchā kataṃ hoti, dhammena kataṃ hoti"
+     }
+    ]
+   },
+   {
+    "label": "Set 6",
+    "cells": [
+     {
+      "text": "done without his acknowledgement, not in accordance with the Dhamma, by an incomplete group",
+      "pali": "appaṭiññāya kataṃ hoti, adhammena kataṃ hoti"
+     },
+     {
+      "text": "done with his acknowledgement, in accordance with the Dhamma, by a complete group",
+      "pali": "paṭiññāya kataṃ hoti, dhammena kataṃ hoti"
+     }
+    ]
+   },
+   {
+    "label": "Set 7",
+    "cells": [
+     {
+      "text": "done for no offence, not in accordance with the Dhamma, by an incomplete group",
+      "pali": "anāpattiyā kataṃ hoti, adhammena kataṃ hoti"
+     },
+     {
+      "text": "done for an offence, in accordance with the Dhamma, by a complete group",
+      "pali": "āpattiyā kataṃ hoti, dhammena kataṃ hoti"
+     }
+    ]
+   },
+   {
+    "label": "Set 8",
+    "cells": [
+     {
+      "text": "done for an offence not to be remedied by confession, not in accordance with the Dhamma, by an incomplete group",
+      "pali": "adesanāgāminiyā āpattiyā kataṃ hoti, adhammena kataṃ hoti"
+     },
+     {
+      "text": "done for an offence to be remedied by confession, in accordance with the Dhamma, by a complete group",
+      "pali": "desanāgāminiyā āpattiyā kataṃ hoti, dhammena kataṃ hoti"
+     }
+    ]
+   },
+   {
+    "label": "Set 9",
+    "cells": [
+     {
+      "text": "done for an offence already confessed, not in accordance with the Dhamma, by an incomplete group",
+      "pali": "desitāya āpattiyā kataṃ hoti, adhammena kataṃ hoti"
+     },
+     {
+      "text": "done for an offence not yet confessed, in accordance with the Dhamma, by a complete group",
+      "pali": "adesitāya āpattiyā kataṃ hoti, dhammena kataṃ hoti"
+     }
+    ]
+   },
+   {
+    "label": "Set 10",
+    "cells": [
+     {
+      "text": "done without accusing him, not in accordance with the Dhamma, by an incomplete group",
+      "pali": "acodetvā kataṃ hoti, adhammena kataṃ hoti"
+     },
+     {
+      "text": "done having accused him, in accordance with the Dhamma, by a complete group",
+      "pali": "codetvā kataṃ hoti, dhammena kataṃ hoti"
+     }
+    ]
+   },
+   {
+    "label": "Set 11",
+    "cells": [
+     {
+      "text": "done without reminding him, not in accordance with the Dhamma, by an incomplete group",
+      "pali": "asāretvā kataṃ hoti, adhammena kataṃ hoti"
+     },
+     {
+      "text": "done having reminded him, in accordance with the Dhamma, by a complete group",
+      "pali": "sāretvā kataṃ hoti, dhammena kataṃ hoti"
+     }
+    ]
+   },
+   {
+    "label": "Set 12",
+    "cells": [
+     {
+      "text": "done without charging him with the offence, not in accordance with the Dhamma, by an incomplete group",
+      "pali": "āpattiṃ anāropetvā kataṃ hoti, adhammena kataṃ hoti"
+     },
+     {
+      "text": "done having charged him with the offence, in accordance with the Dhamma, by a complete group",
+      "pali": "āpattiṃ āropetvā kataṃ hoti, dhammena kataṃ hoti"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Invalid: the procedure",
+   "text": "Sets 1–3: face to face, questioning, acknowledgement; the offence; accusing, reminding, charging, each lacking (§4).",
+   "pali": "Asammukhā kataṃ hoti, appaṭipucchā kataṃ hoti, appaṭiññāya kataṃ hoti"
+  },
+  {
+   "step": "Invalid: with the group",
+   "text": "Sets 4–12: each condition lacking, not in accordance with the Dhamma, by an incomplete group (§4).",
+   "pali": "adhammena kataṃ hoti, vaggena kataṃ hoti"
+  },
+  {
+   "step": "Valid: the procedure",
+   "text": "Sets 1–3 kept (§5).",
+   "pali": "Sammukhā kataṃ hoti, paṭipucchā kataṃ hoti, paṭiññāya kataṃ hoti"
+  },
+  {
+   "step": "Valid: with the group",
+   "text": "Sets 4–12: each condition kept, in accordance with the Dhamma, by a complete group (§5).",
+   "pali": "dhammena kataṃ hoti, samaggena kataṃ hoti"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "adhammakamma",
+   "meaning": "invalid act; legal act not in accordance with the Dhamma"
+  },
+  {
+   "pali": "avinayakamma",
+   "meaning": "legal act not in accordance with the discipline"
+  },
+  {
+   "pali": "duvūpasanta",
+   "meaning": "badly settled; improperly resolved"
+  },
+  {
+   "pali": "suvūpasanta",
+   "meaning": "well settled"
+  },
+  {
+   "pali": "asammukhā",
+   "meaning": "not face to face; not in person"
+  },
+  {
+   "pali": "appaṭipucchā",
+   "meaning": "without questioning; without asking"
+  },
+  {
+   "pali": "appaṭiññā",
+   "meaning": "without acknowledgement; without consent (of)"
+  },
+  {
+   "pali": "adesanāgāmī",
+   "meaning": "not remediable by confession"
+  },
+  {
+   "pali": "desanāgāmī",
+   "meaning": "remediable by confession"
+  },
+  {
+   "pali": "desita",
+   "meaning": "confessed; admitted"
+  },
+  {
+   "pali": "codetvā",
+   "meaning": "having accused"
+  },
+  {
+   "pali": "sāretvā",
+   "meaning": "having reminded"
+  },
+  {
+   "pali": "vagga",
+   "meaning": "incomplete; disunited (of the Saṅgha)"
+  },
+  {
+   "pali": "samagga",
+   "meaning": "(of the community) all present; complete; united"
+  }
+ ],
+ "inShort": "An act of censure is an invalid act, contrary to the discipline and badly settled, when it is done not face to face, without questioning or without his acknowledgement; for no offence, for an offence not to be remedied by confession or for one already confessed; without accusing, reminding or charging him; and in each of these nine cases also not in accordance with the Dhamma (adhammena) and by an incomplete group. Done in the opposite way, in accordance with the Dhamma (dhammena) and by a complete group, it is a valid act, in accordance with the discipline and well settled.",
+ "readings": []
+}

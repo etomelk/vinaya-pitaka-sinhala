@@ -450,6 +450,13 @@ below).
   the Pañcasatika sends the reader to its nidānavaṇṇanā: page 13 quotes the Pārājika commentary's Bāhiranidānakathā
   (`('vin01a', ('prj', 1, 'nidana'), …)`, keys `SPR1_nidana_<k>_CV13`); page 14 sets §457 beside the Pācittiyapāḷi
   §254–255 and §533–534 (keys `PCT_<§>_CV14`, own citations). No new source errors. Next: the guides.
+- **Cūḷavagga (`cv`): guides, pages 1–2 done 2026-12-09** (autopilot): `data/divisions/cv.json` drawn for all 14 pages
+  (150 parts of about 250–950 words at CST's section headings, and at the khandhakas' own turns where CST has few: pages
+  7, 12, 14), `BOOKS['cv']['guides_in_progress']` until all are done. 28 guides (the Kammakkhandhaka's seven acts, the
+  Pārivāsikakkhandhaka), drafted by five agents and reviewed by four fresh ones (about 110 changes). In the guides na
+  bhikkhūhi sampayojetabbaṃ is “not to quarrel with bhikkhus”, savacanīya “a summons”, okāsa “leave”, adhammena “not
+  in accordance with the Dhamma”, lomaṃ pāteti “is subdued”, and the marks of respect one list throughout. CST-168–172
+  logged. Next: pages 3–5.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -623,4 +630,4 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
    all 12 pages with guides and maps (finished 2026-12-08); the Pārājikapāḷi (`prj`) is finished (2026-12-09); next
    the Cūḷavagga (`cv`, text done 2026-12-09; its English parts, guides and maps next), then on through the sets.
-3. Source errors waiting: CST-001–167, TLK-001–009.
+3. Source errors waiting: CST-001–172, TLK-001–009.

@@ -2723,3 +2723,51 @@ a missing ’’ after “dasamaṃ salākaṃ nikkhipāmi”.
 **For the owner.** Nothing to decide.
 
 **Next.** `cv`, guides, part 1: draw `data/divisions/cv.json` for all 14 pages, then up to 30 guides from page 1.
+
+## 2026-12-09 — Cūḷavagga (`cv`): guides, part 1 (divisions for all 14 pages; pages 1–2)
+
+**Sources.** tipitaka-xml 0b50d33, tipitaka.lk ff1c05c, pitaka.lk-archive 59271ad (as the last run); the data of bhi
+1–15, pct 1–12, prj 1–22 and cv 1–14 regenerated at the start: no change.
+
+**Divisions.** `data/divisions/cv.json` drawn for all 14 pages: **150 parts** of about 250–950 words, at CST's own
+section headings (one or several headings to a part; page 1 each of the seven acts in three parts, the banishment in
+four), and where a khandhaka has few headings at its own turns read from the paragraphs' openings (page 7, the
+Khuddakavatthu, one heading over §243–293: 15 parts; page 12, 11 parts; page 14, 6 parts). A row of more than 950
+words is a part of its own (§184, §304–306, §376 and §380 with their headings). Per page: 22, 6, 8, 6, 8, 17, 15, 14,
+15, 11, 7, 11, 4, 6. `BOOKS['cv']['guides_in_progress']` set. Names of pages 3–14 were drawn from the headings and
+openings; the drafting runs may sharpen them.
+
+**Built.** 28 guides: page 1 g1–g22 (the seven acts of the Kammakkhandhaka), page 2 g1–g6 (the Pārivāsikakkhandhaka),
+drafted by five agents (parallel acts to one agent each, from shared templates) and reviewed by four fresh ones
+(`docs/REVIEW_BRIEF.md`; about 110 changes, nearly all harmonising the parallel sets or narrowing). Settled wordings
+for the book: na bhikkhūhi sampayojetabbaṃ “not to quarrel with bhikkhus”, savacanīya “a summons”, anuvāda “a
+charge”, okāso kāretabbo “to ask for leave (okāsa)”, adhammena/dhammena “not in accordance / in accordance with the
+Dhamma”, lomaṃ pāteti, netthāraṃ vattati “is subdued, works for his release” (one reading per guide at most), the
+marks of respect “bowing, standing up, joined hands, respectful conduct, bringing a seat, bringing a bed, water for
+the feet, a footstool, a foot-scraper, receiving bowl and robe, and rubbing the back when bathing”. Part names changed
+to what the units hold: page 1 g6 (“the eighteen duties”), g8 (“how the act is to be done”: the act is done at
+Kīṭāgiri only in §29), g10 (“the act done at Kīṭāgiri”), g15 and g18 (“and Channa’s return”), g18–g19 (“for not making
+amends for an offence”); page 2 g2 (“and setting probation aside and taking it up”, §84–85).
+- Read by the lead: §21's games counted by script (19 “…kīḷanti”, so “nineteen games” kept); §35 “duṭṭho … anapekkho
+  virattarūpo” for g11; §52's Channa returning to Kosambī; the readings of every guide (the drafters' readings on
+  rendering Paṇḍukalohitakā, adhammena, sodhetuṃ and the count of the twelve removed by the reviewers; the lead removed
+  the readings on savacanīya and sampayojeti in g3 and g6, as the parallel guides have none, and gave the lomaṃ
+  reading one wording in g3, g6, g15, g18). Kept: g4's reading of §11 “apissu bhikkhū pakatā parivāsaṃ dentā …”
+  (kept busy giving him probation), g16/g19's on how the forty-three are counted (the fourth set names six services
+  under “five things”).
+- Left doubtful: §42 “pasādemi” given as “I appease you”; §80 “Gantabbo” given as “may go”; §51's duties, counted
+  item by item, come to 44 against the heading's forty-three (the guides only use the heading's name).
+
+**Checks.** Every file `bd_vin.py checkfile` ok; `bd_vin.py check` 0 problems. `check_site` BAD 0 (78 pages).
+`plant_test --pages=cv:1,cv:2`: **21 of 21** caught. Playwright, page 2 with a guide open at 1280 and 390 px: no
+horizontal overflow.
+
+**New source errors.** CST-168–172 (misprints in `vin02m3` found by the drafters, each counted in the XML: §69
+“ākaṅkamāno”; §69 and §72 “appaṭinissage”, three times; §89 “manattārahena”; §90 “ujhāyanti”; §95 “paccupaṭṭhānaṃ”).
+Not logged: §52 “na garu kariṃsu” beside “na garuṃ kariṃsu” (both readable); §7 “okāso kāretabbo” beside §16
+“kārāpetabbo”; punctuation in §21–23; §42's variant note printed twice; CST's numbering on page 2 passes from §76 to
+§80 (no §77–79).
+
+**For the owner.** Nothing to decide.
+
+**Next.** `cv`, guides, part 2: pages 3–5 (22 guides, the Samuccayakkhandhaka).

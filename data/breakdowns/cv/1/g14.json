@@ -1,0 +1,206 @@
+{
+ "id": "1-g14",
+ "book": "cv",
+ "page": 1,
+ "section": "g14",
+ "paras": [
+  "46",
+  "49"
+ ],
+ "title": "5. Āpattiyā adassane ukkhepanīyakammaṃ",
+ "titleEnglish": "Suspension for not seeing an offence: Channa, the act, and the twelve invalid and valid acts",
+ "reviewed": true,
+ "mainIdea": "At Kosambī the venerable Channa, having fallen into an offence, does not wish to see the offence. The Blessed One has the Saṅgha do an act of suspension (ukkhepanīyakamma) for not seeing an offence against him, with no sharing with the Saṅgha (asambhoga), and gives the procedure, the motion and the announcement, and has it made known from residence to residence (§46–47). Then twelve sets of three things make such an act an invalid act (§48), and twelve sets of three make it a valid act (§49).",
+ "items": [
+  {
+   "text": "The Blessed One is staying at Kosambī, in the Ghosita Park. The venerable Channa, having fallen into an offence, does not wish to see the offence. The bhikkhus of few wishes complain and tell the Blessed One.",
+   "pali": "āyasmā channo āpattiṃ āpajjitvā na icchati āpattiṃ passituṃ",
+   "paras": "46"
+  },
+  {
+   "text": "The Blessed One has the Saṅgha assembled, asks whether it is true, rebukes Channa (the text gives the rebuke in short), gives a Dhamma talk and says: let the Saṅgha do an act of suspension for not seeing an offence against the bhikkhu Channa, with no sharing with the Saṅgha.",
+   "pali": "saṅgho channassa bhikkhuno, āpattiyā adassane, ukkhepanīyakammaṃ karotu – asambhogaṃ saṅghena",
+   "paras": "46"
+  },
+  {
+   "text": "How it is to be done: first Channa is to be reproved; having reproved him, he is to be reminded; having reminded him, he is to be charged with the offence; then an experienced, competent bhikkhu is to inform the Saṅgha.",
+   "pali": "paṭhamaṃ channo bhikkhu codetabbo, codetvā sāretabbo, sāretvā āpattiṃ āropetabbo",
+   "paras": "46"
+  },
+  {
+   "text": "The motion (ñatti): this bhikkhu Channa, having fallen into an offence, does not wish to see the offence; if it is fitting, let the Saṅgha do the act of suspension for not seeing an offence against him, with no sharing with the Saṅgha. Then the announcement, made three times (the second and third in short): whoever approves is silent, whoever does not approve should speak.",
+   "pali": "Yadi saṅghassa pattakallaṃ, saṅgho channassa bhikkhuno, āpattiyā adassane, ukkhepanīyakammaṃ kareyya",
+   "paras": "47"
+  },
+  {
+   "text": "The conclusion: the act has been done by the Saṅgha; the Saṅgha approves, therefore it is silent. And the Blessed One says: announce it from residence to residence, “The bhikkhu Channa has been made subject by the Saṅgha to an act of suspension for not seeing an offence, with no sharing with the Saṅgha.”",
+   "pali": "Āvāsaparamparañca, bhikkhave, saṃsatha",
+   "paras": "47"
+  },
+  {
+   "text": "An invalid act (adhammakamma), against the discipline and badly settled, when it has three things: it is done not face to face, without questioning, without his acknowledgement.",
+   "pali": "Asammukhā kataṃ hoti, appaṭipucchā kataṃ hoti, appaṭiññāya kataṃ hoti",
+   "paras": "48"
+  },
+  {
+   "text": "Further sets of three, given in short: it is done for no offence, for an offence that does not lead to confession, for an offence already confessed; it is done without reproving him, without reminding him, without charging him with the offence. Then each of these nine with two more: done not in accordance with the Dhamma and by an incomplete group (not face to face; without questioning; without his acknowledgement; for no offence; for an offence that does not lead to confession; for an offence confessed; without reproving; without reminding; without charging). So ends the twelve on invalid acts.",
+   "pali": "anāpattiyā kataṃ hoti, adesanāgāminiyā āpattiyā kataṃ hoti, desitāya āpattiyā kataṃ hoti",
+   "paras": "48"
+  },
+  {
+   "text": "A valid act (dhammakamma), in accordance with the discipline and well settled, when it has three things: it is done face to face, with questioning, with his acknowledgement.",
+   "pali": "Sammukhā kataṃ hoti, paṭipucchā kataṃ hoti, paṭiññāya kataṃ hoti",
+   "paras": "49"
+  },
+  {
+   "text": "The further sets run the reverse way, in short: done for an offence, for an offence that leads to confession, for an offence not yet confessed; after reproving, reminding and charging him; and each of these nine done in accordance with the Dhamma and by a complete group. So ends the twelve on valid acts.",
+   "pali": "Āpattiyā kataṃ hoti, desanāgāminiyā āpattiyā kataṃ hoti, adesitāya āpattiyā kataṃ hoti",
+   "paras": "49"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Invalid act",
+   "Valid act"
+  ],
+  "rows": [
+   {
+    "label": "Set 1",
+    "cells": [
+     {
+      "text": "not face to face, without questioning, without his acknowledgement",
+      "pali": "Asammukhā kataṃ hoti"
+     },
+     {
+      "text": "face to face, with questioning, with his acknowledgement",
+      "pali": "Sammukhā kataṃ hoti"
+     }
+    ]
+   },
+   {
+    "label": "Set 2",
+    "cells": [
+     {
+      "text": "for no offence, for an offence that does not lead to confession, for an offence confessed",
+      "pali": "anāpattiyā kataṃ hoti"
+     },
+     {
+      "text": "for an offence, for an offence that leads to confession, for an offence not confessed",
+      "pali": "desanāgāminiyā āpattiyā kataṃ hoti"
+     }
+    ]
+   },
+   {
+    "label": "Set 3",
+    "cells": [
+     {
+      "text": "without reproving, reminding, charging",
+      "pali": "acodetvā kataṃ hoti, asāretvā kataṃ hoti"
+     },
+     {
+      "text": "after reproving, reminding, charging",
+      "pali": "codetvā kataṃ hoti, sāretvā kataṃ hoti"
+     }
+    ]
+   },
+   {
+    "label": "Sets 4–12",
+    "cells": [
+     {
+      "text": "each of the nine, done not in accordance with the Dhamma, by an incomplete group",
+      "pali": "adhammena kataṃ hoti, vaggena kataṃ hoti"
+     },
+     {
+      "text": "each of the nine, done in accordance with the Dhamma, by a complete group",
+      "pali": "dhammena kataṃ hoti, samaggena kataṃ hoti"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "The occasion",
+   "text": "Channa, having fallen into an offence, does not wish to see the offence (§46).",
+   "pali": "na icchati āpattiṃ passituṃ"
+  },
+  {
+   "step": "The act ordered",
+   "text": "The Saṅgha is to do an act of suspension for not seeing an offence, with no sharing with the Saṅgha (§46).",
+   "pali": "asambhogaṃ saṅghena"
+  },
+  {
+   "step": "The procedure",
+   "text": "Reprove, remind, charge; then inform the Saṅgha (§46).",
+   "pali": "codetvā sāretabbo"
+  },
+  {
+   "step": "Motion and announcement",
+   "text": "The motion, the announcement three times, the conclusion (§47).",
+   "pali": "Esā ñatti"
+  },
+  {
+   "step": "Made known",
+   "text": "Announced from residence to residence (§47).",
+   "pali": "Āvāsaparamparañca, bhikkhave, saṃsatha"
+  },
+  {
+   "step": "Invalid acts",
+   "text": "Twelve sets of three (§48).",
+   "pali": "adhammakammañca hoti, avinayakammañca, duvūpasantañca"
+  },
+  {
+   "step": "Valid acts",
+   "text": "Twelve sets of three (§49).",
+   "pali": "dhammakammañca hoti, vinayakammañca, suvūpasantañca"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "ukkhepanīyakamma",
+   "meaning": "(vinaya) act of suspension; legal act of expulsion (lit. to be thrown up)"
+  },
+  {
+   "pali": "adassana",
+   "meaning": "not seeing; not recognizing (lit. not seeing)"
+  },
+  {
+   "pali": "asambhoga",
+   "meaning": "no mutual interaction; no participation (with)"
+  },
+  {
+   "pali": "moghapurisa",
+   "meaning": "worthless man; useless person (lit. empty man)"
+  },
+  {
+   "pali": "ukkhepanīyakammakata",
+   "meaning": "(vinaya) made subject to an act of suspension"
+  },
+  {
+   "pali": "āvāsaparamparā",
+   "meaning": "succession of residences"
+  },
+  {
+   "pali": "avinayakamma",
+   "meaning": "legal act not in accordance with the discipline"
+  },
+  {
+   "pali": "duvūpasanta",
+   "meaning": "improperly settled; badly resolved"
+  },
+  {
+   "pali": "suvūpasanta",
+   "meaning": "well settled; fully calmed down"
+  },
+  {
+   "pali": "desanāgāmī",
+   "meaning": "(of an offence) remedied by confession"
+  },
+  {
+   "pali": "adesanāgāmī",
+   "meaning": "(of an offence) not remediable by confession"
+  }
+ ],
+ "inShort": "When the venerable Channa, having fallen into an offence, does not wish to see the offence, the Blessed One has the Saṅgha, after reproving him, reminding him and charging him with the offence, do by a motion and an announcement made three times an act of suspension for not seeing an offence against him, with no sharing with the Saṅgha, and has it made known from residence to residence. Such an act is invalid when done not face to face, without questioning, without his acknowledgement, for no offence or the like, without reproving, reminding or charging him, and so on through twelve sets; it is valid when done the reverse way, in accordance with the Dhamma and by a complete group.",
+ "readings": []
+}

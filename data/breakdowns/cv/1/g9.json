@@ -1,0 +1,210 @@
+{
+ "id": "1-g9",
+ "book": "cv",
+ "page": 1,
+ "section": "g9",
+ "paras": [
+  "25",
+  "27"
+ ],
+ "title": "Adhammakammadvādasakaṃ",
+ "titleEnglish": "The act of banishment: twelve invalid and twelve valid acts, and the fourteen cases when it may be done",
+ "reviewed": true,
+ "mainIdea": "Three sets of formulas on the act of banishment (pabbājanīyakamma). Twelve sets of three factors make it an invalid act, not according to the Vinaya and badly settled (§25); the twelve opposite sets make it a valid act, according to the Vinaya and well settled (§26). Then fourteen sets of three factors, seven for one bhikkhu and the same seven spread over three bhikkhus, with which, if it wishes, the Saṅgha may do the act (§27).",
+ "items": [
+  {
+   "text": "An act of banishment (pabbājanīyakamma) with three factors is an invalid act (adhammakamma), an act not according to the Vinaya (avinayakamma), and badly settled (duvūpasanta): it is done not face to face, done without questioning, done without his acknowledgement.",
+   "pali": "Asammukhā kataṃ hoti, appaṭipucchā kataṃ hoti, appaṭiññāya kataṃ hoti",
+   "paras": "25"
+  },
+  {
+   "text": "With another three factors it is likewise invalid: it is done for no offence, for an offence that does not lead to confession, for an offence that has been confessed (in short); done without accusing him, without reminding him, without charging him with an offence (in short).",
+   "pali": "Anāpattiyā kataṃ hoti, adesanāgāminiyā āpattiyā kataṃ hoti, desitāya āpattiyā kataṃ hoti",
+   "paras": "25"
+  },
+  {
+   "text": "Then each of these nine conditions in turn (not face to face, without questioning, without his acknowledgement, for no offence, for an offence not leading to confession, for an offence confessed, without accusing, without reminding, without charging) makes a set of three with not in accordance with the Dhamma (adhammena) and by an incomplete group (vaggena), each set in short. With the first three sets these are the twelve; the text closes “the twelve on invalid acts is finished”.",
+   "pali": "asammukhā kataṃ hoti, adhammena kataṃ hoti, vaggena kataṃ hoti",
+   "paras": "25"
+  },
+  {
+   "text": "The reverse: an act of banishment (pabbājanīyakamma) with three factors is a valid act (dhammakamma), an act according to the Vinaya (vinayakamma), and well settled (suvūpasanta): it is done face to face, done with questioning, done with his acknowledgement.",
+   "pali": "Sammukhā kataṃ hoti, paṭipucchā kataṃ hoti, paṭiññāya kataṃ hoti",
+   "paras": "26"
+  },
+  {
+   "text": "Likewise valid: done for an offence, for an offence that leads to confession, for an offence not yet confessed; done having accused him, having reminded him, having charged him with an offence; and each of these nine conditions with in accordance with the Dhamma (dhammena) and by a complete group (samaggena), each set in short. The text closes “the twelve on valid acts is finished”.",
+   "pali": "sammukhā kataṃ hoti, dhammena kataṃ hoti, samaggena kataṃ hoti",
+   "paras": "26"
+  },
+  {
+   "text": "With three factors, if it wishes, the Saṅgha may do the act of banishment on a bhikkhu: he is a maker of quarrels, strife, disputes, chatter and legal issues in the Saṅgha; he is foolish, inexperienced, full of offences, without limits; he lives in association with householders, in unsuitable associations with householders.",
+   "pali": "Bhaṇḍanakārako hoti kalahakārako vivādakārako bhassakārako saṅghe adhikaraṇakārako",
+   "paras": "27"
+  },
+  {
+   "text": "Further sets of three for one bhikkhu: he has failed in virtue in higher virtue, failed in conduct in higher conduct, failed in view in extreme view; he speaks dispraise of the Buddha, of the Dhamma, of the Saṅgha; he has bodily frivolity (dava), verbal frivolity, bodily and verbal frivolity; and in the same three ways bodily and verbal misconduct (anācāra), harmfulness (upaghātika) and wrong livelihood. Seven sets in all.",
+   "pali": "Adhisīle sīlavipanno hoti, ajjhācāre ācāravipanno hoti, atidiṭṭhiyā diṭṭhivipanno hoti",
+   "paras": "27"
+  },
+  {
+   "text": "The same seven sets for three bhikkhus, each with one of the three: if it wishes, the Saṅgha may do the act of banishment on three bhikkhus, one a maker of quarrels …, one foolish …, one living in association with householders, and so on through the seven. The text closes “the fourteen on ‘if it wishes’ is finished”.",
+   "pali": "Tiṇṇaṃ, bhikkhave, bhikkhūnaṃ, ākaṅkhamāno saṅgho, pabbājanīyakammaṃ kareyya",
+   "paras": "27"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Invalid act",
+   "Valid act"
+  ],
+  "rows": [
+   {
+    "label": "The act is",
+    "cells": [
+     {
+      "text": "invalid, not according to the Vinaya, badly settled",
+      "pali": "adhammakammañca hoti, avinayakammañca, duvūpasantañca"
+     },
+     {
+      "text": "valid, according to the Vinaya, well settled",
+      "pali": "dhammakammañca hoti, vinayakammañca, suvūpasantañca"
+     }
+    ]
+   },
+   {
+    "label": "Presence",
+    "cells": [
+     {
+      "text": "not face to face, without questioning, without his acknowledgement",
+      "pali": "Asammukhā kataṃ hoti"
+     },
+     {
+      "text": "face to face, with questioning, with his acknowledgement",
+      "pali": "Sammukhā kataṃ hoti"
+     }
+    ]
+   },
+   {
+    "label": "The offence",
+    "cells": [
+     {
+      "text": "no offence; one not leading to confession; one confessed",
+      "pali": "Anāpattiyā kataṃ hoti"
+     },
+     {
+      "text": "an offence; one leading to confession; one not yet confessed",
+      "pali": "Āpattiyā kataṃ hoti"
+     }
+    ]
+   },
+   {
+    "label": "The steps before",
+    "cells": [
+     {
+      "text": "without accusing, reminding, charging",
+      "pali": "acodetvā kataṃ hoti, asāretvā kataṃ hoti, āpattiṃ anāropetvā kataṃ hoti"
+     },
+     {
+      "text": "having accused, reminded, charged",
+      "pali": "codetvā kataṃ hoti, sāretvā kataṃ hoti, āpattiṃ āropetvā kataṃ hoti"
+     }
+    ]
+   },
+   {
+    "label": "Each of these nine with",
+    "cells": [
+     {
+      "text": "not in accordance with the Dhamma, by an incomplete group",
+      "pali": "adhammena kataṃ hoti, vaggena kataṃ hoti"
+     },
+     {
+      "text": "in accordance with the Dhamma, by a complete group",
+      "pali": "dhammena kataṃ hoti, samaggena kataṃ hoti"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Twelve invalid acts",
+   "text": "Not face to face, without questioning, without his acknowledgement, and the rest (§25).",
+   "pali": "Adhammakammadvādasakaṃ niṭṭhitaṃ"
+  },
+  {
+   "step": "Twelve valid acts",
+   "text": "The same sets turned round (§26).",
+   "pali": "Dhammakammadvādasakaṃ niṭṭhitaṃ"
+  },
+  {
+   "step": "Seven sets for one bhikkhu",
+   "text": "Quarrels, folly, householders; virtue, conduct, view; dispraise; frivolity; misconduct; harmfulness; wrong livelihood (§27).",
+   "pali": "ākaṅkhamāno saṅgho, pabbājanīyakammaṃ kareyya"
+  },
+  {
+   "step": "Seven sets for three bhikkhus",
+   "text": "Each bhikkhu with one factor of the set (§27).",
+   "pali": "Ākaṅkhamānacuddasakaṃ niṭṭhitaṃ"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "adhammakamma",
+   "meaning": "invalid act; not a legitimate vinaya procedure"
+  },
+  {
+   "pali": "dhammakamma",
+   "meaning": "valid act; legitimate vinaya procedure"
+  },
+  {
+   "pali": "avinayakamma",
+   "meaning": "act not in accordance with the discipline"
+  },
+  {
+   "pali": "duvūpasanta",
+   "meaning": "badly settled"
+  },
+  {
+   "pali": "suvūpasanta",
+   "meaning": "well settled"
+  },
+  {
+   "pali": "asammukhā",
+   "meaning": "not face to face; in the absence (of)"
+  },
+  {
+   "pali": "appaṭipucchā",
+   "meaning": "without asking; without questioning"
+  },
+  {
+   "pali": "bhaṇḍanakāraka",
+   "meaning": "maker of quarrels; quarrelsome"
+  },
+  {
+   "pali": "anapadāna",
+   "meaning": "without limits in conduct"
+  },
+  {
+   "pali": "gihisaṃsaṭṭha",
+   "meaning": "in association with householders"
+  },
+  {
+   "pali": "dava",
+   "meaning": "frivolity; fun; play"
+  },
+  {
+   "pali": "upaghātika",
+   "meaning": "harmful; injurious"
+  },
+  {
+   "pali": "micchājīva",
+   "meaning": "wrong livelihood"
+  },
+  {
+   "pali": "ākaṅkhamāna",
+   "meaning": "wishing; if it wishes"
+  }
+ ],
+ "inShort": "An act of banishment done not face to face, without questioning, without his acknowledgement, for no offence, for an offence not leading to confession or already confessed, without accusing, reminding or charging, or with any of these not in accordance with the Dhamma and by an incomplete group, is an invalid act; done the opposite way it is valid. If it wishes, the Saṅgha may do it on a bhikkhu who makes quarrels, is foolish and full of offences, or associates with householders; who has failed in virtue, conduct or view; who speaks dispraise of the Buddha, Dhamma or Saṅgha; or who shows frivolity, misconduct, harmfulness or wrong livelihood by body, speech or both; and on three bhikkhus who each have one of a set."
+}

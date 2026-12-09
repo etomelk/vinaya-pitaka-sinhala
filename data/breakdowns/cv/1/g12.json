@@ -1,0 +1,214 @@
+{
+ "id": "1-g12",
+ "book": "cv",
+ "page": 1,
+ "section": "g12",
+ "paras": [
+  "37",
+  "39"
+ ],
+ "title": "Adhammakammadvādasakaṃ",
+ "titleEnglish": "The act of reconciliation: twelve invalid and twelve valid acts, and the four cases when it may be done",
+ "reviewed": true,
+ "mainIdea": "Three sets of formulas on the act of reconciliation (paṭisāraṇīyakamma). Twelve sets of three factors make it an invalid act, not according to the Vinaya and badly settled (§37); the twelve opposite sets make it a valid act, according to the Vinaya and well settled (§38). Then four sets of five factors, all about householders, two for one bhikkhu and the same two spread over five bhikkhus, with which, if it wishes, the Saṅgha may do the act (§39).",
+ "items": [
+  {
+   "text": "An act of reconciliation (paṭisāraṇīyakamma) with three factors is an invalid act (adhammakamma), an act not according to the Vinaya (avinayakamma), and badly settled (duvūpasanta): it is done not face to face, done without questioning, done without his acknowledgement.",
+   "pali": "Asammukhā kataṃ hoti, appaṭipucchā kataṃ hoti, appaṭiññāya kataṃ hoti",
+   "paras": "37"
+  },
+  {
+   "text": "With another three factors it is likewise invalid: it is done for no offence, for an offence that does not lead to confession, for an offence that has been confessed (in short); done without accusing him, without reminding him, without charging him with an offence (in short).",
+   "pali": "Anāpattiyā kataṃ hoti, adesanāgāminiyā āpattiyā kataṃ hoti, desitāya āpattiyā kataṃ hoti",
+   "paras": "37"
+  },
+  {
+   "text": "Then each of these nine conditions in turn (not face to face, without questioning, without his acknowledgement, for no offence, for an offence not leading to confession, for an offence confessed, without accusing, without reminding, without charging) makes a set of three with not in accordance with the Dhamma (adhammena) and by an incomplete group (vaggena), each set in short. With the first three sets these are the twelve; the text closes “the twelve on invalid acts is finished”.",
+   "pali": "asammukhā kataṃ hoti, adhammena kataṃ hoti, vaggena kataṃ hoti",
+   "paras": "37"
+  },
+  {
+   "text": "The reverse: an act of reconciliation (paṭisāraṇīyakamma) with three factors is a valid act (dhammakamma), an act according to the Vinaya (vinayakamma), and well settled (suvūpasanta): it is done face to face, done with questioning, done with his acknowledgement.",
+   "pali": "Sammukhā kataṃ hoti, paṭipucchā kataṃ hoti, paṭiññāya kataṃ hoti",
+   "paras": "38"
+  },
+  {
+   "text": "Likewise valid: done for an offence, for an offence that leads to confession, for an offence not yet confessed; done having accused him, having reminded him, having charged him with an offence; and each of these nine conditions with in accordance with the Dhamma (dhammena) and by a complete group (samaggena), each set in short. The text closes “the twelve on valid acts is finished”.",
+   "pali": "sammukhā kataṃ hoti, dhammena kataṃ hoti, samaggena kataṃ hoti",
+   "paras": "38"
+  },
+  {
+   "text": "With five factors, if it wishes, the Saṅgha may do the act of reconciliation on a bhikkhu: he works for householders’ loss of gain, works for their harm, works for their loss of residence, abuses and reviles householders, causes householders to split from householders.",
+   "pali": "Gihīnaṃ alābhāya parisakkati, gihīnaṃ anatthāya parisakkati",
+   "paras": "39"
+  },
+  {
+   "text": "Another five factors: he speaks dispraise of the Buddha to householders, dispraise of the Dhamma, dispraise of the Saṅgha; he mocks and disparages householders with what is low; he does not keep a proper promise made to householders.",
+   "pali": "gihī hīnena khuṃseti hīnena vambheti, gihīnaṃ dhammikaṃ paṭissavaṃ na saccāpeti",
+   "paras": "39"
+  },
+  {
+   "text": "The same two sets for five bhikkhus, each with one of the five factors: if it wishes, the Saṅgha may do the act of reconciliation on five bhikkhus. The text closes “the four on ‘if it wishes’ is finished”.",
+   "pali": "Pañcannaṃ, bhikkhave, bhikkhūnaṃ, ākaṅkhamāno saṅgho, paṭisāraṇīyakammaṃ kareyya",
+   "paras": "39"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Invalid act",
+   "Valid act"
+  ],
+  "rows": [
+   {
+    "label": "The act is",
+    "cells": [
+     {
+      "text": "invalid, not according to the Vinaya, badly settled",
+      "pali": "adhammakammañca hoti, avinayakammañca, duvūpasantañca"
+     },
+     {
+      "text": "valid, according to the Vinaya, well settled",
+      "pali": "dhammakammañca hoti, vinayakammañca, suvūpasantañca"
+     }
+    ]
+   },
+   {
+    "label": "Presence",
+    "cells": [
+     {
+      "text": "not face to face, without questioning, without his acknowledgement",
+      "pali": "Asammukhā kataṃ hoti"
+     },
+     {
+      "text": "face to face, with questioning, with his acknowledgement",
+      "pali": "Sammukhā kataṃ hoti"
+     }
+    ]
+   },
+   {
+    "label": "The offence",
+    "cells": [
+     {
+      "text": "no offence; one not leading to confession; one confessed",
+      "pali": "Anāpattiyā kataṃ hoti"
+     },
+     {
+      "text": "an offence; one leading to confession; one not yet confessed",
+      "pali": "Āpattiyā kataṃ hoti"
+     }
+    ]
+   },
+   {
+    "label": "The steps before",
+    "cells": [
+     {
+      "text": "without accusing, reminding, charging",
+      "pali": "acodetvā kataṃ hoti, asāretvā kataṃ hoti, āpattiṃ anāropetvā kataṃ hoti"
+     },
+     {
+      "text": "having accused, reminded, charged",
+      "pali": "codetvā kataṃ hoti, sāretvā kataṃ hoti, āpattiṃ āropetvā kataṃ hoti"
+     }
+    ]
+   },
+   {
+    "label": "Each of these nine with",
+    "cells": [
+     {
+      "text": "not in accordance with the Dhamma, by an incomplete group",
+      "pali": "adhammena kataṃ hoti, vaggena kataṃ hoti"
+     },
+     {
+      "text": "in accordance with the Dhamma, by a complete group",
+      "pali": "dhammena kataṃ hoti, samaggena kataṃ hoti"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Twelve invalid acts",
+   "text": "Not face to face, without questioning, without his acknowledgement, and the rest (§37).",
+   "pali": "Paṭisāraṇīyakamme adhammakammadvādasakaṃ niṭṭhitaṃ"
+  },
+  {
+   "step": "Twelve valid acts",
+   "text": "The same sets turned round (§38).",
+   "pali": "Paṭisāraṇīyakamme dhammakammadvādasakaṃ niṭṭhitaṃ"
+  },
+  {
+   "step": "Two sets for one bhikkhu",
+   "text": "Harm to householders; dispraise to householders, mocking them, a promise not kept (§39).",
+   "pali": "ākaṅkhamāno saṅgho, paṭisāraṇīyakammaṃ kareyya"
+  },
+  {
+   "step": "Two sets for five bhikkhus",
+   "text": "Each bhikkhu with one factor of the set (§39).",
+   "pali": "Ākaṅkhamānacatukkaṃ niṭṭhitaṃ"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "adhammakamma",
+   "meaning": "invalid act; not a legitimate vinaya procedure"
+  },
+  {
+   "pali": "dhammakamma",
+   "meaning": "valid act; legitimate vinaya procedure"
+  },
+  {
+   "pali": "avinayakamma",
+   "meaning": "act not in accordance with the discipline"
+  },
+  {
+   "pali": "duvūpasanta",
+   "meaning": "badly settled"
+  },
+  {
+   "pali": "suvūpasanta",
+   "meaning": "well settled"
+  },
+  {
+   "pali": "asammukhā",
+   "meaning": "not face to face; in the absence (of)"
+  },
+  {
+   "pali": "appaṭipucchā",
+   "meaning": "without asking; without questioning"
+  },
+  {
+   "pali": "parisakkati",
+   "meaning": "works (for); tries to bring about"
+  },
+  {
+   "pali": "alābha",
+   "meaning": "loss; not getting"
+  },
+  {
+   "pali": "anāvāsa",
+   "meaning": "non-residence; loss of residence"
+  },
+  {
+   "pali": "bhedeti",
+   "meaning": "divides (someone from); causes dissension"
+  },
+  {
+   "pali": "khuṃseti",
+   "meaning": "mocks; abuses"
+  },
+  {
+   "pali": "vambheti",
+   "meaning": "disparages; despises"
+  },
+  {
+   "pali": "paṭissava",
+   "meaning": "promise; agreement"
+  },
+  {
+   "pali": "saccāpeti",
+   "meaning": "(of a promise) keeps; honours"
+  }
+ ],
+ "inShort": "An act of reconciliation done not face to face, without questioning, without his acknowledgement, for no offence, for an offence not leading to confession or already confessed, without accusing, reminding or charging, or with any of these not in accordance with the Dhamma and by an incomplete group, is an invalid act; done the opposite way it is valid. If it wishes, the Saṅgha may do it on a bhikkhu who works for householders’ loss of gain, harm or loss of residence, abuses them or splits them from one another; or who speaks dispraise of the Buddha, Dhamma or Saṅgha to them, mocks them with what is low, or does not keep a proper promise to them; and on five bhikkhus who each have one of a set."
+}

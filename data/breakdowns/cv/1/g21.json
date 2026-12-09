@@ -1,0 +1,196 @@
+{
+ "id": "1-g21",
+ "book": "cv",
+ "page": 1,
+ "section": "g21",
+ "paras": [
+  "67",
+  "69"
+ ],
+ "title": "Adhammakammadvādasakaṃ",
+ "titleEnglish": "Suspension for not giving up a bad view: the twelve invalid and valid acts, and when it may be done",
+ "reviewed": true,
+ "mainIdea": "Three repeated sets for the act of suspension for not giving up a bad view: the twelve sets of three factors with which the act is an invalid act, not according to the discipline and badly settled (§67); the twelve opposite sets with which it is a valid act, according to the discipline and well settled (§68); and the six cases in which the Saṅgha, if it wishes, may do the act, three for one bhikkhu with three factors and three for three bhikkhus, one factor each (§69).",
+ "items": [
+  {
+   "text": "With three factors the act is an invalid act (adhammakamma), not an act according to the discipline, and badly settled: it is done not face to face, without questioning, without his acknowledgement.",
+   "pali": "Asammukhā kataṃ hoti, appaṭipucchā kataṃ hoti, appaṭiññāya kataṃ hoti",
+   "paras": "67"
+  },
+  {
+   "text": "Further sets of three, given partly in short: done for no offence, for an offence that does not lead to confession, for an offence already confessed; done without accusing him, without reminding him, without charging him with the offence.",
+   "pali": "acodetvā kataṃ hoti, asāretvā kataṃ hoti, āpattiṃ anāropetvā kataṃ hoti",
+   "paras": "67"
+  },
+  {
+   "text": "Then each of those nine (not face to face … without charging him with the offence) is set with “done not in accordance with the Dhamma (adhammena), done by an incomplete group” as a set of three, the twelve sets closing with the same refrain. The closing line names the set: the twelve on the invalid act.",
+   "pali": "asammukhā kataṃ hoti, adhammena kataṃ hoti, vaggena kataṃ hoti",
+   "paras": "67"
+  },
+  {
+   "text": "The opposite twelve make it a valid act (dhammakamma), an act according to the discipline, and well settled: done face to face, with questioning, with his acknowledgement; for an offence, for an offence that leads to confession, for one not yet confessed; after accusing, reminding and charging him with the offence; and each of these nine with “in accordance with the Dhamma (dhammena), by a complete group”.",
+   "pali": "Sammukhā kataṃ hoti, paṭipucchā kataṃ hoti, paṭiññāya kataṃ hoti",
+   "paras": "68"
+  },
+  {
+   "text": "When the Saṅgha, if it wishes, may do the act for a bhikkhu with three factors: he makes quarrels, strife, disputes, contention and legal issues in the Saṅgha; he is foolish, inexperienced, full of offences, without bounds in conduct; he lives mixed up with householders in unbecoming associations.",
+   "pali": "gihisaṃsaṭṭho viharati ananulomikehi gihisaṃsaggehi",
+   "paras": "69"
+  },
+  {
+   "text": "Further sets of three: he has failed in virtue as to higher virtue (adhisīle), failed in conduct as to conduct (ajjhācāre), failed in view as to view (atidiṭṭhiyā); and he speaks in dispraise of the Buddha, of the Dhamma, of the Saṅgha.",
+   "pali": "Adhisīle sīlavipanno hoti, ajjhācāre ācāravipanno hoti, atidiṭṭhiyā diṭṭhivipanno hoti",
+   "paras": "69"
+  },
+  {
+   "text": "The same three sets for three bhikkhus, one factor each: one makes quarrels, one is foolish, one lives mixed up with householders; one has failed in virtue, one in conduct, one in view; one speaks in dispraise of the Buddha, one of the Dhamma, one of the Saṅgha. The closing line names the set: the six on “if it wishes”.",
+   "pali": "Eko buddhassa avaṇṇaṃ bhāsati, eko dhammassa avaṇṇaṃ bhāsati, eko saṅghassa avaṇṇaṃ bhāsati",
+   "paras": "69"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Invalid act (§67)",
+   "Valid act (§68)"
+  ],
+  "rows": [
+   {
+    "label": "Face to face",
+    "cells": [
+     {
+      "text": "not face to face",
+      "pali": "Asammukhā kataṃ hoti"
+     },
+     {
+      "text": "face to face",
+      "pali": "Sammukhā kataṃ hoti"
+     }
+    ]
+   },
+   {
+    "label": "The offence",
+    "cells": [
+     {
+      "text": "for no offence",
+      "pali": "Anāpattiyā kataṃ hoti"
+     },
+     {
+      "text": "for an offence",
+      "pali": "Āpattiyā kataṃ hoti"
+     }
+    ]
+   },
+   {
+    "label": "The procedure",
+    "cells": [
+     {
+      "text": "without accusing him",
+      "pali": "acodetvā kataṃ hoti"
+     },
+     {
+      "text": "after accusing him",
+      "pali": "codetvā kataṃ hoti"
+     }
+    ]
+   },
+   {
+    "label": "Dhamma and group",
+    "cells": [
+     {
+      "text": "not in accordance with the Dhamma, by an incomplete group",
+      "pali": "adhammena kataṃ hoti, vaggena kataṃ hoti"
+     },
+     {
+      "text": "in accordance with the Dhamma, by a complete group",
+      "pali": "dhammena kataṃ hoti, samaggena kataṃ hoti"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Twelve invalid sets",
+   "text": "Three factors at a time make the act invalid and badly settled (§67).",
+   "pali": "adhammakammañca hoti, avinayakammañca, duvūpasantañca"
+  },
+  {
+   "step": "Twelve valid sets",
+   "text": "The opposite factors make it valid and well settled (§68).",
+   "pali": "dhammakammañca hoti, vinayakammañca, suvūpasantañca"
+  },
+  {
+   "step": "One bhikkhu, three factors",
+   "text": "Three sets with which the Saṅgha, if it wishes, may do the act (§69).",
+   "pali": "ākaṅkhamāno saṅgho, pāpikāya diṭṭhiyā appaṭinissagge, ukkhepanīyakammaṃ kareyya"
+  },
+  {
+   "step": "Three bhikkhus",
+   "text": "The same sets, one factor to each of three bhikkhus (§69).",
+   "pali": "Tiṇṇaṃ, bhikkhave, bhikkhūnaṃ"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "samannāgata",
+   "meaning": "possessing; endowed (with)"
+  },
+  {
+   "pali": "adhammakamma",
+   "meaning": "(vinaya) invalid act; not a legitimate procedure"
+  },
+  {
+   "pali": "avinayakamma",
+   "meaning": "(vinaya) act not in accordance with the discipline"
+  },
+  {
+   "pali": "duvūpasanta",
+   "meaning": "badly settled"
+  },
+  {
+   "pali": "suvūpasanta",
+   "meaning": "well settled"
+  },
+  {
+   "pali": "asammukhā",
+   "meaning": "not face to face; in the absence (of)"
+  },
+  {
+   "pali": "appaṭipucchā",
+   "meaning": "without questioning; without asking"
+  },
+  {
+   "pali": "appaṭiññā",
+   "meaning": "without acknowledgement"
+  },
+  {
+   "pali": "acodetvā",
+   "meaning": "having not accused"
+  },
+  {
+   "pali": "ākaṅkhamāna",
+   "meaning": "wishing; if it wishes"
+  },
+  {
+   "pali": "bhaṇḍanakāraka",
+   "meaning": "quarrelsome; making quarrels"
+  },
+  {
+   "pali": "āpattibahula",
+   "meaning": "full of offences"
+  },
+  {
+   "pali": "gihisaṃsaṭṭha",
+   "meaning": "mixed up with householders"
+  },
+  {
+   "pali": "atidiṭṭhi",
+   "meaning": "(here) view, as the field in which one fails (lit. beyond view)"
+  },
+  {
+   "pali": "avaṇṇa",
+   "meaning": "dispraise; blame"
+  }
+ ],
+ "inShort": "The act of suspension for not giving up a bad view is invalid, not according to the discipline and badly settled when done not face to face, without questioning, without his acknowledgement, for no offence, for an offence not leading to confession or already confessed, without accusing, reminding or charging him, or with any of these not in accordance with the Dhamma and by an incomplete group: twelve sets. The opposite twelve make it valid. The Saṅgha, if it wishes, may do it for a quarrelsome bhikkhu, a foolish one full of offences, one mixed up with householders, one failed in virtue, conduct or view, or one who speaks in dispraise of the Buddha, Dhamma or Saṅgha."
+}

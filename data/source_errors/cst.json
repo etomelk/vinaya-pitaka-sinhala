@@ -2838,6 +2838,91 @@
    "status": "waiting",
    "found": "2026-12-09",
    "reported": null
+  },
+  {
+   "id": "CST-168",
+   "book": "cv",
+   "cst": "69",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Kammakkhandhaka §69, the third set of six (the bhikkhus who speak in dispraise)",
+   "given": "ākaṅkamāno",
+   "expected": "“ākaṅkhamāno”, as in every other set of §69. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "Aparesampi, bhikkhave, tiṇṇaṃ bhikkhūnaṃ, ākaṅkamāno"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-169",
+   "book": "cv",
+   "cst": "69",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Kammakkhandhaka §69 and its closing line, §72 (the first set of five)",
+   "given": "appaṭinissage",
+   "expected": "“appaṭinissagge”, as elsewhere in the same act (three times with one g). A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; found while drafting the study guides.",
+   "check": {
+    "count": 3,
+    "text": "appaṭinissage"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-170",
+   "book": "cv",
+   "cst": "89",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Pārivāsikakkhandhaka §89, the duties of one deserving mānatta",
+   "given": "manattārahena",
+   "expected": "“mānattārahena”, as in the rest of §88–89. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "manattārahena"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-171",
+   "book": "cv",
+   "cst": "90",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Pārivāsikakkhandhaka §90, the occasion",
+   "given": "ujhāyanti",
+   "expected": "“ujjhāyanti”, the stock word. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "ujhāyanti"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-172",
+   "book": "cv",
+   "cst": "95",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Pārivāsikakkhandhaka §95, the marks of respect",
+   "given": "paccupaṭṭhānaṃ",
+   "expected": "“paccuṭṭhānaṃ”, as in the same list in §75, 86, 88, 90. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "paccupaṭṭhānaṃ"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
   }
  ]
 }
