@@ -14,5 +14,7 @@
  "next_pages": [],
  "status": "running",
  "note": "2026-12-09: cv text setup part 1 done: 14 pages planned (books.py plan/bjt_plan), the khandhaka readers (cst_vin._kh_units, bjt_vin.kh_page), align_vin.match_heads, check_site for khandhaka pages; trial build of all 14 pages BAD 0, plant_test 51 of 51 (not committed). check_site BAD 0 (63 pages), plant_test 11 of 11. Next: cv text setup part 2, the commentary (vin_text for vin02a3).",
- "lock": null
+ "lock": {
+  "since": "2026-12-09T01:12:04Z"
+ }
 }
