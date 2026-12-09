@@ -9,15 +9,13 @@
   "pv"
  ],
  "book": "cv",
- "step": "parts",
- "part": 3,
+ "step": "guides",
+ "part": 1,
  "next_pages": [
-  13,
-  14
+  1,
+  2
  ],
  "status": "running",
- "note": "2026-12-09: cv hand-written parts, pages 7–12 done (57 quotes). check_site BAD 0 (78 pages), plant_test 32 of 32. Next: cv hand-written parts, part 3 (pages 13–14), then the guides.",
- "lock": {
-  "since": "2026-12-09T04:42:05Z"
- }
+ "note": "2026-12-09: cv hand-written parts done (pages 13–14, 20 quotes; 142 in the book). check_site BAD 0 (78 pages), plant_test 20 of 20. Next: cv guides, part 1: draw data/divisions/cv.json for all 14 pages (parts of about 250–800 words at CST's own section headings), then up to 30 guides from page 1.",
+ "lock": null
 }

@@ -443,6 +443,13 @@ below).
   `tools/q/cv7.py` … `cv12.py`, 57 quotes, 122 in the book; four blocks a page, all **close**), drafted by five agents
   and reviewed by four fresh ones (about 25 changes). The commentary comments on §352 under its label 351 (page 9: the
   notes say “under its §351”). CST-154–167 logged. Next: pages 13–14.
+- **Cūḷavagga (`cv`): hand-written parts done 2026-12-09** (autopilot): pages 13–14 (“The Chapter on the Five Hundred
+  (Pañcasatikakkhandhaka)”, “The Chapter on the Seven Hundred (Sattasatikakkhandhaka)”; quotes `tools/q/cv13.py`,
+  `cv14.py`, 20 quotes, 142 in the book; four blocks a page, all **close**), so all 14 pages have their title, lede,
+  summary and band; drafted by two agents, reviewed by two fresh ones (5 changes; the lead 1 more). The commentary on
+  the Pañcasatika sends the reader to its nidānavaṇṇanā: page 13 quotes the Pārājika commentary's Bāhiranidānakathā
+  (`('vin01a', ('prj', 1, 'nidana'), …)`, keys `SPR1_nidana_<k>_CV13`); page 14 sets §457 beside the Pācittiyapāḷi
+  §254–255 and §533–534 (keys `PCT_<§>_CV14`, own citations). No new source errors. Next: the guides.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.

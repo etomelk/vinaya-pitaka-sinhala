@@ -2681,3 +2681,45 @@ the quotation, §345 “vissāsi”, and the commentary's “Avapakāsantīti”
 **For the owner.** Nothing to decide.
 
 **Next.** `cv`, hand-written parts, part 3: pages 13–14; then the guides.
+
+## 2026-12-09 — Cūḷavagga (`cv`): hand-written parts, part 3 (pages 13–14)
+
+**Sources.** tipitaka-xml 0b50d33, tipitaka.lk ff1c05c, pitaka.lk-archive 59271ad (as the last run); the data of bhi
+1–15, pct 1–12, prj 1–22 and cv 1–14 regenerated at the start: no change.
+
+**Built.** Titles, ledes, summaries and notes bands of pages 13–14 (`src/cv/vagga-13.json`, `-14.json`, `band-13.html`,
+`band-14.html`; quotes `tools/q/cv13.py`, `cv14.py`, 20 quotes, copied by `add_sources_vin.py --only`; 142 in the
+book): “The Chapter on the Five Hundred (Pañcasatikakkhandhaka)”, “The Chapter on the Seven Hundred
+(Sattasatikakkhandhaka)”. Four blocks a page, all **close**. So all 14 pages have their title, lede, summary and band.
+- Page 13: the commentary has only labels 441 and 443 and says the rest was told in its nidānavaṇṇanā; three blocks
+  quote the Pārājika commentary's Bāhiranidānakathā (`('vin01a', ('prj', 1, 'nidana'), …)`, keys
+  `SPR1_nidana_<k>_CV13`, cited “Samantapāsādikā, Bāhiranidānakathā”): one short of five hundred chosen to make room
+  for Ānanda; Ānanda's arahantship apart from the four postures; the Vinaya recited first, with Upāli. The fourth
+  block: the elders' “dukkaṭa” (§443) said only in blame. The comment on §441 (“pariyāyena vuttaṃ”) left out: its
+  reading was not sure.
+- Page 14: four blocks on the commentary's §457: salt in a horn under the stored-food rule (set beside Pācittiyapāḷi
+  §254–255, keys `PCT_254_CV14`, `PCT_255_CV14`, own citations, “Bhojanavagga”); the rulings the fourth and fifth points
+  refer to (two uposatha halls; the Campeyya); “ekacco kappati” said of lawful practice; the sitting cloth without
+  fringe and the chedanaka pācittiya (Pācittiyapāḷi §533–534, “Ratanavagga”).
+
+**Drafting and review.** Drafted by two agents (one a page); reviewed by two fresh agents (`docs/REVIEW_BRIEF.md`),
+every changed or flagged point read by the lead:
+- page 13: summary “five hundred arahants … the lesser rules kept” → “five hundred less one arahants and Ānanda chosen
+  … the rules kept” (§437, §442), “first recital” → “recital” (the text does not say first); band §439 “puts it to the
+  Saṅgha that he would ask” (the motion's form).
+- page 14: band intro made grammatical; §254 is the rule's word-analysis, not the rule; “the Saṅgha still decides this
+  sixth point to be against the Dhamma”. The lead moved “as they meet to suspend him he appears at Kosambī” under
+  (§446–449), where §449 tells it, and cut “carried” to keep the lede at 150 words.
+
+**Checks.** `add_sources_vin.py --check` exact (592 quotes). `check_site` BAD 0 (78 pages). `plant_test
+--pages=cv:13,cv:14`: **20 of 20** caught. Playwright, pages 13 and 14 at 1280 and 390 px: no horizontal overflow;
+page 14's band at 390 px looked at.
+
+**New source errors.** None logged. Not logged (punctuation or unsure): the commentary on §443 “apicāyasmantānaṃ
+sandhāya desemi” where the text has “saddhāya” (both readable); §445 a single opening quote mark and “karissathā’’ti?.”;
+§446 “karomā’’ti te. Tassa”; §455 “kappati jaḷogiṃ, pātuṃ”; §457 a missing ‘‘ before “Vikālabhojane”, two “.” for “?”,
+a missing ’’ after “dasamaṃ salākaṃ nikkhipāmi”.
+
+**For the owner.** Nothing to decide.
+
+**Next.** `cv`, guides, part 1: draw `data/divisions/cv.json` for all 14 pages, then up to 30 guides from page 1.
