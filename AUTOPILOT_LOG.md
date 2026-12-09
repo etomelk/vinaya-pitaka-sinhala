@@ -2771,3 +2771,39 @@ Not logged: §52 “na garu kariṃsu” beside “na garuṃ kariṃsu” (both
 **For the owner.** Nothing to decide.
 
 **Next.** `cv`, guides, part 2: pages 3–5 (22 guides, the Samuccayakkhandhaka).
+
+## 2026-12-09 — Cūḷavagga (`cv`): guides, part 2 (pages 3–5, the Samuccayakkhandhaka)
+
+**Sources.** tipitaka-xml 0b50d33, tipitaka.lk ff1c05c, pitaka.lk-archive 59271ad (as the last run); the data of bhi
+1–15, pct 1–12, prj 1–22 and cv 1–14 regenerated at the start: no change.
+
+**Built.** 22 guides: page 3 g1–g8 (the Sukkavissaṭṭhi, Udāyī's offences, §97–133), page 4 g1–g6 (Parivāsa,
+§134–159), page 5 g1–g8 (headings 3–11, §160–184); 50 of the book's 150. Drafted by three agents (a page each) and
+reviewed by three fresh ones (`docs/REVIEW_BRIEF.md`). Settled wordings added: chārattaṃ mānattaṃ “six nights'
+mānatta”; tadupādāya, purimaṃ upādāya kept in Pāli (“on that basis”, “with reference to the earlier one”); the
+gerundive parivasitabbā “he is to live on probation”; suttāgata, suttapariyāpanna (§181) “handed down as a rule,
+included in the rules”.
+- Part names changed by the lead to what the units hold (`data/divisions/cv.json` and the guides' titleEnglish):
+  page 3 g7 adds “… and mānatta for three offences” (§128–129); page 4 g3 and g5 “Two offences concealed for two
+  months: probation asked for one (one month), then for the other” (the old names fitted only §141–146 / §150–155);
+  page 5 g1 adds “… and offences committed in between” (the thirty-six, §165); page 5 g6 “The eight on limited and
+  unlimited offences and the like, …” (§180's eight name more than those two).
+- Reviewers' changes read by the lead: page 3 g8 “three offences concealed for five days” → “four” (counted by
+  script in §132: committed while on probation, deserving mānatta, undergoing it, deserving rehabilitation); g4 and g7
+  readings naming the three offences of §114, §128 kept, pointed to the recountings in §112 and §125/§127; page 4
+  “friends” → “āvuso”, “first/second month” → “the month concealed knowingly … the other” (§154–155), g6 the §158
+  cases 4–6 and inShort wording; page 5 g6 inShort corrected (after madness, or at the Pātimokkha, one of the two
+  conceals and one does not: read in §181), g1, g5, g7 wordings fitted to their Pāli values.
+- Left as drafted: avisuddha glossed “not purified; not clear” (DPD's only sense, “not polished”, does not fit);
+  ruhati not glossed (DPD “heals”), rendered “takes effect / does not hold” in the items.
+
+**Checks.** Every file `bd_vin.py checkfile` ok; `bd_vin.py check` 0 problems. `check_site` BAD 0 (78 pages).
+`plant_test --pages=cv:3,cv:5`: **19 of 19** caught. Playwright, page 4 with its guides open at 1280 and 390 px: no
+horizontal overflow.
+
+**New source errors.** None logged. Noted by the drafters, not yet read in the XML (left for a later run): §147
+“aññattaro”, §152 “dvemāsappaṭicchānnānaṃ”, §145 “ki ayaṃ” (§144, §146 “kiṃ ayaṃ”).
+
+**For the owner.** Nothing to decide.
+
+**Next.** `cv`, guides, part 3: pages 6–7 (32 guides; the run may stop at 30).

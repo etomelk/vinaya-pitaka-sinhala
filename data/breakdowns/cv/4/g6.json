@@ -1,0 +1,256 @@
+{
+ "id": "4-g6",
+ "book": "cv",
+ "page": 4,
+ "section": "g6",
+ "paras": [
+  "156",
+  "159"
+ ],
+ "title": "Suddhantaparivāso",
+ "titleEnglish": "Probation for purification (suddhantaparivāsa)",
+ "reviewed": true,
+ "mainIdea": "A bhikkhu with many saṅghādisesa offences does not know, does not remember and is in doubt about the limit of his offences and the limit of the nights. The Blessed One has the Saṅgha give him probation for purification, with the request, the motion and the announcement (§156–157). He then sets out when probation for purification is to be given, six cases (§158), and when probation is to be given, three cases (§159); the section closes “Parivāso niṭṭhito”.",
+ "items": [
+  {
+   "text": "A certain bhikkhu has fallen into many saṅghādisesa offences. He does not know the limit of the offences or the limit of the nights, does not remember them, and is in doubt about both. He tells the bhikkhus and asks how he should proceed; they tell the Blessed One.",
+   "pali": "So āpattipariyantaṃ na jānāti; rattipariyantaṃ na jānāti",
+   "paras": "156"
+  },
+  {
+   "text": "The Blessed One: the Saṅgha is to give that bhikkhu probation for purification for those offences.",
+   "pali": "saṅgho tassa bhikkhuno tāsaṃ āpattīnaṃ suddhantaparivāsaṃ detu",
+   "paras": "156"
+  },
+  {
+   "text": "How it is given: he approaches the Saṅgha (the gestures given in short), states that he does not know, does not remember and is in doubt about the limit of the offences and of the nights, and asks for probation for purification. He asks a second and a third time; a capable, competent bhikkhu informs the Saṅgha.",
+   "pali": "Sohaṃ, bhante, saṅghaṃ tāsaṃ āpattīnaṃ suddhantaparivāsaṃ yācāmī",
+   "paras": "156"
+  },
+  {
+   "text": "The motion, the announcement (three times, the second and third in short) and the conclusion: probation for purification has been given by the Saṅgha.",
+   "pali": "Dinno saṅghena itthannāmassa bhikkhuno tāsaṃ āpattīnaṃ suddhantaparivāso",
+   "paras": "157"
+  },
+  {
+   "text": "Probation for purification is to be given (1) where he neither knows, remembers nor is sure of the limit of the offences or of the nights; (2) where he knows, remembers and is sure of the limit of the offences but not of the nights.",
+   "pali": "Āpattipariyantaṃ jānāti, rattipariyantaṃ na jānāti",
+   "paras": "158"
+  },
+  {
+   "text": "(3) Where he knows, remembers and is sure of the limit of the offences in part and not in part, and not of the nights; (4) where he does not know the limit of the offences, and knows that of the nights in part and not in part; (5) where he knows the limit of the offences, and that of the nights in part and not in part; (6) where he knows both in part and not in part (in each case remembering and being sure go as knowing does). Thus probation for purification is to be given.",
+   "pali": "Evaṃ kho, bhikkhave, suddhantaparivāso dātabbo",
+   "paras": "158"
+  },
+  {
+   "text": "Probation is to be given (1) where he knows, remembers and is sure of both the limit of the offences and the limit of the nights; (2) where he neither knows, remembers nor is sure of the limit of the offences but knows, remembers and is sure of that of the nights; (3) where he knows the limit of the offences in part and not in part, and knows that of the nights. Thus probation is to be given.",
+   "pali": "Āpattipariyantaṃ jānāti, rattipariyantaṃ jānāti; āpattipariyantaṃ sarati, rattipariyantaṃ sarati",
+   "paras": "159"
+  },
+  {
+   "text": "In every case of §158 the limit of the nights is not known, or known only in part; in every case of §159 it is known. The section closes: probation is finished.",
+   "pali": "Parivāso niṭṭhito",
+   "paras": "159"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Limit of the offences (known, remembered, sure)",
+   "Limit of the nights (known, remembered, sure)",
+   "What is given"
+  ],
+  "rows": [
+   {
+    "label": "§158 (1)",
+    "cells": [
+     {
+      "text": "not known"
+     },
+     {
+      "text": "not known"
+     },
+     {
+      "pali": "suddhantaparivāso dātabbo"
+     }
+    ]
+   },
+   {
+    "label": "§158 (2)",
+    "cells": [
+     {
+      "text": "known"
+     },
+     {
+      "text": "not known"
+     },
+     {
+      "pali": "suddhantaparivāso dātabbo"
+     }
+    ]
+   },
+   {
+    "label": "§158 (3)",
+    "cells": [
+     {
+      "text": "partly known"
+     },
+     {
+      "text": "not known"
+     },
+     {
+      "pali": "suddhantaparivāso dātabbo"
+     }
+    ]
+   },
+   {
+    "label": "§158 (4)",
+    "cells": [
+     {
+      "text": "not known"
+     },
+     {
+      "text": "partly known"
+     },
+     {
+      "pali": "suddhantaparivāso dātabbo"
+     }
+    ]
+   },
+   {
+    "label": "§158 (5)",
+    "cells": [
+     {
+      "text": "known"
+     },
+     {
+      "text": "partly known"
+     },
+     {
+      "pali": "suddhantaparivāso dātabbo"
+     }
+    ]
+   },
+   {
+    "label": "§158 (6)",
+    "cells": [
+     {
+      "text": "partly known"
+     },
+     {
+      "text": "partly known"
+     },
+     {
+      "pali": "suddhantaparivāso dātabbo"
+     }
+    ]
+   },
+   {
+    "label": "§159 (1)",
+    "cells": [
+     {
+      "text": "known"
+     },
+     {
+      "text": "known"
+     },
+     {
+      "pali": "parivāso dātabbo"
+     }
+    ]
+   },
+   {
+    "label": "§159 (2)",
+    "cells": [
+     {
+      "text": "not known"
+     },
+     {
+      "text": "known"
+     },
+     {
+      "pali": "parivāso dātabbo"
+     }
+    ]
+   },
+   {
+    "label": "§159 (3)",
+    "cells": [
+     {
+      "text": "partly known"
+     },
+     {
+      "text": "known"
+     },
+     {
+      "pali": "parivāso dātabbo"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Limits unknown",
+   "text": "Many offences; the limit of offences and of nights not known, not remembered, in doubt (§156).",
+   "pali": "āpattipariyante vematiko, rattipariyante vematiko"
+  },
+  {
+   "step": "Probation for purification",
+   "text": "Given by request, motion and announcement (§156–157).",
+   "pali": "suddhantaparivāsaṃ detu"
+  },
+  {
+   "step": "When it is given",
+   "text": "Six cases (§158).",
+   "pali": "Kathañca, bhikkhave, suddhantaparivāso dātabbo"
+  },
+  {
+   "step": "When probation is given",
+   "text": "Three cases (§159).",
+   "pali": "Kathañca, bhikkhave, parivāso dātabbo"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "sambahula",
+   "meaning": "many; numerous"
+  },
+  {
+   "pali": "āpattipariyanta",
+   "meaning": "(vinaya) the limit of the offences"
+  },
+  {
+   "pali": "rattipariyanta",
+   "meaning": "(vinaya) the limit of the nights"
+  },
+  {
+   "pali": "nassarati",
+   "meaning": "does not remember"
+  },
+  {
+   "pali": "vematika",
+   "meaning": "doubtful; uncertain"
+  },
+  {
+   "pali": "nibbematika",
+   "meaning": "without doubt; certain"
+  },
+  {
+   "pali": "ekacca",
+   "meaning": "some; in part"
+  },
+  {
+   "pali": "suddhantaparivāsa",
+   "meaning": "(vinaya) probation for purification"
+  },
+  {
+   "pali": "parivāsa",
+   "meaning": "(vinaya) probation"
+  },
+  {
+   "pali": "niṭṭhita",
+   "meaning": "finished; completed"
+  }
+ ],
+ "inShort": "A bhikkhu who neither knows, remembers nor is sure of the limit of his many saṅghādisesa offences and of the nights is given probation for purification, by request, motion and announcement (§156–157). It is given in six cases, in each of which the limit of the nights is not known or only partly known (§158); probation (parivāsa) is given in three cases, in each of which the limit of the nights is known (§159)."
+}

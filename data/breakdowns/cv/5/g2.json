@@ -1,0 +1,137 @@
+{
+ "id": "5-g2",
+ "book": "cv",
+ "page": 5,
+ "section": "g2",
+ "paras": [
+  "166",
+  "168"
+ ],
+ "title": "5. Mānattasatakaṃ",
+ "titleEnglish": "The hundred on mānatta (1)",
+ "reviewed": true,
+ "mainIdea": "A bhikkhu falls into many saṅghādisesa offences and disrobes; fully ordained again, he conceals them or not. Where he concealed them neither before nor after, mānatta is to be given; otherwise probation for the mass of offences (āpattikkhandha) as long as it was concealed, the later, the earlier or both, and then mānatta (§166). The same four cases are set out where some of the offences were concealed and some not (§167), and where he knew some of them and not others and concealed only those he knew (§168): in both, probation for the earlier mass where he conceals nothing afterwards, for the earlier and the later where he conceals afterwards.",
+ "items": [
+  {
+   "text": "Having fallen into many saṅghādisesa offences, a bhikkhu does not conceal them and disrobes; fully ordained again, he does not conceal them: mānatta is to be given to him.",
+   "pali": "Tassa, bhikkhave, bhikkhuno mānattaṃ dātabbaṃ",
+   "paras": "166"
+  },
+  {
+   "text": "He does not conceal them and disrobes; fully ordained again, he conceals them: having given probation for the later mass of offences, according as it was concealed, mānatta is to be given.",
+   "pali": "pacchimasmiṃ āpattikkhandhe yathāpaṭicchanne parivāsaṃ datvā mānattaṃ dātabbaṃ",
+   "paras": "166"
+  },
+  {
+   "text": "He conceals them and disrobes; fully ordained again, he does not conceal them: probation for the earlier mass of offences, according as it was concealed, then mānatta.",
+   "pali": "purimasmiṃ āpattikkhandhe yathāpaṭicchanne parivāsaṃ datvā",
+   "paras": "166"
+  },
+  {
+   "text": "He conceals them and disrobes; fully ordained again, he conceals them: probation for both the earlier and the later mass, according as they were concealed, then mānatta.",
+   "pali": "purimasmiñca pacchimasmiñca āpattikkhandhe yathāpaṭicchanne",
+   "paras": "166"
+  },
+  {
+   "text": "Some of his offences are concealed and some unconcealed. Having disrobed and been fully ordained again, he does not conceal afterwards those he concealed before, nor those he did not conceal before: probation for the earlier mass, then mānatta.",
+   "pali": "Tassa honti āpattiyo paṭicchannāyopi appaṭicchannāyopi",
+   "paras": "167"
+  },
+  {
+   "text": "Where afterwards he conceals those he had not concealed before, or those he had concealed, or both: in each of the three cases probation for the earlier and the later mass, then mānatta.",
+   "pali": "yā āpattiyo pubbe nacchādesi tā āpattiyo pacchā chādeti",
+   "paras": "167"
+  },
+  {
+   "text": "He knows some of the offences and not others; he conceals those he knows and not those he does not know. Fully ordained again, knowing them, he conceals neither those he concealed before knowing them nor those he did not conceal before, not knowing them: probation for the earlier mass, then mānatta.",
+   "pali": "Ekaccā āpattiyo jānāti, ekaccā āpattiyo na jānāti",
+   "paras": "168"
+  },
+  {
+   "text": "Where afterwards, knowing them, he conceals those he had not concealed, or those he had concealed, or both: in each of the three cases probation for the earlier and the later mass, then mānatta.",
+   "pali": "tā āpattiyo pacchā jānitvā chādeti",
+   "paras": "168"
+  }
+ ],
+ "flow": [
+  {
+   "step": "Unconcealed throughout",
+   "text": "Mānatta only (§166).",
+   "pali": "bhikkhuno mānattaṃ dātabbaṃ"
+  },
+  {
+   "step": "Concealed after, before, or both",
+   "text": "Probation for the later, the earlier, or both masses, then mānatta (§166).",
+   "pali": "yathāpaṭicchanne parivāsaṃ datvā mānattaṃ dātabbaṃ"
+  },
+  {
+   "step": "Some concealed, some not",
+   "text": "Four cases: the earlier mass, or the earlier and the later (§167).",
+   "pali": "paṭicchannāyopi appaṭicchannāyopi"
+  },
+  {
+   "step": "Some known, some not",
+   "text": "The same four cases (§168).",
+   "pali": "Ekaccā āpattiyo jānāti"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "sambahula",
+   "meaning": "many; numerous"
+  },
+  {
+   "pali": "saṅghādisesa",
+   "meaning": "offence requiring communal rehabilitation"
+  },
+  {
+   "pali": "appaṭicchādetvā",
+   "meaning": "having not concealed"
+  },
+  {
+   "pali": "paṭicchādetvā",
+   "meaning": "having concealed"
+  },
+  {
+   "pali": "vibbhamati",
+   "meaning": "leaves the monkhood; disrobes"
+  },
+  {
+   "pali": "upasampanna",
+   "meaning": "(vinaya) ordained as a monastic"
+  },
+  {
+   "pali": "āpattikkhandha",
+   "meaning": "class of offences; group of offences"
+  },
+  {
+   "pali": "yathāpaṭicchanna",
+   "meaning": "according to the (duration) concealed"
+  },
+  {
+   "pali": "purima",
+   "meaning": "earlier; former; previous"
+  },
+  {
+   "pali": "pacchima",
+   "meaning": "later; last"
+  },
+  {
+   "pali": "paṭicchanna",
+   "meaning": "concealed; hidden"
+  },
+  {
+   "pali": "appaṭicchanna",
+   "meaning": "unconcealed; not hidden"
+  },
+  {
+   "pali": "ekacca",
+   "meaning": "some; certain"
+  },
+  {
+   "pali": "ajānitvā",
+   "meaning": "having not known"
+  }
+ ],
+ "inShort": "A bhikkhu who disrobes with saṅghādisesa offences and is ordained again is given mānatta alone if he never concealed them; if he concealed them before, after, or both, he is given probation for the earlier, the later, or both masses of offences, as long as each was concealed, and then mānatta. Where some were concealed and some not, or he knew some and not others, he is given probation for the earlier mass if he conceals nothing afterwards, and for the earlier and the later if he conceals any afterwards, then mānatta."
+}

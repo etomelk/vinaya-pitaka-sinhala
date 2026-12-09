@@ -457,6 +457,9 @@ below).
   bhikkhūhi sampayojetabbaṃ is “not to quarrel with bhikkhus”, savacanīya “a summons”, okāsa “leave”, adhammena “not
   in accordance with the Dhamma”, lomaṃ pāteti “is subdued”, and the marks of respect one list throughout. CST-168–172
   logged. Next: pages 3–5.
+- **Cūḷavagga (`cv`): guides, pages 3–5 done 2026-12-09** (autopilot): 22 guides (the Samuccayakkhandhaka's three
+  pages; 50 of 150), drafted by three agents and reviewed by three fresh ones; five part names fitted to what their units
+  hold. chārattaṃ mānattaṃ is “six nights' mānatta”, parivasitabbā “he is to live on probation”. Next: pages 6–7.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.

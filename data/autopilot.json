@@ -10,15 +10,12 @@
  ],
  "book": "cv",
  "step": "guides",
- "part": 2,
+ "part": 3,
  "next_pages": [
-  3,
-  4,
-  5
+  6,
+  7
  ],
  "status": "running",
- "note": "2026-12-09: cv guides, part 1 done (divisions for all 14 pages, 150 parts; 28 guides, pages 1–2). check_site BAD 0 (78 pages), plant_test 21 of 21. Next: cv guides, part 2: pages 3–5 (22 guides).",
- "lock": {
-  "since": "2026-12-09T05:42:24Z"
- }
+ "note": "2026-12-09: cv guides, part 2 done (pages 3–5, 22 guides; 50 of the book's 150). check_site BAD 0 (78 pages), plant_test 19 of 19. Next: cv guides, part 3: pages 6–7 (32 guides; may stop at 30).",
+ "lock": null
 }

@@ -1,0 +1,122 @@
+{
+ "id": "5-g4",
+ "book": "cv",
+ "page": 5,
+ "section": "g4",
+ "paras": [
+  "172",
+  "175"
+ ],
+ "title": "6. Samūlāyasamodhānaparivāsacatussataṃ",
+ "titleEnglish": "The four hundred on combined probation with being sent back (1)",
+ "reviewed": true,
+ "mainIdea": "A bhikkhu on probation commits many saṅghādisesa offences in between and disrobes; fully ordained again, he conceals them or not. Where he concealed them neither before nor after, he is to be sent back to the beginning; where he concealed them before, after, or both, he is to be sent back to the beginning and given combined probation with the earlier offence for the offences according as they were concealed (§172). Where some were concealed and some not (§173), where he knew some and not others (§174), and where he remembered some and not others (§175), each of the four cases has the second ruling: sent back to the beginning and combined probation.",
+ "items": [
+  {
+   "text": "A bhikkhu on probation commits many saṅghādisesa offences in between, does not conceal them and disrobes; fully ordained again, he does not conceal them: he is to be sent back to the beginning.",
+   "pali": "antarā sambahulā saṅghādisesā āpattiyo āpajjitvā appaṭicchādetvā vibbhamati",
+   "paras": "172"
+  },
+  {
+   "text": "He does not conceal them and disrobes, and conceals them when ordained again; or he conceals them and disrobes, and does not conceal them, or conceals them, when ordained again: in each case he is to be sent back to the beginning, and for the offences, according as they were concealed, combined probation is to be given together with the earlier offence.",
+   "pali": "Yathāpaṭicchannānañcassa āpattīnaṃ purimāya āpattiyā samodhānaparivāso dātabbo",
+   "paras": "172"
+  },
+  {
+   "text": "Some of the offences he commits in between are concealed and some unconcealed. Having disrobed and been fully ordained again, he conceals afterwards none of them, or those he had not concealed, or those he had concealed, or both: in all four cases he is sent back to the beginning and given combined probation.",
+   "pali": "Tassa honti āpattiyo paṭicchannāyopi appaṭicchannāyopi",
+   "paras": "173"
+  },
+  {
+   "text": "He knows some of them and not others, and conceals only those he knows. Fully ordained again, knowing them, in the same four cases: sent back to the beginning and given combined probation.",
+   "pali": "Ekaccā āpattiyo jānāti, ekaccā āpattiyo na jānāti",
+   "paras": "174"
+  },
+  {
+   "text": "He remembers some of them and not others, and conceals only those he remembers. Fully ordained again, remembering them, in the same four cases: sent back to the beginning and given combined probation.",
+   "pali": "Ekaccā āpattiyo sarati, ekaccā āpattiyo nassarati",
+   "paras": "175"
+  }
+ ],
+ "flow": [
+  {
+   "step": "Unconcealed throughout",
+   "text": "Sent back to the beginning only (§172).",
+   "pali": "So bhikkhu mūlāya paṭikassitabbo"
+  },
+  {
+   "step": "Concealed before, after or both",
+   "text": "Sent back and given combined probation (§172).",
+   "pali": "purimāya āpattiyā samodhānaparivāso dātabbo"
+  },
+  {
+   "step": "Some concealed, some not",
+   "text": "Four cases, each sent back and combined probation (§173).",
+   "pali": "paṭicchannāyopi appaṭicchannāyopi"
+  },
+  {
+   "step": "Known and remembered",
+   "text": "The same four cases, the same ruling (§174–175).",
+   "pali": "Ekaccā āpattiyo sarati"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "parivasanta",
+   "meaning": "living on probation"
+  },
+  {
+   "pali": "sambahula",
+   "meaning": "many; numerous"
+  },
+  {
+   "pali": "saṅghādisesa",
+   "meaning": "offence requiring communal rehabilitation"
+  },
+  {
+   "pali": "appaṭicchādetvā",
+   "meaning": "having not concealed"
+  },
+  {
+   "pali": "paṭicchādetvā",
+   "meaning": "having concealed"
+  },
+  {
+   "pali": "vibbhamati",
+   "meaning": "leaves the monkhood; disrobes"
+  },
+  {
+   "pali": "upasampanna",
+   "meaning": "(vinaya) ordained as a monastic"
+  },
+  {
+   "pali": "paṭikassitabba",
+   "meaning": "should be sent back (to the beginning of a legal action)"
+  },
+  {
+   "pali": "samodhānaparivāsa",
+   "meaning": "combined probation"
+  },
+  {
+   "pali": "purima",
+   "meaning": "earlier; former; previous"
+  },
+  {
+   "pali": "ekacca",
+   "meaning": "some; certain"
+  },
+  {
+   "pali": "jānitvā",
+   "meaning": "having known; having found out"
+  },
+  {
+   "pali": "sarati",
+   "meaning": "remembers; recollects"
+  },
+  {
+   "pali": "assaritvā",
+   "meaning": "not having remembered"
+  }
+ ],
+ "inShort": "A bhikkhu on probation who commits saṅghādisesa offences in between and disrobes, then is ordained again, is sent back to the beginning if he never concealed them; if he concealed them at any point, he is sent back to the beginning and given combined probation with the earlier offence for them, as long as they were concealed. Where some were concealed and some not, or he knew or remembered only some, every case takes the second ruling."
+}
