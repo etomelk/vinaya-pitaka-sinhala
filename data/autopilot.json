@@ -20,5 +20,7 @@
  ],
  "status": "running",
  "note": "2026-12-09: cv text part 2 done (pages 6–9; align_vin applies bjt_shift before bjt_split). check_site BAD 0 (73 pages), plant_test 32 of 32. Next: cv text part 3, pages 10–14.",
- "lock": null
+ "lock": {
+  "since": "2026-12-09T02:42:05Z"
+ }
 }
