@@ -413,6 +413,13 @@ below).
   page 5 §183 (CST's "avisuddho" against the Sinhalese books' "visuddho", which Buddha Jayanthi prints). The computed
   lede names CST's bold only on a page that has some. `check_site` BAD 0 (69 pages), `plant_test` 31 of 31 on pages
   1, 2, 5; no overflow. No new source errors. Next: the text of pages 6–9.
+- **Cūḷavagga (`cv`): text, pages 6–9 done 2026-12-09** (autopilot): the Samatha-, Khuddakavatthu-, Senāsana- and
+  Saṅghabhedakakkhandhaka (§185–355), every flagged row read in both Pāli texts (`tools/tr_spec.py`). Page 6's
+  analysis of the four adhikaraṇas (§213–228) placed unit by unit (`bjt_shift`, `bjt_split`; `align_vin` now applies
+  the shifts before the splits, every earlier page's data unchanged); **two joined rows** (`bjt_join`, notes: page 6
+  §240–241, page 8 §304–306); notes where Buddha Jayanthi closes a bhāṇavāra elsewhere (page 7 §268) or gives two
+  rulings in the other order (page 7 §280). `check_site` BAD 0 (73 pages), `plant_test` 32 of 32 on pages 6, 7, 8;
+  no overflow. No new source errors. Next: the text of pages 10–14.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.

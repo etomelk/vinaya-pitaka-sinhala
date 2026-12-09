@@ -244,6 +244,19 @@ def page_align(chapter, text, fix=None, patch=None, prose=False, shift=None, spl
         # which the aligner put several CST paragraphs (a one-line rule, "Talaghātake pācittiya"nti, with the paragraph
         # before it) although Buddha Jayanthi has entries for each; read in both Pāli texts, the group is divided, the
         # first k1 BJT units to the first paragraph, the next k2 to the second …
+        for l, k in (shift or {}).items():
+            i = next(i for i, x in enumerate(g) if x[1][0] == l)
+            if k > 0:
+                assert i > 0 and len(g[i][0]) > k, f'bjt_shift: row {l} cannot give up {k} units'
+                g[i - 1] = (g[i - 1][0] + g[i][0][:k], g[i - 1][1], 0)
+                g[i] = (g[i][0][k:], g[i][1], 0)
+            else:
+                assert i > 0 and len(g[i - 1][0]) > -k, f'bjt_shift: the row before {l} cannot give up {-k} units'
+                g[i] = (g[i - 1][0][k:] + g[i][0], g[i][1], 0)
+                g[i - 1] = (g[i - 1][0][:k], g[i - 1][1], 0)
+            g[i - 1] = (g[i - 1][0], g[i - 1][1], score(*g[i - 1][:2])); g[i] = (g[i][0], g[i][1], score(*g[i][:2]))
+        # (2026-12-09, the Cūḷavagga's page 6) the shifts are applied before the splits, so that a split can divide a
+        # row the shifts have filled; on the pages that had both before (pct 1) they touch other rows, the same result
         for l, ks in (split or {}).items():
             i = next(i for i, x in enumerate(g) if x[1][0] == l)
             us, labs, _ = g[i]
@@ -256,17 +269,6 @@ def page_align(chapter, text, fix=None, patch=None, prose=False, shift=None, spl
                     round(ratio(''.join(_full(text['units'][x]) for x in part), lab[lb]), 2)
                 new.append((part, [lb], r))
             g[i:i + 1] = new
-        for l, k in (shift or {}).items():
-            i = next(i for i, x in enumerate(g) if x[1][0] == l)
-            if k > 0:
-                assert i > 0 and len(g[i][0]) > k, f'bjt_shift: row {l} cannot give up {k} units'
-                g[i - 1] = (g[i - 1][0] + g[i][0][:k], g[i - 1][1], 0)
-                g[i] = (g[i][0][k:], g[i][1], 0)
-            else:
-                assert i > 0 and len(g[i - 1][0]) > -k, f'bjt_shift: the row before {l} cannot give up {-k} units'
-                g[i] = (g[i - 1][0][k:] + g[i][0], g[i][1], 0)
-                g[i - 1] = (g[i - 1][0][:k], g[i - 1][1], 0)
-            g[i - 1] = (g[i - 1][0], g[i - 1][1], score(*g[i - 1][:2])); g[i] = (g[i][0], g[i][1], score(*g[i][:2]))
         return g
     if len(cs) == 1:
         return [(list(range(len(bp))), [cs[0][0]], round(ratio(''.join(bp), cs[0][1]), 2))]

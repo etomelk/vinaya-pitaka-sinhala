@@ -78,7 +78,7 @@ BOOKS = {
     # 14 pages: a khandhaka each, the Samuccayakkhandhaka in three at CST's headings 1, 2, 3–11
     'cv': _b(5, 4, 'Cūḷavagga', 'Cūḷavaggapāḷi', 'vin02m3',
              ['vp-cv.json', 'vp-cv-3.json', 'vp-cv-5.json', 'vp-cv-8.json'], 14, cst_a='vin02a3',
-             khandhaka=True, bjt_start=(5, 0), built=[1, 2, 3, 4, 5],
+             khandhaka=True, bjt_start=(5, 0), built=[1, 2, 3, 4, 5, 6, 7, 8, 9],
              plan=[('chapter', 1), ('chapter', 2), ('heads', 3, 1, 1), ('heads', 3, 2, 2), ('heads', 3, 3, 11)]
                   + [('chapter', k) for k in range(4, 13)],
              bjt_plan=[(1, None, {'kh': True}), (2, None, {'kh': True}), (3, None, {'kh': True, 'heads': (1, 1)}),

@@ -10,16 +10,15 @@
  ],
  "book": "cv",
  "step": "text",
- "part": 2,
+ "part": 3,
  "next_pages": [
-  6,
-  7,
-  8,
-  9
+  10,
+  11,
+  12,
+  13,
+  14
  ],
  "status": "running",
- "note": "2026-12-09: cv text part 1 done (pages 1–5; align_vin moves Buddha Jayanthi's centred headings and closing lines to their rows on khandhaka pages). check_site BAD 0 (69 pages), plant_test 31 of 31. Next: cv text part 2, pages 6–9 (6 and 7 count as two).",
- "lock": {
-  "since": "2026-12-09T02:12:10Z"
- }
+ "note": "2026-12-09: cv text part 2 done (pages 6–9; align_vin applies bjt_shift before bjt_split). check_site BAD 0 (73 pages), plant_test 32 of 32. Next: cv text part 3, pages 10–14.",
+ "lock": null
 }

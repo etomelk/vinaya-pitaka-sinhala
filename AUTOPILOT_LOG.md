@@ -2508,3 +2508,39 @@ footnote plant caught). Playwright, pages 1, 2, 5 at 1280 and 390 px: no horizon
 **For the owner.** Nothing to decide.
 
 **Next.** `cv`, text part 2: pages 6–9 (pages 6 and 7, above 8,000 words, count as two each).
+
+## 2026-12-09 — Cūḷavagga (`cv`): text, part 2 (pages 6–9)
+
+**Sources.** tipitaka-xml 0b50d33, tipitaka.lk ff1c05c, pitaka.lk-archive 59271ad (as the last run); the data of bhi
+1–15, pct 1–12, prj 1–22 and cv 1–5 regenerated at the start and again after the tool change below: no change.
+
+**Built.** Pages 6–9: the Samathakkhandhaka (§185–242, 57 rows), the Khuddakavatthukkhandhaka (§243–293, 51 rows),
+the Senāsanakkhandhaka (§294–329, 34 rows) and the Saṅghabhedakakkhandhaka (§330–355, 26 rows). Computed ledes.
+
+**Tool.** `align_vin.page_align` (prose pages) now applies `bjt_shift` before `bjt_split`, so that a split can divide
+a row the shifts have filled (page 6). The only page that had both before (pct 1) touches other rows: its data came out
+unchanged, as did every other built page's.
+
+**Read by hand in both Pāli texts** (`tools/tr_spec.py` ('cv', 6)–('cv', 9)):
+- page 6: the aligner had put the tiṇavatthāraka's motions and the whole analysis of the four adhikaraṇas out of step
+  (one row held CST's §215–227 with two Buddha Jayanthi units). Buddha Jayanthi's units read one by one against CST's
+  paragraphs and placed by `bjt_shift` (§213, 214, 215, 228) and `bjt_split` (§215–227, thirteen rows, 54 units);
+  **§240–241 one row** (`bjt_join`, note: Buddha Jayanthi's paragraph holds the first side informing its own party and
+  the other side's, in short). Read: §210 (its own closing line "ආකඞ්ඛමාන ඡක්කං නිට්ඨිතං."), §214 (the motion in
+  short in Buddha Jayanthi).
+- page 7: `bjt_shift` §268 +1 (Buddha Jayanthi closes its second bhāṇavāra before the Bhagga journey, CST after it:
+  each line stays with the text it closes; note) and §281 +2 (the gihipāruta ruling, which Buddha Jayanthi gives after
+  the saṃvelliya one and CST before, goes back to §280; note). Read: §268, 278 (CST's list in short), 280.
+- page 8: `bjt_shift` §297 −8, §298 +24 (its "10." and "15." open CST's §297 and §298); **§304–306 one row**
+  (`bjt_join`, note: two Buddha Jayanthi paragraphs run across CST's breaks in the Anāthapiṇḍika story). Read: §327,
+  329 (CST gives the appointments in short, Buddha Jayanthi writes them out).
+- page 9: §355 read (Buddha Jayanthi writes out the schismatic's cases CST gives in short).
+
+**Checks.** `check_site` BAD 0 (73 pages). `plant_test --pages=cv:6,cv:7,cv:8`: **32 of 32** caught (the bold plant
+skipped, the file has no bold). Playwright, pages 6 and 8 at 1280 and 390 px: no horizontal overflow.
+
+**New source errors.** None.
+
+**For the owner.** Nothing to decide.
+
+**Next.** `cv`, text part 3: pages 10–14 (none above 8,000 words).

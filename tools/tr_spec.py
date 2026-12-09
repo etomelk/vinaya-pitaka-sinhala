@@ -560,4 +560,73 @@ SPEC = {
             '183': 'After bjt_shift: the same nine cases and the same frame from opening to ending, but CST’s bhikkhu is “avisuddho” where Buddha Jayanthi’s is “visuddho” (see the note); CST closes with “Dutiyanavakaṃ niṭṭhitaṃ.”, Buddha Jayanthi with “මූලායපටිකස්සනවිසුද්ධිනවකං නිට්ඨිතං.”, and CST writes cases 1–9 out where Buddha Jayanthi gives three groups (“1-3.”, “4-6.”, “7-9.”). Hence the likeness. Read 2026-12-09.',
             '184': 'After bjt_shift: CST’s Tatiyanavaka against Buddha Jayanthi’s “දුතියමූලායපටිකස්සනවිසුද්ධිනවකං”: the same nine cases of one who, thinking “I am undergoing parivāsa”, falls into further offences and, standing at that stage, remembers them; the same opening, and the same closing sentence; the closing lines differ (CST “Tatiyanavakaṃ niṭṭhitaṃ.”, Buddha Jayanthi “දුතියමූලායපටිකස්සනවිසුද්ධිනවකං නිට්ඨිතං.”). Read 2026-12-09.',
         }},
+    ('cv', 6): {
+        # read 2026-12-09 (autopilot, cv text part 2) with tools/align_view.py, in both Pāli texts. The aligner had
+        # put the tiṇavatthāraka's motions and the whole analysis of the four adhikaraṇas (CST §213–227) out of step:
+        # Buddha Jayanthi's units were read one by one against CST's paragraphs:
+        #   §212 = units 110–115 (its 19.–21. and "Athāparesaṃ … sako pakkho ñāpetabbo"); §213 = 116–118 (its 22.,
+        #   the first side's motion to the Saṅgha); §214 = 119–123 (its 23., the other side's, and "Evañca pana …
+        #   vuṭṭhitā honti"); §215 = 124–129 (its 24.–25., the occasion and the four adhikaraṇas); §216 = 130–134
+        #   (roots of a dispute); §217 = 135–141 (of an accusation, with the body and speech); §218 = 142; §219 = 143;
+        #   §220 = 144–146; §221 = 147–150; §222 = 151–153; §223 = 154–157 (wholesome, unwholesome, indeterminate);
+        #   §224 = 158–162; §225 = 163–167; §226 = 168–172; §227 = 173–177 (dispute and adhikaraṇa …); §228 opens
+        #   with its 42. "Vivādādhikaraṇaṃ katihi samathehi sammati?" (unit 178)
+        # §240–241: Buddha Jayanthi's unit 264 holds the first side's informing of its own party (§240's end) and the
+        # other side's (§241, in short), so the two are one row (bjt_join); units 265–268 (the first side's motion to
+        # the Saṅgha, "ekatopakkhikānaṃ … saṅgho ñāpetabbo") open §242, as CST's
+        'bjt_shift': {'213': 2, '214': -39, '215': -53, '228': -1, '241': -1, '242': -4},
+        'bjt_split': {'215': [6, 5, 7, 1, 1, 3, 4, 3, 4, 5, 5, 5, 5]},
+        'bjt_join': [['240', '241']],
+        'notes': {'240': {'bjt': 'Buddha Jayanthi’s paragraph that ends §240 (the first side informing its own party) goes on with §241 (the other side, in short, “Athāparesaṃ … -පෙ- …”), so the two paragraphs are shown together.'}},
+        'read': {
+            '210': 'The same six grounds from opening to ending; Buddha Jayanthi closes with a centred line of its own, “ආකඞ්ඛමාන ඡක්කං නිට්ඨිතං.”, where CST has none. Hence the ending. Read 2026-12-09.',
+            '214': 'After bjt_shift: the other side’s motion and announcement and “Evañca pana, bhikkhave, te bhikkhū tāhi āpattīhi vuṭṭhitā honti …”, the same from opening to ending; Buddha Jayanthi gives the motion in short (“-පෙ-”) where CST writes it out. Hence the likeness. Read 2026-12-09.',
+            '240': 'Joined with §241 (bjt_join): see the note. Read 2026-12-09.',
+            '241': 'See §240.',
+        }},
+    ('cv', 7): {
+        # read 2026-12-09 (autopilot, cv text part 2) with tools/align_view.py, in both Pāli texts
+        'bjt_shift': {
+            # §267–268: Buddha Jayanthi closes its second bhāṇavāra (the centred "දුතිය භාණවාරං.", Sinhala "දෙවෙනි බණවර
+            # නිමියේ ය.", unit 308) after the Vaḍḍha story, before the Bhagga journey; CST closes it at the end of §268
+            # ("Dutiyabhāṇavāro niṭṭhito."). Each edition's line stays with the text it closes: unit 308 to §267's row
+            '268': 1,
+            # §280–281: Buddha Jayanthi gives the ruling on wearing the robe as householders do (gihipārutaṃ, units
+            # 433–434) after the one on saṃvelliya; CST gives it before. Both belong to CST's §280
+            '281': 2,
+        },
+        'notes': {
+            '268': {'bjt': 'Buddha Jayanthi closes the second bhāṇavāra before this paragraph (its “දුතිය භාණවාරං.” is shown at the end of the row before); CST closes it at the end of this paragraph.'},
+            '280': {'bjt': 'Buddha Jayanthi gives the ruling on wearing the upper robe as householders do after the one on saṃvelliya; CST gives it before.'},
+        },
+        'read': {
+            '268': 'After bjt_shift: the Bhagga journey, Prince Bodhi’s cloth, the woman’s cloth and the washed-feet mat, the same from opening to ending; CST closes with “Dutiyabhāṇavāro niṭṭhito.”, which Buddha Jayanthi gives before the paragraph (see the note). Hence the ending. Read 2026-12-09.',
+            '280': 'After bjt_shift: the same three rulings (gihinivatthaṃ, gihipārutaṃ, saṃvelliyaṃ) in both, Buddha Jayanthi’s second and third in the other order (see the note). Hence the likeness and the ending. Read 2026-12-09.',
+            '278': 'The same rulings on the waist-band from opening to ending; CST gives the list of materials in short (“aṭṭhimayaṃ…pe… saṅkhanābhimayaṃ suttamaya”nti) where Buddha Jayanthi writes it out. Hence the ending. Read 2026-12-09.',
+        }},
+    ('cv', 8): {
+        # read 2026-12-09 (autopilot, cv text part 2) with tools/align_view.py, in both Pāli texts
+        'bjt_shift': {
+            # §296–298: Buddha Jayanthi's "10." (unit 43, the charnel-ground bed "masārako mañco") opens CST's §297,
+            # its "15." (unit 111, the sectarians' white-washed dwellings) CST's §298; the aligner had put both edges
+            # eight units late and twenty-four early
+            '297': -8, '298': 24,
+        },
+        # §304–306: Buddha Jayanthi's paragraph that opens with Anāthapiṇḍika lying down mindful of the Buddha (unit
+        # 249) holds §304's last sentence and §305's opening, and its unit 262 holds §305's last sentence ("Assosi kho
+        # rājagahako seṭṭhī …") and §306's opening (the seṭṭhi's offer): the three paragraphs are one row
+        'bjt_join': [['304', '305', '306']],
+        'notes': {'304': {'bjt': 'Buddha Jayanthi’s paragraphs run across CST’s breaks here: one holds the end of §304 (Anāthapiṇḍika lies down mindful of the Buddha) and the opening of §305, another the end of §305 and the opening of §306 (the seṭṭhi of Rājagaha’s offer), so the three paragraphs are shown together.'}},
+        'read': {
+            '304': 'Joined with §305 and §306 (bjt_join): see the note. Read 2026-12-09.',
+            '305': 'See §304.',
+            '306': 'See §304.',
+            '327': 'The same appointments (assigner of lodgings, storekeeper, receiver and distributor of robes, distributor of rice-gruel, fruit and food) from opening to ending; CST gives all but the last in short (“…pe…”), Buddha Jayanthi writes each out with its motion and announcement. Hence the likeness. Read 2026-12-09.',
+            '329': 'The same appointments (taker of the cloths, of the bowls, sender of the monastery attendants and of the novices) from opening to ending; CST gives all but the last in short (“…pe…”), Buddha Jayanthi writes them out. Hence the likeness. Read 2026-12-09.',
+        }},
+    ('cv', 9): {
+        # read 2026-12-09 (autopilot, cv text part 2) with tools/align_view.py, in both Pāli texts
+        'read': {
+            '355': 'Upāli’s questions on the schismatic bound for hell and not, the same from opening (“Siyā nu kho, bhante, saṅghabhedako āpāyiko …”) to ending (the third bhāṇavāra’s closing line in both); Buddha Jayanthi writes out cases CST gives in short (“…pe…”: the doubter’s cases, the eighteen grounds). Hence the likeness. Read 2026-12-09.',
+        }},
 }
