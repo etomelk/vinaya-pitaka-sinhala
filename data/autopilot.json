@@ -20,5 +20,7 @@
  ],
  "status": "running",
  "note": "2026-12-09: cv text setup done (part 2: the commentary, vin_text.cv_part for vin02a3, all 14 pages; CST-146). check_site BAD 0 (63 pages), plant_test 11 of 11. Next: cv text part 1, pages 1–5 (page 1, 13,675 words, counts as two).",
- "lock": null
+ "lock": {
+  "since": "2026-12-09T01:42:21Z"
+ }
 }
