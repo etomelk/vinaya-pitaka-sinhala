@@ -2600,6 +2600,244 @@
    "status": "waiting",
    "found": "2026-12-09",
    "reported": null
+  },
+  {
+   "id": "CST-154",
+   "book": "cv",
+   "cst": "243",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Khuddakavatthukkhandhaka §243, the case of bathing in an unsuitable place (aṭṭāne)",
+   "given": "khiyantānaṃ",
+   "expected": "“khiyyantānaṃ”, as everywhere else in the same formula. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; not quoted in the notes.",
+   "check": {
+    "count": 1,
+    "text": "khiyantānaṃ"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-155",
+   "book": "cv",
+   "cst": "297",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Senāsanakkhandhaka §297",
+   "given": "orācesuṃ",
+   "expected": "“ārocesuṃ”. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; not quoted in the notes.",
+   "check": {
+    "count": 1,
+    "text": "orācesuṃ"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-156",
+   "book": "cv",
+   "cst": "310",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Senāsanakkhandhaka §310, the Buddha’s question to Sāriputta",
+   "given": "Kissa tvaṃ, sāriputtaṃ",
+   "expected": "“sāriputta” (vocative), as at §313. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; not quoted in the notes.",
+   "check": {
+    "count": 1,
+    "text": "Kissa tvaṃ, sāriputtaṃ"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-157",
+   "book": "cv",
+   "cst": "321",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Senāsanakkhandhaka §321, the second of the five things",
+   "given": "puggallena",
+   "expected": "“puggalena”. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; not quoted in the notes.",
+   "check": {
+    "count": 1,
+    "text": "puggallena"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-158",
+   "book": "cv",
+   "cst": "323",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Senāsanakkhandhaka §323, the complaint and the ruling",
+   "given": "chādenamatten",
+   "expected": "“chādanamatten-”, as the opening list of the same paragraph reads (“chādanamattenapi”). A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; not quoted in the notes.",
+   "check": {
+    "count": 2,
+    "text": "chādenamatten"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-159",
+   "book": "cv",
+   "cst": "323",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Senāsanakkhandhaka §323, the complaint and the ruling",
+   "given": "bhaṇḍikāḷapana",
+   "expected": "“bhaṇḍikāṭṭhapana-”, as the opening list of the same paragraph reads. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; not quoted in the notes.",
+   "check": {
+    "count": 2,
+    "text": "bhaṇḍikāḷapana"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-160",
+   "book": "cv",
+   "cst": "323",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Senāsanakkhandhaka §323, the complaint and the ruling",
+   "given": "visativassik",
+   "expected": "“vīsativassik-”, as the opening list of the same paragraph reads. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; not quoted in the notes.",
+   "check": {
+    "count": 2,
+    "text": "visativassik"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-161",
+   "book": "cv",
+   "cst": "341",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Saṅghabhedakakkhandhaka §341",
+   "given": "aparisuddhaājīvo",
+   "expected": "“aparisuddhājīvo”, as at §334. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; not quoted in the notes.",
+   "check": {
+    "count": 1,
+    "text": "aparisuddhaājīvo"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-162",
+   "book": "cv",
+   "cst": "345",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Saṅghabhedakakkhandhaka §345",
+   "given": "parivutto dhammaṃ",
+   "expected": "“parivuto”, as elsewhere in the book (e.g. §336). A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; not quoted in the notes.",
+   "check": {
+    "count": 1,
+    "text": "parivutto dhammaṃ"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-163",
+   "book": "cv",
+   "cst": "345",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Saṅghabhedakakkhandhaka §345",
+   "given": "nisīdisuṃ",
+   "expected": "“nisīdiṃsu”. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; not quoted in the notes.",
+   "check": {
+    "count": 1,
+    "text": "nisīdisuṃ"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-164",
+   "book": "cv",
+   "cst": "352",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Saṅghabhedakakkhandhaka §352, the eighteen grounds",
+   "given": "aduṭṭhulā",
+   "expected": "“aduṭṭhullā”, as at §353. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; not quoted in the notes.",
+   "check": {
+    "count": 1,
+    "text": "aduṭṭhulā"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-165",
+   "book": "cv",
+   "cst": "356",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Vattakkhandhaka §356, the Buddha’s question",
+   "given": "pānīyenipi",
+   "expected": "“pānīyenapi”, as the same sentence reads earlier in §356. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; not quoted in the notes.",
+   "check": {
+    "count": 1,
+    "text": "pānīyenipi"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-166",
+   "book": "cv",
+   "cst": "358",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Vattakkhandhaka §358",
+   "given": "saccaṃ kiraṃ, bhikkhave",
+   "expected": "“saccaṃ kira, bhikkhave”. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; not quoted in the notes.",
+   "check": {
+    "count": 1,
+    "text": "saccaṃ kiraṃ, bhikkhave"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-167",
+   "book": "cv",
+   "cst": "385",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Pātimokkhaṭṭhapanakkhandhaka §385, the third wonder repeated",
+   "given": "sannipūtitvā",
+   "expected": "“sannipatitvā”, as the same sentence reads just above. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; not quoted in the notes.",
+   "check": {
+    "count": 1,
+    "text": "sannipūtitvā"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
   }
  ]
 }

@@ -436,6 +436,13 @@ below).
   on pages 3–4 run ahead of what they speak of (108 = §108–124, 134 = §134–146): notes give the text's §. Page 4 quotes
   page 3's label '102' (the Parivāsakathā). `check_site` refuses “නිකාය” only as a word of its own. CST-147–153 logged.
   Next: pages 7–12.
+- **Cūḷavagga (`cv`): hand-written parts, pages 7–12 done 2026-12-09** (autopilot): titles (“The Chapter on Minor
+  Matters (Khuddakavatthukkhandhaka)”, “… on Lodgings (Senāsanakkhandhaka)”, “… on Schism in the Saṅgha
+  (Saṅghabhedakakkhandhaka)”, “… on Duties (Vattakkhandhaka)”, “… on Suspending the Pātimokkha
+  (Pātimokkhaṭṭhapanakkhandhaka)”, “… on Bhikkhunīs (Bhikkhunikkhandhaka)”), ledes, summaries and bands (quotes
+  `tools/q/cv7.py` … `cv12.py`, 57 quotes, 122 in the book; four blocks a page, all **close**), drafted by five agents
+  and reviewed by four fresh ones (about 25 changes). The commentary comments on §352 under its label 351 (page 9: the
+  notes say “under its §351”). CST-154–167 logged. Next: pages 13–14.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -609,4 +616,4 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
    all 12 pages with guides and maps (finished 2026-12-08); the Pārājikapāḷi (`prj`) is finished (2026-12-09); next
    the Cūḷavagga (`cv`, text done 2026-12-09; its English parts, guides and maps next), then on through the sets.
-3. Source errors waiting: CST-001–153, TLK-001–009.
+3. Source errors waiting: CST-001–167, TLK-001–009.

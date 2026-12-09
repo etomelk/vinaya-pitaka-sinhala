@@ -2634,3 +2634,50 @@ and the commentary's “mānattācārika” (a spelling, not sure).
 the page's list of sections with variant notes dropped, as before).
 
 **Next.** `cv`, hand-written parts, part 2: pages 7–12.
+
+## 2026-12-09 — Cūḷavagga (`cv`): hand-written parts, part 2 (pages 7–12)
+
+**Sources.** tipitaka-xml 0b50d33, tipitaka.lk ff1c05c, pitaka.lk-archive 59271ad (as the last run); the data of bhi
+1–15, pct 1–12, prj 1–22 and cv 1–14 regenerated at the start: no change.
+
+**Built.** Titles, ledes, summaries and notes bands of pages 7–12 (`src/cv/vagga-7…12.json`, `band-7…12.html`; quotes
+`tools/q/cv7.py` … `cv12.py`, 57 quotes, copied by `add_sources_vin.py --only`): “The Chapter on Minor Matters
+(Khuddakavatthukkhandhaka)”, “… on Lodgings (Senāsanakkhandhaka)”, “… on Schism in the Saṅgha
+(Saṅghabhedakakkhandhaka)”, “… on Duties (Vattakkhandhaka)”, “… on Suspending the Pātimokkha
+(Pātimokkhaṭṭhapanakkhandhaka)”, “… on Bhikkhunīs (Bhikkhunikkhandhaka)”. Four blocks a page, all **close**. Page 9's
+commentary gives its comment on §352 (when the Saṅgha is split; the eighteen grounds) under its label 351: the notes
+say “under its §351”. Page 10's commentary has no label after 374 (“Sesaṃ sabbattha uttānamevāti”); the band does
+not claim it.
+
+**Drafting and review.** Drafted by five agents (pages 7, 8, 9, 10, 11–12); reviewed by four fresh agents
+(`docs/REVIEW_BRIEF.md`), every changed or flagged point read by the lead against the Pāli and the quotes:
+- page 7: lede “most of them occasions of the group-of-six” → “many of them” (47 of 160 occasions, counted by
+  script), the dukkaṭa no longer put on every matter; band §251, bites and another illness two grounds.
+- page 8: lede §307 “buys Prince Jeta’s park by spreading gold over it”; band §316, the pavārita one is he who makes
+  the eater rise (“sace vuṭṭhāpeti, pavārito ca hoti”, and the commentary's “yaṃ so vuṭṭhāpeti, ayañca bhikkhu
+  pavārito”).
+- page 9: lede “(pakāsanīyaṃ kammaṃ, §336–338)”, “has men sent”, “a rock whose splinter draws his blood” (§340–341);
+  band block 3 “since his command went astray, he did not have the king killed”, “one who has drawn blood
+  (ruhiruppādaka)” (the rule's word); block 4 the commentary's full list of what is not Dhamma; the lead added “under
+  its §351” to blocks 2 and 4.
+- page 10: lede, the dukkaṭas only at the sauna and the privy (§371, §373); intro, the unquoted claim that the
+  commentary is silent on §375–382 removed; block 4 “where the people wish to give only once it has reached everyone”.
+- page 11: lede §401 “how remorse or its absence is raised”; band §386 “up to the saying of the syllable ‘re’”.
+- page 12: lede §407–410 corrected (bhikkhus settle the bhikkhunīs' legal issues and teach them the Vinaya; their
+  pātimokkha, offences and acts pass to bhikkhunīs with bhikkhus instructing); band §411, the place of asking
+  forgiveness dropped (the commentary's “bhikkhunupassayaṃ āgantvā vihāreyeva” is unclear), the telling passive.
+
+**Checks.** `add_sources_vin.py --check` exact (572 quotes). `check_site` BAD 0 (78 pages). `plant_test
+--pages=cv:7,cv:9,cv:12`: **32 of 32** caught. Playwright, pages 7 and 12 at 1280 and 390 px: no horizontal overflow;
+page 12's band at 390 px looked at.
+
+**New source errors.** CST-154–167 (misprints in `vin02m3` found by the drafters, each counted in the XML: §243
+“khiyantānaṃ”, §297 “orācesuṃ”, §310 “sāriputtaṃ”, §321 “puggallena”, §323 “chādena-”, “bhaṇḍikāḷapana-”,
+“visativassik-”, §341 “aparisuddhaājīvo”, §345 “parivutto”, “nisīdisuṃ”, §352 “aduṭṭhulā”, §356 “pānīyenipi”, §358
+“kiraṃ”, §385 “sannipūtitvā”). Not logged (punctuation or unsure): §249 a stray “‘‘” before “Tena kho pana samayena
+… bāhiralomiṃ”, §260 a closing quotation mark missing after “pañcapaṭikanti”, §276 “dukkaṭassāti. Anujānāmi” inside
+the quotation, §345 “vissāsi”, and the commentary's “Avapakāsantīti” under 351 (not found as one string in the XML).
+
+**For the owner.** Nothing to decide.
+
+**Next.** `cv`, hand-written parts, part 3: pages 13–14; then the guides.
