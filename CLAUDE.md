@@ -480,6 +480,15 @@ below).
   two fresh ones (28 changes). Part names fitted to their units (page 13 g3; page 14 g2 “Maṇicūḷaka and the Blessed One
   on gold and silver, and the Vajjiputtakas move to suspend Yasa”, g5). The ten points are worded alike in every guide;
   “Pure adhammo dippati …” is “before what is not Dhamma shines …”. CST-193–198 logged. Next: the maps.
+- **Cūḷavagga (`cv`): finished 2026-12-09** (autopilot): the maps. Master map (`tools/maps_cv.py`, new for a book of
+  khandhakas: the 14 pages; how each khandhaka closes, its ordinal line, the topics it states (“Imamhi khandhake vatthū
+  …”, `VATTHU`, read by hand) and its summary verse, the Kamma's seven acts and the Vatta's fourteen headings set beside
+  their stated numbers; the centred closing lines and recitation sections; the 25 sentences saying where the Blessed One
+  stays, nine places; “anujānāmi, bhikkhave”, “na, bhikkhave,” and the offences “āpatti dukkaṭassa/thullaccayassa”
+  counted page by page; 25 names, every form asserted, non-names taken out (`NOT_NAMES`); the 150 guides one by one).
+  Mind map: 14 branches, 150 leaves, no lines (only the recitation headings name leaves on two pages). Independent
+  review: no count wrong, seven wordings narrowed. `check_site` BAD 0 (81 pages), `plant_test` 22 of 22. Next: the
+  Mahāvagga (`mv`), text setup.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -649,8 +658,8 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
 
 1. The owner merges `autopilot` into `main` when he wants its pages published (the whole Bhikkhunīvibhaṅga is
    ready: 15 pages, 125 guides, three maps; so are the Pācittiyapāḷi's bhikkhus' part: 12 pages, 109 guides, three maps,
-   and the Pārājikapāḷi: 22 pages, 109 guides, three maps).
+   the Pārājikapāḷi: 22 pages, 109 guides, three maps, and the Cūḷavagga: 14 pages, 150 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
-   all 12 pages with guides and maps (finished 2026-12-08); the Pārājikapāḷi (`prj`) is finished (2026-12-09); next
-   the Cūḷavagga (`cv`, text, English parts and guides done 2026-12-09; its maps next), then on through the sets.
+   all 12 pages with guides and maps (finished 2026-12-08); the Pārājikapāḷi (`prj`) is finished (2026-12-09); the Cūḷavagga (`cv`) is finished (2026-12-09); next
+   the Mahāvagga (`mv`), then the Parivāra (`pv`).
 3. Source errors waiting: CST-001–198, TLK-001–009.

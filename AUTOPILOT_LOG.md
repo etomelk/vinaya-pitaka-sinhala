@@ -2988,3 +2988,41 @@ and “Kattha paṭikkhitta’’nti.” with full stops, “dasavatthūni” as
 **For the owner.** Nothing to decide.
 
 **Next.** `cv`, maps: `tools/maps_cv.py` (the master map) and the mind map.
+
+## 2026-12-09 — Cūḷavagga (`cv`): maps; the book is finished
+
+**Sources.** tipitaka-xml 0b50d33, tipitaka.lk ff1c05c, pitaka.lk-archive 59271ad (as the last run); the data of bhi
+1–15, pct 1–12, prj 1–22 and cv 1–14 regenerated at the start: no change.
+
+**Built.** `tools/maps_cv.py` (new, on `maps_prj.py`'s pattern but for a book of khandhakas, which has no training
+rules): the master map's tables are the 14 pages (khandhaka, §, section headings, guides, words); how each khandhaka
+closes (its line “…kkhandhako paṭhamo.” … “dvādasamo.”, ordinals asserted in order; the Samatha's only line
+“Samathakkhandhakaṃ niṭṭhitaṃ catutthaṃ.”, no summary verse; the seven stated topic counts “Imamhi khandhake vatthū …”
+read by hand, `VATTHU`: 7, 5, 19 and “vattā cuddasa”, 30, 100, 23, 25; the summary verses' lines; the book's two closing
+lines); the two stated numbers set beside the text's own marks, asserted (the Kamma's seven acts closed “…kammaṃ
+niṭṭhitaṃ paṭhamaṃ … sattamaṃ”; the Vatta's fourteen numbered “…vattakathā” headings); the centred section-closing
+lines and the recitation sections (page 7 has only “Dutiyabhāṇavāro niṭṭhito.”); the 25 sentences “Tena samayena
+buddho bhagavā … viharati …” / “Tatra sudaṃ bhagavā … viharati …” in order, nine places; “anujānāmi, bhikkhave”,
+“na, bhikkhave,”, “āpatti dukkaṭassa” and “āpatti thullaccayassa” counted page by page (no other class in these words,
+asserted); 25 names, every form asserted (`FORMS`), with the words that are not names taken out first, each asserted
+(`NOT_NAMES`: channaṃ §343, §385, channā §181, dabbā §193, §265, purāṇaṃ §263, purāṇamallī §420; Anāthapiṇḍika's name
+inside the place “jetavane anāthapiṇḍikassa ārāme” not counted); the 150 guides one by one with the heading each
+begins under. Mind map: 14 branches, 150 leaves; only “Dutiyabhāṇavāro” (pages 12, 14) and “Tatiyabhāṇavāro” (8, 12)
+name leaves on two pages (`check_shared`), no lines. `books.py` cv `maps`. bhi, pct and prj maps regenerated: unchanged.
+
+**Review.** A fresh agent read every statement of the maps against the data and CST: no count wrong; seven wordings
+changed, each read by the lead in the text: the Khuddakavatthu's “Evaṃ dasasatā vatthū …” stands near the end of its
+verse, not last (three lines follow); the setting sentence opens the first ten khandhakas and four sections inside them
+(§46, 56, 65, 189: now asserted); the Pañcasatika “opens with the news of the final passing, in Mahākassapa's words”,
+the Sattasatika “a hundred years after it” (both asserted); page 14's recalled stays §447–449 (asserted); the Kamma's
+seven and the Vatta's fourteen said to “match”, not to “be”; channā on page 5 named among the non-names; the mind
+map's note no longer gives a word range for the guides (they run 235–1,150); the headings count's note made exact.
+
+**Checks.** `check_site` BAD 0 (81 pages). `plant_test --pages=cv:1,cv:7`: **22 of 22** caught. Playwright, the three
+maps at 1280 and 390 px (no horizontal overflow) and the mind map's full-screen view.
+
+**New source errors.** None.
+
+**For the owner.** The Cūḷavagga is finished (14 pages, 150 guides, three maps): `autopilot` can be merged into `main`.
+
+**Next.** The Mahāvagga (`mv`), text setup.
