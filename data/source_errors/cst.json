@@ -2481,6 +2481,125 @@
    "status": "waiting",
    "found": "2026-12-09",
    "reported": null
+  },
+  {
+   "id": "CST-147",
+   "book": "cv",
+   "cst": "206",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Samathakkhandhaka §206, the motion of the tassapāpiyasikā act (page 6)",
+   "given": "sampajānamusā ‘bhāsati",
+   "expected": "sampajānamusā bhāsati, without the stray opening quotation mark.",
+   "note": "Not quoted; found while drafting the hand-written parts.",
+   "check": {
+    "count": 1,
+    "text": "sampajānamusā ‘bhāsati"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-148",
+   "book": "cv",
+   "cst": "89",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Pārivāsikakkhandhaka §89 (page 2)",
+   "given": "manattārahena",
+   "expected": "mānattārahena, as the heading “Mānattārahavattaṃ” and the rest of the paragraph read.",
+   "note": "Not quoted; found while drafting the hand-written parts.",
+   "check": {
+    "count": 1,
+    "text": "manattārahena"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-149",
+   "book": "cv",
+   "cst": "90",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Pārivāsikakkhandhaka §90 (page 2)",
+   "given": "te ujhāyanti khiyyanti vipācenti",
+   "expected": "te ujjhāyanti khiyyanti vipācenti, as everywhere else in the book.",
+   "note": "Not quoted; found while drafting the hand-written parts.",
+   "check": {
+    "count": 1,
+    "text": "ujhāyanti"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-150",
+   "book": "cv",
+   "cst": "95",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Pārivāsikakkhandhaka §95 (page 2)",
+   "given": "abhivādanaṃ paccupaṭṭhānaṃ…pe…",
+   "expected": "abhivādanaṃ paccuṭṭhānaṃ…pe…, as the same list reads elsewhere in the paragraph and the khandhaka.",
+   "note": "Not quoted; found while drafting the hand-written parts.",
+   "check": {
+    "count": 1,
+    "text": "paccupaṭṭhānaṃ"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-151",
+   "book": "cv",
+   "cst": "147",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Samuccayakkhandhaka §147 (page 4)",
+   "given": "aññattaro bhikkhu",
+   "expected": "aññataro bhikkhu.",
+   "note": "Not quoted; found while drafting the hand-written parts.",
+   "check": {
+    "count": 1,
+    "text": "aññattaro"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-152",
+   "book": "cv",
+   "cst": "160",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Samuccayakkhandhaka §160 and §163 (page 5), twice",
+   "given": "yo purivuttho suparivuttho",
+   "expected": "yo parivuttho suparivuttho, as in the other twelve places of the file (“yo parivuttho” stands 14 times).",
+   "note": "Not quoted; found while drafting the hand-written parts.",
+   "check": {
+    "count": 2,
+    "text": "purivuttho"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-153",
+   "book": "cv",
+   "cst": "102",
+   "file": "vin02a3.att.xml",
+   "where": "Samantapāsādikā, Cūḷavagga-aṭṭhakathā, Samuccayakkhandhakavaṇṇanā, the Parivāsakathā under the comment numbered 102 (page 3)",
+   "given": "dvādasāhapaacchannaṃ",
+   "expected": "dvādasāhapaṭicchannaṃ.",
+   "note": "Not quoted; found while drafting the hand-written parts.",
+   "check": {
+    "count": 1,
+    "text": "dvādasāhapaacchannaṃ"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
   }
  ]
 }

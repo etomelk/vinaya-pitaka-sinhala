@@ -427,6 +427,15 @@ below).
   §425 (the motion for upasampadā), page 13 §439 (Ānanda's arahantship, CST's §438), page 14 §450, §457, §458 (the
   committee and the ten points, which the aligner had put a row late). `check_site` BAD 0 (78 pages), `plant_test` 31
   of 31 on pages 10, 12, 14; no overflow. No new source errors. Next: the hand-written parts, pages 1–6.
+- **Cūḷavagga (`cv`): hand-written parts, pages 1–6 done 2026-12-09** (autopilot): titles (“The Chapter on Acts
+  (Kammakkhandhaka)”, “… on Those on Probation (Pārivāsikakkhandhaka)”, “The Chapter on the Collection
+  (Samuccayakkhandhaka) (1): Emission of Semen (Sukkavissaṭṭhi)” … “(3)”, “The Chapter on Settling (Samathakkhandhaka)”),
+  ledes, summaries and bands (`src/cv/`, quotes `tools/q/cv1.py` … `cv6.py`, 65 quotes; all **close**), drafted by four
+  agents and reviewed by four fresh ones (about 25 changes). **This book's keys:** the commentary `SCV<page>_<k>`, the
+  text `CV<page>_<§>_CV<page>`; a text quote from a part page cites the khandhaka without “(k)”. The commentary's labels
+  on pages 3–4 run ahead of what they speak of (108 = §108–124, 134 = §134–146): notes give the text's §. Page 4 quotes
+  page 3's label '102' (the Parivāsakathā). `check_site` refuses “නිකාය” only as a word of its own. CST-147–153 logged.
+  Next: pages 7–12.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -600,4 +609,4 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
    all 12 pages with guides and maps (finished 2026-12-08); the Pārājikapāḷi (`prj`) is finished (2026-12-09); next
    the Cūḷavagga (`cv`, text done 2026-12-09; its English parts, guides and maps next), then on through the sets.
-3. Source errors waiting: CST-001–146, TLK-001–009.
+3. Source errors waiting: CST-001–153, TLK-001–009.

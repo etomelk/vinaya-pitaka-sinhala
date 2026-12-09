@@ -57,7 +57,7 @@ def region(file, where):
             d = json.load(open(os.path.join(ROOT, 'data', book, f'{cfg["page"]}-{n}.json'), encoding='utf-8'))
             u = next((u for r in d['rows'] for u in r['cst'] if u['label'] == label), None)
             if u is None: sys.exit(f'{file} {where}: no such paragraph on the page')
-            return flat(cst_vin.plain(' '.join(t for st in u['stanzas'] for _, t in st))), f'{cfg["pa"]}, {re.sub("vaggo$", "vagga", d["name"].rstrip("ṃ"))} §{label}'
+            return flat(cst_vin.plain(' '.join(t for st in u['stanzas'] for _, t in st))), f'{cfg["pa"]}, {re.sub("vaggo$", "vagga", re.sub(r" \(\d+\)$", "", d["name"]).rstrip("ṃ"))} §{label}'
         sys.exit(f'{file} {where}: not the book\'s text or commentary')
     L = cstq_lines.lines(file)
     out, on = [], False

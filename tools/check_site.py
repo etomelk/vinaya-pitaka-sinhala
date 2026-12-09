@@ -23,7 +23,8 @@ from translit import translit
 import cst_vin, cstq_lines, bd_vin, add_sources_vin
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SISTER = re.compile(r'Khuddaka(?!vatth)|Dīgha|Digha|Majjhima|Saṃyutta|Samyutta|Aṅguttara|Anguttara|Nikāya|නිකාය|Zoysa|සොයිසා')
+SISTER = re.compile(r'Khuddaka(?!vatth)|Dīgha|Digha|Majjhima|Saṃyutta|Samyutta|Aṅguttara|Anguttara|Nikāya|(?<![\u0D80-\u0DFF])නිකාය|Zoysa|සොයිසා')
+# a Sinhala-script word ending in නිකාය (Pāli "sañcetanikāya", Cūḷavagga page 3's quotes, 2026-12-09) is not the word නිකාය
 # "Khuddakavatthukkhandhakaṃ" (the Cūḷavagga's fifth khandhaka, 2026-12-09) and its heading "Khuddakavatthūni" are the text's own names, not the sister site
 PLACE = re.compile(r'TODO|TBD|XXX|lorem ipsum|PLACEHOLDER', re.I)
 

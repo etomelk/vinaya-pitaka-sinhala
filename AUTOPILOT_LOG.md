@@ -2582,3 +2582,55 @@ at 1280 and 390 px: no horizontal overflow.
 the book is finished.
 
 **Next.** `cv`, hand-written parts, part 1: pages 1–6 (the khandhakas are long; a run may take fewer).
+
+## 2026-12-09 — Cūḷavagga (`cv`): hand-written parts, part 1 (pages 1–6)
+
+**Sources.** tipitaka-xml 0b50d33, tipitaka.lk ff1c05c, pitaka.lk-archive 59271ad (as the last run); the data of bhi
+1–15, pct 1–12, prj 1–22 and cv 1–14 regenerated at the start: no change.
+
+**Built.** Titles, ledes, summaries and notes bands of pages 1–6 (`src/cv/vagga-1…6.json`, `band-1…6.html`; quotes
+`tools/q/cv1.py` … `cv6.py`, 65 quotes, copied by `add_sources_vin.py --only`): “The Chapter on Acts
+(Kammakkhandhaka)”, “The Chapter on Those on Probation (Pārivāsikakkhandhaka)”, “The Chapter on the Collection
+(Samuccayakkhandhaka) (1): Emission of Semen (Sukkavissaṭṭhi)”, “… (2): Probation (Parivāso)”, “… (3): Sets of Cases,
+from the Forty to the Third Nine (Cattālīsakaṃ … Tatiyanavakaṃ)”, “The Chapter on Settling (Samathakkhandhaka)”. Four
+blocks a page but page 4's three, all **close**. **This book's keys:** the commentary `SCV<page>_<k>`, the text
+`CV<page>_<§>_CV<page>`. Page 4's band quotes the commentary's Parivāsakathā, which stands under page 3's label '102'
+(entries with the place ('cv', 3, '102'); the notes say so). The commentary's labels on pages 3–4 run ahead of the
+paragraphs they speak of (label 108 covers §108–124, 134 covers §134–146, 138 §147–155): the notes give the text's §,
+the quotes carry the commentary's own label.
+
+**Tools.** `add_sources_vin.py`: a text quote from a part page cites the khandhaka without its part mark
+(“Cūḷavagga, Samuccayakkhandhaka §97”, not “… Samuccayakkhandhakaṃ (1) §97”); earlier quotes unchanged (`--check`
+exact). `check_site.SISTER`: Sinhala-script “නිකාය” is refused only as a word of its own, not at the end of a Pāli word
+(page 3's quotes hold “සඤ්චෙතනිකාය”, sañcetanikāya).
+
+**Drafting and review.** Drafted by four agents (pages 1, 2, 3–5, 6); reviewed by four fresh agents
+(`docs/REVIEW_BRIEF.md`), every changed or flagged point read by the lead in the Pāli:
+- page 1: lede, Sudhamma “who disparaged Citta, sent back with a companion bhikkhu” (§41–42); band, the third triad
+  (without accusing, reminding, charging) named; the lead dropped the lede's “him” (plural Paṇḍuka-Lohitakas).
+- page 2: lede “no committing that offence or a like or worse one” (§76), announcing both on arriving and to arriving
+  bhikkhus (§76), cuts for length; band, oṇojana is among the five things allowed to all five kinds (§75, 86, 88, 90,
+  95; read by script). Left: SCV2_06 is cited §81, the commentary's label that runs on into §82.
+- page 3: lede “concealed two, three, four or five days, probation for as many days” (§108–109, the text in short);
+  band, §130 is the case of a bhikkhu undergoing mānatta (read), odhāna-/aggha-/missaka-samodhāna named in Pāli, the
+  last sentence widened to what SCV3_07 says.
+- page 4: lede “he is due mānatta for one offence” (§144: “Ekissā, āvuso, āpattiyā bhikkhu mānattāraho”, read); band,
+  the purified-end note narrowed (the quotes do not show which kind is the small and which the great), “for the whole
+  khandhaka” removed.
+- page 5: lede §172–179 corrected: offences in between are met by sending back with combined probation (read: “So
+  bhikkhu mūlāya paṭikassitabbo … samodhānaparivāso dātabbo”), cuts for length.
+- page 6: band heading “Three of the ways of settling”, “lawful promises to householders” (§214).
+
+**Checks.** `add_sources_vin.py --check` exact (515 quotes). `check_site` BAD 0 (78 pages). `plant_test
+--pages=cv:1,cv:3,cv:6`: **31 of 31** caught. Playwright, pages 3 and 6 at 1280 and 390 px: no horizontal overflow;
+page 3's band at 390 px looked at.
+
+**New source errors.** CST-147 (§206 “sampajānamusā ‘bhāsati”), CST-148 (§89 “manattārahena”), CST-149 (§90
+“ujhāyanti”), CST-150 (§95 “paccupaṭṭhānaṃ”), CST-151 (§147 “aññattaro”), CST-152 (§160, §163 “purivuttho”, twice),
+CST-153 (`vin02a3`, the Parivāsakathā, “dvādasāhapaacchannaṃ”). Not logged: §123's “!” where the parallels have “?”,
+and the commentary's “mānattācārika” (a spelling, not sure).
+
+**For the owner.** Nothing to decide. Page 5's heading 10 carries CST's long bracketed editorial note (it is shown in
+the page's list of sections with variant notes dropped, as before).
+
+**Next.** `cv`, hand-written parts, part 2: pages 7–12.
