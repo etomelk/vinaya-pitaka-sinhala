@@ -420,6 +420,13 @@ below).
   §240–241, page 8 §304–306); notes where Buddha Jayanthi closes a bhāṇavāra elsewhere (page 7 §268) or gives two
   rulings in the other order (page 7 §280). `check_site` BAD 0 (73 pages), `plant_test` 32 of 32 on pages 6, 7, 8;
   no overflow. No new source errors. Next: the text of pages 10–14.
+- **Cūḷavagga (`cv`): text done 2026-12-09** (autopilot, part 3): pages 10–14, the Vatta-, Pātimokkhaṭṭhapana-,
+  Bhikkhuni-, Pañcasatika- and Sattasatikakkhandhaka (§356–458, with the book's closing lines), so all 14 pages are
+  built; every CST paragraph a row of its own. Every flagged row read in both Pāli texts (`tools/tr_spec.py`):
+  `bjt_shift` page 10 §365 and page 11 §398 (Buddha Jayanthi's bhāṇavāra lines back to the row they close), page 12
+  §425 (the motion for upasampadā), page 13 §439 (Ānanda's arahantship, CST's §438), page 14 §450, §457, §458 (the
+  committee and the ten points, which the aligner had put a row late). `check_site` BAD 0 (78 pages), `plant_test` 31
+  of 31 on pages 10, 12, 14; no overflow. No new source errors. Next: the hand-written parts, pages 1–6.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -592,5 +599,5 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
    and the Pārājikapāḷi: 22 pages, 109 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
    all 12 pages with guides and maps (finished 2026-12-08); the Pārājikapāḷi (`prj`) is finished (2026-12-09); next
-   the Cūḷavagga (`cv`, text setup done 2026-12-09), then on through the sets.
+   the Cūḷavagga (`cv`, text done 2026-12-09; its English parts, guides and maps next), then on through the sets.
 3. Source errors waiting: CST-001–146, TLK-001–009.

@@ -629,4 +629,75 @@ SPEC = {
         'read': {
             '355': 'Upāli’s questions on the schismatic bound for hell and not, the same from opening (“Siyā nu kho, bhante, saṅghabhedako āpāyiko …”) to ending (the third bhāṇavāra’s closing line in both); Buddha Jayanthi writes out cases CST gives in short (“…pe…”: the doubter’s cases, the eighteen grounds). Hence the likeness. Read 2026-12-09.',
         }},
+    ('cv', 10): {
+        # read 2026-12-09 (autopilot, cv text part 3) with tools/align_view.py, in both Pāli texts
+        # §364–365: Buddha Jayanthi's centred "පඨමං භාණවාරං." (unit 65) closes its first bhāṇavāra after the
+        # refectory duties, where CST closes it ("Paṭhamabhāṇavāro niṭṭhito.", end of §364); the aligner had put it
+        # at the head of §365's row
+        'bjt_shift': {'365': 1},
+        'read': {
+            '356': 'The visiting bhikkhus’ faults, the same from opening to ending; CST gives the rebuke in short (“netaṃ, bhikkhave, appasannānaṃ vā pasādāya…pe… vigarahitvā…pe…”), Buddha Jayanthi writes it out, and the bhikkhus’ complaint (CST “appicchā…pe…”), while giving the Buddha’s question in short (“-පෙ-”). Hence the likeness. Read 2026-12-09.',
+            '365': 'Ending only: CST ends the paragraph with “… bhikkhū āmantesi –”, and its §366 opens with the Buddha’s words; Buddha Jayanthi’s entry goes on with them (“Tena hi, bhikkhave, … paññāpessāmi …”) in the same entry. The same story from opening to ending. Read 2026-12-09.',
+            '366': 'Opening only: Buddha Jayanthi’s paragraph that ends §365 goes on with the Buddha’s “Tena hi, bhikkhave, … vattaṃ paññapessāmi …”, the sentence that opens CST’s §366, in one entry, so its §366 opens with the duty itself; the same text in both. Read 2026-12-09.',
+            '367': 'Ending only: CST ends the paragraph with “… bhikkhū āmantesi –”, and its §368 opens with the Buddha’s words; Buddha Jayanthi’s entry goes on with them (“Tena hi, bhikkhave, … paññāpessāmi …”) in the same entry. The same story from opening to ending. Read 2026-12-09.',
+            '368': 'Opening only: Buddha Jayanthi’s paragraph that ends §367 goes on with the Buddha’s “Tena hi, bhikkhave, … vattaṃ paññapessāmi …”, the sentence that opens CST’s §368, in one entry, so its §368 opens with the duty itself; the same text in both. Read 2026-12-09.',
+            '369': 'Ending only: CST ends the story with “‘‘Saccaṃ bhagavā’’ti…pe… vigarahitvā…pe… dhammiṃ kathaṃ katvā bhikkhū āmantesi –”; Buddha Jayanthi’s entry stops at the question “Saccaṃ kira, bhikkhave …?” and its next entry (§370’s first) holds the answer, the rebuke and the Buddha’s “Tena hi …”. The same story. Read 2026-12-09.',
+            '370': 'Opening only: see §369; from “Tena hi, bhikkhave, bhikkhūnaṃ senāsanavattaṃ paññapessāmi …” to the closing sentence the same duties in both. Read 2026-12-09.',
+            '377': 'Ending only: CST ends the paragraph with “… bhikkhū āmantesi –”, and its §378 opens with the Buddha’s words; Buddha Jayanthi’s entry goes on with them (“Tena hi, bhikkhave, … paññāpessāmi …”) in the same entry. The same story from opening to ending. Read 2026-12-09.',
+            '378': 'Opening only: Buddha Jayanthi’s paragraph that ends §377 goes on with the Buddha’s “Tena hi, bhikkhave, … vattaṃ paññapessāmi …”, the sentence that opens CST’s §378, in one entry, so its §378 opens with the duty itself; the same text in both. Read 2026-12-09. Both close with the second bhāṇavāra’s line.',
+            '379': 'Ending only: Buddha Jayanthi’s one entry stops at “… bhagavato etamatthaṃ ārocesuṃ.”; the question, answer and rebuke, which CST ends the paragraph with (“… bhikkhū āmantesi –”), open its next entry (§380’s). The same story; CST gives the bhikkhus’ complaint in short (“appicchā…pe…”). Hence the likeness. Read 2026-12-09.',
+            '381': 'Ending only: CST ends the paragraph with “… bhikkhū āmantesi –”, and its §382 opens with the Buddha’s words; Buddha Jayanthi’s entry goes on with them (“Tena hi, bhikkhave, … paññāpessāmi …”) in the same entry. The same story from opening to ending. Read 2026-12-09.',
+            '382': 'Opening only: Buddha Jayanthi’s paragraph that ends §381 goes on with the Buddha’s “Tena hi, bhikkhave, … vattaṃ paññapessāmi …”, the sentence that opens CST’s §382, in one entry, so its §382 opens with the duty itself; the same text in both. Read 2026-12-09.',
+        }},
+    ('cv', 11): {
+        # read 2026-12-09 (autopilot, cv text part 3) with tools/align_view.py, in both Pāli texts
+        # §397–398: Buddha Jayanthi's centred "පඨමං භාණවාරං" (unit 85) closes its first bhāṇavāra after the ten valid
+        # suspensions, where CST closes it (end of §397); the aligner had put it at the head of §398's row
+        'bjt_shift': {'398': 1},
+        'read': {
+            '383': 'Ending only: CST ends the paragraph with “Atha kho bhagavā bhikkhū āmantesi –”, which in Buddha Jayanthi opens its next entry (“3. Atha kho bhagavā bhikkhū āmantesi: aṭṭhime …”, §384); Buddha Jayanthi’s page opens with a centred “පඨමභාණවාරං” before the heading. The same story from opening to ending. Read 2026-12-09.',
+            '384': 'Opening only: see §383; the same eight wonderful things of the ocean in both. Read 2026-12-09.',
+        }},
+    ('cv', 12): {
+        # read 2026-12-09 (autopilot, cv text part 3) with tools/align_view.py, in both Pāli texts
+        # §424–425: Buddha Jayanthi's unit 141 ("Byattāya bhikkhuniyā paṭibalāya saṅgho ñāpetabbo: suṇātu me ayye
+        # saṅgho … esā ñatti") is the motion for upasampadā that opens CST's §425 (CST's §424 ends with its
+        # introducing clause "… saṅgho ñāpetabbo –"); the aligner had left it in §424's row
+        'bjt_shift': {'425': -1},
+        'read': {
+            '423': 'Ending only: CST ends the paragraph with “Evañca pana, bhikkhave, anusāsitabbā.”, which opens Buddha Jayanthi’s next entry (§424’s first); the same story from opening to ending, with the third bhāṇavāra’s heading over it in CST. Read 2026-12-09.',
+            '424': 'After bjt_shift: the instruction, appointment and questions about obstacles, the same in both; its opening is §423’s last sentence (see §423), and its ending is CST’s “Byattāya bhikkhuniyā paṭibalāya saṅgho ñāpetabbo –”, the clause that opens Buddha Jayanthi’s next entry with the motion (§425). Hence the edges. Read 2026-12-09.',
+            '425': 'After bjt_shift: the motion and announcement for upasampadā before both Saṅghas, the same from the motion (“Suṇātu me, ayye, saṅgho … esā ñatti”) to the end; Buddha Jayanthi’s entry opens with the introducing clause “Byattāya bhikkhuniyā paṭibalāya saṅgho ñāpetabbo:”, which ends CST’s §424. Hence the opening. Read 2026-12-09.',
+        }},
+    ('cv', 13): {
+        # read 2026-12-09 (autopilot, cv text part 3) with tools/align_view.py, in both Pāli texts
+        # §438–439: Buddha Jayanthi's unit 9 (its "5.", the elders going to Rājagaha, the repairs, Ānanda's effort and
+        # arahantship) is CST's §438 to its end ("… anupādāya āsavehi cittaṃ vimucci."), with only §439's first
+        # sentence ("Atha kho āyasmā ānando arahā samāno sannipātaṃ agamāsi.") after it; the aligner had put it in
+        # §439's row
+        'bjt_shift': {'439': 1},
+        'read': {
+            '437': 'Ending only: CST ends the paragraph with “Atha kho āyasmā mahākassapo saṅghaṃ ñāpesi –”, and its §438 opens with the motion; Buddha Jayanthi’s entry goes on with the motion (“… esā ñatti.”). The same story from opening to ending. Read 2026-12-09.',
+            '438': 'After bjt_shift: the announcement, the elders going to Rājagaha, the repairs and Ānanda’s arahantship, the same in both; Buddha Jayanthi’s first entry is the announcement without the motion (see §437), and its last (“5.”) ends with “Atha kho āyasmā ānando arahā samāno sannipātaṃ agamāsi.”, §439’s first sentence. Hence the edges. Read 2026-12-09.',
+            '439': 'After bjt_shift: Upāli asked about the Vinaya, the same in both from Mahākassapa’s motion to “… āyasmā upāli vissajjesi.”; Ānanda’s coming to the assembly, which opens CST’s paragraph, ends Buddha Jayanthi’s entry before (§438). Hence the opening. Read 2026-12-09.',
+        }},
+    ('cv', 14): {
+        # read 2026-12-09 (autopilot, cv text part 3) with tools/align_view.py, in both Pāli texts
+        'bjt_shift': {
+            # §449–450: unit 24 (Yasa's report to Sambhūta of the ten points and Sambhūta's assent) is wholly CST's
+            # §450; unit 23 holds §449's end (the act of suspension planned, Yasa at Kosambī) and §450's opening
+            '450': -1,
+            # §456–458: units 63–65 (the motion's announcement, the eight chosen, Ajita, the choice of the
+            # Vālikārāma) are CST's §456; units 66–75 (the ten points asked and answered, Buddha Jayanthi's "1."–"10.")
+            # are CST's §457, which the aligner had put in §458's row
+            '457': 3, '458': 4,
+        },
+        'read': {
+            '449': 'After bjt_shift: Yasa’s account to the lay followers, his acceptance and the Vajjiputtakas’ plan to suspend him, the same in both; Buddha Jayanthi’s last entry goes on past CST’s break with Yasa’s message to the bhikkhus of Pāvā and Avanti and his visit to Sambhūta (§450’s opening). Hence the ending and the likeness. Read 2026-12-09.',
+            '450': 'After bjt_shift: the ten points told to Sambhūta, the gathering at Ahogaṅga and the elders’ deliberation, the same in both; the messenger and the visit, which open CST’s paragraph, stand in Buddha Jayanthi’s entry before (§449), and its last entry goes on with Revata at Soreyya (§451’s opening). Hence the edges and the likeness. Read 2026-12-09.',
+            '451': 'Opening only: CST opens with “Tena kho pana samayena āyasmā revato soreyye paṭivasati …”, which ends Buddha Jayanthi’s entry before (§450); from “Assosi kho āyasmā revato …” to “… sahajātiyaṃ sambhāvesuṃ” the same in both. Read 2026-12-09.',
+            '456': 'After bjt_shift: the Saṅgha’s assembly, the motion and announcement on the committee, the eight chosen, Ajita and the choice of the Vālikārāma, the same in both; Buddha Jayanthi’s last entry goes on with the elders going there and Revata’s and Sabbakāmī’s motions (§457’s opening). Hence the ending. Read 2026-12-09.',
+            '457': 'After bjt_shift: the ten points asked and answered, each with its salāka, the same in both (Buddha Jayanthi’s “1.”–“10.”); its opening stands in the entry before (see §456), and the closing announcement “Suṇātu me, bhante, saṅgho. Imāni dasa vatthūni …” opens Buddha Jayanthi’s next entry (§458’s). Hence the edges. Read 2026-12-09.',
+            '458': 'Opening and ending: Buddha Jayanthi’s first entry opens with the announcement that ends CST’s §457 (see there); from “Nihatametaṃ, āvuso, adhikaraṇaṃ …” to “… sattasatikāti vuccatīti” the same in both; CST closes with “Dutiyabhāṇavāro niṭṭhito.”, which Buddha Jayanthi does not have. Hence the likeness. Read 2026-12-09.',
+        }},
 }

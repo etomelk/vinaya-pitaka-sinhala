@@ -2544,3 +2544,41 @@ skipped, the file has no bold). Playwright, pages 6 and 8 at 1280 and 390 px: no
 **For the owner.** Nothing to decide.
 
 **Next.** `cv`, text part 3: pages 10–14 (none above 8,000 words).
+
+## 2026-12-09 — Cūḷavagga (`cv`): text, part 3 (pages 10–14); the text is done
+
+**Sources.** tipitaka-xml 0b50d33, tipitaka.lk ff1c05c, pitaka.lk-archive 59271ad (as the last run); the data of bhi
+1–15, pct 1–12, prj 1–22 and cv 1–9 regenerated at the start: no change.
+
+**Built.** Pages 10–14: the Vattakkhandhaka (§356–382, 27 rows), the Pātimokkhaṭṭhapanakkhandhaka (§383–401, 19
+rows), the Bhikkhunikkhandhaka (§402–436, 35 rows), the Pañcasatikakkhandhaka (§437–445, 9 rows) and the
+Sattasatikakkhandhaka (§446–458, 13 rows, with the book's closing lines), so all 14 pages of the Cūḷavagga are built.
+Every CST paragraph a row of its own (no `bjt_join`). Computed ledes.
+
+**Read by hand in both Pāli texts** (`tools/tr_spec.py` ('cv', 10)–('cv', 14)):
+- page 10: `bjt_shift` §365 +1 (Buddha Jayanthi's centred "පඨමං භාණවාරං." closes its first bhāṇavāra where CST
+  does, at the end of §364). Read: §356 (CST gives the rebuke and the complaint in short); §365–370, 377–382 (a Buddha
+  Jayanthi entry runs on past CST's "… bhikkhū āmantesi –" with the Buddha's "Tena hi, bhikkhave, … paññāpessāmi",
+  or stops before the question at §369 and §379: the edges only; §378 both close the second bhāṇavāra).
+- page 11: `bjt_shift` §398 +1 (its "පඨමං භාණවාරං" back to §397, where CST closes the bhāṇavāra). Read: §383–384
+  (its "3. Atha kho bhagavā bhikkhū āmantesi: …" opens the next entry; its page opens with a centred "පඨමභාණවාරං").
+- page 12: `bjt_shift` §425 −1 (unit 141, the motion for upasampadā, "… esā ñatti", which opens CST's §425). Read:
+  §423–425 (the edges: "Evañca pana, bhikkhave, anusāsitabbā." and "… saṅgho ñāpetabbo –" open Buddha Jayanthi's next
+  entries).
+- page 13: `bjt_shift` §439 +1 (its "5.": the elders at Rājagaha and Ānanda's arahantship, CST's §438 to its end).
+  Read: §437–439 (the edges: the motion after "… saṅghaṃ ñāpesi –", Ānanda's coming to the assembly).
+- page 14: `bjt_shift` §450 −1 (Yasa's report of the ten points to Sambhūta, wholly §450), §457 +3 (the committee's
+  announcement, Ajita, the Vālikārāma: CST's §456), §458 +4 (the ten points asked one by one, its "1."–"10.": CST's
+  §457, which the aligner had put a row late). Read: §449–451, 456–458 (Buddha Jayanthi's entries run across CST's
+  paragraph breaks; CST's "Dutiyabhāṇavāro niṭṭhito." after §458 is not in Buddha Jayanthi).
+
+**Checks.** `check_site` BAD 0 (78 pages). `plant_test --pages=cv:10,cv:12,cv:14`: **31 of 31** caught (the bold plant
+skipped, the file has no bold; the footnote plant where the page's Sinhala has none). Playwright, pages 10, 12 and 14
+at 1280 and 390 px: no horizontal overflow.
+
+**New source errors.** None.
+
+**For the owner.** Nothing to decide. The Cūḷavagga's text is done; its English parts, guides and maps follow before
+the book is finished.
+
+**Next.** `cv`, hand-written parts, part 1: pages 1–6 (the khandhakas are long; a run may take fewer).
