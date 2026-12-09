@@ -366,6 +366,21 @@ below).
   in the book**, `guides_in_progress` removed. In the guides vikappa (§641–644) is “an improvement (vikappa)” sought in
   the cloth, dhārayitvā “having brought”, and a no-offence list after “antosamaye” is given flat, as the Pāli runs.
   CST-143–145 logged. Next: the maps.
+- **Pārājikapāḷi (`prj`): finished 2026-12-09** (autopilot): the maps. Master map (`tools/maps_prj.py`, on
+  `maps_pct.py`'s pattern: the 22 pages with rules, section subheads, guides and words; the four recitation formulas
+  (cattāro 4, terasa 13, dve 2, tiṃsa 30) beside the rule headings set out, the chapters' opening lines (none in the
+  Pārājika, whose setting closes the Verañjakaṇḍa, §23), the saṅghādisesas' “nava paṭhamāpattikā, cattāro
+  yāvatatiyakā” beside the four rules with “yāvatatiyaṃ samanubhāsitabbo/-bā” (pages 15–18); the summary verses of the
+  chapters and the Nissaggiya's vaggas (the first headed “Cīvaravaggo”, closing “Kathinavaggo paṭhamo.”); the decided
+  cases (Vinītavatthu) of pages 2–10 with their summary verses' stanzas; the 49 rules and page 1 one by one, with their
+  guides, offence classes (“āpatti …ssa”, “nissaggiyaṃ pācittiyaṃ”), own closing lines and fourteen names (`NAMES`,
+  `FORMS`; “channaṃ upagaccheyya” §409 and “dabbā” §384, §391 kept out); the places; 12 rules given more than once; the
+  parts of a rule; every count in `EXPECT`). Mind map: 22 branches, 109 leaves; `gen_maps.mind` names a leaf of a rule
+  page's parts before its first section subhead by the page's rule heading (bhi and pct maps unchanged); only
+  “Vinītavatthu” names leaves on more than one page (2–6), no lines. Independent review: 12 points applied (among
+  them “the first nine rules” have decided cases, “vācāya, vācāya saṅghādisesassa” on pages 13 and 14, the words
+  counted in the rows); the guides' “Mettiya-Bhummajaka” is now “Mettiya-Bhūmajaka”, as CST spells it.
+  `check_site` BAD 0 (63 pages), `plant_test` 20 of 20. Next: the Cūḷavagga (`cv`), text setup.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -534,7 +549,9 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
 ## Next
 
 1. The owner merges `autopilot` into `main` when he wants its pages published (the whole Bhikkhunīvibhaṅga is
-   ready: 15 pages, 125 guides, three maps; so is the Pācittiyapāḷi's bhikkhus' part: 12 pages, 109 guides, three maps).
+   ready: 15 pages, 125 guides, three maps; so are the Pācittiyapāḷi's bhikkhus' part: 12 pages, 109 guides, three maps,
+   and the Pārājikapāḷi: 22 pages, 109 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
-   all 12 pages with guides and maps (finished 2026-12-08); next the Pārājikapāḷi (`prj`), then on through the sets.
+   all 12 pages with guides and maps (finished 2026-12-08); the Pārājikapāḷi (`prj`) is finished (2026-12-09); next
+   the Cūḷavagga (`cv`), then on through the sets.
 3. Source errors waiting: CST-001–145, TLK-001–009.

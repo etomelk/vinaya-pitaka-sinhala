@@ -93,9 +93,12 @@ def mind(book, SU):
             assert gd['reviewed'] is True and gd['paras'] == [u['labels'][0], u['labels'][-1]], gp
             k = labs.index(u['labels'][0])
             cu = next((x for x in reversed(units[:k + 1]) if x.get('title')), None)
-            if cu is None:                                    # a page with no heading inside: the page's own name
-                assert len(bd_vin.units(s['data'])) == 1, gp
+            if cu is None and len(bd_vin.units(s['data'])) == 1:   # one guide, no heading inside: the page's name
                 nm = build_site.names(book, s['mn'])[1]
+            elif cu is None:                                  # prj: a rule page's parts before its first section
+                assert gd['title'] == s['data']['cst_head'], gp  # subhead stand under the page's own rule heading
+                nm = re.sub(r'^\s*[\d-]+\s*\.\s*', '', s['data']['cst_head']).strip()
+                heads.setdefault(nm, set()).add(s['mn'])
             else:
                 assert cu['title'] == gd['title'], gp          # the guide is titled by the same CST heading
                 nm = re.sub(r'^\s*[\d-]+\s*\.\s*', '', cu['title']).strip()

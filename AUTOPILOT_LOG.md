@@ -2318,3 +2318,44 @@ CST-144 (§623 “bhessajjānī”), CST-145 (§628 “atirekamāse sesa gimhān
 
 **Next.** `prj`, step `maps` (`tools/maps_prj.py` on `maps_pct.py`'s pattern; `gen_maps.py prj` with the mind map),
 which finishes the Pārājikapāḷi.
+
+## 2026-12-09 — Pārājikapāḷi (`prj`): maps (the book finished)
+
+**Sources.** tipitaka-xml 0b50d33, tipitaka.lk ff1c05c, pitaka.lk-archive 59271ad; the data of bhi 1–15, pct 1–12 and
+prj 1–22 regenerated at the start: no change.
+
+**Built.** `tools/maps_prj.py` (new, on `maps_pct.py`'s pattern) and the three maps of `site/prj/`: master map, mind map
+(22 branches, 109 leaves) and map of the notes (86 close, 1 reading). A "rule" is the text under one CST rule heading
+(49: the four pārājikas and thirteen saṅghādisesas a page each, the two aniyatas, the thirty nissaggiyas); the section
+subheads inside a rule (“Sudinnabhāṇavāro” … “Vinītavatthu”) are not rules; page 1 is a row of its own. The master
+map: the pages (rules, sections, guides, words); the four formulas (cattāro 4, terasa 13, dve 2, tiṃsa 30, `NUM` read
+by hand) agree with the headings set out; the opening lines “Ime kho panāyasmanto …” at §234, 443, 459 only; nava
+paṭhamāpattikā / cattāro yāvatatiyakā against the four admonition rules (pages 15–18); the summary verses (page 20
+headed Cīvaravaggo, closing “Kathinavaggo paṭhamo.”); the Vinītavatthu of pages 2–10 (stanzas 5, 10, 6, 8, 3, 2, 1,
+1, 1); the 50 rows with guides, offence classes (pārājika 4, saṅghādisesa 13, thullaccaya 11, nissaggiya pācittiya
+30, pācittiya 1 (§176), dukkaṭa 43), each rule's own closing line asserted (§459 “Kathinasikkhāpadaṃ …”, §497 without
+ordinal) and fourteen names, read form by form (`FORMS`; “channaṃ upagaccheyya” §409 and “dabbā” §384/§391 are other
+words; “pilindivaccho” CST-143); the places (Sāvatthī 30, Rājagaha Veḷuvana 8, Vesālī Mahāvana 3, Kosambī 2,
+Kapilavatthu 2, Gijjhakūṭa 1, Āḷavī 1, Vesālī Gotamaka cetiya 1 (§459 “Tene”, CST-116); none for the first pārājika);
+12 rules given more than once (wordings asserted distinct); the parts of a rule (47, 41, 41, 41, 49, 26, 47, 46, 49).
+`gen_maps.mind`: a page with several guides and none under a heading before its first section subhead names those
+leaves by the page's rule heading (bhi and pct maps regenerated unchanged). `BOOKS['prj']['maps']` set; prj pages
+rebuilt (site bar).
+
+**Independent review** (a fresh agent, recounting by its own scripts; all 12 points applied by the lead): “the first
+nine rules” (not ten) have decided cases; “āpatti vācāya, vācāya saṅghādisesassa” on pages 13 and 14; “dabbā” kept out
+on two pages; the summary-verse note's order corrected and page 22's chapter closing line shown; words described as
+counted in the numbered rows (closing lines, section lines and the cases' verses included); the Sāvatthī row's
+“all the others” narrowed; the Yo-panāti row relabelled; the eleventh saṅghādisesa's plural; the pit case of
+“āpatti pācittiyassa”; “at the foot of the Naḷeru neem tree”; the mind-map note (page 1's leaves; “at or after” a
+subhead). The guides' “Mettiya-Bhummajaka” (13 g2, 14 g, divisions) now “Mettiya-Bhūmajaka”, CST's spelling.
+
+**Checks.** `bd_vin check` 0 problems; `check_site` BAD 0 (63 pages); `plant_test --pages=prj:13,prj:22` 20 of 20;
+Playwright, the three maps at 1280 and 390 px: no horizontal overflow; the mind map's full-screen view opens.
+
+**New source errors.** None.
+
+**For the owner.** The Pārājikapāḷi is finished: `autopilot` can be merged into `main` (it also holds the whole
+Bhikkhunīvibhaṅga and the Pācittiyapāḷi's bhikkhus' part).
+
+**Next.** `cv` (the Cūḷavagga), step `text-setup`.
