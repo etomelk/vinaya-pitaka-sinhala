@@ -2807,3 +2807,49 @@ horizontal overflow.
 **For the owner.** Nothing to decide.
 
 **Next.** `cv`, guides, part 3: pages 6–7 (32 guides; the run may stop at 30).
+
+## 2026-12-09 — Cūḷavagga (`cv`): guides, part 3 (page 6 and page 7 g1–g13)
+
+**Sources.** tipitaka-xml 0b50d33, tipitaka.lk ff1c05c, pitaka.lk-archive 59271ad (as the last run); the data of bhi
+1–15, pct 1–12, prj 1–22 and cv 1–14 regenerated at the start: no change.
+
+**Built.** 30 guides: page 6 g1–g17 (the Samathakkhandhaka, §185–242), page 7 g1–g13 (the Khuddakavatthukkhandhaka,
+§243–285); 80 of the book's 150. Page 7's g14–g15 (§286–293) are left for the next run (the chunk's limit of 30).
+Drafted by six agents and reviewed by five fresh ones (`docs/REVIEW_BRIEF.md`; about 55 changes, all narrowings,
+corrections or harmonisations). Page 7's guides take CST's heading "Khuddakavatthūni" as their title.
+- Part names changed (guide and `data/divisions/cv.json`), each read against its paragraphs by the lead: page 6 g2
+  “… Dabba the Mallian agreed on as assigner of lodgings and meals” (§189–191 do not name the Mettiya-Bhūmajaka
+  bhikkhus), g3 “… the Mettiya-Bhūmajaka bhikkhus and the bhikkhunī Mettiyā’s charge against Dabba” (§192), g4 “… the
+  act given to Dabba, and the five valid givings” (§195 lists only the valid ones), g10 “The roots of the other three
+  legal issues, and disputes as wholesome, unwholesome or indeterminate” (§220); page 7 g13 “… and learning the
+  Buddha's word” (§285 does not say whose language “sakāya niruttiyā” is).
+- Reviewers' changes read by the lead: page 6 g11 inShort corrected to §227's duties that are not legal issues (to a
+  teacher, a preceptor, one with the same preceptor or teacher); g12 §229 “sambahulā” “many”, §230 the residents
+  decide whether they can settle it (read); g4 and g6 counts the text does not state removed; niyassa “dependence”,
+  “in accordance with the Dhamma”, “group of six” as the book's guides; g13 vuṭṭhāpetvā “made to stand aside”; g14
+  §235 “Sace jānāti” without a subject (“if it is known that …”), paccukkaḍḍhitabbaṃ “to be withdrawn”; g16 the giver
+  of consent's pācittiya only in the Saṅgha case (§239); thullavajja “grave fault” in g8 and g17. Page 7: g1
+  viggayha left in Pāli; g3 the six teachers told to take the bowl down themselves (read, §252); g4 §253 “do not rest
+  properly … scraping”, “creases … shark's-tooth pattern” (DPD); g5–g7 caya “a built-up base”; g6 the door fittings
+  named only as “frame and fittings”, maṇḍalika and dhūmanetta in Pāli; g7 candanikā in Pāli; g9 dhotapādaka “mat for
+  washed feet”; g10 the dukkaṭa for carrying a pole with a net; g11 §273 “according to the Dhamma” (no offence named);
+  g12 tantaka, kavaṭa, vidha, “sobhaṇa guṇaka” in Pāli. The lead removed one reading the reviewer had added to page 7
+  g13 (a remark on the words “sakāya niruttiyā”; the guides make none on the Pāli's wording).
+- Left as drafted: §192 “dūsitā” “violated”; §193 “dabbā evaṃ nibbeṭhenti” “the worthy do not clear themselves like
+  that”; §274 “kuppaṃ karoti” “raises an outcry”; §256 paṭiggaha “thimble” (from the context; DPD “receptacle”);
+  §275's beard styles as dukkaṭas under the text's …pe…; §208–209 “tīhi aṅgehi” is the text's own count, the guide
+  gives only the five printed factors.
+
+**Checks.** Every file `bd_vin.py checkfile` ok; `bd_vin.py check` 0 problems. `check_site` BAD 0 (78 pages).
+`plant_test --pages=cv:6,cv:7`: **22 of 22** caught. Playwright, page 6 with a guide open at 1280 and 390 px: no
+horizontal overflow.
+
+**New source errors.** CST-173–181 (misprints in `vin02m3`, each counted once in the XML): §145 “ki ayaṃ”, §147
+“aññattaro”, §152 “dvemāsappaṭicchānnānaṃ” (the three noted by the last run, now read), §198 “Kammāni tīṇi” for
+“Katamāni”, §206 “sampajānamusā ‘bhāsati”, §217 “āyattiṃ” and “ācaravipattiyā”, §236 “uttarāsaṅga karitvā”, §268
+“sañjikāputt…”. Not logged: §249 “bāhiralomiṃ” beside “bāhiyalomi(ṃ)” (both printed; two readings); §196 “..pe”,
+§198/§199 “yathāsupinantenā”/“yathā supinantenā” (punctuation and spacing).
+
+**For the owner.** Nothing to decide.
+
+**Next.** `cv`, guides, part 4: page 7 g14–g15 and pages 8–9 (31 guides; the run may stop at 30).

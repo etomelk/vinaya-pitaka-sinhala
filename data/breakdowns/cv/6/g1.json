@@ -1,0 +1,188 @@
+{
+ "id": "6-g1",
+ "book": "cv",
+ "page": 6,
+ "section": "g1",
+ "paras": [
+  "185",
+  "188"
+ ],
+ "title": "1. Sammukhāvinayo",
+ "titleEnglish": "Settlement face to face (sammukhāvinaya)",
+ "reviewed": true,
+ "mainIdea": "At Sāvatthī the group of six bhikkhus do acts against bhikkhus who are not present: censure, dependence, banishment, reconciliation and suspension. The Blessed One rebukes them and lays down that no such act is to be done against bhikkhus not present; whoever does it, a dukkaṭa (§185). Then a legal issue (adhikaraṇa) is shown settled in eighteen ways: a person, many, or the Saṅgha speaking not in accordance with the Dhamma persuades a person, many, or the Saṅgha speaking in accordance with the Dhamma, and the issue is settled not in accordance with the Dhamma, by a counterfeit of settlement face to face (§187, the dark set of nine); where the one speaking in accordance with the Dhamma persuades the one who does not, it is settled in accordance with the Dhamma, by settlement face to face, sammukhāvinaya (§188, the bright set of nine).",
+ "items": [
+  {
+   "text": "The Blessed One is staying at Sāvatthī, in Jeta's Grove, Anāthapiṇḍika's park. The group of six bhikkhus do acts against bhikkhus who are not present: an act of censure (tajjanīya), of dependence (niyassa), of banishment (pabbājanīya), of reconciliation (paṭisāraṇīya) and of suspension (ukkhepanīya).",
+   "pali": "chabbaggiyā bhikkhū asammukhībhūtānaṃ bhikkhūnaṃ kammāni karonti",
+   "paras": "185"
+  },
+  {
+   "text": "The bhikkhus of few wishes complain; the bhikkhus tell the Blessed One, who asks whether it is true (“It is true, Blessed One”) and rebukes those foolish men.",
+   "pali": "Vigarahi buddho bhagavā",
+   "paras": "185"
+  },
+  {
+   "text": "The rule: an act is not to be done against bhikkhus who are not present, whether censure, dependence, banishment, reconciliation or suspension. Whoever does it: an offence of dukkaṭa.",
+   "pali": "na, bhikkhave, asammukhībhūtānaṃ bhikkhūnaṃ kammaṃ kātabbaṃ",
+   "paras": "185"
+  },
+  {
+   "text": "The parties: a person who speaks not in accordance with the Dhamma, many who do, a Saṅgha that does; a person who speaks in accordance with the Dhamma, many who do, a Saṅgha that does.",
+   "pali": "Adhammavādī puggalo adhammavādī sambahulā adhammavādī saṅgho",
+   "paras": "186"
+  },
+  {
+   "text": "One who speaks not in accordance with the Dhamma persuades, convinces, makes consider and reconsider, shows and points out to one who speaks in accordance with the Dhamma: “This is the Dhamma, this is the Vinaya, this is the Teacher's instruction; take this, approve of this.”",
+   "pali": "ayaṃ dhammo, ayaṃ vinayo, idaṃ satthusāsanaṃ",
+   "paras": "187"
+  },
+  {
+   "text": "If the legal issue is settled in that way, it is settled not in accordance with the Dhamma, by a counterfeit of settlement face to face. This holds in all nine cases: a person, many, or a Saṅgha speaking not in accordance with the Dhamma, each persuading a person, many, or a Saṅgha speaking in accordance with the Dhamma. The set ends: “The set of nine on the dark side is finished.”",
+   "pali": "adhammena vūpasammati sammukhāvinayapatirūpakena",
+   "paras": "187"
+  },
+  {
+   "text": "One who speaks in accordance with the Dhamma persuades one who speaks not in accordance with the Dhamma in the same words. If the legal issue is settled in that way, it is settled in accordance with the Dhamma, by settlement face to face. This holds in all nine cases, a person, many, or a Saṅgha persuading a person, many, or a Saṅgha. The set ends: “The set of nine on the bright side is finished.”",
+   "pali": "dhammena vūpasammati sammukhāvinayena",
+   "paras": "188"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "The dark set (§187)",
+   "The bright set (§188)"
+  ],
+  "rows": [
+   {
+    "label": "Who persuades",
+    "cells": [
+     {
+      "text": "a person, many, or a Saṅgha speaking not in accordance with the Dhamma",
+      "pali": "Adhammavādī puggalo"
+     },
+     {
+      "text": "a person, many, or a Saṅgha speaking in accordance with the Dhamma",
+      "pali": "Dhammavādī puggalo"
+     }
+    ]
+   },
+   {
+    "label": "Whom",
+    "cells": [
+     {
+      "text": "a person, many, or a Saṅgha speaking in accordance with the Dhamma",
+      "pali": "dhammavādiṃ puggalaṃ"
+     },
+     {
+      "text": "a person, many, or a Saṅgha speaking not in accordance with the Dhamma",
+      "pali": "adhammavādiṃ puggalaṃ"
+     }
+    ]
+   },
+   {
+    "label": "How the issue is settled",
+    "cells": [
+     {
+      "text": "not in accordance with the Dhamma, by a counterfeit of settlement face to face",
+      "pali": "sammukhāvinayapatirūpakena"
+     },
+     {
+      "text": "in accordance with the Dhamma, by settlement face to face",
+      "pali": "sammukhāvinayena"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "The occasion",
+   "text": "The group of six do acts against bhikkhus who are not present (§185).",
+   "pali": "asammukhībhūtānaṃ bhikkhūnaṃ kammāni karonti"
+  },
+  {
+   "step": "The rule",
+   "text": "No act is to be done against bhikkhus not present; whoever does it, a dukkaṭa (§185).",
+   "pali": "Yo kareyya, āpatti dukkaṭassa"
+  },
+  {
+   "step": "The parties",
+   "text": "A person, many, or the Saṅgha, speaking in accordance with the Dhamma or not (§186).",
+   "pali": "Dhammavādī puggalo dhammavādī sambahulā dhammavādī saṅgho"
+  },
+  {
+   "step": "The dark set of nine",
+   "text": "Persuaded by those who speak not in accordance with the Dhamma: a counterfeit settlement (§187).",
+   "pali": "Kaṇhapakkhanavakaṃ niṭṭhitaṃ"
+  },
+  {
+   "step": "The bright set of nine",
+   "text": "Persuaded by those who speak in accordance with the Dhamma: settlement face to face (§188).",
+   "pali": "Sukkapakkhanavakaṃ niṭṭhitaṃ"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "asammukhībhūta",
+   "meaning": "not face to face (with); not present"
+  },
+  {
+   "pali": "niyassa",
+   "meaning": "(vinaya) act of dependence (lit. demotion; loss of status)"
+  },
+  {
+   "pali": "pabbājanīya",
+   "meaning": "(vinaya) to be banished; (act) of banishment"
+  },
+  {
+   "pali": "ukkhepanīya",
+   "meaning": "(vinaya) suspension; debarment"
+  },
+  {
+   "pali": "adhammavādī",
+   "meaning": "who speaks not according to the teaching"
+  },
+  {
+   "pali": "sambahula",
+   "meaning": "many; numerous"
+  },
+  {
+   "pali": "saññāpeti",
+   "meaning": "convinces; persuades"
+  },
+  {
+   "pali": "nijjhāpeti",
+   "meaning": "persuades; convinces"
+  },
+  {
+   "pali": "anudasseti",
+   "meaning": "shows; instructs"
+  },
+  {
+   "pali": "satthusāsana",
+   "meaning": "teacher's instruction"
+  },
+  {
+   "pali": "vūpasammati",
+   "meaning": "(vinaya) is settled; is resolved"
+  },
+  {
+   "pali": "sammukhāvinaya",
+   "meaning": "(vinaya) face to face settlement; verdict in the presence (of)"
+  },
+  {
+   "pali": "sammukhāvinayapatirūpaka",
+   "meaning": "counterfeit of face to face settlement"
+  },
+  {
+   "pali": "kaṇhapakkhanavaka",
+   "meaning": "set of nine on the negative (dark) side"
+  },
+  {
+   "pali": "sukkapakkhanavaka",
+   "meaning": "set of nine on the positive (bright) side"
+  }
+ ],
+ "inShort": "Acts of censure, dependence, banishment, reconciliation and suspension are not to be done against bhikkhus who are not present; whoever does so, a dukkaṭa. When a person, many or the Saṅgha speaking not in accordance with the Dhamma persuades one who does, the legal issue is settled not in accordance with the Dhamma, by a counterfeit of settlement face to face; when one speaking in accordance with the Dhamma persuades one who does not, it is settled in accordance with the Dhamma, by settlement face to face."
+}

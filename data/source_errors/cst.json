@@ -2923,6 +2923,159 @@
    "status": "waiting",
    "found": "2026-12-09",
    "reported": null
+  },
+  {
+   "id": "CST-173",
+   "book": "cv",
+   "cst": "145",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Samuccayakkhandhaka (2), Parivāsa §145",
+   "given": "ki ayaṃ",
+   "expected": "“kiṃ ayaṃ”, as in §144 and §146. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "ki ayaṃ"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-174",
+   "book": "cv",
+   "cst": "147",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Samuccayakkhandhaka (2), Parivāsa §147",
+   "given": "aññattaro",
+   "expected": "“aññataro”. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "aññattaro"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-175",
+   "book": "cv",
+   "cst": "152",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Samuccayakkhandhaka (2), Parivāsa §152",
+   "given": "dvemāsappaṭicchānnānaṃ",
+   "expected": "“dvemāsappaṭicchannānaṃ”, as in §147. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "dvemāsappaṭicchānnānaṃ"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-176",
+   "book": "cv",
+   "cst": "198",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Samathakkhandhaka §198, the three invalid givings of amūḷhavinaya",
+   "given": "Kammāni tīṇi",
+   "expected": "“Katamāni tīṇi”, as §199 “Katamāni tīṇi dhammikāni”. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "Kammāni tīṇi"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-177",
+   "book": "cv",
+   "cst": "206",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Samathakkhandhaka §206",
+   "given": "sampajānamusā ‘bhāsati",
+   "expected": "“sampajānamusā bhāsati”: a stray opening quotation mark. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "sampajānamusā ‘bhāsati"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-178",
+   "book": "cv",
+   "cst": "217",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Samathakkhandhaka §217, the roots of a charge",
+   "given": "āyattiṃ",
+   "expected": "“āyatiṃ”, as in the other roots. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "āyattiṃ"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-179",
+   "book": "cv",
+   "cst": "217",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Samathakkhandhaka §217, the wholesome roots",
+   "given": "ācaravipattiyā",
+   "expected": "“ācāravipattiyā”, as elsewhere in the paragraph. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "ācaravipattiyā"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-180",
+   "book": "cv",
+   "cst": "236",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Samathakkhandhaka §236",
+   "given": "uttarāsaṅga karitvā",
+   "expected": "“uttarāsaṅgaṃ karitvā”, as in §237 and §239. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "uttarāsaṅga karitvā"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-181",
+   "book": "cv",
+   "cst": "268",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Khuddakavatthukkhandhaka §268, Prince Bodhi",
+   "given": "sañjikāputt",
+   "expected": "“sañcikāputta…”, as the name is printed seven times elsewhere in the paragraph. A reading: the printed edition was not seen.",
+   "note": "Shown on the page as given; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "sañjikāputt"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
   }
  ]
 }

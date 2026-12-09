@@ -1,0 +1,197 @@
+{
+ "id": "6-g11",
+ "book": "cv",
+ "page": 6,
+ "section": "g11",
+ "paras": [
+  "221",
+  "227"
+ ],
+ "title": "8. Adhikaraṇaṃ",
+ "titleEnglish": "Legal issues as wholesome, unwholesome and indeterminate, and what is and is not a legal issue",
+ "reviewed": true,
+ "mainIdea": "Anuvādādhikaraṇa and kiccādhikaraṇa may be wholesome, unwholesome or indeterminate, by the mind of the bhikkhus who charge or of the Saṅgha that does the act (§221, §223); āpattādhikaraṇa may be unwholesome or indeterminate, never wholesome: a transgression made knowingly and deliberately is unwholesome, one made unknowingly and not deliberately is indeterminate (§222). Then for each of the four, four cases: a dispute (charge, offence, duty) that is the legal issue; one that is not a legal issue; a legal issue that is not a dispute (charge, offence, duty); and one that is both (§224–227).",
+ "items": [
+  {
+   "text": "Anuvādādhikaraṇa may be wholesome, unwholesome or indeterminate: bhikkhus charge a bhikkhu with failure in virtue, conduct, view or livelihood with a wholesome, an unwholesome or an indeterminate mind.",
+   "pali": "Anuvādādhikaraṇaṃ siyā kusalaṃ, siyā akusalaṃ, siyā abyākataṃ",
+   "paras": "221"
+  },
+  {
+   "text": "Āpattādhikaraṇa may be unwholesome or indeterminate; there is no āpattādhikaraṇa that is wholesome.",
+   "pali": "natthi āpattādhikaraṇaṃ kusalaṃ",
+   "paras": "222"
+  },
+  {
+   "text": "Unwholesome: a transgression made knowing, aware, intentionally, having decided. Indeterminate: a transgression made not knowing, not aware, unintentionally, not having decided.",
+   "pali": "Yaṃ jānanto sañjānanto cecca abhivitaritvā vītikkamo",
+   "paras": "222"
+  },
+  {
+   "text": "Kiccādhikaraṇa may be wholesome, unwholesome or indeterminate: the Saṅgha does an act (by notice, by ñatti, by ñatti and one proclamation, by ñatti and three proclamations) with a wholesome, an unwholesome or an indeterminate mind.",
+   "pali": "Yaṃ saṅgho kusalacitto kammaṃ karoti",
+   "paras": "223"
+  },
+  {
+   "text": "A dispute that is vivādādhikaraṇa: bhikkhus dispute over Dhamma or not Dhamma and the rest. A dispute that is not a legal issue: mother with son, son with mother, father with son, son with father, brother with brother, brother with sister, sister with brother, friend with friend. A legal issue that is not a dispute: anuvādādhikaraṇa, āpattādhikaraṇa, kiccādhikaraṇa. Both a legal issue and a dispute: vivādādhikaraṇa.",
+   "pali": "Mātāpi puttena vivadati, puttopi mātarā vivadati",
+   "paras": "224"
+  },
+  {
+   "text": "A charge that is anuvādādhikaraṇa: bhikkhus charge a bhikkhu with failure in virtue, conduct, view or livelihood. A charge that is not a legal issue: mother charges son and so on, as for disputes, to friend charges friend. A legal issue that is not a charge: āpattādhikaraṇa, kiccādhikaraṇa, vivādādhikaraṇa. Both: anuvādādhikaraṇa.",
+   "pali": "Mātāpi puttaṃ anuvadati",
+   "paras": "225"
+  },
+  {
+   "text": "An āpatti that is āpattādhikaraṇa: the five and the seven classes of offence. An āpatti that is not a legal issue: sotāpatti, samāpatti. A legal issue that is not an āpatti: kiccādhikaraṇa, vivādādhikaraṇa, anuvādādhikaraṇa. Both: āpattādhikaraṇa.",
+   "pali": "Sotāpatti samāpatti – ayaṃ āpatti no adhikaraṇaṃ",
+   "paras": "226"
+  },
+  {
+   "text": "A duty that is kiccādhikaraṇa: what the Saṅgha has to do and its four kinds of act. A duty that is not a legal issue: duty to a teacher, to a preceptor, to one with the same preceptor, to one with the same teacher. A legal issue that is not a duty: vivādādhikaraṇa, anuvādādhikaraṇa, āpattādhikaraṇa. Both: kiccādhikaraṇa.",
+   "pali": "Ācariyakiccaṃ, upajjhāyakiccaṃ, samānupajjhāyakiccaṃ, samānācariyakiccaṃ",
+   "paras": "227"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Wholesome",
+   "Unwholesome",
+   "Indeterminate"
+  ],
+  "rows": [
+   {
+    "label": "Anuvādādhikaraṇa (§221)",
+    "cells": [
+     {
+      "text": "charging with a wholesome mind",
+      "pali": "bhikkhuṃ kusalacittā anuvadanti"
+     },
+     {
+      "text": "with an unwholesome mind",
+      "pali": "bhikkhuṃ akusalacittā anuvadanti"
+     },
+     {
+      "text": "with an indeterminate mind",
+      "pali": "bhikkhuṃ abyākatacittā anuvadanti"
+     }
+    ]
+   },
+   {
+    "label": "Āpattādhikaraṇa (§222)",
+    "cells": [
+     {
+      "text": "none",
+      "pali": "natthi āpattādhikaraṇaṃ kusalaṃ"
+     },
+     {
+      "text": "knowing, intentionally",
+      "pali": "jānanto sañjānanto cecca abhivitaritvā vītikkamo"
+     },
+     {
+      "text": "not knowing, unintentionally",
+      "pali": "ajānanto asañjānanto acecca anabhivitaritvā vītikkamo"
+     }
+    ]
+   },
+   {
+    "label": "Kiccādhikaraṇa (§223)",
+    "cells": [
+     {
+      "text": "the Saṅgha acts with a wholesome mind",
+      "pali": "saṅgho kusalacitto kammaṃ karoti"
+     },
+     {
+      "text": "with an unwholesome mind",
+      "pali": "saṅgho akusalacitto kammaṃ karoti"
+     },
+     {
+      "text": "with an indeterminate mind",
+      "pali": "saṅgho abyākatacitto kammaṃ karoti"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Charges",
+   "text": "Wholesome, unwholesome or indeterminate by the mind of those charging (§221).",
+   "pali": "Anuvādādhikaraṇaṃ siyā kusalaṃ"
+  },
+  {
+   "step": "Offences",
+   "text": "Never wholesome; unwholesome if knowing and deliberate, indeterminate if not (§222).",
+   "pali": "Āpattādhikaraṇaṃ siyā akusalaṃ, siyā abyākataṃ"
+  },
+  {
+   "step": "Duties",
+   "text": "Wholesome, unwholesome or indeterminate by the Saṅgha's mind (§223).",
+   "pali": "Kiccādhikaraṇaṃ siyā kusalaṃ"
+  },
+  {
+   "step": "Is it a legal issue?",
+   "text": "For dispute, charge, offence and duty: the four cases (§224–227).",
+   "pali": "adhikaraṇañceva vivādo ca"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "abyākata",
+   "meaning": "indeterminate (neither wholesome nor unwholesome)"
+  },
+  {
+   "pali": "kusalacitta",
+   "meaning": "with a wholesome mind"
+  },
+  {
+   "pali": "abyākatacitta",
+   "meaning": "with an indeterminate mind"
+  },
+  {
+   "pali": "cecca",
+   "meaning": "intentionally"
+  },
+  {
+   "pali": "acecca",
+   "meaning": "unintentionally"
+  },
+  {
+   "pali": "abhivitaritvā",
+   "meaning": "having decided"
+  },
+  {
+   "pali": "vītikkama",
+   "meaning": "transgression"
+  },
+  {
+   "pali": "sañjānanta",
+   "meaning": "aware; recognizing"
+  },
+  {
+   "pali": "vivāda",
+   "meaning": "dispute; quarrel"
+  },
+  {
+   "pali": "anuvadati",
+   "meaning": "charges; censures"
+  },
+  {
+   "pali": "sotāpatti",
+   "meaning": "stream-entry"
+  },
+  {
+   "pali": "samāpatti",
+   "meaning": "attainment"
+  },
+  {
+   "pali": "ācariyakicca",
+   "meaning": "duty to a teacher"
+  },
+  {
+   "pali": "upajjhāyakicca",
+   "meaning": "duty to a preceptor"
+  }
+ ],
+ "inShort": "A legal issue about a charge or about duties can be wholesome, unwholesome or indeterminate according to the mind behind it; a legal issue about an offence is never wholesome: unwholesome when the transgression is knowing and deliberate, indeterminate when it is not. Disputes and charges within a family or between friends, duties to a teacher or a preceptor, and āpatti in the sense of stream-entry or attainment are not legal issues; each of the four legal issues is both a legal issue and what it is named for, and the other three are legal issues but not that."
+}
