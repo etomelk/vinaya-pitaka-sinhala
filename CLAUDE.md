@@ -475,6 +475,11 @@ below).
   by five fresh ones; two part names fitted to their units (page 12 g5, g6). The formal posture ukkuṭikaṃ nisīditvā is
   “squats” (the Sekhiyas' ukkuṭikā “on tiptoe”); sammannati of an appointed person “appoints”. CST-185–192 logged.
   Next: pages 13–14.
+- **Cūḷavagga (`cv`): guides done 2026-12-09** (autopilot): pages 13–14, 10 guides (the Pañcasatika- and
+  Sattasatikakkhandhaka); **150 guides in the book**, `guides_in_progress` removed. Drafted by three agents, reviewed by
+  two fresh ones (28 changes). Part names fitted to their units (page 13 g3; page 14 g2 “Maṇicūḷaka and the Blessed One
+  on gold and silver, and the Vajjiputtakas move to suspend Yasa”, g5). The ten points are worded alike in every guide;
+  “Pure adhammo dippati …” is “before what is not Dhamma shines …”. CST-193–198 logged. Next: the maps.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -647,5 +652,5 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
    and the Pārājikapāḷi: 22 pages, 109 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
    all 12 pages with guides and maps (finished 2026-12-08); the Pārājikapāḷi (`prj`) is finished (2026-12-09); next
-   the Cūḷavagga (`cv`, text done 2026-12-09; its English parts, guides and maps next), then on through the sets.
-3. Source errors waiting: CST-001–192, TLK-001–009.
+   the Cūḷavagga (`cv`, text, English parts and guides done 2026-12-09; its maps next), then on through the sets.
+3. Source errors waiting: CST-001–198, TLK-001–009.

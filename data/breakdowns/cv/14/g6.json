@@ -1,0 +1,119 @@
+{
+ "id": "14-g6",
+ "book": "cv",
+ "page": 14,
+ "section": "g6",
+ "paras": ["457", "458"],
+ "title": "2. Dutiyabhāṇavāro",
+ "titleEnglish": "The ten points decided at the Vālika monastery",
+ "reviewed": true,
+ "mainIdea": "At the Vālika monastery Revata, with the Saṅgha's leave, asks Sabbakāmī about the Vinaya, point by point. For each of the ten points Sabbakāmī says whether it is allowable and, for the nine he finds not allowable, where it was rejected and what offence it brings; after each, the point is declared decided by the Saṅgha, contrary to the Dhamma, contrary to the Vinaya and a departure from the Teacher's instruction, and a voting ticket (salākā) is put down (§457). The issue is then settled, the questions are asked again in the midst of the Saṅgha, and since seven hundred bhikkhus took part this Vinaya recital is called “of the seven hundred” (§458).",
+ "items": [
+  {
+   "text": "The elder bhikkhus go to the Vālika monastery. Revata informs the Saṅgha that, if it suits the Saṅgha, he will ask the venerable Sabbakāmī about the Vinaya; Sabbakāmī informs the Saṅgha that he will answer when asked by Revata.",
+   "pali": "ahaṃ revatena vinayaṃ puṭṭho vissajjeyyaṃ",
+   "paras": "457"
+  },
+  {
+   "text": "Each point follows one pattern: “Is it allowable, bhante …?” – “What is that, āvuso?” – the practice explained – the answer – “Where was it rejected?” – “What does one commit?”",
+   "pali": "Kattha paṭikkhittaṃ",
+   "paras": "457"
+  },
+  {
+   "text": "After each point: “Hear me, bhante, Saṅgha. This first (second …) point has been decided by the Saṅgha. Thus this point is contrary to the Dhamma, contrary to the Vinaya, a departure from the Teacher's instruction. I put down the first (second …) voting ticket.”",
+   "pali": "Itipidaṃ vatthu uddhammaṃ, ubbinayaṃ, apagatasatthusāsanaṃ. Idaṃ paṭhamaṃ salākaṃ nikkhipāmi",
+   "paras": "457"
+  },
+  {
+   "text": "The sixth point is answered otherwise: following what one's preceptor or teacher habitually did is the customary practice, and of the customary practice “some is allowable, some is not allowable.” No place and no offence are named for it, but it too is declared decided and a ticket is put down.",
+   "pali": "Āciṇṇakappo kho, āvuso, ekacco kappati, ekacco na kappatī",
+   "paras": "457"
+  },
+  {
+   "text": "At the end: these ten points have been decided by the Saṅgha; thus these ten points are contrary to the Dhamma, contrary to the Vinaya, departures from the Teacher's instruction.",
+   "pali": "Imāni dasa vatthūni saṅghena vinicchitāni",
+   "paras": "457"
+  },
+  {
+   "text": "Sabbakāmī: this legal issue is struck down, quieted, calmed, well calmed; but ask me these ten points in the midst of the Saṅgha as well, to convince those bhikkhus. Revata asks them in the midst of the Saṅgha, and Sabbakāmī answers each question.",
+   "pali": "Nihatametaṃ, āvuso, adhikaraṇaṃ, santaṃ vūpasantaṃ suvūpasantaṃ",
+   "paras": "458"
+  },
+  {
+   "text": "In this Vinaya recital there were seven hundred bhikkhus, no fewer and no more; therefore it is called “of the seven hundred”. The second bhāṇavāra ends.",
+   "pali": "satta bhikkhusatāni anūnāni anadhikāni ahesuṃ",
+   "paras": "458"
+  }
+ ],
+ "compare": {
+  "columns": ["The point and what it is", "Where rejected", "What one commits"],
+  "rows": [
+   {"label": "1. siṅgiloṇakappo", "cells": [
+    {"text": "to carry salt in a horn, “we will use it where there is no salt”: not allowable", "pali": "siṅginā loṇaṃ pariharituṃ"},
+    {"text": "at Sāvatthī, in the Suttavibhaṅga"},
+    {"text": "pācittiya for eating stored food", "pali": "Sannidhikārakabhojane pācittiyaṃ"}]},
+   {"label": "2. dvaṅgulakappo", "cells": [
+    {"text": "to eat a meal at the wrong time when the shadow has passed two finger-breadths: not allowable", "pali": "dvaṅgulāya chāyāya vītivattāya vikāle bhojanaṃ bhuñjituṃ"},
+    {"text": "at Rājagaha, in the Suttavibhaṅga"},
+    {"text": "pācittiya for eating at the wrong time", "pali": "Vikālabhojane pācittiyaṃ"}]},
+   {"label": "3. gāmantarakappo", "cells": [
+    {"text": "thinking “now I shall go to another village”, one who has eaten and declined further food (pavārita) eats food that is not left over: not allowable", "pali": "bhuttāvinā pavāritena anatirittaṃ bhojanaṃ bhuñjituṃ"},
+    {"text": "at Sāvatthī, in the Suttavibhaṅga"},
+    {"text": "pācittiya for food not left over", "pali": "Anatirittabhojane pācittiyaṃ"}]},
+   {"label": "4. āvāsakappo", "cells": [
+    {"text": "for several residences within the same boundary to hold separate uposathas: not allowable", "pali": "sambahulā āvāsā samānasīmā nānuposathaṃ kātuṃ"},
+    {"text": "at Rājagaha, in the section on the uposatha", "pali": "Rājagahe, uposathasaṃyutte"},
+    {"text": "dukkaṭa for overstepping the Vinaya", "pali": "Vinayātisāre dukkaṭaṃ"}]},
+   {"label": "5. anumatikappo", "cells": [
+    {"text": "to do an act with an incomplete Saṅgha, “we will get the consent of the bhikkhus who come”: not allowable", "pali": "vaggena saṅghena kammaṃ kātuṃ"},
+    {"text": "in the Campeyyaka, in the Vinaya matter", "pali": "Campeyyake, vinayavatthusmiṃ"},
+    {"text": "dukkaṭa for overstepping the Vinaya", "pali": "Vinayātisāre dukkaṭaṃ"}]},
+   {"label": "6. āciṇṇakappo", "cells": [
+    {"text": "to practise what one's preceptor or teacher habitually practised: some is allowable, some is not", "pali": "idaṃ me upajjhāyena ajjhāciṇṇaṃ, idaṃ me ācariyena ajjhāciṇṇaṃ"},
+    {"text": "none named"},
+    {"text": "none named"}]},
+   {"label": "7. amathitakappo", "cells": [
+    {"text": "milk that has left the state of milk and not reached the state of curd, drunk by one who has eaten and declined further food, not left over: not allowable", "pali": "khīraṃ khīrabhāvaṃ vijahitaṃ, asampattaṃ dadhibhāvaṃ"},
+    {"text": "at Sāvatthī, in the Suttavibhaṅga"},
+    {"text": "pācittiya for food not left over", "pali": "Anatirittabhojane pācittiyaṃ"}]},
+   {"label": "8. jaḷogiṃ pātuṃ", "cells": [
+    {"text": "to drink surā that is brewed but has not reached the state of an intoxicant: not allowable", "pali": "surā āsutā asampattā majjabhāvaṃ"},
+    {"text": "at Kosambī, in the Suttavibhaṅga"},
+    {"text": "pācittiya for drinking surā and meraya", "pali": "Surāmerayapāne pācittiyaṃ"}]},
+   {"label": "9. adasakaṃ nisīdanaṃ", "cells": [
+    {"text": "a sitting cloth without a fringe: not allowable", "pali": "Kappati, bhante, adasakaṃ nisīdanaṃ"},
+    {"text": "at Sāvatthī, in the Suttavibhaṅga"},
+    {"text": "pācittiya involving cutting down", "pali": "Chedanake pācittiyaṃ"}]},
+   {"label": "10. jātarūparajataṃ", "cells": [
+    {"text": "gold and silver: not allowable", "pali": "Kappati, bhante, jātarūparajataṃ"},
+    {"text": "at Rājagaha, in the Suttavibhaṅga"},
+    {"text": "pācittiya for accepting gold and silver", "pali": "Jātarūparajatapaṭiggahaṇe pācittiyaṃ"}]}
+  ]
+ },
+ "flow": [
+  {"step": "At the Vālika monastery", "text": "Revata will ask about the Vinaya and Sabbakāmī will answer, each with the Saṅgha's leave (§457).", "pali": "ahaṃ āyasmantaṃ sabbakāmiṃ vinayaṃ puccheyyaṃ"},
+  {"step": "Point by point", "text": "Each of the ten is explained and ruled on, with the place of rejection and the offence (the sixth: some allowable, some not) (§457).", "pali": "Nāvuso, kappatī"},
+  {"step": "Ten tickets", "text": "After each point it is declared decided and contrary to the Dhamma and Vinaya, and a ticket is put down (§457).", "pali": "salākaṃ nikkhipāmi"},
+  {"step": "Settled", "text": "Sabbakāmī declares the issue struck down and settled (§458).", "pali": "santaṃ vūpasantaṃ suvūpasantaṃ"},
+  {"step": "Asked again", "text": "The questions are put again in the midst of the Saṅgha, to convince those bhikkhus (§458).", "pali": "tesaṃ bhikkhūnaṃ saññattiyā"},
+  {"step": "The name", "text": "Seven hundred bhikkhus took part: the recital “of the seven hundred” (§458).", "pali": "tasmāyaṃ vinayasaṅgīti"}
+ ],
+ "glossary": [
+  {"pali": "siṅgiloṇakappa", "meaning": "practice of (keeping) salt in a horn"},
+  {"pali": "dvaṅgulakappa", "meaning": "practice of the two finger-breadths (of shadow)"},
+  {"pali": "aloṇaka", "meaning": "without salt; unsalted"},
+  {"pali": "samānasīmā", "meaning": "the same boundary"},
+  {"pali": "vinayātisāra", "meaning": "overstepping the Vinaya"},
+  {"pali": "anumāneti", "meaning": "gets the consent (of)"},
+  {"pali": "ajjhāciṇṇa", "meaning": "habitually done"},
+  {"pali": "dadhibhāva", "meaning": "state of being curd"},
+  {"pali": "jaḷogī", "meaning": "partially fermented palm juice"},
+  {"pali": "adasaka", "meaning": "without a fringe"},
+  {"pali": "chedanaka", "meaning": "involving cutting down"},
+  {"pali": "salākā", "meaning": "voting ticket; slip"},
+  {"pali": "ubbinaya", "meaning": "contrary to the Vinaya"},
+  {"pali": "suvūpasanta", "meaning": "well calmed; fully settled"},
+  {"pali": "vinayasaṅgīti", "meaning": "recital of the Vinaya"}
+ ],
+ "inShort": "At the Vālika monastery Revata asks and Sabbakāmī answers: nine of the ten points are not allowable, each with the place where it was rejected and its offence (seven pācittiyas, two dukkaṭas); of the customary practice, some is allowable and some not. Each point is declared contrary to the Dhamma and Vinaya with a ticket put down; the questions are asked again before the Saṅgha, and the recital of seven hundred bhikkhus is called “of the seven hundred”."
+}

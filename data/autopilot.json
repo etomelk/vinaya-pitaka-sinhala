@@ -9,15 +9,10 @@
   "pv"
  ],
  "book": "cv",
- "step": "guides",
- "part": 6,
- "next_pages": [
-  13,
-  14
- ],
+ "step": "maps",
+ "part": 1,
+ "next_pages": [],
  "status": "running",
- "note": "2026-12-09: cv guides, part 5 done (page 9 g15, pages 10–12, 30 guides; 140 of the book's 150). check_site BAD 0 (78 pages), plant_test 21 of 21. Next: cv guides, part 6: pages 13–14 (10 guides), then guides_in_progress removed; then the maps.",
- "lock": {
-  "since": "2026-12-09T07:42:12Z"
- }
+ "note": "2026-12-09: cv guides done (pages 13–14, 10 guides; 150 in the book), guides_in_progress removed. check_site BAD 0 (78 pages), plant_test 20 of 20. Next: cv maps (tools/maps_cv.py, the mind map).",
+ "lock": null
 }

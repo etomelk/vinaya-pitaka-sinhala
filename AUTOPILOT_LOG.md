@@ -2950,3 +2950,41 @@ pariphositvā”, §413 “bhikkhunīsaṅgho”, §393 a missing full stop.
 **For the owner.** Nothing to decide.
 
 **Next.** `cv`, guides, part 6: pages 13–14 (10 guides); then `guides_in_progress` removed and the maps.
+
+## 2026-12-09 — Cūḷavagga (`cv`): guides done (part 6, pages 13–14)
+
+**Sources.** tipitaka-xml 0b50d33, tipitaka.lk ff1c05c, pitaka.lk-archive 59271ad (as the last run); the data of bhi
+1–15, pct 1–12, prj 1–22 and cv 1–14 regenerated at the start: no change.
+
+**Built.** 10 guides: page 13 g1–g4 (the Pañcasatikakkhandhaka, §437–445), page 14 g1–g6 (the Sattasatikakkhandhaka,
+§446–458); **150 guides in the book**, `BOOKS['cv']['guides_in_progress']` removed. Drafted by three agents (private
+scratch directories) and reviewed by two fresh ones (`docs/REVIEW_BRIEF.md`; 28 changes, all narrowings, corrections or
+harmonisations), every file passing `bd_vin.py checkfile`.
+- Part names changed (guide and `data/divisions/cv.json`): 14 g2 “Yasa’s reproval revoked: the jewel of the royal court
+  and the ruling on gold and silver” → “Maṇicūḷaka and the Blessed One on gold and silver, and the Vajjiputtakas move to
+  suspend Yasa” (the drafter's point, read by the lead in §448–449: nothing is revoked there, Maṇicūḷaka is a headman
+  (gāmaṇī), and §449 ends with the Vajjiputtakas meeting to do an ukkhepanīyakamma); 13 g3 “… training rules, Ānanda’s
+  five dukkaṭas, and Purāṇa” (§443–444 are in the unit); 14 g5 “… and the matter is referred to a committee”.
+- Reviewers' main changes, read by the lead: 13 g1 “some of those not free from passion wept” (appekacce, §437); 13 g3
+  the critics of abolishing the minor rules are not said to be laypeople (bhavissanti vattāro, §442); 14 g1 the four
+  stains of moon and sun counted four; paṭisāraṇīyakamma “act of apology”, as DPD; 14 g2 the Blessed One, not the court,
+  at Rājagaha, and the flow step's English made to fit its Pāli (§448); 14 g3 “Pure adhammo dippati …” as “before …”,
+  the Dhamma and Vinaya pairs kept apart, -mattā “about”, Revata “answers” the ten points; 14 g4 “Pāpikaṃ no, āvuso,
+  kataṃ” not “we have done wrong”; 14 g6 the place and offence named only for the nine points found not allowable
+  (§457), “in the Campeyyaka” left in Pāli; the ten points worded alike in g1, g3, g5, g6.
+- The lead: 14 g4 bhattavissagga “serving a meal”, as DPD. Left in Pāli as of unclear sense: kulava (§445), kullaka
+  (§455), bhūmi as an address (§455).
+
+**Checks.** Every file `bd_vin.py checkfile` ok; `bd_vin.py check cv` 0 problems. `check_site` BAD 0 (78 pages).
+`plant_test --pages=cv:13,cv:14`: **20 of 20** caught. Playwright, page 14 with guide g1 open at 1280 and 390 px: no
+horizontal overflow.
+
+**New source errors.** CST-193 (§445 “karissathā’’ti?.”), CST-194 (§446 “karomā’’ti te. Tassa”), CST-195 (§452
+“Nāvuso, kappatī’’ti?”), CST-196 (§455 the comma after “jaḷogiṃ” and the page mark), CST-197 (§457 the second answer
+without its opening quotation mark), CST-198 (§457 the tenth declaration without its closing quotation mark), each
+counted once in the XML. Not logged: §445's single opening quotation mark, §448's stray comma, §457 “Kiṃ āpajjatī’’ti.”
+and “Kattha paṭikkhitta’’nti.” with full stops, “dasavatthūni” as one word.
+
+**For the owner.** Nothing to decide.
+
+**Next.** `cv`, maps: `tools/maps_cv.py` (the master map) and the mind map.

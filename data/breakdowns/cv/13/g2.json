@@ -1,0 +1,94 @@
+{
+ "id": "13-g2",
+ "book": "cv",
+ "page": 13,
+ "section": "g2",
+ "paras": ["439", "440"],
+ "title": "1. Saṅgītinidānaṃ",
+ "titleEnglish": "The Vinaya asked of Upāli, the Dhamma of Ānanda",
+ "reviewed": true,
+ "mainIdea": "Ānanda, now an arahant, comes to the meeting. Mahākassapa informs the Saṅgha that he will ask Upāli about the Vinaya, and Upāli that he will answer; Mahākassapa asks where each of the four pārājikas was laid down, concerning whom, and on what matter, and about each one's matter, setting, person, rule, supplementary rule, offence and non-offence; in the same way he asks through both Vibhaṅgas, and Upāli answers (§439). Then Mahākassapa asks Ānanda about the Dhamma: where the Brahmajāla and the Sāmaññaphala were spoken, and concerning whom or with whom; in the same way he asks through the five Nikāyas, and Ānanda answers (§440).",
+ "items": [
+  {
+   "text": "Ānanda, being an arahant, goes to the meeting.",
+   "pali": "Atha kho āyasmā ānando arahā samāno sannipātaṃ agamāsi",
+   "paras": "439"
+  },
+  {
+   "text": "Mahākassapa informs the Saṅgha: if it is the right time for the Saṅgha, I would ask Upāli about the Vinaya. Upāli informs the Saṅgha: if it is the right time for the Saṅgha, I, asked about the Vinaya by the venerable Mahākassapa, would answer.",
+   "pali": "ahaṃ āyasmatā mahākassapena vinayaṃ puṭṭho",
+   "paras": "439"
+  },
+  {
+   "text": "The first pārājika: laid down at Vesālī, concerning Sudinna Kalandaputta, on sexual intercourse.",
+   "pali": "Sudinnaṃ kalandaputtaṃ ārabbhā",
+   "paras": "439"
+  },
+  {
+   "text": "The second: at Rājagaha, concerning Dhaniya the potter's son, on taking what is not given. The third: at Vesālī, concerning a number of bhikkhus, on a human being. The fourth: at Vesālī, concerning the bhikkhus on the bank of the Vaggumudā, on superhuman states.",
+   "pali": "Vaggumudātīriye bhikkhū ārabbhā",
+   "paras": "439"
+  },
+  {
+   "text": "For each pārājika Mahākassapa asks about its matter, its setting, the person, the rule, the supplementary rule, the offence and the non-offence.",
+   "pali": "vatthumpi pucchi, nidānampi pucchi, puggalampi pucchi, paññattimpi pucchi, anupaññattimpi pucchi, āpattimpi pucchi, anāpattimpi pucchi",
+   "paras": "439"
+  },
+  {
+   "text": "In the same way he asks through both Vibhaṅgas; asked question by question, Upāli answers.",
+   "pali": "Eteneva upāyena ubhatovibhaṅge pucchi",
+   "paras": "439"
+  },
+  {
+   "text": "Mahākassapa informs the Saṅgha that he would ask Ānanda about the Dhamma, and Ānanda that he would answer.",
+   "pali": "Yadi saṅghassa pattakallaṃ, ahaṃ ānandaṃ dhammaṃ",
+   "paras": "440"
+  },
+  {
+   "text": "The Brahmajāla: spoken between Rājagaha and Nāḷandā, at the royal rest house in Ambalaṭṭhikā, concerning the wanderer Suppiya and the young brahmin Brahmadatta. Mahākassapa asks its setting and its person.",
+   "pali": "Antarā ca, bhante, rājagahaṃ antarā ca nāḷandaṃ rājāgārake ambalaṭṭhikāyā",
+   "paras": "440"
+  },
+  {
+   "text": "The Sāmaññaphala: spoken at Rājagaha, in Jīvaka's mango grove, with Ajātasattu Vedehiputta. Mahākassapa asks its setting and its person.",
+   "pali": "Rājagahe, bhante, jīvakambavane",
+   "paras": "440"
+  },
+  {
+   "text": "In the same way he asks through all five Nikāyas; asked question by question, Ānanda answers.",
+   "pali": "Eteneva upāyena pañcapi nikāye pucchi",
+   "paras": "440"
+  }
+ ],
+ "compare": {
+  "columns": ["Where laid down", "Concerning", "Matter"],
+  "rows": [
+   {"label": "First pārājika", "cells": [{"text": "Vesālī"}, {"text": "Sudinna Kalandaputta"}, {"pali": "Methunadhamme"}]},
+   {"label": "Second pārājika", "cells": [{"text": "Rājagaha"}, {"text": "Dhaniya the potter's son"}, {"pali": "Adinnādāne"}]},
+   {"label": "Third pārājika", "cells": [{"text": "Vesālī"}, {"text": "a number of bhikkhus"}, {"pali": "Manussaviggahe"}]},
+   {"label": "Fourth pārājika", "cells": [{"text": "Vesālī"}, {"text": "the bhikkhus on the bank of the Vaggumudā"}, {"pali": "Uttarimanussadhamme"}]}
+  ]
+ },
+ "flow": [
+  {"step": "Ānanda arrives", "text": "As an arahant he goes to the meeting (§439).", "pali": "arahā samāno sannipātaṃ agamāsi"},
+  {"step": "The Vinaya", "text": "Mahākassapa asks, Upāli answers: the four pārājikas, then both Vibhaṅgas (§439).", "pali": "Puṭṭho puṭṭho āyasmā upāli vissajjesi"},
+  {"step": "The Dhamma", "text": "Mahākassapa asks, Ānanda answers: the Brahmajāla, the Sāmaññaphala, then the five Nikāyas (§440).", "pali": "Puṭṭho puṭṭho āyasmā ānando vissajjesi"}
+ ],
+ "glossary": [
+  {"pali": "sannipāta", "meaning": "meeting; assembly"},
+  {"pali": "pattakalla", "meaning": "the right time; suitable"},
+  {"pali": "vissajjeti", "meaning": "answers (a question)"},
+  {"pali": "ārabbha", "meaning": "concerning; regarding"},
+  {"pali": "methunadhamma", "meaning": "sexual intercourse"},
+  {"pali": "adinnādāna", "meaning": "taking what is not given"},
+  {"pali": "manussaviggaha", "meaning": "human being"},
+  {"pali": "uttarimanussadhamma", "meaning": "superhuman state"},
+  {"pali": "nidāna", "meaning": "setting; introduction"},
+  {"pali": "paññatti", "meaning": "rule; regulation"},
+  {"pali": "anupaññatti", "meaning": "supplementary rule"},
+  {"pali": "ubhatovibhaṅga", "meaning": "both Vibhaṅgas"},
+  {"pali": "rājāgāraka", "meaning": "royal rest house"},
+  {"pali": "nikāya", "meaning": "collection"}
+ ],
+ "inShort": "Before the assembled Saṅgha Mahākassapa questions Upāli on the Vinaya, the four pārājikas and then both Vibhaṅgas, and Ānanda on the Dhamma, the Brahmajāla and the Sāmaññaphala and then the five Nikāyas; each answers question by question."
+}

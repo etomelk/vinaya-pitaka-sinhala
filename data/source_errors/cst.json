@@ -3263,6 +3263,108 @@
    "status": "waiting",
    "found": "2026-12-09",
    "reported": null
+  },
+  {
+   "id": "CST-193",
+   "book": "cv",
+   "cst": "445",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Pañcasatikakkhandhaka §445, Ānanda's question to the bhikkhunīs",
+   "given": "tā kathaṃ karissathā’’ti?.",
+   "expected": "“karissathā’’ti?” without the full stop after the question mark",
+   "note": "Shown on the page as given; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "karissathā’’ti?."
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-194",
+   "book": "cv",
+   "cst": "446",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Sattasatikakkhandhaka §446, the paṭisāraṇīyakamma on Yasa",
+   "given": "karomā’’ti te. Tassa paṭisāraṇīyakammaṃ akaṃsu.",
+   "expected": "“karomā’’ti te tassa paṭisāraṇīyakammaṃ akaṃsu.”: the full stop stands inside the sentence",
+   "note": "Shown on the page as given; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "karomā’’ti te. Tassa"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-195",
+   "book": "cv",
+   "cst": "452",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Sattasatikakkhandhaka §452, Revata's answer on the amathitakappa",
+   "given": "‘‘Nāvuso, kappatī’’ti?",
+   "expected": "“‘‘Nāvuso, kappatī’’ti.”: an answer, ended with a question mark where every other answer has a full stop",
+   "note": "Shown on the page as given; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "Nāvuso, kappatī’’ti?"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-196",
+   "book": "cv",
+   "cst": "455",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Sattasatikakkhandhaka §455, the ten points as Sabbakāmī asks them",
+   "given": "kappati jaḷogiṃ<pb ed=\"T\" n=\"2.0416\" />, pātuṃ kappati adasakaṃ nisīdanaṃ",
+   "expected": "“kappati jaḷogiṃ pātuṃ, kappati adasakaṃ nisīdanaṃ”, as the edition gives it twice elsewhere: the comma stands after the page mark, before “pātuṃ”",
+   "note": "Shown on the page as given; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "jaḷogiṃ<pb ed=\"T\" n=\"2.0416\" />, pātuṃ"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-197",
+   "book": "cv",
+   "cst": "457",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Sattasatikakkhandhaka §457, the second point's answer",
+   "given": "Kiṃ āpajjatī’’ti? Vikālabhojane pācittiya’’nti.",
+   "expected": "“Kiṃ āpajjatī’’ti? ‘‘Vikālabhojane pācittiya’’nti.”: the answer's opening quotation mark is missing",
+   "note": "Shown on the page as given; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "Kiṃ āpajjatī’’ti? Vikālabhojane"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-198",
+   "book": "cv",
+   "cst": "457",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Sattasatikakkhandhaka §457, the tenth declaration",
+   "given": "Idaṃ dasamaṃ salākaṃ nikkhipāmi.",
+   "expected": "the closing quotation mark the other nine declarations have (“… salākaṃ nikkhipāmi’’…”)",
+   "note": "Shown on the page as given; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "dasamaṃ salākaṃ nikkhipāmi."
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
   }
  ]
 }
