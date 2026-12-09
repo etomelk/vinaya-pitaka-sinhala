@@ -465,6 +465,11 @@ below).
   and reviewed by five fresh ones; five part names fitted to what their units hold (page 6 g2–g4, g10; page 7 g13).
   thullavajja is “grave fault”; words whose sense is unclear (viggayha, maṇḍalika, candanikā, kavaṭa, vidha) stay in
   Pāli. CST-173–181 logged. Next: page 7 g14–g15, pages 8–9.
+- **Cūḷavagga (`cv`): guides, page 7 g14–g15, page 8 and page 9 g1–g14 done 2026-12-09** (autopilot): 30 guides (the
+  Khuddakavatthu's end, the Senāsanakkhandhaka's fourteen, the Saṅghabhedakakkhandhaka's first fourteen; 110 of 150),
+  drafted by six agents and reviewed by five fresh ones; ten part names fitted to what their units hold. caya is
+  “facing”, sammannati “honours (with requisites)”, “not to be kept back from the order of seniority”; building and
+  furniture words of unclear sense stay in Pāli. CST-182–184 logged. Next: page 9 g15, pages 10–12.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -638,4 +643,4 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
    all 12 pages with guides and maps (finished 2026-12-08); the Pārājikapāḷi (`prj`) is finished (2026-12-09); next
    the Cūḷavagga (`cv`, text done 2026-12-09; its English parts, guides and maps next), then on through the sets.
-3. Source errors waiting: CST-001–181, TLK-001–009.
+3. Source errors waiting: CST-001–184, TLK-001–009.

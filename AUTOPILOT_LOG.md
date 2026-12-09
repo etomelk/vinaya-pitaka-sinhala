@@ -2853,3 +2853,55 @@ horizontal overflow.
 **For the owner.** Nothing to decide.
 
 **Next.** `cv`, guides, part 4: page 7 g14–g15 and pages 8–9 (31 guides; the run may stop at 30).
+
+## 2026-12-09 — Cūḷavagga (`cv`): guides, part 4 (page 7 g14–g15, page 8, page 9 g1–g14)
+
+**Sources.** tipitaka-xml 0b50d33, tipitaka.lk ff1c05c, pitaka.lk-archive 59271ad (as the last run); the data of bhi
+1–15, pct 1–12, prj 1–22 and cv 1–14 regenerated at the start: no change.
+
+**Built.** 30 guides: page 7 g14–g15 (the Khuddakavatthukkhandhaka's end, §286–293), page 8 g1–g14 (the
+Senāsanakkhandhaka, §294–329), page 9 g1–g14 (the Saṅghabhedakakkhandhaka, §330–354); 110 of the book's 150. Page 9's
+g15 (§355) is left for the next run (the chunk's limit of 30). Drafted by six agents (private scratch directories) and
+reviewed by five fresh ones (`docs/REVIEW_BRIEF.md`; about 75 changes, all narrowings, corrections or harmonisations),
+every file passing `bd_vin.py checkfile`. The lead read the main corrections in the Pāli (§307: Anāthapiṇḍika gives the
+last space to Prince Jeta, who asks for it as his own gift; §320: the reciting newer bhikkhu on an equal or higher seat,
+the senior on an equal or lower; the furnishings at the death of King Pasenadi's grandmother (ayyikā); §321–322: the
+thullaccayas as printed, ten).
+- Part names changed (guide and `data/divisions/cv.json`) to what the units hold, as drafters and reviewers proposed:
+  7 g15 “… misconduct, and metal, wooden and clay ware” (§293); 8 g3 “Whitewash, colour and pictures; foundations,
+  inner rooms and verandas” (§300); 8 g6 “Anāthapiṇḍika acquires the Jeta Grove, and giving building work”; 8 g7 “The
+  best seat, water and food: honour by seniority” (who is to be bowed to is §312, in g8); 8 g9 “Making bhikkhus get
+  up, and assigning lodgings”; 8 g10 “Upananda keeps two lodgings, and sharing seats” (§320 has nothing on the rains);
+  8 g13 “Furnishings used elsewhere, care of lodgings, and meals for the Saṅgha”; 9 g1 “Anuruddha’s going forth:
+  Mahānāma, his mother and Bhaddiya”; 9 g4 “Devadatta wins over Ajātasattu and loses his psychic power”; 9 g11
+  “Eating in threes, and the five points”.
+- Reviewers' changes read by the lead (the main ones): 7 g14 the “Live!” rule is general (§288), “Live long!”; 7 g15
+  usseḷeti “whistle”, nalāṭika left in Pāli (DPD has two senses); 8 g1 kāḷaka not rendered as an animal; 8 g2 all four
+  charnel-ground beds; 8 g4 caya “facing”, as 7 g15 and 8 g3; 8 g5 the verse's na limpati, nirūpadhi; 8 g6 §307 (above),
+  khaṇḍaṃ phullaṃ “broken and cracked”; 8 g7–g8 “not to be kept back from the order of seniority”, gihivikata
+  “householders' furnishings”; 8 g10 §320 (above); 8 g11 “the Assaji and Punabbasuka bhikkhus”, §322's words of the
+  Kīṭāgiri bhikkhus; 8 g12 the legal cases of an unfinished building (“claims to be one of the listed kinds”); 8 g14
+  opuñjitvā left in Pāli (DPD's sense does not fit; the lead removed the reviewer's remark on it); 9 g1 “Come, friend,
+  we will both go forth” is Anuruddha's (§330); 9 g4–g5 the pots of food “are brought” (passive); 9 g5 and g9
+  sammannati “honours (with requisites)”; 9 g8 the later groups of assassins make no confession; 9 g10 Devadatta's
+  claim to the elephant keepers, not a promise; the verses' ito paraṃ, karissasi; 9 g12 only Sāriputta speaks; 9 g13
+  mahāvarāha “mighty elephant” (DPD 2), “like the young elephant”; 9 g14 “with eight or fewer there is dissent but no
+  split” (§351, the table checked row by row).
+- Left as drafted: words of building and furniture whose sense is unclear stay in Pāli (aḍḍhayoga, hammiya, masāraka,
+  āsandika, sattaṅga, apesi, sūcika, ghaṭika, uddasudha, dhūmakālika, hatthinakha, vāḷa …); “Na pariyāpuṇanti” (§292,
+  302, 303) “when that does not serve”; §330 “ahaṃ tayā” and §331 “yampi na nivatto” left out of the telling; §318
+  utukāla “the rest of the year” (set against the three months of the rains).
+
+**Checks.** Every file `bd_vin.py checkfile` ok; `bd_vin.py check` 0 problems. `check_site` BAD 0 (78 pages).
+`plant_test --pages=cv:8,cv:9`: **21 of 21** caught. Playwright, page 8 with a guide open at 1280 and 390 px: no
+horizontal overflow.
+
+**New source errors.** CST-182 (§343 “puggalāna niggahāya”), CST-183 (§334 and §341 “kathaṃ na mayaṃ tena”, against
+“naṃ” five times), CST-184 (§354's reference note “ittivu. 18”), each counted in the XML. The drafters' other finds
+were already logged by the hand-written parts' run (CST-155–160, 163: §297 “orācesuṃ”, §310 “sāriputtaṃ”, §321
+“puggallena”, §323's three, §345 “nisīdisuṃ”). Not logged: §345 “vissasi”/“vissāsi” (both possible forms), §313
+“paṭibāhetabbaṃ” beside §311's “paṭibāhitabbaṃ” (a spelling), §353's stray space in a reference note.
+
+**For the owner.** Nothing to decide.
+
+**Next.** `cv`, guides, part 5: page 9 g15 and pages 10–12 (30 guides).

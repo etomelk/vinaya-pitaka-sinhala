@@ -1,0 +1,95 @@
+{
+ "id": "7-g14",
+ "book": "cv",
+ "page": 7,
+ "section": "g14",
+ "paras": ["286", "289"],
+ "title": "Khuddakavatthūni",
+ "titleEnglish": "Worldly lore, animal knowledge, sneezing and garlic",
+ "reviewed": true,
+ "mainIdea": "Four short rulings. Learning lokāyata and teaching it are dukkaṭas (§286); learning and teaching tiracchānavijjā are dukkaṭas (§287). Saying “Live!” to one who sneezes is a dukkaṭa (the Blessed One had sneezed), but when householders say “Live, venerable sir” a bhikkhu is allowed to answer “Live long!” (§288). Eating garlic is a dukkaṭa; it is allowed when there is illness (§289).",
+ "items": [
+  {
+   "text": "The group of six learn lokāyata; people complain, “like householders who enjoy sensual pleasures”. The Blessed One asks: could one who sees lokāyata as the essence come to growth, increase and fullness in this Dhamma and Vinaya? Could one who sees the essence in this Dhamma and Vinaya learn lokāyata? “No, venerable sir.” Lokāyata is not to be learnt; whoever learns it, a dukkaṭa.",
+   "pali": "Na, bhikkhave, lokāyataṃ pariyāpuṇitabbaṃ. Yo pariyāpuṇeyya, āpatti dukkaṭassā",
+   "paras": "286"
+  },
+  {
+   "text": "The group of six teach lokāyata; people complain in the same words. It is not to be taught; whoever teaches it, a dukkaṭa.",
+   "pali": "Na, bhikkhave, lokāyataṃ vācetabbaṃ. Yo vāceyya, āpatti dukkaṭassā",
+   "paras": "286"
+  },
+  {
+   "text": "The group of six learn tiracchānavijjā; people complain. It is not to be learnt; whoever learns it, a dukkaṭa.",
+   "pali": "Na, bhikkhave, tiracchānavijjā pariyāpuṇitabbā. Yo pariyāpuṇeyya, āpatti dukkaṭassā",
+   "paras": "287"
+  },
+  {
+   "text": "They teach tiracchānavijjā; people complain. It is not to be taught; whoever teaches it, a dukkaṭa.",
+   "pali": "Na, bhikkhave, tiracchānavijjā vācetabbā. Yo vāceyya, āpatti dukkaṭassā",
+   "paras": "287"
+  },
+  {
+   "text": "The Blessed One, teaching the Dhamma surrounded by a great assembly, sneezes. The bhikkhus make a loud noise, “May the Blessed One live, venerable sir; may the Sugata live!”, and the Dhamma talk is interrupted.",
+   "pali": "jīvatu, bhante, bhagavā; jīvatu sugato",
+   "paras": "288"
+  },
+  {
+   "text": "He asks: when “Live!” is said to one who has sneezed, would he live or die because of that? “No, venerable sir.” When someone sneezes, “Live!” is not to be said; whoever says it, a dukkaṭa.",
+   "pali": "Na, bhikkhave, khipite ‘jīvā’ti vattabbo. Yo vadeyya, āpatti dukkaṭassā",
+   "paras": "288"
+  },
+  {
+   "text": "When bhikkhus sneeze, people say “Live, venerable sir”; the bhikkhus, being scrupulous, do not answer, and people complain. Householders, says the Blessed One, believe in what is auspicious: a bhikkhu to whom householders say “Live, venerable sir” is allowed to say “Live long!”.",
+   "pali": "Anujānāmi, bhikkhave, gihīnaṃ ‘jīvatha bhante’ti vuccamānena ‘ciraṃ jīvā’ti",
+   "paras": "288"
+  },
+  {
+   "text": "A bhikkhu who has eaten garlic sits to one side while the Blessed One teaches, so as not to trouble the bhikkhus. Should one eat what, once eaten, keeps one away from such a Dhamma talk? “No, venerable sir.” Garlic is not to be eaten; whoever eats it, a dukkaṭa.",
+   "pali": "Na, bhikkhave, lasuṇaṃ khāditabbaṃ. Yo khādeyya, āpatti dukkaṭassā",
+   "paras": "289"
+  },
+  {
+   "text": "The venerable Sāriputta has wind in the stomach; asked by the venerable Mahāmoggallāna what eased it before, he says garlic. Garlic is allowed when there is illness.",
+   "pali": "Anujānāmi, bhikkhave, ābādhappaccayā lasuṇaṃ",
+   "paras": "289"
+  }
+ ],
+ "flow": [
+  {
+   "step": "Lokāyata",
+   "text": "Learning and teaching it are dukkaṭas (§286).",
+   "pali": "lokāyataṃ pariyāpuṇanti"
+  },
+  {
+   "step": "Tiracchānavijjā",
+   "text": "Learning and teaching it are dukkaṭas (§287).",
+   "pali": "tiracchānavijjaṃ vācenti"
+  },
+  {
+   "step": "Sneezing",
+   "text": "Saying “Live!” to one who sneezes is a dukkaṭa; answering householders with “Live long!” is allowed (§288).",
+   "pali": "ciraṃ jīvā"
+  },
+  {
+   "step": "Garlic",
+   "text": "Eating garlic is a dukkaṭa; allowed when there is illness (§289).",
+   "pali": "ābādhappaccayā lasuṇaṃ"
+  }
+ ],
+ "glossary": [
+  {"pali": "lokāyata", "meaning": "natural philosophy; materialistic philosophy"},
+  {"pali": "tiracchānavijjā", "meaning": "debased art; pseudo-science (lit. animal knowledge)"},
+  {"pali": "pariyāpuṇāti", "meaning": "learns; masters"},
+  {"pali": "vāceti", "meaning": "teaches; makes recite"},
+  {"pali": "sāradassāvī", "meaning": "seeing as the essence"},
+  {"pali": "khipita", "meaning": "sneezed; a sneeze"},
+  {"pali": "uccāsadda", "meaning": "loud noise"},
+  {"pali": "maṅgalika", "meaning": "believing in what is auspicious"},
+  {"pali": "lasuṇa", "meaning": "garlic"},
+  {"pali": "paribāhiya", "meaning": "kept out; kept away"},
+  {"pali": "udaravātābādha", "meaning": "wind in the stomach"},
+  {"pali": "ābādhappaccayā", "meaning": "because of illness"}
+ ],
+ "inShort": "Learning or teaching lokāyata or tiracchānavijjā is a dukkaṭa. Saying “Live!” to one who sneezes is a dukkaṭa, but a bhikkhu to whom householders say “Live, venerable sir” may answer “Live long!”. Eating garlic is a dukkaṭa, except because of illness."
+}

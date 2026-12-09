@@ -3076,6 +3076,57 @@
    "status": "waiting",
    "found": "2026-12-09",
    "reported": null
+  },
+  {
+   "id": "CST-182",
+   "book": "cv",
+   "cst": "343",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Saṅghabhedakakkhandhaka §343, Devadatta's request for the five points",
+   "given": "puggalāna niggahāya",
+   "expected": "“dummaṅkūnaṃ puggalānaṃ niggahāya”: the genitive plural with its niggahīta (the stock phrase).",
+   "note": "Shown on the page as given; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "dummaṅkūnaṃ puggalāna niggahāya"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-183",
+   "book": "cv",
+   "cst": "334, 341",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Saṅghabhedakakkhandhaka §334 and §341, the five teachers (the teacher of knowledge and vision)",
+   "given": "kathaṃ na mayaṃ tena samudācareyyāma",
+   "expected": "“kathaṃ naṃ mayaṃ tena samudācareyyāma”, as in the same passage on the other four teachers (printed so five times in the file).",
+   "note": "Shown on the page as given; found while drafting the study guides.",
+   "check": {
+    "count": 2,
+    "text": "kathaṃ na mayaṃ tena samudācareyyāma"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
+  },
+  {
+   "id": "CST-184",
+   "book": "cv",
+   "cst": "354",
+   "file": "vin02m3.mul.xml",
+   "where": "Cūḷavagga, Saṅghabhedakakkhandhaka §354, the reference note before the verse “Sukhā saṅghassa sāmaggī”",
+   "given": "ittivu. 18",
+   "expected": "“itivu. 18” (the edition's abbreviation of the Itivuttaka).",
+   "note": "Shown on the page as given; found while drafting the study guides.",
+   "check": {
+    "count": 1,
+    "text": "ittivu. 18"
+   },
+   "status": "waiting",
+   "found": "2026-12-09",
+   "reported": null
   }
  ]
 }
