@@ -23,7 +23,8 @@ from translit import translit
 import cst_vin, cstq_lines, bd_vin, add_sources_vin
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SISTER = re.compile(r'Khuddaka|Dīgha|Digha|Majjhima|Saṃyutta|Samyutta|Aṅguttara|Anguttara|Nikāya|නිකාය|Zoysa|සොයිසා')
+SISTER = re.compile(r'Khuddaka(?!vatth)|Dīgha|Digha|Majjhima|Saṃyutta|Samyutta|Aṅguttara|Anguttara|Nikāya|නිකාය|Zoysa|සොයිසා')
+# "Khuddakavatthukkhandhakaṃ" (the Cūḷavagga's fifth khandhaka, 2026-12-09) and its heading "Khuddakavatthūni" are the text's own names, not the sister site
 PLACE = re.compile(r'TODO|TBD|XXX|lorem ipsum|PLACEHOLDER', re.I)
 
 class Page(HTMLParser):
@@ -126,6 +127,23 @@ def cst_chapter(book, n):
             if len(jj) != 1: return None, f'the vagga title "{tn}" stands {len(jj)} times in the chapter in cstall'
             j = jj[0]
             b = raw.index('<p rend="title">' + H.escape(tn, quote=False) + '</p>', a + 1)
+    elif plan[0] == 'heads':
+        # a long khandhaka's part (the Samuccayakkhandhaka, 2026-12-09): from its numbered heading a (a line of its
+        # own in cstall, <p rend="subhead">a. … in the XML) to heading b + 1 or the chapter's end; part 1 must open
+        # with the chapter's first line
+        hl = [x[3] for x in C[k - 1][1] if x[1] == 'subhead' and cst_vin.NUM_HEAD.match(x[3])]
+        a_, b_ = plan[2], plan[3]
+        t, tn = hl[a_ - 1], (hl[b_] if b_ < len(hl) else None)
+        ii = [i for i in range(i0 + 1, j) if L[i] == t]
+        if len(ii) != 1: return None, f'the heading "{t[:40]}" stands {len(ii)} times in the chapter in cstall'
+        if a_ == 1 and ii[0] != i0 + 1: return None, f'text between the heading "{head}" and its first numbered heading in cstall'
+        i0 = ii[0] - 1          # the heading itself is a line of the page (the title of its first unit)
+        a = raw.index(f'<p rend="subhead">{a_}. ', a)
+        if tn is not None:
+            jj = [i for i in range(i0 + 1, j) if L[i] == tn]
+            if len(jj) != 1: return None, f'the heading "{tn[:40]}" stands {len(jj)} times in the chapter in cstall'
+            j = jj[0]
+            b = raw.index(f'<p rend="subhead">{b_ + 1}. ', a)
     elif plan[0] != 'chapter':
         return None, f'a page of kind {plan[0]} is not checked yet'
     out = []
@@ -147,6 +165,8 @@ def bjt_expected(bjt_dir, book, n):
     # page, and the headings of level 1, which stand after each rule there, are shown as lines of the text
     opts = cfg['bjt_plan'][n - 1][2] if len(cfg['bjt_plan'][n - 1]) > 2 else {}
     inner, cutat, passed = opts.get('inner', False), opts.get('upto') or opts.get('after'), False
+    if opts.get('kh'):
+        return bjt_expected_kh(bjt_dir, book, n, opts)
     seq = []
     for fn in cfg['bjt']:
         d = json.load(open(os.path.join(bjt_dir, fn), encoding='utf-8'))
@@ -178,6 +198,44 @@ def bjt_expected(bjt_dir, book, n):
         # tipitaka.lk's editorial mark "$$…$$" (the Pārājikapāḷi's "$$සුදින්නභාණවාරො$$") is not shown (tools/render.py)
         out.append(('h4' if a['type'] == 'heading' and a.get('level') == (2 if inner else 1) else 'p',
                     bt.replace('\r\n', '\n').replace('$$', ''), notes))
+    return out
+
+KH_FRONT = ('විනයපිටකෙ', '(දුතියො භාගො)')
+def bjt_expected_kh(bjt_dir, book, n, opts):
+    """A khandhaka page (the Cūḷavagga, 2026-12-09), read afresh: the entries of the k-th heading of level 3 after the
+    book's heading, cut at the numbered headings of level 2 a and b + 1 for a long khandhaka's part; its headings of
+    level 1 and 2 are headings of the page (h4), BJT's ids, the Namo line and the second volume's title page are not
+    shown."""
+    cfg = BOOKS[book]
+    lv, idx = cfg['bjt_start']; k = cfg['bjt_plan'][n - 1][0]
+    seq = []
+    for fn in cfg['bjt']:
+        d = json.load(open(os.path.join(bjt_dir, fn), encoding='utf-8'))
+        for pg in d['pages']:
+            for a, b in zip(pg['pali']['entries'], pg['sinh']['entries']):
+                seq.append((a, b, pg['sinh'].get('footnotes', [])))
+    hs = [i for i, (a, _, _) in enumerate(seq) if a['type'] == 'heading' and a.get('level') == lv]
+    bookname = seq[hs[idx]][0]['text'].strip()
+    part, kk = [], 0
+    for a, b, fns in seq[hs[idx] + 1:]:
+        if a['type'] == 'heading' and a.get('level', 0) >= lv: break
+        if a['type'] == 'heading' and a.get('level') == 3:
+            kk += 1; continue
+        if kk == k: part.append((a, b, fns))
+    if 'heads' in opts:
+        x, y = opts['heads']
+        h2 = [i for i, (a, _, _) in enumerate(part) if a['type'] == 'heading' and a.get('level') == 2]
+        part = part[h2[x - 1]:h2[y] if y < len(h2) else len(part)]
+    out = []
+    for a, b, fns in part:
+        at, bt = a.get('text', '').strip(), b.get('text', '')
+        if a['type'] == 'centered' and ((ID.match(at) and at == bt.strip()) or at.startswith('නමො තස්ස')
+                                        or at in KH_FRONT or at == bookname):
+            continue
+        if not bt.strip(): continue
+        notes = [f['text'] for lab in re.findall(r'\{([^}]+)\}', bt) for f in fns
+                 if f.get('text', '').startswith(lab + '.') or f.get('text', '').startswith(lab + ' ')]
+        out.append(('h4' if a['type'] == 'heading' else 'p', bt.replace('\r\n', '\n').replace('$$', ''), notes))
     return out
 
 def check_text_page(book, n, site, bjt_dir, bad):

@@ -79,6 +79,44 @@ def _full(u):
     """A BJT unit's Pāli, all its entries (centred ones too), normalised: for comparing the edges of prose groups."""
     return norm(' '.join(re.sub(r'^\s*[\d\-]+\s*\.+\s*', '', e['text']) for e in u['pali']))
 
+def head_text(u, side):
+    if side == 'cst':
+        return norm(translit(cst_vin.plain(' '.join(u.get('over', []) + [u['title']]))))
+    return norm(' '.join(u.get('pali_over', []) + [u['pali_title']]))
+
+def match_heads(cu, bu, ct, bt, floor=0.7):
+    """The titled units of CST (ct) and of BJT (bt) paired in order where their headings read alike: ([CST unit
+    indexes], [BJT unit indexes]) of the pairs. A heading is compared with its numbers left out ("1. Tajjanīyakammaṃ"
+    against "1. තජ්ජනීයකම්මං"), and also by its last part alone where one edition gives a heading over another."""
+    A = [head_text(cu[k], 'cst') for k in ct]; B = [head_text(bu[k], 'bjt') for k in bt]
+    def sim(x, y):
+        if not x or not y: return 0
+        return ratio(x, y)
+    n, m = len(A), len(B)
+    f = [[0.0] * (m + 1) for _ in range(n + 1)]
+    for i in range(n - 1, -1, -1):
+        for j in range(m - 1, -1, -1):
+            r = sim(A[i], B[j])
+            f[i][j] = max(f[i + 1][j], f[i][j + 1], (r + f[i + 1][j + 1]) if r >= floor else -1)
+    out, i, j = [], 0, 0
+    while i < n and j < m:
+        r = sim(A[i], B[j])
+        if r >= floor and abs(f[i][j] - (r + f[i + 1][j + 1])) < 1e-9:
+            out.append((ct[i], bt[j])); i += 1; j += 1
+        elif f[i][j] == f[i + 1][j]:
+            i += 1
+        else:
+            j += 1
+    # a pair that would leave text on one side only before it (the Samuccayakkhandhaka's first page: Buddha Jayanthi
+    # gives its "1. සුක්කවිසට්ඨි" and "1. අපටිච්ඡන්නමානත්තං" both before §97's text, CST its "Appaṭicchannamānattaṃ"
+    # before §98) is not an anchor: the text between is lined up by likeness
+    keep, pa, pb = [], 0, 0
+    for a, b in out:
+        if (a == pa) != (b == pb):
+            continue
+        keep.append((a, b)); pa, pb = a, b
+    return [a for a, _ in keep], [b for _, b in keep]
+
 def prose_align(chapter, text):
     """A prose book (the Nettippakaraṇa, 2026-11-24): CST's numbered paragraphs hold many BJT entries each. The units
     that carry a title (CST's subhead, BJT's heading: the hārasampāta's sixteen parts) must open a group, so the page is
@@ -92,9 +130,13 @@ def prose_align(chapter, text):
     if not bt:
         ct = []                     # titles in CST only (the Niddesa's "Hārasaṅkhepo" …): nothing to anchor on
     if len(ct) != len(bt):
-        ct, bt = [], []             # the Paṭisambhidāmagga (2026-11-25): where CST's sections and BJT's headings are not
-                                    # one to one (the Diṭṭhikathā's 13 and 15), nothing is anchored; BJT's headings are
-                                    # still shown on the units they open
+        # the Cūḷavagga's khandhakas (2026-12-09): CST's headings and Buddha Jayanthi's are not one to one (many of
+        # CST's are centred entries in Buddha Jayanthi, some of Buddha Jayanthi's are not in CST), so the page is
+        # anchored only where both have a heading of the same words: the two lists of headings are matched in order
+        # (dynamic programming over the likeness of their letters, a pair counted only at 0.7 or more), and the
+        # units of every matched pair open a group. (On the Khuddaka site, where CST's sections and BJT's headings were
+        # not one to one, nothing was anchored; no page of the Vinaya built before the Cūḷavagga has such a case.)
+        ct, bt = match_heads(cu, bu, ct, bt)
     lead = 0
     if ct and bt and ct[0] == 0 and bt[0] > 0:
         # the bhikkhus' Pācittiya, Pāṭidesanīya and Sekhiya (2026-12-08): Buddha Jayanthi gives the kaṇḍa's opening

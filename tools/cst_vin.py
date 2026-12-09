@@ -199,6 +199,67 @@ def _units(book, n, L):
         del u['lead']
     return units, close
 
+KH_END = 'kkhandhak'      # a khandhaka's closing line ("Kammakkhandhako paṭhamo.", "Samathakkhandhakaṃ niṭṭhitaṃ catutthaṃ.")
+KH_REND = ('bodytext', 'centre', 'gatha1', 'gatha2', 'gatha3', 'gathalast')
+NUM_HEAD = re.compile(r'^(\d+)\. ')
+
+def numbered_heads(L):
+    """The indexes of a khandhaka's numbered headings ("1. Tajjanīyakammaṃ", subheads that open with a number)."""
+    return [i for i, x in enumerate(L) if x[1] == 'subhead' and NUM_HEAD.match(x[3])]
+
+def _kh_units(book, n, L, last):
+    """A khandhaka page (the Cūḷavagga, read 2026-12-09). Every unit is one CST numbered paragraph with the unnumbered
+    paragraphs after it; CST's headings are subheads, numbered ("1. Tajjanīyakammaṃ") or not ("Adhammakammadvādasakaṃ"),
+    each standing straight before a numbered paragraph, whose 'title' it is; where two stand in a row (a numbered
+    heading and the first section's: "2. Parivāso", "Agghasamodhānaparivāso"), the first is the unit's 'over'. A
+    section's own closing line ("Adhammakammadvādasakaṃ niṭṭhitaṃ.") and the centred sentences of the text stay in
+    their unit. The closing lines begin at the khandhaka's own closing line, the first centred line or trailer that
+    names it ("Kammakkhandhako paṭhamo.", the Samatha's "Samathakkhandhakaṃ niṭṭhitaṃ catutthaṃ."), and hold its count
+    of subjects, its summary verse and its last lines; a page that is not the khandhaka's last part (the
+    Samuccayakkhandhaka's first two pages) has none."""
+    ks = [i for i, x in enumerate(L) if x[1] == 'centre' and KH_END in plain(x[3])]
+    if last and not ks:
+        sys.exit(f'CST {book} {n}: no closing line of the khandhaka')
+    if not last and ks:
+        sys.exit(f'CST {book} {n}: a khandhaka\'s closing line inside a page that is not its last part')
+    body, close = (L[:ks[0]], L[ks[0]:]) if last else (L, [])
+    units, title, over, lead = [], None, [], []
+    for tag, rend, label, text, pts in body:
+        if tag != 'p':
+            sys.exit(f'CST {book} {n}: a <{tag}> inside the text: "{text[:60]}"')
+        if rend == 'subhead':
+            if title is not None:
+                if over:
+                    sys.exit(f'CST {book} {n}: three headings in a row ("{over[0]}", "{title}", "{text}"): not read yet')
+                over = [title]
+            title = text
+            continue
+        if rend not in KH_REND:
+            sys.exit(f'CST {book} {n}: a line of a kind this reader does not know: {rend} "{text[:60]}"')
+        if label is not None:
+            if rend != 'bodytext':
+                sys.exit(f'CST {book} {n}: a number on a {rend} line (§{label}): not read yet')
+            u = {'label': label, 'lines': lead + [(rend, text)], 'pts': list(pts)}
+            if title is not None:
+                u['title'] = title
+            if over:
+                u['over'] = over
+            units.append(u); title, over, lead = None, [], []
+        elif title is not None:
+            sys.exit(f'CST {book} {n}: lines between the heading "{title}" and its numbered paragraph: not read yet')
+        elif not units:
+            lead.append((rend, text))           # lines before the page's first numbered paragraph
+        else:
+            units[-1]['lines'].append((rend, text)); units[-1]['pts'] += pts
+    if title is not None or lead or not units:
+        sys.exit(f'CST {book} {n}: a heading or lines with no numbered paragraph after them at the end of the page')
+    labs = [u['label'] for u in units]
+    if len(set(labs)) != len(labs):
+        sys.exit(f'CST {book} {n}: a paragraph number twice: {[l for l in labs if labs.count(l) > 1]}')
+    if close and not (close[-1][1] == 'centre' and close[-1][0] == 'trailer'):
+        sys.exit(f'CST {book} {n}: the khandhaka does not end with a trailer: "{close[-1][3][:60]}"')
+    return units, [(r, t) for _, r, _, t, _ in close]
+
 def page(book, n):
     cfg = BOOKS[book]
     if n > len(cfg['plan']):
@@ -206,6 +267,23 @@ def page(book, n):
     p = cfg['plan'][n - 1]
     C = chapters(book)
     head, L = C[p[1] - 1]
+    if cfg.get('khandhaka') and p[0] == 'chapter':
+        units, close = _kh_units(book, n, L, True)
+        return {'n': n, 'head': head, 'name': clean_name(head), 'units': units, 'close': close, 'khandhaka': True}
+    if cfg.get('khandhaka') and p[0] == 'heads':
+        # a long khandhaka divided at CST's own numbered headings (owner, 2026-12-07; books.py plan ('heads', k, a, b):
+        # its headings a–b, the page the khandhaka's part 'part' [i, of])
+        hs = numbered_heads(L)
+        a, b = p[2], p[3]
+        if b > len(hs) or any(int(NUM_HEAD.match(L[hs[x - 1]][3]).group(1)) != x for x in range(a, b + 1)):
+            sys.exit(f'CST {book} {n}: the chapter "{head}" has no numbered headings {a}–{b} in order')
+        if a == 1 and hs[0] != 0:
+            sys.exit(f'CST {book} {n}: lines before the chapter\'s first numbered heading')
+        parts = [q for q in cfg['plan'] if q[0] == 'heads' and q[1] == p[1]]
+        i = parts.index(p) + 1
+        units, close = _kh_units(book, n, L[hs[a - 1]:hs[b] if b < len(hs) else len(L)], b == len(hs))
+        return {'n': n, 'head': head, 'name': f'{clean_name(head)} ({i})', 'units': units, 'close': close,
+                'khandhaka': True, 'part': [i, len(parts)], 'heads': [a, b]}
     if p[0] == 'chapter':
         units, close = _units(book, n, L)
         return {'n': n, 'head': head, 'name': clean_name(head), 'units': units, 'close': close}

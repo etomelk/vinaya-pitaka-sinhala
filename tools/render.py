@@ -66,6 +66,8 @@ def bjt_entries(entries):
 def bjt_pane(row):
     out, notes = [], []
     for u in row['bjt']:
+        for t in u.get('si_over', []):       # a heading Buddha Jayanthi gives straight before another (the khandhakas)
+            out.append(f'<h4 class="sih">{bjt_html(t)}</h4>')
         if u.get('si_title'):
             out.append(f'<h4 class="sih">{bjt_html(u["si_title"])}</h4>')
         out += bjt_entries(u['si'])

@@ -2359,3 +2359,65 @@ Playwright, the three maps at 1280 and 390 px: no horizontal overflow; the mind 
 Bhikkhunīvibhaṅga and the Pācittiyapāḷi's bhikkhus' part).
 
 **Next.** `cv` (the Cūḷavagga), step `text-setup`.
+
+## 2026-12-09 — Cūḷavagga (`cv`): text setup, part 1 (the readers, the plan, the checker)
+
+**Sources.** tipitaka-xml 0b50d33, tipitaka.lk ff1c05c, pitaka.lk-archive 59271ad; the data of bhi 1–15, pct 1–12 and
+prj 1–22 regenerated at the start and again after every change to the readers and the aligner: no change.
+
+**The book.** `vin02m3` heads itself "Cūḷavaggapāḷi" (one `<head rend="book">`), twelve chapters
+"1. Kammakkhandhakaṃ" … "12. Sattasatikakkhandhakaṃ", §1–458; **CST has no bold in this file** (0 `rend="bold"`).
+Buddha Jayanthi: `vp-cv*.json` (4 files), the book's heading "චුල්ලවග්ගපාළි" of level 5 (`bjt_start` (5, 0)), the twelve
+khandhakas level 3; headings of level 2 are CST's numbered headings in khandhakas 1–4 (the Samatha's eight for CST's
+nine: Buddha Jayanthi has none for "9. Adhikaraṇavūpasamanasamatho"), level 1 some of CST's other headings and some of
+its own (52); most of CST's unnumbered headings are centred entries in Buddha Jayanthi. Between khandhakas 4 and 5 it
+prints its second volume's title page ("විනයපිටකෙ", "චුල්ලවග්ගපාළි", "(දුතියො භාගො)", the Namo line, the id "5."):
+not shown, as the book's and Piṭaka's names never are.
+
+**14 pages** (`books.py` `plan`, `bjt_plan`, as decided on 2026-12-07): a khandhaka a page, the Samuccayakkhandhaka in
+three at CST's own numbered headings (`('heads', 3, 1, 1)`, `(3, 2, 2)`, `(3, 3, 11)`; data `part`, `heads`; titled
+"සමුච්චයක්ඛන්ධකං (1)" …). Words of Pāli per page (the numbered paragraphs, closing lines left out): 1 Kamma 13,675;
+2 Pārivāsika 3,536; 3 Samuccaya (1) 5,473; 4 (2) 3,893; 5 (3) 5,563; 6 Samatha 9,483; 7 Khuddakavatthu 9,026;
+8 Senāsana 7,827; 9 Saṅghabhedaka 7,391; 10 Vatta 7,519; 11 Pātimokkhaṭṭhapana 4,103; 12 Bhikkhunī 6,434;
+13 Pañcasatika 2,035; 14 Sattasatika 3,392. Pages 1, 6 and 7 count as two in the text runs.
+
+**Readers.** `cst_vin._kh_units` (books with `khandhaka=True`): a unit a numbered paragraph; every heading is a subhead
+standing straight before a numbered paragraph (checked: no lines between a heading and its number anywhere in the
+book), its unit's `title`; two in a row (a numbered heading and its first section's, 7 places) the first is `over`;
+a section's centred closing line and the centred sentences of the text stay in their unit; the closing lines begin at
+the khandhaka's own closing line, the first centred line or trailer holding "kkhandhak" ("Kammakkhandhako paṭhamo.";
+the Samatha has only its trailer), and run to the trailer (the count of subjects, "Tassuddānaṃ –", the summary verse,
+one verse line of the Kamma's marked as body text, and on page 14 the book's closing lines). `bjt_vin.kh_page`: headings
+of level 1 and 2 are titles (two in a row: `pali_over`/`si_over`, shown as a second `h4.sih`); ids, the Namo line and the
+title page skipped; the closing entries from the first centred entry holding "ක්ඛන්ධක" (Buddha Jayanthi's khandhakas may
+end with the summary verse). `align_vin.match_heads`: where CST's and Buddha Jayanthi's headings are not one to one, the
+headings are matched in order by the likeness of their letters (0.7 or more) and only matched pairs anchor the page; a
+pair that would leave text on one side only before it is dropped (page 3: Buddha Jayanthi gives "1. සුක්කවිසට්ඨි" and
+"1. අපටිච්ඡන්නමානත්තං" together before §97's text, CST "Appaṭicchannamānattaṃ" before §98). No page built before had
+unequal headings, so nothing else moved. `check_site`: `cst_chapter` cuts a 'heads' page at its numbered headings in
+cstall and the XML; `bjt_expected_kh` reads a khandhaka page afresh; "Khuddakavatth…" (the fifth khandhaka's name and
+its heading "Khuddakavatthūni") is not taken for the sister site. `build_site`: a khandhaka page lists all its headings
+as "Sections", numbered ones too; the list shows them without their variant notes (heading "10. Dutiyanavakaṃ" on page
+5 carries a note of about 2,000 letters, with "§" marks of the edition's own, shown whole in the text); the computed
+lede names the part ("part three of three: CST's numbered headings 3–11").
+
+**Trial build of all 14 pages** (not committed: generated with every flagged row taken as read, then deleted).
+`check_site` BAD 0 (78 pages); Playwright, pages 1, 3, 5, 6, 7, 14 at 1280 and 390 px: no horizontal overflow.
+`plant_test` on the trial pages 1, 3, 5, 6, 14: **51 of 51** planted errors caught (the bold plant skipped on every
+page, the file has no bold; the footnote plant on pages 3, 5 and 14, whose Sinhala has none; the closing-line plant on
+page 3, which has no closing lines). After the trial files were removed: `check_site` BAD 0 (63 pages; the home page
+now lists the Cūḷavagga's 14 planned pages, unlinked), `plant_test` 11 of 11 (bhi 1, the default page; the footnote plant skipped there).
+
+**The aligner's flags, to be read in the text runs** (likeness below 0.8 or an edge below 0.6): 1 §1, 2, 7, 14, 16,
+21, 23, 25–29, 31, 32, 39, 40, 48, 49, 51, 67, 68, 72; 2 §75, 80–82, 86, 88; 3 §99, 101, 103, 105, 107, 109, 111,
+113–118, 120, 122, 125–131, 133; 4 §135, 137, 155; 5 §160, 178, 180, 183, 184; **6 §210, 213, 214, 228, 241 and one
+row of thirteen CST paragraphs, §215–227** (to be divided by hand); 7 §268, 278, 281; 8 §296–298, 304, 305, 327, 329;
+9 §330, 355; 10 §356, 365–370, 377–379, 381, 382; 11 §383, 384; 12 §423, 424; 13 §437–439; 14 §449–451, 456–458. Most
+are edges: a section's centred closing line or a heading Buddha Jayanthi gives as a centred entry on the other side of
+the row's break, or a passage one edition abridges.
+
+**New source errors.** None.
+
+**For the owner.** Nothing to decide.
+
+**Next.** `cv`, text setup part 2: the commentary (`vin_text.comm_head`/`comm_part` for `vin02a3`), then the text runs.

@@ -87,6 +87,10 @@ def names(book, n):
     kn = cst_vin.clean_name(head)
     if p[0] == 'chapter':
         return translit(kn), kn, None
+    if p[0] == 'heads':
+        # a long khandhaka's part (the Samuccayakkhandhaka's three, 2026-12-09): its name with the part's number
+        i = [q for q in cfg['plan'] if q[0] == 'heads' and q[1] == p[1]].index(p) + 1
+        return translit(kn) + f' ({i})', f'{kn} ({i})', None
     if p[0] in ('title', 'rule'):
         # a vagga page, or a rule page (the Pārājikapāḷi's pārājikas and saṅghādisesas, 2026-12-08); in the
         # Pārājikapāḷi's Nissaggiyakaṇḍa the rules are titles too, so a vagga page counts only the vagga titles
@@ -114,8 +118,10 @@ def guides_html(data, guides):
     return out
 
 def rules(data):
-    """[(row id, CST heading)] of the units that open a rule."""
-    return [(render.row_id(r), u['title']) for r in data['rows'] for u in r['cst'] if u.get('title')]
+    """[(row id, CST heading)] of the units that open a rule (on a khandhaka page, every heading of CST's: a numbered
+    heading given straight before another is listed too)."""
+    return [(render.row_id(r), t) for r in data['rows'] for u in r['cst'] if u.get('title')
+            for t in ((u.get('over', []) if data.get('khandhaka') else []) + [u['title']])]
 
 def computed_lede(cfg, data):
     """Counted from the sources and nothing else. CST's headings are not called rules: a heading may stand over
@@ -126,6 +132,11 @@ def computed_lede(cfg, data):
     s = f'The {plain_name(data["name"])} of the {cfg["pa"]}'
     if data.get('cst_group'):
         s += f'’s {cst_vin.clean_name(data["cst_group"])}'
+    if data.get('part'):
+        # a long khandhaka's part, cut at CST's own numbered headings (the Samuccayakkhandhaka, 2026-12-09)
+        a, b = data['heads']
+        s += (f', part {word(data["part"][0])} of {word(data["part"][1])}: CST’s numbered heading'
+              + (f' {a}' if a == b else f's {a}–{b}'))
     if rs:
         s += (f': {word(len(rs))} heading{"s" if len(rs) != 1 else ""} of CST’s '
               f'({cst_vin.clean_name(rs[0])}' + (f' … {cst_vin.clean_name(rs[-1])}' if len(rs) > 1 else '') + ')')
@@ -163,9 +174,11 @@ def text_page(book, n):
     text = render.text_html(data, SPEC.get((book, n), {}), guides_html(data, guides))
     band = band_of(book, n)
     rl = rules(data)
-    what = 'Sections' if cfg['plan'][n - 1][0] == 'rule' else 'Rules'     # a rule page lists its sections
+    # the list shows CST's headings without their variant notes (the Samuccayakkhandhaka's "10. Dutiyanavakaṃ" carries
+    # a note of some 2,000 letters, 2026-12-09); the headings stand whole, notes and all, in the text
+    what = 'Sections' if cfg['plan'][n - 1][0] == 'rule' or data.get('khandhaka') else 'Rules'   # a rule page, a khandhaka
     rules_nav = (f'<nav aria-label="{what} on this page"><ol class="rules">' + ''.join(
-        f'<li><a href="#{rid}"><i>§{rid[1:]}</i><span lang="pi">{render.pali_html(t)}</span></a></li>' for rid, t in rl)
+        f'<li><a href="#{rid}"><i>§{rid[1:]}</i><span lang="pi">{render.pali_html(plain_name(t))}</span></a></li>' for rid, t in rl)
         + '</ol></nav>') if len(rl) > 1 else ''
     body = f'''{bar(book, prev, nxt)}
 <div class="page">

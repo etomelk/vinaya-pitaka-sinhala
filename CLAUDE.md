@@ -381,6 +381,22 @@ below).
   them “the first nine rules” have decided cases, “vācāya, vācāya saṅghādisesassa” on pages 13 and 14, the words
   counted in the rows); the guides' “Mettiya-Bhummajaka” is now “Mettiya-Bhūmajaka”, as CST spells it.
   `check_site` BAD 0 (63 pages), `plant_test` 20 of 20. Next: the Cūḷavagga (`cv`), text setup.
+- **Cūḷavagga (`cv`): text setup, part 1 done 2026-12-09** (autopilot): the book heading "Cūḷavaggapāḷi" confirmed in
+  `vin02m3` (twelve khandhakas, §1–458; **no bold in this file**). **14 pages** (`books.py` `plan`, `khandhaka=True`): a
+  khandhaka a page, the Samuccayakkhandhaka in three at CST's numbered headings 1, 2, 3–11 (`('heads', 3, a, b)`, data
+  `part`/`heads`, titled "සමුච්චයක්ඛන්ධකං (1)" …); pages 1, 6 and 7 above 8,000 words. `cst_vin._kh_units`: every
+  heading is a subhead straight before a numbered paragraph, its unit's `title` (two in a row: the first `over`); the
+  closing lines from the khandhaka's own closing line (the first centred line or trailer with "kkhandhak"). Buddha
+  Jayanthi (`bjt_start` (5, 0)): `bjt_vin.kh_page` (`bjt_plan` `{'kh': True}`, `'heads'`): headings of level 1 and 2 are
+  titles (two in a row: `si_over`), ids, the Namo line and the second volume's title page between khandhakas 4 and 5
+  not shown, the closing entries from the first centred entry with "ක්ඛන්ධක". **The headings of the two editions are
+  not one to one** (most of CST's are centred entries in Buddha Jayanthi): `align_vin.match_heads` anchors a page only at
+  headings matched in order by likeness (0.7 or more). `check_site`: `cst_chapter` for 'heads' pages,
+  `bjt_expected_kh`; "Khuddakavatth…" is the text's own name. A khandhaka page lists all its headings as "Sections",
+  without their variant notes. A trial build of all 14 pages (not committed) gave `check_site` BAD 0, `plant_test` 51 of 51 on pages 1, 3, 5, 6, 14, no
+  overflow at 1280 and 390 px; bhi, pct and prj unchanged. The aligner's flags (one row of thirteen CST paragraphs on
+  page 6, §215–227) are listed in `AUTOPILOT_LOG.md`, to be read in the text runs. Next: text setup part 2, the
+  commentary (`vin_text` for `vin02a3`).
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -553,5 +569,5 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
    and the Pārājikapāḷi: 22 pages, 109 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
    all 12 pages with guides and maps (finished 2026-12-08); the Pārājikapāḷi (`prj`) is finished (2026-12-09); next
-   the Cūḷavagga (`cv`), then on through the sets.
+   the Cūḷavagga (`cv`, text setup part 1 done 2026-12-09), then on through the sets.
 3. Source errors waiting: CST-001–145, TLK-001–009.

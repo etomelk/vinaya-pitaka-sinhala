@@ -75,6 +75,7 @@ def sections(bjt_dir, book):
     hs = [i for i, (a, _) in enumerate(pr) if a['type'] == 'heading' and a.get('level') == lv]
     if idx >= len(hs):
         sys.exit(f'BJT {book}: no heading of level {lv} number {idx}')
+    BOOK_HEAD[book] = pr[hs[idx]][0]['text'].strip()
     out = []
     for a, b in pr[hs[idx] + 1:]:
         if a['type'] == 'heading' and a['level'] >= lv:
@@ -94,6 +95,94 @@ def _notes_of(entries):
             if f not in notes: notes.append(f)
     return notes
 
+FRONT = ('විනයපිටකෙ', '(දුතියො භාගො)')   # the Cūḷavagga's second volume's title page (with the book's name and the
+                                          # Namo line), which stands between khandhakas 4 and 5: not shown
+KH_END = 'ක්ඛන්ධක'                      # a khandhaka's closing line ("කම්මක්ඛන්ධකො නිට්ඨිතො පඨමො.")
+
+def kh_skip(book, a, b):
+    """An entry of a khandhaka page that is not shown: BJT's id ("1.", "5."), the Namo line, the volume's title page."""
+    at = a['text'].strip()
+    if a['type'] != 'centered':
+        return False
+    return (ID.match(at) and at == b['text'].strip()) or at.startswith('නමො තස්ස') or at in FRONT \
+        or at == BOOK_HEAD.get(book)
+
+BOOK_HEAD = {}
+
+def kh_cut(book, n, pr, opts):
+    """A long khandhaka's part (bjt_plan {'heads': (a, b)}): from its numbered heading of level 2 a to b + 1."""
+    if 'heads' not in opts:
+        return pr
+    a, b = opts['heads']
+    hs = [i for i, (x, _) in enumerate(pr) if x['type'] == 'heading' and x['level'] == 2]
+    for k in range(a, b + 1):
+        if k > len(hs) or not pr[hs[k - 1]][0]['text'].strip().startswith(f'{k}. '):
+            sys.exit(f'BJT {book} {n}: no numbered heading {k} of level 2 in its place')
+    if a == 1 and any(not kh_skip(book, x, y) for x, y in pr[:hs[0]]):
+        sys.exit(f'BJT {book} {n}: entries before the khandhaka\'s first numbered heading')
+    return pr[hs[a - 1]:hs[b] if b < len(hs) else len(pr)]
+
+def kh_page(bjt_dir, book, n, ha, hb, pr, opts):
+    """A khandhaka page (the Cūḷavagga, read 2026-12-09). Buddha Jayanthi's headings inside a khandhaka are of level 2
+    (CST's numbered headings, in khandhakas 1–4) and level 1 (some of CST's other headings, and some of its own); both
+    are headings of the unit they stand before, and where two stand in a row the first is its 'over'. Many of CST's
+    headings are centred entries in Buddha Jayanthi, shown as such. The closing entries begin at the khandhaka's own
+    closing line, the first centred entry that names it ("කම්මක්ඛන්ධකො නිට්ඨිතො පඨමො."), as tools/cst_vin.py cuts
+    CST; a page that is not the khandhaka's last part has none."""
+    cfg = BOOKS[book]
+    full = pr
+    pr = kh_cut(book, n, pr, opts)
+    last = 'heads' not in opts or pr[-1] is full[-1]
+    body, heads = [], []
+    for a, b in pr:
+        at = a['text'].strip()
+        if kh_skip(book, a, b):
+            continue
+        if a['type'] == 'heading':
+            if a['level'] not in (1, 2):
+                sys.exit(f'BJT {book} {n}: a heading of level {a["level"]} inside the page: not read yet ("{at}")')
+            if len(heads) == 2:
+                sys.exit(f'BJT {book} {n}: three headings in a row: not read yet ("{at}")')
+            heads.append((a, b)); continue
+        if heads:
+            a = dict(a, title=heads[-1][0], over=[h[0] for h in heads[:-1]])
+            b = dict(b, title=heads[-1][1], over=[h[1] for h in heads[:-1]]); heads = []
+        body.append((a, b))
+    if heads:
+        sys.exit(f'BJT {book} {n}: a heading with no text after it')
+    ks = [i for i, (a, _) in enumerate(body) if a['type'] == 'centered' and KH_END in a['text']]
+    if last and not ks:
+        sys.exit(f'BJT {book} {n}: no closing line of the khandhaka')
+    if not last and ks:
+        sys.exit(f'BJT {book} {n}: a khandhaka\'s closing line inside a page that is not its last part')
+    body, end = (body[:ks[0]], body[ks[0]:]) if last else (body, [])
+    if end and end[-1][0]['type'] not in ('centered', 'gatha'):
+        # a khandhaka's summary verse may be its last entry ("තස්සුද්දානං" … with no closing line after it)
+        sys.exit(f'BJT {book} {n}: the khandhaka does not end with a centred entry or its summary verse')
+    if any('title' in a for a, _ in end):
+        sys.exit(f'BJT {book} {n}: a heading among the closing entries')
+    units = []
+    for a, b in body:
+        if units and not a['text'].strip() and 'title' not in a:
+            units[-1]['pali'].append(a); units[-1]['si'].append(b); continue
+        m = NUM.match(a['text']) if a['type'] in BODY else None
+        u = {'n': re.sub(r'\s+', '', m.group(1)) if m else '', 'pali': [a], 'si': [b]}
+        if 'title' in a:
+            u.update({'pali_title': a['title']['text'].strip(), 'si_title': b['title']['text'].strip(),
+                      'si_title_notes': [f for h in b['over'] + [b['title']] for f in h['notes']]})
+            if a['over']:
+                u.update({'pali_over': [h['text'].strip() for h in a['over']],
+                          'si_over': [h['text'].strip() for h in b['over']]})
+        units.append(u)
+    for u in units:
+        for lang in ('pali', 'si'):
+            u[lang] = [{'type': e['type'], 'text': e['text'], 'notes': e['notes']} for e in u[lang]]
+        u['si_notes'] = _notes_of(u['si'])
+    strip = lambda es: [{'type': e['type'], 'text': e['text'], 'notes': e['notes']} for e in es]
+    return {'pali_title': ha['text'].strip(), 'si_title': hb['text'].strip(), 'page': pr[0][0]['pg'],
+            'file': sorted({a['file'] for a, _ in pr}, key=cfg['bjt'].index), 'units': units,
+            'end': {'pali': strip([a for a, _ in end]), 'si': strip([b for _, b in end])}}
+
 def page(bjt_dir, book, n):
     cfg = BOOKS[book]
     k, j = cfg['bjt_plan'][n - 1][:2]
@@ -101,6 +190,8 @@ def page(bjt_dir, book, n):
     inner = opts.get('inner', False)
     S = sections(bjt_dir, book)
     (ha, hb), pr = S[k - 1]
+    if opts.get('kh'):
+        return kh_page(bjt_dir, book, n, ha, hb, pr, opts)
     pr = cut(book, n, pr, opts)
     group = None
     if j is not None:

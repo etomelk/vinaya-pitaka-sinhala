@@ -58,7 +58,8 @@ def generate(book, n, bjt_dir):
                           'pali': [{'type': e['type'], 'text': e['text']} for e in bt['units'][x]['pali']],
                           'si': [{'type': e['type'], 'text': e['text']} for e in bt['units'][x]['si']],
                           'si_notes': bt['units'][x]['si_notes']},
-                         **({k: bt['units'][x][k] for k in ('pali_title', 'si_title', 'si_title_notes')}
+                         **({k: bt['units'][x][k] for k in ('pali_title', 'si_title', 'si_title_notes', 'pali_over', 'si_over')
+                             if k in bt['units'][x]}
                             if 'si_title' in bt['units'][x] else {})) for x in r['bjt']]})
     unread = [x for x in low if not all(l in spec.get('read', {}) for l in x[0])]
     if unread:
@@ -66,7 +67,8 @@ def generate(book, n, bjt_dir):
     data = {'book': book, 'n': n, 'cst': cfg['cst'], 'cst_head': ch['head'], 'name': ch['name'], 'labels': labels,
             'plk_file': None, 'bjt_file': bt['file'], 'bjt_pali_title': bt['pali_title'], 'bjt_si_title': bt['si_title'],
             'bjt_page': bt['page'],
-            **({'cst_group': ch['group'], 'bjt_group_si': bt['group_si']} if 'group' in ch else {}), 'rows': out_rows,
+            **({'cst_group': ch['group'], 'bjt_group_si': bt['group_si']} if 'group' in ch else {}),
+            **({k: ch[k] for k in ('khandhaka', 'part', 'heads') if k in ch}), 'rows': out_rows,
             'end': {'pali': [t for _, t in ch['close']], 'apz': [],
                     'bjt': [{'type': e['type'], 'text': e['text']} for e in bt['end']['si']],
                     'bjt_notes': [f for e in bt['end']['si'] for f in e['notes']]},

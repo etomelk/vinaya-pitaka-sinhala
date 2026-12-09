@@ -14,7 +14,8 @@ BOOKS[key]:
   page       the stem of a page file (vagga-N.html, as on the sister sites, whatever the page holds)
   plan       one entry per page: ('chapter', k) the k-th CST chapter heading of the book (a kaṇḍa, a khandhaka, a
              Parivāra chapter); ('title', k, j) the j-th title (vagga) inside chapter k; ('heads', k, a, b) CST's
-             numbered headings a–b inside chapter k (a long khandhaka divided at CST's own headings). Only what has
+             numbered headings a–b inside chapter k (a long khandhaka divided at CST's own headings; the Cūḷavagga's
+             Samuccayakkhandhaka, 2026-12-09). A book with khandhaka=True is read by tools/cst_vin.py's _kh_units. Only what has
              been read from the sources is listed; the rest is added at each book's text setup.
   bjt_plan   for each page, where it stands in Buddha Jayanthi: (k, j): the k-th heading of level 3 after the book's
              own heading (bjt_start: that heading's level and its number among the files' headings of that level),
@@ -76,7 +77,13 @@ BOOKS = {
              cst_a='vin02a2'),
     # 14 pages: a khandhaka each, the Samuccayakkhandhaka in three at CST's headings 1, 2, 3–11
     'cv': _b(5, 4, 'Cūḷavagga', 'Cūḷavaggapāḷi', 'vin02m3',
-             ['vp-cv.json', 'vp-cv-3.json', 'vp-cv-5.json', 'vp-cv-8.json'], 14, cst_a='vin02a3'),
+             ['vp-cv.json', 'vp-cv-3.json', 'vp-cv-5.json', 'vp-cv-8.json'], 14, cst_a='vin02a3',
+             khandhaka=True, bjt_start=(5, 0),
+             plan=[('chapter', 1), ('chapter', 2), ('heads', 3, 1, 1), ('heads', 3, 2, 2), ('heads', 3, 3, 11)]
+                  + [('chapter', k) for k in range(4, 13)],
+             bjt_plan=[(1, None, {'kh': True}), (2, None, {'kh': True}), (3, None, {'kh': True, 'heads': (1, 1)}),
+                       (3, None, {'kh': True, 'heads': (2, 2)}), (3, None, {'kh': True, 'heads': (3, 11)})]
+                      + [(k, None, {'kh': True}) for k in range(4, 13)]),
     # about 21 pages: a CST chapter each, the Soḷasamahāvāra divided at its own titles (settled at its text setup)
     'pv': _b(6, 6, 'Parivāra', 'Parivārapāḷi', 'vin02m4',
              ['vp-pv.json', 'vp-pv-2.json', 'vp-pv-5.json', 'vp-pv-14.json'], 21, cst_a='vin02a4'),
