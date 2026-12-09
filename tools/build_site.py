@@ -141,9 +141,10 @@ def computed_lede(cfg, data):
         s += (f': {word(len(rs))} heading{"s" if len(rs) != 1 else ""} of CST’s '
               f'({cst_vin.clean_name(rs[0])}' + (f' … {cst_vin.clean_name(rs[-1])}' if len(rs) > 1 else '') + ')')
     s += (f'. CST §{render.label_range(labs)}: ' + (f'{len(labs)} numbered paragraphs' if len(labs) != 1 else 'one numbered paragraph')
-          + f', about {round(nw, -1):,} words of Pāli. '
-          'Each row is one numbered paragraph of CST; the bold in the Pāli is CST’s own.')
-    return s
+          + f', about {round(nw, -1):,} words of Pāli. Each row is one numbered paragraph of CST')
+    # the Cūḷavagga's file has no bold (2026-12-09): the sentence on CST's bold only where the page has some
+    bold = any('⟦' in t for r in data['rows'] for u in r['cst'] for st in u['stanzas'] for _, t in st)
+    return s + ('; the bold in the Pāli is CST’s own.' if bold else '.')
 
 def bar(book, prev, nxt):
     cfg = BOOKS[book]

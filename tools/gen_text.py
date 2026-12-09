@@ -22,6 +22,15 @@ def edges(ch, bt, us, labs):
     c = ''.join(align_vin.cst_text(unit[l]) for l in labs)
     b = ''.join(align_vin._full(bt['units'][k]) for k in us)
     H = align_vin.H
+    if ch.get('khandhaka') and us:
+        # a khandhaka page (the Cūḷavagga, 2026-12-09): Buddha Jayanthi's headings, centred entries, open their rows
+        # (align_vin.prose_align moves them there) while CST's heading is the unit's title, not part of its text: such
+        # leading entries are left out of the opening's comparison
+        k = 0
+        while k < len(us) - 1 and align_vin.is_head(bt['units'][us[k]]):
+            k += 1
+        b0 = ''.join(align_vin._full(bt['units'][x]) for x in us[k:])
+        return round(align_vin.ratio(b0[:H], c[:H]), 2), round(align_vin.ratio(b[-H:], c[-H:]), 2)
     return round(align_vin.ratio(b[:H], c[:H]), 2), round(align_vin.ratio(b[-H:], c[-H:]), 2)
 
 def generate(book, n, bjt_dir):

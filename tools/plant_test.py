@@ -22,8 +22,9 @@ def swap_rows(t):
     return t[:a.start()] + b.group(0) + t[a.end():b.start()] + a.group(0) + t[b.end():]
 
 PLANTS = [
-    ('a letter changed in the Pāli', lambda t: sub1(r'(<div class="pane pali"[^>]*>.*?<p>[^<]{20})[^<]', r'\1ක', t)),
-    ('a letter changed in the Sinhala', lambda t: sub1(r'(<div class="pane bjt">.*?<p>[^<]{20})[^<]', r'\1ක', t)),
+    # the letter planted is ක, or ග where the text already has ක there (the Cūḷavagga's page 1, 2026-12-09)
+    ('a letter changed in the Pāli', lambda t: sub1(r'(<div class="pane pali"[^>]*>.*?<p>[^<]{20})([^<])', lambda m: m.group(1) + ('ග' if m.group(2) == 'ක' else 'ක'), t)),
+    ('a letter changed in the Sinhala', lambda t: sub1(r'(<div class="pane bjt">.*?<p>[^<]{20})([^<])', lambda m: m.group(1) + ('ග' if m.group(2) == 'ක' else 'ක'), t)),
     ('a Sinhala paragraph dropped', lambda t: sub1(r'(<div class="pane bjt">(?:(?!</div>).)*?<p>(?:(?!</p>).)*</p>)<p>(?:(?!</p>).)*</p>', r'\1', t)),
     ('a Pāli paragraph dropped', lambda t: sub1(r'(<div class="pane pali"[^>]*>(?:(?!</div>).)*?<p>(?:(?!</p>).)*</p>)<p>(?:(?!</p>).)*</p>', r'\1', t)),
     ('a row\'s anchor renamed', lambda t: sub1(r'(<div class="row[^"]*" id="p)(\d+)(">(?:(?!<div class="row).)*<div class="row[^"]*" id="p)', r'\g<1>9\2\3', t)),

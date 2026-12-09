@@ -2460,3 +2460,51 @@ section).
 **For the owner.** Nothing to decide.
 
 **Next.** `cv`, text part 1: pages 1–5 (page 1, 13,675 words, counts as two).
+
+## 2026-12-09 — Cūḷavagga (`cv`): text, part 1 (pages 1–5)
+
+**Sources.** tipitaka-xml 0b50d33, tipitaka.lk ff1c05c, pitaka.lk-archive 59271ad (as the last run); the data of bhi
+1–15, pct 1–12 and prj 1–22 regenerated at the start and again after the tool changes below: no change.
+
+**Built.** Pages 1–5: the Kammakkhandhaka (§1–74, 73 rows), the Pārivāsikakkhandhaka (§75–96, 15 rows) and the
+Samuccayakkhandhaka's three parts (§97–133, 37 rows; §134–159, 26 rows; §160–184, 25 rows). Computed ledes (no
+hand-written parts yet).
+
+**Line-up, tools.** In the khandhakas most of CST's section headings ("Adhammakammadvādasakaṃ", "Aṭṭhārasavattaṃ" …)
+are centred entries in Buddha Jayanthi, and Buddha Jayanthi closes many sections with a centred line of its own
+("අපටිච්ඡන්නමානත්තං නිට්ඨිතං."). Read on page 1, the aligner left every such heading at the end of the row before and
+sometimes pushed a closing line into the row after. `align_vin.prose_align`, on pages where the headings are not one
+to one (the khandhakas only; `unequal`): a row that opens with a centred closing line ("… නිට්ඨිත…", "… සමත්ත…") gives
+it back to the row before; a centred entry that ends a row and is not a closing line (`is_head`) goes to the next row,
+which it opens, as Buddha Jayanthi reads (where CST heads the paragraph after, as at §17, §29, §41, Buddha Jayanthi's
+heading stays where it puts it). `gen_text.edges` on a khandhaka page leaves such leading headings out of the opening's
+comparison, as CST's title is left out. `build_site.computed_lede` says "the bold in the Pāli is CST’s own" only on a
+page that has bold (this file has none). `plant_test`'s letter plants put "ග" where the text already has "ක" (page 1's
+first paragraph had one at the planting place). bhi, pct and prj data and pages unchanged (regenerated, rebuilt,
+`git status` clean for them).
+
+**Read by hand in both Pāli texts** (`tools/tr_spec.py` ('cv', 1)–('cv', 5)):
+- page 1: §1–2 one row (`bjt_join`: Buddha Jayanthi's paragraph 1 ends with §2's opening sentence; note); §25–27
+  `bjt_shift` (the aligner had put the Pabbājanīya's adhamma- and dhamma-dvādasaka one row late; §27 gives 14 units to
+  §26, §26 13 to §25); §32 `bjt_shift` −4 (Buddha Jayanthi's "එවඤ්ච පන … පටිප්පස්සම්භෙතබ්බං" opens §32). Read: §14,
+  23, 27, 28 (one edition in short), §24 (Buddha Jayanthi's bracketed closing line).
+- page 2: `bjt_shift` §76 +4, §81 +1, §87 −1, §89 +3 (the rulings and "Tena hi … paññāpessāmi" close §75, §86, §88;
+  the third "gantabbo" set closes §80); **four rows of two CST paragraphs** (`bjt_join`, notes): §75–76, §86–87,
+  §88–89 (Buddha Jayanthi's paragraph ends with "<…>ena, bhikkhave, bhikkhunā sammā vattitabbaṃ. Tatrāyaṃ
+  sammāvattanā", which opens CST's next paragraph), §81–82 (its paragraph 21 holds §81 and §82's first part).
+- page 3: 15 rows read as "ending only" (Buddha Jayanthi's own closing line after each act: `tr_spec.BC`), 6 where it
+  writes out more of the request (`BW`).
+- page 4: §135, 137 (`BC`), §155 (its bracketed closing line).
+- page 5: §183–184 `bjt_shift` +2 (its "7-9." and closing line end its tenth section); a `cst` note on §183: CST gives
+  the nine cases with the bhikkhu "avisuddho" and its note on the heading gives the Sinhalese and Siamese books'
+  "visuddho" form, which Buddha Jayanthi prints; §160, 178, 180, 184 read (abridgements, other closing lines).
+
+**Checks.** `check_site` BAD 0 (69 pages). `plant_test --pages=cv:1,cv:2,cv:5`: **31 of 31** caught (the bold plant
+skipped on all three, the file has no bold; the footnote plant on pages 2 and 5, whose Sinhala has none; page 1's
+footnote plant caught). Playwright, pages 1, 2, 5 at 1280 and 390 px: no horizontal overflow.
+
+**New source errors.** None.
+
+**For the owner.** Nothing to decide.
+
+**Next.** `cv`, text part 2: pages 6–9 (pages 6 and 7, above 8,000 words, count as two each).

@@ -79,6 +79,22 @@ def _full(u):
     """A BJT unit's Pāli, all its entries (centred ones too), normalised: for comparing the edges of prose groups."""
     return norm(' '.join(re.sub(r'^\s*[\d\-]+\s*\.+\s*', '', e['text']) for e in u['pali']))
 
+CLOSE_WORDS = [norm(w) for w in ('නිට්ඨිත', 'සමත්ත')]
+
+def is_head(u):
+    """A BJT unit that is only centred entries none of which is a closing line (the khandhakas' headings)."""
+    if not u['pali'] or not all(e['type'] == 'centered' for e in u['pali']):
+        return False
+    t = _full(u)
+    return bool(t) and not any(w in t for w in CLOSE_WORDS)
+
+def is_close(u):
+    """A BJT unit that is only centred entries, the last a closing line ("… නිට්ඨිතං", "… සමත්තා")."""
+    if not u['pali'] or not all(e['type'] == 'centered' for e in u['pali']):
+        return False
+    t = norm(u['pali'][-1]['text'])
+    return any(w in t for w in CLOSE_WORDS)
+
 def head_text(u, side):
     if side == 'cst':
         return norm(translit(cst_vin.plain(' '.join(u.get('over', []) + [u['title']]))))
@@ -136,7 +152,9 @@ def prose_align(chapter, text):
         # (dynamic programming over the likeness of their letters, a pair counted only at 0.7 or more), and the
         # units of every matched pair open a group. (On the Khuddaka site, where CST's sections and BJT's headings were
         # not one to one, nothing was anchored; no page of the Vinaya built before the Cūḷavagga has such a case.)
-        ct, bt = match_heads(cu, bu, ct, bt)
+        ct, bt = match_heads(cu, bu, ct, bt); unequal = True
+    else:
+        unequal = False
     lead = 0
     if ct and bt and ct[0] == 0 and bt[0] > 0:
         # the bhikkhus' Pācittiya, Pāṭidesanīya and Sekhiya (2026-12-08): Buddha Jayanthi gives the kaṇḍa's opening
@@ -176,6 +194,29 @@ def prose_align(chapter, text):
                     e = edge(na, nb)
                     if e > best + 1e-9:
                         best, g[i], g[i + 1], moved = e, na, nb, True
+    if unequal:
+        # the Cūḷavagga (2026-12-09, text part 1): where a CST heading is a centred entry in Buddha Jayanthi (not a
+        # heading of its own, so nothing anchors it, and the edges above do not see it: centred entries have no text
+        # for bjt_text), the aligner leaves it at the end of the row before ("… ආකඞ්ඛමානඡක්කං නිට්ඨිතං. /
+        # අට්ඨාරසවත්තං"). Read in both Pāli texts on page 1: every centred entry that ends a row and is not a closing
+        # line ("… නිට්ඨිතං", "… සමත්තං") is a heading of what follows it in Buddha Jayanthi (CST's own heading there,
+        # or one CST puts at the next paragraph, or Buddha Jayanthi's bracketed "[ඡන්නස්ස භික්ඛුනො සම්මාවත්තනං]"), so
+        # such a trailing run goes to the next row, which it opens.
+        # And the other way: Buddha Jayanthi closes many sections with a centred line ("අපටිච්ඡන්නමානත්තං
+        # නිට්ඨිතං.") where CST has none; the edges above, which compare the last letters, may then push that line
+        # into the next row. A row that opens with such a closing line gives it back to the row before.
+        for i in range(1, len(g)):
+            us = g[i][0]; k = 0
+            while k < len(us) - 1 and is_close(bu[us[k]]):
+                k += 1
+            if k:
+                g[i - 1], g[i] = (g[i - 1][0] + us[:k], g[i - 1][1], 0), (us[k:], g[i][1], 0)
+        for i in range(len(g) - 1):
+            us = g[i][0]; k = len(us)
+            while k > 1 and is_head(bu[us[k - 1]]):
+                k -= 1
+            if k < len(us):
+                g[i], g[i + 1] = (us[:k], g[i][1], 0), (us[k:] + g[i + 1][0], g[i + 1][1], 0)
     def score(us, labs):
         return round(ratio(''.join(bjt_text(bu[k]) for k in us), ''.join(cst_text(next(u for u in cu if u['label'] == l)) for l in labs)), 2)
     return [(us, labs, score(us, labs)) for us, labs, _ in g]

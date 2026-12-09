@@ -404,6 +404,15 @@ below).
   second is the label '102#2'); every label carries its citation (“Samantapāsādikā, Cūḷavagga-aṭṭhakathā,
   Kammakkhandhakavaṇṇanā, Tajjanīyakammakathā §1”); every line of the file but its front matter and chapter headings in
   exactly one page's part. CST-146 logged. Next: the text of pages 1–5.
+- **Cūḷavagga (`cv`): text, pages 1–5 done 2026-12-09** (autopilot): the Kamma- and Pārivāsikakkhandhaka and the
+  Samuccayakkhandhaka's three parts (§1–184), every flagged row read in both Pāli texts (`tools/tr_spec.py`). On a
+  khandhaka page (`align_vin.prose_align`, `unequal`) Buddha Jayanthi's centred headings that end a row go to the next
+  row, which they open, and a centred closing line ("… නිට්ඨිතං") that opens a row goes back to the row before;
+  `gen_text.edges` leaves leading headings out of the opening's comparison. **Five rows of two CST paragraphs**
+  (`bjt_join`, notes: page 1 §1–2, page 2 §75–76, 81–82, 86–87, 88–89); `bjt_shift` on pages 1, 2, 5; a `cst` note on
+  page 5 §183 (CST's "avisuddho" against the Sinhalese books' "visuddho", which Buddha Jayanthi prints). The computed
+  lede names CST's bold only on a page that has some. `check_site` BAD 0 (69 pages), `plant_test` 31 of 31 on pages
+  1, 2, 5; no overflow. No new source errors. Next: the text of pages 6–9.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.

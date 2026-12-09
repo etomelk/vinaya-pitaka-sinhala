@@ -1,0 +1,3371 @@
+{
+ "book": "cv",
+ "n": 5,
+ "cst": "vin02m3",
+ "cst_head": "3. Samuccayakkhandhakaṃ",
+ "name": "Samuccayakkhandhakaṃ (3)",
+ "labels": [
+  "160",
+  "161",
+  "162",
+  "163",
+  "164",
+  "165",
+  "166",
+  "167",
+  "168",
+  "169",
+  "170",
+  "171",
+  "172",
+  "173",
+  "174",
+  "175",
+  "176",
+  "177",
+  "178",
+  "179",
+  "180",
+  "181",
+  "182",
+  "183",
+  "184"
+ ],
+ "plk_file": null,
+ "bjt_file": [
+  "vp-cv-3.json"
+ ],
+ "bjt_pali_title": "සමුච්චයක්ඛන්ධකං",
+ "bjt_si_title": "සමුච්චයක්ඛන්‍ධකය",
+ "bjt_page": 286,
+ "khandhaka": true,
+ "part": [
+  3,
+  3
+ ],
+ "heads": [
+  3,
+  11
+ ],
+ "rows": [
+  {
+   "labels": [
+    "160"
+   ],
+   "likeness": [
+    0.75
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "160",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Tena kho pana samayena aññataro bhikkhu parivasanto vibbhami. So puna paccāgantvā bhikkhū upasampadaṃ yāci. Bhagavato etamatthaṃ ārocesuṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu parivasanto vibbhamati. Vibbhantakassa, bhikkhave, parivāso na ruhati. So ce puna upasampajjati, tassa tadeva purimaṃ parivāsadānaṃ. Yo parivāso dinno sudinno, yo parivuttho suparivuttho, avaseso parivasitabbo."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu parivasanto sāmaṇero hoti. Sāmaṇerassa, bhikkhave, parivāso na ruhati. So ce puna upasampajjati, tassa tadeva purimaṃ parivāsadānaṃ. Yo parivāso dinno sudinno, yo parivuttho suparivuttho, avaseso parivasitabbo."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu parivasanto ummattako hoti. Ummattakassa, bhikkhave, parivāso na ruhati. So ce puna anummattako hoti, tassa tadeva purimaṃ parivāsadānaṃ. Yo parivāso dinno sudinno, yo parivuttho suparivuttho, avaseso parivasitabbo."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu parivasanto khittacitto hoti. Khittacittassa, bhikkhave, parivāso na ruhati. So ce puna akhittacitto hoti, tassa tadeva purimaṃ parivāsadānaṃ. Yo parivāso dinno sudinno, yo purivuttho suparivuttho, avaseso parivasitabbo."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu parivasanto vedanāṭṭo hoti. Vedanāṭṭassa, bhikkhave, parivāso na ruhati. So ce puna avedanāṭṭo hoti, tassa tadeva purimaṃ parivāsadānaṃ. Yo parivāso dinno sudinno, yo parivuttho suparivuttho, avaseso parivasitabbo."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu parivasanto, āpattiyā adassane, ukkhipiyyati (ukkhipiyati (syā.), ukkhipīyati (ka.)). Ukkhittakassa, bhikkhave, parivāso na ruhati. So ce puna osāriyyati (osāriyati (syā.), osārīyati (ka.)), tassa tadeva purimaṃ parivāsadānaṃ. Yo parivāso dinno sudinno, yo parivuttho suparivuttho, avaseso parivasitabbo."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu parivasanto, āpattiyā appaṭikamme, ukkhipiyyati. Ukkhittakassa, bhikkhave, parivāso na ruhati. So ce puna osāriyyati, tassa tadeva purimaṃ parivāsadānaṃ. Yo parivāso dinno sudinno, yo parivuttho suparivuttho, avaseso parivasitabbo."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu parivasanto, pāpikāya diṭṭhiyā, appaṭinissagge, ukkhipiyyati. Ukkhittakassa, bhikkhave, parivāso na ruhati. So ce puna osāriyyati, tassa tadeva purimaṃ parivāsadānaṃ. Yo parivāso dinno sudinno, yo parivuttho suparivuttho, avaseso parivasitabbo."
+       ]
+      ]
+     ],
+     "pts": [
+      "2.0061"
+     ],
+     "title": "3. Cattālīsakaṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "1. තෙන ඛො පන සමයෙන අඤ්ඤතරො භික්ඛු පරිවසන්තො විබ්භමි. සො පුන පච්චාගන්ත්වා භික්ඛූ උපසම්පදං යාචි. භගවතො{1} එතමත්ථං ආරොචෙසුං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. එ සමයෙහි වනාහි එක්තරා මහණෙක් පිරිවෙස් පුරණුයේ උපැවිදි ය. හෙ තෙම යලි පෙරළා අවුත් භික්‍ෂූන් උපසපුව යැදී. මේ කරුණ භාග්‍යවතුන් වහන්සේට සැළකළහ."
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "3. පාරිවාසිකචත්තාළීසකං",
+     "si_title": "3. චත්තාළීසකය",
+     "si_title_notes": []
+    },
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "2. (1) ඉධ පන භික්ඛවෙ භික්ඛු පරිවසන්තො විබ්භමති. විබ්භන්තකස්ස භික්ඛවෙ පරිවාසො න රූහති. සො චෙ පුන උපසම්පජ්ජති, තස්ස තදෙව පුරිමං පරිවාසදානං. යො පරිවාසො දින්නො, සුදින්නො. යො පරිවුත්ථො සුපරිවුත්ථො, අවසෙසො පරිවසිතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. (1) “මහණෙනි, මේ ශාසනයෙහි මහණතෙම පිරිවෙස් පුරණුයේ ගිහිබවට පෙරැළෙයි ද, මහණෙනි, ගිහිබවට පෙරැළුනහුට පිරිවෙස නො නගියි (නො යෙදෙයි). ඉදින් ඒ මහණ තෙම නැවත උපසන් වෙයි ද, ඒ මහණහට ඒ පළමු පිරිවෙස් දීම එසේ ම ය. යම් පිරිවෙසක් දුන්නේ ද, එය මනාව දෙන ලද්දේ ය. යම් පිරිවෙසක් වුසූයේ ද, එය මැනැවින් වසනලද්දේය. ඉතිරි පිරිවෙස පිරිය යුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "(2) ඉධ පන භික්ඛවෙ භික්ඛු පරිවසන්තො සාමණෙරො හොති. සාමණෙරස්ස භික්ඛවෙ පරිවාසො න රූහති. සො චෙ පුන උපසම්පජ්ජති, තස්ස තදෙව පුරිමං පරිවාසදානං. යො පරිවාසො දින්නො, සුදින්නො. යො පරිවුත්ථො සුපරිවුත්ථො, අවසෙසො පරිවසිතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "(2) මහණෙනි, මේ ශාසනයෙහි මහණ තෙම පිරිවෙස් පුරණුයේ හෙරණබවට පැමිණේ ද, හෙරණහට පිරිවෙස නො නගියි ඉදින් හෙ තෙම නැවත උපසම්පදාවට පැමිණෙයි ද, ඔහුට ඒ පළමු පිරිවෙස් දීම ම ය. යම් පිරිවෙසක් දුන්නේ ද, එය මනාව දෙන ලද්දකි. යම් පිරිවෙසක් විසී ද, එය මනාව වසන ලද්දකි. සෙසු පිරිවෙස විසිය යුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "3",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "3. (3) ඉධ පන භික්ඛවෙ භික්ඛු පරිවසන්තො උම්මත්තකො හොති. උම්මත්තකස්ස භික්ඛවෙ පරිවාසො න රූහති. සො චෙ පුන අනුම්මත්තකො හොති, තස්ස තදෙව පුරිමං පරිවාසදානං. යො පරිවාසො දින්නො, සුදින්නො යො පරිවුත්ථො, සුපරිවුත්ථො. අවසෙසො පරිවසිතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "3. (3) මහණෙනි, මේ ශාසනයෙහි මහණ තෙම පිරිවෙස් පුරන්නේ උමතු වේ ද, මහණෙනි, උමතුවාට පිරිවෙස නොනගියි. ඉදින් හෙ තෙම නැවත නො උමතුවෙක් වේ ද, ඔහුට ඒ පළමු පිරිවෙස් දීම ම ය. යම් පිරිවෙසක් දුන්නේ ද, එය මනාව දෙන ලද්දකි. යම් පිරිවෙසක් විසී ද, එය මනා ව පුරණ ලද්දකි. සෙසු පිරිවෙස පිරිය යුතු යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "(4) ඉධ පන භික්ඛවෙ, භික්ඛු පරිවසන්තො ඛිත්තචිත්තො හොති. ඛිත්තචිත්තස්ස භික්ඛවෙ, පරිවාසො න රූහති. සො චෙ පුන අක්ඛිත්තචිත්තො හොති, තස්ස තදෙව පුරිමං පරිවාසදානං. යො පරිවාසො දින්නො, පරිවුත්ථො. යො පුරිවුත්ථො සුපරිවුත්ථො, අවසෙසො පරිවසිතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "(4) මහණෙනි, මේ ශාසනයෙහි මහණ තෙම පිරිවෙස් පුරන්නේ වික්‍ෂිප්ත චිත්තයෙක් (පෙරැළුන සිතැත්තෙක්) වෙයි ද, මහණෙනි, පෙරැළුන සිතැත්තහුට පිරිවෙස නොනගියි. ඉදින් එ මහණ තෙම නැවත පියෙවි සිතැත්තේ වේ ද, ඔහුට ඒ පළමු පිරිවෙස් දීම ම ය. යම් පිරිවෙසක් දුන්නේ ද, එය මැනවින් දෙන ලද්දකි. යම් පිරිවෙසක් විසී ද, එය මනාව වසන ලද්දකි. ඉතිරිකාලය පිරිවෙස් පිරිය යුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "(5) ඉධ පන, භික්ඛවෙ, භික්ඛු පරිවසන්තො වෙදනට්ටො{2} හොති. වෙදනට්ටස්ස භික්ඛවෙ පරිවාසො න රූහති. සො චෙ පුන අවෙදනට්ටො හොති, තස්ස තදෙව පුරිමං පරිවාසදානං -පෙ-"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "(5) මහණෙනි, මේ ශාසනයෙහි මහණ තෙම පිරිවෙස් පුරන්නේ වේදනාවෙන් පෙළෙන්නේ වේ ද, මහණෙනි, වේදනාවෙන් පෙළෙන්නාට පිරිවෙස නොනගී. ඉදින් හෙ තෙම නැවත වේදනාවෙන් නො පෙළෙන්නේ වේ ද, ඔහුට ඒ පළමු පිරිවෙස් දිම ම ය. ..."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "4",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "4. (6) ඉධ පන භික්ඛවෙ භික්ඛු පරිවසන්තො ආපත්තියා අදස්සනෙ උක්ඛිපීයති.{3} උක්ඛිත්තකස්ස භික්ඛවෙ පරිවාසො න රූහති. සො චෙ පුන ඔසාරීයති, තස්ස{4} තදෙව පුරිමං පරිවාසදානං -පෙ-"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "4. (6) මහණෙනි, මේ ශාසනයෙහි මහණ තෙමේ පිරිවෙස් පුරණුයේ ඇවැත නොදැක්මෙහි උකෙව්නිකම් කරණු ලැබේ ද, මහණෙනි, උකෙව්නිකම් කරණු ලැබුවහුට පිරිවෙස නො නැඟෙයි. ඉදින් හෙ තෙම නැවත ඇතුළත් කර ගණු ලැබේ ද, ඔහුට ඒ පළමු පිරිවෙස් දීම ම ය ..."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "(7) ඉධ පන භික්ඛවෙ භික්ඛු පරිවසන්තො ආපත්තියා අප්පටිකම්මෙ උක්ඛිපීයති. උක්ඛිත්තකස්ස භික්ඛවෙ පරිවාසො න රූහති. -පෙ-"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "(7) මහණෙනි, මේ ශාසනයෙහි මහණ තෙමේ පිරිවෙස් පුරණුයේ ඇවැතට පිළියම් නොකිරීමෙහි උකෙව්නිකම් කරණු ලැබේ ද, මහණෙනි, උකෙව්නිකම් කරණු ලැබූවහුට පිරිවෙස නො නගියි ..."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "(8) ඉධ පන භික්ඛවෙ භික්ඛු පරිවසන්තො පාපිකාය දිට්ඨියා අප්පටිනිස්සග්ගෙ උක්ඛිපීයති. උක්ඛිත්තකස්ස භික්ඛවෙ පරිවාසො න රූහති. සො චෙ පුන ඔසාරීයති, තස්ස තදෙව පුරිමං පරිවාසදානං. යො පරිවාසො දින්නො, සුදින්නො. යො පරිවුත්ථො සුපරිවුත්ථො. අවසෙසො පරිවසිතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "(8) මහණෙනි, මේ ශාසනයෙහි මහණ තෙමේ ලාමකදෘෂ්ටිය නොදුරැලීමෙහි උකෙව්නිකම් කරණු ලැබේ ද, මහණෙනි, උකෙව්නිකම් කරණු ලැබුවහුට පිරිවෙස නො නගී. හෙතෙම නැවැත ඇතුළත් කර ගණු ලැබේ ද, ඔහුට ඒ පළමු පිරිවෙස් දීම ම ය. යම් පිරිවෙසක් දුන්නේ ද, එය මනාව දෙන ලද්දේය. යම් පිරිවෙසක් වසන ලද ද, ඒ මනාව වසන ලද්දේය. සෙසු කාලය පිරිවෙස් පිරිය යුතුය."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "161"
+   ],
+   "likeness": [
+    0.98
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "161",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu mūlāyapaṭikassanāraho vibbhamati. Vibbhantakassa, bhikkhave, mūlāyapaṭikassanā na ruhati. So ce puna upasampajjati, tassa tadeva purimaṃ parivāsadānaṃ. Yo parivāso dinno sudinno, yo parivuttho suparivuttho. So bhikkhu mūlāya paṭikassitabbo."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu mūlāyapaṭikassanāraho sāmaṇero hoti…pe… ummattako hoti…pe… khittacitto hoti…pe… vedanāṭṭo hoti…pe… āpattiyā adassane ukkhipiyyati…pe… āpattiyā appaṭikamme ukkhipiyyati…pe… pāpikāya diṭṭhiyā, appaṭinissagge, ukkhipiyyati. Ukkhittakassa, bhikkhave, mūlāyapaṭikassanā na ruhati. So ce puna osāriyyati, tassa tadeva purimaṃ parivāsadānaṃ. Yo parivāso dinno sudinno, yo parivuttho suparivuttho. So bhikkhu mūlāya paṭikassitabbo."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "5",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "5. (9-16) ඉධ පන භික්ඛවෙ භික්ඛු මූලායපටිකස්සනාරහො විබ්භමති. විබ්භන්තකස්ස භික්ඛවෙ මූලායපටිකස්සනා න රූහති. සො චෙ පුන උපසම්පජ්ජති, තස්ස තදෙව පුරිමං පරිවාසදානං. යො පරිවාසො දින්නො, සුදින්නො. යො පරිවුත්ථො, සුපරිවුත්ථො. සො භික්ඛු මූලාය පටිකස්සිතබ්බො. ඉධ පන භික්ඛවෙ භික්ඛු මූලායපටිකස්සනාරහො සාමණෙරො හොති -පෙ- උම්මත්තකො හොති -පෙ- ඛිත්තචිත්තො හොති -පෙ- වෙදනට්ටො හොති -පෙ- ආපත්තියා අදස්සනෙ උක්ඛිපීයති -පෙ- ආපත්තියා අප්පටිකම්මෙ උක්ඛිපීයති -පෙ- පාපිකාය දිට්ඨියා අප්පටිනිස්සග්ගෙ උක්ඛිපීයති. උක්ඛිත්තකස්ස භික්ඛවෙ මූලායපටිකස්සනා න රූහති. සො චෙ පුන ඔසාරීයති, තස්ස තදෙව පුරිමං පරිවාසදානං. යො පරිවාසො දින්නො, සුදින්නො. යො පරිවුත්ථො, සුපරිවුත්ථො. සො භික්ඛු මූලාය පටිකස්සිතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "5. (9-16) මහණෙනි, මේ ශාසනයෙහි මහණ තෙමේ මූලායපටිකස්සනයට සුදුසු වූයේ සිවුරු හරී ද, මහණෙනි, සිවුරු හළහුට මූලායපටිකස්සනය නො යෙදෙයි. ඉදින් හෙතෙමේ උපසම්පදාව ලබා ද, ඒ මහණහට ඒ පළමු පිරිවෙස් දීම එසේ ම ය. යම් පිරිවෙසක් දෙන ලද ද, එය මනා ව දෙන ලද්දකි. යම් පිරිවෙසක් විසිනි ද, එය මනා ව වැස නිමවිනි. ඒ මහණ තෙමේ මුල් ඇවැතට ඇදිය යුතු. මහණෙනි, මේ ශාසනයෙහි මහණ තෙමේ මූලායපටිකස්සනයට සුදුසු වූයේ හෙරණෙක් වේ ද, ... උමතුවෙක් වේ ද, ... වික්‍ෂිප්ත සිතැත්තෙක් වේ ද, ... වේදනායෙන් පෙළෙන්නෙක් වේ ද, ... ඇවැත නො දැක්මෙහි උක්ඛේපනීයකර්‍මය කරණු ලබා ද, ඇවැතට පිළියම් නො කිරීමෙහි උක්ඛේපනීය කර්‍මය කරණු ලබා ද, ... ලාමකදාෂ්ටිය නො දුරැලීමෙහි උක්ඛේපනීයකර්‍මය කරණු ලබා ද, මහණෙනි, උකෙව්නිකම් කළහුට මූලායපටිකස්සනය නො යෙදෙයි. ඉදින් හෙතෙම නැවත ඇතුළත් කර ගණු ලැබේ ද, ඔහුට ඒ පළමු පිරිවෙස් දීම එසේ ම ය. යම් පිරිවෙසක් දෙන ලද ද, එය මනා ව දෙන ලද්දේ ය. යම් පිරිවෙසක් විසිනි ද, එය මනාව වැස නිමවිනි. ඒ මහණ තෙම් මුල් ඇවතට ඇදිය යුතු."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "162"
+   ],
+   "likeness": [
+    0.98
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "162",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu mānattāraho vibbhamati. Vibbhantakassa, bhikkhave, mānattadānaṃ na ruhati. So ce puna upasampajjati, tassa tadeva purimaṃ parivāsadānaṃ. Yo parivāso dinno sudinno, yo parivuttho suparivuttho. Tassa bhikkhuno mānattaṃ dātabbaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu mānattāraho sāmaṇero hoti…pe… ummattako hoti…pe… khittacitto hoti…pe… vedanāṭṭo hoti…pe… āpattiyā adassane, ukkhipiyyati…pe… āpattiyā appaṭikamme, ukkhipiyyati…pe… pāpikāya diṭṭhiyā, appaṭinissagge, ukkhipiyyati. Ukkhittakassa, bhikkhave, mānattadānaṃ na ruhati. So ce puna osāriyyati, tassa tadeva purimaṃ parivāsadānaṃ. Yo parivāso dinno sudinno, yo parivuttho suparivuttho. Tassa bhikkhuno mānattaṃ dātabbaṃ."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "6",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "6. (17-24) ඉධ පන භික්ඛවෙ භික්ඛු මානත්තාරහො විබ්භමති. විබ්භන්තකස්ස භික්ඛවෙ මානත්තදානං න රූහති. සො චෙ පුන උපසම්පජ්ජති, තස්ස තදෙව පුරිමං පරිවාසදානං. යො පරිවාසො දින්නො, සුදින්නො. යො පරිවුත්ථො, සුපරිවුත්ථො. තස්ස භික්ඛුනො මානත්තං දාතබ්බං. ඉධ පන භික්ඛවෙ භික්ඛු මානත්තාරහො සාමණෙරො හොති -පෙ- උම්මත්තකො හොති -පෙ- ඛිත්තචිත්තො හොති -පෙ- වෙදනට්ටො හොති -පෙ- ආපත්තියා අදස්සනෙ උක්ඛිපීයති -පෙ- ආපත්තියා අප්පටිකම්මෙ උක්ඛිපීයති -පෙ- පාපිකාය දිට්ඨියා, අප්පටිනිස්සග්ගෙ උක්ඛිපීයති. උක්ඛිත්තකස්ස භික්ඛවෙ මානත්තදානං න රූහති. සො චෙ පුන ඔසාරීයති, තස්ස තදෙව පුරිමං පරිවාසදානං. යො පරිවාසො දින්නො, සුදින්නො. යො පරිවුත්ථො, සුපරිවුත්ථො. තස්ස භික්ඛුනො මානත්තං දාතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "6. (17-24) මහණෙනි, මේ ශාසනයෙහි මහණ තෙමේ මානත පිරීමට සුදුසු වූයේ උපැවිදි වෙයි ද, මහණෙනි, උපැවිදි වූවහුට මානත දීම නො යෙදෙයි. ඉදින් මහ තෙම් නැවත උපසම්පදාව ලබයි ද, ඔහුට ඒ පළමු පිරිවෙස් දීම් එසේ ම ය. යම් පිරිවෙසක් දෙනු ලැබී ද, එය මනා ව දෙන ලද්දකි. යම් පිරිවෙසක් විසිනි ද, එය මැනැවින් වැස නිමවිනි. ඒ මහණහට මානත දිය යුතු. මහණෙනි, මේ ශාසනයෙහි මහණ තෙමේ මානත පිරීමට සුදුසු වූයේ සාමණේරයෙක් වේ ද, ... උමතුවෙක් වේ ද ... වික්‍ෂිප්ත සිතැත්තෙක් වේ ද ... වේදනාවෙන් පෙළෙන්නෙක් වේ ද ... ඇවැත නො දැක් මෙහි උඛෙවිනිකම් කරණු ලබයි ද ... ඇවැතට පිළියම් නො කිරීමෙහි උඛෙව්නිකම් කරණු ලබයි ද, ලාමකදෘෂ්ටිය නො දුරලීමෙහි උකෙව්නිකම් කරණු ලබයි ද, මහණෙනි, උඛෙව්නිකම් කළහුට මානත දීම නො යෙදෙයි. ඉදින් හෙතෙම නැවත ඇතුළත් කරගණු ලැබේ ද, ඔහුට ඒ පළමු පිරිවෙස් දීම් එසේ ම ය. යම් පිරිවෙසක් දෙන ලද ද, එය මනා ව දෙන ලද්දකි. යම් පිරිවෙසක් විසිනි ද, එය මනාව වැස වැස නිමවිනි. ඒ මහණහට මානත දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "163"
+   ],
+   "likeness": [
+    0.98
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "163",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu mānattaṃ caranto vibbhamati. Vibbhantakassa, bhikkhave, mānattacariyā na ruhati. So ce puna upasampajjati tassa tadeva purimaṃ parivāsadānaṃ. Yo parivāso dinno sudinno, yo parivuttho suparivuttho; yaṃ mānattaṃ dinnaṃ sudinnaṃ, yaṃ mānattaṃ ciṇṇaṃ suciṇṇaṃ, avasesaṃ caritabbaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu mānattaṃ caranto sāmaṇero hoti…pe… ummattako hoti…pe… khittacitto hoti…pe… vedanāṭṭo hoti…pe… āpattiyā adassane, ukkhipiyyati…pe… āpattiyā appaṭikamme, ukkhipiyyati…pe… pāpikāya diṭṭhiyā, appaṭinissagge, ukkhipiyyati. Ukkhittakassa, bhikkhave, mānattacariyā na ruhati. So ce puna osāriyyati, tassa tadeva purimaṃ parivāsadānaṃ. Yo parivāso dinno sudinno, yo purivuttho suparivuttho; yaṃ mānattaṃ dinnaṃ sudinnaṃ, yaṃ mānattaṃ ciṇṇaṃ suciṇṇaṃ, avasesaṃ caritabbaṃ."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "7",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "7. (25) ඉධ පන භික්ඛවෙ භික්ඛු මානත්තං චරන්තො විබ්භමති. විබ්භන්තකස්ස භික්ඛවෙ මානත්තචරියා න රූහති. සො චෙ පුන උපසම්පජ්ජති, තස්ස තදෙව පුරිමං පරිවාසදානං. යො පරිවාසො දින්නො, සුදින්නො. යො පරිවුත්ථො, සුපරිවුත්ථො. යං මානත්තං දින්නං සුදින්නං. යං මානත්තං චිණ්ණං, සුචිණ්ණං. අවසෙසං චරිතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "7. (25) මහණෙනි, මේ ශාසනයෙහි මහණ තෙමේ මානන පුරන්නේ උපැවිදි වෙයි ද, මහණෙනි, උපවැදී වූවහුට මානත පිරීම නො යෙදේ. ඉදින් හෙතෙම නැවත උපසම්පදාව ලබයි ද, ඔහුට ඒ පළමු පිරිවෙස් දීම එසේ ම ය. යම් පිරිවෙසක් දුන්නේ ද, එය මනාව දෙන ලද්දකි. යම් පිරිවෙසක් විසිනි ද, එය මනාව වැස නිමවිනි. යම් මානතක් දෙන ලද ද, එය මනාව දෙන ලද්දකි. යම් මානතක් පුරණ ලද ද, එ මනාව පුරණ ලද්දකි. සෙස්ස පිරිය යුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "8",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "8. (26-32) ඉධ පන භික්ඛවෙ භික්ඛු මානත්තං චරන්තො සාමණෙරො හොති -පෙ-. උම්මත්තකො හොති -පෙ-. ඛිත්තචිත්තො හොති -පෙ-. වෙදනට්ටො හොති -පෙ- ආපත්තියා අදස්සනෙ, උක්ඛිපීයති -පෙ- ආපත්තියා අප්පටිකම්මෙ උක්ඛිපීයති -පෙ-. පාපිකාය දිට්ඨියා අප්පටිනිස්සග්ගෙ උක්ඛිපීයති. උක්ඛිත්තකස්ස භික්ඛවෙ මානත්තචරියා න රූහති. සො චෙ පුන ඔසාරීයති, තස්ස තදෙව පුරිමං පරිවාසදානං. යො පරිවාසො දින්නො සුදින්නො. යො පරිවුත්ථො සුපරිවුත්ථො. යං මානත්තං දින්නං සුදින්නං. යං මානත්තං චිණ්ණං සුචිණ්ණං. අවසෙසං චරිතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "8. (26-32) මහණෙනි, මේ ශාසනයෙහි මහණ තෙම මානත පුරන්නේ සාමණේරයෙක් වෙයි ද ... උම්මත්තකයෙක් වෙයි ද ... පෙරළුණු සිතැත්තෙක් වෙයි ද ... වේදනාවෙන් පෙළෙන්නෙක් වෙයි ද ... ඇවත නො දැක්මෙහි උකෙව්නිකම් කරණු ලබයි ද ... ඇවතට පිළියම් නො කිරීමෙහි උකෙව්නිකම් කරණු ලබයි ද ... ලාමකදෘෂ්ටිය නො දුරලීමෙහි උකෙව්නිකම් කරණු ලබයි ද, මහණෙනි, උක්‍ෂේපනීයකර්‍මය කරණු ලැබුවහුට මානත පිරීම නො යෙදෙයි. ඉදින් හෙතෙම නැවත ඔසාරණකම් කරණු ලබයි ද, ඔහුට ඒ පළමු පිරිවෙස් දීම එසේ ම ය. යම් පිරිවෙසක් දුන්නේ ද, එය මනාව දෙන ලද්දකි. යම් පිරිවෙසක් විසිනි ද, එය මනාව විසිනි. යම් මානතක් දෙන ලද ද, එය මනාව දෙන ලද්දකි. යම් මානතක් පුරණ ලද ද, එය මනාව පුරණ ලද්දකි. මානත්ශේෂය පිරිය යුතු යි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "164"
+   ],
+   "likeness": [
+    0.97
+   ],
+   "edges": [
+    1.0,
+    0.75
+   ],
+   "cst": [
+    {
+     "label": "164",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu abbhānāraho vibbhamati. Vibbhantakassa, bhikkhave, abbhānaṃ na ruhati. So ce puna upasampajjati, tassa tadeva purimaṃ parivāsadānaṃ. Yo parivāso dinno sudinno, yo parivuttho suparivuttho; yaṃ mānattaṃ dinnaṃ sudinnaṃ, yaṃ mānattaṃ ciṇṇaṃ suciṇṇaṃ. So bhikkhu abbhetabbo."
+       ]
+      ],
+      [
+       [
+        "centre",
+        "‘‘Idha pana, bhikkhave, bhikkhu abbhānāraho sāmaṇero hoti…pe… ummattako hoti…pe…"
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Khittacitto hoti…pe… vedanāṭṭo hoti…pe… āpattiyā adassane, ukkhipiyyati…pe… āpattiyā appaṭikamme, ukkhipiyyati…pe… pāpikāya diṭṭhiyā, appaṭinissagge, ukkhipiyyati. Ukkhittakassa, bhikkhave, abbhānaṃ na ruhati. So ce puna osāriyyati, tassa tadeva purimaṃ parivāsadānaṃ. Yo parivāso dinno sudinno, yo parivuttho suparivuttho; yaṃ mānattaṃ dinnaṃ sudinnaṃ, yaṃ mānattaṃ ciṇṇaṃ suciṇṇaṃ. So bhikkhu abbhetabbo."
+       ]
+      ],
+      [
+       [
+        "centre",
+        "Cattālīsakaṃ samattaṃ."
+       ]
+      ]
+     ],
+     "pts": [
+      "2.0062"
+     ]
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "9",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "9. (33) ඉධ පන භික්ඛවෙ භික්ඛු අබ්භානාරහො විබ්භමති, විබ්භන්තකස්ස භික්ඛවෙ අබ්භානං න රූහති. සො චෙ පුන උපසම්පජ්ජති. තස්ස තදෙව පුරිමං පරිවාසදානං. යො පරිවාසො දින්නො සුදින්නො. යො පරිවුත්ථො සුපරිවුත්ථො. යං මානත්තං දින්නං සුදින්නං. යං මානත්තං චිණ්ණං සුචිණ්ණං. සො භික්ඛු අබ්භෙතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "9. (33) මහණෙනි, මේ ශාසනයෙහි මහණ තෙමේ අබ්භානකර්‍මයට සුදුසු වූයේ උපැවිදි වෙයි ද, මහණෙනි, උපැවිදි වූවහුට අබ්භාන කර්‍මය නො යෙදෙයි. ඉදින් හෙ තෙම නැවත උපසම්පදාව ලබයි ද, ඔහුට ඒ පළමු පිරිවෙස් දීම. එසේ ම ය. යම් පිරිවෙසක් දෙනලද ද, එය මනාව දෙන ලද්දකි. යම් පිරිවෙසක් විසිනි ද, එය මනා ව වැස නිමවිනි. යම් මානතක් දෙන ලද ද, එය මනාව දෙන ලද්දකි. යම් මානතක් පුරණ ලද ද, එය මනාව පුරණ ලද්දකි. ඒ මහණ තෙමේ (අබ්භාන කර්‍මයෙන්) ඇතුළත් කර ගත යුතුයි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "10",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "10. (34-40) ඉධ පන භික්ඛවෙ භික්ඛු අබ්භානාරහො සාමණෙරො හොති. -පෙ- උම්මත්තකො හොති -පෙ- ඛිත්තචිත්තො හොති -පෙ- වෙදනට්ටො හොති -පෙ- ආපත්තියා අදස්සනෙ උක්ඛිපීයති -පෙ- ආපත්තියා අප්පටිකම්මෙ උක්ඛිපීයති -පෙ-. පාපිකායදිට්ඨියා අප්පටිනිස්සග්ගෙ උක්ඛිපීයති, උක්ඛිත්තකස්ස භික්ඛවෙ අබ්භානං න රූහති. සො චෙ පුන ඔසාරීයති, තස්ස තදෙව පුරිමං පරිවාසදානං. යො පරිවාසො දින්නො සුදින්නො. යො පරිවුත්ථො සුපරිවුත්ථො. යං මානත්තං දින්නං සුදින්නං. යං මානත්තං චිණ්ණං සුචිණ්ණං. සො භික්ඛු අබ්භෙතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "10. (34-40) මහණෙනි, මේ ශාසනයෙහි මහණ තෙමේ අබ්භානකර්‍මයට සුදුසු වූයේ හෙරණෙක් වෙයි ද ... උමතුවෙක් වෙයි ද ... වික්‍ෂිප්ත සිතැත්තෙක් වෙයි ද, ... වේදනාවෙන් පෙළුනෙක් වෙයි ද ... ඇවැත නො දැක්මෙහි උක්‍ෂේපනීයකර්‍මය කරණු ලබයි ද ... ඇවැතට පිළියම් නො කිරීමෙහි උකෙව්නිකම් කරණු ලබයි ද ... ලාමකදෘෂ්ටිය නො දුරලීමෙහි උකෙව්නිකම් කරණු ලබයි ද, මහණෙනි, උක්‍ෂේපනීයකර්‍මය කරණු ලැබුවහුට අබහාන කර්‍මය නො යෙදෙයි. ඉදින් හෙතෙම නැවත ඔසාරණ කර්‍මය කරණු ලබයි ද, ඔහුට ඒ පළමු පිරිවෙස් දීම එසේ ම ය. යම් පිරිවෙසක් දෙන ලද ද, එය මනාව දෙන ලද්දකි. යම් පිරිවෙසක් විසිනි ද, එය මනා ව වැස නිමවිනි. යම් මානතක් දෙන ලද ද, එය මනාව දෙන ලද්දකි. යම් මානතක් පුරණ ලද ද, එය මනාව පුරණ ලද්දකි. ඒ මහණ තෙම (අබ්භාන කර්‍මයෙන්) ඇතුළත් කර ගත යුතු යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "පාරිවාසික චත්තාළීසකං සමත්තං."
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "පාරිවාසික සතළිස නිමි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "165"
+   ],
+   "likeness": [
+    0.98
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "165",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjati parimāṇā (parimāṇāyo (sī. syā.)) appaṭicchannāyo. So bhikkhu mūlāya paṭikassitabbo."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjati parimāṇā paṭicchannāyo. So bhikkhu mūlāya paṭikassitabbo. Yathāpaṭicchannānañcassa āpattīnaṃ purimāya āpattiyā samodhānaparivāso dātabbo."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjati parimāṇā paṭicchannāyopi appaṭicchannāyopi. So bhikkhu mūlāya paṭikassitabbo. Yathāpaṭicchannānañcassa āpattīnaṃ purimāya āpattiyā samodhānaparivāso dātabbo."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjati aparimāṇā (aparimāṇāyo (sī. syā.)) appaṭicchannāyo…pe… aparimāṇā paṭicchannāyo…pe… aparimāṇā paṭicchannāyopi appaṭicchannāyopi…pe… parimāṇāyopi aparimāṇāyopi appaṭicchannāyo…pe… parimāṇāyopi aparimāṇāyopi paṭicchannāyo…pe… parimāṇāyopi aparimāṇāyopi paṭicchannāyopi appaṭicchannāyopi. So bhikkhu mūlāya paṭikassitabbo. Yathāpaṭicchannānañcassa āpattīnaṃ purimāya āpattiyā samodhānaparivāso dātabbo."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu mānattāraho…pe… mānattaṃ caranto…pe… (yathāparivāsaṃ tathā vitthāretabbaṃ) abbhānāraho antarā sambahulā saṅghādisesā āpattiyo āpajjati parimāṇā appaṭicchannāyo…pe… parimāṇā paṭicchannāyo…pe… parimāṇā paṭicchannāyopi appaṭicchannāyopi…pe… aparimāṇā appaṭicchannāyo…pe… aparimāṇā paṭicchannāyo…pe… aparimāṇā paṭicchannāyopi appaṭicchannāyopi…pe… parimāṇāyopi aparimāṇāyopi appaṭicchannāyo…pe… parimāṇāyopi aparimāṇāyopi paṭicchannāyo…pe… parimāṇāyopi aparimāṇāyopi paṭicchannāyopi appaṭicchannāyopi. So bhikkhu mūlāya paṭikassitabbo. Yathāpaṭicchannānañcassa āpattīnaṃ purimāya āpattiyā samodhānaparivāso dātabbo."
+       ]
+      ],
+      [
+       [
+        "centre",
+        "Chattiṃsakaṃ samattaṃ."
+       ]
+      ]
+     ],
+     "pts": [],
+     "title": "4. Chattiṃsakaṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "1. ඉධ පන භික්ඛවෙ භික්ඛු පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති පරිමාණා අපටිච්ඡන්නායො{1}, සො භික්ඛු මූලාය පටිකස්සිතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. මහණෙනි, මේ ශාසනයෙහි මහණ තෙමේ පිරිවෙස් පුරන්නේ, ඒ අතර ප්‍රමාණයක් ඇති පිළිසන් නො වූ බොහෝ සඟවෙසෙස් ඇවැත්නට පැමිණෙයි. ඒ මහණ තෙම මුල් ඇවැතට ඇදීම කළ යුතු."
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "4. පරිවාස ඡත්තිංසකං",
+     "si_title": "4. පිරිවෙස් සතිස",
+     "si_title_notes": []
+    },
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "2. ඉධ පන භික්ඛවෙ භික්ඛු පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති පරිමාණායො පටිච්ඡන්නායො, සො භික්ඛු මූලායපටිකස්සිතබ්බො. යථාපටිච්ඡන්නානඤ්චස්ස ආපත්තීනං පුරිමාය ආපත්තියා සමොධානපරිවාසො දාතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. මහණෙනි, මේ ශාසනයෙහි මහණ තෙම පිරිවෙස් පුරන්නේ ඒ අතර ප්‍රමාණයක් ඇති පිළිසන් වූ බොහෝ සඟවෙසෙස් ඇවැත්නට පැමිණෙයි, ඒ මහණ තෙම මුල් ඇවැතට ඇදීම කළ යුතු, ඒ මහණහට පළමු ඇවත සමග පිළිසන් ඇවැතුන්ට සමෝධානපරිවාසය දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "3",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "3. ඉධ පන භික්ඛවෙ භික්ඛු පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති පරිමාණායො පටිච්ඡන්නායො’පි අපටිච්ඡන්නායො’පි. සො භික්ඛු මූලායපටිකස්සිතබ්බො. යථාපටිච්ඡන්නානඤ්චස්ස ආපත්තීනං පුරිමාය ආපත්තියා සමොධානපරිවාසො දාතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "3. මහණෙනි, මේ ශාසනයෙහි මහණ තෙම පිරිවෙස් පුරන්ගෙන් ඒ අතර ප්‍රමාණයක් ඇති පිළිසන් වූ ද නො පිළිසන් වූ ද බොහෝ සඟවෙසෙස් ඇවැත්වලට පැමිණෙයි ද, ඒ මහණ තෙම මුල් ඇවැතට ඇදීම කළ යුතු යි. ඒ මහණහට පළමු ඇවත සමග පිළිසන් ඇවැත්නට සමෝධාන පරිවාසය දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "4",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "4.9. ඉධ පන භික්ඛවෙ භික්ඛු පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති. අපරිමාණායො අපටිච්ඡන්නායො{1} -පෙ-. අපරිමාණායො පටිච්ඡන්නායො -පෙ- අපරිමාණායො පටිච්ඡන්නායො’පි අපටිච්ඡන්නායො’පි -පෙ- පරිමාණායො’පි අපරිමාණායො’පි අපටිච්ඡන්නායො -පෙ- පරිමාණායො’පි අපරිමාණායො’පි පටිච්ඡන්නායො -පෙ- පරිමාණායො’පි අපරිමාණායො’පි පටිච්ඡන්නායො’පි අපටිච්ඡන්නායො’පි, සො භික්ඛු මූලායපටිකස්සිතබ්බො. යථාපටිච්ඡන්නානඤ්චස්ස ආපත්තීනං පුරිමාය ආපත්තියා සමොධානපරිවාසො දාතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "4-9. මහණෙනි, මේ ශාසනයෙහි, මහණ තෙම පිරිවෙස් පුරන්නේ ඒ අතර ප්‍රමාණයක් නැති නො පිළිසන් වූ ... අප්‍රමාණ වූ පිළිසන් වූ ... ප්‍රමාණයක් නැති පිළිසන් වූ ද තො පිළිසන් වූ ද … ප්‍රමාණයක් ඇත්තා වූ ද, ප්‍රමාණයක් නැත්තා වූ ද නො පිළිසන් වූ (ඇවැතුන්ට) ප්‍රමාණයක් ඇත්තාවූද ප්‍රමාණයක් නැත්තාවූ ද පිළිසන් (ඇවැත්වලට) ප්‍රමාණයක් ඇත්තාවූ ද පමණක් නැත්තා වූ ද, පිළිසන් වූ ද, නො පිළිසන් වූ ද ඇවැත්වලට පැමිණෙයි. ... මහණෙනි, ඒ මහණ තෙම මුල් ඇවැතට ඇදීම කළ යුතු. ඒ මහණහට මුල් ඇවත සමග පිළිසන් ඇවැතුන්ට සමෝධානපරිවාසය දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "10-36 ඉධ පන, භික්ඛවෙ, භික්ඛු මානත්තාරහො -පෙ-. මානත්තං චරන්තො -පෙ- අබ්භානාරහො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති පරිමාණායො අපටිච්ඡන්නායො -පෙ- පරිමාණායො පටිච්ඡන්නායො -පෙ-. පරිමාණායො පටිච්ඡන්නායො’පි අපටිච්ඡන්නායො’පි -පෙ-. අපරිමාණායො අපටිච්ඡන්නායො -පෙ-. අපරිමාණායො පටිච්ඡන්නායො -පෙ-. අපරිමාණායො පටිච්ඡන්නායො’පි අපටිච්ඡන්නායො’පි -පෙ-. පරිමාණායො’පි අපරිමාණායො’පි අපටිච්ඡන්නායො -පෙ-. පරිමාණායො’පි අපරිමාණායො’පි පටිච්ඡන්නායො -පෙ-. පරිමාණායො’පි අපරිමාණායො’පි පටිච්ඡන්නායො’පි අපටිච්ඡන්නායො’පි. සො භික්ඛු මූලායපටිකස්සිතබ්බො. යථා පටිච්ඡන්නානඤ්චස්ස ආපත්තීනං පුරිමාය ආපත්තියා සමොධානපරිවාසො දාතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "10-36. මහණෙනි, මේ ශාසනයෙහි මහණතෙම මානත පිරීමට සුදුසු වූයේ ... මානත පුරන්නේ ... අබ්භානකර්‍මයට සුදුසු වූයේ ඒ අතර ප්‍රමාණයක් ඇති නො පිළිසන් වූ බොහෝ සඟවෙසෙස් ඇවැත්වලට පැමිණෙයි ද ... ප්‍රමාණයක් ඇති පිළිසන් වූ (ඇවැත්වලට) ... ප්‍රමාණයක් ඇති පිළිසන් වූ ද නො පිළිසන් වූ ද (ඇවැත්වලට) ... ප්‍රමාණයක් නැති පිළිසන් ඇවැත්වලට ... ප්‍රමාණ රහිත පිළිසන් වූ ද නො පිළිසන් වූ ද ඇවැත්වලට ... ප්‍රමාණයක් ඇත්තාවූ ද ප්‍රමාණයක් නැත්තා වූ ද නො පිළිසන් ඇවැත්වලට ... ප්‍රමාණයක් ඇත්තා වූ ද ප්‍රමාණයක් නැත්තා වූ ද, පිළිසන් ඇවැත්වලට ... ප්‍රමාණයක් ඇත්තාවූ ද ප්‍රමාණයක් නැත්තාවූ ද පිළිසන්වූද නො පිළිසන්වූ ද බොහෝ සඟවෙසෙස් ඇවැත්වලට පැමිණෙයි. ඒ මහණතෙම මුල්ඇවැතට ඇදීම කළ යුතු. ඒ මහණහට පළමු ඇවැත මග පිළිසන් ඇවැතුන්ට සමෝධානපරිවාසය දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "ඡත්තිංසකං සමත්තං."
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "පිරිවෙස් සතිස නිමි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "166"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "166",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjitvā appaṭicchādetvā vibbhamati. So puna (so ce puna (ka.)) upasampanno tā āpattiyo nacchādeti. Tassa, bhikkhave, bhikkhuno mānattaṃ dātabbaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjitvā appaṭicchādetvā vibbhamati. So puna upasampanno tā āpattiyo chādeti. Tassa, bhikkhave, bhikkhuno pacchimasmiṃ āpattikkhandhe yathāpaṭicchanne parivāsaṃ datvā mānattaṃ dātabbaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjitvā paṭicchādetvā vibbhamati. So puna upasampanno tā āpattiyo nacchādeti. Tassa, bhikkhave, bhikkhuno purimasmiṃ āpattikkhandhe yathāpaṭicchanne parivāsaṃ datvā mānattaṃ dātabbaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjitvā paṭicchādetvā vibbhamati. So puna upasampanno tā āpattiyo chādeti. Tassa, bhikkhave, bhikkhuno purimasmiñca pacchimasmiñca āpattikkhandhe yathāpaṭicchanne parivāsaṃ datvā mānattaṃ dātabbaṃ."
+       ]
+      ]
+     ],
+     "pts": [
+      "2.0063"
+     ],
+     "title": "5. Mānattasatakaṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "1. ඉධ පන භික්ඛවෙ භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජිත්වා අපටිච්ඡාදෙත්වා විබ්භමති. සො චෙ පුන උපසම්පන්නො තා ආපත්තියො නච්ඡාදෙති, තස්ස භික්ඛවෙ භික්ඛුනො මානත්තං දාතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. මහණෙනි, මේ ශාසනයෙහි මහණ තෙම බොහෝ සඟවෙසෙස් ඇවැත්වලට පැමිණ පිළිසන් නො කොට උපැවිදි වෙයි. ඉදින් හෙතෙම නැවත උපසපන් වූයේ ඒ ඇවැත් නො පිළිසන් කෙරෙයි ද, මහණෙනි, ඒ මහණහට මානත දිය යුතු."
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "5. මානත්තසතකං",
+     "si_title": "5. මානත්ත ශතකය",
+     "si_title_notes": []
+    },
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "2. ඉධ පන භික්ඛවෙ භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජිත්වා අපටිච්ඡාදෙත්වා විබ්භමති. සො පුන උපසම්පන්නො තා ආපත්තියො ඡාදෙති. තස්ස භික්ඛවෙ භික්ඛුනො පච්ඡිමස්මිං ආපත්තික්ඛන්ධෙ යථාපටිච්ඡන්නෙ පරිවාසං දත්වා මානත්තං දාතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. මහණෙනි, මේ ශාසනයෙහි මහණ තෙම බොහෝ සඟවෙසෙස් ඇවැත්වලට පැමිණ නො පිළිසන් කොට උපැවිදි වෙයි ද, හෙතෙම නැවත උපසපන් වීමෙන් පැසුළු පිළිසන් ඇවැත් රැසෙහි පිළිසන් ඇවැත් පමණින් පිරිවෙස දී මානත දිය යුතු යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "3",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "3. ඉධ පන භික්ඛවෙ භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජිත්වා පටිච්ඡාදෙත්වා විබ්භමති. සො පුන උපසම්පන්නො තා ආපත්තියො නච්ඡාදෙති. තස්ස භික්ඛවෙ භික්ඛුනො පුරිමස්මිං ආපත්තික්ඛන්ධෙ යථාපටිච්ඡන්නෙ පරිවාසං දත්වා මානත්තං දාතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "3. මහණෙනි, මේ ශාසනයෙහි මහණ තෙම බොහෝ සඟවෙසෙස් ඇවැත්වලට පැමිණ පිළිසන් කොට උපැවිදි වෙයි ද, හෙතෙම නැවත උපසපන් වූයේ ඒ ඇවැත් නො වසයි ද, මහණෙනි, ඒ මහණහට පළමු ඇවැත් රැසෙහි පිළිසන් ඇවැත් පමණින් පිරිවෙස දී මානත දියයුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "4",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "4. ඉධ පන භික්ඛවෙ භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජිත්වා පටිච්ඡාදෙත්වා විබ්භමති. සො පුන උපසම්පන්නො තා ආපත්තියො ඡාදෙති. තස්ස භික්ඛවෙ භික්ඛුනො පුරිමස්මිඤ්ච පච්ඡිමස්මිඤ්ච ආපත්තික්ඛන්ධෙ යථාපටිච්ඡන්නෙ පරිවාසං දත්වා මානත්තං දාතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "4. මහණෙනි, මේ ශාසනයෙහි මහණ තෙම බොහෝ සඟවෙසෙස් ඇවැත්නට පැමිණ පිළිසන් කොට උපැවිදි වෙයි. හේ නැවත උපසපන් වූයේ ඒ ඇවැත් (සඟවයි) වසයි. මහණෙනි, ඒ මහණහට පළමු වූ ද පසු වූ ද දෙ ඇවැත් රැසෙහි පිළිසන් පමණින් පිරිවෙස දී මානත දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "167"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "167",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjati. Tassa honti āpattiyo paṭicchannāyopi appaṭicchannāyopi. So vibbhamitvā puna upasampanno yā āpattiyo pubbe chādesi tā āpattiyo pacchā nacchādeti; yā āpattiyo pubbe nacchādesi tā āpattiyo pacchā nacchādeti. Tassa, bhikkhave, bhikkhuno purimasmiṃ āpattikkhandhe yathāpaṭicchanne parivāsaṃ datvā mānattaṃ dātabbaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjati. Tassa honti āpattiyo paṭicchannāyopi appaṭicchannāyopi. So vibbhamitvā puna upasampanno yā āpattiyo pubbe chādesi tā āpattiyo pacchā nacchādeti; yā āpattiyo pubbe nacchādesi tā āpattiyo pacchā chādeti. Tassa, bhikkhave, bhikkhuno purimasmiñca pacchimasmiñca āpattikkhandhe yathāpaṭicchanne parivāsaṃ datvā mānattaṃ dātabbaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjati. Tassa honti āpattiyo paṭicchannāyopi appaṭicchannāyopi. So vibbhamitvā puna upasampanno yā āpattiyo pubbe chādesi tā āpattiyo pacchā chādeti; yā āpattiyo pubbe nacchādesi tā āpattiyo pacchā nacchādeti. Tassa, bhikkhave, bhikkhuno purimasmiñca pacchimasmiñca āpattikkhandhe yathāpaṭicchanne parivāsaṃ datvā mānattaṃ dātabbaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjati. Tassa honti āpattiyo paṭicchannāyopi appaṭicchannāyopi. So vibbhamitvā puna upasampanno yā āpattiyo pubbe chādesi tā āpattiyo pacchā chādeti; yā āpattiyo pubbe nacchādesi tā āpattiyo pacchā chādeti. Tassa, bhikkhave, bhikkhuno purimasmiñca pacchimasmiñca āpattikkhandhe yathāpaṭicchanne parivāsaṃ datvā mānattaṃ dātabbaṃ."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "5",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "5. ඉධ පන භික්ඛවෙ භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති. තස්ස හොන්ති ආපත්තියො පටිච්ඡන්නායො’පි අපටිච්ඡන්නායො’පි. සො විබ්භමිත්වා පුන උපසම්පන්නො, යා ආපත්තියො පුබ්බෙ ඡාදෙසි, තා ආපත්තියො පච්ඡා නච්ඡාදෙති. යා ආපත්තියො පුබ්බෙ නච්ඡාදෙසි, තා ආපත්තියො පච්ඡා නච්ඡාදෙති. තස්ස භික්ඛවෙ භික්ඛුනො පුරිමස්මිං ආපත්තික්ඛන්ධෙ යථාපටිච්ඡන්නෙ පරිවාසං දත්වා මානත්තං දාතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "5. මහණෙනි, මේ ශාසනයෙහි මහණ තෙම බොහෝ සඟවෙසෙස් ඇවැත්නට පැමිණෙයි. ඒ මහණහට පිළිසන් වූ ද නො පිළිසන් වූ ද ඇවැත් වේ. ඒ මහණ තෙම උපැවිදි ව නැවත උපසපන් වූයේ පෙර වැසූ ඇවැත් පසු ව නො වසයි. පෙර නො වැසූ ඇවැත් පසු ව ද නො වසයි. මහණෙනි, ඒ මහණහට පළමු ඇවැත් රැසෙහි පිළිසන් පමණින් පිරිවෙස දී මානත දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "6",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "6. ඉධ පන භික්ඛවෙ භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති. තස්ස හොන්ති ආපත්තියො පටිච්ඡන්නායො’පි අපටිච්ඡන්නායො’පි. සො විබ්භමිත්වා පුන උපසම්පන්නො යා ආපත්තියො පුබ්බෙ ඡාදෙසි, තා ආපත්තියො පච්ඡා නච්ඡාදෙති. යා ආපත්තියො පුබ්බෙ නච්ඡාදෙසි, තා ආපත්තියො පච්ඡා ඡාදෙති. තස්ස භික්ඛවෙ භික්ඛුනො පුරිමස්මිඤ්ච පච්ඡිමස්මිඤ්ච ආපත්තික්ඛන්ධෙ යථාපටිච්ඡන්නෙ පරිවාසං දත්වා මානත්තං දාතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "6. මහණෙනි, මේ ශාසනයෙහි මහණ තෙම බොහෝ සඟවෙසෙස් ඇවැත්නට පැමිණේ, ඒ මහණහට පිළිසන් වූ ද නො පිළිසන් වූ ද ඇවැත් වේ. ඒ මහණතෙම උපැවිදි ව නැවත උපසපන් වූයේ පෙර වැසූ ඇවැත් පසු ව නො වසයි. පෙර නො වැසූ ඇවැත් පසු ව වසයි. මහණෙනි, ඒ මහණහට පළමු වූ ද පසු වූ ද ඇවැත් රැසෙහි පිළිසන් පමණින් පිරිවෙස දී මානත දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "7",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "7. ඉධ පන භික්ඛවෙ භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති. තස්ස හොන්ති ආපත්තියො පටිච්ඡන්නායො’පි අපටිච්ඡන්නායො’පි. සො විබ්භමිත්වා පුන උපසම්පන්නො යා ආපත්තියො පුබ්බෙ ඡාදෙසි, තා ආපත්තියො පච්ඡා ඡාදෙති. යා ආපත්තියො පුබ්බෙ නච්ඡාදෙසි, තා ආපත්තියො පච්ඡා නච්ඡාදෙති. තස්ස භික්ඛවෙ භික්ඛුනො පුරිමස්මිඤ්ච පච්ඡිමස්මිඤ්ච ආපත්තික්ඛන්ධෙ යථාපටිච්ඡන්නෙ පරිවාසං දත්වා මානත්තං දාතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "7. මහණෙනි, මේ ශාසනයෙහි මහණ තෙම බොහෝ සඟවෙසෙස් ඇවැත්නට පැමිණෙයි. ඒ මහණහට පිළිසන් වූ ද නො පිළිසන් වූ ද ඇවැත් වේ. හෙතෙම සිවුරු හැර ගොස් නැවත උපසපන් වූයේ පෙර වැසූ ඇවැත් පසු ව ද වසයි. පෙර නො වැසූ ඇවැත් පසුව ද නො වසයි. මහණෙනි, ඒ මහණහට පළමු වූ ද පසුවූ ද ඇවැත් කඳෙහි පිළිසන් පමණින් පිරිවෙස දී මානත දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "8",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "8. ඉධ පන භික්ඛවෙ භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති. තස්ස හොන්ති ආපත්තියො පටිච්ඡන්නායො’පි අපටිච්ඡන්නායො’පි. සො විබ්භමිත්වා පුන උපසම්පන්නො යා ආපත්තියො පුබ්බෙ ඡාදෙසි, තා ආපත්තියො පච්ඡා ඡාදෙති. යා ආපත්තියො පුබ්බෙ නච්ඡාදෙසි, තා ආපත්තියො පච්ඡා ඡාදෙති. තස්ස භික්ඛවෙ භික්ඛුනො පුරිමස්මිඤ්ච පච්ඡිමස්මිඤ්ච ආපත්තික්ඛන්ධෙ යථාපටිච්ඡන්නෙ පරිවාසං දත්වා මානත්තං දාතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "8. මහණෙනි, මේ ශාසනයෙහි මහණ තෙම බොහෝ සඟවෙසෙස් ඇවැත්නට පැමිණෙයි. ඒ මහණහට පිළිසන් වූ ද නොපිළිසන් වූ ද ඇවැත් වේ. ඒ මහණතෙම උපැවිදි ව නැවැත උපසපන් වූයේ පළමු වැසූ ඇවැත් පසු ව ද වසයි. පළමු නො සැඟවූ ඇවැත් පසු ව සඟවයි. මහණෙනි, ඒ මහණහට පළමු වූ ද පසු වූ ද ඇවැත් රැසෙහි පිළිසන් පමණින් පිරිවෙස දී මානත දියයුතු."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "168"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "168",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjati. Ekaccā āpattiyo jānāti, ekaccā āpattiyo na jānāti. Yā āpattiyo jānāti tā āpattiyo chādeti. Yā āpattiyo na jānāti tā āpattiyo nacchādeti. So vibbhamitvā puna upasampanno yā āpattiyo pubbe jānitvā chādesi tā āpattiyo pacchā jānitvā nacchādeti; yā āpattiyo pubbe ajānitvā nacchādesi tā āpattiyo pacchā jānitvā nacchādeti. Tassa, bhikkhave, bhikkhuno purimasmiṃ āpattikkhandhe yathāpaṭicchanne parivāsaṃ datvā mānattaṃ dātabbaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjati. Ekaccā āpattiyo jānāti, ekaccā āpattiyo na jānāti. Yā āpattiyo jānāti tā āpattiyo chādeti. Yā āpattiyo na jānāti tā āpattiyo nacchādeti. So vibbhamitvā puna upasampanno yā āpattiyo pubbe jānitvā chādesi tā āpattiyo pacchā jānitvā nacchādeti; yā āpattiyo pubbe ajānitvā nacchādesi tā āpattiyo pacchā jānitvā chādeti. Tassa, bhikkhave, bhikkhuno purimasmiñca pacchimasmiñca āpattikkhandhe yathāpaṭicchanne parivāsaṃ datvā mānattaṃ dātabbaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjati. Ekaccā āpattiyo jānāti, ekaccā āpattiyo na jānāti. Yā āpattiyo jānāti tā āpattiyo chādeti. Yā āpattiyo na jānāti tā āpattiyo nacchādeti. So vibbhamitvā puna upasampanno yā āpattiyo pubbe jānitvā chādesi tā āpattiyo pacchā jānitvā chādeti; yā āpattiyo pubbe ajānitvā nacchādesi tā āpattiyo pacchā jānitvā nacchādeti. Tassa, bhikkhave, bhikkhuno purimasmiñca pacchimasmiñca āpattikkhandhe yathāpaṭicchanne parivāsaṃ datvā mānattaṃ dātabbaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjati. Ekaccā āpattiyo jānāti, ekaccā āpattiyo na jānāti. Yā āpattiyo jānāti tā āpattiyo chādeti; yā āpattiyo na jānāti tā āpattiyo nacchādeti. So vibbhamitvā puna upasampanno yā āpattiyo pubbe jānitvā chādesi tā āpattiyo pacchā jānitvā chādeti; yā āpattiyo pubbe ajānitvā nacchādesi tā āpattiyo pacchā jānitvā chādeti. Tassa, bhikkhave, bhikkhuno purimasmiñca pacchimasmiñca āpattikkhandhe yathāpaṭicchanne parivāsaṃ datvā mānattaṃ dātabbaṃ."
+       ]
+      ]
+     ],
+     "pts": [
+      "2.0064"
+     ]
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "9",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "9. ඉධ පන භික්ඛවෙ භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති. එකච්චා ආපත්තියො ජානාති, එකච්චා ආපත්තියො න ජානාති. යා ආපත්තියො ජානාති, තා ආපත්තියො ඡාදෙති. යා ආපත්තියො න ජානාති, තා ආපත්තියො නච්ඡාදෙති. සො විබ්භමිත්වා පුන උපසම්පන්නො යා ආපත්තියො පුබ්බෙ ජානිත්වා ඡාදෙසි, තා ආපත්තියො පච්ඡා ජානිත්වා නච්ඡාදෙති. යා ආපත්තියො පුබ්බෙ අජානිත්වා නච්ඡාදෙසි, තා ආපත්තියො පච්ඡා ජානිත්වා නච්ඡාදෙති. තස්ස භික්ඛවෙ භික්ඛුනො පුරිමස්මිං ආපත්තික්ඛන්ධෙ යථාපටිච්ඡන්නෙ පරිවාසං දත්වා මානත්තං දාතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "9. මහණෙනි, මේ ශාසනයෙහි මහණ තෙම බොහෝ සඟවෙසෙස් ඇවැත්නට පැමිණෙයි. ඇතැම් ඇවැත් දනියි. ඇතැම් ඇවැත් නො දනියි. යම් ඇවැත් දනියි ද ඒ ඇවැත් වසයි. යම් ඇවැත් නො දනියි ද ඒ ඇවැත් නො වසයි. ඒ මහණ තෙම සිවුරු හැර නැවත උපසපන් වූයේ පළමු දැන සැඟෙවූ ඇවැත් පසු ව දැන නො වසයි. පෙර නො දැන නො සැඟෙ වූ ඇවැත් පසු ව දැන නො වසයි. මහණෙනි, ඒ මහණහට පළමු වූ ඇවැත් රැසෙහි පිළිසන් පමණින් පිරිවෙස දී මානත දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "10",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "10. ඉධ පන භික්ඛවෙ භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති. එකච්චා ආපත්තියො ජානාති, එකච්චා ආපත්තියො න ජානාති. යා ආපත්තියො ජානාති තා ආපත්තියො ඡාදෙති. යා ආපත්තියො න ජානාති තා ආපත්තියො නච්ඡාදෙති. සො විබ්භමිත්වා පුන උපසම්පන්නො යා ආපත්තියො පුබ්බෙ ජානිත්වා ඡාදෙසි, තා ආපත්තියො පච්ඡා ජානිත්වා නච්ඡාදෙති. යා ආපත්තියො පුබ්බෙ අජානිත්වා නච්ඡාදෙසි, තා ආපත්තියො පච්ඡා ජානිත්වා ඡාදෙති. තස්ස , භික්ඛවෙ, භික්ඛුනො පුරිමස්මිඤ්ච පච්ඡිමස්මිඤ්ච ආපත්තික්ඛන්ධෙ යථාපටිච්ඡන්නෙ පරිවාසං දත්වා මානත්තං දාතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "10. මහණෙනි, මේ ශාසනයෙහි මහණ තෙම බොහෝ සඟවෙසෙස් ඇවැත්වලට පැමිණෙයි. ඇතැම් ඇවැත් දනියි. ඇතැම් ඇවැත් නො දනියි. යම් ඇවැත් දනියි ද ඒ ඇවැත් වසයි. යම් ඇවැත් නො දනියි ද ඒ ඇවැත් නො වසයි. ඒ මහණ තෙම සිවුරු හැර නැවත උපසපන් වූයේ පෙර දැන සැඟෙවූ ඇවැත් පසු ව දැන නො සඟවයි. පළමු නො දැන නො වැසූ ඇවැත් පසු ව දැන සඟවයි. මහණෙනි, ඒ මහණහට පළමු වූ ද පසුවූ ද ඇවැත් රාශියෙහි පිළිසන් පමණින් පිරිවෙස දී මානත දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "11",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "11. ඉධ පන භික්ඛවෙ භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති. එකච්චා ආපත්තියො ජානාති, එකච්චා ආපත්තියො න ජානාති. යා ආපත්තියො ජානාති තා ආපත්තියො ඡාදෙති, යා ආපත්තියො න ජානාති තා ආපත්තියො නච්ඡාදෙති. සො විබ්භමිත්වා පුන උපසම්පන්නො යා ආපත්තියො පුබ්බෙ ජානිත්වා ඡාදෙසි, තා ආපත්තියො පච්ඡා ජානිත්වා ඡාදෙති යා ආපත්තියො පුබ්බෙ අජානිත්වා නච්ඡාදෙසි, තා ආපත්තියො පච්ඡා ජානිත්වා නච්ඡාදෙති. තස්ස භික්ඛවෙ භික්ඛුනො පුරිමස්මිඤ්ච පච්ඡිමස්මිඤ්ච ආපත්තික්ඛන්ධෙ යථාපටිච්ඡන්නෙ පරිවාසං දත්වා මානත්තං දාතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "11. මහණෙනි, මෙහි මහණ තෙම බොහෝ සඟවෙසෙස් ඇවැත්වලට පැමිණෙයි. ඇතැම් ඇවැත් දනි. ඇතැම් ඇවැත් නො දනී. යම් ඇවැත් දනී ද, ඒ ඇවැත් වසයි. යම් ඇවැත් නො දනී ද, ඒ ඇවැත් නො සඟවයි. ඒ මහණ තෙම සස්නෙන් ගිලිහී නැවත උපසපන් වූයේ, පළමු දැන සැඟෙවූ ඇවැත් පසුවත් දැන සඟවයි. පළමු දැන නො සැඟෙවූ ඇවැත් පසු ව දැන සඟවයි. මහණෙනි, ඒ මහණහට පළමු වූ ද පසු වූ ද ඇවැත් රාශියෙහි පිළිසන් පමණින් පිරිවෙස දී මානත දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "12",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "12. ඉධ පන භික්ඛවෙ භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති. එකච්චා ආපත්තියො ජානාති, එකච්චා ආපත්තියො න ජානාති. යා ආපත්තියො ජානාති, තා ආපත්තියො ඡාදෙති. යා ආපත්තියො න ජානාති, තා ආපත්තියො නච්ඡාදෙති. සො විබ්භමිත්වා පුන උපසම්පන්නො, යා ආපත්තියො පුබ්බෙ ජානිත්වා ඡාදෙසි, තා ආපත්තියො පච්ඡා ජානිත්වා ඡාදෙති. යා ආපත්තියො පුබ්බෙ අජානිත්වා නච්ඡාදෙසි, තා ආපත්තියො පච්ඡා ජානිත්වා ඡාදෙති. තස්ස භික්ඛවෙ භික්ඛුනො පුරිමස්මිඤ්ච පච්ඡිමස්මිඤ්ච ආපත්තික්ඛන්ධෙ යථාපටිච්ඡන්නෙ පරිවාසං දත්වා මානත්තං දාතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "12. මහණෙනි, මෙම ශාසනයෙහි මහණ තෙම බොහෝ සඟවෙසෙස් ඇවැත්වලට පැමිණෙයි. ඇතැම් ඇවැත් සිහි කරයි. ඇතැම් ඇවැත් සිහි නො කරයි. යම් ඇවැත් සිහි කරයි ද ඒ ඇවැත් වසයි. යම් ඇවැත් සිහි නො කරයි ද, ඒ ඇවැත් නො වසයි. ඒ මහණ තෙම ශාසනයෙන් චුත ව නැවත උපසපන් වූයේ පෙර සිහි කොට සැඟෙවූ ඇවැත් පසු ව සිහි කොට නො සඟවයි. පළමු නො සිහි කොට නො සැඟෙවූ ඒ ඇවැත් පසු ව සිහි කොට නො සඟවයි. මහණෙනි, ඒ මහණහට පළමු වූ ද පසු වූ ද ඇවැත් රාශියෙහි පිළිසන් පමණින් පිරිවෙස දී මානත දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "169"
+   ],
+   "likeness": [
+    0.99
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "169",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjati. Ekaccā āpattiyo sarati, ekaccā āpattiyo nassarati. Yā āpattiyo sarati tā āpattiyo chādeti; yā āpattiyo nassarati tā āpattiyo nacchādeti. So vibbhamitvā puna upasampanno yā āpattiyo pubbe saritvā chādesi tā āpattiyo pacchā saritvā nacchādeti; yā āpattiyo pubbe assaritvā nacchādesi tā āpattiyo pacchā saritvā nacchādeti. Tassa, bhikkhave, bhikkhuno purimasmiṃ āpattikkhandhe yathāpaṭicchanne parivāsaṃ datvā mānattaṃ dātabbaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjati. Ekaccā āpattiyo sarati, ekaccā āpattiyo nassarati. Yā āpattiyo sarati tā āpattiyo chādeti; yā āpattiyo nassarati tā āpattiyo nacchādeti. So vibbhamitvā puna upasampanno yā āpattiyo pubbe saritvā chādesi tā āpattiyo pacchā saritvā nacchādeti; yā āpattiyo pubbe assaritvā nacchādesi tā āpattiyo pacchā saritvā chādeti. Tassa, bhikkhave, bhikkhuno purimasmiñca pacchimasmiñca āpattikkhandhe yathāpaṭicchanne parivāsaṃ datvā mānattaṃ dātabbaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjati. Ekaccā āpattiyo sarati, ekaccā āpattiyo nassarati. Yā āpattiyo sarati tā āpattiyo chādeti; yā āpattiyo nassarati tā āpattiyo nacchādeti. So vibbhamitvā puna upasampanno yā āpattiyo pubbe saritvā chādesi tā āpattiyo pacchā saritvā chādeti; yā āpattiyo pubbe assaritvā nacchādesi tā āpattiyo pacchā saritvā nacchādeti. Tassa, bhikkhave, bhikkhuno purimasmiñca pacchimasmiñca āpattikkhandhe yathāpaṭicchanne parivāsaṃ datvā mānattaṃ dātabbaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjati. Ekaccā āpattiyo sarati, ekaccā āpattiyo nassarati. Yā āpattiyo sarati tā āpattiyo chādeti; yā āpattiyo nassarati tā āpattiyo nacchādeti. So vibbhamitvā puna upasampanno yā āpattiyo pubbe saritvā chādesi tā āpattiyo pacchā saritvā chādeti; yā āpattiyo pubbe assaritvā nacchādesi tā āpattiyo pacchā saritvā chādeti. Tassa, bhikkhave, bhikkhuno purimasmiñca pacchimasmiñca āpattikkhandhe yathāpaṭicchanne parivāsaṃ datvā mānattaṃ dātabbaṃ."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "13",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "13. “ඉධ පන, භික්ඛවෙ, භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති. එකච්චා ආපත්තියො සරති, එකච්චා ආපත්තියො නස්සරති. යා ආපත්තියො සරති, තා ආපත්තියො ඡාදෙති. යා ආපත්තියො නස්සරති, තා ආපත්තියො නච්ඡාදෙති. සො විබ්භමිත්වා පුන උපසම්පන්නො යා ආපත්තියො පුබ්බෙ සරිත්වා ඡාදෙසි, තා ආපත්තියො පච්ඡා සරිත්වා නච්ඡාදෙති. යා ආපත්තියො පුබ්බෙ අසරිත්වා{1} නච්ඡාදෙසි තා ආපත්තියො පච්ඡා සරිත්වා නච්ඡාදෙති. තස්ස භික්ඛවෙ භික්ඛුනො පුරිමස්මිඤ්ච පච්ඡිමස්මිඤ්ච ආපත්තික්ඛන්ධෙ{2} යථාපටිච්ඡන්නෙ පරිවාසං දත්වා මානත්තං දාතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "13. මහණෙනි, මෙහි මහණ තෙමේ බොහෝ සඟවෙසෙස් ඇවැත්වලට අවදියි. ඇතැම් ඇවැත් සිහි කරයි. ඇතැම් ඇවැත් සිහි නො කරයි. යම් ඇවැත් සිහි කරයි නම්, ඒ ඇවැත් වසයි. යම් ඇවැත් සිහි නො කරයි නම්, ඒ ඇවැත් නො වසයි. ඒ මහණ තෙමේ සිවුරු හැර නැවත උපසපන් වූයේ පෙර සිහි කොට සැඟෙවූ ඇවැත් පසුව සිහි කොට නො සඟවයි. පෙර සිහි නො කොට නො සැඟෙවූ ඇවැත් පසු ව සිහි කොට නො සඟවයි. මහණෙනි, ඒ මහණහට පළමු වූ ද පසු වූ ද ඇවැත් රැසෙහි පිළිසන් පමණින් පිරිවෙස දී මානත දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "14",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "14. ඉධ පන භික්ඛවෙ භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති. එකච්චා ආපත්තියො සරති එකච්චා ආපත්තියො නස්සරති. යා ආපත්තියො සරති තා ආපත්තියො ඡාදෙති. යා ආපත්තියො නස්සරති තා ආපත්තියො නච්ඡාදෙති. සො විබ්භමිත්වා පුන උපසම්පන්නො යා ආපත්තියො පුබ්බෙ සරිත්වා ඡාදෙසි, තා ආපත්තියො පච්ඡා සරිත්වා නච්ඡාදෙති. යා ආපත්තියො පුබ්බෙ අසරිත්වා නච්ඡාදෙසි, තා ආපත්තියො පච්ඡා සරිත්වා නච්ඡාදෙති. තස්ස භික්ඛවෙ භික්ඛුනො පුරිමස්මිඤ්ච පච්ඡිමස්මිඤ්ච ආපත්තික්ඛන්ධෙ යථා පටිච්ඡන්නෙ පරිවාසං දත්වා මානත්තං දාතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "14. මහණෙනි, මෙහි මහණ තෙම බොහෝ සඟවෙසෙස් ඇවැත්නට පැමිණෙයි. ඇතැම් ඇවැත් සිහි කරයි. ඇතැම් ඇවැත් සිහි නො කරයි. යම් ඇවැත් සිහි කරයි ද ඒ ඇවැත් සඟවයි. යම් ඇවැත් සිහි නො කරයි ද ඒ ඇවැත් නො සඟවයි. ඒ මහණ තෙම සිවුරු හැර නැවත උපසපන් වූයේ පළමු සිහි කොට සැඟෙවූ ඇවැත් පසුවත් සිහි කොට සඟවයි. පළමු සිහි නො කොට නො සැඟෙවූ ඇවැත් පසු ව සිහි කොට නො සඟවයි. මහණෙනි, ඒ මහණහට පළමු වූ ද පසු වූ ද ඇවැත් රැසෙහි පිළිසන් පමණින් පිරිවෙස දී මානත දිය යුතු යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "15",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "15. ඉධ පන භික්ඛවෙ භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති. එකච්චා ආපත්තියො සරති, එකච්චා ආපත්තියො නස්සරති, යා ආපත්තියො සරති තා ආපත්තියො ඡාදෙති. යා ආපත්තියො නස්සරති, තා ආපත්තියො නච්ඡාදෙති. සො විබ්භමිත්වා පුන උපසම්පන්නො යා ආපත්තියො පුබ්බෙ සරිත්වා ඡාදෙසි, තා ආපත්තියො පච්ඡා සරිත්වා ඡාදෙති. යා ආපත්තියො පුබ්බෙ අසරිත්වා නච්ඡාදෙසි, තා ආපත්තියො පච්ඡා සරිත්වා නච්ඡාදෙති. තස්ස භික්ඛවෙ භික්ඛුනො පුරිමස්මිඤ්ච පච්ඡිමස්මිඤ්ච ආපත්තික්ඛන්ධෙ යථාපටිච්ඡන්නෙ පරිවාසං දත්වා මානත්තං දාතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "15. මහණෙනි, මෙහි මහණ තෙම බොහෝ සඟවෙසෙස් ඇවැත් අදිවයි. ඇතැම් ඇවැත් සිහි කරයි. ඇතැම් ඇවැත් සිහි නො කරයි. යම් ඇවැත් සිහි කරයි ද, ඒ ඇවැත් සඟවයි. යම් ඇවැත් සිහි නො කරයි ද, ඒ ඇවැත් නො සඟවයි. හෙතෙමේ ශාසනයෙන් චුත ව නැවත උපසපන් වූයේ පෙර සිහි කොට සැඟෙවූ ඇවැත් පසු ව සිහි කොට ද සඟවයි. පෙර සිහි නො කොට නො සැඟෙවූ ඇවැත් පසු ව සිහි කොට සඟවයි. මහණෙනි, ඒ මහණහට පළමු වූ ද පසු වූ ද ඇවැත් රැසෙහි පිළිසන් පමණින් පිරිවෙස දී මානත දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "16",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "16. ඉධ පන භික්ඛවෙ භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති එකච්චා ආපත්තියො සරති, එකච්චා ආපත්තියො නස්සරති. යා ආපත්තියො සරති, තා ආපත්තියො ඡාදෙති. යා ආපත්තියො නස්සරති තා ආපත්තියො නච්ඡාදෙති. සො විබ්භමිත්වා පුන උපසම්පන්නො යා ආපත්තියො පුබ්බෙ සරිත්වා ඡාදෙසි, තා ආපත්තියො පච්ඡා සරිත්වා ඡාදෙති. යා ආපත්තියො පුබ්බෙ අස්සරිත්වා නච්ඡාදෙසි, තා ආපත්තියො පච්ඡා සරිත්වා ඡාදෙති. තස්ස භික්ඛවෙ භික්ඛුනො පුරිමස්මිඤ්ච පච්ඡිමස්මිඤ්ච ආපත්තික්ඛන්ධෙ යථාපටිච්ඡන්නෙ පරිවාසං දත්වා මානත්තං දාතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "16. මහණෙනි, මෙහි මහණ තෙම බොහෝ සඟවෙසෙස් ඇවැත්නට පැමිණෙයි. ඇතැම් ඇවැත් සිහි කරයි. ඇතැම් ඇවැත් සිහි නො කරයි. යම් ඇවැත් සිහි කරයි ද ඒ ඇවැත් සඟවයි. යම් ඇවැත් සිහි නො කරයි ද, ඒ ඇවැත් නො සඟවයි. හෙතෙමේ උපැවිදි ව නැවත උපසපන් වූයේ පෙර සිහි කොට සැඟෙවූ ඇවැත් පසු ව සිහි කොට වසයි. පෙර නො සැඟෙවූ ඇවැත් පසු ව සිහි කොට සඟවයි. මහණෙනි, ඒ මහණහට පළමු වූ ද පසු වූ ද ඇවැත් රැසෙහි පිළිසන් පමණින් පිරිවෙස දී මානත දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "170"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "170",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjati. Ekaccāsu āpattīsu nibbematiko, ekaccāsu āpattīsu vematiko. Yāsu āpattīsu nibbematiko tā āpattiyo chādeti; yāsu āpattīsu vematiko tā āpattiyo nacchādeti. So vibbhamitvā puna upasampanno yā āpattiyo pubbe nibbematiko chādesi tā āpattiyo pacchā nibbematiko nacchādeti; yā āpattiyo pubbe vematiko nacchādesi tā āpattiyo pacchā nibbematiko nacchādeti. Tassa, bhikkhave, bhikkhuno purimasmiṃ āpattikkhandhe yathāpaṭicchanne parivāsaṃ datvā mānattaṃ dātabbaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjati. Ekaccāsu āpattīsu nibbematiko, ekaccāsu āpattīsu vematiko. Yāsu āpattīsu nibbematiko tā āpattiyo chādeti; yāsu āpattīsu vematiko tā āpattiyo nacchādeti. So vibbhamitvā puna upasampanno yā āpattiyo pubbe nibbematiko chādesi tā āpattiyo pacchā nibbematiko nacchādeti; yā āpattiyo pubbe vematiko nacchādesi tā āpattiyo pacchā nibbematiko chādeti. Tassa, bhikkhave, bhikkhuno purimasmiñca pacchimasmiñca āpattikkhandhe yathāpaṭicchanne parivāsaṃ datvā mānattaṃ dātabbaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjati. Ekaccāsu āpattīsu nibbematiko, ekaccāsu āpattīsu vematiko. Yāsu āpattīsu nibbematiko tā āpattiyo chādeti; yāsu āpattīsu vematiko tā āpattiyo nacchādeti. So vibbhamitvā puna upasampanno yā āpattiyo pubbe nibbematiko chādesi tā āpattiyo pacchā nibbematiko chādeti; yā āpattiyo pubbe vematiko nacchādesi tā āpattiyo pacchā nibbematiko nacchādeti. Tassa, bhikkhave, bhikkhuno purimasmiñca pacchimasmiñca āpattikkhandhe yathāpaṭicchanne parivāsaṃ datvā mānattaṃ dātabbaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjati. Ekaccāsu āpattīsu nibbematiko, ekaccāsu āpattīsu vematiko. Yāsu āpattīsu nibbematiko tā āpattiyo chādeti; yāsu āpattīsu vematiko tā āpattiyo nacchādeti. So vibbhamitvā puna upasampanno yā āpattiyo pubbe nibbematiko chādesi tā āpattiyo pacchā nibbematiko chādeti; yā āpattiyo pubbe vematiko nacchādesi tā āpattiyo pacchā nibbematiko chādeti. Tassa, bhikkhave, bhikkhuno purimasmiñca pacchimasmiñca āpattikkhandhe yathāpaṭicchanne parivāsaṃ datvā mānattaṃ dātabbaṃ."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "17",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "17. ඉධ පන භික්ඛවෙ භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති. එකච්චාසු ආපත්තීසු නිබ්බෙමතිකො, එකච්චාසු ආපත්තීසු වෙමතිකො. යාසු ආපත්තීසු නිබ්බෙමතිකො තා ආපත්තියො ඡාදෙති. යාසු ආපත්තීසු වෙමතිකො තා ආපත්තියො නච්ඡාදෙති. සො විබ්භමිත්වා පුන උපසම්පන්නො යා ආපත්තියො පුබ්බෙ නිබ්බෙමතිකො ඡාදෙසි, තා ආපත්තියො පච්ඡා නිබ්බෙමතිකො නච්ඡාදෙති. යා ආපත්තියො පුබ්බෙ වෙමතිකො නච්ඡාදෙසි, තා ආපත්තියො පච්ඡා නිබ්බෙමතිකො නච්ඡාදෙති. තස්ස භික්ඛවෙ භික්ඛුනො පුරිමස්මිං ආපත්තික්ඛන්ධෙ යථාපටිච්ඡන්නෙ පරිවාසං දත්වා මානත්තං දාතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "17. මහණෙනි, මෙහි මහණ තෙමේ බොහෝ සඟවෙසෙස් ඇවැත් අවදියි. ඇතැම් ඇවැත්හි විමති නැත්තේ වෙයි. ඇතැම් ඇවැත්හි විමති ඇත්තේ වෙයි. යම් ඇවැත්හි විමති නැත්තේ වේ ද ඒ ඇවැත් සඟවයි. යම් ඇවැත්හි විමති ඇත්තේ වේ ද, ඒ ඇවැත් නො සඟවයි. ඒ මහණ තෙම ශාසනයෙන් චුත ව (සිවුරු හැර) නැවත උපසපන් වූයේ පෙර විමති නැති ව සැඟෙවූ ඇවැත් පසු ව විමති නැති ව නො සඟවයි. පෙර විමති ඇති ව නො සැඟෙවූ ඇවැත් පසු ව විමති නැති ව නො සඟවයි. මහණෙනි, ඒ මහණහට පළමු ඇවැත් රැසෙහි පිළිසන් පමණින් පිරිවෙස දී මානත දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "18",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "18. ඉධ පන භික්ඛවෙ භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති. එකච්චාසු ආපත්තීසු නිබ්බෙමතිකො එකච්චාසු ආපත්තීසු වෙමතිකො. යාසු ආපත්තීසු නිබ්බෙමතිකො තා ආපත්තියො ඡාදෙති. යාසු ආපත්තීසු වෙමතිකො තා ආපත්තියො නච්ඡාදෙති. සො විබ්භමිත්වා පුන උපසම්පන්නො යා ආපත්තියො පුබ්බෙ නිබ්බෙමතිකො ඡාදෙසි, තා ආපත්තියො පච්ඡා නිබ්බෙමතිකො නච්ඡාදෙති. යා ආපත්තියො පුබ්බෙ වෙමතිකො නච්ඡාදෙසි, තා ආපත්තියො පච්ඡා නිබ්බෙමතිකො ඡාදෙති. තස්ස භික්ඛවෙ භික්ඛුනො පුරිමස්මිඤ්ච පච්ඡිමස්මිඤ්ච ආපත්තික්ඛන්ධෙ යථාපටිච්ඡන්නෙ පරිවාසං දත්වා මානත්තං දාතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "18. මහණෙනි, මෙහි මහණ තෙම බොහෝ සඟවෙසෙස් ඇවැත්නට පැමිණෙයි. ඇතැම් ඇවැත්හි විමති නැත්තේ වෙයි. ඇතැම් ඇවැත්හි විමති ඇත්තේ වෙයි. යම් ඇවැත්හි විමත් නැත්නත් වේ ද ඒ ඇවැත් සඟවයි. යම් ඇවැත්හි විමති ඇත්තේ වේ ද, ඒ ඇවැත් නො සඟවයි, හේ සිවුරු හැර නැවත උපසපන් වූයේ පෙර විමති නැති වැ සැඟෙවූ ඇවැත් පසු ව විමති නැත්තේ නො සඟවයි. පෙර විමති ඇති ව නො සැඟෙ වූ ඇවැත් පසු ව විමති නැති ව සඟවයි. මහණෙනි, ඒ මහණහට පළමු වූ ද පසු වූ ද ඇවැත් රැසෙහි පිළිසන් පමණින් පිරිවෙස දී මානත දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "19",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "19. ඉධ පන භික්ඛවෙ භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති. එකච්චාසු ආපත්තීසු නිබ්බෙමතිකො එකච්චාසු ආපත්තීසු වෙමතිකො. යාසු ආපත්තීසු නිබ්බෙමතිකො තා ආපත්තියො ඡාදෙති. යාසු ආපත්තීසු වෙමතිකො තා ආපත්තියො නච්ඡාදෙති. සො විබ්භමිත්වා පුන උපසම්පන්නො යා ආපත්තියො පුබ්බෙ නිබ්බෙමතිකො ඡාදෙසි, තා ආපත්තියො පච්ඡා නිබ්බෙමතිකො ඡාදෙති. යා ආපත්තියො පුබ්බෙ වෙමතිකො නච්ඡාදෙසි, තා ආපත්තියො පච්ඡා නිබ්බෙමතිකො ඡාදෙති. තස්ස භික්ඛවෙ භික්ඛුනො පුරිමස්මිඤ්ච පච්ඡිමස්මිඤ්ච ආපත්තික්ඛන්ධෙ යථාපටිච්ඡන්නෙ පරිවාසං දත්වා මානත්තං දාතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "19. මහණෙනි, මෙහි මහණ තෙමේ බොහෝ සඟවෙසෙස් ඇවැත් අවදියි. ඇතැම් ඇවැත්හි විමති නැත්තේ වෙයි. ඇතැම් ඇවැත්හි විමති ඇත්තේ වෙයි. යම් ඇවැත්හි විමති නැත්තේ වේ ද, ඒ ඇවැත් සඟවයි. යම් ඇවැත්හි විමති ඇත්තේ ද, ඒ ඇවැත් නො සඟවයි, හෙතෙමේ උපැවිදි ව නැවත උපසපන් වූයේ පෙර විමති නැති ව සැඟෙ වූ ඇවැත් පසු ව ද විමති නැති ව සඟවයි. පෙර විමති ඇති ව නො සැඟෙ වූ ඇවැත් පසු ව විමති නැති ව සඟවයි. මහණෙනි, ඒ මහණහට පළමු වූ ද පසු වූ ද ඇවැත් රැසෙහි පිළිසන් පමණින් පිරිවෙස දී මානත දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "20",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "20. ඉධ පන භික්ඛවෙ, භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති. එකච්චාසු ආපත්තීසු නිබ්බෙමතිකො එකච්චාසු ආපත්තීසු වෙමතිකො. යාසු ආපත්තීසු නිබ්බෙමතිකො තා ආපත්තියො ඡාදෙති. යාසු ආපත්තීසු වෙමතිකො තා ආපත්තියො නච්ඡාදෙති. සො විබ්භමිත්වා පුන උපසම්පන්නො යා ආපත්තියො පුබ්බෙ නිබ්බෙමතිකො ඡාදෙසි, තා ආපත්තියො පච්ඡා නිබ්බෙමතිකො ඡාදෙති. යා ආපත්තියො පුබ්බෙ වෙමතිකො නච්ඡාදෙසි, තා ආපත්තියො පච්ඡා නිබ්බෙමතිකො ඡාදෙති. තස්ස භික්ඛවෙ, භික්ඛුනො පුරිමස්මිඤ්ච පච්ඡිමස්මිඤ්ච ආපත්තික්ඛන්ධෙ යථාපටිච්ඡන්නෙ පරිවාසං දත්වා මානත්තං දාතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "20. මහණෙනි, මෙහි මහණෙක් බොහෝ සඟවෙසෙස් ඇවැත් අවදියි. ඇතැම් ඇවැත්හි විමති නැත්තේ ඇතැම් ඇවැත්හි විමති ඇත්තේ වෙයි. යම් ඇවැත්හි විමති නැත්තේ වේ නම් ඒ ඇවැත් සඟවයි. යම් ඇවැත්හි විමති ඇත්තේ වේ නම් ඒ ඇවැත් නො සඟවයි. හෙතෙම උපැවිදි ව නැවත උපසපන් වූයේ පෙර යම් ඇවැත් විමති රහිත ව සැඟවී නම් පසුව ඒ ඇවැත් විමති රහිත ව සඟවයි. පෙර යම් ඇවැත් විමති ඇතිව නො සැඟවීනම් පසුව ඒ ඇවැත් විමති නැති ව සඟවයි. මහණෙනි, ඒ මහණහට පෙර වූ ද පසු වූ ද ඇවැත් රැසෙහි පිළිසන් කල් පමණින් පිරිවෙස් දී මානත දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "171"
+   ],
+   "likeness": [
+    0.96
+   ],
+   "edges": [
+    1.0,
+    0.95
+   ],
+   "cst": [
+    {
+     "label": "171",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjitvā appaṭicchādetvā sāmaṇero hoti…pe… ummattako hoti…pe… khittacitto hoti…pe… (yathā heṭṭhā tathā vitthāretabbaṃ) vedanāṭṭo hoti…pe… tassa honti āpattiyo paṭicchannāyopi appaṭicchannāyopi…pe… ekaccā āpattiyo jānāti, ekaccā āpattiyo na jānāti…pe… ekaccā āpattiyo sarati, ekaccā āpattiyo nassarati…pe… ekaccāsu āpattīsu nibbematiko, ekaccāsu āpattīsu vematiko. Yāsu āpattīsu nibbematiko tā āpattiyo chādeti; yāsu āpattīsu vematiko tā āpattiyo nacchādeti. So vedanāṭṭo hoti. So puna avedanāṭṭo hutvā yā āpattiyo pubbe nibbematiko chādesi tā āpattiyo pacchā nibbematiko nacchādeti; yā āpattiyo pubbe vematiko nacchādesi tā āpattiyo pacchā nibbematiko nacchādeti…pe… yā āpattiyo pubbe nibbematiko chādesi tā āpattiyo pacchā nibbematiko nacchādeti; yā āpattiyo pubbe vematiko nacchādesi tā āpattiyo pacchā nibbematiko chādeti…pe… yā āpattiyo pubbe nibbematiko chādesi tā āpattiyo pacchā nibbematiko chādeti; yā āpattiyo pubbe vematiko nacchādesi tā āpattiyo pacchā nibbematiko nacchādeti…pe… yā āpattiyo pubbe nibbematiko chādesi tā āpattiyo pacchā nibbematiko chādeti; yā āpattiyo pubbe vematiko nacchādesi tā āpattiyo pacchā nibbematiko chādeti. Tassa, bhikkhave, bhikkhuno purimasmiñca pacchimasmiñca āpattikkhandhe yathāpaṭicchanne parivāsaṃ datvā mānattaṃ dātabbaṃ."
+       ]
+      ],
+      [
+       [
+        "centre",
+        "Mānattasataṃ niṭṭhitaṃ."
+       ]
+      ]
+     ],
+     "pts": [
+      "2.0065"
+     ]
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "21-40",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "21-40. ඉධ පන භික්ඛවෙ, භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජිත්වා අපටිච්ඡාදෙත්වා සාමණෙරො හොති. (යථාපුබ්බෙ තථා විත්ථාරෙතබ්බං) -පෙ- (41-60) උම්මත්තකො හොති -පෙ- (61-80) ඛිත්තචිත්තො හොති -පෙ- (81-100) වෙදනට්ටො හොති තස්ස හොන්ති ආපත්තියො පටිච්ඡන්නායො’පි අපටිච්ඡන්නායො’පි -පෙ- එකච්චා ආපත්තියො ජානාති. එකච්චා ආපත්තියො න ජානාති -පෙ- එකච්චා ආපත්තියො සරති. එකච්චා ආපත්තියො නස්සරති -පෙ- එකච්චාසු ආපත්තීසු නිබ්බෙමතිකො එකච්චාසු ආපත්තීසු වෙමතිකො. යාසු ආපත්තීසු නිබ්බෙමතිකො තා ආපත්තියො ඡාදෙති. යාසු ආපත්තීසු වෙමතිකො. තා ආපත්තියො නච්ඡාදෙති. සො වෙදනට්ටො හොති. සො පුන අවෙදනට්ටො හුත්වා යා ආපත්තියො පුබ්බෙ නිබ්බෙමතිකො ඡාදෙසි, තා ආපත්තියො පච්ඡා නිබ්බෙමතිකො නච්ඡාදෙති. යා ආපත්තියො පුබ්බෙ වෙමතිකො නච්ඡාදෙසි, තා ආපත්තියො පච්ඡා නිබ්බෙමතිකො නච්ඡාදෙති -පෙ- යා ආපත්තියො පුබ්බෙ නිබ්බෙමතිකො ඡාදෙසි, තා ආපත්තියො පච්ඡා නිබ්බෙමතිකො නච්ඡාදෙති. යා ආපත්තියො පුබ්බෙ වෙමතිකො නච්ඡාදෙසි, තා ආපත්තියො පච්ඡානිබ්බෙමතිකො ඡාදෙති -පෙ- යා ආපත්තියො පුබ්බෙ නිබ්බෙමතිකො ඡාදෙසි, තා ආපත්තියො පච්ඡා නිබ්බෙමතිකො ඡාදෙති. යා ආපත්තියො පුබ්බෙ වෙමතිකො නච්ඡාදෙසි, තා ආපත්තියො පච්ඡා නිබ්බෙමතිකො නච්ඡාදෙති -පෙ- යා ආපත්තියො පුබ්බෙ නිබ්බෙමතිකො නච්ඡාදෙසි, තා ආපත්තියො පච්ඡා නිබ්බෙමතිකො ඡාදෙති. තස්ස භික්ඛවෙ: භික්ඛුනො පුරිමස්මිඤ්ච පච්ඡිමස්මිඤ්ච ආපත්තික්ඛන්ධෙ යථාපටිච්ඡන්නෙ පරිවාසං දත්වා මානත්තං දාතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "21-40. මහණෙනි, මෙහි මහණ තෙමේ බොහෝ සඟවෙසෙස් ඇවැත් පිළිසන්නො කොට හෙරණෙක් වෙයි. (පෙර යම්සේ නම් එසේ විස්තර කළ යුතු යි.) ... (41-60) උමතුවෙක් වෙයි … (61-80) විසුළ සිතැත්තෙක් වෙයි ... (81-100) වේදනායෙන් පෙළුණෙක් වෙයි. ඒ මහණහුගේ පිළිසන් වූ ද නො පිළිසන් වූ ද ඇවැත් වෙයි ... ඇතැම් ඇවැත් දනියි. ඇතැම් ඇවැත් නො දනියි ... ඇතැම් ඇවැත් සමරයි ඇතැම් ඇවැත් නො සමරයි. ... ඇතැම් ඇවැත්හි විමති නැත්තේ ය. ඇතැම් ඇවැත්හි විමති ඇත්තේ වේ. යම් ඇවැත්හි විමති නැත්තේ වේ ද, ඒ ඇවැත් සඟවයි. යම් ඇවැත්හි විමති ඇත්තේ වේ ද, ඒ ඇවැත් නො සඟවයි. හෙතෙමේ වේදනාවෙන් පෙළෙන්නෙක් වෙයි. හෙතෙමේ නැවත වේදනායෙන් නො පෙළෙන්නෙක් ව පෙර විමති නැති ව සැඟෙවූ ඇවැත් පසු ව විමති නැති ව නො සඟවයි ද, පෙර විමති ඇති ව නො සැඟවු ඇවැත් පසු ව විමති නැති ව නො සඟවයි. පෙර විමති නැති ව සැඟෙවූ ඇවැත් පසු ව විමති නැති ව නො සඟවයි. පෙර විමති ඇති ව නොසැඟෙ වූ ඇවැත් පසු ව විමති නැති ව සඟවයි. පෙර විමති නැති ව සැඟෙවූ ඇවැත් පසු ව විමති නැති ව සඟවයි. පළමු විමති ඇති ව නො සැඟෙවූ ඇවැත් පසු ව විමති නැති ව නො සඟවයි ... පළමු විමති නැති ව නො සැඟෙවූ ඇවැත් පසු ව විමති නැති ව සඟවයි. පළමු විමති ඇති ව නො සැඟෙවූ ඇවැත් පසු ව විමති නැති ව සඟවයි. මහණෙනි, ඒ මහණහට පළමු වූ ද පසු වූ ද ඇවැත් රැසෙහි පිළිසන් පිරිවෙස දී මානත දිය යුතුයි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "මානත්තසතකං නිට්ඨිතං."
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "මානත් සියය නිමි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "172"
+   ],
+   "likeness": [
+    0.99
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "172",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjitvā appaṭicchādetvā vibbhamati. So puna upasampanno tā āpattiyo nacchādeti. So bhikkhu mūlāya paṭikassitabbo."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjitvā appaṭicchādetvā vibbhamati. So puna upasampanno tā āpattiyo chādeti. So bhikkhu mūlāya paṭikassitabbo. Yathāpaṭicchannānañcassa āpattīnaṃ purimāya āpattiyā samodhānaparivāso dātabbo."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjitvā paṭicchādetvā vibbhamati. So puna upasampanno tā āpattiyo nacchādeti. So bhikkhu mūlāya paṭikassitabbo. Yathāpaṭicchannānañcassa āpattīnaṃ purimāya āpattiyā samodhānaparivāso dātabbo."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjitvā paṭicchādetvā vibbhamati. So puna upasampanno tā āpattiyo chādeti. So bhikkhu mūlāya paṭikassitabbo. Yathāpaṭicchannānañcassa āpattīnaṃ purimāya āpattiyā samodhānaparivāso dātabbo."
+       ]
+      ]
+     ],
+     "pts": [],
+     "title": "6. Samūlāyasamodhānaparivāsacatussataṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "1. ඉධ පන භික්ඛවෙ භික්ඛු පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජිත්වා අපටිච්ඡාදෙත්වා විබ්භමති. සො පුන උපසම්පන්නො තා ආපත්තියො නච්ඡාදෙති. සො භික්ඛු මූලාය පටිකස්සිතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. මහණෙනි, මෙහි මහණ තෙමේ පිරිවෙස් පුරන්නේ, ඒ අතර බොහෝ සඟවෙසෙස් ඇවැත් ඇවැද පිළිසන් නො කොට ශාසනයෙන් ච්‍යුත වෙයි. හෙතෙමේ නැවත උපසපන් වූයේ ඒ ඇවැත් නො වසයි. ඒ මහණ තෙම මුල්ඇවතට ඇදීම කළ යුතු."
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "6. මූලායපටිකස්සනචතුස්සතකං",
+     "si_title": "6. මූලායපටිකස්සන සිවුසියය",
+     "si_title_notes": []
+    },
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "2. ඉධ පන භික්ඛවෙ, භික්ඛු පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජිත්වා අපටිච්ඡාදෙත්වා විබ්භමති. සො පුන උපසම්පන්නො තා ආපත්තියො ඡාදෙති. සො භික්ඛු මූලාය පටිකස්සිතබ්බො. යථා පටිච්ඡන්නානං චස්ස ආපත්තීනං පුරිමාය ආපත්තියා සමොධානපරිවාසො දාතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. මහණෙනි, මෙහි මහණ තෙමේ පිරිවෙස් පුරන්නේ ඒ අතර බොහෝ සඟවෙසෙස් ඇවැත් ඇවැද පිළිසන් නො කොට සිවුරු හැර යයි. හෙතෙමේ නැවත උපසපන් වූයේ ඒ ඇවැත් සඟවයි. ඒ මහණතෙම් මුල් ඇවැතට ඇද්ද යුතු. ඒ මහණහට පළමු ඇවත සමග පිළිසන් ඇවැත්නට සමෝධානපරිවාසය දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "3",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "3. ඉධ පන භික්ඛවෙ, භික්ඛු පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජිත්වා පටිච්ඡාදෙත්වා විබ්භමති. සො පුන උපසම්පන්නො තා ආපත්තියො නච්ඡාදෙති. සො භික්ඛු මූලාය පටිකස්සිතබ්බො. පටිච්ඡන්නානඤ්චස්ස ආපත්තීනං පුරිමාය ආපත්තියා සමොධානපරිවාසො දාතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "3. මහණෙනි, මෙහි මහණ තෙමේ පිරිවෙස් පුරන්නේ ඒ අතර බොහෝ සඟවෙසෙස් ඇවැත් ඇවැද පිළිසන් කොට සිවුරු හැර යයි. හෙතෙමේ නැවත උපසපන් වූයේ ඒ ඇවැත් නො වසයි. ඒ මහණ තෙමේ මුල් ඇවැතට ඇදිය යුතු. ඒ මහණහට පළමු ඇවත සමග පිළිසන් ඇවැත්නට සමෝධාන පරිවාසය දිය යුතු,"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "4",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "4. ඉධ පන භික්ඛවෙ, භික්ඛු පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජිත්වා පටිච්ඡාදෙත්වා විබ්භමති. සො පුන උපසම්පන්නො තා ආපත්තියො ඡාදෙති. සො භික්ඛු මූලායපටිකස්සිතබ්බො. යථාපටිච්ඡන්නානඤ්චස්ස ආපත්තීනං පුරිමාය ආපත්තියා සමොධානපරිවාසො දාතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "4. මහණෙනි, මෙහි මහණ තෙමේ පිරිවෙස් පුරන්නේ ඒ අතර බොහෝ සඟවෙසෙස් ඇවැත් ඇවැද පිළිසන් කොට සිවුරු හැර යයි. හෙතෙමේ නැවත උපසපන් වූයේ ඒ ඇවැත් සඟවයි. ඒ මහණ තෙමේ මුල් ඇවැතට ඇද්ද යුතු. ඒ මහණහට පළමු ඇවැත සමග පිළිසන් ඇවැත්නට සමෝධානපරිවාසය දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "173"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "173",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjati. Tassa honti āpattiyo paṭicchannāyopi appaṭicchannāyopi. So vibbhamitvā puna upasampanno yā āpattiyo pubbe chādesi tā āpattiyo pacchā nacchādeti; yā āpattiyo pubbe nacchādesi tā āpattiyo pacchā nacchādeti. So bhikkhu mūlāya paṭikassitabbo. Yathāpaṭicchannānañcassa āpattīnaṃ purimāya āpattiyā samodhānaparivāso dātabbo."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjati. Tassa honti āpattiyo paṭicchannāyopi appaṭicchannāyopi. So vibbhamitvā puna upasampanno yā āpattiyo pubbe chādesi tā āpattiyo pacchā nacchādeti; yā āpattiyo pubbe nacchādesi tā āpattiyo pacchā chādeti. So bhikkhu mūlāya paṭikassitabbo. Yathāpaṭicchannānañcassa āpattīnaṃ purimāya āpattiyā samodhānaparivāso dātabbo."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjati. Tassa honti āpattiyo paṭicchannāyopi appaṭicchannāyopi. So vibbhamitvā puna upasampanno yā āpattiyo pubbe chādesi tā āpattiyo pacchā chādeti; yā āpattiyo pubbe nacchādesi tā āpattiyo pacchā nacchādeti. So bhikkhu mūlāya paṭikassitabbo. Yathāpaṭicchannānañcassa āpattīnaṃ purimāya āpattiyā samodhānaparivāso dātabbo."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjati. Tassa honti āpattiyo paṭicchannāyopi appaṭicchannāyopi. So vibbhamitvā puna upasampanno yā āpattiyo pubbe chādesi tā āpattiyo pacchā chādeti; yā āpattiyo pubbe nacchādesi tā āpattiyo pacchā chādeti. So bhikkhu mūlāya paṭikassitabbo. Yathāpaṭicchannānañcassa āpattīnaṃ purimāya āpattiyā samodhānaparivāso dātabbo."
+       ]
+      ]
+     ],
+     "pts": [
+      "2.0066"
+     ]
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "5",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "5. ඉධ පන භික්ඛවෙ භික්ඛු පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති. තස්ස හොන්ති ආපත්තියො පටිච්ඡන්නායො’පි අපටිච්ඡන්නායො’පි. සො විබ්භමිත්වා පුන උපසම්පන්නො යා ආපත්තියො පුබ්බෙ ඡාදෙසි, තා ආපත්තියො පච්ඡා නච්ඡාදෙති. යා ආපත්තියො පුබ්බෙ නච්ඡාදෙසි, තා ආපත්තියො පච්ඡා නච්ඡාදෙති. සො භික්ඛු මූලායපටිකස්සිතබ්බො. යථාපටිච්ඡන්නානඤ්චස්ස ආපත්තීනං පුරිමාය ආපත්තියා සමොධානපරිවාසො දාතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "5. මහණෙනි, මෙහි මහණ තෙමේ පිරිවෙස් පුරන්නේ ඒ අතර බොහෝ සඟවෙසෙස් ඇවැත් අවදී. ඒ මහණහට පිළිසන් වූ ද පිළිසන් නො වූ ද ඇවැත් වේ. හෙතෙමේ සිවුරු හැර නැවත උපසපන් වූයේ පෙර සැඟෙවූ ඇවැත් පසු ව නො සඟවයි. පළමු නො සැඟෙ වූ ඇවැත් පසුව ද නො සඟවයි. ඒ මහණ තෙමේ මුල් ඇවැතට ඇද්ද යුතු. ඒ මහණහට පළමු ඇවත සමඟ පිළිසන් ඇවැත්නට සමෝධාන පරිවාසය දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "6",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "6. ඉධ පන භික්ඛවෙ, භික්ඛු පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති. තස්ස හොන්ති ආපත්තියො පටිච්ඡන්නායො’පි අපටිච්ඡන්නායො’පි. සො විබ්භමිත්වා පුන උපසම්පන්නො යා ආපත්තියො පුබ්බෙ ඡාදෙසි, තා ආපත්තියො පච්ඡා නච්ඡාදෙති. යා ආපත්තියො පුබ්බෙ නච්ඡාදෙසි, තා ආපත්තියො පච්ඡා ඡාදෙති. සො භික්ඛු මූලාය පටිකස්සිතබ්බො. යථාපටිච්ඡන්නානඤ්චස්ස ආපත්තීනං පුරිමාය ආපත්තියා සමොධානපරිවාසො දාතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "6. මහණෙනි, මෙහි මහණ තෙම් පිරිවෙස් පුරන්නේ ඒ අතර බොහෝ සඟවෙසෙස් ඇවැත් අවදී. ඒ මහණහට පිළිසන් වූ ද පිළිසන් නො වූ ද ඇවැත් වෙයි. හෙතෙමේ සිවුරු හැර නැවත උපසපන් වූයේ පළමු සැඟෙවූ ඇවැත් පසු ව නො සඟවයි. පළමු නො සැඟෙවූ ඇවැත් පසු ව සඟවයි. ඒ මහණතෙම මුල් ඇවැතට ඇදිය යුතු. ඒ මහණහට පළමු ඇවැත සමග පිළිසන් ඇවැතුන්ට සමෝධාන පරිවාසය දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "7",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "7. ඉධ පන භික්ඛවෙ, භික්ඛු පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති. තස්ස හොන්ති ආපත්තියො පටිච්ඡන්නායො’පි අපටිච්ඡන්නායො’පි. සො විබ්භමිත්වා පුන උපසම්පන්නො යා ආපත්තියො පුබ්බෙ ඡාදෙසි, තා ආපත්තියො පච්ඡා ඡාදෙති. යා ආපත්තියො පුබ්බෙ නච්ඡාදෙසි තා ආපත්තියො පච්ඡා නච්ඡාදෙති. සො භික්ඛු මූලායපටිකස්සිතබ්බො. යථාපටිච්ඡන්නානඤ්චස්ස ආපත්තීනං පුරිමාය ආපත්තියා සමොධානපරිවාසො දාතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "7. මහණෙනි, මෙහි මහණ තෙමේ පිරිවෙස් පුරන්නේ ඒ අතර බොහෝ සඟවෙසෙස් ඇවැත් අවදී. ඒ මහණහුගේ පිළිසන් වූ ද පිළිසන් නො වූ ද ඇවැත් වෙයි. ඒ මහණ තෙමේ සිවුරු හැර නැවත උපසපන් වූයේ පෙර සැඟෙවූ ඇවැත් පසුවත් සඟවයි. පෙර නො සැඟෙවූ ඇවැත් පසුවත් නො සඟවයි. ඒ මහණ තෙමේ මුල් ඇවැතට ඇද්ද යුතු. ඒ මහණහට මුල් ඇවත සමග පිළිසන් ඇවැත්නට සමෝධානපරිවාසය දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "8",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "8. ඉධ පන භික්ඛවෙ, භික්ඛු පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති. තස්ස හොන්ති ආපත්තියො පටිච්ඡන්නායො’පි අපටිච්ඡන්නායො’පි. සො විබ්භමිත්වා පුන උපසම්පන්නො යා ආපත්තියො පුබ්බෙ ඡාදෙසි තා ආපත්තියො පච්ඡා ඡාදෙති. යා ආපත්තියො පුබ්බෙ නච්ඡාදෙසි, තා ආපත්තියො පච්ඡා ඡාදෙති. සො භික්ඛු මූලාය පටිකස්සිතබ්බො. යථාපටිච්ඡන්නානඤ්චස්ස ආපත්තීනං පුරිමාය ආපත්තියා සමොධානපරිවාසො දාතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "8. මහණෙනි, මෙහි මහණ තෙමේ පිරිවෙස් පුරන්නේ, ඒ අතර බොහෝ සඟවෙසෙස් ඇවැත් අවදියි. ඒ මහණහුගේ පිළිසන් වූ ද පිළිසන් නො වූ ද ඇවැත් වෙයි. ඒ මහණ තෙම සිවුරු හැර නැවත උපසපන් වූයේ පෙර සැඟෙවූ ඇවැත් පසුව සඟවයි. පළමු නො සැඟෙවූ ඇවැත් පසු ව සඟවයි. ඒ මහණ තෙමේ මුල් ඇවතට ඇද්ද යුතු. ඒ මහණහට පළමු ඇවැත සමග පිළිසන් ඇවැතුන්ට සමෝධානපරිවාසය දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "174"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "174",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjati. Ekaccā āpattiyo jānāti, ekaccā āpattiyo na jānāti. Yā āpattiyo jānāti tā āpattiyo chādeti; yā āpattiyo na jānāti tā āpattiyo nacchādeti. So vibbhamitvā puna upasampanno yā āpattiyo pubbe jānitvā chādesi tā āpattiyo pacchā jānitvā nacchādeti; yā āpattiyo pubbe ajānitvā nacchādesi tā āpattiyo pacchā jānitvā nacchādeti. So bhikkhu mūlāya paṭikassitabbo. Yathāpaṭicchannānañcassa āpattīnaṃ purimāya āpattiyā samodhānaparivāso dātabbo."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjati. Ekaccā āpattiyo jānāti, ekaccā āpattiyo na jānāti. Yā āpattiyo jānāti tā āpattiyo chādeti; yā āpattiyo na jānāti tā āpattiyo nacchādeti. So vibbhamitvā puna upasampanno yā āpattiyo pubbe jānitvā chādesi tā āpattiyo pacchā jānitvā nacchādeti; yā āpattiyo pubbe ajānitvā nacchādesi tā āpattiyo pacchā jānitvā chādeti. So bhikkhu mūlāya paṭikassitabbo. Yathāpaṭicchannānañcassa āpattīnaṃ purimāya āpattiyā samodhānaparivāso dātabbo."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjati. Ekaccā āpattiyo jānāti, ekaccā āpattiyo na jānāti. Yā āpattiyo jānāti tā āpattiyo chādeti; yā āpattiyo na jānāti tā āpattiyo nacchādeti. So vibbhamitvā puna upasampanno yā āpattiyo pubbe jānitvā chādesi tā āpattiyo pacchā jānitvā chādeti; yā āpattiyo pubbe ajānitvā nacchādesi tā āpattiyo pacchā jānitvā nacchādeti. So bhikkhu mūlāya paṭikassitabbo. Yathāpaṭicchannānañcassa āpattīnaṃ purimāya āpattiyā samodhānaparivāso dātabbo."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjati. Ekaccā āpattiyo jānāti, ekaccā āpattiyo na jānāti. Yā āpattiyo jānāti tā āpattiyo chādeti, yā āpattiyo na jānāti tā āpattiyo nacchādeti. So vibbhamitvā puna upasampanno yā āpattiyo pubbe jānitvā chādesi tā āpattiyo pacchā jānitvā chādeti; yā āpattiyo pubbe ajānitvā nacchādesi tā āpattiyo pacchā jānitvā chādeti. So bhikkhu mūlāya paṭikassitabbo. Yathāpaṭicchannānañcassa āpattīnaṃ purimāya āpattiyā samodhānaparivāso dātabbo."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "9",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "9. ඉධ පන භික්ඛවෙ, භික්ඛු පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති. එකච්චා ආපත්තියො ජානාති, එකච්චා ආපත්තියො න ජානාති. යා ආපත්තියො ජානාති තා ආපත්තියො ඡාදෙති. යා ආපත්තියො න ජානාති, තා ආපත්තියො නච්ඡාදෙති. සො විබ්භමිත්වා පුන උපසම්පන්නො යා ආපත්තියො පුබ්බෙ ජානිත්වා ඡාදෙසි, තා ආපත්තියො පච්ඡා ජානිත්වා නච්ඡාදෙති. යා ආපත්තියො පුබ්බෙ අජානිත්වා නච්ඡාදෙසි තා ආපත්තියො පච්ඡා ජානිත්වා නච්ඡාදෙති. සො භික්ඛු මූලාය පටිකස්සිතබ්බො. යථාපටිච්ඡන්නානඤ්චස්ස ආපත්තීනං පුරිමාය ආපත්තියා සමොධානපරිවාසො දාතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "9. මහණෙනි, මෙහි මහණ තෙමේ පිරිවෙස් පුරන්නේ ඒ අතර බොහෝ සඟවෙසෙස් ඇවැත් අවදියි. ඇතැම් ඇවැත් දනියි. ඇතැම් ඇවැත් නො දනියි. යම් ඇවැත් දනී ද, ඒ ඇවැත් සඟවයි. යම් ඇවැත් නො දනී ද ඒ ඇවැත් නො සඟවයි. ඒ මහණ සිවුරු හැර නැවත උපසපන් වූයේ පළමු දැන සැඟෙවූ ඇවැත් පසු ව දැන නො සඟවයි. පළමු නො දැන නො සැඟවූ ඇවැත් පසුව දැන නො සඟවයි. ඒ මහණ තෙමේ මුල් ඇවැතට ඇද්ද යුතු. ඒ මහණහට පළමු ඇවත සමග පිළිසන් ඇවැතුන්ට සමෝධානපරිවාසය දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "10",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "10. ඉධ පන භික්ඛවෙ, භික්ඛු පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති. එකච්චා ආපත්තියො ජානාති, එකච්චා ආපත්තියො න ජානාති. යා ආපත්තියො ජානාති, තා ආපත්තියො ඡාදෙති. යා ආපත්තියො න ජානාති, තා ආපත්තියො නච්ඡාදෙති. සො විබ්භමිත්වා පුන උපසම්පන්නො යා ආපත්තියො පුබ්බෙ ජානිත්වා ඡාදෙසි, තා ආපත්තියො පච්ඡා ජානිත්වා නච්ඡාදෙති. යා ආපත්තියො පුබ්බෙ අජානිත්වා නච්ඡාදෙසි, තා ආපත්තියො පච්ඡා ජානිත්වා ඡාදෙති. සො භික්ඛු මූලාය පටිකස්සිතබ්බො. යථාපටිච්ඡන්නානඤ්චස්ස ආපත්තීනං පුරිමාය ආපත්තියා සමොධානපරිවාසො දාතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "10. මහණෙනි, මෙහි මහණ තෙම පිරිවෙස් පුරන්නේ ඒ අතර බොහෝ සඟවෙසෙස් ඇවැත්නට පැමිණෙයි. ඇතැම් ඇවැත් දනියි. ඇතැම් ඇවැත් නො දනියි. යම් ඇවැත් දනියි ද, ඒ ඇවැත් වසයි. යම් ඇවැත් නො දනී ද, ඒ ඇවැත් නො වසයි. ඒ මහණ තෙමේ සිවුරු හැර නැවත උපසපන් වූයේ, පෙර දැන සැඟෙවූ ඇවැත් පසු ව දැන නො සඟවයි. පෙර නො දැන නො සැඟෙවූ ඇවැත් පසු ව දැන සඟවයි. ඒ මහණ තෙමේ මුල් ඇවැතට ඇද්ද යුතු. ඒ මහණහට මුල් ඇවත සමග පිළියන් ඇවැතුන්ට සමෝධාන පිරිවෙස දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "11",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "11. ඉධ පන භික්ඛවෙ, භික්ඛු පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති. එකච්චා ආපත්තියො ජානාති. එකච්චා ආපත්තියො න ජානාති. යා ආපත්තියො ජානාති, තා ආපත්තියො ඡාදෙති. යා ආපත්තියො න ජානාති, තා ආපත්තියො නච්ඡාදෙති. සො විබ්භමිත්වා පුන උපසම්පන්නො යා ආපත්තියො පුබ්බෙ ජානිත්වා ඡාදෙසි, තා ආපත්තියො පච්ඡා ජානිත්වා ඡාදෙති. යා ආපත්තියො පුබ්බෙ අජානිත්වා නච්ඡාදෙසි තා ආපත්තියො පච්ඡා ජානිත්වා නච්ඡාදෙති. සො භික්ඛු මූලාය පටිකස්සිතබ්බො. යථාපටිච්ඡන්නානඤ්චස්ස ආපත්තීනං පුරිමාය ආපත්තියා සමොධානපරිවාසො දාතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "11. මහණෙනි, මෙහි මහණ තෙමේ පිරිවෙස් පුරන්නේ ඒ අතර බොහෝ සඟවෙසෙස් ඇවැත් අවදියි. ඇතැම් ඇවැත් දනියි. ඇතැම් ඇවැත් නො දැනියි. යම් ඇවැත් දනියි ද ඒ ඇවැත් සඟවයි. යම් ඇවැත් නො දනී ද, ඒ ඇවැත් නො සඟවයි. ඒ මහණ තෙමේ ශාසනයෙන් ච්‍යුත ව නැවත උපසපන් වූයේ පළමු දැන සැඟ වූ ඒ ඇවැත් පසුව දැන ද සඟවයි. පළමු නො දැන නො සැඟෙවූ ඇවැත් පසු ව දැන නො සඟවයි. ඒ මහණ තෙමේ මුල් ඇවැතට ඇද්ද යුතු. ඒ මහණහට මුල් ඇවත සමග පිළිසන් ඇවැතුන්ට සමෝධානපරිවාසය දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "12",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "12. ඉධ පන භික්ඛවෙ භික්ඛු පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති. එකච්චා ආපත්තියො ජානාති, එකච්චා ආපත්තියො න ජානාති. යා ආපත්තියො ජානාති තා ආපත්තියො ඡාදෙති. යා ආපත්තියො න ජානාති, තා ආපත්තියො නච්ඡාදෙති. සො විබ්භමිත්වා පුන උපසම්පන්නො යා ආපත්තියො පුබ්බෙ ජානිත්වා ඡාදෙසි, තා ආපත්තියො පච්ඡා ජානිත්වා ඡාදෙති. යා ආපත්තියො පුබ්බෙ අජානිත්වා නච්ඡාදෙසි, තා ආපත්තියො පච්ඡා ජානිත්වා ඡාදෙති. සො භික්ඛු මූලාය පටිකස්සිතබ්බො. යථාපටිච්ඡන්නානඤ්චස්ස ආපත්තීනං පුරිමාය ආපත්තියා සමොධානපරිවාසො දාතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "12. මහණෙනි, මෙහි මහණ තෙමේ පිරිවෙස් පුරන්නේ ඒ අතර බොහෝ සඟවෙසෙස් ඇවැත් අවදියි. ඇතැම් ඇවැත් දනියි. ඇතැම් ඇවැත් නො දනියි. යම් ඇවැත් දනියි ද, ඒ ඇවැත් සඟවයි. යම් ඇවැත් නො දනියි ද, ඒ ඇවැත් නො සඟවයි. ඒ මහණ තෙමේ සිවුරු හැර නැවත උපසපන් වූයේ, පළමු දැන සැඟෙවූ ඇවැත් පසු ව දැන සඟවයි. පළමු නො දැන නො සැඟෙවූ ඇවැත් පසු ව දැන සඟවයි. ඒ මහණ තෙමේ මුල් ඇවැතට ඇද්ද යුතු. ඒ මහණහට පළමු ඇවත සමග පිළිසන් ඇවැතුන්ට සමෝධානපරිවාසය දියයුතු."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "175"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "175",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjati. Ekaccā āpattiyo sarati, ekaccā āpattiyo nassarati. Yā āpattiyo sarati tā āpattiyo chādeti; yā āpattiyo nassarati tā āpattiyo nacchādeti. So vibbhamitvā puna upasampanno yā āpattiyo pubbe saritvā chādesi tā āpattiyo pacchā saritvā nacchādeti; yā āpattiyo pubbe assaritvā nacchādesi tā āpattiyo pacchā saritvā nacchādeti. So bhikkhu mūlāya paṭikassitabbo. Yathāpaṭicchannānañcassa āpattīnaṃ purimāya āpattiyā samodhānaparivāso dātabbo."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjati. Ekaccā āpattiyo sarati, ekaccā āpattiyo nassarati. Yā āpattiyo sarati tā āpattiyo chādeti; yā āpattiyo nassarati tā āpattiyo nacchādeti. So vibbhamitvā puna upasampanno yā āpattiyo pubbe saritvā chādesi tā āpattiyo pacchā saritvā nacchādeti; yā āpattiyo pubbe assaritvā nacchādesi tā āpattiyo pacchā saritvā chādeti. So bhikkhu mūlāya paṭikassitabbo. Yathāpaṭicchannānañcassa āpattīnaṃ purimāya āpattiyā samodhānaparivāso dātabbo."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjati. Ekaccā āpattiyo sarati, ekaccā āpattiyo nassarati. Yā āpattiyo sarati tā āpattiyo chādeti; yā āpattiyo nassarati tā āpattiyo nacchādeti. So vibbhamitvā puna upasampanno yā āpattiyo pubbe saritvā chādesi tā āpattiyo pacchā saritvā chādeti; yā āpattiyo pubbe assaritvā nacchādesi tā āpattiyo pacchā saritvā nacchādeti. So bhikkhu mūlāya paṭikassitabbo. Yathāpaṭicchannānañcassa āpattīnaṃ purimāya āpattiyā samodhānaparivāso dātabbo."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjati. Ekaccā āpattiyo sarati, ekaccā āpattiyo nassarati. Yā āpattiyo sarati tā āpattiyo chādeti; yā āpattiyo nassarati tā āpattiyo nacchādeti. So vibbhamitvā puna upasampanno yā āpattiyo pubbe saritvā chādesi tā āpattiyo pacchā saritvā chādeti; yā āpattiyo pubbe assaritvā nacchādesi tā āpattiyo pacchā saritvā chādeti. So bhikkhu mūlāya paṭikassitabbo. Yathāpaṭicchannānañcassa āpattīnaṃ purimāya āpattiyā samodhānaparivāso dātabbo."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "13",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "13. ඉධ පන, භික්ඛවෙ භික්ඛු පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති. එකච්චා ආපත්තියො සරති. එකච්චා ආපත්තියො නස්සරති. යා ආපත්තියො සරති, තා ආපත්තියො ඡාදෙති. යා ආපත්තියො නස්සරති, තා ආපත්තියො නච්ඡාදෙති. සො විබ්භමිත්වා පුන උපසම්පන්නො යා ආපත්තියො පුබ්බෙ සරිත්වා ඡාදෙසි, තා ආපත්තියො පච්ඡා සරිත්වා නච්ඡාදෙති. යා ආපත්තියො පුබ්බෙ අස්සරිත්වා නච්ඡාදෙසි, තා ආපත්තියො පච්ඡා සරිත්වා නච්ඡාදෙති. සො භික්ඛු මූලායපටිකස්සිතබ්බො. යථාපටිච්ඡන්නානඤ්චස්ස ආපත්තීනං පුරිමාය ආපත්තියා සමොධානපරිවාසො දාතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "13. මහණෙනි, මෙහි මහණෙක් පිරිවෙස් පුරන්නේ ඒ අතර බොහෝ සඟවෙසෙස් ඇවැත් අවදියි. (ඔවුන් අතරින්) ඇතැම් ඇවැත් සිහි කරයි. ඇතැම් ඇවැත් සිහි නො කරයි. යම් ඇවැත් සිහි කරයි ද, ඒ ඇවැත් සඟවයි. යම් ඇවැත් සිහි නො කරයි ද, ඒ ඇවැත් නො සඟවයි. ඒ මහණතෙම සිවුරු හැර නැවත උපසපන් වූයේ පෙර සිහි කොට සැඟවූ ඇවැත් පසු ව සිහි කොට නො සඟවයි. පෙර සිහි නො කොට නො සැඟවූ ඇවැත් පසු ව සිහි කොට නො සඟවයි. ඒ මහණ තෙම මුල් ඇවැතට ඇද්ද යුතු. ඒ මහණහට පළමු ඇවැත සමග පිළිසන් ඇවැත් පමණින් සමෝධාන පිරිවෙස ද දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "14",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "14. ඉධ පන භික්ඛවෙ භික්ඛු පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති. එකච්චා ආපත්තියො සරති. එකච්චා ආපත්තියො නස්සරති. යා ආපත්තියො සරති, තා ආපත්තියො ඡාදෙති. යා ආපත්තියො නස්සරති, තා ආපත්තියො නච්ඡාදෙති. සො විබ්භමිත්වා පුන උපසම්පන්නො යා ආපත්තියො පුබ්බෙ සරිත්වා ඡාදෙසි, තා ආපත්තියො පච්ඡා සරිත්වා නච්ඡාදෙති. යා ආපත්තියො පුබ්බෙ අස්සරිත්වා නච්ඡාදෙසි, තා ආපත්තියො පච්ඡා සරිත්වා ඡාදෙති. සො භික්ඛු මූලායපටිකස්සිතබ්බො. යථාපටිච්ඡන්නානඤ්චස්ස ආපත්තීනං පුරිමාය ආපත්තියා සමොධානපරිවාසො දාතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "14. මහණෙනි, මෙහි මහණෙක් පිරිවෙස් පුරන්නේ ඒ අතර බොහෝ සඟවෙසස් ඇවැත් අවදියි. ඇතැම් ඇවැත් සිහි කරයි. ඇතැම් ඇවැත් සිහි නො කරයි. යම් ඇවැත් සිහි කරයි ද, ඒ ඇවැත් සඟවයි. යම් ඇවැත් සිහි නො කරයි ද, ඒ ඇවැත් නො සඟවයි. ඒ මහණ තෙමේ සිවුරු හැර නැවත උපසපන් වූයේ පෙර සිහි කොට සැඟවූ ඇවැත් පසු ව සිහි කොට නො සඟවයි. පෙර සිහි නො කොට නො සැඟවූ ඇවැත් පසු ව සිහි කොට සඟවයි. ඒ මහණ තෙමේ මූලායපටිකස්සනය කළයුතු වේ. ඒ මහණහට පළමු ඇවත සමග පිළිසන් ඇවැත් පමණින් සමෝධාන පරිවාසය ද දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "15",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "15. ඉධ පන භික්ඛවෙ භික්ඛු පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති. එකච්චා ආපත්තියො සරති එකච්චා ආපත්තියො නස්සරති. යා ආපත්තියො සරති, තා ආපත්තියො ඡාදෙති. යා ආපත්තියො නස්සරති, තා ආපත්තියො නච්ඡාදෙති. සො විබ්භමිත්වා පුන උපසම්පන්නො යා ආපත්තියො පුබ්බෙ සරිත්වා ඡාදෙසි, තා ආපත්තියො පච්ඡා සරිත්වා ඡාදෙති. යා ආපත්තියො පුබ්බෙ අස්සරිත්වා නච්ඡාදෙසි. තා ආපත්තියො පච්ඡා සරිත්වා නච්ඡාදෙති. සො භික්ඛු මූලායපටිකස්සිතබ්බො. යථාපටිච්ඡන්නානඤ්චස්ස ආපත්තීනං පුරිමාය ආපත්තියා සමොධානපරිවාසො දාතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "15. මහණෙනි, මෙහි මහණෙක් පිරිවෙස් පුරන්නේ ඒ අතර බොහෝ සඟවෙසෙස් ඇවැත් අවදියි. ඇතැම් ඇවැත් සිහි කරයි. ඇතැම් ඇවැත් සිහි නො කරයි. යම් ඇවැත් සිහි කරයි ද, ඒ ඇවැත් සඟවයි. යම් ඇවැත් සිහි නො කරයි ද, ඒ ඇවැත් නො සඟවයි. ඒ මහණ තෙමේ සිවුරු හැර නැවත උපසපන් වූයේ පෙර සිහි කොට සැඟවූ ඇවැත් පසු ව සිහි කොට සඟවයි. පෙර සිහි නො කොට නො සැඟවු ඇවැත් පසු ව සිහි කොට නො සඟවයි. ඒ මහණ තෙමේ මුල් ඇවැතට ඇද්ද යුතු. ඒ මහණහට පළමු ඇවත සමග පිළිසන් ඇවැත් පමණින් සමෝධාන පරිවයාසය ද දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "16",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "16. ඉධ පන භික්ඛවෙ භික්ඛු පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති. එකච්චා ආපත්තියො සරති. එකච්චා ආපත්තියො නස්සරති. යා ආපත්තියො සරති, තා ආපත්තියො ඡාදෙති. යා ආපත්තියො නස්සරති, තා ආපත්තියො නච්ඡාදෙති. සො විබ්භමිත්වා පුන උපසම්පන්නො යා ආපත්තියො පුබ්බෙ සරිත්වා ඡාදෙසි, තා ආපත්තියො පච්ඡා සරිත්වා ඡාදෙති. යා ආපත්තියො පුබ්බෙ අසරිත්වා නච්ඡාදෙසි, තා ආපත්තියො පච්ඡා සරිත්වා ඡාදෙති. සො භික්ඛු මූලායපටිකස්සිතබ්බො. යථාපටිච්ඡන්නානඤ්චස්ස ආපත්තීනං පුරිමාය ආපත්තියා සමොධානපරිවාසො දාතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "16. මහණෙනි, මෙහි මහණෙක් පිරිවෙස් පුරන්නේ ඒ අතර බොහෝ සඟවෙසෙස් ඇවැත් අවදියි. ඇතැම් ඇවැත් සිහි කරයි. ඇතැම් ඇවැත් සිහි නො කරයි. යම් ඇවැත් සිහි කරයි ද, ඒ ඇවැත් නො සහවයි. ඒ මහණ තෙමේ සිවුරු හැර නැවත උපසපන් වූයේ පෙර සිහි කොට සැඟවු ඇවැත් පසු ව සිහි කොට සඟවයි. පෙර සිහි නො කොට නො සැඟවූ ඇවැත් පසු ව සිහි කොට සඟවයි. ඒ මහණ තෙමේ මුල් ඇවතට ඇද්ද යුතු. ඒ මහණහට පළමු ඇවත සමග පිළිසන් ඇවැත් පමණින් සමෝධාන පිරිවෙස ද දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "176"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "176",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjati. Ekaccāsu āpattīsu nibbematiko, ekaccāsu āpattīsu vematiko. Yāsu āpattīsu nibbematiko tā āpattiyo chādeti; yāsu āpattīsu vematiko tā āpattiyo nacchādeti. So vibbhamitvā puna upasampanno yā āpattiyo pubbe nibbematiko chādesi tā āpattiyo pacchā nibbematiko nacchādeti; yā āpattiyo pubbe vematiko nacchādesi tā āpattiyo pacchā nibbematiko nacchādeti. So bhikkhu mūlāya paṭikassitabbo. Yathāpaṭicchannānañcassa āpattīnaṃ purimāya āpattiyā samodhānaparivāso dātabbo."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjati. Ekaccāsu āpattīsu nibbematiko, ekaccāsu āpattīsu vematiko. Yāsu āpattīsu nibbematiko tā āpattiyo chādeti; yāsu āpattīsu vematiko tā āpattiyo nacchādeti. So vibbhamitvā puna upasampanno yā āpattiyo pubbe nibbematiko chādesi tā āpattiyo pacchā nibbematiko nacchādeti; yā āpattiyo pubbe vematiko nacchādesi tā āpattiyo pacchā nibbematiko chādeti. So bhikkhu mūlāya paṭikassitabbo. Yathāpaṭicchannānañcassa āpattīnaṃ purimāya āpattiyā samodhānaparivāso dātabbo."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjati. Ekaccāsu āpattīsu nibbematiko, ekaccāsu āpattīsu vematiko. Yāsu āpattīsu nibbematiko tā āpattiyo chādeti; yāsu āpattīsu vematiko tā āpattiyo nacchādeti. So vibbhamitvā puna upasampanno yā āpattiyo pubbe nibbematiko chādesi tā āpattiyo pacchā nibbematiko chādeti; yā āpattiyo pubbe vematiko nacchādesi tā āpattiyo pacchā nibbematiko nacchādeti. So bhikkhu mūlāya paṭikassitabbo. Yathāpaṭicchannānañcassa āpattīnaṃ purimāya āpattiyā samodhānaparivāso dātabbo."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjati. Ekaccāsu āpattīsu nibbematiko, ekaccāsu āpattīsu vematiko. Yāsu āpattīsu nibbematiko tā āpattiyo chādeti; yāsu āpattīsu vematiko tā āpattiyo nacchādeti. So vibbhamitvā (so bhikkhu vibbhamitvā (ka.)) puna upasampanno yā āpattiyo pubbe nibbematiko chādesi tā āpattiyo pacchā nibbematiko chādeti; yā āpattiyo pubbe vematiko nacchādesi tā āpattiyo pacchā nibbematiko chādeti. So bhikkhu mūlāya paṭikassitabbo. Yathāpaṭicchannānañcassa āpattīnaṃ purimāya āpattiyā samodhānaparivāso dātabbo."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "17",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "17. ඉධ පන භික්ඛවෙ භික්ඛු පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති. එකච්චාසු ආපත්තීසු නිබ්බෙමතිකො. එකච්චාසු ආපත්තීසු වෙමතිකො. යාසු ආපත්තීසු නිබ්බෙමතිකො තා ආපත්තියො ඡාදෙති. යාසු ආපත්තීසු වෙමතිකො, තා ආපත්තියො නච්ඡාදෙති. සො විබ්භමිත්වා පුන උපසම්පන්නො යා ආපත්තියො පුබ්බෙ නිබ්බෙමතිකො ඡාදෙසි, තා ආපත්තියො පච්ඡා නිබ්බෙමතිකො නච්ඡාදෙති. යා ආපත්තියො පුබ්බෙ වෙමතිකො නච්ඡාදෙසි, තා ආපත්තියො පච්ඡා නිබ්බෙමතිකො නච්ඡාදෙති. සො භික්ඛු මූලාය පටිකස්සිතබ්බො. යථාපටිච්ඡන්නානඤ්චස්ස ආපත්තීනං පුරිමාය ආපත්තියා සමොධානපරිවාසො දාතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "17. මහණෙනි, මෙහි මහණෙක් පිරිවෙස් පුරන්නේ ඒ අතර බොහෝ සඟ වෙසෙස් ඇවැත් අවදියි. ඇතැම් ඇවැත්හි විමති නැත්තේ ය. ඇතැම් ඇවැත්හි විමති ඇත්තේ ය. යම් ඇවැත්හි විමති නැත්තේ ද, ඒ ඇවැත් සඟවයි. යම් ඇවැත්හි විමති ඇත්තේ ද, ඒ ඇවැත් නො සඟවයි. මහණ තෙමේ සිවුරු හැර නැවත උපසපන් වූයේ පෙර විමති නැති ව යම් ඇවැත් සැඟවී ද, ඒ ඇවැත් පසු ව විමති නැත්තේ නො සඟවයි. පෙර විමති ඇති ව නො සැඟවූ ඇවත් පසු ව විමති නැති ව නො සඟවයි. ඒ මහණතෙමේ මුල් ඇවැතට ඇද්ද යුතු. ඒ මහණහට පළමු ඇවත සමග පිළිසන් ඇවැත් පමණින් සමෝධානපරිවාසය ද දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "18",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "18. ඉධ පන භික්ඛවෙ භික්ඛු පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති. එකච්චාසු ආපත්තීසු නිබ්බෙමතිකො. එකච්චාසු ආපත්තීසු වෙමතිකො. යාසු ආපත්තීසු නිබ්බෙමතිකො තා ආපත්තියො ඡාදෙති. යාසු ආපත්තීසු වෙමතිකො, තා ආපත්තියො නච්ඡාදෙති. සො විබ්භමිත්වා පුන උපසම්පන්නො යා ආපත්තියො පුබ්බෙ නිබ්බෙමතිකො ඡාදෙසි, තා ආපත්තියො පච්ඡා නිබ්බෙමතිකො නච්ඡාදෙති. යා ආපත්තියො පුබ්බෙ වෙමතිකො නච්ඡාදෙසි, තා ආපත්තියො පච්ඡා නිබ්බෙමතිකො ඡාදෙති. සො භික්ඛු මූලායපටිකස්සිතබ්බො. යථාපටිච්ඡන්නානඤ්චස්ස ආපත්තීනං පුරිමාය ආපත්තියා සමොධානපරිවාසො දාතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "18. මහණෙනි, මෙහි මහණෙක් පිරිවෙස් පුරන්නේ ඒ අතර බොහෝ සඟවෙසෙස් ඇවැත් අවදියි. ඇතැම් ඇවැත්හි විමති නැත්තේ වෙයි. ඇතැම් ඇවැත්හි විමති ඇත්තේ වෙයි. යම් ඇවැත්හි විමති නැත්තේ ද, ඒ ඇවැත් සඟවයි. යම් ඇවැත්හි විමති ඇත්තේ ද, ඒ ඇවැත් නො සඟවයි. ඒ මහණ තෙමේ සිවුරු හැර නැවත උපසපන් වූයේ පෙර විමති නැති ව සැඟවු ඇවැත් පසු ව විමති නැත්තේ නො සඟවයි. පෙර විමති ඇති ව නො සැඟවු ඇවැත් පසු ව විමති නැත්තේ සඟවයි. ඒ මහණ තෙමේ මුල් ඇවැතට ඇද්ද යුතු ඒ මහණහට පළමු ඇවත සමග පිළිසන් ඇවැත් පමණින් සමෝධානපරිවාසය ද දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "19",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "19. ඉධ පන භික්ඛවෙ භික්ඛු පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති. එකච්චාසු ආපත්තීසු නිබ්බෙමතිකො. එකච්චාසු ආපත්තීසු වෙමතිකො. යාසු ආපත්තීසු නිබ්බෙමතිකො තා ආපත්තියො ඡාදෙති. යාසු ආපත්තීසු වෙමතිකො, තා ආපත්තියො නච්ඡාදෙති. සො විබ්භමිත්වා පුන උපසම්පන්නො යා ආපත්තියො පුබ්බෙ නිබ්බෙමතිකො ඡාදෙසි, තා ආපත්තියො පච්ඡා නිබ්බෙමතිකො ඡාදෙති. යා ආපත්තියො පුබ්බෙ වෙමතිකො නච්ඡාදෙසි, තා ආපත්තියො පච්ඡා නිබ්බෙමතිකො නච්ඡාදෙති. සො භික්ඛු මූලායපටිකස්සිතබ්බො. යථාපටිච්ඡන්නානඤ්චස්ස ආපත්තීනං පුරිමාය ආපත්තියා සමොධානපරිවාසො දාතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "19. මහණෙනි, මෙහි මහණෙක් පිරිවෙස් පුරන්නේ ඒ අතර බොහෝ සඟවෙසෙස් ඇවැත් අවදියි. ඇතැම් ඇවැත්හි විමති නැත්තේ ය. ඇතැම් ඇවැත්හි විමති ඇත්තේ ය. යම් ඇවැත්හි විමති නැත්තේ ද, ඒ ඇවැත් සඟවයි. යම් ඇවැත්හි විමති ඇත්තේ ද, ඒ ඇවැත් නො සඟවයි. හෙතෙමේ උපැවිදි ව නැවත උපසපන් වූයේ පෙර විමති නැති ව යම් ඇවැත් සැඟවී ද, පසු ව ඒ ඇවැත් විමති නැති ව සඟවයි. පෙර විමතී ඇති ව යම් ඇවැත් නො සැඟවී ද, පසු ව විමති නැති ව ඒ ඇවැත් නො සඟවයි. ඒ මහණ තෙමේ මුලට ඇද්ද යුතු. ඒ මහණහට පළමු ඇවත සමග පිළිසන් ඇවැත් පමණින් සමෝධාන පිරිවෙස ද දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "20",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "20. ඉධ පන භික්ඛවෙ භික්ඛු පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති. එකච්චාසු ආපත්තීසු නිබ්බෙමතිකො. එකච්චාසු ආපත්තීසු වෙමතිකො. යාසු ආපත්තීසු නිබ්බෙමතිකො, තා ආපත්තියො ඡාදෙති. යාසු ආපත්තීසු වෙමතිකො, තා ආපත්තියො නච්ඡාදෙති. සො විබ්භමිත්වා පුන උපසම්පන්නො යා ආපත්තියො පුබ්බෙ නිබ්බෙමතිකො ඡාදෙසි, තා ආපත්තියො පච්ඡා නිබ්බෙමතිකො ඡාදෙති. යා ආපත්තියො පුබ්බෙ වෙමතිකො නච්ඡාදෙසි, තා ආපත්තියො පච්ඡා නිබ්බෙමතිකො ඡාදෙති. සො භික්ඛු මූලායපටිකස්සිතබ්බො. යථාපටිච්ඡන්නානඤ්චස්ස ආපත්තීනං පුරිමාය ආපත්තියා සමොධානපරිවාසො දාතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "20. මහණෙනි, මෙහි මහණෙක් පිරිවෙස් පුරන්නේ ඒ අතර බොහෝ සඟවෙසෙස් ඇවැත් අවදියි. ඇතැම් ඇවැත්හි විමති නැත්තේ ය. ඇතැම් ඇවැත්හි විමති ඇත්තේ ය. විමති නැති ඇවැත් සඟවයි. විමති ඇති ඇවැත් නො සඟවයි. හෙතෙමේ උපැවිදි ව නැවත උපසපන් වූයේ පෙර විමති නැති ව සැඟවූ ඇවැත් පසු ව ද විමති නැති ව සඟවයි. පෙර විමති ඇති ව නො සැඟවූ ඇවැත් පසු ව විමති නැති ව සඟවයි. ඒ මහණතෙමේ මුලට ඇද්ද යුතු. ඒ මහණහට පළමු ඇවැත සමග පිළිසන් ඇවත් පමණින් සමෝධාන පිරිවෙස ද දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "177"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "177",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjitvā appaṭicchādetvā sāmaṇero hoti…pe… ummattako hoti…pe… khittacitto hoti…pe… vedanāṭṭo hoti…pe… tassa honti āpattiyo paṭicchannāyopi appaṭicchannāyopi (yathā heṭṭhā vitthāritaṃ tathā vitthāretabbaṃ)…pe… ekaccā āpattiyo jānāti, ekaccā āpattiyo na jānāti…pe… ekaccā āpattiyo sarati, ekaccā āpattiyo nassarati…pe… ekaccāsu āpattīsu nibbematiko, ekaccāsu āpattīsu vematiko. Yāsu āpattīsu nibbematiko tā āpattiyo chādeti; yāsu āpattīsu vematiko tā āpattiyo nacchādeti. So vedanāṭṭo hoti. So puna avedanāṭṭo hutvā yā āpattiyo pubbe nibbematiko chādesi tā āpattiyo pacchā nibbematiko nacchādeti; yā āpattiyo pubbe vematiko nacchādesi tā āpattiyo pacchā nibbematiko nacchādeti…pe… yā āpattiyo pubbe nibbematiko chādesi tā āpattiyo pacchā nibbematiko nacchādeti; yā āpattiyo pubbe vematiko nacchādesi tā āpattiyo pacchā nibbematiko chādeti…pe… yā āpattiyo pubbe nibbematiko chādesi tā āpattiyo pacchā nibbematiko chādeti; yā āpattiyo pubbe vematiko nacchādesi tā āpattiyo pacchā nibbematiko nacchādeti…pe… yā āpattiyo pubbe nibbematiko chādesi tā āpattiyo pacchā nibbematiko chādeti; yā āpattiyo pubbe vematiko nacchādesi tā āpattiyo pacchā nibbematiko chādeti. So bhikkhu mūlāya paṭikassitabbo. Yathāpaṭicchannānañcassa āpattīnaṃ purimāya āpattiyā samodhānaparivāso dātabbo."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "[21-40.] ඉධ පන භික්ඛවෙ භික්ඛු පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජිත්වා අපටිච්ඡාදෙත්වා{1} සාමණෙරො හොති -පෙ-. (යථා හෙට්ඨා තථා විත්ථාරෙතබ්බං) (41-60) උම්මත්තකො හොති -පෙ-. (යථා හෙට්ඨා තථා විත්ථාරෙතබ්බං) (61-80) ඛිත්තචිත්තො හොති -පෙ-. (යථා හෙට්ඨා තථා විත්ථාරෙතබ්බං) (81-100) වෙදනට්ටො හොති -පෙ-. (යථා හෙට්ඨා තථා විත්ථාරෙතබ්බං) තස්ස හොන්ති ආපත්තියො පටිච්ඡන්නායොපි අපටිච්ඡන්නායොපි -පෙ-. (යථා හෙට්ඨා තථා විත්ථාරෙතබ්බං) එකච්චා ආපත්තියො ජානාති, එකච්චා ආපත්තියො න ජානාති -පෙ-. එකච්චා ආපත්තියො සරති, එකච්චා ආපත්තියො නස්සරති -පෙ- එකච්චාසු ආපත්තීසු නිබ්බෙමතිකො, එකච්චාසු ආපත්තීසු වෙමතිකො. යාසු ආපත්තීසු නිබ්බෙමතිකො තා ආපත්තියො ඡාදෙති. යාසු ආපත්තීසු වෙමතිකො, තා ආපත්තියො නච්ඡාදෙති. සො වෙදනට්ටො හොති. සො පුන අවෙදනට්ටො හුත්වා යා ආපත්තියො පුබ්බෙ නිබ්බෙමතිකො ඡාදෙසි, තා ආපත්තියො පච්ඡා නිබ්බෙමතිකො නච්ඡාදෙති. යා ආපත්තියො පුබ්බෙ වෙමතිකො නච්ඡාදෙසි, තා ආපත්තියො පච්ඡා නිබ්බෙමතිකො නච්ඡාදෙති. -පෙ- යා ආපත්තියො පුබ්බෙ නිබ්බෙමතිකො ඡාදෙසි, තා ආපත්තියො පච්ඡා නිබ්බෙමතිකො නච්ඡාදෙති. යා ආපත්තියො පුබ්බෙ වෙමතිකො නච්ඡාදෙසි, තා ආපත්තියො පච්ඡා නිබ්බෙමතිකො ඡාදෙති -පෙ- යා ආපත්තියො පුබ්බෙ නිබ්බෙමතිකො ඡාදෙසි, තා ආපත්තියො පච්ඡා නිබ්බෙමතිකො ඡාදෙති. යා ආපත්තියො පුබ්බෙ වෙමතිකො නච්ඡාදෙසි, තා ආපත්තියො පච්ඡා නිබ්බෙමතිකො නච්ඡාදෙති -පෙ- යා ආපත්තියො පුබ්බෙ නිබ්බෙමතිකො ඡාදෙසි, තා ආපත්තියො පච්ඡා නිබ්බෙමතිකො ඡාදෙති. යා ආපත්තියො පුබ්බෙ වෙමතිකො නච්ඡාදෙසි, තා ආපත්තියො පච්ඡා නිබ්බෙමතිකො ඡාදෙති. සො භික්ඛු මූලායපටිකස්සිතබ්බො. යථාපටිච්ඡන්නානඤ්චස්ස ආපත්තීනං පුරිමාය ආපත්තියා සමොධානපරිවාසො දාතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "[21-40.] මහණෙනි, මෙහි මහණෙක් පිරිවෙස් පුරණුයේ ඒ අතර බොහෝ සඟවෙසෙස් ඇවත් ඇවද පිළිසන් නො කොට හෙරණක් වෙයි ... [යට කී පරිදි විස්තර කට යුතු.] [41-60] උමතුවෙක් වෙයි ... [යට කී පරිදි විස්තර කට යුතු.] [61-80] පෙරලුනු සිතැතියෙක් වෙයි ... [යට කී පරිදි විස්තර කට යුතු] [81-100] වේදනායෙන් පෙළෙන්නෙක් වෙයි. ඔහුට පිළිසන් වූ ද, පිළිසන් නො වූ ද ඇවැත් වේ ... [යට කී පරිදි විස්තර කට යුතු...] ඇතැම් ඇවැත් දනී. ඇතැම් ඇවැත් නො දනී ... ඇතැම් ඇවැත් සමරයි. ඇතැම් ඇවැත් නො සමරයි ... ඇතැම් ඇවැත්හි විමති ඇත්තේ වේ. ඇතැම් ඇවැත්හි විමති නැත්තේ වේ. විමති නැති ඇවත් වසයි. විමති ඇති ඇවැත් නො වසයි. හෙතෙමේ වේදනායෙන් පෙළෙන්නෙක් වෙයි. නැවත හෙතෙමේ වේදනායෙන් නො පෙළෙන්නෙක් ව පළමු විමති නැති ව වැසූ ඇවැත් පසු ව විමති නැති ව නො වසයි. පළමු විමති ඇති ව නො වැසූ ඇවැත් පසු ව විමති නැති ව නො වසයි ... පළමු විමති නැති ව වැසූ ඇවැත් පසු ව විමති නැති ව නො වසයි ... පළමු විමති ඇති ව නො වැසූ ඇවැත් පසු ව විමති නැතිව වසයි ... පෙර විමති නැති ව වැසූ ඇවැත් පසු ව විමති නැති ව වසයි. පෙර විමති ඇති ව නො වැසූ ඇවැත් පසු ව විමති නැති ව නො වසයි ... පළමු විමති නැති ව සැඟවූ ඇවැත් පසු ව විමති නැති ව සඟවයි. පළමු විමති ඇති ව නො සැඟවූ ඇවැත් පසු ව විමති නැති ව සඟවයි. ඒ මහණ තෙමේ මුල් ඇවැතට ඇද්ද යුතු. ඒ මහණහට මුල් ඇවත සමග ඇවත් පිළිසන් පමණින් සමෝධාන පිරිවෙස ද දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "178"
+   ],
+   "likeness": [
+    0.46
+   ],
+   "edges": [
+    0.65,
+    0.2
+   ],
+   "cst": [
+    {
+     "label": "178",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu mānattāraho…pe… mānattaṃ caranto…pe… abbhānāraho antarā sambahulā saṅghādisesā āpattiyo āpajjitvā appaṭicchādetvā vibbhamati…pe… (mānattāraho ca mānattacārī ca abbhānāraho ca yathā parivāso vitthārito tathā vitthāretabbo)."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "[101-200.] ඉධ පන භික්ඛවෙ භික්ඛු මානත්තාරහො -පෙ- (අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජිත්වා අපටිච්ඡාදෙත්වා විබ්භමති.) -පෙ-"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "[101-200.] මහණෙනි, මෙහි මහණෙක් මානතට නිසි වූයේ ... [ඒ අතර බොහෝ සඟවෙසෙස් ඇවැත් ඇවද පිළිසන් නො කොට උපැවිදි වෙයි] ..."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "[201-300] ඉධ පන භික්ඛවෙ භික්ඛු මානත්තං චරන්තො -පෙ- (අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජිත්වා අපටිච්ඡාදෙත්වා විබ්භමති.) -පෙ-"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "[201-300.] මහණෙනි, මෙහි මහණෙක් මානත පුරන්නේ ... [ඒ අතර බොහෝ සඟවෙසෙස් ඇවැත් ඇවද පිළිසන්නොකොට උපැවිදි වෙයි.] ..."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "179"
+   ],
+   "likeness": [
+    0.94
+   ],
+   "edges": [
+    1.0,
+    0.75
+   ],
+   "cst": [
+    {
+     "label": "179",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu abbhānāraho antarā sambahulā saṅghādisesā āpattiyo āpajjitvā appaṭicchādetvā sāmaṇero hoti…pe… ummattako hoti…pe… khittacitto hoti…pe… vedanāṭṭo hoti…pe… tassa honti āpattiyo paṭicchannāyopi appaṭicchannāyopi …pe… ekaccā āpattiyo jānāti, ekaccā āpattiyo na jānāti…pe… ekaccā āpattiyo sarati, ekaccā āpattiyo nassarati…pe… ekaccāsu āpattīsu nibbematiko, ekaccāsu āpattīsu vematiko. Yāsu āpattīsu nibbematiko tā āpattiyo chādeti; yāsu āpattīsu vematiko tā āpattiyo nacchādeti. So vedanāṭṭo hoti. So puna avedanāṭṭo hutvā yā āpattiyo pubbe nibbematiko chādesi tā āpattiyo pacchā nibbematiko nacchādeti; yā āpattiyo pubbe vematiko nacchādesi tā āpattiyo pacchā nibbematiko nacchādeti…pe… yā āpattiyo pubbe nibbematiko chādesi tā āpattiyo pacchā nibbematiko nacchādeti; yā āpattiyo pubbe vematiko nacchādesi tā āpattiyo pacchā nibbematiko chādeti…pe… yā āpattiyo pubbe nibbematiko chādesi tā āpattiyo pacchā nibbematiko chādeti; yā āpattiyo pubbe vematiko nacchādesi tā āpattiyo pacchā nibbematiko nacchādeti…pe… yā āpattiyo pubbe nibbematiko chādesi tā āpattiyo pacchā nibbematiko chādeti; yā āpattiyo pubbe vematiko nacchādesi tā āpattiyo pacchā nibbematiko chādeti. So bhikkhu mūlāya paṭikassitabbo. Yathāpaṭicchannānañcassa āpattīnaṃ purimāya āpattiyā samodhānaparivāso dātabbo."
+       ]
+      ],
+      [
+       [
+        "centre",
+        "Samūlāyasamodhānaparivāsacatussataṃ niṭṭhitaṃ."
+       ]
+      ]
+     ],
+     "pts": [
+      "2.0067"
+     ]
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "[301-400.] ඉධ පන භික්ඛවෙ භික්ඛු අබ්භානාරහො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජිත්වා අපටිච්ඡාදෙත්වා විබ්භමති -පෙ- (මානත්තාරහො ච මානත්තචාරී ච අබ්භානාරහො ච යථා පාරිවාසිකො තථා විත්ථාරෙතබ්බා.) ඉධ පන භික්ඛවෙ භික්ඛු අබ්භානාරහො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජිත්වා අපටිච්ඡාදෙත්වා සාමණෙරො හොති -පෙ-. උම්මත්තකො හොති -පෙ-. ඛිත්තචිත්තො හොති -පෙ-. වෙදනට්ටො හොති. -පෙ- තස්ස හොන්ති ආපත්තියො පටිච්ඡන්නායොපි අපටිච්ඡන්නායොපි -පෙ- එකච්චා ආපත්තියො ජානාති, එකච්චා ආපත්තියො න ජානාති -පෙ-. එකච්චා ආපත්තියො සරති, එකච්චා ආපත්තියො නස්සරති. -පෙ- එකච්චාසු ආපත්තීසු නිබ්බෙමතිකො, එකච්චාසු ආපත්තීසු වෙමතිකො. යාසු ආපත්තීසු නිබ්බෙමතිකො තා ආපත්තියො ඡාදෙති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "[301-400.] මහණෙනි, මෙහි මහණෙක් අබ්භාන කර්‍මයට සුදුසු වූයේ ඒ අතර බොහෝ සඟවෙසෙස් ඇවැත් ඇවද පිළිසන් නො කොට උපැවිදි වෙයි ... [මානතට සුදුසු වූවහුත්, මානත පුරන්නාත්, අබ්භානයට සුදුසු වූවහුත් (මුල කී) පිරිවෙස් පුරන්නා මෙන් විතර කට යුතු.] මහණෙනි, මෙහි මහණෙක් අබ්භානයට සුදුසු වූයේ ඒ අතර බොහෝ සඟවෙසෙස් ඇවැත් ඇවද නො පිළිසන් කොට හෙරෙණක් වෙයි. ... උමතු වූවෙක් වෙයි ... පෙරලුනු සිතැත්තෙක් වෙයි ... වේදනායෙන් පෙළෙන්නෙක් වෙයි. ඔහුට පිළිසන් වූ ද නො පිළිසන් වූ ද ඇවැත් වේ ... ඇතැම් ඇවැත් දනී. ඇතැම් ඇවැත් නො දැනී ... ඇතැම් ඇවැත් සමරයි. ඇවැත් නො සමරයි ... ඇතැම් ඇවැත්හි විමති රහිත ය. ඇතැම් ඇවැත්හි විමති සහිත ය. යම් ඇවැත්හි විමති රහිත ද ඒ ඇවැත් සඟවයි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "යාසු ආපත්තීසු වෙමතිකො තා ආපත්තියො නච්ඡාදෙති. සො වෙදනට්ටො හොති. සො පුන අවෙදනට්ටො හුත්වා යා ආපත්තියො පුබ්බෙ නිබ්බෙමතිකො ඡාදෙසි, තා ආපත්තියො පච්ඡා නිබ්බෙමතිකො නච්ඡාදෙති. යා ආපත්තියො පුබ්බෙ වෙමතිකො නච්ඡාදෙසි, තා ආපත්තියො පච්ඡා නිබ්බෙමතිකො නච්ඡාදෙති -පෙ-. යා ආපත්තියො පුබ්බෙ නිබ්බෙමතිකො ඡාදෙසි, තා ආපත්තියො පච්ඡා නිබ්බෙමතිකො නච්ඡාදෙති. යා ආපත්තියො පුබ්බෙ වෙමතිකො නච්ඡාදෙසි, තා ආපත්තියො පච්ඡා නිබ්බෙමතිකො ඡාදෙති -පෙ- යා ආපත්තියො පුබ්බෙ නිබ්බෙමතිකො ඡාදෙසි, තා ආපත්තියො පච්ඡා නිබ්බෙමතිකො ඡාදෙති. යා ආපත්තියො පුබ්බෙ වෙමතිකො නච්ඡාදෙසි, තා ආපත්තියො පච්ඡා නිබ්බෙමතිකො නච්ඡාදෙති -පෙ- යා ආපත්තියො පුබ්බෙ නිබ්බෙමතිකො ඡාදෙසි, තා ආපත්තියො පච්ඡා නිබ්බෙමතිකො ඡාදෙති, යා ආපත්තියො පුබ්බෙ වෙමතිකො නච්ඡාදෙසි, තා ආපත්තියො පච්ඡා නිබ්බෙමතිකො ඡාදෙති. සො භික්ඛු මූලාය පටිකස්සිතබ්බො. යථාපටිච්ඡන්නානඤ්චස්ස ආපත්තීනං පුරිමාය ආපත්තියා සමොධානපරිවාසො දාතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "යම් ඇවැත්හි විමති සහිත ද ඒ ඇවැත් නො සඟවයි. හෙතෙමේ වේදනායෙන් පෙළෙන්නෙක් වේ. නැවත හෙතෙමේ වේදනායෙන් නො පෙළෙන්නෙක් ව පෙර විමති නැති ව සැඟවූ ඇවැත් පසු ව විමති නැති ව නො සඟවයි. පෙර විමති ඇති ව නො සැඟවූ ඇවැත් පසු ව විමති නැති ව නො සඟවයි ... පෙර විමති නැති ව සැඟවූ ඇවැත් පසු ව විමති නැති ව නො සඟවයි. පෙර විමති ඇති ව නො සැඟවූ ඇවැත් පසු ව විමති නැති ව සඟවයි ... පෙර විමති නැති ව වැසූ ඇවැත් පසු ව විමති නැති ව වසයි. පෙර විමති ඇති ව නො වැසූ ඇවැත් පසු ව විමති නැති ව නො වසයි ... පළමු විමති නැති ව වැසූ ඇවැත් පසු ව විමති නැති ව වසයි. පෙර විමති ඇති ව නො වැසූ ඇවැත් පසු ව විමති නැති ව වසයි. ඒ මහණතෙමේ මුල් ඇවතට ඇද්ද යුතු. ඔහුට පළමු ඇවත සමග පිළිසන් ඇවැත් පමණින් සමෝධාන පිරිවෙස ද දිය යුතු යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "මූලායපටිකස්සනචතුස්සතකං නිට්ඨිතං."
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "මූලායපටිකස්සන සිවුසිය නිමි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "180"
+   ],
+   "likeness": [
+    0.27
+   ],
+   "edges": [
+    1.0,
+    0.97
+   ],
+   "cst": [
+    {
+     "label": "180",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjitvā parimāṇā appaṭicchādetvā…pe… aparimāṇā appaṭicchādetvā…pe… ekanāmā appaṭicchādetvā…pe… nānānāmā appaṭicchādetvā…pe… sabhāgā appaṭicchādetvā…pe… visabhāgā appaṭicchādetvā…pe… vavatthitā appaṭicchādetvā…pe… sambhinnā appaṭicchādetvā vibbhamati…pe… (yathā heṭṭhā tathā vitthāretabbaṃ)."
+       ]
+      ],
+      [
+       [
+        "centre",
+        "Parimāṇādivāraaṭṭhakaṃ niṭṭhitaṃ."
+       ]
+      ]
+     ],
+     "pts": [],
+     "title": "7. Parimāṇādivāraaṭṭhakaṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "1. ඉධ පන භික්ඛවෙ භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජිත්වා පරිමාණා{1} අපටිච්ඡාදෙත්වා විබ්භමති -පෙ-"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. මහණෙනි, මෙහි මහණෙක් ප්‍රමාණවත් (=ගණන් ඇති) බොහෝ සඟ වෙසෙස් ඇවැත් ඇවද පිළිසන් නො කොට උපැවිදි වෙයි ..."
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "7. පරිමාණාදි වාරට්ඨකං",
+     "si_title": "7. පරිමාණාදි වාර අට",
+     "si_title_notes": []
+    },
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "2. ඉධ පන භික්ඛවෙ භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජිත්වා අපරිමාණා{2} අපටිච්ඡාදෙත්වා විබ්භමති -පෙ-"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. මහණෙනි, මෙහි මහණෙක් පමණ නැති බොහෝ සඟවෙසෙස් ඇවැත් ඇවද පිළිසන් නො කොට උපැවිදි වෙයි ..."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "3",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "3. ඉධ පන භික්ඛවෙ භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජිත්වා එකනාමා අපටිච්ඡාදෙත්වා විබ්භමති -පෙ-"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "3. මහණෙනි, මෙහි මහණෙක් එක් නම් ඇති බොහෝ සඟවෙසෙස් ඇවැත් ඇවද පිළිසන් නො කොට උපැවිදි වෙයි ..."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "4",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "4. ඉධ පන භික්ඛවෙ භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජිත්වා නානානාමා අපටිච්ඡාදෙත්වා විබ්භමති -පෙ-"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "4. මහණෙනි, මෙහි මහණෙක් වෙන් වෙන් නම් ඇති බොහෝ සඟවෙසෙස් ඇවැත් ඇවද පිළිසන් නො කොට උපැවිදි වෙයි ..."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "5",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "5. ඉධ පන භික්ඛවෙ භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජිත්වා සභාගා අපටිච්ඡාදෙත්වා විබ්භමති -පෙ-"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "5. මහණෙනි, මෙහි මහණෙක් සභාග වූ (= සමාන) බොහෝ සඟවෙසෙස් ඇවැත් ඇවද පිළිසන් නො කොට උපැවිදි වෙයි ..."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "6",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "6. ඉධ පන භික්ඛවෙ භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජිත්වා විසභාගා අපටිච්ඡාදෙත්වා විබ්භමති -පෙ-"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "6. මහණෙනි, මෙහි මහණෙක් විසභාග වූ බොහෝ සඟෙවෙසස් ඇවැත් ඇවද පිළිසන් නො කොට උපැවිදි වෙයි ..."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "7",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "7. ඉධ පන භික්ඛවෙ භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජිත්වා වවත්ථිතා අපටිච්ඡාදෙත්වා විබ්භමති -පෙ-"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "7. මහණෙනි, මෙහි මහණෙක් වෙන් වෙන් වූ බොහෝ සඟවෙසෙස් ඇවැත් ඇවද පිළිසන් නො කොට උපැවිදි වෙයි ..."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "8",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "8. ඉධ පන භික්ඛවෙ භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජිත්වා සම්භින්නා අපටිච්ඡාදෙත්වා විබ්භමති -පෙ-"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "8. මහණෙනි, මෙහි මහණෙක් මුසු වූ බොහෝ සඟවෙසෙස් ඇවැත් ඇවද පිළිසන් නො කොට උපැවිදි වෙයි ..."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "(යථා හෙට්ඨා තථා විත්ථාරෙතබ්බං)."
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "(යට කී පරිදි විතර කට යුතු යි.)"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "පරිමාණාදි වාරට්ඨකං නිට්ඨිතං."
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "පරිමාණාදි වාර අට නිමියේ ය."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "181"
+   ],
+   "likeness": [
+    0.99
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "181",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "‘‘Dve bhikkhū saṅghādisesaṃ āpannā honti. Te saṅghādisese saṅghādisesadiṭṭhino honti. Eko chādeti, eko nacchādeti. Yo chādeti so dukkaṭaṃ desāpetabbo. Yathāpaṭicchanne (yathāpaṭicchannānaṃ (sī.)) cassa parivāsaṃ datvā ubhinnampi mānattaṃ dātabbaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Dve bhikkhū saṅghādisesaṃ āpannā honti. Te saṅghādisese vematikā honti. Eko chādeti, eko nacchādeti. Yo chādeti so dukkaṭaṃ desāpetabbo. Yathāpaṭicchanne cassa parivāsaṃ datvā ubhinnampi mānattaṃ dātabbaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Dve bhikkhū saṅghādisesaṃ āpannā honti. Te saṅghādisese missakadiṭṭhino honti. Eko chādeti, eko nacchādeti. Yo chādeti so dukkaṭaṃ desāpetabbo. Yathāpaṭicchanne cassa parivāsaṃ datvā ubhinnampi mānattaṃ dātabbaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Dve bhikkhū missakaṃ āpannā honti. Te missake saṅghādisesadiṭṭhino honti. Eko chādeti, eko nacchādeti. Yo chādeti so dukkaṭaṃ desāpetabbo. Yathāpaṭicchanne cassa parivāsaṃ datvā ubhinnampi mānattaṃ dātabbaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Dve bhikkhū missakaṃ āpannā honti. Te missake missakadiṭṭhino honti. Eko chādeti, eko nacchādeti. Yo chādeti so dukkaṭaṃ desāpetabbo. Yathāpaṭicchanne cassa parivāsaṃ datvā ubhinnampi mānattaṃ dātabbaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Dve bhikkhū suddhakaṃ āpannā honti. Te suddhake saṅghādisesadiṭṭhino honti. Eko chādeti, eko nacchādeti. Yo chādeti so dukkaṭaṃ desāpetabbo. Ubhopi yathādhammaṃ kārāpetabbā."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Dve bhikkhū suddhakaṃ āpannā honti. Te suddhake suddhakadiṭṭhino honti. Eko chādeti, eko nacchādeti. Yo chādeti so dukkaṭaṃ desāpetabbo. Ubhopi yathādhammaṃ kārāpetabbā."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Dve bhikkhū saṅghādisesaṃ āpannā honti. Te saṅghādisese saṅghādisesadiṭṭhino honti. Ekassa hoti ārocessāmīti, ekassa hoti na ārocessāmīti. So paṭhamampi yāmaṃ chādeti, dutiyampi yāmaṃ chādeti, tatiyampi yāmaṃ chādeti – uṭṭhite aruṇe channā hoti āpatti. Yo chādeti so dukkaṭaṃ desāpetabbo. Yathāpaṭicchanne cassa parivāsaṃ datvā ubhinnampi mānattaṃ dātabbaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Dve bhikkhū saṅghādisesaṃ āpannā honti. Te saṅghādisese saṅghādisesadiṭṭhino honti. Te gacchanti ārocessāmāti. Ekassa antarāmagge makkhadhammo uppajjati na ārocessāmīti. So paṭhamampi yāmaṃ chādeti, dutiyampi yāmaṃ chādeti, tatiyampi yāmaṃ chādeti – uṭṭhite aruṇe channā hoti āpatti. Yo chādeti so dukkaṭaṃ desāpetabbo. Yathāpaṭicchanne cassa parivāsaṃ datvā ubhinnampi mānattaṃ dātabbaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Dve bhikkhū saṅghādisesaṃ āpannā honti. Te saṅghādisese saṅghādisesadiṭṭhino honti. Te ummattakā honti. Te pacchā anummattakā hutvā eko chādeti, eko nacchādeti. Yo chādeti so dukkaṭaṃ desāpetabbo. Yathāpaṭicchanne cassa parivāsaṃ datvā ubhinnampi mānattaṃ dātabbaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Dve bhikkhū saṅghādisesaṃ āpannā honti. Te pātimokkhe uddissamāne evaṃ vadanti – ‘idāneva kho mayaṃ jānāma – ayampi kira dhammo suttāgato suttapariyāpanno anvaddhamāsaṃ uddesaṃ āgacchatī’ti. Te saṅghādisese saṅghādisesadiṭṭhino honti. Eko chādeti, eko nacchādeti. Yo chādeti so dukkaṭaṃ desāpetabbo. Yathāpaṭicchanne cassa parivāsaṃ datvā ubhinnampi mānattaṃ dātabbaṃ."
+       ]
+      ],
+      [
+       [
+        "centre",
+        "Dvebhikkhuvāraekādasakaṃ niṭṭhitaṃ."
+       ]
+      ]
+     ],
+     "pts": [
+      "2.0068"
+     ],
+     "title": "8. Dvebhikkhuvāraekādasakaṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "1. ද්වෙ භික්ඛූ සඞ්ඝාදිසෙසං ආපන්නා හොන්ති. තෙ සඞ්ඝාදිසෙසෙ සඞ්ඝාදිසෙසදිට්ඨිනො හොන්ති. එකො ඡාදෙති, එකො නච්ඡාදෙති. යො ඡාදෙති, සො දුක්කටං දෙසාපෙතබ්බො. යථාපටිච්ඡන්නඤ්චස්ස{1} පරිවාසං දත්වා උභින්නම්පි මානත්තං දාතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. දෙමහණ කෙනෙක් සඟවෙසෙස් අවන්හු වෙති. ඔහු සඟවෙසෙස්හි සඟවෙසෙස් දිටු ඇත්තෝ වෙති. එක් මහණෙක් සඟවයි. එක් මහණෙක් නො සඟවයි. යමෙක් සඟවා නම් හේ දුකුළා ඇවැත් දෙස්විය යුතු වේ. ඇවැත් පිළිසන් පමණින් ඔහුට පිරිවෙස ද දී දෙදෙනාට ම මානත දිය යුතු."
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "8. ද්වෙ භික්ඛුවාර එකාදසකං",
+     "si_title": "8. ද්වේභික්ඛුවාර එකොළොස",
+     "si_title_notes": []
+    },
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "2. ද්වෙ භික්ඛූ සඞ්ඝාදිසෙසං ආපන්නා හොන්ති. තෙ සඞ්ඝාදිසෙසෙ වෙමතිකා හොන්ති. එකො ඡාදෙති, එකො නච්ඡාදෙති. යො ඡාදෙති, සො දුක්කටං දෙසාපෙතබ්බො. යථාපටිච්ඡන්නඤ්චස්ස පරිවාසං දත්වා උභින්නම්පි මානත්තං දාතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. දෙමහණ කෙනෙක් සඟවෙසෙස් අවන්හු වෙති. ඔහු සඟවෙසෙස්හි විමති ඇත්තාහු වෙත්. එක් මහණෙක් සඟවයි. එක් මහණෙක් නො සඟවයි. යමෙක් සඟවා නම් හේ දුකුළා ඇවැත් දෙස්විය යුතු වේ. ඇවැත් පිළිසන් පමණින් ඔහුට පිරිවෙස ද දී දෙදෙනාට ම මානත දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "3",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "3. ද්වෙ භික්ඛූ සඞ්ඝාදිසෙසං ආපන්නා හොන්ති. තෙ සඞ්ඝාදිසෙසෙ මිස්සකදිට්ඨිනො හොන්ති, එකො ඡාදෙති. එකො නච්ඡාදෙති. යො ඡාදෙති, සො දුක්කටං දෙසාපෙතබ්බො. යථාපටිච්ඡන්නඤ්චස්ස පරිවාසං දත්වා උභින්නම්පි මානත්තං දාතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "3. දෙමහණ කෙනෙක් සඟවෙසෙස් අවන්හු වෙති. ඔහු සඟවෙසෙස්හි මුසුදිටු ඇත්තෝ වෙත්. එක් මහණෙක් සඟවයි. එක් මහණෙක් නො සඟවයි. යමෙක් සඟවා නම් හේ දුකුළා දෙස්විය යුතු වේ. ඇවැත් පිළිසන් පමණින් ඔහුට පිරිවෙස ද දී දෙදෙනාට ම මානත දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "4",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "4. ද්වෙ භික්ඛූ මිස්සකං ආපන්නා හොන්ති. තෙ මිස්සකෙ සඞ්ඝාදිසෙසදිට්ඨිනො හොන්ති. එකො ඡාදෙති, එකො නච්ඡාදෙති. යො ඡාදෙති, සො දුක්කටං දෙසාපෙතබ්බො. යථාපටිච්ඡන්නඤ්චස්ස පරිවාසං දත්වා උභින්නම්පි මානත්තං දාතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "4. මහණහු දෙදෙනෙක් මුසු ඇවැත් අවන්හු වෙති. ඔහු මුසු ඇවැත්හි සඟවෙසෙස් දිටු ඇත්තෝ වෙත්. එක් මහණෙක් සඟවයි. එක් මහණෙක් නො සඟවයි. යමෙක් සඟවා නම් හේ දුකුළා දෙස්විය යුතු වේ. ඇවැත් පිළිසන් පමණින් ඔහුට පිරිවෙස ද දී දෙදෙනාට ම මානත දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "5",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "5. ද්වෙ භික්ඛූ මිස්සකං ආපන්නා හොන්ති. තෙ මිස්සකෙ මිස්සකදිට්ඨිනො හොන්ති. එකො ඡාදෙති, එකො නච්ඡාදෙති. යො ඡාදෙති සො දුක්කටං දෙසාපෙතබ්බො. යථාපටිච්ඡන්නඤ්චස්ස පරිවාසං දත්වා උභින්නම්පි මානත්තං දාතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "5. දෙමහණ කෙනෙක් මුසු ඇවැත් අවන්හු වෙති. ඔහු මුසු ඇවැත්හි මුසුදිටු ඇත්තෝ වෙත්. එක් මහණෙක් වසයි. එක් මහණෙක් නො වසයි. යමෙක් වසා නම් හේ දුකුළා දෙස්විය යුතු වේ. ඇවැත් පිළිසන් පමණින් ඔහුට පිරිවෙස ද දි දෙදෙනාට ම මානත දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "6",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "6. ද්වෙ භික්ඛූ සුද්ධකං ආපන්නා හොන්ති. තෙ සුද්ධකෙ සඞ්ඝාදිසෙසදිට්ඨිනො හොන්ති. එකො ඡාදෙති, එකො නච්ඡාදෙති. යො ඡාදෙති, සො දුක්කටං දෙසාපෙතබ්බො. උභොපි යථාධම්මං කාරාපෙතබ්බා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "6. දෙමහණ කෙනෙක් නුමුසු ඇවැත් අවන්හු වෙති. ඔහු නුමුසු ඇවැත්හි සඟවෙසෙස් දිටු ඇත්තෝ වෙත්. එක් මහණෙක් සඟවයි. එක් මහණෙක් නො සඟවයි. යමෙක් සඟවා නම් හේ දුකුළා දෙස්විය යුතු වේ. දෙදෙන ම දහම් වූ පරිදි කරවිය යුතුහ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "7",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "7. ද්වෙ භික්ඛූ සුද්ධකං ආපන්නා හොන්ති. තෙ සුද්ධකෙ සුද්ධකදිට්ඨිනො හොන්ති. එකො ඡාදෙති, එකො නච්ඡාදෙති. යො ඡාදෙති, සො දුක්කටං දෙසාපෙතබ්බො. උභොපි යථාධම්මං කාරාපෙතබ්බා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "7. දෙමහණ කෙනෙක් නුමුසු ඇවැත් අවන්හු වෙති. ඔහු නුමුසු ඇවැත්හි නුමුසු දිටු ඇත්තෝ වෙත්. එක් මහණෙක් සඟවයි. එක් මහණෙක් නො සඟවයි. යමෙක් සඟවා නම් හේ දුකුළා දෙස්විය යුතු වේ. දෙදෙන ම දහම් වූ පරිදි කරවිය යුතුහ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "8",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "8. ද්වෙ භික්ඛූ සඞ්ඝාදිසෙසං ආපන්නා හොන්ති. තෙ සඞ්ඝාදිසෙසෙ සඞ්ඝාදිසෙසදිට්ඨිනො හොන්ති. එකස්ස හොති ආරොචෙස්සාමීති, එකස්ස හොති න ආරොචෙස්සාමීති. සො පඨමම්පි යාමං ඡාදෙති, දුතියම්පි යාමං ඡාදෙති, තතියම්පි යාමං ඡාදෙති, උද්ධස්තෙ{2} අරුණෙ ඡන්නා හොති ආපත්ති. යො ඡාදෙති, සො දුක්කටං දෙසාපෙතබ්බො. යථාපටිච්ඡන්නඤ්චස්ස පරිවාසං දත්වා උභින්නම්පි මානත්තං දාතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "8. මහණහු දෙදෙනෙක් සඟවෙසෙස් අවන්හු වෙති. ඔහු සඟවෙසෙස්හි සඟවෙසෙස් දිටු ඇත්තෝ වෙත්. එක් මහණකුට සැළකරන්නෙමි යි සිත් වෙයි. එක් මහණකුට නො සැළකරන්නෙමි යි සිත් වෙයි. හෙතෙමේ (රාත්‍රි) පළමු යම්හිත් සඟවයි. දෙවන යම්හිත් සඟවයි. තෙවන යම්හිත් සඟවයි. අරුණ නැගි කල අවැත සහවන ලද්දේ වේ. යමෙක් සඟවා නම් හේ දුකුළා දෙස්විය යුතු වේ. ඇවැත් පිළිසන් පමණින් ඔහුට පිරිවෙස ද දී දෙදෙනාට ම මානත දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "9",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "9. ද්වෙ භික්ඛූ සඞ්ඝාදිසෙසං ආපන්නා හොන්ති, තෙ සඞ්ඝාදිසෙසෙ සඞ්ඝාදිසෙසදිට්ඨිනො හොන්ති. තෙ ගච්ඡන්ති ආරොචෙස්සාමාති. එකස්ස අන්තරාමග්ගෙ මක්ඛධම්මො උප්පජ්ජති න ආරොචෙස්සාමීති. සො පඨමම්පි යාමං ඡාදෙති. දුතියම්පි යාමං ඡාදෙති. තතියම්පි යාමං ඡාදෙති. උද්ධස්තෙ අරුණෙ ඡන්නා හොති ආපත්ති. යො ඡාදෙති, සො දුක්කටං දෙසාපෙතබ්බො. යථාපටිච්ඡන්නඤ්චස්ස පරිවාසං දත්වා උභින්නම්පි මානත්තං දාතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "9. දෙමහණ කෙනෙක් සඟවෙසෙස් අවන්හු වෙති. ඔහු සහ වෙසෙස්හි සඟවෙසෙස් දිටු ඇත්තෝ වෙත්. ඔහු සැළකරන්නෙමු යි යෙති. එක් මහණකුට අතරමග දී නො සැළකරන්නෙමි යි මකුදම් උපදී. හෙතෙමේ පළමු යම්හිත් වසයි. දෙවන යම්හිත් වසයි. තෙවන යම්හිත් වසයි. අරුණ නැගි කල ඇවත වැසුනේ වේ. යමෙක් වසා නම් හේ දුකුළා දෙස්විය යුතු වේ. ඇවත් පිළිසන් පමණින් ඔහුට පිරිවෙස ද දී දෙදනාට ම මානත දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "10",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "10. ද්වෙ භික්ඛූ සඞ්ඝාදිසෙසං ආපන්නා හොන්ති. තෙ සඞ්ඝාදිසෙසෙ සඞ්ඝාදිසෙසදිට්ඨිනො හොන්ති. තෙ උම්මත්තකා හොන්ති. තෙ පච්ඡා අනුම්මත්තකා හුත්වා එකො ඡාදෙති, එකො නච්ඡාදෙති. යො ඡාදෙති, සො දුක්කටං දෙසාපෙතබ්බො. යථාපටිච්ඡන්නඤ්චස්ස පරිවාසං දත්වා උභින්නම්පි මානත්තං දාතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "10. දෙමහණ කෙනෙක් සඟවෙසෙස් අවන්හු වෙති. ඔහු සඟවෙසෙස්හි සහවෙසෙස් දිටු ඇත්තෝ වෙති. ඔහු උමතු වූවෝ වෙත්. පසු ව ඔහු උමතු නො වූවෝ ව එක් මහණෙක් සඟවයි. එක් මහණෙක් නො සඟවයි. යමෙක් සඟවා නම් හේ දුකුළා දෙස්විය යුතු වේ. ඇවැත් පිළිසන් පමණින් ඔහුට පිරිවෙස ද දී දෙදෙනාට ම මානත දිය යුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "11",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "11. ද්වෙ භික්ඛූ සඞ්ඝාදිසෙසං ආපන්නා හොන්ති. තෙ පාතිමොක්ඛෙ උද්දිස්සමානෙ එවං වදෙන්ති: “ඉදානෙව ඛො මයං ජානාම: අයම්පි කිර ධම්මො සුත්තාගතො සුත්තපරියාපන්නො අන්වද්ධමාසං උද්දෙසං ආගච්ඡතී”ති. තෙ සඞ්ඝාදිසෙසෙ සඞ්ඝාදිසෙසදිට්ඨිනො හොන්ති. එකො ඡාදෙති, එකො නච්ඡාදෙති. යො ඡාදෙති, සො දුක්කටං දෙසාපෙතබ්බො. යථාපටිච්ඡන්නඤ්චස්ස පරිවාසං දත්වා උභින්නම්පි මානත්තං දාතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "11. දෙමහණ කෙනෙක් සඟවෙසස් අවන්හු වෙති. ඔහු පාමොක් උදෙසන කල්හි “මේ දහමත් පාමොක් සුතුරෙහි ආයේ ල, සුතුරෙහි ඇතුළත් ල, අඩමසක් පාසා උදෙසුමට පැමිණේ ල යි මේ දැන් ම අපි දැනුම්හ යි” මෙසේ කියත්. ඔහු සඟවෙසෙස්හි සඟවෙසෙස් දිටු ඇත්තෝ වෙත්. එක් මහණෙක් සඟවයි. එක් මහණෙක් නො සඟවයි. යමෙක් සඟවා නම් හේ දුකුළා දෙස්විය යුතුවේ. ඇවැත් පිළිසන් පමණින් ඔහුට පිරිවෙස ද දී දෙදෙනාට ම මානත දිය යුතු යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "ද්වෙභික්ඛුවාරඑකාදසකං නිට්ඨිතං."
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "ද්වේභික්ඛුවාර එකොළොස නිමි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "182"
+   ],
+   "likeness": [
+    0.99
+   ],
+   "edges": [
+    1.0,
+    0.78
+   ],
+   "cst": [
+    {
+     "label": "182",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjati parimāṇampi aparimāṇampi, ekanāmampi nānānāmampi, sabhāgampi visabhāgampi, vavatthitampi sambhinnampi. So saṅghaṃ tāsaṃ āpattīnaṃ samodhānaparivāsaṃ yācati. Tassa saṅgho tāsaṃ āpattīnaṃ samodhānaparivāsaṃ deti. So parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjati parimāṇāyo appaṭicchannāyo. So saṅghaṃ antarāāpattīnaṃ mūlāyapaṭikassanaṃ yācati. Taṃ saṅgho antarāāpattīnaṃ mūlāya paṭikassati dhammikena kammena akuppena ṭhānārahena, dhammena samodhānaparivāsaṃ deti; adhammena mānattaṃ deti, adhammena abbheti. So, bhikkhave, bhikkhu avisuddho tāhi āpattīhi."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjati parimāṇampi aparimāṇampi, ekanāmampi nānānāmampi, sabhāgampi visabhāgampi, vavatthitampi sambhinnampi. So saṅghaṃ tāsaṃ āpattīnaṃ samodhānaparivāsaṃ yācati. Tassa saṅgho tāsaṃ āpattīnaṃ samodhānaparivāsaṃ deti. So parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjati parimāṇāyo paṭicchannāyo. So saṅghaṃ antarāāpattīnaṃ mūlāyapaṭikassanaṃ yācati. Taṃ saṅgho antarāāpattīnaṃ mūlāya paṭikassati dhammikena kammena akuppena ṭhānārahena, dhammena samodhānaparivāsaṃ deti; adhammena mānattaṃ deti, adhammena abbheti. So, bhikkhave, bhikkhu avisuddho tāhi āpattīhi."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjati parimāṇampi aparimāṇampi, ekanāmampi nānānāmampi, sabhāgampi visabhāgampi, vavatthitampi sambhinnampi. So saṅghaṃ tāsaṃ āpattīnaṃ samodhānaparivāsaṃ yācati. Tassa saṅgho tāsaṃ āpattīnaṃ samodhānaparivāsaṃ deti. So parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjati parimāṇāyo paṭicchannāyopi appaṭicchannāyopi. So saṅghaṃ antarāāpattīnaṃ mūlāyapaṭikassanaṃ yācati. Taṃ saṅgho antarāāpattīnaṃ mūlāya paṭikassati dhammikena kammena akuppena ṭhānārahena, dhammena samodhānaparivāsaṃ deti, adhammena mānattaṃ deti, adhammena abbheti. So, bhikkhave, bhikkhu avisuddho tāhi āpattīhi."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjati parimāṇampi aparimāṇampi, ekanāmampi nānānāmampi, sabhāgampi visabhāgampi, vavatthitampi sambhinnampi. So saṅghaṃ tāsaṃ āpattīnaṃ samodhānaparivāsaṃ yācati. Tassa saṅgho tāsaṃ āpattīnaṃ samodhānaparivāsaṃ deti. So parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjati aparimāṇāyo appaṭicchannāyo…pe… aparimāṇāyo paṭicchannāyo…pe… aparimāṇāyo paṭicchannāyopi appaṭicchannāyopi …pe… parimāṇāyopi aparimāṇāyopi appaṭicchannāyo. So saṅghaṃ antarāāpattīnaṃ mūlāyapaṭikassanaṃ yācati. Taṃ saṅgho antarāāpattīnaṃ mūlāya paṭikassati dhammikena kammena akuppena ṭhānārahena, dhammena samodhānaparivāsaṃ deti; adhammena mānattaṃ deti, adhammena abbheti. So, bhikkhave, bhikkhu avisuddho tāhi āpattīhi."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjati parimāṇampi aparimāṇampi, ekanāmampi nānānāmampi, sabhāgampi visabhāgampi, vavatthitampi sambhinnampi. So saṅghaṃ tāsaṃ āpattīnaṃ samodhānaparivāsaṃ yācati. Tassa saṅgho tāsaṃ āpattīnaṃ samodhānaparivāsaṃ deti. So parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjati parimāṇāyopi aparimāṇāyopi paṭicchannāyo. So saṅghaṃ antarāāpattīnaṃ mūlāyapaṭikassanaṃ yācati. Taṃ saṅgho antarāāpattīnaṃ mūlāya paṭikassati dhammikena kammena akuppena ṭhānārahena, dhammena samodhānaparivāsaṃ deti; adhammena mānattaṃ deti, adhammena abbheti. So, bhikkhave, bhikkhu avisuddho tāhi āpattīhi."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjati parimāṇampi aparimāṇampi, ekanāmampi nānānāmampi, sabhāgampi visabhāgampi, vavatthitampi sambhinnampi. So saṅghaṃ tāsaṃ āpattīnaṃ samodhānaparivāsaṃ yācati. Tassa saṅgho tāsaṃ āpattīnaṃ samodhānaparivāsaṃ deti. So parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjati parimāṇāyopi aparimāṇāyopi paṭicchannāyopi appaṭicchannāyopi. So saṅghaṃ antarāāpattīnaṃ mūlāyapaṭikassanaṃ yācati. Taṃ saṅgho antarāāpattīnaṃ mūlāya paṭikassati dhammikena kammena akuppena ṭhānārahena; dhammena samodhānaparivāsaṃ deti; adhammena mānattaṃ deti; adhammena abbheti. So, bhikkhave, bhikkhu avisuddho tāhi āpattīhi."
+       ]
+      ],
+      [
+       [
+        "centre",
+        "Mūlāyaavisuddhinavakaṃ (samūlāvisuddhinavakaṃ (ka.)) niṭṭhitaṃ."
+       ]
+      ]
+     ],
+     "pts": [
+      "2.0069",
+      "2.0070"
+     ],
+     "title": "9. Mūlāyaavisuddhinavakaṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "1. ඉධ පන භික්ඛවෙ, භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති පරිමාණම්පි අපරිමාණම්පි එකනාමම්පි නානානාමම්පි සභාගම්පි විසභාගම්පි වවත්ථිතම්පි සම්භින්නම්පි. සො සඞ්ඝං තාසං ආපත්තීනං සමොධානපරිවාසං යාචති. තස්ස සඞ්ඝො තාසං ආපත්තීනං සමොධානපරිවාසං දෙති. සො පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති පරිමාණායො අපටිච්ඡන්නායො. සො සඞ්ඝං අන්තරා ආපත්තීනං මූලායපටිකස්සනං යාචති. තං සඞ්ඝො අන්තරා ආපත්තීනං මූලායපටිකස්සති ධම්මිකෙන කම්මෙන අකුප්පෙන ඨානාරහෙන, ධම්මෙන සමොධානපරිවාසං දෙති, අධම්මෙන මානත්තං දෙති, අධම්මෙන අබ්භෙති. සො භික්ඛවෙ, භික්ඛු අවිසුද්ධො තාහි ආපත්තීහි."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. මහණෙනි, මෙහි මහණෙක් ගණන් ඇත්තා වූ ද ගණන් නැත්තා වූ ද එක් නම් ඇත්තා වූ ද වෙන් වෙන් නම් ඇත්තා වූ ද සභාග වූ ද විසභාග වූ ද වෙන් වෙන් වූ ද මුසු වූ ද බොහෝ සඟවෙසෙස් අවදියි. හෙතෙමේ ඒ ඇවැත්නට සඞ්ඝයාගෙන් සමෝධාන පිරිවෙස යදියි. ඔහුට සඞ්ඝ තෙමේ ඒ ඇවැත් සඳහා සමෝධාන පිරිවෙස දෙයි. හෙතෙමේ පිරිවෙස් පුරන්නේ ඒ අතර ගණන් ඇති පිළිසන් නො වූ බොහෝ සඟවෙසෙස් ඇවැත් අවදියි. හෙතෙමේ සඞ්ඝයාගෙන් අතර ඇවැතුන් සඳහා මූලායපටිකස්සනය යදි. සඞ්ඝ තෙමේ ඔහුට දැහැමි වූ අකෝප්‍ය වූ තැනට නිසි කර්‍මයෙන් අතර ඇවැත් සඳහා මූලායපටිකස්සන කම් කෙරෙයි. දැහැමින් සමෝධාන පිරිවෙස් දෙයි. නො දැහැමින් මානත දෙයි. නො දැහැමින් අබ්භානය කෙරෙයි. මහණෙනි, ඒ මහණ තෙමේ ඒ ආපත්තීන් ගෙන් පිරිසිදු වූයේ නො වේ."
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "9. මූලායපටිකස්සන අවිසුද්ධිනවකං",
+     "si_title": "9. මූලායපටිකස්සන අවිසුද්ධි නවකය",
+     "si_title_notes": []
+    },
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "2. ඉධ පන භික්ඛවෙ, භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති පරිමාණම්පි අපරිමාණම්පි එකනාමම්පි නානානාමම්පි සභාගම්පි විසභාගම්පි, වවත්ථිතම්පි සම්භින්නම්පි. සො සඞ්ඝං තාසං ආපත්තීනං සමොධානපරිවාසං යාචති. තස්ස සඞ්ඝො තාසං ආපත්තීනං සමොධානපරිවාසං දෙති. සො පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති පරිමාණායො පටිච්ඡන්නායො. සො සඞ්ඝං අන්තරාආපත්තීනං මූලායපටිකස්සනං යාචති. තං සඞ්ඝො අන්තරාආපත්තීනං මූලායපටිකස්සති ධම්මිකෙන කම්මෙන අකුප්පෙන ඨානාරහෙන. ධම්මෙන සමොධාන පරිවාසං දෙති. අධම්මෙන මානත්තං දෙති. අධම්මෙන අබ්භෙති. සො භික්ඛවෙ, භික්ඛු අවිසුද්ධො තාහි ආපත්තීහි."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. මහණෙනි, මෙහි මහණෙක් ප්‍රමාණවත් වූ ද ප්‍රමාණ රහිත වූ ද එක් නමක් ඇත්තා වූ ද වෙන් වෙන් නම් ඇත්තා වූ ද සභාග වූ ද විසභාග වූ ද වත්‍ථිත වූ ද සම්භින්න වූ ද බොහෝ සඟවෙසෙස් ඇවැත් අවදියි. හෙතෙමේ සඞ්ඝයාගෙන් ඒ ඇවැත්නට සමෝධාන පිරිවෙස යදියි. ඔහුට සඞ්ඝ තෙමේ ඒ ඇවැත් සඳහා සමෝධාන පිරිවෙස දෙයි. හෙතෙමේ පිරිවෙස් පුරන්නේ අතර ප්‍රමාණවත් වූ වැසුනු බොහෝ සඟවෙසෙස් ඇවැත් අවදියි. හෙතෙමේ සඞ්ඝයාගෙන් අතර ඇවැත්නට මූලායපටිකස්සනය යදියි. සඞ්ඝ තෙමේ ඔහුට අකෝප්‍ය වූ තැනට නිසි දැහැමි කර්‍මයෙන් අතර ඇවැත් සඳහා මූලායපටිකස්සනය කෙරෙයි. දැහැමෙන් සමෝධාන පිරිවෙස දෙයි. නො දැහැමින් මානත දෙයි, නො දැහැමින් අබ්භානය කෙරෙයි. මහණෙනි, ඒ මහණ තෙමේ ඒ ආපතතින්ගෙන් අවිසුද්ධ වූයේ වෙයි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "3",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "3. ඉධ පන භික්ඛවෙ, භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති පරිමාණම්පි අපරිමාණම්පි එකනාමම්පි නානානාමම්පි සභාගම්පි විසභාගම්පි වවත්ථිතම්පි සම්භින්නම්පි. සො සඞ්ඝං තාසං ආපත්තීනං සමොධානපරිවාසං යාචති. තස්ස සඞ්ඝො තාසං ආපත්තීනං සමොධානපරිවාසං දෙති. සො පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති පරිමාණායො පටිච්ඡන්නායොපි අපටිච්ඡන්නායොපි. සො සඞ්ඝං අන්තරා ආපත්තීනං මූලායපටිකස්සනං යාචති. තං සඞ්ඝො අන්තරා ආපත්තීනං මූලායපටිකස්සති ධම්මිකෙන කම්මෙන අකුප්පෙන ඨානාරහෙන. ධම්මෙන සමොධානපරිවාසං දෙති. අධම්මෙන මානත්තං දෙති, අධම්මෙන අබ්භෙති. සො භික්ඛවෙ, භික්ඛු අවිසුද්ධො තාහි ආපත්තීහි."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "3. මහණෙනි, මෙහි මහණෙක් පමණ වූ ද අපමණ වූ ද එක් නම් වූ ද වෙන් වෙන් නම් වූ ද සභාග වූ ද විසභාග වූ ද විවත්‍ථිත වූ ද සම්භින්න වූ ද බොහෝ සඟවෙසෙස් ඇවැත් අවදියි. හෙතෙමේ ඒ ඇවැත්නට සඞ්ඝයාගෙන් සමෝධාන පිරිවෙස යදියි. සඞ්ඝ තෙමේ ඒ ඇවැත් සඳහා ඔහුට සමෝධාන පිරිවෙස දෙයි. හෙතෙමේ පිරිවෙස් පුරන්නේ අතර පමණ වූ පිළිසන් වූ ද පිළිසන් නො වූ ද බොහෝ සඟවෙසෙස් ඇවැත් අවදියි. හෙතෙමේ අතර ඇවැත්නට සඞ්ඝයාගෙන් මූලායපටිකස්සනය යදියි. සඞ්ඝ තෙමේ අකෝප්‍ය වූ තැනට නිසි දැහැමිකර්‍මයෙන් ඔහුට අතර ඇවැත් සඳහා මූලායපටිකස්සන කම් කෙරෙයි. දැහැමින් සමෝධාන පිරිවෙස දෙයි. නො දැහැමින් මානත දෙයි. නො දැහැමින් අබ්භානය කෙරෙයි. මහණෙනි, ඒ මහණ තෙමේ ඒ ආපත්තීගෙන් විසුද්ධ වූයේ නො වේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "4-7",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "4-7. ඉධ පන භික්ඛවෙ, භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති පරිමාණම්පි අපරිමාණම්පි එකනාමම්පි නානානාමම්පි සභාගම්පි විසභාගම්පි වවත්ථිතම්පි සම්භින්නම්පි. සො සඞ්ඝං තාසං ආපත්තීනං සමොධානපරිවාසං යාචති. තස්ස සඞ්ඝො තාසං ආපත්තීනං සමොධානපරිවාසං දෙති. සො පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති අපරිමාණායො අපටිච්ඡන්නායො -පෙ- අපරිමාණායො පටිච්ඡන්නායො -පෙ- අපරිමාණායො පටිච්ඡන්නායොපි අපටිච්ඡන්නායොපි -පෙ- පරිමාණායොපි අපරිමාණායොපි අපටිච්ඡන්නායො. සො සඞ්ඝං අන්තරා ආපත්තීනං මූලායපටිකස්සනං යාචති. තං සඞ්ඝො අන්තරා ආපත්තීනං මූලායපටිකස්සති ධම්මිකෙන කම්මෙන අකුප්පෙන ඨානාරහෙන, ධම්මෙන සමොධානපරිවාසං දෙති. අධම්මෙන මානත්තං දෙති, අධම්මෙන අබ්භෙති. සො භික්ඛවෙ, භික්ඛු අවිසුද්ධො තාහි ආපත්තීහි."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "4-7. මහණෙනි, මෙහි මහණෙක් පමණ වූ ද අපමණ වූ ද එක් නම් වූ ද වෙන් වෙන් නම් වූ ද සභාග වූ ද විසභාග වූ ද වවත්‍ථිත වූ ද සම්භින්න වූ ද බොහෝ සඟවෙසෙස් ඇවැත් අවදියි. හෙතෙමේ සඞ්ඝයා ගෙන් ඒ ඇවැත්නට සමෝධාන පිරිවෙස යදියි. සඟන තෙමේ ඔහුට ඒ ඇවැත් සඳහා සමෝධාන පිරිවෙස දෙයි. හෙතෙමේ පිරිවෙස් පුරන්නේ අතර නො පමණ වූ නො වැසුනු ... නො පමණ වූ වැසුනු ... නො පමණ වූ වැසුනා වූත් නො වැසුනා වූත් ... පමණ වූ ද නො පමණ වූ ද නො වැසුනා වූ බොහෝ සඟවෙසෙස් ඇවැත් අවදියි. හෙතෙමේ සඞ්ඝයාගෙන් අතර ඇවැත් සඳහා මූලායපටිකස්සනය යදියි. සඞ්ඝ තෙමේ අකෝප්‍ය වූ තැනට නිසි දැහැමි කර්‍මයෙන් ඔහුට අතර ඇවැත් සඳහා මූලායපටිකස්සන කම් කෙරේ. දැහැමින් සමෝධාන පිරිවෙස දෙයි. නො දැහැමින් මානත දෙයි. නො දැහැමින් අබ්භානය කෙරෙයි. මහණෙනි, ඒ මහණ තෙමේ ඒ ඇවැතුන්ගෙන් පිරිසිදු වූයේ නො වෙයි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "8",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "8. ඉධ පන භික්ඛවෙ, භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති පරිමාණම්පි අපරිමාණම්පි එකනාමම්පි නානානාමම්පි සභාගම්පි විසභාගම්පි වවත්ථිතම්පි සම්භින්නම්පි. සො සඞ්ඝං තාසං ආපත්තීනං සමොධානපරිවාසං යාචති. තස්ස සඞ්ඝො තාසං ආපත්තීනං සමොධානපරිවාසං දෙති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "8. මහණෙනි, මෙහි මහණෙක් ගණන් ඇත්තා වූ ද ගණන් නැත්තා වූ ද එක් නමක් ඇත්තා වූ ද වෙන් වෙන් නම් ඇත්තා වූ ද සමාන වූ ද අසමාන වූ ද වවත්‍ථිත වූ ද සම්භින්න වූ ද බොහෝ සඟවෙසෙස් ඇවැත් අවදියි. හෙතෙමේ සඞ්ඝයාගෙන් ඒ ඇවැත් නට සමෝධාන පිරිවෙස යදියි. සඞ්ඝ තෙමේ ඔහුට ඒ ඇවැත් සඳහා සමෝධාන පිරිවෙස දෙයි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "සො පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති පරිමාණායොපි අපරිමාණායොපි පටිච්ඡන්නායො. සො සඞ්ඝං අන්තරා ආපත්තීනං මූලායපටිකස්සනං යාචති. තං සඞ්ඝො අන්තරා ආපත්තීනං මූලායපටිකස්සති ධම්මිකෙන කම්මෙන අකුප්පෙන ඨානාරහෙන. ධම්මෙන සමොධානපරිවාසං දෙති, අධම්මෙන මානත්තං දෙති, අධම්මෙන අබ්භෙති. සො භික්ඛවෙ, භික්ඛු අවිසුද්ධො තාහි ආපත්තීහි."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "හෙතෙමේ පිරිවෙස් පුරන්නේ පමණ වූ ද අපමණ වූ ද වැසුනු බොහෝ සඟ වෙසෙස් ඇවැත් අවදියි. හෙතෙමේ සඞ්ඝයාගෙන් අතර ඇවැත් සඳහා මූලායපටිකස්සනය යදියි. සඞ්ඝ තෙමේ අකෝප්‍ය වූ තැනට නිසි දැහැමි කර්‍මයෙන් ඔහුට අතර ඇවැත් සඳහා මූලායපටිකස්සනය කෙරේ. දැහැමින් සමෝධාන පිරිවෙස දෙයි. නො දැහැමින් මානත දෙයි. නො දැහැමින් අබ්භානය කෙරෙයි. මහණෙනි, ඒ මහණ තෙමේ ඒ ආපත්තීන්ගෙන් විශුද්ධ වූයේ නො වෙයි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "9",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "9. ඉධ පන භික්ඛවෙ, භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති පරිමාණම්පි අපරිමාණම්පි එකනාමම්පි නානානාමම්පි සභාගම්පි විසභාගම්පි වවත්ථිතම්පි සම්භින්නම්පි. සො සඞ්ඝං තාසං ආපත්තීනං සමොධානපරිවාසං යාචති. තස්ස සඞ්ඝො තාසං ආපත්තීනං සමොධානපරිවාසං දෙති. සො පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති පරිමාණායොපි අපරිමාණායොපි පටිච්ඡන්නායොපි අපටිච්ඡන්නායොපි. සො සඞ්ඝං අන්තරා ආපත්තීනං මූලායපටිකස්සනං යාචති. තං සඞ්ඝො අන්තරා ආපත්තීනං මූලායපටිකස්සති ධම්මිකෙන කම්මෙන අකුප්පෙන ඨානාරහෙන. ධම්මෙන සමොධානපරිවාසං දෙති, අධම්මෙන මානත්තං දෙති, අධම්මෙන අබ්භෙති. සො භික්ඛවෙ, භික්ඛු අවිසුද්ධො තාහි ආපත්තීහිති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "9. මහණෙනි, මෙහි මහණෙක් පමණ වූ ද අපමණ වූ ද එක් නම් වූ ද වෙන් වෙන් නම් වූ ද සභාග වූ ද විසභාග වූ ද වවත්‍ථිත වූ ද සම්භින්න වූ ද බොහෝ සඟවෙසෙස් ඇවැත්නට පැමිණේ. හෙතෙමේ සඞ්ඝයාගෙන් ඒ ආපත්තීන්ට සමෝධානපරිවාසය යදියි. සඞ්ඝ තෙමේ ඔහුට ඒ ඇවැත් සඳහා සමෝධානපරිවාසය දෙයි. හෙතෙමේ පිරිවෙස් පුරන්නේ ඒ අතර පමණ වූ ද අපමණ වූ ද වැසුනා වූත් නො වැසුනා වූත් බොහෝ සඞ්ඝාදිසේසාපත්තීන්ට පැමිණේ. හෙතෙමේ සඞ්ඝයාගෙන් ඒ ආපත්තීන්ට මූලායපටිකස්සනය යදියි. සඞ්ඝ තෙමේ අකෝප්‍ය වූ ස්ථානාහී වූ ධාර්මික කර්‍මයෙන් ඔහුට ඒ ආපත්තීන් සඳහා මූලායපටිකස්සනය කෙරෙයි. දැහැමින් සමෝධානපරිවාසය දෙයි. නො දැහැමින් මානත දෙයි. නො දැහැමින් අබ්භාන කර්‍මය කෙරෙයි. මහණෙනි, ඒ මහණ තෙමේ ඒ ආපත්තීන් ගෙන් විශුද්ධ වූයේ නො වේ යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "මූලායපටිකස්සන අවිසුද්ධිනවකං නිට්ඨිතං."
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "මූලායපටිකස්සන අවිසුද්ධි නවකය නිමියේ යි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "183"
+   ],
+   "likeness": [
+    0.66
+   ],
+   "edges": [
+    1.0,
+    0.53
+   ],
+   "cst": [
+    {
+     "label": "183",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjati parimāṇampi aparimāṇampi…pe… vavatthitampi sambhinnampi. So saṅghaṃ tāsaṃ āpattīnaṃ samodhānaparivāsaṃ yācati. Tassa saṅgho tāsaṃ āpattīnaṃ samodhānaparivāsaṃ deti. So parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjati parimāṇā appaṭicchannāyo. So saṅghaṃ antarāāpattīnaṃ mūlāyapaṭikassanaṃ yācati. Taṃ saṅgho antarāāpattīnaṃ mūlāya paṭikassati adhammikena kammena kuppena aṭṭhānārahena, adhammena samodhānaparivāsaṃ deti; dhammena mānattaṃ deti, dhammena abbheti. So, bhikkhave, bhikkhu avisuddho tāhi āpattīhi. (1)"
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjati parimāṇampi aparimāṇampi…pe… vavatthitampi sambhinnampi. So saṅghaṃ tāsaṃ āpattīnaṃ samodhānaparivāsaṃ yācati. Tassa saṅgho tāsaṃ āpattīnaṃ samodhānaparivāsaṃ deti. So parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjati parimāṇā paṭicchannāyo. So saṅghaṃ antarāāpattīnaṃ mūlāyapaṭikassanaṃ yācati. Taṃ saṅgho antarāāpattīnaṃ mūlāya paṭikassati adhammikena kammena kuppena aṭṭhānārahena, adhammena samodhānaparivāsaṃ deti; dhammena mānattaṃ deti, dhammena abbheti. So, bhikkhave, bhikkhu avisuddho tāhi āpattīhi. (2)"
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjati parimāṇampi aparimāṇampi…pe… vavatthitampi sambhinnampi. So saṅghaṃ tāsaṃ āpattīnaṃ samodhānaparivāsaṃ yācati. Tassa saṅgho tāsaṃ āpattīnaṃ samodhānaparivāsaṃ deti. So parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjati parimāṇā paṭicchannāyopi appaṭicchannāyopi. So saṅghaṃ antarāāpattīnaṃ mūlāyapaṭikassanaṃ yācati. Taṃ saṅgho antarāāpattīnaṃ mūlāya paṭikassati adhammikena kammena kuppena aṭṭhānārahena, adhammena samodhānaparivāsaṃ deti; dhammena mānattaṃ deti, dhammena abbheti. So bhikkhave, bhikkhu avisuddho tāhi āpattīhi. (3)"
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjati parimāṇampi aparimāṇampi, ekanāmampi nānānāmampi, sabhāgampi visabhāgampi, vavatthitampi sambhinnampi. So saṅghaṃ tāsaṃ āpattīnaṃ samodhānaparivāsaṃ yācati. Tassa saṅgho tāsaṃ āpattīnaṃ samodhānaparivāsaṃ deti. So parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjati aparimāṇā appaṭicchannāyo…pe… aparimāṇā paṭicchannāyo…pe… aparimāṇā paṭicchannāyopi appaṭicchannāyopi…pe… parimāṇāyopi aparimāṇāyopi appaṭicchannāyo. So saṅghaṃ antarāāpattīnaṃ mūlāyapaṭikassanaṃ yācati. Taṃ saṅgho antarāāpattīnaṃ mūlāya paṭikassati adhammikena kammena kuppena aṭṭhānārahena, adhammena samodhānaparivāsaṃ deti; dhammena mānattaṃ deti, dhammena abbheti. So, bhikkhave, bhikkhu avisuddho tāhi āpattīhi. (4-7)"
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjati parimāṇampi aparimāṇampi…pe… vavatthitampi sambhinnampi. So saṅghaṃ tāsaṃ āpattīnaṃ samodhānaparivāsaṃ yācati. Tassa saṅgho tāsaṃ āpattīnaṃ samodhānaparivāsaṃ deti. So parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjati parimāṇāyopi aparimāṇāyopi paṭicchannāyo. So saṅghaṃ antarāāpattīnaṃ mūlāyapaṭikassanaṃ yācati. Taṃ saṅgho antarāāpattīnaṃ mūlāya paṭikassati adhammikena kammena kuppena aṭṭhānārahena, adhammena samodhānaparivāsaṃ deti, dhammena mānattaṃ deti, dhammena abbheti. So, bhikkhave, bhikkhu avisuddho tāhi āpattīhi. (8)"
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjati parimāṇampi aparimāṇampi…pe… vavatthitampi sambhinnampi. So saṅghaṃ tāsaṃ āpattīnaṃ samodhānaparivāsaṃ yācati. Tassa saṅgho tāsaṃ āpattīnaṃ samodhānaparivāsaṃ deti. So parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjati parimāṇāyopi aparimāṇāyopi paṭicchannāyopi appaṭicchannāyopi. So saṅghaṃ antarāāpattīnaṃ mūlāyapaṭikassanaṃ yācati. Taṃ saṅgho antarāāpattīnaṃ mūlāya paṭikassati adhammikena kammena kuppena aṭṭhānārahena, adhammena samodhānaparivāsaṃ deti; dhammena mānattaṃ deti, dhammena abbheti. So, bhikkhave, bhikkhu avisuddho tāhi āpattīhi. (9)"
+       ]
+      ],
+      [
+       [
+        "centre",
+        "Dutiyanavakaṃ niṭṭhitaṃ."
+       ]
+      ]
+     ],
+     "pts": [],
+     "title": "10. Dutiyanavakaṃ (idaṃ navakaṃ porāṇapotthakesu avisuddhivaseneva āgataṃ, vuccamānatatiyanavakena ca saṃsaṭṭhaṃ. taṃ paṭivisodhakehi asaṃsaṭṭhaṃ katvā visuṃ patiṭṭhāpitaṃ. sīhaḷasyāmapotthakesu pana taṃ visuddhivaseneva āgataṃ. taṃ panevaṃ veditabbaṃ –§10- mūlāyavisuddhinavaka (sī. syā.)§183. idha pana bhikkhave bhikkhu sambahulā saṃghādisesā āpattiyo āpajjati parimāṇampi aparimāṇampi…pe… vavatthitampi sambhinnampi. so saṃghaṃ tāsaṃ āpattīnaṃ samodhānaparivāsaṃ yācati, tassa tassa saṃgho tāsaṃ āpattīnaṃ samodhānaparivāsaṃ deti, so parivasanto antarā sambahulā saṃghādisesā āpattiyo āpajjati parimāṇāyo appaṭicchannāyo…pe… parimāṇāyo paṭicchannāyo…pe… parimāṇāyo paṭicchannāyopi appaṭicchannāyopi. so saṃghaṃ antarāāpattīnaṃ mūlāyapaṭikassanaṃ yācati, taṃ saṃgho antarāāpattīnaṃ mūlāya paṭikassati dhammikena kammena akuppena ṭhānārahena, dhammena samodhānaparivāsaṃ deti, dhammena mānattaṃ deti, dhammena abbheti. so bhikkhave bhikkhu visuddho tāhi āpattīhi. (1-3)§idha pana bhikkhave bhikkhu sambahulā saṃghādisesā āpattiyo āpajjati parimāṇampi aparimāṇampi…pe… vavatthitampi sambhinnampi. so saṃghaṃ tāsaṃ āpattīnaṃ samodhānaparivāsaṃ yācati, tassa saṃgho tāsaṃ āpattīnaṃ samodhānaparivāsaṃ deti, so parivasanto antarā sambahulā saṃghādisesā āpattiyo āpajjati aparimāṇāyo appaṭicchannāyo…pe… aparimāṇāyo paṭicchannāyo…pe… aparimāṇāyo paṭicchannāyopi appaṭicchannāyopi. so saṃghaṃ antarāāpattīnaṃ mūlāyapaṭikassanaṃ yācati, taṃ saṃgho antarāāpattīnaṃ mūlāya paṭikassati dhammikena kammena akuppena ṭhānārahena, dhammena samodhānaparivāsaṃ deti, dhammena mānattaṃ deti, dhammena abbheti. so bhikkhave bhikkhu visuddho tāhi āpattīti. (4-6)§idha pana bhikkhave bhikkhu sambahulā saṃghādisesā āpattiyo āpajjatī parimāṇampi aparimāṇampi…pe… vavatthitampi sambhinnampi. so saṃghaṃ tāsaṃ āpattīnaṃ samodhānaparivāsaṃ yācati, tassa saṃgho tāsaṃ āpattīnaṃ samodhānaparivāsaṃ deti, so parivasanto antarā sambahulā saṃghādisesā āpattiyo āpajjati parimāṇāyopi aparimāṇāyopi appaṭicchannāyo…pe… parimāṇāyopi aparimāṇāyopi paṭicchannāyo…pe… parimāṇāyopi aparimāṇāyopi paṭicchannāyopi appaṭicchannāyopi. so saṃghaṃ antarāāpattīnaṃ mūlāyapaṭikassanaṃ yācati, taṃ saṃgho antarāāpattīnaṃ mūlāya paṭikassati dhammikena kammena akuppena ṭhānārahena, dhammena samodhānaparivāsaṃ deti, dhammena mānattaṃ deti, dhammena abbheti. so bhikkhave bhikkhu visuddho tāhi āpattīhi. (7-9)§mūlāya visuddhinavakaṃ niṭṭhitaṃ.)"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1-3",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "1-3. ඉධ පන භික්ඛවෙ, භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති පරිමාණම්පි අපරිමාණම්පි -පෙ- වවත්ථිතම්පි සම්භින්නම්පි. සො සඞ්ඝං තාසං ආපත්තීනං සමොධානපරිවාසං යාචති. තස්ස සඞ්ඝො තාසං ආපත්තීනං සමොධානපරිවාසං දෙති. සො පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති පරිමාණායො අපටිච්ඡන්නායො -පෙ- පරිමාණායො පටිච්ඡන්නායො -පෙ- පරිමාණායො පටිච්ඡන්නායොපි අපටිච්ඡන්නායොපි. සො සඞ්ඝං අන්තරා ආපත්තීනං මූලායපටිකස්සනං යාචති. තං සඞ්ඝො අන්තරා ආපත්තීනං මූලායපටිකස්සති ධම්මිකෙන කම්මෙන අකුප්පෙන ඨානාරහෙන. ධම්මෙන සමොධානපරිවාසං දෙති, ධම්මෙන මානත්තං දෙති, ධම්මෙන අබ්භෙති. සො භික්ඛවෙ, භික්ඛු විසුද්ධො තාහි ආපත්තීහි."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1-3. මහණෙනි, මෙහි මහණෙක් පමණ වූ ද අපමණ වූ ද ... වවත්‍ථිත වූ ද සම්භින්න වූ ද බොහෝ සඟවෙසෙස් ඇවැත් අවදියි. හෙතෙමේ සඞ්ඝයාගෙන් ඒ ඇවැත්නට සමෝධාන පරිවාසය යදියි. සඞ්ඝ තෙමේ ඔහුට ඒ ඇවැත් සඳහා සමෝධාන පරිවාසය දෙයි. හෙතෙමේ පිරිවෙස් පුරන්නේ ඒ අතර පමණ වූ නො වැසුනු ... පමණ වූ වැසුනු ... පමණ වූ වැසුනා වූත් නො වැසුනා වූත් බොහෝ සඟවෙසෙස් ඇවැත් අවදියි. හෙතෙමේ සඞ්ඝයාගෙන් අතර ඇවැත්නට මූලායපටිකස්සනය යදියි. සඞ්ඝ තෙමේ ඔහුට අකෝප්‍ය වූ තැනට නිසි දැහැමි කර්‍මයෙන් අතර ඇවැත් සඳහා මූලායපටිකස්සනයනය කෙරෙයි. දැහැමින් සමෝධාන පිරිවෙස දෙයි. දැහැමින් මානත දෙයි. දැහැමින් අබ්භානය කෙරෙයි. මහණෙනි, ඒ මහණ තෙමේ ඒ ආපත්තීන්ගෙන් විශුද්ධ වූයේ වෙයි."
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "10. මූලායපටිකස්සන විසුද්ධිනවකං",
+     "si_title": "10. මූලායපටිකස්සන විසුද්ධි නවකය",
+     "si_title_notes": []
+    },
+    {
+     "n": "4-6",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "4-6. ඉධ පන භික්ඛවෙ, භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති පරිමාණම්පි අපරිමාණම්පි -පෙ- වවත්ථිතම්පි සම්භින්නම්පි. සො සඞ්ඝං තාසං ආපත්තීනං සමොධානපරිවාසං යාචති. තස්ස සඞ්ඝො තාසං ආපත්තීනං සමොධානපරිවාසං දෙති. සො පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති අපරිමාණායො අපටිච්ඡන්නායො -පෙ- අපරිමාණායො පටිච්ඡන්නායො -පෙ- අපරිමාණායො පටිච්ඡන්නායොපි අපටිච්ඡන්නායොපි. සො සඞ්ඝං අන්තරා ආපත්තීනං මූලායපටිකස්සනං යාචති. තං සඞ්ඝො අන්තරා ආපත්තීනං මූලායපටිකස්සති. ධම්මිකෙන කම්මෙන අකුප්පෙන ඨානාරහෙන. ධම්මෙන සමොධානපරිවාසං දෙති, ධම්මෙන මානත්තං දෙති. ධම්මෙන අබ්භෙති. සො භික්ඛවෙ, භික්ඛු විසුද්ධො තාහි ආපත්තීහි."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "4-6. මහගණනි, මෙහි මහණෙක් පමණ වූ ද අපමණ වූ ද ... වවත්‍ථිත වූ ද සම්භින්න වූ ද බොහෝ සඟවෙසෙස් ඇවැත් අවදියි. හෙතෙමේ සඞ්ඝයාගෙන් ඒ ඇවැත්නට සමෝධාන පිරිවෙස යදියි. හෙතෙමේ පිරිවෙස් පුරන්නේ අතර අපමණ වූ නො වැසුනු ... අපමණ වූ වැසුනු ... අපමණ වූ වැසුනා වූත් නො වැසුනා වූත් බොහෝ සඟවෙසෙස් ඇවැත් අවදියි. හෙතෙමේ සඞ්ඝයාගෙන් අතර ඇවැත් සඳහා මූලායපටිකස්සනය යදියි. සඞ්ඝ තෙමේ ඔහුට අකෝප්‍ය වූ තැනට නිසි දැහැමිකමින් අතර ඇවැත් සඳහා මූලායපටිකස්සනය කෙරෙයි. දැහැමින් සමෝධාන පිරිවෙස දෙයි. දැහැමින් මානත දෙයි. දැහැමින් අබ්භානය කෙරෙයි. මහණෙනි, ඒ මහණ තෙමේ ඒ ආපත්තීන්ගෙන් විශුද්ධ වූයේ වෙයි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "7-9",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "7-9. ඉධ පන භික්ඛවෙ, භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති පරිමාණම්පි අපරිමාණම්පි -පෙ- වවත්ථිතම්පි සම්භින්නම්පි. සො සඞ්ඝං තාසං ආපත්තීනං සමොධානපරිවාසං යාචති. තස්ස සඞ්ඝො තාසං ආපත්තීනං සමොධානපරිවාසං දෙති. සො පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති පරිමාණායොපි අපරිමාණායොපි අපටිච්ඡන්නායො -පෙ- පරිමාණායොපි අපරිමාණායොපි පටිච්ඡන්නායො -පෙ- පරිමාණායොපි අපරිමාණායොපි පටිච්ඡන්නායොපි අපටිච්ඡන්නායොපි. සො සඞ්ඝං අන්තරා ආපත්තීනං මූලායපටිකස්සනං යාචති. තං සඞ්ඝො අන්තරා ආපත්තීනං මූලායපටිකස්සති ධම්මිකෙන කම්මෙන අකුප්පෙන ඨානාරහෙන. ධම්මෙන සමොධානපරිවාසං දෙති. ධම්මෙන මානත්තං දෙති. ධම්මෙන අබ්භෙති. සො භික්ඛවෙ, භික්ඛු විසුද්ධො තාහි ආපත්තීහීති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "7-9. මහණෙනි, මෙහි මහණෙක් පමණ වූ ද නො පමණ වූ ද ... නුමුසු වූ ද මුසු වූ ද බොහෝ සඟවෙසෙස් ඇවැත් අවදියි. හෙතෙමේ සඞ්ඝයාගෙන් ඒ ඇවැත්නට සමෝදහන් පිරිවෙස යදියි. සඞ්ඝ තෙමේ ඔහුට ඒ ඇවැත් සඳහා සමෝදහන් පිරිවෙස දෙයි. හෙතෙමේ පිරිවෙස් පුරන්නේ අතර පමණ වූ ද නො පමණ වූ ද නො වැසුනු ... පමණ වූ ද නො පමණ වූ ද වැසුනු ... පමණ වූ ද නො පමණ වූ ද වැසුනා වූත් නො වැසුනා වූත් බොහෝ සඟවෙසෙස් ඇවැත් අවදියි. හෙතෙමේ සඞ්ඝයාගෙන් අතර ඇවැතුන්ගේ මුලට ඇදීම යදියි. සඞ්ඝ තෙමේ අකෝප්‍ය වු තැනට සුදුසු දැහැමිකමින් ඔහු අතර ඇවැත් පිණිස මුලට අදියි. දැහැමින් සමෝදහන් පිරිවෙස දෙයි. දැහැමින් මානත දෙයි. දැහැමින් අබ්භානය කෙරෙයි. මහණෙනි, ඒ මහණ තෙමේ ඒ ඇවැතුන්ගෙන් විශුද්ධ වූයේ වේ යී."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "මූලායපටිකස්සනවිසුද්ධිනවකං නිට්ඨිතං."
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "මූලායපටීකස්සනවිසුද්ධි නවකය නිමි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "184"
+   ],
+   "likeness": [
+    0.84
+   ],
+   "edges": [
+    1.0,
+    0.5
+   ],
+   "cst": [
+    {
+     "label": "184",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjati parimāṇampi aparimāṇampi…pe… vavatthitampi sambhinnampi. So saṅghaṃ tāsaṃ āpattīnaṃ samodhānaparivāsaṃ yācati. Tassa saṅgho tāsaṃ āpattīnaṃ samodhānaparivāsaṃ deti. So parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjati parimāṇāyo appaṭicchannāyo. So saṅghaṃ antarāāpattīnaṃ mūlāyapaṭikassanaṃ yācati. Taṃ saṅgho antarāāpattīnaṃ mūlāya paṭikassati adhammikena kammena kuppena aṭṭhānārahena, adhammena samodhānaparivāsaṃ deti. So parivasāmīti maññamāno antarā sambahulā saṅghādisesā āpattiyo āpajjati parimāṇāyo appaṭicchannāyo. So tasmiṃ bhūmiyaṃ ṭhito purimāāpattīnaṃ antarāāpattiyo sarati, aparāāpattīnaṃ antarāāpattiyo sarati. Tassa evaṃ hoti – ‘ahaṃ kho sambahulā saṅghādisesā āpattiyo āpajjiṃ parimāṇampi aparimāṇampi…pe… vavatthitampi sambhinnampi. Sohaṃ saṅghaṃ tāsaṃ āpattīnaṃ samodhānaparivāsaṃ yāciṃ. Tassa me saṅgho tāsaṃ āpattīnaṃ samodhānaparivāsaṃ adāsi. Sohaṃ parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjiṃ parimāṇāyo appaṭicchannāyo. Sohaṃ saṅghaṃ antarāāpattīnaṃ mūlāyapaṭikassanaṃ yāciṃ. Taṃ maṃ saṅgho antarāāpattīnaṃ mūlāya paṭikassi adhammikena kammena kuppena aṭṭhānārahena, adhammena samodhānaparivāsaṃ adāsi. Sohaṃ parivasāmīti maññamāno antarā sambahulā saṅghādisesā āpattiyo āpajjiṃ parimāṇāyo appaṭicchannāyo. Sohaṃ tasmiṃ bhūmiyaṃ ṭhito purimāāpattīnaṃ antarāāpattiyo sarāmi, aparāāpattīnaṃ antarāāpattiyo sarāmi. Yaṃnūnāhaṃ saṅghaṃ purimāāpattīnaṃ antarāāpattīnañca aparāāpattīnaṃ antarāāpattīnañca mūlāyapaṭikassanaṃ yāceyyaṃ dhammikena kammena akuppena ṭhānārahena, dhammena samodhānaparivāsaṃ; dhammena mānattaṃ, dhammena abbhāna’nti. So saṅghaṃ purimāāpattīnaṃ antarāāpattīnañca, aparāāpattīnaṃ antarāāpattīnañca, mūlāyapaṭikassanaṃ yācati dhammikena kammena akuppena ṭhānārahena, dhammena samodhānaparivāsaṃ; dhammena mānattaṃ, dhammena abbhānaṃ. Taṃ saṅgho purimāāpattīnaṃ antarāāpattīnañca, aparāāpattīnaṃ antarāāpattīnañca, mūlāya paṭikassati dhammikena kammena akuppena ṭhānārahena, dhammena samodhānaparivāsaṃ deti; dhammena mānattaṃ deti, dhammena abbheti. So, bhikkhave, bhikkhu visuddho tāhi āpattīhi (ayaṃ paṭhamavāro sī syā. potthakesu paripuṇṇo dissati)."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjati parimāṇampi aparimāṇampi…pe… vavatthitampi sambhinnampi. So saṅghaṃ tāsaṃ āpattīnaṃ samodhānaparivāsaṃ yācati. Tassa saṅgho tāsaṃ āpattīnaṃ samodhānaparivāsaṃ deti. So parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjati parimāṇā paṭicchannāyo. So saṅghaṃ antarāāpattīnaṃ mūlāyapaṭikassanaṃ yācati. Taṃ saṅgho antarāāpattīnaṃ mūlāya paṭikassati, adhammikena kammena kuppena aṭṭhānārahena, adhammena samodhānaparivāsaṃ deti. So parivasāmīti maññamāno antarā sambahulā saṅghādisesā āpattiyo āpajjati parimāṇā paṭicchannāyo. So tasmiṃ bhūmiyaṃ ṭhito purimāāpattīnaṃ (purimānaṃ āpattīnaṃ (ka.)) antarāāpattiyo sarati, aparāāpattīnaṃ antarāāpattiyo sarati. Tassa evaṃ hoti – ‘ahaṃ kho sambahulā saṅghādisesā āpattiyo āpajjiṃ parimāṇampi aparimāṇampi…pe… vavatthitampi sambhinnampi. Sohaṃ saṅghaṃ tāsaṃ āpattīnaṃ samodhānaparivāsaṃ yāciṃ. Tassa me saṅgho tāsaṃ āpattīnaṃ samodhānaparivāsaṃ adāsi. Sohaṃ parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjiṃ parimāṇā paṭicchannāyo. Sohaṃ saṅghaṃ antarāāpattīnaṃ mūlāyapaṭikassanaṃ yāciṃ. Taṃ maṃ saṅgho antarāāpattīnaṃ mūlāyapaṭikassi, adhammikena kammena kuppena aṭṭhānārahena, adhammena samodhānaparivāsaṃ adāsi. Sohaṃ parivasāmīti maññamāno antarā sambahulā saṅghādisesā āpattiyo āpajjiṃ parimāṇā paṭicchannāyo. Sohaṃ tasmiṃ bhūmiyaṃ ṭhito purimāpattīnaṃ antarāāpattiyo sarāmi, aparāāpattīnaṃ antarāāpattiyo sarāmi. Yaṃnūnāhaṃ saṅghaṃ purimāpattīnaṃ antarāāpattīnañca, aparā āpattīnaṃ antarāāpattīnañca, mūlāyapaṭikassanaṃ yāceyyaṃ dhammikena kammena akuppena ṭhānārahena, dhammena samodhānaparivāsaṃ, dhammena mānattaṃ, dhammena abbhāna’nti. So saṅghaṃ purimāpattīnaṃ antarāāpattīnañca, aparāāpattīnaṃ antarāāpattīnañca mūlāyapaṭikassanaṃ yācati dhammikena kammena akuppena ṭhānārahena, dhammena samodhānaparivāsaṃ, dhammena mānattaṃ, dhammena abbhānaṃ. Taṃ saṅgho purimāpattīnaṃ antarāāpattīnañca, aparāāpattīnaṃ antarāāpattīnañca, mūlāya paṭikassati dhammikena kammena akuppena ṭhānārahena, dhammena samodhānaparivāsaṃ deti, dhammena mānattaṃ deti, dhammena abbheti. So, bhikkhave, bhikkhu visuddho tāhi āpattīhi."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjati parimāṇampi aparimāṇampi…pe… vavatthitampi sambhinnampi. So saṅghaṃ tāsaṃ āpattīnaṃ samodhānaparivāsaṃ yācati. Tassa saṅgho tāsaṃ āpattīnaṃ samodhānaparivāsaṃ deti. So parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjati parimāṇā paṭicchannāyopi appaṭicchannāyopi. So saṅghaṃ antarāāpattīnaṃ mūlāyapaṭikassanaṃ yācati. Taṃ saṅgho antarāāpattīnaṃ mūlāya paṭikassati adhammikena kammena kuppena aṭṭhānārahena, adhammena samodhānaparivāsaṃ deti. So parivasāmīti maññamāno antarā sambahulā saṅghādisesā āpattiyo āpajjati parimāṇā paṭicchannāyopi appaṭicchannāyopi. So tasmiṃ bhūmiyaṃ ṭhito purimāpattīnaṃ antarāāpattiyo sarati, aparāāpattīnaṃ antarāāpattiyo sarati. Tassa evaṃ hoti – ‘ahaṃ kho sambahulā saṅghādisesā āpattiyo āpajjiṃ parimāṇampi aparimāṇampi…pe… vavatthitampi sambhinnampi. Sohaṃ saṅghaṃ tāsaṃ āpattīnaṃ samodhānaparivāsaṃ yāciṃ. Tassa me saṅgho tāsaṃ āpattīnaṃ samodhānaparivāsaṃ adāsi. Sohaṃ parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjiṃ parimāṇā paṭicchannāyopi appaṭicchannāyopi. Sohaṃ saṅghaṃ antarāāpattīnaṃ mūlāyapaṭikassanaṃ yāciṃ. Taṃ maṃ saṅgho antarāāpattīnaṃ mūlāya paṭikassi adhammikena kammena kuppena aṭṭhānārahena, adhammena samodhānaparivāsaṃ adāsi. Sohaṃ parivasāmīti maññamāno antarā sambahulā saṅghādisesā āpattiyo āpajjiṃ parimāṇā paṭicchannāyopi appaṭicchannāyopi. Sohaṃ tasmiṃ bhūmiyaṃ ṭhito purimāpattīnaṃ antarāāpattiyo sarāmi, aparāāpattīnaṃ antarāāpattiyo sarāmi. Yaṃnūnāhaṃ saṅghaṃ purimāpattīnaṃ antarāāpattīnañca, aparāāpattīnaṃ antarāāpattīnañca, mūlāyapaṭikassanaṃ yāceyyaṃ dhammikena kammena akuppena ṭhānārahena, dhammena samodhānaparivāsaṃ, dhammena mānattaṃ, dhammena abbhāna’nti. So saṅghaṃ purimāpattīnaṃ antarā āpattīnañca, aparā āpattīnaṃ antarā āpattīnañca, mūlāyapaṭikassanaṃ yācati dhammikena kammena akuppena ṭhānārahena, dhammena samodhānaparivāsaṃ, dhammena mānattaṃ, dhammena abbhānaṃ. Taṃ saṅgho purimāpattīnaṃ antarā āpattīnañca, aparā āpattīnaṃ antarā āpattīnañca, mūlāya paṭikassati dhammikena kammena akuppena ṭhānārahena, dhammena samodhānaparivāsaṃ deti, dhammena mānattaṃ deti, dhammena abbheti. So, bhikkhave, bhikkhu visuddho tāhi āpattīhi."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjati parimāṇampi aparimāṇampi…pe… vavatthitampi sambhinnampi. So saṅghaṃ tāsaṃ āpattīnaṃ samodhānaparivāsaṃ yācati. Tassa saṅgho tāsaṃ āpattīnaṃ samodhānaparivāsaṃ deti. So parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjati aparimāṇāyo appaṭicchannāyo…pe… aparimāṇāyo paṭicchannāyo…pe… aparimāṇāyo paṭicchannāyopi appaṭicchannāyopi…pe… parimāṇāyopi aparimāṇāyopi appaṭicchannāyo. So saṅghaṃ antarāāpattīnaṃ mūlāyapaṭikassanaṃ yācati. Taṃ saṅgho antarāāpattīnaṃ mūlāya paṭikassi adhammikena kammena kuppena aṭṭhānārahena, adhammena samodhānaparivāsaṃ deti. So parivasāmīti maññamāno…pe… taṃ saṅgho purimā āpattīnaṃ antarāāpattīnañca, aparāāpattīnaṃ antarāāpattīnañca, mūlāya paṭikassati dhammikena kammena akuppena ṭhānārahena, dhammena samodhānaparivāsaṃ deti, dhammena mānattaṃ deti, dhammena abbheti. So, bhikkhave, bhikkhu visuddho tāhi āpattīhi (imepi cattāro vārā sī. syā. potthakesu paripuṇṇā dissanti)."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjati parimāṇampi aparimāṇampi…pe… vavatthitampi sambhinnampi. So saṅghaṃ tāsaṃ āpattīnaṃ samodhānaparivāsaṃ yācati. Tassa saṅgho tāsaṃ āpattīnaṃ samodhānaparivāsaṃ deti. So parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjati parimāṇāyopi aparimāṇāyopi paṭicchannāyo. So saṅghaṃ antarāāpattīnaṃ mūlāyapaṭikassanaṃ yācati. Taṃ saṅgho antarāāpattīnaṃ mūlāya paṭikassati adhammikena kammena kuppena aṭṭhānārahena, adhammena samodhānaparivāsaṃ deti. So parivasāmīti maññamāno antarā sambahulā saṅghādisesā āpattiyo āpajjati parimāṇāyopi aparimāṇāyopi paṭicchannāyo. So tasmiṃ bhūmiyaṃ ṭhito purimā āpattīnaṃ antarāāpattiyo sarati, aparāāpattīnaṃ antarāāpattiyo sarati. Tassa evaṃ hoti – ‘ahaṃ kho sambahulā saṅghādisesā āpattiyo āpajjiṃ parimāṇampi aparimāṇampi…pe… vavatthitampi sambhinnampi. Sohaṃ saṅghaṃ tāsaṃ āpattīnaṃ samodhānaparivāsaṃ yāciṃ. Tassa me saṅgho tāsaṃ āpattīnaṃ samodhānaparivāsaṃ adāsi. Sohaṃ parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjiṃ parimāṇāyopi aparimāṇāyopi paṭicchannāyo. Sohaṃ saṅghaṃ antarāāpattīnaṃ mūlāyapaṭikassanaṃ yāciṃ. Taṃ maṃ saṅgho antarāāpattīnaṃ mūlāyapaṭikassi adhammikena kammena kuppena aṭṭhānārahena, adhammena samodhānaparivāsaṃ adāsi. Sohaṃ parivasāmīti maññamāno antarā sambahulā saṅghādisesā āpattiyo āpajjiṃ parimāṇāyopi aparimāṇāyopi paṭicchannāyo. Sohaṃ tasmiṃ bhūmiyaṃ ṭhito purimā āpattīnaṃ antarāāpattiyo sarāmi, aparāāpattīnaṃ antarāāpattiyo sarāmi. Yaṃnūnāhaṃ saṅghaṃ purimā āpattīnaṃ antarā pattīnañca, aparāāpattīna antarāāpattīnañca, mūlāyapaṭikassanaṃ yāceyyaṃ dhammikena kammena akuppena ṭhānārahena, dhammena samodhānaparivāsaṃ, dhammena mānattaṃ, dhammena abbhāna’nti. So saṅghaṃ purimā āpattīnaṃ antarāāpattīnañca, aparāāpattīnaṃ antarāāpattīnañca, mūlāyapaṭikassanaṃ yācati dhammikena kammena akuppena ṭhānārahena, dhammena samodhānaparivāsaṃ, dhammena mānattaṃ, dhammena abbhānaṃ. Taṃ saṅgho purimā āpattīnaṃ antarāāpattīnañca, aparāāpattīnaṃ antarāāpattīnañca, mūlāya paṭikassati dhammikena kammena akuppena ṭhānārahena, dhammena samodhānaparivāsaṃ deti, dhammena mānattaṃ deti, dhammena abbheti. So, bhikkhave, bhikkhu visuddho tāhi āpattīhi."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "‘‘Idha pana, bhikkhave, bhikkhu sambahulā saṅghādisesā āpattiyo āpajjati parimāṇampi aparimāṇampi…pe… vavatthitampi sambhinnampi. So saṅghaṃ tāsaṃ āpattīnaṃ samodhānaparivāsaṃ yācati. Tassa saṅgho tāsaṃ āpattīnaṃ samodhānaparivāsaṃ deti. So parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjati parimāṇāyopi aparimāṇāyopi paṭicchannāyopi appaṭicchannāyopi. So saṅghaṃ antarāāpattīnaṃ mūlāyapaṭikassanaṃ yācati. Taṃ saṅgho antarāāpattīnaṃ mūlāya paṭikassati adhammikena kammena kuppena aṭṭhānārahena, adhammena samodhānaparivāsaṃ deti. So parivasāmīti maññamāno antarā sambahulā saṅghādisesā āpattiyo āpajjati parimāṇāyopi aparimāṇāyopi paṭicchannāyopi appaṭicchannāyopi. So tasmiṃ bhūmiyaṃ ṭhito purimā āpattīnaṃ antarāāpattiyo sarati, aparāāpattīnaṃ antarāāpattiyo sarati. Tassa evaṃ hoti – ‘ahaṃ kho sambahulā saṅghādisesā āpattiyo āpajjiṃ parimāṇampi aparimāṇampi…pe… vavatthitampi sambhinnampi. Sohaṃ saṅghaṃ tāsaṃ āpattīnaṃ samodhānaparivāsaṃ yāciṃ. Tassa me saṅgho tāsaṃ āpattīnaṃ samodhānaparivāsaṃ adāsi. Sohaṃ parivasanto antarā sambahulā saṅghādisesā āpattiyo āpajjiṃ parimāṇāyopi aparimāṇāyopi paṭicchannāyopi appaṭicchannāyopi. Sohaṃ saṅghaṃ antarāāpattīnaṃ mūlāyapaṭikassanaṃ yāciṃ. Taṃ maṃ saṅgho antarāāpattīnaṃ mūlāya paṭikassi adhammikena kammena kuppena aṭṭhānārahena, adhammena samodhānaparivāsaṃ adāsi. Sohaṃ parivasāmīti maññamāno antarā sambahulā saṅghādisesā āpattiyo āpajjiṃ parimāṇāyopi aparimāṇāyopi paṭicchannāyopi appaṭicchannāyopi. Sohaṃ tasmiṃ bhūmiyaṃ ṭhito purimā āpattīnaṃ antarāāpattiyo sarāmi, aparāāpattīnaṃ antarāāpattiyo sarāmi. Yaṃnūnāhaṃ saṅghaṃ purimāpattīnaṃ antarāāpattīnañca, aparāāpattīnaṃ antarāāpattīnañca, mūlāyapaṭikassanaṃ yāceyyaṃ dhammikena kammena akuppena ṭhānārahena, dhammena samodhānaparivāsaṃ, dhammena mānattaṃ, dhammena abbhāna’nti. So saṅghaṃ purimā āpattīnaṃ antarāāpattīnañca, aparāāpattīnaṃ antarāāpattīnañca, mūlāya paṭikassanaṃ yācati dhammikena kammena akuppena ṭhānārahena, dhammena samodhānaparivāsaṃ, dhammena mānattaṃ, dhammena abbhānaṃ. Taṃ saṅgho purimā āpattīnaṃ antarā āpattīnañca, aparā āpattīnaṃ antarā āpattīnañca, mūlāya paṭikassati dhammikena kammena akuppena ṭhānārahena, dhammena samodhānaparivāsaṃ deti, dhammena mānattaṃ deti, dhammena abbheti. So, bhikkhave, bhikkhu visuddho tāhi āpattīhi’’."
+       ]
+      ],
+      [
+       [
+        "centre",
+        "Tatiyanavakaṃ niṭṭhitaṃ."
+       ]
+      ]
+     ],
+     "pts": [
+      "2.0071",
+      "2.0072"
+     ],
+     "title": "11. Tatiyanavakaṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "1. ඉධ පන භික්ඛවෙ, භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති පරිමාණම්පි අපරිමාණම්පි -පෙ- වවත්ථිතම්පි සම්භින්නම්පි. සො සඞ්ඝං තාසං ආපත්තීනං සමොධානපරිවාසං යාචති. තස්ස සඞ්ඝො තාසං ආපත්තීනං සමොධානපරිවාසං දෙති. සො පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති පරිමාණායො අපටිච්ඡන්නායො. සො සඞ්ඝං අන්තරා ආපත්තීනං මූලායපටිකස්සනං යාචති. තං සඞ්ඝො අන්තරා ආපත්තීනං මූලායපටිකස්සති අධම්මිකෙන කම්මෙන කුප්පෙන අට්ඨානාරහෙන. අධම්මෙන සමොධානපරිවාසං දෙති. සො පරිවසාමීති මඤ්ඤමානො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති පරිමාණායො අපටිච්ඡන්නායො.{1}"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. මහණෙනි, මෙහි මහණෙක් පමණ වූ ද නො පමණ වූ ද ... නුමුසු වූ ද මුසු වූ ද බොහෝ සඟවෙසෙස් ඇවැත් අවදියි. හෙතෙමේ සඞ්ඝයාගෙන් ඒ ඇවැත්නට සමෝදහන් පිරිවෙස යදියි. සඞ්ඝ තෙමේ ඔහුට ඒ ඇවැත් සඳහා සමෝදහන් පිරිවෙස දෙයි. හෙතෙමේ පිරිවෙසෙනුයේ අතර ගණන් ඇති නො වැසුනු බොහෝ සඟවෙසෙස් ඇවැත් අවදියි. හෙතෙමේ සඞ්ඝයාගෙන් අතර ඇවැත් පිණිස මුලට ඇදීම යදී. සඞ්ඝතෙමේ කෝප්‍ය වූ (=ගැරහිය යුතු) තැනට නො නිසි නො දැහැමිකමින් ඔහු අතර ඇවැත් පිණිස මුලට අදියි. නො දැහැමින් පිරිවෙස දෙයි. හෙතෙමේ පිරිවෙසෙමි යි හඟනේ ඒ අතර ගණන් සහිත නො වැසුනු බොහෝ සඟවෙසෙස් ඇවැත් අවදියි."
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "11. දුතියමූලායපටිකස්සනවිසුද්ධිනවකං",
+     "si_title": "11. දෙවන මූලායපටිකස්සන විසුද්ධි නවකය",
+     "si_title_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "සො තස්මිං භූමියං ඨිතො පුරිමා{2} ආපත්තීනං අන්තරා ආපත්තියො සරති. අපරා ආපත්තීනං අන්තරා ආපත්තියො සරති. තස්ස එවං හොති: “අහං ඛො සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජිං පරිමාණම්පි අපරිමාණම්පි -පෙ- වවත්ථිතම්පි සම්භින්නම්පි. සොහං සඞ්ඝං තාසං ආපත්තීනං සමොධානපරිවාසං යාචිං. තස්ස මෙ සඞ්ඝො තාසං ආපත්තීනං සමොධානපරිවාසං අදාසි. සොහං පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජිං පරිමාණායො අපටිච්ඡන්නායො. සොහං සඞ්ඝං අන්තරා ආපත්තීනං මූලායපටිකස්සනං යාචිං. තං මං සඞ්ඝො අන්තරා ආපත්තීනං මූලායපටිකස්සි අධම්මිකෙන කම්මෙන කුප්පෙන අට්ඨානාරහෙන. අධම්මෙන සමොධානපරිවාසං අදාසි. සොහං පරිවසාමීති මඤ්ඤමානො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජිං පරිමාණායො අපටිච්ඡන්නායො. සොහං තස්මිං භූමියං ඨිතො පුරිමා ආපත්තීනං අන්තරා ආපත්තියො සරාමි. අපරා ආපත්තීනං අන්තරා ආපත්තියො සරාමි. යන්නූනාහං සඞ්ඝං පුරිමා ආපත්තීනං අන්තරා ආපත්තීනඤ්ච අපරා ආපත්තීනං අන්තරා ආපත්තීනඤ්ච මූලායපටිකස්සනං යාචෙය්යං ධම්මිකෙන කම්මෙන අකුප්පෙන ඨානාරහෙන, ධම්මෙන සමොධානපරිවාසං, ධම්මෙන මානත්තං, ධම්මෙන අබ්භානං”ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "හෙතෙමේ ඒ බිම සිටියේ පළමු ඇවැත්නට අතර ඇවැත් සමරයි. පසු ඇවැත්නට අතර ඇවැත් ද සමරයි. ඔහුව මෙසේ සිත් වේ. “මම් වූ කලි ගණන් සහිත වූ ද ගණන් රහිත වූ ද ... නුමුසු වූ ද මුසු වූ ද බොහෝ සඟවෙසෙස් ඇවැත් අවන්මි. ඒ මම සඞ්ඝයාගෙන් ඒ ඇවැත්නට සමෝදහන් පිරිවෙස යැදීමි. ඒ මට සඞ්ඝ තෙමේ ඒ ඇවැත් සඳහා සමෝදහන් පිරිවෙස දිනි. ඒ මම පිරිවෙසෙනුයෙම් අතර ගණන් සහිත නො වැසුනු බොහෝ සඟවෙසෙස් ඇවැත් අවන්මි. ඒ මම සඞ්ඝයාගෙන් අතර ඇවැතුන්ගේ මුලට ඇදීම යැදීම්, සඞ්ඝ තෙමේ ඒ මා කෝප්‍ය වූ තැනට නො නිසි නො දහැමිකමින් ඒ ඇවැත් සඳහා මුලට ඇදී ය. නො දැහැමින් සමෝදහන් පිරිවෙස දිනි. ඒ මම පිරිවෙසෙමි යි හඟනෙම් අතර පමණ වූ නො වැසුනු බොහෝ සඟවෙසෙස් ඇවැත් අවන්මි. ඒ මම එබිම සිටියෙම් පළමු ඇවැත්නට අතර ඇවැත් සමරමි. පසු ඇවැත්නට අතර ඇවැත් ද සමරමි. අකෝප්‍ය වූ තැනට නිසි දැහැමිකමින් පළමු ඇවැත්නට අතර ඇවැතුන්ගේත් පසු ඇවැත්නට අතර ඇවැතුන්ගේත් මුලට ඇදීම ද, දැහැමින් සමෝදහන් පිරිවෙස ද, දැහැමින් මානත ද, දැහැමින් අබ්භානය ද යදනෙම් නම් මැනවැ” යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "සො සඞ්ඝං පුරිමා ආපත්තීනං අන්තරා ආපත්තීනඤ්ච, අපරා ආපත්තීනං අන්තරා ආපත්තීනඤ්ච මූලායපටිකස්සනං යාචති ධම්මිකෙන කම්මෙන අකුප්පෙන ඨානාරහෙන, ධම්මෙන සමොධානපරිවාසං, ධම්මෙන මානත්තං, ධම්මෙන අබ්භානං තං සඞ්ඝො පුරිමා ආපත්තීනං අන්තරා ආපත්තීනඤ්ච අපරා ආපත්තීනං අන්තරා ආපත්තීනඤ්ච මූලායපටිකස්සති ධම්මිකෙන කම්මෙන අකුප්පෙන ඨානාරහෙන. ධම්මෙන සමොධානපරිවාසං දෙති. ධම්මෙන මානත්තං දෙති. ධම්මෙන අබ්භෙති. සො භික්ඛවෙ, භික්ඛු විසුද්ධො තාහි ආපත්තීහි."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "හෙතෙමේ සඞ්ඝයාගෙන් අකෝප්‍ය වූ තැනට නිසි දැහැමිකමින් පළමු ඇවැත්නට අතර ඇවැතුන්ගේත් පසු ඇවැත්නට අතර ඇවැතුන්ගේත් මූලායපටිකස්සනය ද, දැහැමින් සමෝදහන් පිරිවෙස ද, දැහැමින් මානත ද, දැහැමින් අබ්භානය ද යදී, සඞ්ඝ තෙමේ අකෝප්‍ය වූ තැනට නිසි දැහැමිකමින් ඔහුට පළමු ඇවැත්නට අතර ඇවැතුන්ගේත් පසු ඇවැත්නට අතර ඇවැතුන්ගේත් මූලාය පටිකස්සනය කෙරේ. දැහැමින් සමෝදහන් පිරිවෙස දෙයි. දැහැමින් මානත දෙයි. දැහැමින් අබ්භානය කෙරෙයි. මහණෙනි, ඒ මහණ තෙමේ ඒ ඇවැතුන්ගෙන් විශුද්ධ වූයේ වෙයි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "2-3",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "2-3. ඉධ පන භික්ඛවෙ, භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති පරිමාණම්පි අපරිමාණම්පි -පෙ- වවත්ථිතම්පි සම්භින්නම්පි. සො සඞ්ඝං තාසං ආපත්තීනං සමොධානපරිවාසං යාචති. තස්ස සඞ්ඝො තාසං ආපත්තීනං සමොධානපරිවාසං දෙති. සො පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති පරිමාණායො පටිච්ඡන්නායො -පෙ- පරිමාණායො පටිච්ඡන්නායොපි අපටිච්ඡන්නායොපි. සො සඞ්ඝං අන්තරා ආපත්තීනං මූලායපටිකස්සනං යාචති. තං සඞ්ඝො අන්තරා ආපත්තීනං මූලායපටිකස්සති අධම්මිකෙන කම්මෙන කුප්පෙන අට්ඨානාරහෙන. අධම්මෙන සමොධානපරිවාසං දෙති. සො පරිවසාමීති මඤ්ඤමානො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති පරිමාණායො පටිච්ඡන්නායොපි අපටිච්ඡන්නායොපි."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2-3 මහණෙනි, මෙහි මහණෙක් පමණ වූ ද අපමණ වූ ද ... නො මුසු වූ ද මුසු වූ ද බොහෝ සඟවෙසෙස් ඇවැත් අවදී. හෙතෙමේ සඞ්ඝයාගෙන් ඒ ඇවැතුන්ට සමෝදහන් පිරිවෙස යදී. සඞ්ඝ තෙමේ ඒ ඇවැතුන්ට සමෝදහන්පිරිවෙස දෙයි. හෙතෙමේ පිරිවෙසෙනුයේ අතර පමණ වූ පිළිසන් වූ ... පමණ වූ පිළිසන් වූත් පිළිසන් නො වූත් බොහෝ සඟවෙසෙස් ඇවැත් අවදී. හෙතෙමේ සඞ්ඝයාගෙන් අතර ඇවැතුන්ගේ මූලායපටිකස්සනය යදී. සඞ්ඝ තෙමේ ඔහුට කෝප්‍ය වූ තැනට නො නිසි නො දැහැමි කමෙන් අතර ඇවැතුන්ගේ මූලායපටිකස්සනය කෙරේ. නො දැහැමින් සමෝදහන් පිරිවෙස දෙයි. හෙතෙමේ පිරිවෙසෙමි යි හඟනේ ඒ අතර පමණ වූ වැසුනා වූත් නො වැසුනා වූත් බොහෝ සඟවෙසෙස් ඇවැත් අවදී."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "සො තස්මිං භූමියං ඨිතො පුරිමා ආපත්තීනං අන්තරා ආපත්තියො සරති. අපරා ආපත්තීනං අන්තරා ආපත්තියො සරති. තස්ස එවං හොති: “අහං ඛො සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජිං පරිමාණම්පි අපරිමාණම්පි -පෙ- වවත්ථිතම්පි සම්භින්නම්පි. සොහං සඞ්ඝං තාසං ආපත්තීනං සමොධානපරිවාසං යාචිං. තස්ස මෙ සඞ්ඝො තාසං ආපත්තීනං සමොධානපරිවාසං අදාසි. සොහං පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජිං පරිමාණායො{1} පටිච්ඡන්නායොපි අපටිච්ඡන්නායොපි. සොහං සඞ්ඝං අන්තරා ආපත්තීනං මූලායපටිකස්සනං යාචිං. තං මං සඞ්ඝො අන්තරා ආපත්තීනං මූලායපටිකස්සි, අධම්මිකෙන කම්මෙන කුප්පෙන අට්ඨානාරහෙන. අධම්මෙන සමොධානපරිවාසං අදාසි. සොහං පරිවසාමීති මඤ්ඤමානො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජිං පරිමාණා පටිච්ඡන්නායොපි අපටිච්ඡන්නායොපි. සොහං තස්මිං භූමියං ඨිතො පුරිමා ආපත්තීනං අන්තරා ආපත්තියො සරාමි. අපරා ආපත්තීනං අන්තරා ආපත්තියො සරාමි. යන්නූනාහං සඞ්ඝං පුරිමා{2} ආපත්තීනං අන්තරා ආපත්තීනඤ්ච, අපරා ආපත්තීනං අන්තරා ආපත්තීනඤ්ච මූලායපටිකස්සනං යාචෙය්යං ධම්මිකෙන කම්මෙන අකුප්පෙන ඨානාරහෙන, ධම්මෙන සමොධානපරිවාසං, ධම්මෙන මානත්තං, ධම්මෙන අබ්භාන”න්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "හෙතෙමේ එබිම සිටියේ පළමු ඇවැතුන්ට අතර ඇවැත් සිහිකෙරෙයි. පසු ඇවැතුන්ට අතර ඇවැත් ද සිහිකෙරෙයි. ඔහුට මෙසේ සිත් වේ. “මම පමණ වූ ද අපමණ වූ ද ... නුමුසු වූ ද මුසු වූ ද බොහෝ සඟවෙසෙස් ඇවැත් අවන්මි. ඒ මම සඞ්ඝයයාගෙන් ඒ ඇවැතුන්ට සමෝදහන් පිරිවෙස යැදීමි. ඒ මට සඞ්ඝතෙමේ ඒ ඇවැත් සඳහා සමෝදහන් පිරිවෙස දිනි. ඒ මම පිරිවෙසෙනුයෙම් ඒ අතර පමණ වූ වැසුනා වූත් නො වැසුනා වූත් බොහෝ සඟවෙසෙස් ඇවැත් අවන්මි. ඒ මම් සඞ්ඝයාගෙන් අතර ඇවැතුන්ගේ මූලායපටිකස්සනය යැදීමි. සඞ්ඝතෙමේ ඒ මට කෝප්‍ය වූ තැනට නො නිසි නො දැහැමිකමින් මූලාපටිකස්සනය කෙළේය. නො දැහැමින් සමෝදහන් පිරිවෙස දිනි. ඒ මම පිරිවෙසෙමි යි හඟනෙම් ඒ අතර පමණ වූ වැසුනා වූත් නො වැසුනා වූත් බොහෝ සඟවෙසෙස් ඇවැත් අවන්මි. ඒ මම එබිම සිටියෙම් පළමු ඇවැතුන්ට අතර ඇවැත් සිහිකරමි. පසු ඇවැතුන්ට අතර ඇවැත් ද සිහිකරමි. මම සඞ්ඝයාගෙන් අකෝප්‍ය වූ තැනට නිසි දැහැමිකමින් පළමු ඇවතුන්ට අතර ඇවැතුන්ගේත් පසු ඇවැතුන්ට අතර ඇවැතුන්ගේත් මූලායපටිකස්සනය ද, දැහැමින් සමෝදහන්පිරිවෙස ද, දැහැමින් මානත ද, දැහැමින් අබ්භානය ද යදනෙම් නම් මැනවැ” යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "සො සඞ්ඝං පුරිමා ආපත්තීනං අන්තරා ආපත්තීනඤ්ච, අපරා ආපත්තීනං අන්තරා ආපත්තීනඤ්ච මූලායපටිකස්සනං යාචති ධම්මිකෙන කම්මෙන අකුප්පෙන ඨානාරහෙන, ධම්මෙන සමොධානපරිවාසං, ධම්මෙන මානත්තං, ධම්මෙන අබ්භානං. තං සඞ්ඝො පුරිමා ආපත්තීනං අන්තරා ආපත්තීනඤ්ච, අපරා ආපත්තීනං අන්තරා ආපත්තීනඤ්ච මූලාය පටිකස්සති ධම්මිකෙන කම්මෙන අකුප්පෙන ඨානාරහෙන, ධම්මෙන සමොධානපරිවාසං දෙති. ධම්මෙන මානත්තං දෙති. ධම්මෙන අබ්භෙති. සො භික්ඛවෙ භික්ඛු විසුද්ධො තාහි ආපත්තීහි."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "හෙතෙමේ සඞ්ඝයාගෙන් අකෝප්‍ය වූ තැනට නිසි දැහැමිකමින් පළමු ඇවැතුන්ට අතර ඇවැතුන්ගේත් පසු ඇවැතුන්ට අතර ඇවැතුන්ගේත් මූලායපටිකස්සනය ද, දැහැමින් සමෝදහන් පිරිවෙස ද, දැහැමින් මානත ද, දැහැමින් අබ්භානය ද යදියි. සඞ්ඝතෙමේ අකෝප්‍ය වූ තැනට සුදුසු දැහැමිකමින් ඔහුට පළමු ඇවැතුන්ට අතර ඇවැතුන් පිණිසත් පසු ඇවැතුන්ට අතර ඇවැතුන් පිණිසත් මූලායපටිකස්සනය කෙරේ. දැහැමින් සමෝදහන්පිරිවෙස දෙයි. දැහැමින් මානත දෙයි. දැහැමින් අබ්භාන කෙරෙයි. මහණෙනි, ඒ මහණ තෙමේ ඒ ඇවැතුන්ගෙන් විශුද්ධ වූයේ වේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "4-6",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "4-6. ඉධ පන භික්ඛවෙ සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති පරිමාණම්පි අපරිමාණම්පි -පෙ- වවත්ථිතම්පි සම්භින්නම්පි. සො සඞ්ඝං තාසං ආපත්තීනං සමොධානපරිවාසං යාචති. තස්ස සඞ්ඝො තාසං ආපත්තීනං සමොධානපරිවාසං දෙති. සො පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති අපරිමාණායො අපටිච්ඡන්නායො -පෙ- අපරිමාණායො පටිච්ඡන්නායො -පෙ- අපරිමාණායො පටිච්ඡන්නායොපි අපටිච්ඡන්නායොපි.{*}සො සඞ්ඝං අන්තරා ආපත්තීනං මූලායපටිකස්සනං යාචති. තං සඞ්ඝො අන්තරා ආපත්තීනං මූලාය පටිකස්සති{1}. අධම්මිකෙන කම්මෙන කුප්පෙන අට්ඨානාරහෙන. අධම්මෙන සමොධානපරිවාසං දෙති. සො පරිවසාමීති මඤ්ඤමානො -පෙ- ධම්මෙන සමොධානපරිවාසං දෙති. ධම්මෙන මානත්තං දෙති. ධම්මෙන අබ්භෙති. සො භික්ඛවෙ භික්ඛු විසුද්ධො තාහි ආපත්තීහි."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "4-6. මහණෙනි, මෙහි මහණෙක් පමණ වු ද නො පමණ වූ ද ... නුමුසු වූ ද මුසු වූ ද බොහෝ සඟවෙසෙස් ඇවැතුන්ට පැමිණේ. හෙතෙමේ ඒ ඇවැතුන්ට සඞ්ඝයාගෙන් සමෝදහන් පිරිවෙස යදියි. සඞ්ඝ තෙමේ ඒ ඇවැතුන් සඳහා ඔහුට සමෝදහන්පිරිවෙස දෙයි. හෙතෙමේ පිරිවෙසෙනුයේ නො පමණ වූ නො පිළිසන් වූ ... නො පමණ වූ පිළිසන් වූ ... නො පමණ වූ පිළිසන් වූත් නො පිළිසන් වූත් බොහෝ වූ සඟවෙසෙස් ඇවැත් අවදියි. හෙතෙමේ සඞ්ඝයාගෙන් අතර ඇවැතුන්ගේ මුලට ඇදීම යදියි. සඞ්ඝතෙමේ ඔහු කෝප්‍ය වූ තැනට නො නිසි වූ නො දැහැමිකමින් අතර ඇවැත් පිණිස මුලට අදියි. නො දැහැමින් සමෝදහන් පිරිවෙස දෙයි. හෙතෙමේ පිරිවෙසෙමි යි හඟිමින් ... දැහැමින් සමෝදහන්පිරිවෙස දෙයි. දැහැමින් මානාත දෙයි. දැහැමින් අබ්භාන කෙරෙයි. මහණෙනි, ඒ මහණතෙමේ ඒ ඇවැතින් විශුද්ධ වූයේ වෙයි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "7",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "7. ඉධ පන භික්ඛවෙ භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති පරිමාණම්පි අපරිමාණම්පි -පෙ- වවත්ථිතම්පි සම්භින්නම්පි. සො සඞ්ඝං තාසං ආපත්තීනං සමොධානපරිවාසං යාචති. තස්ස සඞ්ඝො තාසං ආපත්තීනං සමොධානපරිවාසං දෙති. සො පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති පරිමාණායොපි අපරිමාණායොපි අපටිච්ඡන්නායො. සො සඞ්ඝං අන්තරා ආපත්තීනං මූලායපටිකස්සනං යාචති. තං සඞ්ඝො අන්තරා ආපත්තීනං මූලායපටිකස්සති අධම්මිකෙන කම්මෙන කුප්පෙන අට්ඨානාරහෙන, අධම්මෙන සමොධානපරිවාසං දෙති. සො පරිවසාමීති මඤ්ඤමානො -පෙ- ධම්මෙන සමොධානපරිවාසං දෙති. ධම්මෙන මානත්තං දෙති. ධම්මෙන අබ්භෙති. සො භික්ඛවෙ භික්ඛු අවිසුද්ධො තාහි ආපත්තීහි."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "7. මහණෙනි, මෙහි මහණෙක් පමණ වූ ද අපමණ වූ ද ... නුමුසු වූ ද මුසු වූ ද බොහෝ වූ සඟවෙසෙස් ඇවැත් අවදියි. හෙතෙමේ සඞ්ඝයාගෙන් ඒ ඇවැතුන්ට සමෝදහන් පිරිවෙස යදියි. ඔහුට සඞ්ඝතෙමේ ඒ ඇවැතුන් සඳහා සමෝදහන්පිරිවෙස දෙයි. හෙතෙමේ පිරිවෙසෙනුයේ අතර පමණ වූ ද නො පමණ වූ ද නො පිළිසන් වූ බොහෝ සඟවෙසෙස් ඇවැත් අවදියි. හෙතෙමේ සඞ්ඝයාගෙන් අතර ඇවැතුන්ගේ මුලට ඇදීම යදියි. සඞ්ඝතෙමේ ඔහු කෝප්‍ය වූ තැනට නිසි නො වූ නො දැහැමිකමින් අතර ඇවැත් පිණිස මුලට අදියි. නො දැහැමින් සමෝදහන් පිරිවෙස දෙයි. හෙතෙමේ පිරිවෙසෙමි යි හඟිමින් ... දැහැමින් සමෝදහන් පිරිවෙස දෙයි. දැහැමින් මානත දෙයි. දැහැමින් අබ්භාන කෙරෙයි. මහණෙනි, ඒ මහණතෙමේ ඒ ඇවැතුන්ගෙන් විශුද්ධ වූයේ වෙයි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "8",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "8. ඉධ පන භික්ඛවෙ භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති පරිමාණම්පි අපරිමාණම්පි -පෙ- වවත්ථිතම්පි සම්භින්නම්පි. සො සඞ්ඝං තාසං ආපත්තීනං සමොධානපරිවාසං යාචති. තස්ස සඞ්ඝො තාසං ආපත්තීනං සමොධානපරිවාසං දෙති. සො පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති පරිමාණායොපි අපරිමාණායොපි පටිච්ඡන්නායො. සො සඞ්ඝං අන්තරා ආපත්තීනං මූලායපටිකස්සනං යාචති. තං සඞ්ඝො අන්තරා ආපත්තීනං මූලායපටිකස්සති අධම්මිකෙන කම්මෙන කුප්පෙන අට්ඨානාරහෙන. අධම්මෙන සමොධානපරිවාසං දෙති. සො පරිවසාමීති මඤ්ඤමානො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති පරිමාණායොපි අපරිමාණායොපි පටිච්ඡන්නායො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "8. මහණෙනි, මෙහි මහණෙක් පමණ වූත් අපමණ වූත් ... නුමුසු වූත් මුසු වූත් බොහෝ වූ සඟවෙසෙස් ඇවැත් අවදියි. හෙතෙමේ සඞ්ඝයාගෙන් ඒ ඇවැතුන්ට සමෝදහන් පිරිවෙස යදියි. සඞ්ඝතෙමේ ඔහුට ඒ ඇවැත් සඳහා සමෝදහන් පිරිවෙස දෙයි. හෙතෙමේ පිරිවෙසෙනුයේ අතර පමණ වූ ද නො පමණ වූ ද පිළිසන් වූ බොහෝ සඟවෙසෙස් ඇවැත් අවදියි. හෙතෙමේ සඞ්ඝයාගෙන් අතර ඇවැතුන්ගේ මුලට ඇදීම යදියි. සඞ්ඝතෙමේ ඔහු කෝප්‍ය වූ තැනට නිසි නො වූ නො දැහැමිකමින් අතර ඇවැත් පිණිස මුලට අදියි. නො දැහැමින් සමෝදහන් පිරිවෙස දෙයි. හෙතෙමේ පිරිවෙසෙමි යි හඟෙන් අතර පමණ වූ ද නො පමණ වූ ද පිළිසන් වූ බොහෝ සඟවෙසෙස් ඇවැත් අවදියි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "සො තස්මිං භූමියං ඨිතො පුරිමා ආපත්තීනං අන්තරා ආපත්තියො සරති. අපරා ආපත්තීනං අන්තරා ආපත්තියො සරති. තස්ස එවං හොති “අහං ඛො සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජිං පරිමාණම්පි -පෙ- වවත්ථිතම්පි සම්භින්නම්පි. සොහං සඞ්ඝං තාසං ආපත්තීනං සමොධානපරිවාසං යාචිං. තස්ස මෙ සඞ්ඝො තාසං ආපත්තීනං සමොධානපරිවාසං අදාසි. සොහං පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජිං පරිමාණායො පටිච්ඡන්නායො. සොහං සඞ්ඝං අන්තරා ආපත්තීනං මූලායපටිකස්සනං යාචිං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "හෙතෙමේ එබිම සිටියේ පළමු ඇවැතුන්ට අතර ඇවැත් සිහි කෙරෙයි. පසු ඇවැතුන්ට අතර ඇවැත් ද සිහි කෙරෙයි. ඔහුට මෙබඳු සිතෙක් වෙයි. මම වූ කලි නො පමණ වූත් පමණ වූත් ... නුමුසු වූත් මුසු වූත් බොහෝ වූ සඟවෙසෙස් ඇවැත් අවන්මි. ඒ මම සඞ්ඝයාගෙන් ඒ ඇවතුන්ට සමෝදහන්පිරිවෙස යැද්දෙමි. සඞ්ඝතෙමේ ඒ මට ඒ ඇවැතුන් සඳහා සමෝදහන්පිරිවෙස දිනි. ඒ මම පිරිවෙසෙනුයෙම් ඒ අතර පමණ වූත් නො පමණ වූත් පිළිසන් වු බොහෝ සඟවෙසෙස් ඇවැත් අවන්මි. ඒ මම සඞ්ඝයාගෙන් අතර ඇවතුන්ගේ මුලට ඇදීම යැද්දෙමි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "තං මං සඞ්ඝො අන්තරා ආපත්තීනං මූලායපටිකස්සි අධම්මිකෙන කම්මෙන කුප්පෙන අට්ඨානාරහෙන. අධම්මෙන සමොධානපරිවාසං අදාසි. සොහං පරිවසාමීති මඤ්ඤමානො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජිං පරිමාණායොපි අපරිමාණායොපි පටිච්ඡන්නායො. සොහං තස්මිං භූමියං ඨිතො පුරිමා ආපත්තීනං අන්තරා ආපත්තියො සරාමි. අපරා ආපත්තීනං අන්තරා ආපත්තියො සරාමි. යන්නූනාහං සඞ්ඝං පුරිමා ආපත්තීනං අන්තරා ආපත්තීනඤ්ච අපරා ආපත්තීනං අන්තරා ආපත්තීනඤ්ච මූලායපටිකස්සනං යාචෙය්යං ධම්මිකෙන කම්මෙන අකුප්පෙන ඨානාරහෙන, ධම්මෙන සමොධානපරිවාසං, ධම්මෙන මානත්තං, ධම්මෙන අබ්භානං”ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "සඞ්ඝතෙමේ ඒ මට කෝප්‍ය වූ තැනට නිසි නො වූ නො දැහැමිකමින් අතර ඇවැතුන්ගේ මූලායපටිකස්සනය කෙළේය. නො දැහැමින් සමෝදහන්පිරිවෙස දිනි. ඒ මම පිරිවෙසෙමි යි හඟනෙම් අතර පමණ වූත් අපමණ වූත් පිළිසන් වූ බොහෝ සඟවෙසෙස් ඇවැත් අවන්මි. ඒ මම එබිම සිටියෙම් පළමු ඇවැතුන්ට අතර ඇවැත් සිහිකරමි. පසු ඇවැතුන්ට අතර ඇවැත් ද සිහිකරමි. මම සඞ්ඝයාගෙන් අකෝප්‍ය වූ තැනට නිසි වූ දැහැමිකමින් පළමු ඇවැතුන්ට අතර ඇවැතුන්ගේත් පසු ඇවැතුන්ට අතර ඇවැතුන්ගේත් මූලායපටිකස්සනය ද, දැහැමින් සමෝදහන් පිරිවෙස ද, දැහැමින් මානත ද, දැහැමින් අබ්භානය ද යදනෙම් නම් ඉතා මැනවැ” යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "සො සඞ්ඝං පුරිමා ආපත්තීනං අන්තරා ආපත්තීනඤ්ච, අපරා ආපත්තීනං අන්තරා ආපත්තීනඤ්ච මූලායපටිකස්සනං යාචති ධම්මිකෙන කම්මෙන අකුප්පෙන ඨානාරහෙන, ධම්මෙන සමොධානපරිවාසං, ධම්මෙන මානත්තං, ධම්මෙන අබ්භානං. තං සඞ්ඝො පුරිමා ආපත්තීනං අන්තරා ආපත්තීනඤ්ච අපරා ආපත්තීනං අන්තරා ආපත්තීනඤ්ච මූලායපටිකස්සති ධම්මිකෙන කම්මෙන අකුප්පෙන ඨානාරහෙන. ධම්මෙන සමොධානපරිවාසං දෙති. ධම්මෙන මානත්තං දෙති. ධම්මෙන අබ්භෙති. සො භික්ඛවෙ භික්ඛු විසුද්ධො තාහි ආපත්තීහි."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "හෙතෙමේ සඞ්ඝයාගෙන් අකෝප්‍ය වූ තැනට නිසි වූ දැහැමිකමින් පළමු ඇවැතුන්ට අතර ඇවැතුන්ගේත් පසු ඇවැතුන්ට අතර ඇවැතුන්ගේත් මූලායපටිකස්සනය ද, දැහැමින් සමෝදහන් පිරිවෙස ද, දැහැමින් මානත ද, දැහැමින් අබ්භානය ද යදියි. සඞ්ඝතෙමේ ඔහුට අකෝප්‍ය වූ තැනට නිසි වූ දැහැමිකමින් පළමු ඇවැතුන්ට අතර ඇවැතුන් පිණිසත් පසු ඇවැතුන්ට අතර ඇවැත් පිණිසත් මූලායපටිකස්සනය කෙරෙයි. දැහැමින් සමෝදහන්පිරිවෙස දෙයි. දැහැමින් මානත දෙයි. දැහැමින් අබ්භාන කෙරෙයි. මහණෙනි, එ මහණ තෙමේ ඒ ඇවැතුන්ගෙන් විශුද්ධ වූයේ වෙයි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "9",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "9. ඉධ පන භික්ඛවෙ, භික්ඛු සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති පරිමාණම්පි අපරිමාණම්පි -පෙ- වවත්ථිතම්පි සම්භින්නම්පි. සො සඞ්ඝං තාසං ආපත්තීනං සමොධානපරිවාසං යාචති. තස්ස සඞ්ඝො තාසං ආපත්තීනං සමොධානපරිවාසං දෙති. සො පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති පරිමාණායොපි අපරිමාණායොපි පටිච්ඡන්නායොපි අපටිච්ඡන්නායොපි. සො සඞ්ඝං අන්තරා ආපත්තීනං මූලායපටිකස්සනං යාචති. තං සඞ්ඝො අන්තරා ආපත්තීනං මූලායපටිකස්සති අධම්මිකෙන කම්මෙන කුප්පෙන අට්ඨානාරහෙන. අධම්මෙන සමොධානපරිවාසං දෙති. සො පරිවසාමීති මඤ්ඤමානො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජති පරිමාණායොපි අපරිමාණායොපි පටිච්ඡන්නායොපි අපටිච්ඡන්නායොපි."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "9. මහණෙනි, මෙහි මහණෙක් පමණ වූ ද අපමණ වූ ද ... වෙන් වෙන් වූ ද මුසු වූ ද බොහෝ සඟවෙසෙස් ඇවැත් අවදියි. හෙතෙමේ සඞ්ඝයාගෙන් ඒ ඇවැතුන්ට සමෝදහන් පිරිවෙස යදියි. සඞ්ඝතෙමේ ඔහුට ඒ ඇවත් සඳහා සමෝදහන් පිරිවෙස දෙයි. හෙතෙමේ පිරිවෙසෙනුයේ අතර පමණ වූ ද අපමණ වූ ද වැසුනා වූ ද නො වැසුනා වූ ද බොහෝ සඟවෙසෙස් ඇවැත්නට පැමිණේ. හෙතෙමේ සඞ්ඝයාගෙන් අතර ඇවැතුන්ගේ මූලායපටිකස්සනය යදී. සඞ්ඝතෙමේ කෝප්‍ය වූ තැනට නො නිසි දැහැමිකමින් ඔහුට අතර ඇවැතුන්ගේ මූලායපටිකස්සනය කෙරේ. හෙතෙමේ පිරිවෙසෙමි යි හඟනේ ඒ අතර පමණ වූ ද අපමණ වූ ද පිළිසන් වූ ද නො පිළිසන් වූ ද බොහෝ සඟවෙසෙස් ඇවැත් අවදියි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "සො තස්මිං භූමියං ඨිතො පුරිමා ආපත්තීනං අන්තරා ආපත්තියො සරති, අපරා ආපත්තීනං අන්තරා ආපත්තියො සරති. තස්ස එවං හොති: “අහං ඛො සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජිං පරිමාණම්පි අපරිමාණම්පි එකනාමම්පි නානානාමම්පි සභාගම්පි විසභාගම්පි වවත්ථිතම්පි සම්භින්නම්පි. සොහං සඞ්ඝං තාසං ආපත්තීනං සමොධානපරිවාසං යාචිං. තස්ස මෙ සඞ්ඝො තාසං ආපත්තීනං සමොධානපරිවාසං අදාසි. සොහං පරිවසන්තො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජිං පරිමාණායොපි අපරිමාණායොපි පටිච්ඡන්නායොපි අපටිච්ඡන්නායොපි. සොහං සඞ්ඝං අන්තරා ආපත්තීනං මූලායපටිකස්සනං යාචිං. තං මං සඞ්ඝො අන්තරා ආපත්තීනං මූලායපටිකස්සි අධම්මිකෙන කම්මෙන කුප්පෙන අට්ඨානාරහෙන:-"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "හෙතෙමේ එබිම සිටියේ පළමු ඇවැතුන්ට අතර ඇවැත් සිහිකරයි. පසු ඇවැතුන්ට අතර ඇවත් ද සිහිකරයි. ඔහුට මෙසේ සිත් වෙයි. “මම් පමණ වූ ද අපමණ වූ ද එක් නම් ඇත්තා වූ ද වෙන් වෙන් නම් ඇත්තා වූ ද සභාග වූ ද විසභාග වූ ද වෙන් වෙන් වූ ද මුසු වූ ද බොහෝ සඟවෙසෙස් ඇවැත් අවන්මි, ඒ මම සඞ්ඝයාගෙන් ඒ ඇවැතුන්ට සමෝදහන් පිරිවෙස යැදීමි. සඞ්ඝතෙමේ ඒ මට ඒ ඇවැත් සඳහා සමෝදහන් පිරිවෙස දිනි. ඒ මම පිරිවෙසෙනුයෙම් ඒ අතර පමණ වූ ද අපමණ වූ ද පිළිසන් වූ ද නො පිළිසන් වූ ද බොහෝ සඟවෙසෙස් ඇවැත් අවන්මි. ඒ මම සඞ්ඝයාගෙන් අතර ඇවැතුන්ගේ මූලායපටිකස්සනය යැදීමි. සඞ්ඝතෙමේ ඒ මට කෝප්‍ය වූ තැනට නො නිසි නො දැහැමි කමින් අතර ඇවැතුන්ගේ මූලායපටිකස්සනය කෙළේ ය:-"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "අධම්මෙන සමොධානපරිවාසං අදාසි. සොහං පරිවසාමීති මඤ්ඤමානො අන්තරා සම්බහුලා සඞ්ඝාදිසෙසා ආපත්තියො ආපජ්ජිං පරිමාණායොපි අපරිමාණායොපි පටිච්ඡන්නායොපි අපටිච්ඡන්නායොපි. සොහං තස්මිං භූමියං ඨිතො පුරිමා ආපත්තීනං අන්තරා ආපත්තියො සරාමි. අපරා ආපත්තීනං අන්තරා ආපත්තියො සරාමි. යන්නූනාහං සඞ්ඝං පුරිමා ආපත්තීනං අන්තරා ආපත්තීනඤ්ච අපරා ආපත්තීනං අන්තරා ආපත්තීනඤ්ච මූලායපටිකස්සනං යාචෙය්යං ධම්මිකෙන කම්මෙන අකුප්පෙන ඨානාරහෙන, ධම්මෙන මානත්තං, ධම්මෙන අබ්භාන”න්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "නො දැහැමින් සමෝදහන් පිරිවෙස දිනි. ඒ මම පිරිවෙසෙමි යි හඟනෙම් ඒ අතර පමණ වූ ද නො පමණ වූ ද පිළිසන් වූ ද නො පිළිසන් වූ ද බොහෝ සඟවෙසෙස් ඇවැත් අවන්මි. ඒ මම එබිම සිටියෙම් පළමු ඇවැතුන්ට අතර ඇවැත් සමරමි. පසු ඇවැතුන්ට අතර ඇවැත් ද සමරමි. මම සඞ්ඝයාගෙන් අකෝප්‍ය වූ තැනට නිසි දැහැමිකමින් පළමු ඇවැතුන්ට අතර ඇවැතුන් පිණිසත් පසු ඇවැතුන්ට අතර ඇවැතුන් පිණිසත් මුලට ඇදීම ද, දැහැමින් සමෝදහන් පිරිවෙස ද, දැහැමින් මානත ද, දැහැමින් අබ්භානය ද, යදනෙම් නම් මැනවැ”යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "සො සඞ්ඝං පුරිමා ආපත්තීනං අන්තරා ආපත්තීනඤ්ච අපරා ආපත්තීනං අන්තරා ආපත්තීනඤ්ච මූලායපටිකස්සනං යාචති ධම්මිකෙන කම්මෙන අකුප්පෙන ඨානාරහෙන, ධම්මෙන සමොධානපරිවාසං, ධම්මෙන මානත්තං, ධම්මෙන අබ්භානං. තං සඞ්ඝො පුරිමා ආපත්තීනං අන්තරා ආපත්තීනඤ්ච අපරා ආපත්තීනං අන්තරා ආපත්තීනඤ්ච, මූලායපටිකස්සති ධම්මිකෙන කම්මෙන අකුප්පෙන ඨානාරහෙන. ධම්මෙන සමොධානපරිවාසං දෙති. ධම්මෙන මානත්තං දෙති. ධම්මෙන අබ්භෙති. සො භික්ඛවෙ භික්ඛු විසුද්ධො තාහි ආපත්තිහී’ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "හෙතෙමේ සඞ්ඝයාගෙන් අකෝප්‍ය වූ තැනට නිසි ධාර්මිකකර්‍මයෙන් පළමු ආපත්තීන්ට අතර ආපත්තීන්ගේත් පසු ආපත්තීන්ට අතර ආපත්තීන්ගේත් මූලායපටිකස්සනය ද, දැහැමින් සමෝධානපරිවාසය ද, දැහැමින් මානත ද, දැහැමින් අබ්භානය ද ඉල්ලයි. සඞ්ඝ තෙමේ ඔහුට අකෝප්‍ය වූ ස්ථානාර්‍හ වූ ධාර්මිකකර්‍මයෙන් පළමු ඇවැතුන්ට අතර ඇවැතුන්ගේත් පසු ඇවැතුන්ට අතර ඇවැතුන්ගේත් මූලායපටිකස්සනය කෙරෙයි. දැහැමින් සමෝධානපරිවාසය දෙයි. දැහැමින් මානත දෙයි. දැහැමින් අබ්භානකර්‍මය කෙරෙයි. මහණෙනි, ඒ මහණ තෙමේ ඒ ආපත්තීන්ගෙන් විශුද්ධ වූයේ වේ යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "දුතියමූලායපටිකස්සනවිසුද්ධිනවකං නිට්ඨිතං."
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "දෙවන මූලායපටිකස්සනවිසුද්ධිනවකය නිමියේ ය."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  }
+ ],
+ "end": {
+  "pali": [
+   "Samuccayakkhandhako tatiyo.",
+   "Tassuddānaṃ –",
+   "Appaṭicchannā ekāha-dvīha-tīha-catūha ca;",
+   "Pañcāhapakkhadasannaṃ, āpattimāha mahāmuni.",
+   "Suddhanto ca vibbhamanto, parimāṇamukhaṃ dve bhikkhū;",
+   "Tattha saññino dve yathā, vematikā tatheva ca.",
+   "Missakadiṭṭhino dve ca, asuddhakekadiṭṭhino;",
+   "Dve ceva suddhadiṭṭhino.",
+   "Tatheva ca eko chādeti, atha makkhamatena ca;",
+   "Ummattakadesanañca, mūlā aṭṭhārasa (pannarasa (ka.)) visuddhato.",
+   "Ācariyānaṃ vibhajjapadānaṃ (vibhajjavādīnaṃ (sī.)), tambapaṇṇidīpapasādakānaṃ;",
+   "Mahāvihāravāsīnaṃ, vācanā saddhammaṭṭhitiyāti.",
+   "Samuccayakkhandhakaṃ niṭṭhitaṃ."
+  ],
+  "apz": [],
+  "bjt": [
+   {
+    "type": "centered",
+    "text": "සමුච්චයකඛන්‍ධකය තෙවැනි යි."
+   },
+   {
+    "type": "unindented",
+    "text": "**එහි උද්දානය:**"
+   },
+   {
+    "type": "paragraph",
+    "text": "අපටිච්ඡන්න ය, ඒකාහපටිච්ඡන්න ය, ද්වීහපටිච්ඡන්න ය, තීහපටිච්ඡන්නය, චතුහපටිච්ඡන්න ය, පඤ්චාහපටිච්ඡන්න ය, පක්ඛ- දසාහ- පටිච්ඡන්න ය යන ඇවැත් ද සුද්ධන්තපරිවාසය ද මුනීද්‍රයන් වහන්සේ වදාළ සේක."
+   },
+   {
+    "type": "paragraph",
+    "text": "වීබ්හන්තාදිවාර (සිවුසිය) ද, පරිමාණාදිවාර අට ද, ද්වේභික්ඛුවාර එකොළොසෙහි - ආපත්තිසඤ්ඤී ද, වෙමතික දෙදෙන ද, මිස්සකදිටඨි ද, මිස්සකයෙහි ගරුකදිට්ඨි ද,"
+   },
+   {
+    "type": "paragraph",
+    "text": "මිස්සකයෙහි මිස්සකදිට්ඨි ද, සුද්ධකයෙහි ගරුකදිට්ඨි ද, සුද්ධදිට්ඨි ද, ආපත්තිඡාදනය ද, යලි පක්කමිත (මක්බධම්ම විසින් ආරෝචනා නො කිරීම) සමග -"
+   },
+   {
+    "type": "paragraph",
+    "text": "උම්මත්තක හා (පාමොක්) දේසනා ද, මූලායපටිකස්සන - අවිසුද්ධි - විසුද්ධි (නවක තුන) ද යන මොහු තාම්‍රපර්ණිද්වීපප්‍රසාදක වූ මහාවිහාරවාසී විභජ්ජවාදී ආචාර්‍ය්‍යවරයන්ගේ ශාසනස්ථිතිය පිණිස වූ (චුල්ලවග්ගසමුච්චයකඛන්‍ධකයෙහි) වාචනාමාර්‍ගයෝ යි."
+   },
+   {
+    "type": "centered",
+    "text": "සමුච්වයක්බන්‍ධකය නිමි."
+   }
+  ],
+  "bjt_notes": []
+ },
+ "report": {
+  "joined": [],
+  "low": [
+   [
+    [
+     "160"
+    ],
+    [
+     0.75
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   [
+    [
+     "178"
+    ],
+    [
+     0.46
+    ],
+    [
+     0.65,
+     0.2
+    ]
+   ],
+   [
+    [
+     "180"
+    ],
+    [
+     0.27
+    ],
+    [
+     1.0,
+     0.97
+    ]
+   ],
+   [
+    [
+     "183"
+    ],
+    [
+     0.66
+    ],
+    [
+     1.0,
+     0.53
+    ]
+   ],
+   [
+    [
+     "184"
+    ],
+    [
+     0.84
+    ],
+    [
+     1.0,
+     0.5
+    ]
+   ]
+  ]
+ }
+}

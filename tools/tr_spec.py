@@ -14,6 +14,8 @@ Every entry says what was read and when.
 """
 SN = 'Opening only: Buddha Jayanthi opens the rule with “සාවත්ථිනිදානං –” where CST writes the frame out (“Tena samayena buddho bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme”); the same story from “Tena kho pana samayena …” to “… imaṃ sikkhāpadaṃ uddisantu”; the row before ends with the rule’s closing line in both. Read 2026-12-08.'
 SK = 'Opening and ending only: Buddha Jayanthi opens the sekhiya with “සාවත්ථිනිදානං –” where CST writes the frame out (“Tena samayena buddho bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme.”), and its closing line has no “niṭṭhitaṃ”. With the frame and that word set aside the row’s opening and ending are 0.9–1.0 and the whole 0.9–1.0 (computed); the story, rule, explanation and non-offence clause read in both. Read 2026-12-08.'
+BC = 'Ending only: Buddha Jayanthi closes the section with a centred line of its own (“… niṭṭhitaṃ.” / “… niṭṭhitā.” / “… niṭṭhito.”) where CST has none; the act, its request, motion and announcement the same in both from opening to “… evametaṃ dhārayāmī’’ti”. Read 2026-12-09.'
+BW = 'The same request and motion from opening to ending; Buddha Jayanthi writes out more of the bhikkhu’s account of his earlier offences and acts (the request repeated with “-පෙ-” in other places) where CST gives it in short (“…pe…”). Hence the likeness. Read 2026-12-09.'
 SPEC = {
     # read 2026-12-08 (autopilot, text part 1) with tools/align_view.py, each row in both Pāli texts
     ('bhi', 2): {
@@ -473,5 +475,89 @@ SPEC = {
         'read': {
             '635': 'A short paragraph: the same non-offence clause; the closing line “Cīvaraacchindana sikkhāpadaṃ niṭṭhitaṃ” without CST’s ordinal “pañcamaṃ”. Read 2026-12-08.',
             '662': 'The same recitation formula (“Uddiṭṭhā kho āyasmanto tiṃsa nissaggiyā pācittiyā dhammā …”); Buddha Jayanthi then gives a bracketed summary verse of the thirty rules (“[Atirekakarattañca akālaporāṇadhovanaṃ …]”, not in CST; its “රුජිය්ඤචෙව” TLK-009) and the closing line “Tiṃsakaṃ niṭṭhitaṃ” for CST’s “Nissaggiyakaṇḍaṃ niṭṭhitaṃ”. Hence the likeness and the ending. Read 2026-12-08.',
+        }},
+    # read 2026-12-09 (autopilot, cv text part 1) with tools/align_view.py, each row in both Pāli texts. In the
+    # khandhakas most of CST's section headings ("Adhammakammadvādasakaṃ", "Aṭṭhārasavattaṃ" …) are centred entries in
+    # Buddha Jayanthi; tools/align_vin.prose_align now moves such an entry from the end of the row before to the row
+    # whose CST heading it reads like. Where Buddha Jayanthi gives a heading before a paragraph CST does not head (its
+    # "න පටිප්පස්සම්භෙතබ්බ අට්ඨාරසකං" before "Atha kho saṅgho … akāsi", which CST heads at the next paragraph), it stays
+    # where Buddha Jayanthi puts it, opening that row.
+    ('cv', 1): {
+        # §1–2: Buddha Jayanthi's paragraph 1 ends with "Atha kho te bhikkhū bhagavato etamatthaṃ ārocesuṃ.", the
+        # sentence that opens CST's §2
+        'bjt_join': [['1', '2']],
+        'bjt_shift': {
+            # §25–27: the aligner put Buddha Jayanthi's whole Pabbājanīya adhamma-dvādasaka (units 167–179) in §26's
+            # row and its dhamma-dvādasaka (180–193) in §27's, leaving §25 only its heading (166; the bracketed closing
+            # line "[පබ්බාජනියකම්මකරණං නිට්ඨිතං.]", 165, closes §24, the act's announcement). Read: 166–179 are §25
+            # (CST's adhamma-dvādasaka, in short), 180–193 §26, 194–209 §27 (the ākaṅkhamāna-cuddasaka). Applied in
+            # this order: §27 gives 14 units to §26, then §26 gives 13 to §25.
+            '27': 14, '26': 13,
+            # §31–32: Buddha Jayanthi's "1. එවඤ්ච පන භික්ඛවෙ පටිප්පස්සම්භෙතබ්බං …", the bhikkhu's request and
+            # "ව්යත්තෙන භික්ඛුනා …" (units 227–230) open §32 ("Evañca pana, bhikkhave, paṭippassambhetabbaṃ …"), not §31
+            '32': -4,
+        },
+        'notes': {'1': {'bjt': 'Buddha Jayanthi’s paragraph 1 ends with the sentence that opens CST’s §2 (“Atha kho te bhikkhū bhagavato etamatthaṃ ārocesuṃ.”), so the two paragraphs are shown together.'}},
+        'read': {
+            '14': 'The Niyassakamma’s dhamma-dvādasaka: the same twelve sets of three; Buddha Jayanthi gives sets 3–12 in short (“අපරෙහි’පි -පෙ-”) where CST writes more of each out, and its closing line is “නියස්සකම්මෙ ධම්මකම්මද්වාදසකං නිට්ඨිතං” for CST’s “Dhammakammadvādasakaṃ niṭṭhitaṃ”. Read 2026-12-09.',
+            '23': 'The Blessed One’s questioning, rebuke and instruction to Sāriputta and Moggallāna, and the act’s first steps: the same passage from “Atha kho bhagavā etasmiṃ nidāne …” to “… saṅgho ñāpetabbo”; CST writes out the rebuke’s whole list of misconduct (“mālāvacchaṃ ropessantipi … vividhampi anācāraṃ ācarissanti”), Buddha Jayanthi gives it in short (“-පෙ-”). Hence the likeness. Read 2026-12-09.',
+            '24': 'The announcement of the Pabbājanīyakamma, the same; Buddha Jayanthi closes it with its bracketed line “[පබ්බාජනියකම්මකරණං නිට්ඨිතං.]”, which CST does not have. Hence the ending. Read 2026-12-09.',
+            '27': 'After bjt_shift: the Pabbājanīyakamma’s ākaṅkhamāna-cuddasaka, the same fourteen sets; Buddha Jayanthi gives sets 3–7 and 10–14 in short (“-පෙ-”) where CST writes them out. Read 2026-12-09.',
+            '28': 'The eighteen duties of one under the Pabbājanīyakamma: CST writes them out, Buddha Jayanthi gives them in short (“1-18. … න නිස්සයො දාතබ්බො -පෙ- න භික්ඛූහි සම්පයොජෙතබ්බන්ති”), its opening and its ending the same as CST’s. Read 2026-12-09.',
+        }},
+    ('cv', 2): {
+        'bjt_shift': {
+            # §75–76: Buddha Jayanthi's paragraphs 4–7 (the ruling "na … sāditabbaṃ …", the two allowances and "Tena hi
+            # … vattaṃ paññāpessāmi …") close CST's §75, which ends with that sentence; §76 opens with its paragraph 8
+            '76': 4,
+            # §80–81: its paragraph 20 (the third set of "gantabbo …", with "āvāsā vā anāvāsā vā") is the last three
+            # sentences of CST's §80
+            '81': 1,
+            # §86–87: its paragraph 8 ("na upasampādetabbaṃ …") opens §87, as its paragraph 8 opens §76
+            '87': -1,
+            # §88–89: its paragraphs 4–6 (the ruling, the allowance and "Tena hi … paññāpessāmi …") close §88
+            '89': 3,
+        },
+        # Rows joined (bjt_join): a Buddha Jayanthi entry runs across CST's paragraph break
+        'bjt_join': [['75', '76'], ['81', '82'], ['86', '87'], ['88', '89']],
+        'notes': {
+            '75': {'bjt': 'Buddha Jayanthi’s paragraph 7 ends with the sentences that open CST’s §76 (“Pārivāsikena, bhikkhave, bhikkhunā sammā vattitabbaṃ. Tatrāyaṃ sammāvattanā”), so the two paragraphs are shown together.'},
+            '81': {'bjt': 'Buddha Jayanthi’s paragraph 21 holds CST’s §81 and the first part of §82 (a pārivāsika is not to live under one roof, sit or walk with a senior pārivāsika and the others), so the two paragraphs are shown together.'},
+            '86': {'bjt': 'Buddha Jayanthi’s paragraph 7 ends with the sentences that open CST’s §87 (“Mūlāyapaṭikassanārahena, bhikkhave, bhikkhunā sammā vattitabbaṃ. Tatrāyaṃ sammāvattanā”), so the two paragraphs are shown together.'},
+            '88': {'bjt': 'Buddha Jayanthi’s paragraph 6 ends with the sentences that open CST’s §89 (“Mānattārahena, bhikkhave, bhikkhunā sammā vattitabbaṃ. Tatrāyaṃ sammāvattanā”), so the two paragraphs are shown together.'},
+        },
+        'read': {
+            '81': 'Joined with §82 (bjt_join): Buddha Jayanthi’s paragraph 21 is CST’s §81 and §82’s first part (CST’s “…pe…” the same), its paragraph 22 and closing line §82’s second part (“Pārivāsikacatuttho ce …”) and “Catunnavutipārivāsikavattaṃ niṭṭhitaṃ”. The likeness of each paragraph alone is low because the entry is shared; the row the same text. Read 2026-12-09.',
+            '82': 'See §81.',
+        }},
+    ('cv', 3): {
+        'read': {
+            '99': BC, '101': BC, '103': BC, '105': BC, '107': BC, '109': BC, '111': BC, '115': BC, '118': BC,
+            '124': BC, '126': BC, '129': BC, '130': BC, '131': BC,
+            '133': BC[:-len(' Read 2026-12-09.')] + ' Both then give the khandhaka part’s closing line “Sukkavissaṭṭhi samattā.” Read 2026-12-09.',
+            '113': BW[:-len(' Read 2026-12-09.')] + ' And ' + BC[0].lower() + BC[1:],
+            '117': BW[:-len(' Read 2026-12-09.')] + ' And ' + BC[0].lower() + BC[1:],
+            '127': BW[:-len(' Read 2026-12-09.')] + ' And ' + BC[0].lower() + BC[1:],
+            '114': BW, '116': BW, '128': BW,
+        }},
+    ('cv', 4): {
+        'read': {
+            '135': BC, '137': BC,
+            '155': 'Ending only: Buddha Jayanthi closes the section with its bracketed centred line “[ද්වෙමාසපරිවසතබ්බවිධි නිට්ඨිතා.]”, which CST does not have; the case of the two months’ concealment the same from opening to “… māsassa bhikkhu mānattāraho’’ti”. Read 2026-12-09.',
+        }},
+    ('cv', 5): {
+        'bjt_shift': {
+            # §183–184: Buddha Jayanthi's "7-9." and the closing line "මූලායපටිකස්සනවිසුද්ධිනවකං නිට්ඨිතං." (units
+            # 103–104) end its tenth section, which stands against CST's §183 ("10. Dutiyanavakaṃ"); §184 ("11.
+            # Tatiyanavakaṃ") opens with its eleventh section ("11. දුතියමූලායපටිකස්සනවිසුද්ධිනවකං", unit 105)
+            '184': 2,
+        },
+        'notes': {'183': {'cst': 'CST gives these nine cases with the bhikkhu “not pure” (avisuddho) and says in its note on the heading that the Sinhalese and Siamese books give them as “pure” (visuddho), printing that form in the note; Buddha Jayanthi gives the “pure” form, under its own heading “මූලායපටිකස්සන විසුද්ධිනවකං”.'}},
+        'read': {
+            '160': 'The opening of the Samuccaya’s third part (parivāsa given again from the beginning when he falls into further offences): the same from opening to ending; Buddha Jayanthi gives some of the repeated cases in short (“-පෙ-”) where CST writes them out. Read 2026-12-09.',
+            '178': 'The cases of one due for mānatta, undergoing mānatta and due for rehabilitation, all in short in both: CST in one paragraph with its instruction “(mānattāraho ca mānattacārī ca abbhānāraho ca yathā parivāso vitthārito tathā vitthāretabbo)”, Buddha Jayanthi as “[101-200.] … මානත්තාරහො -පෙ-” and “[201-300] … මානත්තං චරන්තො -පෙ-”; its “[301-400.] … අබ්භානාරහො …” opens §179, whose case (one due for rehabilitation who becomes a novice) it holds. Hence the likeness and the ending. Read 2026-12-09.',
+            '180': 'The eight cases of the Parimāṇādivāra, in short in both, with the same instruction “(yathā heṭṭhā tathā vitthāretabbaṃ)” and closing line; Buddha Jayanthi writes out the opening of each of its eight paragraphs, CST joins them with “…pe…”. Hence the likeness. Read 2026-12-09.',
+            '183': 'After bjt_shift: the same nine cases and the same frame from opening to ending, but CST’s bhikkhu is “avisuddho” where Buddha Jayanthi’s is “visuddho” (see the note); CST closes with “Dutiyanavakaṃ niṭṭhitaṃ.”, Buddha Jayanthi with “මූලායපටිකස්සනවිසුද්ධිනවකං නිට්ඨිතං.”, and CST writes cases 1–9 out where Buddha Jayanthi gives three groups (“1-3.”, “4-6.”, “7-9.”). Hence the likeness. Read 2026-12-09.',
+            '184': 'After bjt_shift: CST’s Tatiyanavaka against Buddha Jayanthi’s “දුතියමූලායපටිකස්සනවිසුද්ධිනවකං”: the same nine cases of one who, thinking “I am undergoing parivāsa”, falls into further offences and, standing at that stage, remembers them; the same opening, and the same closing sentence; the closing lines differ (CST “Tatiyanavakaṃ niṭṭhitaṃ.”, Buddha Jayanthi “දුතියමූලායපටිකස්සනවිසුද්ධිනවකං නිට්ඨිතං.”). Read 2026-12-09.',
         }},
 }
