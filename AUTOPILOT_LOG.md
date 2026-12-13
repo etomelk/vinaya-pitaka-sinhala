@@ -3094,3 +3094,41 @@ Jayanthi does not have there, or gives elsewhere.
 **For the owner.** Nothing to decide.
 
 **Next.** `mv`, text setup part 2: the commentary (`vin_text.comm_head`/`comm_part` for `vin02a2`), then the text runs.
+
+## 2026-12-13 — Mahāvagga (`mv`): text setup, part 2 (the commentary)
+
+**Sources.** tipitaka-xml dee4330 (2026-12-13, moved again upstream), tipitaka.lk aa811db, pitaka.lk-archive 59271ad;
+the data of bhi 1–15, pct 1–12, prj 1–22 and cv 1–14 regenerated at the start: **no change** (`git status` clean).
+
+**The commentary.** `vin02a2` heads itself "Mahāvagga-aṭṭhakathā" (after the Namo line and "Vinayapiṭake"); its ten
+chapter headings are the mūla's in -aṃ ("1. Mahākhandhakaṃ" … "10. Kosambakakkhandhakaṃ", each found once, in
+order), each chapter closed "<name>vaṇṇanā niṭṭhitā."; after the last, "Samantapāsādikāya vinayasaṃvaṇṇanāya",
+"Mahāvaggavaṇṇanā samattā." and "Mahāvagga-aṭṭhakathā niṭṭhitā." (page 12's 'end'). The Mahākhandhakavaṇṇanā opens
+with the book's verses (page 1's 'intro', after its first section heading "Bodhikathā") and closes with its own
+trailer (page 3's 'end'). Inside a chapter, 129 section headings (exactly the XML's subheads but the book's title),
+"…kathā", as in the Cūḷavagga-aṭṭhakathā; but **85 of them have no closing line** (e.g. "Bimbisārasamāgamakathā",
+"Uposathāgārādikathā"). Read by script: no number stands after a section's closing line without a new heading before
+it, so a label's section is always the last heading before it. Its numbers are the mūla's; no number twice.
+
+**`vin_text.kh_part`** (`comm_part('mv', n)`): `cv_part` made general for both books of khandhakas (`KH`: name, the
+book's last line, spellings read as one, numbers allowed twice, `open_ok` for sections without a closing line). The
+Mahākhandhaka's three pages are cut at the first number of each page's range (§1, §64, §86) with the section headings
+standing straight before it. Labels per page: 36, 14, 37, 40, 12, 17, 17, 32, 6, 39, 13, 12 (page 11, 71 CST
+paragraphs, has 13: the commentary passes over most of the Campeyyakkhandhaka's acts). Checked by script: every
+label's numbers (ranges such as '44-9', '98-9' read in full) are CST unit labels of its page; every non-blank line of
+the file but the three lines of front matter and the ten chapter headings stands in exactly one page's part. The
+Cūḷavagga's, Pārājikapāḷi's, Pācittiyapāḷi's and Bhikkhunīvibhaṅga's commentary parts compared with the old reader's:
+identical. `comm_head('mv')`, `add_sources_vin.COMM_BOOK['mv']`. A trial `--dry` of four quotes (page 1 'intro' and
+'44-9', page 3 '116', page 12 'end') gave the passages and citations ("Samantapāsādikā, Mahāvagga-aṭṭhakathā,
+Mahākhandhakavaṇṇanā, Uruvelapāṭihāriyakathā §44–9"); not committed.
+
+**Checks.** `check_site` BAD 0 (81 pages; it re-copies every quote of the four built books); `plant_test` 11 of 11
+(bhi 1).
+
+**New source errors.** CST-199 (vin02a2, "Paṇḍavatthukathā niṭṭhitā." for the heading's and the mūla's "Paṇḍaka-",
+§109), CST-200 ("Ubhatobyajjanakavatthukathā niṭṭhitā." for "Ubhatobyañjanaka-", §116); `MV_SEC_SAME` reads each as one
+section with its heading.
+
+**For the owner.** Nothing to decide.
+
+**Next.** `mv`, text part 1: pages 1–3 (pages 1 and 2, above 8,000 words, count as two each).

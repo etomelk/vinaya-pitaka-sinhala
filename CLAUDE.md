@@ -502,6 +502,17 @@ below).
   0, `plant_test` 43 of 43 on pages 1, 3, 4, 12, no overflow; the built books' data unchanged. The aligner's flags are
   listed in `AUTOPILOT_LOG.md`, to be read in the text runs. Next: text setup part 2, the commentary (`vin_text` for
   `vin02a2`).
+- **Mahāvagga (`mv`): text setup done 2026-12-13** (autopilot, part 2): the commentary, the Mahāvagga-aṭṭhakathā
+  (`vin02a2`), read for all 12 pages by `vin_text.kh_part` (the Cūḷavagga's `cv_part` made general: `KH` holds each
+  book's constants; the Cūḷavagga's, Pārājikapāḷi's, Pācittiyapāḷi's and Bhikkhunīvibhaṅga's parts compared before and
+  after, unchanged): chapter headings the mūla's ("1. Mahākhandhakaṃ" for "1. Mahākhandhako", `comm_head`); its 129
+  section headings (the XML's subheads, "Bodhikathā" …) kept in the text, **85 of them with no closing line**, so a
+  section is open until the next heading or its own closing line (`open_ok`); a label's `rule` the section open at its
+  number; the Mahākhandhaka's three pages cut at the first number of each (§1, §64, §86); labels the numbers ('44-9',
+  '98-9' …), each checked to be a number of its page; every line of the file but its three lines of front matter and
+  ten chapter headings in exactly one page's part; every label carries its citation (“Samantapāsādikā,
+  Mahāvagga-aṭṭhakathā, Mahākhandhakavaṇṇanā, Bodhikathā §1”); `add_sources_vin.COMM_BOOK['mv']`. CST-199, CST-200
+  logged (two closing lines that spell their headings otherwise, `MV_SEC_SAME`). Next: the text of pages 1–3.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -674,5 +685,5 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
    the Pārājikapāḷi: 22 pages, 109 guides, three maps, and the Cūḷavagga: 14 pages, 150 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
    all 12 pages with guides and maps (finished 2026-12-08); the Pārājikapāḷi (`prj`) is finished (2026-12-09); the Cūḷavagga (`cv`) is finished (2026-12-09); the
-   Mahāvagga (`mv`) is in its text setup (part 1 done 2026-12-13), then the Parivāra (`pv`).
-3. Source errors waiting: CST-001–198, TLK-001–009.
+   Mahāvagga (`mv`) has its text setup done (2026-12-13) and is in its text runs, then the Parivāra (`pv`).
+3. Source errors waiting: CST-001–200, TLK-001–009.

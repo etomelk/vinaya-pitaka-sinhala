@@ -3365,6 +3365,40 @@
    "status": "waiting",
    "found": "2026-12-09",
    "reported": null
+  },
+  {
+   "id": "CST-199",
+   "book": "mv",
+   "cst": "109",
+   "file": "vin02a2.att.xml",
+   "where": "Samantapāsādikā, Mahāvagga-aṭṭhakathā, Mahākhandhakavaṇṇanā, the closing line of the section on §109 (page 3)",
+   "given": "Paṇḍavatthukathā niṭṭhitā.",
+   "expected": "Paṇḍakavatthukathā niṭṭhitā., as the section's own heading (“Paṇḍakavatthukathā”) and the mūla's heading over §109 (“47. Paṇḍakavatthu”) read. A reading: the printed edition was not seen.",
+   "note": "Not shown on the pages (the commentary is not shown); tools/vin_text.py MV_SEC_SAME reads the heading and its closing line as one section.",
+   "check": {
+    "count": 1,
+    "text": "Paṇḍavatthukathā niṭṭhitā."
+   },
+   "status": "waiting",
+   "found": "2026-12-13",
+   "reported": null
+  },
+  {
+   "id": "CST-200",
+   "book": "mv",
+   "cst": "116",
+   "file": "vin02a2.att.xml",
+   "where": "Samantapāsādikā, Mahāvagga-aṭṭhakathā, Mahākhandhakavaṇṇanā, the closing line of the section on §116 (page 3)",
+   "given": "Ubhatobyajjanakavatthukathā niṭṭhitā.",
+   "expected": "Ubhatobyañjanakavatthukathā niṭṭhitā., as the section's own heading and the mūla's heading over §116 (“54. Ubhatobyañjanakavatthu”) read.",
+   "note": "Not shown on the pages; tools/vin_text.py MV_SEC_SAME reads the heading and its closing line as one section.",
+   "check": {
+    "count": 1,
+    "text": "Ubhatobyajjanakavatthukathā"
+   },
+   "status": "waiting",
+   "found": "2026-12-13",
+   "reported": null
   }
  ]
 }

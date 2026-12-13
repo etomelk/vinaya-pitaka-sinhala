@@ -9,12 +9,14 @@
   "pv"
  ],
  "book": "mv",
- "step": "text-setup",
- "part": 2,
- "next_pages": [],
+ "step": "text",
+ "part": 1,
+ "next_pages": [
+  1,
+  2,
+  3
+ ],
  "status": "running",
- "note": "2026-12-13: mv text setup part 1 done (readers, plan of 12 pages, checker; trial build BAD 0, plant_test 43 of 43). Next: mv text setup part 2, the commentary (vin_text for vin02a2).",
- "lock": {
-  "since": "2026-12-13T20:12:01Z"
- }
+ "note": "2026-12-13: mv text setup done (part 2: the commentary, vin_text.kh_part for vin02a2). Next: mv text part 1, pages 1–3 (pages 1 and 2 count as two each).",
+ "lock": null
 }

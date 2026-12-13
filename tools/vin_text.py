@@ -16,6 +16,10 @@ chapter heading of the same number as the mūla's to its next chapter heading. I
   'gantha', 'nidana'  on the Pārājikapāḷi's page 1 only: the Samantapāsādikā's Ganthārambhakathā and
               Bāhiranidānakathā (see prj_part, which reads the whole Pārājikakaṇḍa-aṭṭhakathā, vin01a)
   '102#2'     in the Cūḷavagga only: the second comment the Cūḷavagga-aṭṭhakathā numbers 102 (see cv_part)
+The two books of khandhakas (Cūḷavagga, Mahāvagga) are read by kh_part: chapter headings the mūla's, the commentary's
+own section headings ("…kathā") kept in the text, a label's 'rule' the section open at its number. In the
+Mahāvagga-aṭṭhakathā (read 2026-12-13) 85 of its 129 section headings have no closing line, so a section is open until
+the next heading or its own closing line; the Mahākhandhaka's three pages are cut at the first number of each.
 and 'rule' gives, for each label, the rule heading it stands under ("1. Paṭhamapārājikasikkhāpadavaṇṇanā").
 """
 import os, re, sys
@@ -43,6 +47,10 @@ def comm_head(book, head):
     if book == 'cv':
         # read 2026-12-09 (cv_part): the Cūḷavagga-aṭṭhakathā's chapter headings are the mūla's
         return head
+    if book == 'mv':
+        # read 2026-12-13 (kh_part): the Mahāvagga-aṭṭhakathā's ten chapter headings are the mūla's ("1. Mahākhandhakaṃ"
+        # for the mūla's "1. Mahākhandhako")
+        return re.sub(r'o$', 'aṃ', head)
     sys.exit(f'{book}: the commentary\'s chapter headings have not been read yet (tools/vin_text.py comm_head)')
 
 # The Bhikkhunīvibhaṅgavaṇṇanā (read 2026-12-08) has chapter headings for kaṇḍas 1–5 only. After the Pāṭidesanīya's
@@ -130,7 +138,7 @@ PRJ_NAME = 'Samantapāsādikā, Pārājikakaṇḍa-aṭṭhakathā'
 def _once(L, x, a=0, b=None):
     b = len(L) if b is None else b
     hs = [i for i in range(a, b) if L[i] == x]
-    if len(hs) != 1: sys.exit(f'vin01a: "{x}" stands {len(hs)} times where it should stand once')
+    if len(hs) != 1: sys.exit(f'the commentary: "{x}" stands {len(hs)} times where it should stand once')
     return hs[0]
 
 def _num_first(label):
@@ -242,24 +250,42 @@ CV_SEC_END = re.compile(r'^(.+kathā)(?: ca)? niṭṭhitā\.$')
 # section headings whose closing line spells them otherwise (CST-146: "Aññatrapaṭibhoga-" for the closing line's and
 # the mūla heading's "Aññatraparibhoga-")
 CV_SEC_SAME = {'Aññatraparibhogapaṭikkhepādikathā': 'Aññatrapaṭibhogapaṭikkhepādikathā'}
+MV_NAME = 'Samantapāsādikā, Mahāvagga-aṭṭhakathā'
+MV_BOOK_END = 'Mahāvagga-aṭṭhakathā niṭṭhitā.'
+# closing lines that spell their section heading otherwise (CST-199 "Paṇḍavatthukathā niṭṭhitā." for the heading's and
+# the mūla's "Paṇḍaka-", §109; CST-200 "Ubhatobyajjanaka-" for "Ubhatobyañjanaka-", §116)
+MV_SEC_SAME = {'Paṇḍavatthukathā': 'Paṇḍakavatthukathā', 'Ubhatobyajjanakavatthukathā': 'Ubhatobyañjanakavatthukathā'}
 CV_LOOSE_END = {'Iti sabbākārena paccayabhājanīyakathā niṭṭhitā.'}   # closes the whole account of sharing, no heading
 
 def cv_part(n):
-    cfg = BOOKS['cv']
+    return kh_part('cv', n)
+
+def mv_part(n):
+    return kh_part('mv', n)
+
+# a book of khandhakas: its commentary's constants (cv read 2026-12-09, mv 2026-12-13)
+KH = {'cv': dict(name=CV_NAME, end=CV_BOOK_END, same=CV_SEC_SAME, loose=CV_LOOSE_END, twice={'102'}, nch=12,
+                 file='vin02a3', open_ok=False),
+      'mv': dict(name=MV_NAME, end=MV_BOOK_END, same=MV_SEC_SAME, loose=set(), twice=set(), nch=10,
+                 file='vin02a2', open_ok=True)}
+
+def kh_part(book, n):
+    K = KH[book]
+    cfg = BOOKS[book]
     L = cstq_lines.lines(cfg['cst_a'])
-    C = cst_vin.chapters('cv')
+    C = cst_vin.chapters(book)
     plan = cfg['plan'][n - 1]
     k = plan[1]
-    heads = [_once(L, comm_head('cv', C[i][0])) for i in range(len(C))]
-    if heads != sorted(heads) or len(heads) != 12: sys.exit('vin02a3: the chapter headings are not in order')
+    heads = [_once(L, comm_head(book, C[i][0])) for i in range(len(C))]
+    if heads != sorted(heads) or len(heads) != K['nch']: sys.exit(f"{K['file']}: the chapter headings are not in order")
     a = heads[k - 1]
-    nxt = heads[k] if k < 12 else _once(L, CV_BOOK_END) + 1
+    nxt = heads[k] if k < K['nch'] else _once(L, K['end']) + 1
     ch = re.sub(r'^\d+\. ', '', L[a])
     close = ch[:-1] + 'vaṇṇanā niṭṭhitā.' if ch.endswith('ṃ') else None
     ci = _once(L, close, a, nxt)
     body = [i for i in range(a + 1, nxt) if L[i].strip()]
     nums = [i for i in body if NUM.match(L[i])]
-    if not nums or nums[-1] > ci: sys.exit(f'vin02a3 {n}: a number after the chapter\'s closing line')
+    if not nums or nums[-1] > ci: sys.exit(f"{K['file']} " f'{n}: a number after the chapter\'s closing line')
     tail = [i for i in body if i >= ci]
     cut0 = next((i for i in body if i > nums[-1] and (TRAILER.search(L[i]) and not CV_SEC_END.match(L[i]))), ci)
     # the sections, a stack
@@ -269,9 +295,9 @@ def cv_part(n):
         x = L[i]
         m = CV_SEC_END.match(x)
         if m:
-            h = CV_SEC_SAME.get(m.group(1), m.group(1))
-            if x in CV_LOOSE_END: continue
-            if h not in stack: sys.exit(f'vin02a3 {n}: a closing line with no open heading: {x}')
+            h = K['same'].get(m.group(1), m.group(1))
+            if x in K['loose']: continue
+            if h not in stack: sys.exit(f"{K['file']} " f'{n}: a closing line with no open heading: {x}')
             while stack.pop() != h: pass
             continue
         if CV_SEC.match(x):
@@ -280,28 +306,28 @@ def cv_part(n):
         if mm:
             lab = mm.group(1)
             if lab in seen:
-                if lab != '102' or seen[lab] > 1: sys.exit(f'vin02a3 {n}: the number {lab} again')
+                if lab not in K['twice'] or seen[lab] > 1: sys.exit(f"{K['file']} " f'{n}: the number {lab} again')
                 seen[lab] += 1; lab = lab + '#2'
             else:
                 seen[lab] = 1
             f = _num_first(lab)
-            if f < last: sys.exit(f'vin02a3 {n}: the number {lab} out of order')
+            if f < last: sys.exit(f"{K['file']} " f'{n}: the number {lab} out of order')
             last = f
             sec_at[i] = (lab, stack[-1] if stack else None)
-    if stack: sys.exit(f'vin02a3 {n}: sections left open: {stack}')
-    U = cst_vin.page('cv', n)['units']
+    if stack and not K['open_ok']: sys.exit(f"{K['file']} " f'{n}: sections left open: {stack}')
+    U = cst_vin.page(book, n)['units']
     lo, hi = _num_first(U[0]['label']), _num_first(U[-1]['label'])
     mine = [i for i in sec_at if lo <= _num_first(sec_at[i][0]) <= hi]
-    if not mine: sys.exit(f'vin02a3 {n}: no number in the page\'s range {lo}–{hi}')
+    if not mine: sys.exit(f"{K['file']} " f'{n}: no number in the page\'s range {lo}–{hi}')
     if mine != [i for i in sorted(sec_at) if mine[0] <= i <= mine[-1]]:
-        sys.exit(f'vin02a3 {n}: the numbers of the page do not stand together')
+        sys.exit(f"{K['file']} " f'{n}: the numbers of the page do not stand together')
     def start_of(i):                # a number, with the section headings standing straight before it
         while i - 1 > a and CV_SEC.match(L[i - 1]): i -= 1
         return i
     s = a + 1 if plan[0] == 'chapter' or mine[0] == min(sec_at) else start_of(mine[0])
     later = [i for i in sorted(sec_at) if i > mine[-1]]
     e = start_of(later[0]) if later else cut0
-    if plan[0] == 'chapter' and later: sys.exit(f'vin02a3 {n}: numbers after the page\'s range in its own chapter')
+    if plan[0] == 'chapter' and later: sys.exit(f"{K['file']} " f'{n}: numbers after the page\'s range in its own chapter')
     parts, rule, order, cur = {'intro': []}, {}, ['intro'], 'intro'
     for i in body:
         if i < s or i >= e: continue
@@ -313,21 +339,21 @@ def cv_part(n):
     parts['end'] = end; order.append('end')
     P = {'parts': {x: '\n'.join(v) for x, v in parts.items()}, 'rule': rule, 'order': order, 'head': L[a], 'cite': {}}
     cname = close[:-len(' niṭṭhitā.')]                 # "Kammakkhandhakavaṇṇanā"
-    P['cite']['intro'] = f'{CV_NAME}, {cname}, the opening' if plan[0] == 'chapter' or s == a + 1 else \
-        f'{CV_NAME}, {cname}, before §{U[0]["label"]}'
-    P['cite']['end'] = f'{CV_NAME}, {cname}, the close'
+    P['cite']['intro'] = f"{K['name']}, " f'{cname}, the opening' if plan[0] == 'chapter' or s == a + 1 else \
+        f"{K['name']}, " f'{cname}, before §{U[0]["label"]}'
+    P['cite']['end'] = f"{K['name']}, " f'{cname}, the close'
     for x in order:
         if x not in ('intro', 'end'):
             lab = x.replace('#2', '').replace('-', '–')
-            P['cite'][x] = f'{CV_NAME}, {cname}, {rule[x]} §{lab}' + (' (the second comment so numbered)' if '#2' in x else '')
+            P['cite'][x] = f"{K['name']}, " f'{cname}, {rule[x]} §{lab}' + (' (the second comment so numbered)' if '#2' in x else '')
     return P
 
 def comm_part(book, n):
     cfg = BOOKS[book]
     if book == 'prj':
         return prj_part(n)
-    if book == 'cv':
-        return cv_part(n)
+    if book in KH:
+        return kh_part(book, n)
     C = cst_vin.chapters(book)
     kind, k = cfg['plan'][n - 1][0], cfg['plan'][n - 1][1]
     if kind not in ('chapter', 'title'):
