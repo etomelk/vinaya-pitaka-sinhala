@@ -531,6 +531,12 @@ below).
   sets of cases, §316, 317, 319, 322, 323) and page 10 §376; the other flags CST's centred section closing lines.
   `check_site` BAD 0 (92 pages), `plant_test` 33 of 33 on pages 8–10; no overflow. CST-202, CST-203 logged. Next: the
   text of pages 11–12.
+- **Mahāvagga (`mv`): text done 2026-12-13** (autopilot, part 4): pages 11–12, the Campeyya- and Kosambakakkhandhaka
+  (§380–477, with the book's closing lines), so all 12 pages are built. Every flagged row read in both Pāli texts
+  (`tools/tr_spec.py`): **two rows of two CST paragraphs** (`bjt_join`, notes: page 11 §382–383, §385–386, a Buddha
+  Jayanthi entry opening with the rebuke that closes CST's paragraph and going on with the next paragraph's ruling);
+  the other flags CST's centred section closing lines. `check_site` BAD 0 (94 pages), `plant_test` 21 of 21 on pages
+  11–12; no overflow. CST-204–207 logged. Next: the hand-written parts, pages 1–6.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -703,5 +709,5 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
    the Pārājikapāḷi: 22 pages, 109 guides, three maps, and the Cūḷavagga: 14 pages, 150 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
    all 12 pages with guides and maps (finished 2026-12-08); the Pārājikapāḷi (`prj`) is finished (2026-12-09); the Cūḷavagga (`cv`) is finished (2026-12-09); the
-   Mahāvagga (`mv`) has its text setup done (2026-12-13) and pages 1–10 built, and is in its text runs, then the Parivāra (`pv`).
-3. Source errors waiting: CST-001–203, TLK-001–009.
+   Mahāvagga (`mv`) has all 12 pages built (2026-12-13) and is in its hand-written parts, then the Parivāra (`pv`).
+3. Source errors waiting: CST-001–207, TLK-001–009.

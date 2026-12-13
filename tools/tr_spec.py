@@ -964,4 +964,70 @@ SPEC = {
             '379': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Aṭṭhacīvaramātikā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
             '374': 'Joined with §373 (bjt_join): the four rulings on robe-cloth not yet arisen, the same in both; measured alone the row’s opening is low because its first sentence stands in Buddha Jayanthi’s paragraph 58, with §373. Read 2026-12-13.',
         }},
+    ('mv', 11): {
+        # read 2026-12-13 (autopilot, mv text part 4) with tools/align_view.py, in both Pāli texts
+        # Rows joined (bjt_join): a Buddha Jayanthi entry runs across CST's paragraph break
+        #   §382–383: its "27." opens with "Netaṃ, bhikkhave, appasannānaṃ vā pasādāya -pe- vigarahitvā -pe- dhammiṃ
+        #             kathaṃ katvā bhikkhū āmantesi" (§382's last sentence) and goes on with the ruling of §383
+        #   §385–386: its "36." opens with "Saccaṃ bhagavā -pe- vigarahitvā dhammiṃ kathaṃ katvā bhikkhū āmantesi"
+        #             (§385's last sentences) and goes on with the ruling of §386; its "35." (the report to the
+        #             Blessed One) is §385's
+        'bjt_join': [['382', '383'], ['385', '386']],
+        'notes': {
+            '382': {'bjt': 'Buddha Jayanthi’s paragraph 27 holds the last sentence of CST’s §382 (the Blessed One’s rebuke, and that he addressed the bhikkhus) and the ruling of §383, so the two paragraphs are shown together.'},
+            '385': {'bjt': 'Buddha Jayanthi’s paragraph 36 holds the last sentences of CST’s §385 (the bhikkhus’ “yes, Blessed One”, the rebuke, and that he addressed the bhikkhus) and the ruling of §386, so the two paragraphs are shown together.'},
+        },
+        'read': {
+            '382': 'Joined with §383 (bjt_join): the bhikkhus of Campā’s acts, the complaint and the questioning, the same in both to “… dhammiṃ kathaṃ katvā bhikkhū āmantesi –”; Buddha Jayanthi gives that last sentence in its paragraph 27, with §383’s ruling that such acts are no acts and not to be done, which is the same in both to “… saṅghopi saṅghaṃ ukkhipati akammaṃ na ca karaṇīyaṃ.” Read 2026-12-13.',
+            '385': 'Joined with §386 (bjt_join): the group of six’s acts and the complaint (Buddha Jayanthi’s 33–34), the report to the Blessed One (its 35), the same in both; its 36 opens with “Saccaṃ bhagavā -pe- … āmantesi”, §385’s last sentences, and goes on with §386’s ruling, the same in both to “… paṭikuṭṭhakatañce, bhikkhave, kammaṃ adhammikaṃ kuppaṃ aṭṭhānārahaṃ akammaṃ na ca karaṇīyaṃ.”; CST has no closing line here. Read 2026-12-13.',
+            '396': 'Ending only: the two kinds of expulsion and of restoration, the same in both from opening to its last sentence; CST closes with “Dvenissāraṇādikathā niṭṭhitā. / Vāsabhagāmabhāṇavāro niṭṭhito paṭhamo.”, Buddha Jayanthi with its own bhāṇavāra line alone (“වාසභගාමභාණවාරං පඨමං.”). Read 2026-12-13.',
+            '381': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Kassapagottabhikkhuvatthu niṭṭhitaṃ.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '384': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Adhammena vaggādikammakathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '387': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Ñattivipannakammādikathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '392': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Catuvaggakaraṇādikathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '394': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Pārivāsikādikathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '399': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Adhammakammādikathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '411': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Tajjanīyakammakathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '412': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Niyassakammakathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '413': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Pabbājanīyakammakatā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '414': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Paṭisāraṇīyakammakathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '415': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Adassane ukkhepanīyakammakathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '416': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Appaṭikamme ukkhepanīyakammakathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '417': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Appaṭinissagge ukkhepanīyakammakathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '422': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Tajjanīyakammapaṭippassaddhikathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '423': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Niyassakammapaṭippassaddhikathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '424': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Pabbājanīyakammapaṭippassaddhikathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '425': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Paṭisāraṇīyakammapaṭippassaddhikathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '426': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Adassane ukkhepanīyakammapaṭippassaddhikathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '427': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Appaṭikamme ukkhepanīyakammapaṭippassaddhikathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '428': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Appaṭinissagge ukkhepanīyakammapaṭippassaddhikathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '433': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Tajjanīyakammavivādakathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '434': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Niyassakammavivādakathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '435': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Pabbājanīyakammavivādakathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '436': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Paṭisāraṇīyakammavivādakathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '437': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Adassane ukkhepanīyakammavivādakathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '438': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Appaṭikamme ukkhepanīyakammavivādakathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '439': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Appaṭinissagge ukkhepanīyakammavivādakathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '444': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Tajjanīyakammapaṭippassaddhikathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '445': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Niyassakammapaṭippassaddhikathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '446': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Pabbājanīyakammapaṭippassaddhikathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '447': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Paṭisāraṇīyakammapaṭippassaddhikathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '448': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Adassane ukkhepanīyakammapaṭippassaddhikathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '449': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Appaṭikamme ukkhepanīyakammapaṭippassaddhikathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '450': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Appaṭinissagge ukkhepanīyakammapaṭippassaddhikathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+        }},
+    ('mv', 12): {
+        # read 2026-12-13 (autopilot, mv text part 4) with tools/align_view.py, in both Pāli texts: every row one to
+        # one; the flags are CST's centred section closing lines
+        'read': {
+            '457': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Kosambakavivādakathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '464': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Dīghāvuvatthu niṭṭhitaṃ.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '465': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Bālakaloṇakagamanakathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '466': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Pācinavaṃsadāyagamanakathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '467': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Pālileyyakagamanakathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '473': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Aṭṭhārasavatthukathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '474': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Osāraṇānujānanā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '475': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Saṅghasāmaggīkathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '477': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Upālisaṅghasāmaggīpucchā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+        }},
 }

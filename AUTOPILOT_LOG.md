@@ -3234,3 +3234,39 @@ case, marked as a centred line; shown so, centred, inside §315's row).
 **For the owner.** Nothing to decide.
 
 **Next.** `mv`, text part 4: pages 11–12 (both above 8,000 words, so four in the count).
+
+## 2026-12-13 — Mahāvagga (`mv`): text, part 4 (pages 11–12; the text done)
+
+**Sources.** tipitaka-xml 0e45bf8 (new since the last run: its one change is to `s0517m`, the Paṭisambhidāmagga, not a
+Vinaya file), tipitaka.lk aa811db, pitaka.lk-archive 59271ad; the data of bhi 1–15, pct 1–12, prj 1–22, cv 1–14 and
+mv 1–10 regenerated at the start: **no change** (`git status` clean).
+
+**Built.** The Campeyya- and Kosambakakkhandhaka (§380–450, §451–477; 71 and 27 CST paragraphs in 69 and 27 rows; 237
+and 199 Buddha Jayanthi units), `books.py` `built` [1–12], `build_site mv` (computed ledes; contents and home page).
+**All 12 pages of the Mahāvagga are built.**
+
+**Read by hand in both Pāli texts** (`tools/align_view.py`, and each flagged row's last CST lines beside Buddha
+Jayanthi's last entry; all in `tools/tr_spec.py`):
+- **Rows joined** (`bjt_join`, a note under each): page 11 §382–383 (Buddha Jayanthi's “27.” opens with §382's last
+  sentence, “Netaṃ, bhikkhave, appasannānaṃ vā pasādāya -pe- … bhikkhū āmantesi”, and goes on with §383's ruling) and
+  §385–386 (its “35.”, the report to the Blessed One, is §385's; its “36.” opens with “Saccaṃ bhagavā -pe- … āmantesi”,
+  §385's last sentences, and goes on with §386's ruling).
+- **Read, no change**: every other flag (page 11: 34 rows; page 12: 9) is at the ending only: CST's centred section
+  closing line (“… niṭṭhitā.” / “… niṭṭhitaṃ.”), which Buddha Jayanthi does not have there; at §396 CST's
+  “Vāsabhagāmabhāṇavāro niṭṭhito paṭhamo.” against Buddha Jayanthi's own “වාසභගාමභාණවාරං පඨමං.”. Each read: the text
+  before it the same in both (whole-row likeness 0.96–0.99, opening 0.95–1.0). The read entries were written by a
+  script from CST's own closing lines, after the printout of each row's last lines was read.
+
+**Checks.** `check_site` BAD 0 (94 pages); `plant_test --pages=mv:11,mv:12` **21 of 21** caught (bold skipped: no bold on
+these pages; the footnote plant skipped on page 12, none there); Playwright, pages 11–12 at 1280 and 390 px: no
+horizontal overflow.
+
+**New source errors.** CST-204 (vin02m2 §413, the closing line “Pabbājanīyakammakatā niṭṭhitā.” for “…kammakathā”),
+CST-205 (§466, “Pācinavaṃsadāyagamanakathā niṭṭhitā.” with short i, against the heading's “Pācīna-”), CST-206 (§394,
+“Kassa ca, bhikkhave, saṅghamajjhe paṭikkosanā ruhati? Bhikkhussa, bhikkhave, pakatattassa”, half a sentence of the
+text marked as a centred line), CST-207 (§399, “Idha pana, bhikkhave, bhikkhussa hoti āpatti daṭṭhabbā, hoti āpatti
+paṭikātabbā…pe…”, a line of the text marked as a centred line). All shown as given.
+
+**For the owner.** Nothing to decide.
+
+**Next.** `mv`, hand-written parts, part 1: pages 1–6.

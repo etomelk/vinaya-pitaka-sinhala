@@ -3450,6 +3450,74 @@
    "status": "waiting",
    "found": "2026-12-13",
    "reported": null
+  },
+  {
+   "id": "CST-204",
+   "book": "mv",
+   "cst": "413",
+   "file": "vin02m2.mul.xml",
+   "where": "Mahāvaggapāḷi, Campeyyakkhandhaka, §413 (page 11): the centred closing line of the section on the act of banishment",
+   "given": "<p rend=\"centre\">Pabbājanīyakammakatā niṭṭhitā.</p>",
+   "expected": "“Pabbājanīyakammakathā niṭṭhitā.”, as the section's heading “244. Pabbājanīyakammakathā” and the closing lines of the sections beside it (“Niyassakammakathā niṭṭhitā.”, “Paṭisāraṇīyakammakathā niṭṭhitā.”) spell it.",
+   "note": "Shown as given.",
+   "check": {
+    "count": 1,
+    "text": "<p rend=\"centre\">Pabbājanīyakammakatā niṭṭhitā.</p>"
+   },
+   "status": "waiting",
+   "found": "2026-12-13",
+   "reported": null
+  },
+  {
+   "id": "CST-205",
+   "book": "mv",
+   "cst": "466",
+   "file": "vin02m2.mul.xml",
+   "where": "Mahāvaggapāḷi, Kosambakakkhandhaka, §466 (page 12): the centred closing line of the section on the going to the Eastern Bamboo Grove",
+   "given": "<p rend=\"centre\">Pācinavaṃsadāyagamanakathā niṭṭhitā.</p>",
+   "expected": "“Pācīnavaṃsadāyagamanakathā niṭṭhitā.”, with long ī, as the section's heading “274. Pācīnavaṃsadāyagamanakathā” and every other occurrence of the place's name in the file (“pācīnavaṃsadāyo”, “pācīnavaṃsadāye”) spell it.",
+   "note": "Shown as given.",
+   "check": {
+    "count": 1,
+    "text": "<p rend=\"centre\">Pācinavaṃsadāyagamanakathā niṭṭhitā.</p>"
+   },
+   "status": "waiting",
+   "found": "2026-12-13",
+   "reported": null
+  },
+  {
+   "id": "CST-206",
+   "book": "mv",
+   "cst": "394",
+   "file": "vin02m2.mul.xml",
+   "where": "Mahāvaggapāḷi, Campeyyakkhandhaka, §394 (page 11): the question of whose protest in the midst of the Saṅgha counts",
+   "given": "<p rend=\"centre\">Kassa ca, bhikkhave, saṅghamajjhe paṭikkosanā ruhati? Bhikkhussa, bhikkhave, pakatattassa</p>",
+   "expected": "A line of the text (rend=\"bodytext\"), running on into the next line “Samānasaṃvāsakassa samānasīmāya ṭhitassa …”, of which it is the first half of the sentence; it is marked as a centred line.",
+   "note": "Shown as the reader takes it: a line of §394's text, centred on the page.",
+   "check": {
+    "count": 1,
+    "text": "<p rend=\"centre\">Kassa ca, bhikkhave, saṅghamajjhe paṭikkosanā ruhati? Bhikkhussa, bhikkhave, pakatattassa</p>"
+   },
+   "status": "waiting",
+   "found": "2026-12-13",
+   "reported": null
+  },
+  {
+   "id": "CST-207",
+   "book": "mv",
+   "cst": "399",
+   "file": "vin02m2.mul.xml",
+   "where": "Mahāvaggapāḷi, Campeyyakkhandhaka, §399 (page 11): the opening of the cases in which an offence is to be seen and to be made good",
+   "given": "<p rend=\"centre\">Idha pana, bhikkhave, bhikkhussa hoti āpatti daṭṭhabbā, hoti āpatti paṭikātabbā…pe…</p>",
+   "expected": "A line of the text (rend=\"bodytext\"), as the case before it (“Idha pana, bhikkhave, bhikkhussa hoti pāpikā diṭṭhi paṭinissajjetā …”) is printed; it is marked as a centred line.",
+   "note": "Shown as the reader takes it: a line of §399's text, centred on the page.",
+   "check": {
+    "count": 1,
+    "text": "<p rend=\"centre\">Idha pana, bhikkhave, bhikkhussa hoti āpatti daṭṭhabbā, hoti āpatti paṭikātabbā…pe…</p>"
+   },
+   "status": "waiting",
+   "found": "2026-12-13",
+   "reported": null
   }
  ]
 }
