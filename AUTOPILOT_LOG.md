@@ -3166,3 +3166,34 @@ heading's “Nissayapaṭippassaddhikathā”, §83, page 2; shown as given).
 **For the owner.** Nothing to decide.
 
 **Next.** `mv`, text part 2: pages 4–6 (pages 4 and 6, above 8,000 words, count as two each).
+
+## 2026-12-13 — Mahāvagga (`mv`): text, part 2 (pages 4–6)
+
+**Sources.** tipitaka-xml dee4330, tipitaka.lk aa811db, pitaka.lk-archive 59271ad (unchanged since the last run); the
+data of bhi 1–15, pct 1–12, prj 1–22, cv 1–14 and mv 1–3 regenerated at the start: **no change** (`git status` clean).
+
+**Built.** The Uposatha-, Vassūpanāyika- and Pavāraṇākkhandhaka (§132–183, §184–208, §209–241; 52, 25 and 33 CST
+paragraphs in 52, 24 and 33 rows; 283, 144 and 204 Buddha Jayanthi units), `books.py` `built` [1–6], `build_site mv`
+(computed ledes; contents and home page).
+
+**Read by hand in both Pāli texts** (`tools/align_view.py --full`; all in `tools/tr_spec.py`):
+- **Row joined** (`bjt_join`, a note under it): page 5 §190–191. Buddha Jayanthi's “36.” is CST's second part of §190
+  (the aligner had put it in §191's row); its “37.” holds §190's last part (“… sambahule bhikkhū uddissa …pe… ekaṃ
+  sāmaṇeriṃ uddissa …pe…”) and all of §191 in one entry.
+- **Read, no change**: page 5 §202 (the ten cases of leaving for a schism, the same in both; the measure low on a
+  repetitive text, a word apart in some cases: CST “tesaṃ/tāsaṃ vacanaṃ”, “amukasmiṃ”, Buddha Jayanthi “me vacanaṃ”,
+  “asukasmiṃ”), §205 (Buddha Jayanthi's “saṃghena katikā” for CST's “saṅghena evarūpā katikā”); page 6 §238 (Buddha
+  Jayanthi writes out the pācittiya, pāṭidesanīya and dukkaṭa cases, partly in square brackets, where CST has
+  “…pe…”). Every other flag (page 4 §178–181, 183; page 5 §184, 186, 192, 197, 198, 201, 203, 204, 208; page 6 §211–214,
+  218–221, 227–231, 233, 234, 237, 239–241) is at the ending only: CST's centred section closing line (“… niṭṭhitaṃ.” /
+  “… niṭṭhitā.” / “… niṭṭhito.”, at §183, §221 and §233 with its bhāṇavāra line), which Buddha Jayanthi does not have
+  there; each read, the text before it the same in both.
+
+**Checks.** `check_site` BAD 0 (88 pages); `plant_test --pages=mv:4,mv:5` **22 of 22** caught (footnote and bold
+plants skipped on page 5: none there); Playwright, pages 4–6 at 1280 and 390 px: no horizontal overflow.
+
+**New source errors.** None.
+
+**For the owner.** Nothing to decide.
+
+**Next.** `mv`, text part 3: pages 7–10 (pages 8 and 10, above 8,000 words, count as two each).
