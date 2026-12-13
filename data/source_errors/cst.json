@@ -3416,6 +3416,40 @@
    "status": "waiting",
    "found": "2026-12-13",
    "reported": null
+  },
+  {
+   "id": "CST-202",
+   "book": "mv",
+   "cst": "298",
+   "file": "vin02m2.mul.xml",
+   "where": "Mahāvaggapāḷi, Bhesajjakkhandhaka, the centred closing line of the section “180. Meṇḍakagahapativatthu” (§298, page 8)",
+   "given": "Meṇḍakagahapativattha niṭṭhitaṃ.",
+   "expected": "Meṇḍakagahapativatthu niṭṭhitaṃ., as the section's own heading (“180. Meṇḍakagahapativatthu”) reads.",
+   "note": "Shown as given on page 8 (the closing line of §298's row).",
+   "check": {
+    "count": 1,
+    "text": "Meṇḍakagahapativattha niṭṭhitaṃ."
+   },
+   "status": "waiting",
+   "found": "2026-12-13",
+   "reported": null
+  },
+  {
+   "id": "CST-203",
+   "book": "mv",
+   "cst": "315",
+   "file": "vin02m2.mul.xml",
+   "where": "Mahāvaggapāḷi, Kathinakkhandhaka, §315 (the ādāya cases, page 9): the opening words of the third case of the first set",
+   "given": "<p rend=\"centre\">Bhikkhu atthatakathino cīvaraṃ ādāya pakkamati. Tassa bahisīmagatassa evaṃ hoti –</p>",
+   "expected": "A line of the text (rend=\"bodytext\"), run on with the next line “‘‘Idhevimaṃ cīvaraṃ kāressaṃ, na paccessa’’nti …”, as every other case of the set is printed; it is marked as a centred line.",
+   "note": "Shown as the reader takes it: a line of §315's text, centred on the page.",
+   "check": {
+    "count": 1,
+    "text": "<p rend=\"centre\">Bhikkhu atthatakathino cīvaraṃ ādāya pakkamati. Tassa bahisīmagatassa evaṃ hoti –</p>"
+   },
+   "status": "waiting",
+   "found": "2026-12-13",
+   "reported": null
   }
  ]
 }

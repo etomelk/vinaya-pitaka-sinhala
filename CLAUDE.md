@@ -525,6 +525,12 @@ below).
   row** (`bjt_join`, a note: Buddha Jayanthi's paragraph 37 runs across CST's break); the other flags CST's centred
   section closing lines, or one edition writing out what the other gives in short (§238). `check_site` BAD 0 (88
   pages), `plant_test` 22 of 22 on pages 4 and 5; no overflow. No new source errors. Next: the text of pages 7–10.
+- **Mahāvagga (`mv`): text, pages 7–10 done 2026-12-13** (autopilot): the Camma-, Bhesajja-, Kathina- and
+  Cīvarakkhandhaka (§242–379), every flagged row read in both Pāli texts (`tools/tr_spec.py`): **three rows of two CST
+  paragraphs** (`bjt_join`, notes: page 8 §300–301, page 10 §373–374, §377–378); `bjt_shift` on page 9 (the Kathina's
+  sets of cases, §316, 317, 319, 322, 323) and page 10 §376; the other flags CST's centred section closing lines.
+  `check_site` BAD 0 (92 pages), `plant_test` 33 of 33 on pages 8–10; no overflow. CST-202, CST-203 logged. Next: the
+  text of pages 11–12.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -697,5 +703,5 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
    the Pārājikapāḷi: 22 pages, 109 guides, three maps, and the Cūḷavagga: 14 pages, 150 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
    all 12 pages with guides and maps (finished 2026-12-08); the Pārājikapāḷi (`prj`) is finished (2026-12-09); the Cūḷavagga (`cv`) is finished (2026-12-09); the
-   Mahāvagga (`mv`) has its text setup done (2026-12-13) and pages 1–6 built, and is in its text runs, then the Parivāra (`pv`).
-3. Source errors waiting: CST-001–201, TLK-001–009.
+   Mahāvagga (`mv`) has its text setup done (2026-12-13) and pages 1–10 built, and is in its text runs, then the Parivāra (`pv`).
+3. Source errors waiting: CST-001–203, TLK-001–009.

@@ -10,16 +10,12 @@
  ],
  "book": "mv",
  "step": "text",
- "part": 3,
+ "part": 4,
  "next_pages": [
-  7,
-  8,
-  9,
-  10
+  11,
+  12
  ],
  "status": "running",
- "note": "2026-12-13: mv text pages 4–6 done. Next: mv text part 3, pages 7–10 (pages 8 and 10 count as two each).",
- "lock": {
-  "since": "2026-12-13T21:42:09Z"
- }
+ "note": "2026-12-13: mv text pages 7–10 done. Next: mv text part 4, pages 11–12 (both count as two).",
+ "lock": null
 }

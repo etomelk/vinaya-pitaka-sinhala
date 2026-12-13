@@ -3197,3 +3197,40 @@ plants skipped on page 5: none there); Playwright, pages 4–6 at 1280 and 390 p
 **For the owner.** Nothing to decide.
 
 **Next.** `mv`, text part 3: pages 7–10 (pages 8 and 10, above 8,000 words, count as two each).
+
+## 2026-12-13 — Mahāvagga (`mv`): text, part 3 (pages 7–10)
+
+**Sources.** tipitaka-xml dee4330, tipitaka.lk aa811db, pitaka.lk-archive 59271ad (unchanged since the last run); the
+data of bhi 1–15, pct 1–12, prj 1–22, cv 1–14 and mv 1–6 regenerated at the start: **no change** (`git status` clean).
+
+**Built.** The Camma-, Bhesajja-, Kathina- and Cīvarakkhandhaka (§242–259, §260–305, §306–325, §326–379; 18, 46, 20
+and 54 CST paragraphs in 18, 45, 20 and 52 rows; 129, 307, 148 and 237 Buddha Jayanthi units), `books.py` `built`
+[1–10], `build_site mv` (computed ledes; contents and home page).
+
+**Read by hand in both Pāli texts** (`tools/align_view.py`, and each Buddha Jayanthi unit's opening and ending printed
+beside CST's lines; all in `tools/tr_spec.py`):
+- **Rows joined** (`bjt_join`, a note under each): page 8 §300–301 (Buddha Jayanthi's “46.” holds “Atha kho bhagavā
+  keṇiyaṃ jaṭilaṃ … pakkāmi.” and “Atha kho bhagavā āpaṇe yathābhirantaṃ …”; its “47.”, “48.” are §301's); page 10
+  §373–374 and §377–378 (its “58.” and “72.” open with “Bhagavato etamatthaṃ ārocesuṃ.”, the last sentence of CST's
+  paragraph, and go on with the next paragraph's first ruling or case).
+- **Shifts** (`bjt_shift`): page 9, the Kathina's sets of cases, which the aligner had run together: §316 −4 (the
+  samādāya set in short and the vippakata-ādāya set, “16.”, “17.”, with their bracketed headings), §317 −4 (the
+  vippakata-samādāya cases “1.”–“3.”), §319 −4 (the āsā cases “1.”–“4.”), §322 −3 and §323 −1 (the nine apavilāyana
+  cases, three to each paragraph, read case by case); page 10 §376 −1 (“66.”, the first case of a schism).
+- **Read, no change**: page 8 §298 (CST gives the gradual talk and going for refuge in short, Buddha Jayanthi writes
+  them out); page 10 §330 (Buddha Jayanthi without CST's second “abhayassa rājakumārassa”), §336, §343 (CST's variant
+  notes inside the sentence). Every other flag (page 7: 11 rows; page 8: 22; page 9: §310, §325; page 10: 26) is at
+  the ending only: CST's centred section closing line, with its bhāṇavāra line at §281, §289, §295 (page 8), §337,
+  §352 (page 10), where Buddha Jayanthi has only its own bhāṇavāra line; each read, the text before it the same in
+  both. The read entries were written by a script from CST's own closing lines and each checked against the printout.
+
+**Checks.** `check_site` BAD 0 (92 pages); `plant_test --pages=mv:8,mv:9,mv:10` **33 of 33** caught (bold skipped: no
+bold on these pages); Playwright, pages 7–10 at 1280 and 390 px: no horizontal overflow.
+
+**New source errors.** CST-202 (vin02m2, “Meṇḍakagahapativattha niṭṭhitaṃ.” for “…vatthu”, §298, page 8), CST-203
+(vin02m2 §315: “Bhikkhu atthatakathino cīvaraṃ ādāya pakkamati. Tassa bahisīmagatassa evaṃ hoti –”, the opening of a
+case, marked as a centred line; shown so, centred, inside §315's row).
+
+**For the owner.** Nothing to decide.
+
+**Next.** `mv`, text part 4: pages 11–12 (both above 8,000 words, so four in the count).
