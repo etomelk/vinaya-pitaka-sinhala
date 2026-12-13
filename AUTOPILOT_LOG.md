@@ -3026,3 +3026,71 @@ maps at 1280 and 390 px (no horizontal overflow) and the mind map's full-screen 
 **For the owner.** The Cūḷavagga is finished (14 pages, 150 guides, three maps): `autopilot` can be merged into `main`.
 
 **Next.** The Mahāvagga (`mv`), text setup.
+
+## 2026-12-13 — Mahāvagga (`mv`): text setup, part 1 (the readers, the plan, the checker)
+
+**Sources.** tipitaka-xml 48ae6ef (2026-12-10), tipitaka.lk aa811db (2026-12-10), pitaka.lk-archive 59271ad: both
+moved upstream since the last run; the data of bhi 1–15, pct 1–12, prj 1–22 and cv 1–14 regenerated at the start and
+again after every change to the readers: **no change** (`git diff data/` empty). The run of 2026-12-09 08:42 that took
+the lock left nothing behind (no commit after "run started"); its lock was four days old and was taken over.
+
+**The book.** `vin02m2` heads itself "Mahāvaggapāḷi" (one `<head rend="book">`), ten chapters "1. Mahākhandhako" …
+"10. Kosambakakkhandhako", §1–477; CST's numbered headings run 1–280 through the book, **each khandhaka's last one
+"N. Tassuddānaṃ"** (the summary verse's heading, after the khandhaka's own closing line). Bold: 30 runs, all in one
+paragraph of the Uposathakkhandhaka (page 4). Buddha Jayanthi: `vp-mv*.json` (6 files), the book's heading
+"මහාවග්ගපාළියා" of level 4 (`bjt_start` (4, 0)), the ten khandhakas of **level 2** (`bjt_chapter` 2, new in
+`books.py`, read by `bjt_vin.sections` and `check_site.bjt_expected_kh`; 3 elsewhere), **no heading inside any
+khandhaka**: CST's headings have no counterpart but the centred closing lines ("බොධිකථා නිට්ඨිතා." …).
+
+**12 pages** (`books.py` `plan`, `bjt_plan`, as decided on 2026-12-07): the Mahākhandhaka in three at CST's numbered
+headings 1–14, 15–24, 25–67 (`('heads', 1, a, b)`), the other nine khandhakas a page each. Words of Pāli per page (the
+numbered paragraphs; closing lines left out): 1 Mahākhandhaka (1) 9,964; 2 (2) 8,035; 3 (3) 7,438; 4 Uposatha 9,844;
+5 Vassūpanāyika 5,432; 6 Pavāraṇā 8,442; 7 Camma 4,651; 8 Bhesajja 12,292; 9 Kathina 4,110; 10 Cīvara 10,153;
+11 Campeyya 9,516; 12 Kosambaka 6,386. **Pages 1, 2, 4, 6, 8, 10 and 11 count as two in the text runs.**
+
+**Readers** (every change checked against the built books' data: unchanged).
+- `cst_vin._text`: a space between a paragraph number and its dot ("<hi rend="paranum">199</hi> <hi rend="dot">.</hi>",
+  §199) is the same mark.
+- `cst_vin._kh_units`: `indent` lines (§53's line on the five hundred logs, §177's count of the cases) are lines of
+  the text; a `hangnum` paragraph (the number alone, §39 and §131) opens a unit whose text is the verse lines after
+  it; **a heading whose section has no number of its own** ("45. Apalāḷanavatthu", "46. Kaṇṭakasāmaṇeravatthu" in
+  §108, "75. Sīmāsamūhanana" in §144, "158. Mahākaccānassa pañcavaraparidassanā" in §257) is a line of rend `subhead`
+  of the unit before (shown centred, as the Pārājikapāḷi's "Vinītavatthuuddānagāthā"), and `build_site.rules` lists it
+  among the page's "Sections", linked to that unit's row; the closing line "Mahākhandhako paṭhamo." has one k
+  (`KH_END1`); **the Mahākhandhaka's summary verse is a numbered paragraph** (§131, under "67. Tassuddānaṃ", after the
+  khandhaka's closing line): the closing line then stays in §130's unit, heading and verse are the unit §131, and the
+  closing lines begin at the first centred line after it ("Imamhi khandhake vatthūni ekasatañca dvāsattati.", the
+  trailer). In the other nine khandhakas the closing lines begin at the khandhaka's own line and hold the
+  "N. Tassuddānaṃ" heading and the summary verse, as in the Cūḷavagga.
+- `bjt_vin.kh_cut`: where Buddha Jayanthi has no heading to cut a part at, `bjt_plan` {'kh_after': t} / {'kh_upto': t}
+  cut after / up to the one centred entry with that Pāli: the Mahākhandhaka at "චතුත්ථකභාණවාරං නිට්ඨිතං." (CST's
+  page 1 ends "Catutthabhāṇavāro niṭṭhito.") and "උපසම්පාදෙතබ්බඡක්කචුද්දසවාරං නිට්ඨිතං." (page 2 ends
+  "Upasampādetabbachakkaṃ niṭṭhitaṃ."); `bjt_plan` {'end_from': 'ඉමම්හි ඛන්ධකෙ'} begins page 3's closing entries at
+  "ඉමම්හි ඛන්ධකෙ වත්ථු එකසතං ද්වාසත්තති." (Buddha Jayanthi too puts its summary verse after "මහාක්ඛන්ධකො පඨමො."),
+  so its verse lines up with CST's §131. Buddha Jayanthi gives the Uposatha's "තතියකභාණවාරං." after the khandhaka's
+  closing line (CST before it): shown as given, in the closing block.
+- `check_site.cst_chapter`: a number alone on its line in cstall ("39 .", "131 .") numbers the line after it;
+  `bjt_expected_kh` applies `kh_after` / `kh_upto` and the chapter level.
+
+**Trial build of all 12 pages** (not committed: generated with every flagged row taken as read, then deleted).
+`check_site` BAD 0 (94 pages; it had caught §39 and §131 before the cstall reading was taught); Playwright, pages 1,
+3, 4, 7, 11 at 1280 and 390 px: no horizontal overflow. `plant_test --pages=mv:1,mv:3,mv:4,mv:12`: **43 of 43**
+planted errors caught (the bold plant exercised on page 4, the only page with bold; skipped on pages 1, 3, 12; the
+closing-line plant skipped on page 1, which has none; the footnote plant skipped on page 12). After the trial files
+were removed: `check_site` BAD 0 (81 pages; the home page lists the Mahāvagga's 12 planned pages, unlinked), `plant_test` 11 of 11 (bhi 1, the default page).
+
+**The aligner's flags, to be read in the text runs** (* likeness below 0.8; the others an edge below 0.6): 1 §8*,
+12*, 13*, 14, 15*, 21*, 22*, 24–26, 31, 35, 54*, 57, 58*, 59; 2 §81, 83; 3 §89, 91–93, 95, 96, 98–100, 102, 103, 106,
+116*, 117*, 125, 126; 4 §178–181, 183; 5 §184, 186, 190*, 191*, 192, 197, 198, 201, 202*, 203–205, 208; 6 §211–214,
+218–221, 227–231, 233, 234, 237, 238*, 239–241; 7 §244–247, 249, 252–256, 259; 8 §262, 269, 273, 274, 276, 278–289,
+294, 295, 298*, 299, 300, 301*, 302, 304, 305; 9 §310, 315, 316*, 318, 321*–323*, 325; 10 §330–337, 340–346, 348,
+352, 357, 362–364, 366, 370–373, 375, 376, 377*, 378*, 379; 11 §381–387, 392, 394, 396, 399, 411–417, 422–428,
+433–439, 444–450; 12 §457, 464–467, 473–475, 477. No row of several CST paragraphs. Most are endings: CST closes a
+section with a centred line ("Adassane ukkhepanīyakammapaṭippassaddhikathā niṭṭhitā.", page 11 §448) that Buddha
+Jayanthi does not have there, or gives elsewhere.
+
+**New source errors.** None.
+
+**For the owner.** Nothing to decide.
+
+**Next.** `mv`, text setup part 2: the commentary (`vin_text.comm_head`/`comm_part` for `vin02a2`), then the text runs.

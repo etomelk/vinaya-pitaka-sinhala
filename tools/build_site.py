@@ -120,8 +120,11 @@ def guides_html(data, guides):
 def rules(data):
     """[(row id, CST heading)] of the units that open a rule (on a khandhaka page, every heading of CST's: a numbered
     heading given straight before another is listed too)."""
-    return [(render.row_id(r), t) for r in data['rows'] for u in r['cst'] if u.get('title')
-            for t in ((u.get('over', []) if data.get('khandhaka') else []) + [u['title']])]
+    # a khandhaka's section whose text is unnumbered (the Mahāvagga, 2026-12-13) is a 'subhead' line of the unit
+    # before: listed with that unit's row
+    return [(render.row_id(r), t) for r in data['rows'] for u in r['cst']
+            for t in (((u.get('over', []) if data.get('khandhaka') else []) + [u['title']] if u.get('title') else [])
+                      + ([t for st in u['stanzas'] for rd, t in st if rd == 'subhead'] if data.get('khandhaka') else []))]
 
 def computed_lede(cfg, data):
     """Counted from the sources and nothing else. CST's headings are not called rules: a heading may stand over

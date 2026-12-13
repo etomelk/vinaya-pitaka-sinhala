@@ -150,9 +150,19 @@ def cst_chapter(book, n):
     out = []
     if j == len(L) and L and L[-1] == '':
         j -= 1                                      # the file's last line break
+    pend = None
     for x in L[i0 + 1:j]:
+        if re.match(r'^\d+ \.$', x):
+            # a number alone on its line (the Mahāvagga's §39 and §131, <p rend="hangnum">, 2026-12-13): the number of
+            # the verse lines after it, the first of which opens its paragraph
+            if pend: return None, f'two numbers alone in a row in cstall ({pend}, {x})'
+            pend = x.split()[0]; continue
         m = re.match(r'^(\d+(?:-\d+)?) \. (.*)$', x)
+        if pend:
+            if m: return None, f'a number alone in cstall before a numbered line ({pend})'
+            out.append((pend, x)); pend = None; continue
         out.append((m.group(1), m.group(2)) if m else (None, x))
+    if pend: return None, f'a number alone at the end of the page in cstall ({pend})'
     bold = len([m for m in re.finditer(r'<hi rend="bold">(.*?)</hi>', raw[a:b], re.S) if re.sub(r'<[^>]+>', '', m.group(1)).strip()])
     return (out, bold), None
 
@@ -220,9 +230,17 @@ def bjt_expected_kh(bjt_dir, book, n, opts):
     part, kk = [], 0
     for a, b, fns in seq[hs[idx] + 1:]:
         if a['type'] == 'heading' and a.get('level', 0) >= lv: break
-        if a['type'] == 'heading' and a.get('level') == 3:
+        if a['type'] == 'heading' and a.get('level') == cfg.get('bjt_chapter', 3):
             kk += 1; continue
         if kk == k: part.append((a, b, fns))
+    # the Mahāvagga's Mahākhandhaka (2026-12-13): no headings in Buddha Jayanthi, its parts cut after / up to a
+    # centred entry
+    for key in ('kh_after', 'kh_upto'):
+        if key in opts:
+            ks = [i for i, (a, _, _) in enumerate(part) if a['type'] == 'centered' and a.get('text', '').strip() == opts[key]]
+            if len(ks) != 1:
+                return [('p', f'the centred entry {opts[key]} stands {len(ks)} times', [])]
+            part = part[ks[0] + 1:] if key == 'kh_after' else part[:ks[0] + 1]
     if 'heads' in opts:
         x, y = opts['heads']
         h2 = [i for i, (a, _, _) in enumerate(part) if a['type'] == 'heading' and a.get('level') == 2]

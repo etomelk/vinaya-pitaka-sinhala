@@ -489,6 +489,19 @@ below).
   Mind map: 14 branches, 150 leaves, no lines (only the recitation headings name leaves on two pages). Independent
   review: no count wrong, seven wordings narrowed. `check_site` BAD 0 (81 pages), `plant_test` 22 of 22. Next: the
   Mahāvagga (`mv`), text setup.
+- **Mahāvagga (`mv`): text setup, part 1 done 2026-12-13** (autopilot): the book heading "Mahāvaggapāḷi" confirmed in
+  `vin02m2` (ten khandhakas, §1–477; CST's numbered headings 1–280 through the book, each khandhaka's last
+  "N. Tassuddānaṃ"; bold only on page 4). **12 pages** (`books.py` `plan`): the Mahākhandhaka in three at CST's headings
+  1–14, 15–24, 25–67, the other khandhakas a page each; pages 1, 2, 4, 6, 8, 10, 11 above 8,000 words. `cst_vin`: a
+  `hangnum` number opens its verse's unit (§39, §131); `indent` lines are text; a heading whose section has no number
+  of its own is a `subhead` line of the unit before, listed among the "Sections" (`build_site.rules`; §108, 144, 257);
+  the Mahākhandhaka's summary verse is the numbered unit §131, its closing lines begin after it. Buddha Jayanthi: book
+  heading level 4, khandhakas level 2 (`bjt_chapter`), **no headings inside**: the Mahākhandhaka cut after / up to
+  centred closing lines (`bjt_plan` `kh_after`, `kh_upto`; `end_from` for page 3's closing entries). `check_site`
+  reads cstall's "131 ." as the next line's number. A trial build of all 12 pages (not committed) gave `check_site` BAD
+  0, `plant_test` 43 of 43 on pages 1, 3, 4, 12, no overflow; the built books' data unchanged. The aligner's flags are
+  listed in `AUTOPILOT_LOG.md`, to be read in the text runs. Next: text setup part 2, the commentary (`vin_text` for
+  `vin02a2`).
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -660,6 +673,6 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
    ready: 15 pages, 125 guides, three maps; so are the Pācittiyapāḷi's bhikkhus' part: 12 pages, 109 guides, three maps,
    the Pārājikapāḷi: 22 pages, 109 guides, three maps, and the Cūḷavagga: 14 pages, 150 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
-   all 12 pages with guides and maps (finished 2026-12-08); the Pārājikapāḷi (`prj`) is finished (2026-12-09); the Cūḷavagga (`cv`) is finished (2026-12-09); next
-   the Mahāvagga (`mv`), then the Parivāra (`pv`).
+   all 12 pages with guides and maps (finished 2026-12-08); the Pārājikapāḷi (`prj`) is finished (2026-12-09); the Cūḷavagga (`cv`) is finished (2026-12-09); the
+   Mahāvagga (`mv`) is in its text setup (part 1 done 2026-12-13), then the Parivāra (`pv`).
 3. Source errors waiting: CST-001–198, TLK-001–009.

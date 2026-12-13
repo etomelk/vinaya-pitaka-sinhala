@@ -25,6 +25,7 @@ BOOKS[key]:
              {'after': t} those after it; 'inner': the page has vagga headings (level 2) inside it, shown as the
              headings of the units they stand before, and its headings of level 1 stand after each rule and are
              its closing line ("පඨමසික්ඛාපදං."), shown centred as the other closing lines are
+  bjt_chapter the level of Buddha Jayanthi's chapter headings (3; the Mahāvagga's khandhakas 2)
   built      the pages built so far; maps: the book's maps, when made
 """
 from translit import translit
@@ -74,7 +75,20 @@ BOOKS = {
     # 12 pages: a khandhaka each, the Mahākhandhaka in three at CST's headings 1–14, 15–24, 25–67
     'mv': _b(4, 5, 'Mahāvagga', 'Mahāvaggapāḷi', 'vin02m2',
              ['vp-mv.json', 'vp-mv-2.json', 'vp-mv-4.json', 'vp-mv-6.json', 'vp-mv-7.json', 'vp-mv-9.json'], 12,
-             cst_a='vin02a2'),
+             cst_a='vin02a2', khandhaka=True, bjt_start=(4, 0), bjt_chapter=2,
+             plan=[('heads', 1, 1, 14), ('heads', 1, 15, 24), ('heads', 1, 25, 67)]
+                  + [('chapter', k) for k in range(2, 11)],
+             # Buddha Jayanthi (read 2026-12-13): the book's heading "මහාවග්ගපාළියා" of level 4, the khandhakas of level 2
+             # (bjt_chapter), no heading inside them; the Mahākhandhaka's three parts are cut where CST's are, after
+             # the centred closing lines that end CST's parts ('kh_upto' / 'kh_after': the one centred entry with that
+             # Pāli), and its closing entries begin at "ඉමම්හි ඛන්ධකෙ …" ('end_from'), as CST's summary verse is a
+             # numbered paragraph (§131) of the page
+             bjt_plan=[(1, None, {'kh': True, 'kh_upto': 'චතුත්ථකභාණවාරං නිට්ඨිතං.'}),
+                       (1, None, {'kh': True, 'kh_after': 'චතුත්ථකභාණවාරං නිට්ඨිතං.',
+                                  'kh_upto': 'උපසම්පාදෙතබ්බඡක්කචුද්දසවාරං නිට්ඨිතං.'}),
+                       (1, None, {'kh': True, 'kh_after': 'උපසම්පාදෙතබ්බඡක්කචුද්දසවාරං නිට්ඨිතං.',
+                                  'end_from': 'ඉමම්හි ඛන්ධකෙ'})]
+                      + [(k, None, {'kh': True}) for k in range(2, 11)]),
     # 14 pages: a khandhaka each, the Samuccayakkhandhaka in three at CST's headings 1, 2, 3–11
     'cv': _b(5, 4, 'Cūḷavagga', 'Cūḷavaggapāḷi', 'vin02m3',
              ['vp-cv.json', 'vp-cv-3.json', 'vp-cv-5.json', 'vp-cv-8.json'], 14, cst_a='vin02a3',

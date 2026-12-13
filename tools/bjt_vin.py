@@ -80,7 +80,7 @@ def sections(bjt_dir, book):
     for a, b in pr[hs[idx] + 1:]:
         if a['type'] == 'heading' and a['level'] >= lv:
             break
-        if a['type'] == 'heading' and a['level'] == 3:
+        if a['type'] == 'heading' and a['level'] == cfg.get('bjt_chapter', 3):
             out.append(((a, b), []))
         elif out:
             out[-1][1].append((a, b))
@@ -110,7 +110,15 @@ def kh_skip(book, a, b):
 BOOK_HEAD = {}
 
 def kh_cut(book, n, pr, opts):
-    """A long khandhaka's part (bjt_plan {'heads': (a, b)}): from its numbered heading of level 2 a to b + 1."""
+    """A long khandhaka's part (bjt_plan {'heads': (a, b)}): from its numbered heading of level 2 a to b + 1. Where
+    Buddha Jayanthi has no heading there (the Mahāvagga, 2026-12-13): {'kh_after': t} the entries after the one centred
+    entry whose Pāli is t, {'kh_upto': t} those up to and with it."""
+    for key in ('kh_after', 'kh_upto'):
+        if key in opts:
+            ks = [i for i, (x, _) in enumerate(pr) if x['type'] == 'centered' and x['text'].strip() == opts[key]]
+            if len(ks) != 1:
+                sys.exit(f'BJT {book} {n}: the centred entry "{opts[key]}" stands {len(ks)} times in the khandhaka')
+            pr = pr[ks[0] + 1:] if key == 'kh_after' else pr[:ks[0] + 1]
     if 'heads' not in opts:
         return pr
     a, b = opts['heads']
@@ -132,7 +140,7 @@ def kh_page(bjt_dir, book, n, ha, hb, pr, opts):
     cfg = BOOKS[book]
     full = pr
     pr = kh_cut(book, n, pr, opts)
-    last = 'heads' not in opts or pr[-1] is full[-1]
+    last = ('heads' not in opts or pr[-1] is full[-1]) and 'kh_upto' not in opts
     body, heads = [], []
     for a, b in pr:
         at = a['text'].strip()
@@ -155,6 +163,14 @@ def kh_page(bjt_dir, book, n, ha, hb, pr, opts):
         sys.exit(f'BJT {book} {n}: no closing line of the khandhaka')
     if not last and ks:
         sys.exit(f'BJT {book} {n}: a khandhaka\'s closing line inside a page that is not its last part')
+    if last and opts.get('end_from'):
+        # the closing entries begin later than the khandhaka's closing line (bjt_plan 'end_from': the Mahākhandhaka,
+        # whose summary verse CST numbers as a paragraph of the page)
+        es = [i for i, (a, _) in enumerate(body) if i > ks[0] and a['type'] == 'centered'
+              and a['text'].strip().startswith(opts['end_from'])]
+        if len(es) != 1:
+            sys.exit(f'BJT {book} {n}: the centred entry "{opts["end_from"]}…" stands {len(es)} times after the closing line')
+        ks = es
     body, end = (body[:ks[0]], body[ks[0]:]) if last else (body, [])
     if end and end[-1][0]['type'] not in ('centered', 'gatha'):
         # a khandhaka's summary verse may be its last entry ("තස්සුද්දානං" … with no closing line after it)

@@ -51,7 +51,9 @@ def _text(body):
     pts = re.findall(r'<pb ed="P" n="([^"]*)"', body)
     body = re.sub(r'<pb [^>]*/>', '', body)
     body = re.sub(r'<note>(.*?)</note>', r'(\1)', body, flags=re.S)
-    m = re.search(r'<hi rend="paranum">([^<]*)</hi>(?:<hi rend="dot">\.</hi>|\.)\s*', body)
+    # a space between the number and its dot ("<hi rend="paranum">199</hi> <hi rend="dot">.</hi>", vin02m2 §199,
+    # read 2026-12-13) is the same mark
+    m = re.search(r'<hi rend="paranum">([^<]*)</hi>\s?(?:<hi rend="dot">\.</hi>|\.)\s*', body)
     label = None
     if m:
         if body[:m.start()].strip():
@@ -200,7 +202,11 @@ def _units(book, n, L):
     return units, close
 
 KH_END = 'kkhandhak'      # a khandhaka's closing line ("Kammakkhandhako paṭhamo.", "Samathakkhandhakaṃ niṭṭhitaṃ catutthaṃ.")
-KH_REND = ('bodytext', 'centre', 'gatha1', 'gatha2', 'gatha3', 'gathalast')
+KH_END1 = re.compile(r'^Mahākhandhako ')   # the Mahāvagga's first ("Mahākhandhako paṭhamo.": one k, 2026-12-13)
+KH_REND = ('bodytext', 'centre', 'gatha1', 'gatha2', 'gatha3', 'gathalast', 'indent')
+# the Mahāvagga (read 2026-12-13): 'indent' a line of prose closing a passage (§53 "Bhagavato adhiṭṭhānena …", §177's
+# count of the cases), shown as a line of the text; 'hangnum' a numbered paragraph that is only its number, the verse
+# lines after it its text (§39, §131)
 NUM_HEAD = re.compile(r'^(\d+)\. ')
 
 def numbered_heads(L):
@@ -217,12 +223,24 @@ def _kh_units(book, n, L, last):
     names it ("Kammakkhandhako paṭhamo.", the Samatha's "Samathakkhandhakaṃ niṭṭhitaṃ catutthaṃ."), and hold its count
     of subjects, its summary verse and its last lines; a page that is not the khandhaka's last part (the
     Samuccayakkhandhaka's first two pages) has none."""
-    ks = [i for i, x in enumerate(L) if x[1] == 'centre' and KH_END in plain(x[3])]
+    ks = [i for i, x in enumerate(L) if x[1] == 'centre' and (KH_END in plain(x[3]) or KH_END1.match(plain(x[3])))]
     if last and not ks:
         sys.exit(f'CST {book} {n}: no closing line of the khandhaka')
     if not last and ks:
         sys.exit(f'CST {book} {n}: a khandhaka\'s closing line inside a page that is not its last part')
     body, close = (L[:ks[0]], L[ks[0]:]) if last else (L, [])
+    if close and any(x[2] is not None for x in close):
+        # the Mahākhandhaka (read 2026-12-13): after its closing line "Mahākhandhako paṭhamo." its summary verse stands
+        # under the numbered heading "67. Tassuddānaṃ" as a numbered paragraph (§131, a number alone, the verse lines
+        # after it). The closing line then stays in the unit before, the heading and the verse are a unit of their own,
+        # and the closing lines begin at the first centred line after that unit's verse ("Imamhi khandhake vatthūni …")
+        lastnum = max(i for i, x in enumerate(close) if x[2] is not None)
+        if close[lastnum][1] != 'hangnum':
+            sys.exit(f'CST {book} {n}: a numbered paragraph after the khandhaka\'s closing line that is not a verse\'s number')
+        e = next((i for i in range(lastnum + 1, len(close)) if not close[i][1].startswith('gatha')), None)
+        if e is None or close[e][1] != 'centre':
+            sys.exit(f'CST {book} {n}: no centred line after the numbered summary verse')
+        body, close = body + close[:e], close[e:]
     units, title, over, lead = [], None, [], []
     for tag, rend, label, text, pts in body:
         if tag != 'p':
@@ -233,6 +251,16 @@ def _kh_units(book, n, L, last):
                     sys.exit(f'CST {book} {n}: three headings in a row ("{over[0]}", "{title}", "{text}"): not read yet')
                 over = [title]
             title = text
+            continue
+        if rend == 'hangnum':
+            if label is None or text:
+                sys.exit(f'CST {book} {n}: a hangnum line that is not a number alone: "{text[:60]}"')
+            u = {'label': label, 'lines': list(lead), 'pts': list(pts)}
+            if title is not None:
+                u['title'] = title
+            if over:
+                u['over'] = over
+            units.append(u); title, over, lead = None, [], []
             continue
         if rend not in KH_REND:
             sys.exit(f'CST {book} {n}: a line of a kind this reader does not know: {rend} "{text[:60]}"')
@@ -246,7 +274,14 @@ def _kh_units(book, n, L, last):
                 u['over'] = over
             units.append(u); title, over, lead = None, [], []
         elif title is not None:
-            sys.exit(f'CST {book} {n}: lines between the heading "{title}" and its numbered paragraph: not read yet')
+            # a section whose text is unnumbered (the Mahāvagga, read 2026-12-13: "45. Apalāḷanavatthu", its story
+            # and its closing line between §107 and the next number): the heading and its text are lines of the unit
+            # before, the heading a line of rend 'subhead' (shown centred, listed among the page's sections)
+            if not units:
+                sys.exit(f'CST {book} {n}: an unnumbered section "{title}" before the page\'s first numbered paragraph')
+            units[-1]['lines'] += [('subhead', t) for t in over + [title]] + [(rend, text)]
+            units[-1]['pts'] += pts
+            title, over = None, []
         elif not units:
             lead.append((rend, text))           # lines before the page's first numbered paragraph
         else:
