@@ -700,4 +700,86 @@ SPEC = {
             '457': 'After bjt_shift: the ten points asked and answered, each with its salāka, the same in both (Buddha Jayanthi’s “1.”–“10.”); its opening stands in the entry before (see §456), and the closing announcement “Suṇātu me, bhante, saṅgho. Imāni dasa vatthūni …” opens Buddha Jayanthi’s next entry (§458’s). Hence the edges. Read 2026-12-09.',
             '458': 'Opening and ending: Buddha Jayanthi’s first entry opens with the announcement that ends CST’s §457 (see there); from “Nihatametaṃ, āvuso, adhikaraṇaṃ …” to “… sattasatikāti vuccatīti” the same in both; CST closes with “Dutiyabhāṇavāro niṭṭhito.”, which Buddha Jayanthi does not have. Hence the likeness. Read 2026-12-09.',
         }},
+    ('mv', 1): {
+        # read 2026-12-13 (autopilot, mv text part 1) with tools/align_view.py, in both Pāli texts
+        # Rows joined (bjt_join): a Buddha Jayanthi entry runs across CST's paragraph break
+        #   §7–8: its "4." holds "Itiha bhagavato … no dhammadesanāya." (CST's §7's last sentence) and Brahmā's thought
+        #         "Atha kho brahmuno sahampatissa … no dhammadesanāyā"ti." (CST's §8's first)
+        #   §12–13: its "9." ends with "… aññāya cittaṃ upaṭṭhāpesuṃ. Atha kho bhagavā pañcavaggiye bhikkhū āmantesi:",
+        #         the sentence that opens CST's §13; its "8." (the second refusal) is CST's §12 too
+        #   §25–26: its "7." holds "Atha kho yaso kulaputto yena isipatanaṃ migadāyo tenupasaṅkami." (CST's §25's last
+        #         sentence) and "Tena kho pana samayena bhagavā …" (CST's §26's first); its "6." is §25's too
+        #   §57–58: its "8." holds the king's leaving and his announcement of the meal (CST's §57's end) and "Atha kho
+        #         bhagavā pubbaṇhasamayaṃ … ime gāthāyo gāyamāno" (CST's §58's opening)
+        'bjt_join': [['7', '8'], ['12', '13'], ['25', '26'], ['57', '58']],
+        'notes': {
+            '7': {'bjt': 'Buddha Jayanthi’s paragraph 4 holds the last sentence of CST’s §7 and the first of §8 (Brahmā Sahampati’s thought), so the two paragraphs are shown together.'},
+            '12': {'bjt': 'Buddha Jayanthi’s paragraph 9 ends with the sentence that opens CST’s §13 (“Atha kho bhagavā pañcavaggiye bhikkhū āmantesi”), so the two paragraphs are shown together.'},
+            '25': {'bjt': 'Buddha Jayanthi’s paragraph 7 holds the last sentence of CST’s §25 (Yasa going to Isipatana) and the opening of §26, so the two paragraphs are shown together.'},
+            '57': {'bjt': 'Buddha Jayanthi’s paragraph 8 holds the end of CST’s §57 (the king announcing the meal) and the opening of §58 (the Blessed One entering Rājagaha), so the two paragraphs are shown together.'},
+        },
+        'read': {
+            '7': 'Joined with §8 (bjt_join): the Blessed One’s reflection on teaching and his verses, the same in both; Buddha Jayanthi’s paragraph 4 runs on into §8. Read 2026-12-13.',
+            '8': 'Joined with §7 (bjt_join): Brahmā Sahampati’s thought, his coming and his request in prose and verse, the same in both to “… aññātāro bhavissantī’’ti.”; measured alone the row scores low because its first sentence stands in Buddha Jayanthi’s paragraph 4, with §7. Read 2026-12-13.',
+            '12': 'Joined with §13 (bjt_join): the arrival at Isipatana and the five bhikkhus’ three refusals, the same in both to “… aññā cittaṃ upaṭṭhāpesuṃ.”; Buddha Jayanthi’s paragraphs 8–9 (the second and third refusals) were put by the aligner in §13’s row. Read 2026-12-13.',
+            '13': 'Joined with §12 (bjt_join): the two extremes and the middle way, the same in both from “Atha kho bhagavā pañcavaggiye bhikkhū āmantesi” to “… nibbānāya saṃvattati.” Read 2026-12-13.',
+            '57': 'Joined with §58 (bjt_join): the king’s attainment, his five wishes, his going for refuge and invitation, the same in both; Buddha Jayanthi’s paragraph 8 runs on into §58. Read 2026-12-13.',
+            '58': 'Joined with §57 (bjt_join): the entry into Rājagaha and Sakka’s verses, the same in both to “… tassāhaṃ paricārako’’ti.”; measured alone the row’s opening is low because its first sentences stand in Buddha Jayanthi’s paragraph 8, with §57. Read 2026-12-13.',
+            '14': 'Ending only: the four noble truths, the same in both; Buddha Jayanthi gives the path factors of the fourth in short (“sammāsaṅkappo -පෙ- sammāsamādhi”) where CST writes them out. Read 2026-12-13.',
+            '15': 'The three turnings of the four truths, the same in both from opening to ending; Buddha Jayanthi gives the repeated knowledge formula in short (“-පෙ-”) where CST writes it out. Hence the likeness. Read 2026-12-13.',
+            '21': 'The questioning on the five aggregates, the same in both from opening to ending; Buddha Jayanthi gives feeling, perception and formations in short (“vedanā -පෙ- saññā -පෙ- saṅkhārā -පෙ-”) where CST writes them out. Hence the likeness. Read 2026-12-13.',
+            '22': 'The aggregates to be seen as “not mine …”, the same in both from opening to ending; Buddha Jayanthi gives feeling, perception and formations in short (“yā kāci vedanā – yā kāci saññā – ye keci saṅkhārā –”) where CST writes them out. Hence the likeness. Read 2026-12-13.',
+            '24': 'Ending only: the five bhikkhus’ delight and liberation and the six arahants, the same in both; CST closes with “Pañcavaggiyakathā niṭṭhitā. / Paṭhamabhāṇavāro.”, Buddha Jayanthi with “පඨමකභාණවාරං” alone. Read 2026-12-13.',
+            '31': 'Ending only: the fifty friends of Yasa, the same in both to “… ekasaṭṭhi loke arahanto honti.”; CST closes with “Paññāsagihisahāyakapabbajjā niṭṭhitā. / Niṭṭhitā ca pabbajjākathā.”, which Buddha Jayanthi does not have. Read 2026-12-13.',
+            '35': 'Ending only: Māra’s second visit, the same in both; CST closes with “Dutiyamārakathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '54': 'The Fire Sermon at Gayāsīsa and the thousand bhikkhus’ liberation, the same in both from opening to ending; Buddha Jayanthi gives the sense bases and their sequence in short (“-පෙ-”) where CST writes them out, and its closing lines are “ādittapariyāyaṃ niṭṭhitaṃ. / uruvelapāṭihāriyaṃ. / tatiyabhāṇavāraṃ niṭṭhitaṃ” for CST’s two. Hence the likeness. Read 2026-12-13.',
+            '59': 'Ending only: the meal at the king’s house and the gift of the Veḷuvana, the same in both to “… anujānāmi, bhikkhave, ārāma’’nti.”; CST closes with “Bimbisārasamāgamakathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+        }},
+    ('mv', 2): {
+        # read 2026-12-13 (autopilot, mv text part 1) with tools/align_view.py, in both Pāli texts; every other row of
+        # the page one to one, nothing else flagged
+        'read': {
+            '81': 'Ending only: the five factors for dismissing a pupil and for not dismissing him, the same in both to “… anatisāro hotī’’ti.”; CST closes with “Paṇāmanā khamāpanā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
+            '83': 'Ending only: the five ways dependence on the preceptor lapses and the six on the teacher, the same in both; CST closes with “Nissapaṭippassaddhikathā niṭṭhitā.” (CST-201), which Buddha Jayanthi does not have there. Read 2026-12-13.',
+        }},
+    ('mv', 3): {
+        # read 2026-12-13 (autopilot, mv text part 1) with tools/align_view.py, in both Pāli texts
+        'bjt_shift': {
+            # §116–117: units 139–140 (Buddha Jayanthi's "1." and "2.", the rulings on one without a preceptor and on the
+            # Saṅgha as preceptor) are CST's §117; the aligner had left them in §116's row
+            '117': -2,
+            # §125–126: unit 167 ("13. Bālā abyattā anusāsanti …") opens CST's §126's second part; it belongs to §126,
+            # not §125 (the rows are joined all the same, see below)
+            '126': -1,
+            # §126–127: unit 177 ("23. Byattena … ñāpetabbo: Suṇātu me … esā ñatti.") is CST's §127's motion, with
+            # only §126's last clause before it
+            '127': -1,
+        },
+        # Rows joined (bjt_join): a Buddha Jayanthi entry runs across CST's paragraph break
+        #   §102–103: its "55." holds "Atha kho bhagavā ogaṇena … pakkāmi." (§102's last sentence) and §103's opening
+        #   §125–126: its "12." ends with the instruction "Paṭhamaṃ upajjhaṃ gāhāpetabbo … tiṭṭhāhī", §126's first lines
+        'bjt_join': [['102', '103'], ['125', '126']],
+        'notes': {
+            '102': {'bjt': 'Buddha Jayanthi’s paragraph 55 holds the last sentence of CST’s §102 (the Blessed One setting out for Dakkhiṇāgiri) and the opening of §103, so the two paragraphs are shown together.'},
+            '125': {'bjt': 'Buddha Jayanthi’s paragraph 12 ends with the instruction that opens CST’s §126 (“Paṭhamaṃ upajjhaṃ gāhāpetabbo …”), so the two paragraphs are shown together.'},
+        },
+        'read': {
+            '89': "Ending only: the man with the five diseases and Jīvaka, the same in both to the ruling “… āpatti dukkaṭassā’’ti.”; CST closes the section with its centred line “Pañcābādhavatthu niṭṭhitaṃ.”, which Buddha Jayanthi does not have. Read 2026-12-13.",
+            '91': "Ending only: Aṅgulimāla and the ruling on the bannered thief, the same in both (Buddha Jayanthi without CST’s “…pe…”); CST closes the section with its centred line “Aṅgulimālacoravatthu niṭṭhitaṃ.”, which Buddha Jayanthi does not have. Read 2026-12-13.",
+            '92': "Ending only: the jail-breaking thief, the same in both to the ruling; CST closes the section with its centred line “Kārabhedakacoravatthu niṭṭhitaṃ.”, which Buddha Jayanthi does not have. Read 2026-12-13.",
+            '93': "Ending only: the proclaimed thief, the same in both to the ruling; CST closes the section with its centred line “Likhitakacoravatthu niṭṭhitaṃ.”, which Buddha Jayanthi does not have. Read 2026-12-13.",
+            '95': "Ending only: the branded man, the same in both to the ruling; CST closes the section with its centred line “Lakkhaṇāhatavatthu niṭṭhitaṃ.”, which Buddha Jayanthi does not have. Read 2026-12-13.",
+            '96': "Ending only: the debtor, the same in both to the ruling; CST closes the section with its centred line “Iṇāyikavatthu niṭṭhitaṃ.”, which Buddha Jayanthi does not have. Read 2026-12-13.",
+            '98': "Ending only: the bald smith, the same in both to the allowance “… bhaṇḍukammāyāti”; CST closes the section with its centred line “Kammārabhaṇḍuvatthu niṭṭhitaṃ.”, which Buddha Jayanthi does not have. Read 2026-12-13.",
+            '99': "Ending only: the boy Upāli and the ruling on those under twenty, the same in both (each gives parts in short, “…pe…” / “-පෙ-”); CST closes the section with its centred line “Upālidārakavatthu niṭṭhitaṃ.”, which Buddha Jayanthi does not have. Read 2026-12-13.",
+            '100': "Ending only: the family struck by the snake-wind disease and the crow-scarer boy, the same in both; CST closes the section with its centred line “Ahivātakarogavatthu niṭṭhitaṃ.”, which Buddha Jayanthi does not have. Read 2026-12-13.",
+            '106': "Ending only: the novices’ ten training rules, the same in both; CST closes the section with its centred line “Sikkhāpadakathā niṭṭhitā.”, which Buddha Jayanthi does not have. Read 2026-12-13.",
+            '102': "Joined with §103 (bjt_join): the Blessed One’s stay at Rājagaha and the people’s complaint, the same in both; CST closes §102 with “… dakkhiṇāgiriṃ cārikaṃ pakkāmi. / Āhundarikavatthu niṭṭhitaṃ.”, Buddha Jayanthi gives that sentence at the head of its paragraph 55 with §103’s opening. Read 2026-12-13.",
+            '103': "Joined with §102 (bjt_join): the return to Rājagaha and the five-, six- and other sets of factors for living without dependence, the same in both; CST closes with “Nissayamuccanakakathā niṭṭhitā. / Pañcakadasavāro niṭṭhito.”, which Buddha Jayanthi does not have there. Read 2026-12-13.",
+            '116': "After bjt_shift: the hermaphrodite, the same in both; Buddha Jayanthi adds its closing line “අනුපසම්පන්නෙකාදසවත්ථු නිට්ඨිතං.”, which CST does not have. Read 2026-12-13.",
+            '117': "After bjt_shift: those without a preceptor and with an unfit preceptor, the same eleven-and-three rulings in both (Buddha Jayanthi’s “1.”–“5.”, with “-පෙ-” where CST has “…pe…”). Read 2026-12-13.",
+            '125': "Joined with §126 (bjt_join): the thirteen obstructing things and the instruction of the candidate, the same in both; Buddha Jayanthi’s paragraph 12 runs on past CST’s break with “Paṭhamaṃ upajjhaṃ gāhāpetabbo … tiṭṭhāhī”, which opens §126. Read 2026-12-13.",
+            '126': "Joined with §125 (bjt_join), after bjt_shift: the instructor’s appointment, the questions, the request for upasampadā, the same in both to “… konāmo te upajjhāyoti?”; CST ends with “Byattena bhikkhunā paṭibalena saṅgho ñāpetabbo –”, which opens Buddha Jayanthi’s paragraph 23 with the motion (CST’s §127). Read 2026-12-13.",
+            '127': "After bjt_shift: the motion and the three announcements of upasampadā, the same in both; Buddha Jayanthi’s first entry opens with “Byattena bhikkhunā paṭibalena saṅgho ñāpetabbo:”, CST’s last words of §126. Read 2026-12-13.",
+        }},
 }

@@ -3399,6 +3399,23 @@
    "status": "waiting",
    "found": "2026-12-13",
    "reported": null
+  },
+  {
+   "id": "CST-201",
+   "book": "mv",
+   "cst": "83",
+   "file": "vin02m2.mul.xml",
+   "where": "Mahāvaggapāḷi, Mahākhandhaka, the centred closing line of the section “22. Nissayapaṭippassaddhikathā” (§83, page 2)",
+   "given": "Nissapaṭippassaddhikathā niṭṭhitā.",
+   "expected": "Nissayapaṭippassaddhikathā niṭṭhitā., as the section's own heading (“22. Nissayapaṭippassaddhikathā”) and its text (“nissayapaṭippassaddhiyo”) read.",
+   "note": "Shown as given on page 2 (the closing line of §83's row).",
+   "check": {
+    "count": 1,
+    "text": "Nissapaṭippassaddhikathā niṭṭhitā."
+   },
+   "status": "waiting",
+   "found": "2026-12-13",
+   "reported": null
   }
  ]
 }

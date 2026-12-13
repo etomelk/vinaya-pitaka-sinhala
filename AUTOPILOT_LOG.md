@@ -3132,3 +3132,37 @@ section with its heading.
 **For the owner.** Nothing to decide.
 
 **Next.** `mv`, text part 1: pages 1–3 (pages 1 and 2, above 8,000 words, count as two each).
+
+## 2026-12-13 — Mahāvagga (`mv`): text, part 1 (pages 1–3)
+
+**Sources.** tipitaka-xml dee4330, tipitaka.lk aa811db, pitaka.lk-archive 59271ad (unchanged since the last run); the
+data of bhi 1–15, pct 1–12, prj 1–22 and cv 1–14 regenerated at the start: **no change** (`git status` clean).
+
+**Built.** The Mahākhandhaka's three pages (§1–63, §64–85, §86–131; 63, 22 and 46 CST paragraphs in 59, 22 and 44
+rows; 275, 206 and 226 Buddha Jayanthi units), `books.py` `built` [1, 2, 3], `build_site mv` (computed ledes; the
+contents page and home page link them).
+
+**Read by hand in both Pāli texts** (`tools/align_view.py`, and each Buddha Jayanthi entry printed whole where an edge
+was in doubt; all in `tools/tr_spec.py`):
+- **Rows joined** (`bjt_join`, a note under each): page 1 §7–8 (its “4.” holds §7's last sentence and Brahmā's
+  thought), §12–13 (its “9.” ends with “Atha kho bhagavā pañcavaggiye bhikkhū āmantesi:”; its “8.”, the second refusal,
+  had been put in §13's row), §25–26 (its “7.”: Yasa reaching Isipatana and the Blessed One walking at dawn), §57–58
+  (its “8.”: the meal announced and the entry into Rājagaha); page 3 §102–103 (its “55.”: setting out for Dakkhiṇāgiri
+  and the return), §125–126 (its “12.” ends with “Paṭhamaṃ upajjhaṃ gāhāpetabbo … tiṭṭhāhī”).
+- **Shifts** (`bjt_shift`, page 3): §117 −2 (the rulings on one without a preceptor and on the Saṅgha as preceptor,
+  Buddha Jayanthi's “1.”, “2.”, left in §116's row), §126 −1 (“13. Bālā abyattā anusāsanti …”), §127 −1 (its “23.”, the
+  motion for upasampadā, opening with CST's last clause of §126).
+- **Read, no change**: page 1 §14, 15, 21, 22, 54 (Buddha Jayanthi gives in short what CST writes out), §24, 31, 35, 59
+  (CST's section closing lines, not in Buddha Jayanthi there); page 2 §81, 83 (the same); page 3 §89, 91–93, 95, 96,
+  98–100, 106 (each ending with CST's “…vatthu niṭṭhitaṃ.” / “…kathā niṭṭhitā.”), §116 (Buddha Jayanthi's own closing
+  line “අනුපසම්පන්නෙකාදසවත්ථු නිට්ඨිතං.”), §127.
+
+**Checks.** `check_site` BAD 0 (85 pages); `plant_test --pages=mv:1,mv:3` **21 of 21** caught (bold skipped: no bold
+on these pages); Playwright, pages 1 and 3 and the contents page at 1280 and 390 px: no horizontal overflow.
+
+**New source errors.** CST-201 (vin02m2, the centred closing line “Nissapaṭippassaddhikathā niṭṭhitā.” for the
+heading's “Nissayapaṭippassaddhikathā”, §83, page 2; shown as given).
+
+**For the owner.** Nothing to decide.
+
+**Next.** `mv`, text part 2: pages 4–6 (pages 4 and 6, above 8,000 words, count as two each).

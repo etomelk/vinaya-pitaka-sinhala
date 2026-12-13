@@ -513,6 +513,13 @@ below).
   ten chapter headings in exactly one page's part; every label carries its citation (“Samantapāsādikā,
   Mahāvagga-aṭṭhakathā, Mahākhandhakavaṇṇanā, Bodhikathā §1”); `add_sources_vin.COMM_BOOK['mv']`. CST-199, CST-200
   logged (two closing lines that spell their headings otherwise, `MV_SEC_SAME`). Next: the text of pages 1–3.
+- **Mahāvagga (`mv`): text, pages 1–3 done 2026-12-13** (autopilot): the Mahākhandhaka's three parts (§1–131), every
+  flagged row read in both Pāli texts (`tools/tr_spec.py`). **Six rows of two CST paragraphs** (`bjt_join`, notes: a
+  Buddha Jayanthi entry runs across CST's paragraph break: page 1 §7–8, 12–13, 25–26, 57–58; page 3 §102–103,
+  125–126); `bjt_shift` page 3 §117 (−2), §126 (−1), §127 (−1); most other flags are CST's centred section closing lines
+  ("… niṭṭhitaṃ."), which Buddha Jayanthi does not have there. `check_site` BAD 0 (85 pages), `plant_test` 21 of 21 on
+  pages 1 and 3; no overflow at 1280 and 390 px. CST-201 logged (“Nissapaṭippassaddhikathā”). Next: the text of pages
+  4–6.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -685,5 +692,5 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
    the Pārājikapāḷi: 22 pages, 109 guides, three maps, and the Cūḷavagga: 14 pages, 150 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
    all 12 pages with guides and maps (finished 2026-12-08); the Pārājikapāḷi (`prj`) is finished (2026-12-09); the Cūḷavagga (`cv`) is finished (2026-12-09); the
-   Mahāvagga (`mv`) has its text setup done (2026-12-13) and is in its text runs, then the Parivāra (`pv`).
-3. Source errors waiting: CST-001–200, TLK-001–009.
+   Mahāvagga (`mv`) has its text setup done (2026-12-13) and pages 1–3 built, and is in its text runs, then the Parivāra (`pv`).
+3. Source errors waiting: CST-001–201, TLK-001–009.
