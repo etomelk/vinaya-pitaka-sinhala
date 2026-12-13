@@ -537,6 +537,14 @@ below).
   Jayanthi entry opening with the rebuke that closes CST's paragraph and going on with the next paragraph's ruling);
   the other flags CST's centred section closing lines. `check_site` BAD 0 (94 pages), `plant_test` 21 of 21 on pages
   11–12; no overflow. CST-204–207 logged. Next: the hand-written parts, pages 1–6.
+- **Mahāvagga (`mv`): hand-written parts, pages 1–6 done 2026-12-13** (autopilot): titles (“The Great Chapter
+  (Mahākhandhaka) (1): From the Awakening to the Going Forth of Sāriputta and Moggallāna (Bodhikathā …
+  Sāriputtamoggallānapabbajjākathā)”, “… (2)”, “… (3)”, “The Chapter on the Uposatha (Uposathakkhandhaka)”, “… on
+  Entering the Rains (Vassūpanāyikakkhandhaka)”, “… on the Pavāraṇā (Pavāraṇākkhandhaka)”), ledes, summaries and bands
+  (`src/mv/`, quotes `tools/q/mv1.py` … `mv6.py`, 63 quotes; four blocks a page, all **close**), drafted by six agents
+  and reviewed by three fresh ones (18 changes). **This book's keys:** the commentary `SMV<page>_<k>`, the text
+  `MV<page>_<§>_MV<page>`; a text quote cites “Mahāvagga, Mahākhandhaka §N” (`add_sources_vin`: “-khandhako” →
+  “-khandhaka”). CST-208–213 logged. Next: pages 7–12.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -710,4 +718,4 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
    all 12 pages with guides and maps (finished 2026-12-08); the Pārājikapāḷi (`prj`) is finished (2026-12-09); the Cūḷavagga (`cv`) is finished (2026-12-09); the
    Mahāvagga (`mv`) has all 12 pages built (2026-12-13) and is in its hand-written parts, then the Parivāra (`pv`).
-3. Source errors waiting: CST-001–207, TLK-001–009.
+3. Source errors waiting: CST-001–213, TLK-001–009.

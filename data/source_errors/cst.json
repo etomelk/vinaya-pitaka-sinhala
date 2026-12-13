@@ -3518,6 +3518,108 @@
    "status": "waiting",
    "found": "2026-12-13",
    "reported": null
+  },
+  {
+   "id": "CST-208",
+   "book": "mv",
+   "cst": "126",
+   "file": "vin02m2.mul.xml",
+   "where": "Mahāvaggapāḷi, Mahākhandhaka, §126 (page 3): the formal questioning of the upasampadā candidate on the diseases",
+   "given": "kuṭṭhaṃ gaṇḍo kileso",
+   "expected": "kuṭṭhaṃ gaṇḍo kilāso (as in §125 and in the list earlier in §126)",
+   "note": "Shown as given; noticed while drafting the page's English.",
+   "check": {
+    "count": 1,
+    "text": "kuṭṭhaṃ gaṇḍo kileso"
+   },
+   "status": "waiting",
+   "found": "2026-12-13",
+   "reported": null
+  },
+  {
+   "id": "CST-209",
+   "book": "mv",
+   "cst": "192",
+   "file": "vin02m2.mul.xml",
+   "where": "Mahāvaggapāḷi, Vassūpanāyikakkhandhaka, §192 (page 5): the section closing line",
+   "given": "Sattāhakaraṇīyānujānatā",
+   "expected": "Sattāhakaraṇīyānujānanā (the section heading)",
+   "note": "Shown as given; noticed while drafting the page's English.",
+   "check": {
+    "count": 1,
+    "text": "Sattāhakaraṇīyānujānatā"
+   },
+   "status": "waiting",
+   "found": "2026-12-13",
+   "reported": null
+  },
+  {
+   "id": "CST-210",
+   "book": "mv",
+   "cst": "227",
+   "file": "vin02m2.mul.xml",
+   "where": "Mahāvaggapāḷi, Pavāraṇākkhandhaka, heading 133 over §227 (page 6)",
+   "given": "Sīmottantikapeyyālaṃ",
+   "expected": "Sīmokkantikapeyyālaṃ (its own closing line, and the Uposathakkhandhaka's heading 100)",
+   "note": "Shown as given; noticed while drafting the page's English.",
+   "check": {
+    "count": 1,
+    "text": "Sīmottantikapeyyālaṃ"
+   },
+   "status": "waiting",
+   "found": "2026-12-13",
+   "reported": null
+  },
+  {
+   "id": "CST-211",
+   "book": "mv",
+   "cst": "76",
+   "file": "vin02a2.att.xml",
+   "where": "Samantapāsādikā, Mahāvagga-aṭṭhakathā, the comment on §76 (page 2)",
+   "given": "Aññattaropi aññatitthiya",
+   "expected": "Aññataropi aññatitthiya… (the text §76 has “Aññataropi”)",
+   "note": "Shown as given; noticed while drafting the page's English.",
+   "check": {
+    "count": 1,
+    "text": "Aññattaropi aññatitthiya"
+   },
+   "status": "waiting",
+   "found": "2026-12-13",
+   "reported": null
+  },
+  {
+   "id": "CST-212",
+   "book": "mv",
+   "cst": "84",
+   "file": "vin02a2.att.xml",
+   "where": "Samantapāsādikā, Mahāvagga-aṭṭhakathā, the comment on §84 (page 2)",
+   "given": "Imasmi pañcake",
+   "expected": "Imasmiṃ pañcake",
+   "note": "Shown as given; noticed while drafting the page's English.",
+   "check": {
+    "count": 1,
+    "text": "Imasmi pañcake"
+   },
+   "status": "waiting",
+   "found": "2026-12-13",
+   "reported": null
+  },
+  {
+   "id": "CST-213",
+   "book": "mv",
+   "cst": "116",
+   "file": "vin02a2.att.xml",
+   "where": "Samantapāsādikā, Mahāvagga-aṭṭhakathā, the section closing line on §116 (page 3)",
+   "given": "Ubhatobyajjanakavatthukathā",
+   "expected": "Ubhatobyañjanakavatthukathā (its heading)",
+   "note": "Shown as given; noticed while drafting the page's English.",
+   "check": {
+    "count": 1,
+    "text": "Ubhatobyajjanakavatthukathā"
+   },
+   "status": "waiting",
+   "found": "2026-12-13",
+   "reported": null
   }
  ]
 }

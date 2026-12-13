@@ -10,18 +10,16 @@
  ],
  "book": "mv",
  "step": "parts",
- "part": 1,
+ "part": 2,
  "next_pages": [
-  1,
-  2,
-  3,
-  4,
-  5,
-  6
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
  ],
  "status": "running",
- "note": "2026-12-13: mv text done (all 12 pages). Next: mv hand-written parts, part 1, pages 1–6.",
- "lock": {
-  "since": "2026-12-13T22:42:11Z"
- }
+ "note": "2026-12-13: mv hand-written parts, pages 1–6 done. Next: mv hand-written parts, part 2, pages 7–12.",
+ "lock": null
 }

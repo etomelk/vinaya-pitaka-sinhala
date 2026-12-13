@@ -3270,3 +3270,51 @@ paṭikātabbā…pe…”, a line of the text marked as a centred line). All sh
 **For the owner.** Nothing to decide.
 
 **Next.** `mv`, hand-written parts, part 1: pages 1–6.
+
+## 2026-12-13 — Mahāvagga (`mv`): hand-written parts, part 1 (pages 1–6)
+
+**Sources.** tipitaka-xml 0e45bf8, tipitaka.lk aa811db, pitaka.lk-archive 59271ad (as the last run); the data of bhi
+1–15, pct 1–12, prj 1–22, cv 1–14 and mv 1–12 regenerated at the start: **no change**.
+
+**Built.** Titles, ledes, summaries and notes bands of pages 1–6 (`src/mv/vagga-1…6.json`, `band-1…6.html`; quotes
+`tools/q/mv1.py` … `mv6.py`, 63 quotes, copied by `add_sources_vin.py --only`): “The Great Chapter (Mahākhandhaka) (1):
+From the Awakening to the Going Forth of Sāriputta and Moggallāna (Bodhikathā … Sāriputtamoggallānapabbajjākathā)”,
+“… (2): Preceptors, Teachers and Who May Give Upasampadā (Upajjhāyavattakathā … Upasampādetabbachakkaṃ)”, “… (3): Who
+May Go Forth and Be Ordained, and the Ordination Act (Aññatitthiyapubbakathā … Āpattiyā adassane ukkhittakavatthūni)”,
+“The Chapter on the Uposatha (Uposathakkhandhaka)”, “The Chapter on Entering the Rains (Vassūpanāyikakkhandhaka)”, “The
+Chapter on the Pavāraṇā (Pavāraṇākkhandhaka)”. Four blocks a page, all **close**; ledes 148–150 words. **This book's
+keys:** the commentary `SMV<page>_<k>`, the text `MV<page>_<§>_MV<page>`.
+
+**Tools.** `add_sources_vin.py`: a text quote of the Mahāvagga cites its khandhaka as “Mahākhandhaka”, not CST's
+nominative “Mahākhandhako” (names ending “-khandhako” only; every earlier quote unchanged, `--check` exact).
+
+**Drafting and review.** Drafted by six agents (a page each, three at a time); reviewed by three fresh agents
+(`docs/REVIEW_BRIEF.md`, two pages each; 18 changes), every changed point read by the lead in the Pāli:
+- page 1: lede “Some thirty Bhaddavaggiya friends” (tiṃsamattā, §36); band, the Āsāḷha full moon goes with Koṇḍañña's
+  stream-entry, not with the giving of upasampadā (SMV1_01); “while the teaching on not-self is being spoken”
+  (bhaññamāne, §24).
+- page 2: lede “Upasena Vaṅgantaputta, of one rains” (ekavasso, §75, read); band “no great affection …” (nādhimattaṃ, §68).
+- page 3: lede “None known to be under twenty” (jānaṃ, §99).
+- page 4: band “while it is proclaimed up to the third time” (yāvatatiyaṃ anussāviyamāne, §134); §168 restated as the
+  text has it (read: where four live, three are not to recite after bringing one's purity; three, two the purity
+  uposatha; two, one to determine it).
+- page 5: lede §204 (six places and no lodging, not four places), “Upananda's to King Pasenadi”; band “to accept alms
+  these three months” (the quote has no “here”).
+- page 6: lede §209 “residence” (āvāsa), §233 and §234's rain-cloud case added; band, the commentary's sorting of the
+  four pavāraṇā acts restated by the number living there (read against SMV6_03), §218's two-bhikkhu case.
+Left doubtful by the reviewers, read and kept: page 1's range §60–63 takes in the people's complaint; page 3 §128's
+“right after the upasampadā” rests on the text's tāvadeva; page 4's §143–146 range.
+
+**Checks.** `add_sources_vin.py --check` exact (655 quotes). `check_site` BAD 0 (94 pages). `plant_test
+--pages=mv:1,mv:4,mv:6`: **33 of 33** caught. Playwright, page 2 at 1280 and 390 px: no horizontal overflow; its band
+at 390 px looked at.
+
+**New source errors.** CST-208 (vin02m2 §126 “kuṭṭhaṃ gaṇḍo kileso” for “kilāso”), CST-209 (§192's closing line
+“Sattāhakaraṇīyānujānatā”), CST-210 (heading 133 “Sīmottantikapeyyālaṃ”, its closing line “Sīmokkantika-”), CST-211
+(vin02a2 on §76 “Aññattaropi”), CST-212 (vin02a2 on §84 “Imasmi pañcake”), CST-213 (vin02a2 on §116
+“Ubhatobyajjanakavatthukathā”). Not logged (unsure): a repeated line “Vācaṃ nicchāretvā vassaṃ upagantabbaṃ.” in the
+commentary on §184; §78 “ācamanakumbhiyaṃ”; §192's “Sā ce … ayyā” after a list of male givers.
+
+**For the owner.** Nothing to decide.
+
+**Next.** `mv`, hand-written parts, part 2: pages 7–12.
