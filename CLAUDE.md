@@ -583,6 +583,13 @@ below).
   paṭippassambheti is “revokes”, samaggā “by a complete group”, dhammapatirūpakena “with a semblance of the Dhamma”,
   paṭikuṭṭhakata “rejected”, and the disputes of §429–450 are given without a verdict where the text gives none (§432
   as printed). No new source errors. Next: page 12, then the maps.
+- **Mahāvagga (`mv`): guides done 2026-12-14** (autopilot): page 12, the Kosambakakkhandhaka's 10 guides; **144 guides
+  in the book**, `guides_in_progress` removed. Drafted by five agents, reviewed by four fresh ones (about 50 changes).
+  Three part names fitted to their units (g3 names the quarrel in the Saṅgha, §457; g6 “Dīghāvu explains his father's
+  words; the Blessed One leaves Kosambī for Bālakaloṇaka”, the visit standing in §465; g7 “The eastern bamboo grove and
+  Pālileyyaka”). In the guides sāmaggiṃ labhitvā is “having reached concord”, vera “enmity”, adhammika “not in
+  accordance with the Dhamma” (not “invalid”), and unclear verse words (yamāmase, paggahāraha) stay in Pāli. CST-238
+  logged. Next: the maps.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -755,5 +762,5 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
    the Pārājikapāḷi: 22 pages, 109 guides, three maps, and the Cūḷavagga: 14 pages, 150 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
    all 12 pages with guides and maps (finished 2026-12-08); the Pārājikapāḷi (`prj`) is finished (2026-12-09); the Cūḷavagga (`cv`) is finished (2026-12-09); the
-   Mahāvagga (`mv`) has all 12 pages built with their hand-written parts (2026-12-14) and is in its guides (pages 1–11 done), then the Parivāra (`pv`).
-3. Source errors waiting: CST-001–237, TLK-001–009.
+   Mahāvagga (`mv`) has all 12 pages built with their hand-written parts (2026-12-14) and has all 144 guides (2026-12-14) and is in its maps, then the Parivāra (`pv`).
+3. Source errors waiting: CST-001–238, TLK-001–009.

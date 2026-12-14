@@ -3594,3 +3594,46 @@ the day”; §356 ālapito; §363 “nākāmā”; §394 ruhati “counts”; §
 **For the owner.** Nothing to decide.
 
 **Next.** `mv`, guides, part 6: page 12 (10 guides), then the maps.
+
+## 2026-12-14 — Mahāvagga (`mv`): guides, part 6 (page 12); the book's guides done
+
+**Sources.** tipitaka-xml 0e45bf8, tipitaka.lk aa811db, pitaka.lk-archive 59271ad (as the last run); the data of bhi
+1–15, pct 1–12, prj 1–22, cv 1–14 and mv 1–12 regenerated at the start: **no change**.
+
+**Built.** 10 guides: page 12 g1–g10 (the Kosambakakkhandhaka, §451–477); **144 guides in the book**,
+`BOOKS['mv']['guides_in_progress']` removed. Drafted by five agents (g1–g2, g3–g4, g5–g6, g7–g8, g9–g10; private
+scratch directories; the first drafting prompt went out with its placeholders unfilled and that agent wrote nothing),
+every file passing `bd_vin.py checkfile`; reviewed by four fresh agents (about 50 changes, all narrowings, corrections
+or harmonisations). **Part names changed** (`data/divisions/mv.json`): g3 “The suspended bhikkhu's followers, and
+quarrels in the eating hall and in the Saṅgha” (§457 was not named); g6 “Dīghāvu explains his father's words; the
+Blessed One leaves Kosambī for Bālakaloṇaka” (the visit to Bālakaloṇaka, §465, stands in g6; “forgiveness” is not the
+text's word); g7 “The eastern bamboo grove and Pālileyyaka”.
+Reviewers' changes in short: g1 sāmaggiṃ labhitvā “having reached concord” (sāmaggī, not samaggā), adhammika “not in
+accordance with the Dhamma” (not “invalid”); g2 §453 “yasmiṃ vā tasmiṃ vā” with bhikkhuṃ (“this or that bhikkhu”),
+“nālaṃ … agatiṃ gantuṃ” “not ones to take a wrong course (agati)”, the list of what is kept apart as printed, “saying the
+Saṅgha was split”; g3 §455 the Blessed One's ruling conditional (“if … right there within the boundary”), adhammavādī in
+the site's wording, §457 “āgametu … appossukko viharatu” “wait and live at ease”, the four quarrel words in the Pāli's
+order; g4 Brahmadatta takes the kingdom (not Dīghīti), the barber not called “former”, vera “enmity” throughout; g5
+Dīghāvu joins the elephant trainer as a pupil, the order of events of §461, maṃ upaṭṭhahā an imperative; g6 ajini
+“defeated”, yamāmase left in Pāli with a standard reading of its two senses, pādakathalikā DPD's “foot-washing block”;
+g7 the lay followers not placed at Sāvatthī, mettaṃ kāyakammaṃ “of loving-kindness”, the nāga verse singular,
+pasādessanti “win … over”; g8 only Anāthapiṇḍika and Visākhā told to give on both sides, “rocehi” “approve the views
+of”, dīpeti “makes out” in the table; g9 §474 “suspended by an act in accordance with the Dhamma”, §475 “the uposatha is
+to be held”; g10 the drafter's own “lit.” gloss of paggahāraha removed, §477's verses closer to their lines
+(“viyākaraṃ pañhaṃ”, vattanā), “a messenger who does not think ‘I am doing it’”.
+Read by the lead in the Pāli and settled: §455 (conditional), §463 (no word for forgiving), §465 (Bālakaloṇaka in g6),
+§474.
+Left doubtful, not logged: §457 paññāyissāma (“we will be known by …”, DPD's paññāyati); §456 ettāvatā “at this
+(distance)”; §462 veraṃ appeyya “settle the enmity”; §464 “nāññaṃ bhiyyo amaññaruṃ”; §466 hatthavilaṅghaka; §470–472
+ādāya; §477 visayha bhāsati, “ācerakamhi ca sake visārado”, alaṃ samuggaho, “yāni cācaraṃ”, “taṃvusitassa jantuno”,
+lines of the verses left out rather than guessed.
+
+**Checks.** Every file `bd_vin.py checkfile` ok; `bd_vin.py check mv` 0 problems. `check_site` BAD 0 (94 pages).
+`plant_test --pages=mv:12`: **10 of 10** caught. Playwright, page 12 with all ten guides open, at 1280 and 390 px: no
+horizontal overflow.
+
+**New source errors.** CST-238 (vin02m2 §451 “anā pattidiṭṭhi” for anāpattidiṭṭhi, counted once in the XML).
+
+**For the owner.** Nothing to decide.
+
+**Next.** `mv`, the maps (master map `tools/maps_mv.py` on `maps_cv.py`'s pattern, the mind map, the map of the notes).

@@ -4028,6 +4028,23 @@
    "status": "waiting",
    "found": "2026-12-14",
    "reported": null
+  },
+  {
+   "id": "CST-238",
+   "book": "mv",
+   "cst": "451",
+   "file": "vin02m2.mul.xml",
+   "where": "Mahāvagga, Kosambakakkhandhaka, §451 (page 12), the bhikkhu's second view of his offence",
+   "given": "So aparena samayena tassā āpattiyā anā pattidiṭṭhi hoti",
+   "expected": "“… anāpattidiṭṭhi hoti”, one word, as “anāpattidiṭṭhino” earlier in the same paragraph. A reading: the printed edition was not seen.",
+   "note": "Shown as given; the study guide does not quote that sentence.",
+   "check": {
+    "text": "anā pattidiṭṭhi",
+    "count": 1
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
   }
  ]
 }

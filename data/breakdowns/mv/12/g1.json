@@ -1,0 +1,193 @@
+{
+ "id": "12-g1",
+ "book": "mv",
+ "page": 12,
+ "section": "g1",
+ "paras": [
+  "451",
+  "452"
+ ],
+ "title": "271. Kosambakavivādakathā",
+ "titleEnglish": "The quarrel at Kosambī begins",
+ "reviewed": true,
+ "mainIdea": "At Kosambī a bhikkhu falls into an offence. At first he regards it as an offence while the other bhikkhus do not; later he does not regard it as an offence while they do. Asked whether he sees it, he says he has no offence to see, and the bhikkhus, having reached concord, suspend him for not seeing an offence. He is learned, conscientious, scrupulous, keen on the training; he tells his friends and companions, and sends word to those in the country, that there is no offence, that he is not suspended, that the act was not in accordance with the Dhamma, to be overturned and not fit to stand, and asks them to take his side. They do. His supporters and the bhikkhus who suspended him put the opposite cases to each other, and the supporters keep following him (§451). A bhikkhu goes to the Blessed One and tells him all of it (§452).",
+ "items": [
+  {
+   "text": "The Blessed One is staying at Kosambī, in Ghosita's park. A certain bhikkhu has fallen into an offence. He regards it as an offence; the other bhikkhus do not regard it as an offence. Later he does not regard it as an offence; the other bhikkhus regard it as an offence.",
+   "pali": "aññe bhikkhū tassā āpattiyā anāpattidiṭṭhino honti",
+   "paras": "451"
+  },
+  {
+   "text": "The bhikkhus ask him: “You have fallen into an offence, āvuso; do you see that offence?” He answers: “There is no offence of mine, āvuso, that I should see.” Having reached concord, they suspend him for not seeing an offence.",
+   "pali": "Atha kho te bhikkhū sāmaggiṃ labhitvā taṃ bhikkhuṃ āpattiyā adassane ukkhipiṃsu",
+   "paras": "451"
+  },
+  {
+   "text": "The suspended bhikkhu is learned, one to whom the tradition has come down, who knows the Dhamma, the Vinaya and the mātikā by heart, wise, competent, intelligent, conscientious, scrupulous, keen on the training.",
+   "pali": "So ca bhikkhu bahussuto hoti āgatāgamo dhammadharo vinayadharo mātikādharo paṇḍito byatto medhāvī lajjī kukkuccako sikkhākāmo",
+   "paras": "451"
+  },
+  {
+   "text": "He goes to the bhikkhus who are his friends and companions and tells them: “This is no offence, āvuso; it is not an offence. I have not fallen into an offence. I am not suspended. I was suspended by an act not in accordance with the Dhamma, to be overturned and not fit to stand. Let the venerable ones be on my side in accordance with the Dhamma, in accordance with the Vinaya.” He gains them as his side.",
+   "pali": "Adhammikenamhi kammena ukkhitto kuppena aṭṭhānārahena. Hotha me āyasmanto dhammato vinayato pakkhā",
+   "paras": "451"
+  },
+  {
+   "text": "He also sends a messenger with the same words to his friends and companions among the bhikkhus of the country, and gains them as his side too.",
+   "pali": "Alabhi kho so bhikkhu jānapadepi sandiṭṭhe sambhatte bhikkhū pakkhe",
+   "paras": "451"
+  },
+  {
+   "text": "The bhikkhus who side with the suspended bhikkhu go to the bhikkhus who suspended him and say: this is no offence; he has not fallen into an offence; he is not suspended; he was suspended by an act not in accordance with the Dhamma, to be overturned and not fit to stand.",
+   "pali": "Atha kho te ukkhittānuvattakā bhikkhū yena ukkhepakā bhikkhū tenupasaṅkamiṃsu",
+   "paras": "451"
+  },
+  {
+   "text": "The bhikkhus who suspended him answer: this is an offence; he has fallen into it; he is suspended, by an act in accordance with the Dhamma, not to be overturned and fit to stand. “Do not follow this suspended bhikkhu, venerable ones, do not attend on him.” Even so addressed, the supporters go on following him and attending on him.",
+   "pali": "Dhammikena kammena ukkhitto akuppena ṭhānārahena. Mā kho tumhe āyasmanto etaṃ ukkhittakaṃ bhikkhuṃ anuvattittha anuparivārethā",
+   "paras": "451"
+  },
+  {
+   "text": "A certain bhikkhu goes to the Blessed One, pays homage, sits to one side and, addressing him as bhante, tells him the whole story again, ending: even so addressed, the supporters follow the suspended bhikkhu and attend on him.",
+   "pali": "tatheva taṃ ukkhittakaṃ bhikkhuṃ anuvattanti anuparivārentī",
+   "paras": "452"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "The suspended bhikkhu and his supporters",
+   "The bhikkhus who suspended him"
+  ],
+  "rows": [
+   {
+    "label": "The offence",
+    "cells": [
+     {
+      "text": "This is no offence",
+      "pali": "anāpatti esā, āvuso, nesā āpatti"
+     },
+     {
+      "text": "This is an offence",
+      "pali": "āpatti esā āvuso, nesā anāpatti"
+     }
+    ]
+   },
+   {
+    "label": "Suspended?",
+    "cells": [
+     {
+      "text": "Not suspended",
+      "pali": "Anukkhitto eso bhikkhu, neso bhikkhu ukkhitto"
+     },
+     {
+      "text": "Suspended",
+      "pali": "Ukkhitto eso bhikkhu, neso bhikkhu anukkhitto"
+     }
+    ]
+   },
+   {
+    "label": "The act",
+    "cells": [
+     {
+      "text": "not in accordance with the Dhamma, to be overturned, not fit to stand",
+      "pali": "Adhammikena kammena ukkhitto kuppena"
+     },
+     {
+      "text": "in accordance with the Dhamma, not to be overturned, fit to stand",
+      "pali": "Dhammikena kammena ukkhitto akuppena ṭhānārahena"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Two views of one offence",
+   "text": "A bhikkhu and the other bhikkhus take opposite views of his offence, and then each changes (§451).",
+   "pali": "aññe bhikkhū tassā āpattiyā āpattidiṭṭhino honti"
+  },
+  {
+   "step": "Suspended",
+   "text": "He says he has no offence to see, and they suspend him for not seeing an offence (§451).",
+   "pali": "Natthi me, āvuso, āpatti"
+  },
+  {
+   "step": "He seeks a side",
+   "text": "He tells his friends and companions, near and in the country, that the act was not in accordance with the Dhamma, and gains them as his side (§451).",
+   "pali": "Alabhi kho so bhikkhu sandiṭṭhe sambhatte bhikkhū pakkhe"
+  },
+  {
+   "step": "Two parties",
+   "text": "His supporters and those who suspended him assert opposite cases; the supporters keep following him (§451).",
+   "pali": "tatheva taṃ ukkhittakaṃ bhikkhuṃ anuvattiṃsu anuparivāresuṃ"
+  },
+  {
+   "step": "Told to the Blessed One",
+   "text": "A bhikkhu goes to the Blessed One and reports everything (§452).",
+   "pali": "Atha kho aññataro bhikkhu yena bhagavā tenupasaṅkami"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "āpattidiṭṭhi",
+   "meaning": "regarding something as an offence"
+  },
+  {
+   "pali": "anāpattidiṭṭhi",
+   "meaning": "not regarding something as an offence"
+  },
+  {
+   "pali": "sāmaggī",
+   "meaning": "unity; concord"
+  },
+  {
+   "pali": "adassana",
+   "meaning": "not seeing; not recognizing"
+  },
+  {
+   "pali": "āgatāgama",
+   "meaning": "who has received the texts; to whom the tradition has come down"
+  },
+  {
+   "pali": "mātikādhara",
+   "meaning": "who knows the mātikā (the summaries) by heart (lit. bearer of the matrix)"
+  },
+  {
+   "pali": "byatta",
+   "meaning": "competent; experienced"
+  },
+  {
+   "pali": "sandiṭṭha",
+   "meaning": "friend; acquaintance (lit. seen together)"
+  },
+  {
+   "pali": "sambhatta",
+   "meaning": "companion; associate"
+  },
+  {
+   "pali": "pakkha",
+   "meaning": "side; party; faction"
+  },
+  {
+   "pali": "jānapada",
+   "meaning": "of the country; rural"
+  },
+  {
+   "pali": "dūta",
+   "meaning": "messenger"
+  },
+  {
+   "pali": "ukkhepaka",
+   "meaning": "(vinaya) who suspends"
+  },
+  {
+   "pali": "ukkhittānuvattaka",
+   "meaning": "siding with a suspended bhikkhu"
+  },
+  {
+   "pali": "ṭhānāraha",
+   "meaning": "fit to stand"
+  }
+ ],
+ "inShort": "At Kosambī a learned and conscientious bhikkhu who would not see an offence was suspended for not seeing it. He held the act not in accordance with the Dhamma and won friends near and far to his side; his supporters and the bhikkhus who suspended him asserted opposite cases, and a bhikkhu reported it all to the Blessed One."
+}

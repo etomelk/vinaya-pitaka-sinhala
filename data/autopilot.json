@@ -9,14 +9,10 @@
   "pv"
  ],
  "book": "mv",
- "step": "guides",
- "part": 6,
- "next_pages": [
-  12
- ],
+ "step": "maps",
+ "part": 1,
+ "next_pages": [],
  "status": "running",
- "note": "2026-12-14: mv guides part 5 done: pages 10-11 have their 30 guides (reviewed); 134 of 144. Next: guides part 6, page 12 (10 guides; bd_work from bd_vin.py dpd mv 12), then the maps.",
- "lock": {
-  "since": "2026-12-14T03:12:03Z"
- }
+ "note": "2026-12-14: mv guides done: all 12 pages have their 144 guides (reviewed). Next: the maps (tools/maps_mv.py on maps_cv.py's pattern; mind map; map of the notes), then the Parivāra (pv).",
+ "lock": null
 }

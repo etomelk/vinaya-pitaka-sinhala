@@ -1,0 +1,206 @@
+{
+ "id": "12-g10",
+ "book": "mv",
+ "page": 12,
+ "section": "g10",
+ "paras": [
+  "476",
+  "477"
+ ],
+ "title": "279. Upālisaṅghasāmaggīpucchā",
+ "titleEnglish": "Upāli's questions on concord",
+ "reviewed": true,
+ "mainIdea": "The venerable Upāli asks the Blessed One about concord in the Saṅgha. Where the Saṅgha has strife over a matter and makes concord without deciding the matter (avinicchinitvā), going “amūlā mūlaṃ”, the concord is not in accordance with the Dhamma; where it makes concord having decided the matter, going “mūlā mūlaṃ”, it is in accordance with the Dhamma. There are two kinds of concord: the first lacks the meaning but has the letter, the second has both the meaning and the letter (§476). Upāli then asks in a verse what kind of bhikkhu is of great use in the Saṅgha's business, and nine verses describe him: faultless in virtue, confident and unshaken in the assembly, respectful to seniors, able to answer and refute opponents, a messenger who does not think “I do it”, and skilled in the analyses of offences, emergence, expulsion and restoration (§477).",
+ "items": [
+  {
+   "text": "Upāli asks: where, over a matter, the Saṅgha has strife, quarrel, contention, dispute, schism in the Saṅgha, a rift in the Saṅgha, separation and division in the Saṅgha, and the Saṅgha makes concord without deciding that matter, going “amūlā mūlaṃ”, is that concord in accordance with the Dhamma? The Blessed One: that concord is not in accordance with the Dhamma.",
+   "pali": "saṅgho taṃ vatthuṃ avinicchinitvā amūlā mūlaṃ gantvā saṅghasāmaggiṃ karoti",
+   "paras": "476"
+  },
+  {
+   "text": "Where the Saṅgha makes concord having decided the matter, going “mūlā mūlaṃ”, that concord is in accordance with the Dhamma.",
+   "pali": "saṅgho taṃ vatthuṃ vinicchinitvā mūlā mūlaṃ gantvā saṅghasāmaggiṃ karoti, dhammikā sā, upāli, saṅghasāmaggī",
+   "paras": "476"
+  },
+  {
+   "text": "How many kinds of concord are there? Two: concord lacking the meaning but having the letter, and concord having both the meaning and the letter.",
+   "pali": "Dvemā, upāli, saṅghasāmaggiyo",
+   "paras": "476"
+  },
+  {
+   "text": "Concord lacking the meaning but having the letter is the concord made without deciding the matter; concord having both the meaning and the letter is the concord made having decided it.",
+   "pali": "ayaṃ vuccati, upāli, saṅghasāmaggī atthāpetā byañjanupetā",
+   "paras": "476"
+  },
+  {
+   "text": "Upāli rises, arranges his upper robe on one shoulder, raises his joined palms to the Blessed One and asks in a verse: in the Saṅgha's duties and consultations, when matters arise and in decisions, what kind of person is of great use here, and how is a bhikkhu here “paggahāraha”?",
+   "pali": "Kathaṃpakārodha naro mahatthiko",
+   "paras": "477"
+  },
+  {
+   "text": "The verses that follow: he is first of all blameless in virtue, of watched conduct, well restrained in his faculties; opponents do not reproach him by the Dhamma, for there is nothing in him for which they could speak against him. Established in purity of virtue, he is confident and speaks out; in the assembly he does not freeze or tremble, and does not let the meaning slip.",
+   "pali": "Anānuvajjo paṭhamena sīlato",
+   "paras": "477"
+  },
+  {
+   "text": "Asked a question in the assemblies, he neither broods nor is abashed; with timely words fit to answer it he pleases the assembly of the wise. He is respectful to more senior bhikkhus, confident in his own teacher's teaching, fluent in speaking and skilled in the opponents' errors. Through him opponents meet refutation and the many are convinced, as he answers the question.",
+   "pali": "Paccatthikā yena vajanti niggahaṃ",
+   "paras": "477"
+  },
+  {
+   "text": "In messenger work and in the Saṅgha's duties he is capable; sent by the group of bhikkhus to carry its word, he does not think “I am doing it”.",
+   "pali": "Ahaṃ karomīti na tena maññati",
+   "paras": "477"
+  },
+  {
+   "text": "He knows in how many grounds one falls into an offence and how one emerges from it, has learned the analyses of both well, and is skilled in the way of emergence from offences. He knows what one does that leads to expulsion, how one who is expelled conducts himself, and the restoration of the person who has lived that through.",
+   "pali": "Āpatti vuṭṭhānapadassa kovido",
+   "paras": "477"
+  },
+  {
+   "text": "Respectful to more senior bhikkhus, to new ones, elders and those of middle standing, a wise one acting for the good of the many: such a bhikkhu here is “paggahāraha”. The section closes: “Upāli's question on concord in the Saṅgha is finished.”",
+   "pali": "So tādiso bhikkhu idha paggahāraho",
+   "paras": "477"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Concord lacking the meaning, having the letter",
+   "Concord having the meaning and the letter"
+  ],
+  "rows": [
+   {
+    "label": "The matter",
+    "cells": [
+     {
+      "text": "not decided",
+      "pali": "avinicchinitvā"
+     },
+     {
+      "text": "decided",
+      "pali": "vinicchinitvā"
+     }
+    ]
+   },
+   {
+    "label": "The way",
+    "cells": [
+     {
+      "pali": "amūlā mūlaṃ gantvā"
+     },
+     {
+      "pali": "mūlā mūlaṃ gantvā"
+     }
+    ]
+   },
+   {
+    "label": "Verdict",
+    "cells": [
+     {
+      "text": "not in accordance with the Dhamma",
+      "pali": "adhammikā sā, upāli, saṅghasāmaggī"
+     },
+     {
+      "text": "in accordance with the Dhamma",
+      "pali": "dhammikā sā, upāli, saṅghasāmaggī"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Undecided concord",
+   "text": "Concord made without deciding the matter is not in accordance with the Dhamma (§476).",
+   "pali": "adhammikā sā, upāli, saṅghasāmaggī"
+  },
+  {
+   "step": "Decided concord",
+   "text": "Concord made having decided the matter is in accordance with the Dhamma (§476).",
+   "pali": "dhammikā sā, upāli, saṅghasāmaggī"
+  },
+  {
+   "step": "Two kinds",
+   "text": "The first lacks the meaning but has the letter; the second has both (§476).",
+   "pali": "atthupetā ca byañjanupetā ca"
+  },
+  {
+   "step": "Upāli's verse",
+   "text": "Upāli asks in a verse what kind of bhikkhu is of great use in the Saṅgha's business (§477).",
+   "pali": "Bhikkhu kathaṃ hotidha paggahārahoti"
+  },
+  {
+   "step": "Virtue and confidence",
+   "text": "Blameless in virtue, he stands unshaken and answers well in the assembly (§477).",
+   "pali": "So tādiso sīlavisuddhiyā ṭhito"
+  },
+  {
+   "step": "Service and knowledge",
+   "text": "A messenger who does not think “I am doing it”, skilled in offences, emergence, expulsion and restoration, respectful to more senior bhikkhus, to new ones, elders and those of middle standing (§477).",
+   "pali": "Etampi jānāti vibhaṅgakovido"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "saṅghasāmaggī",
+   "meaning": "concord in the Saṅgha"
+  },
+  {
+   "pali": "avinicchinitvā",
+   "meaning": "not having investigated; not having decided"
+  },
+  {
+   "pali": "vinicchinitvā",
+   "meaning": "having investigated; having decided"
+  },
+  {
+   "pali": "atthāpeta",
+   "meaning": "lacking the meaning"
+  },
+  {
+   "pali": "byañjanupeta",
+   "meaning": "having the letter (lit. approached the letter)"
+  },
+  {
+   "pali": "atthupeta",
+   "meaning": "having the meaning (lit. approached the meaning)"
+  },
+  {
+   "pali": "mahatthika",
+   "meaning": "of great benefit; highly useful"
+  },
+  {
+   "pali": "paggahāraha",
+   "meaning": "fit to deal with"
+  },
+  {
+   "pali": "anānuvajja",
+   "meaning": "not to be censured"
+  },
+  {
+   "pali": "visārada",
+   "meaning": "confident; self-assured"
+  },
+  {
+   "pali": "paccatthika",
+   "meaning": "opponent; adversary"
+  },
+  {
+   "pali": "dūteyyakamma",
+   "meaning": "acting as messenger"
+  },
+  {
+   "pali": "vuṭṭhānapada",
+   "meaning": "way of emergence (from an offence)"
+  },
+  {
+   "pali": "vibhaṅgakovida",
+   "meaning": "skilled in the analysis (of the rules)"
+  },
+  {
+   "pali": "osāraṇa",
+   "meaning": "restoration; readmission"
+  }
+ ],
+ "inShort": "Concord made without deciding the matter is not in accordance with the Dhamma and has the letter but not the meaning; concord made having decided it is in accordance with the Dhamma and has both; and the bhikkhu of great use in the Saṅgha's business is blameless, confident, respectful and skilled in offences, emergence from them, expulsion and restoration."
+}
