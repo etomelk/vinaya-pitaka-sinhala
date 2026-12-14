@@ -19,5 +19,7 @@
  ],
  "status": "running",
  "note": "2026-12-14: pv text setup done (part 2: the commentary, vin_text.pv_part for vin02a4; page 3 has no part). Next: pv text part 1, pages 1–4 (pages 1 and 3 count as two).",
- "lock": null
+ "lock": {
+  "since": "2026-12-14T05:42:21Z"
+ }
 }
