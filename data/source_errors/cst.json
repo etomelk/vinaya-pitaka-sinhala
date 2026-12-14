@@ -3994,6 +3994,40 @@
    "status": "waiting",
    "found": "2026-12-14",
    "reported": null
+  },
+  {
+   "id": "CST-236",
+   "book": "mv",
+   "cst": "312",
+   "file": "vin02m2.mul.xml",
+   "where": "Mahāvagga, Kathinakkhandhaka, §312 (page 9), the third case of the seven",
+   "given": "‘‘idhevimaṃ cīvaraṃ kāressaṃ, na paccessa’’nti. Tassa bhikkhuno sanniṭṭhānantiko",
+   "expected": "“nevimaṃ cīvaraṃ kāressaṃ, na paccessa” (he will neither have the robe made nor come back), as in the ten other cases that end sanniṭṭhānantiko (§311, §313–317). A reading: the printed edition was not seen.",
+   "note": "Shown as given; the study guide gives the case as printed. Noticed while drafting the guide.",
+   "check": {
+    "text": "‘‘idhevimaṃ cīvaraṃ kāressaṃ, na paccessa’’nti. Tassa bhikkhuno sanniṭṭhānantiko",
+    "count": 1
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-237",
+   "book": "mv",
+   "cst": "294",
+   "file": "vin02m2.mul.xml",
+   "where": "Mahāvagga, Bhesajjakkhandhaka, §294 (page 8), the rule on meat made on purpose",
+   "given": "na, bhikkhave, jā naṃ uddissakataṃ maṃsaṃ paribhuñjitabbaṃ",
+   "expected": "“na, bhikkhave, jānaṃ uddissakataṃ maṃsaṃ …” (knowingly), one word. A reading: the printed edition was not seen.",
+   "note": "Shown as given; the study guide quotes the rule from “uddissakataṃ” on.",
+   "check": {
+    "text": "jā naṃ uddissakataṃ",
+    "count": 1
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
   }
  ]
 }

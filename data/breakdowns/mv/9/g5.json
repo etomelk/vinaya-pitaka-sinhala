@@ -1,0 +1,215 @@
+{
+ "id": "9-g5",
+ "book": "mv",
+ "page": 9,
+ "section": "g5",
+ "paras": [
+  "320",
+  "320"
+ ],
+ "title": "197. Karaṇīyadoḷasakaṃ",
+ "titleEnglish": "Twelves: leaving on some business",
+ "reviewed": true,
+ "mainIdea": "A bhikkhu who has spread the kathina leaves on some business, and outside the boundary a hope of a robe (cīvarāsā) arises in him (§320). The text sets out twelve cases: three ways of leaving (on some business, no intention stated; thinking “I will not come back”; undetermined, neither “I will come back” nor “I will not come back”), each with four endings. He has the robe made: the lifting of the kathina is one ending with completion; he decides neither to have it made nor to come back: ending with a decision; the robe is lost while being made: ending with loss; the hope he attends on is cut off: cutting off of hope. The set closes: “The twelve on business is finished.”",
+ "items": [
+  {
+   "text": "The frame of every case: a bhikkhu who has spread the kathina leaves on some business; when he has gone outside the boundary, a hope of a robe arises in him.",
+   "pali": "Bhikkhu atthatakathino kenacideva karaṇīyena pakkamati. Tassa bahisīmagatassa cīvarāsā uppajjati",
+   "paras": "320"
+  },
+  {
+   "text": "Case 1 (on some business, no intention stated). He attends on that hope of a robe (payirupāsati); he gets it where he had no hope, does not get it where he had hope. He thinks, “I will have this robe made right here; I will not come back,” and has it made. For that bhikkhu the lifting of the kathina is one ending with completion (niṭṭhānantika).",
+   "pali": "Anāsāya labhati, āsāya na labhati",
+   "paras": "320"
+  },
+  {
+   "text": "Case 2. The same, but he thinks, “I will neither have this robe made nor come back.” The lifting: ending with a decision (sanniṭṭhānantika).",
+   "pali": "nevimaṃ cīvaraṃ kāressaṃ",
+   "paras": "320"
+  },
+  {
+   "text": "Case 3. He thinks, “I will have this robe made right here; I will not come back,” and has it made; while it is being made, the robe is lost. The lifting: ending with loss (nāsanantika).",
+   "pali": "Tassa taṃ cīvaraṃ kayiramānaṃ nassati. Tassa bhikkhuno nāsanantiko kathinuddhāro",
+   "paras": "320"
+  },
+  {
+   "text": "Case 4. Outside the boundary, the hope of a robe having arisen, he thinks, “I will attend on this hope of a robe right here; I will not come back,” and attends on it; that hope of a robe of his is cut off. The lifting: cutting off of hope (āsāvacchedika).",
+   "pali": "Tassa sā cīvarāsā upacchijjati. Tassa bhikkhuno āsāvacchediko kathinuddhāro",
+   "paras": "320"
+  },
+  {
+   "text": "Cases 5–8: he leaves on some business thinking “I will not come back”. The same four follow, but his thought outside says only “I will have this robe made right here” (5, 7), “I will not have this robe made” (6), “I will attend on this hope of a robe right here” (8). The endings in order: ending with completion, ending with a decision, ending with loss, cutting off of hope.",
+   "pali": "kenacideva karaṇīyena pakkamati ‘‘na paccessa’’nti",
+   "paras": "320"
+  },
+  {
+   "text": "Cases 9–12: he leaves on some business undetermined (anadhiṭṭhitena): it does not occur to him “I will come back,” nor does it occur to him “I will not come back.” The same four follow, his thoughts worded as in cases 1–4 (“… right here; I will not come back”); the endings in order: ending with completion, ending with a decision, ending with loss, cutting off of hope.",
+   "pali": "pakkamati anadhiṭṭhitena; nevassa hoti – ‘‘paccessa’’nti, na panassa hoti – ‘‘na paccessa’’nti",
+   "paras": "320"
+  },
+  {
+   "text": "The set closes: “The twelve on business is finished.”",
+   "pali": "Karaṇīyadoḷasakaṃ niṭṭhitaṃ",
+   "paras": "320"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "After the hope of a robe arises outside the boundary",
+   "Cases",
+   "The lifting of the kathina"
+  ],
+  "rows": [
+   {
+    "label": "Has the robe made",
+    "cells": [
+     {
+      "text": "“I will have this robe made right here”; he has it made",
+      "pali": "So taṃ cīvaraṃ kāreti"
+     },
+     {
+      "text": "1, 5, 9"
+     },
+     {
+      "text": "ending with completion",
+      "pali": "niṭṭhānantiko kathinuddhāro"
+     }
+    ]
+   },
+   {
+    "label": "Decides against it",
+    "cells": [
+     {
+      "text": "“I will neither have this robe made nor come back” (in 6: “I will not have this robe made”)",
+      "pali": "nevimaṃ cīvaraṃ kāressaṃ"
+     },
+     {
+      "text": "2, 6, 10"
+     },
+     {
+      "text": "ending with a decision",
+      "pali": "sanniṭṭhānantiko kathinuddhāro"
+     }
+    ]
+   },
+   {
+    "label": "The robe is lost",
+    "cells": [
+     {
+      "text": "while it is being made, the robe is lost",
+      "pali": "cīvaraṃ kayiramānaṃ nassati"
+     },
+     {
+      "text": "3, 7, 11"
+     },
+     {
+      "text": "ending with loss",
+      "pali": "nāsanantiko kathinuddhāro"
+     }
+    ]
+   },
+   {
+    "label": "The hope is cut off",
+    "cells": [
+     {
+      "text": "“I will attend on this hope of a robe right here”; the hope is cut off",
+      "pali": "sā cīvarāsā upacchijjati"
+     },
+     {
+      "text": "4, 8, 12"
+     },
+     {
+      "text": "cutting off of hope",
+      "pali": "āsāvacchediko kathinuddhāro"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Leaving on business",
+   "text": "A bhikkhu who has spread the kathina leaves on some business (§320).",
+   "pali": "kenacideva karaṇīyena pakkamati"
+  },
+  {
+   "step": "Three ways of leaving",
+   "text": "On business with no intention stated; thinking “I will not come back”; or undetermined.",
+   "pali": "pakkamati anadhiṭṭhitena"
+  },
+  {
+   "step": "A hope outside",
+   "text": "Outside the boundary a hope of a robe arises; in three of each four cases he attends on it and gets it where he had no hope, not where he had hope.",
+   "pali": "Tassa bahisīmagatassa cīvarāsā uppajjati"
+  },
+  {
+   "step": "Four endings",
+   "text": "The robe made, a decision, the robe lost, the hope cut off: the lifting of the kathina is one ending with completion, ending with a decision, ending with loss, or of cutting off of hope.",
+   "pali": "Tassa bhikkhuno niṭṭhānantiko kathinuddhāro"
+  },
+  {
+   "step": "Twelve",
+   "text": "Three ways of leaving, four endings each: the twelve on business.",
+   "pali": "Karaṇīyadoḷasakaṃ niṭṭhitaṃ"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "atthatakathina",
+   "meaning": "who has spread the kathina"
+  },
+  {
+   "pali": "karaṇīya",
+   "meaning": "business; something to be done"
+  },
+  {
+   "pali": "bahisīmagata",
+   "meaning": "gone outside the boundary"
+  },
+  {
+   "pali": "cīvarāsā",
+   "meaning": "hope of a robe; expectation of robe-cloth"
+  },
+  {
+   "pali": "payirupāsati",
+   "meaning": "attends closely (to); (here) attends on (the hope of a robe)"
+  },
+  {
+   "pali": "anāsā",
+   "meaning": "no hope; no expectation"
+  },
+  {
+   "pali": "pacceti",
+   "meaning": "comes back; returns"
+  },
+  {
+   "pali": "anadhiṭṭhita",
+   "meaning": "not determined (here: leaving without having determined either to return or not)"
+  },
+  {
+   "pali": "kathinuddhāra",
+   "meaning": "lifting (removal) of the kathina"
+  },
+  {
+   "pali": "niṭṭhānantika",
+   "meaning": "ending with completion (of the robe)"
+  },
+  {
+   "pali": "sanniṭṭhānantika",
+   "meaning": "ending with a decision"
+  },
+  {
+   "pali": "nāsanantika",
+   "meaning": "ending with loss (of the robe)"
+  },
+  {
+   "pali": "āsāvacchedika",
+   "meaning": "cutting off of hope (for a robe); with the ending of expectation"
+  },
+  {
+   "pali": "upacchijjati",
+   "meaning": "is cut off; comes to an end"
+  }
+ ],
+ "inShort": "When a bhikkhu who has spread the kathina leaves on some business, with no intention stated, thinking he will not come back, or undetermined, and a hope of a robe arises outside the boundary, the lifting of the kathina for him is one ending with completion, ending with a decision, ending with loss, or of cutting off of hope: twelve cases."
+}

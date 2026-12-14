@@ -10,14 +10,12 @@
  ],
  "book": "mv",
  "step": "guides",
- "part": 4,
+ "part": 5,
  "next_pages": [
-  8,
-  9
+  10,
+  11
  ],
  "status": "running",
- "note": "2026-12-14: mv guides part 3 done: pages 5-7 have their 30 guides (reviewed); 79 of 144. Next: guides part 4, pages 8-9 (25 guides; bd_work from bd_vin.py dpd mv).",
- "lock": {
-  "since": "2026-12-14T02:12:06Z"
- }
+ "note": "2026-12-14: mv guides part 4 done: pages 8-9 have their 25 guides (reviewed); 104 of 144. Next: guides part 5, pages 10-11 (30 guides; bd_work from bd_vin.py dpd mv), then page 12 (10).",
+ "lock": null
 }

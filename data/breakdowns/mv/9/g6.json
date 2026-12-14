@@ -1,0 +1,216 @@
+{
+ "id": "9-g6",
+ "book": "mv",
+ "page": 9,
+ "section": "g6",
+ "paras": [
+  "321",
+  "323"
+ ],
+ "title": "198. Apavilāyananavakaṃ",
+ "titleEnglish": "Nines: leaving for the regions",
+ "reviewed": true,
+ "mainIdea": "A bhikkhu who has spread the kathina sets out for the regions (disaṃgamika) apavilāyamāna, still wanting his share of robe-cloth. Bhikkhus where he has gone ask where he spent the rains and where his share is, and offer to make his robe if he brings it. He goes to that residence and is given his share; then he makes up his mind: at that residence, told by its bhikkhus “Enough, do not go, we will make your robe here” (§321); on the way, carrying it, told so by bhikkhus there (§322); or when he has gone to that residence with it (§323). In each set there are three cases: he has the robe made, thinking he will not come back (the lifting of the kathina is one ending with completion); he thinks he will neither have it made nor come back (ending with a decision); or the robe is lost while being made (ending with loss). The set closes: “The nine on still wanting is finished.”",
+ "items": [
+  {
+   "text": "The frame: a bhikkhu who has spread the kathina leaves, going to the regions, still wanting (apavilāyamāna) his share of robe-cloth.",
+   "pali": "Bhikkhu atthatakathino disaṃgamiko pakkamati cīvarapaṭivīsaṃ apavilāyamāno",
+   "paras": "321"
+  },
+  {
+   "text": "Where he has gone, bhikkhus ask him: “Where did you spend the rains, friend, and where is your share of robe-cloth?” He names a certain residence; there is his share. They say: “Go, friend, bring that robe-cloth; we will make your robe here.”",
+   "pali": "gacchāvuso, taṃ cīvaraṃ āhara, mayaṃ te idha cīvaraṃ karissāmā",
+   "paras": "321"
+  },
+  {
+   "text": "He goes to that residence and asks for his share; the bhikkhus there give it and ask where he will go. He names a certain residence where bhikkhus will make his robe. They say: “Enough, friend, do not go; we will make your robe here.”",
+   "pali": "alaṃ, āvuso, mā agamāsi. Mayaṃ te idha cīvaraṃ karissāmā",
+   "paras": "321"
+  },
+  {
+   "text": "Case 1: he thinks, “I will have this robe made right here; I will not come back,” and has it made: the lifting of the kathina is one ending with completion (niṭṭhānantika). Case 2 (in short): “I will neither have this robe made nor come back”: ending with a decision (sanniṭṭhānantika). Case 3 (in short): he has it made and the robe is lost while being made: ending with loss (nāsanantika).",
+   "pali": "Tassa taṃ cīvaraṃ kayiramānaṃ nassati. Tassa bhikkhuno nāsanantiko kathinuddhāro",
+   "paras": "321"
+  },
+  {
+   "text": "The second set: the same start, but having been given his share, he takes the robe-cloth and goes towards that residence. On the way bhikkhus ask him where he will go; he names the residence where bhikkhus will make his robe; they say, “Enough, friend, do not go; we will make your robe here.”",
+   "pali": "Tamenaṃ antarāmagge bhikkhū pucchanti",
+   "paras": "322"
+  },
+  {
+   "text": "Case 1 there: he thinks, “I will have this robe made right here; I will not come back,” and has it made: ending with completion. Case 2, written out: “I will neither have this robe made nor come back”: ending with a decision. Case 3 (in short): the robe is lost while being made: ending with loss.",
+   "pali": "Tassa evaṃ hoti – ‘‘nevimaṃ cīvaraṃ kāressaṃ, na paccessa’’nti. Tassa bhikkhuno sanniṭṭhānantiko kathinuddhāro",
+   "paras": "322"
+  },
+  {
+   "text": "The third set: given his share, he takes the robe-cloth and goes to that residence, and when he has gone there he thinks, “I will have this robe made right here; I will not come back,” and has it made: ending with completion. In short, the decision (ending with a decision) and the loss while it is being made (ending with loss).",
+   "pali": "Tassa taṃ āvāsaṃ gatassa evaṃ hoti",
+   "paras": "323"
+  },
+  {
+   "text": "The set closes: “The nine on still wanting is finished.”",
+   "pali": "Apavilāyananavakaṃ niṭṭhitaṃ",
+   "paras": "323"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Where he makes up his mind",
+   "Robe made: ending with completion",
+   "Neither made nor coming back: ending with a decision",
+   "Robe lost: ending with loss"
+  ],
+  "rows": [
+   {
+    "label": "§321",
+    "cells": [
+     {
+      "text": "at the residence where his share was, told “do not go”",
+      "pali": "alaṃ, āvuso, mā agamāsi"
+     },
+     {
+      "text": "written out",
+      "pali": "niṭṭhānantiko kathinuddhāro"
+     },
+     {
+      "text": "in short",
+      "pali": "sanniṭṭhānantiko kathinuddhāro"
+     },
+     {
+      "text": "in short",
+      "pali": "nāsanantiko kathinuddhāro"
+     }
+    ]
+   },
+   {
+    "label": "§322",
+    "cells": [
+     {
+      "text": "on the way, carrying the robe-cloth, told “do not go”",
+      "pali": "antarāmagge"
+     },
+     {
+      "text": "written out",
+      "pali": "niṭṭhānantiko kathinuddhāro"
+     },
+     {
+      "text": "written out",
+      "pali": "sanniṭṭhānantiko kathinuddhāro"
+     },
+     {
+      "text": "in short",
+      "pali": "nāsanantiko kathinuddhāro"
+     }
+    ]
+   },
+   {
+    "label": "§323",
+    "cells": [
+     {
+      "text": "having gone to that residence with the robe-cloth",
+      "pali": "taṃ āvāsaṃ gatassa"
+     },
+     {
+      "text": "written out",
+      "pali": "niṭṭhānantiko kathinuddhāro"
+     },
+     {
+      "text": "in short",
+      "pali": "sanniṭṭhānantiko kathinuddhāro"
+     },
+     {
+      "text": "in short",
+      "pali": "nāsanantiko kathinuddhāro"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Setting out",
+   "text": "He leaves for the regions, still wanting his share of robe-cloth (§321).",
+   "pali": "disaṃgamiko pakkamati cīvarapaṭivīsaṃ apavilāyamāno"
+  },
+  {
+   "step": "The offer",
+   "text": "Bhikkhus where he has gone offer to make his robe if he brings his share (§321).",
+   "pali": "mayaṃ te idha cīvaraṃ karissāmā"
+  },
+  {
+   "step": "Fetching it",
+   "text": "He goes to the residence where he spent the rains and is given his share.",
+   "pali": "ayaṃ te, āvuso, cīvarapaṭivīso"
+  },
+  {
+   "step": "Three places",
+   "text": "He makes up his mind at that residence (§321), on the way (§322), or having gone to that residence with it (§323).",
+   "pali": "So taṃ cīvaraṃ ādāya taṃ āvāsaṃ gacchati"
+  },
+  {
+   "step": "Three endings",
+   "text": "The robe made, a decision, or the robe lost: the lifting of the kathina is one ending with completion, ending with a decision or ending with loss.",
+   "pali": "Tassa bhikkhuno niṭṭhānantiko kathinuddhāro"
+  },
+  {
+   "step": "Nine",
+   "text": "Three places times three endings.",
+   "pali": "Apavilāyananavakaṃ niṭṭhitaṃ"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "atthatakathina",
+   "meaning": "who has spread the kathina"
+  },
+  {
+   "pali": "disaṃgamika",
+   "meaning": "going to the regions; travelling elsewhere"
+  },
+  {
+   "pali": "cīvarapaṭivīsa",
+   "meaning": "share of robe-cloth"
+  },
+  {
+   "pali": "apavilāyamāna",
+   "meaning": "still wanting; laying claim to"
+  },
+  {
+   "pali": "disaṅgata",
+   "meaning": "gone to the regions; gone elsewhere"
+  },
+  {
+   "pali": "vassaṃvuṭṭha",
+   "meaning": "who has spent the rains (in a place)"
+  },
+  {
+   "pali": "amuka",
+   "meaning": "such and such; a certain (place)"
+  },
+  {
+   "pali": "āvāsa",
+   "meaning": "residence; dwelling place"
+  },
+  {
+   "pali": "pacceti",
+   "meaning": "comes back; returns"
+  },
+  {
+   "pali": "kathinuddhāra",
+   "meaning": "lifting (removal) of the kathina"
+  },
+  {
+   "pali": "niṭṭhānantika",
+   "meaning": "ending with completion (of the robe)"
+  },
+  {
+   "pali": "sanniṭṭhānantika",
+   "meaning": "ending with a decision"
+  },
+  {
+   "pali": "nāsanantika",
+   "meaning": "ending with loss (of the robe)"
+  }
+ ],
+ "inShort": "A bhikkhu who has spread the kathina and left for the regions, still wanting his share of robe-cloth, fetches it and makes up his mind at that residence, on the way, or having gone to that residence with it: whether he has the robe made, thinks he will neither have it made nor come back, or loses it while it is being made, the lifting of the kathina is one ending with completion, ending with a decision or ending with loss. Nine cases."
+}

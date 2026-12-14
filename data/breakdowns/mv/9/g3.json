@@ -1,0 +1,361 @@
+{
+ "id": "9-g3",
+ "book": "mv",
+ "page": 9,
+ "section": "g3",
+ "paras": [
+  "315",
+  "317"
+ ],
+ "title": "192. Ādāyapannarasakaṃ",
+ "titleEnglish": "Fifteens: leaving with a robe",
+ "reviewed": true,
+ "mainIdea": "Sets of fifteen cases on a bhikkhu who has spread the kathina and leaves with a robe, sorted by what he has in mind when he leaves: nothing stated, “I will not come back”, undetermined (neither “I will come back” nor “I will not come back”), each a set of three (tika); and “I will come back”, a set of six (chakka). Each case ends with the way the kathina is lifted for him. §315 is the set on taking a robe, written out; §316 gives the set on taking it along, and the sets on an unfinished robe taken, in short; §317 writes out the set on an unfinished robe taken along. The section closes the recitation section on taking (Ādāyabhāṇavāra).",
+ "items": [
+  {
+   "text": "First three (§315): he leaves taking a robe, no intention stated. Outside the boundary he thinks, “I will have this robe made right here; I will not come back,” and has it made: ending with completion (niṭṭhānantika). He thinks, “I will neither have this robe made nor come back”: ending with a decision (sanniṭṭhānantika). He has it made and it is lost while being made: ending with loss (nāsanantika). “A three.”",
+   "pali": "Bhikkhu atthatakathino cīvaraṃ ādāya pakkamati. Tassa bahisīmagatassa evaṃ hoti",
+   "paras": "315"
+  },
+  {
+   "text": "Second three: he leaves thinking “I will not come back.” Outside he thinks, “I will have this robe made right here,” and has it made: ending with completion; “I will not have this robe made”: ending with a decision; he has it made and it is lost: ending with loss. “A three.”",
+   "pali": "Bhikkhu atthatakathino cīvaraṃ ādāya pakkamati ‘‘na paccessa’’nti. Tassa bahisīmagatassa evaṃ hoti – ‘‘idhevimaṃ cīvaraṃ kāressa’’nti",
+   "paras": "315"
+  },
+  {
+   "text": "Third three: he leaves undetermined (anadhiṭṭhitena): it does not occur to him “I will come back,” nor does it occur to him “I will not come back.” Outside, the three cases as in the first three: ending with completion, ending with a decision, ending with loss. “A three.”",
+   "pali": "Bhikkhu atthatakathino cīvaraṃ ādāya pakkamati anadhiṭṭhitena; nevassa hoti ‘‘paccessa’’nti, na panassa hoti ‘‘na paccessa’’nti",
+   "paras": "315"
+  },
+  {
+   "text": "The six: he leaves thinking “I will come back.” Outside, the three cases as in the first three (ending with completion, ending with a decision, ending with loss); then, having the robe made outside, the robe made, he hears “The kathina in that residence has been lifted, it is said”: ending with hearing (savanantika); thinking “I will come back, I will come back,” he lets the lifting of the kathina pass outside: crossing the boundary (sīmātikkantika); thinking so, he reaches the lifting of the kathina (sambhuṇāti kathinuddhāraṃ): the lifting is together with the bhikkhus, lifting together. “A six.” The set closes: “The fifteen on taking is finished.”",
+   "pali": "Ādāyapannarasakaṃ niṭṭhitaṃ",
+   "paras": "315"
+  },
+  {
+   "text": "In short: a bhikkhu who has spread the kathina leaves taking a robe along … “to be expanded thus, like the section on taking.” Then a bhikkhu who leaves taking an unfinished robe: the first case written out (outside he thinks “I will have this robe made right here; I will not come back,” has it made: ending with completion) … “to be expanded thus, like the section on taking along.” The text closes: “The fifteen on taking along and the rest are finished.”",
+   "pali": "Ādāyavārasadisaṃ evaṃ vitthāretabbaṃ",
+   "paras": "316"
+  },
+  {
+   "text": "§317 writes out the fifteen on an unfinished robe taken along, in the same order and with the same endings as §315: three with no intention stated, three “I will not come back”, three undetermined, six “I will come back”. The set closes: “The fifteen on taking along an unfinished robe is finished,” and then “The recitation section on taking.”",
+   "pali": "Vippakatasamādāyapannarasakaṃ niṭṭhitaṃ. Ādāyabhāṇavāro",
+   "paras": "317"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "When he leaves",
+   "Outside the boundary",
+   "How the kathina is lifted"
+  ],
+  "rows": [
+   {
+    "label": "1",
+    "cells": [
+     {
+      "text": "no intention stated"
+     },
+     {
+      "text": "“I will have this robe made right here; I will not come back”; has it made"
+     },
+     {
+      "text": "ending with completion",
+      "pali": "niṭṭhānantiko"
+     }
+    ]
+   },
+   {
+    "label": "2",
+    "cells": [
+     {
+      "text": "no intention stated"
+     },
+     {
+      "text": "“I will neither have this robe made nor come back”"
+     },
+     {
+      "text": "ending with a decision",
+      "pali": "sanniṭṭhānantiko"
+     }
+    ]
+   },
+   {
+    "label": "3",
+    "cells": [
+     {
+      "text": "no intention stated"
+     },
+     {
+      "text": "has it made; it is lost while being made"
+     },
+     {
+      "text": "ending with loss",
+      "pali": "nāsanantiko"
+     }
+    ]
+   },
+   {
+    "label": "4",
+    "cells": [
+     {
+      "text": "“I will not come back”"
+     },
+     {
+      "text": "“I will have this robe made right here”; has it made"
+     },
+     {
+      "text": "ending with completion",
+      "pali": "niṭṭhānantiko"
+     }
+    ]
+   },
+   {
+    "label": "5",
+    "cells": [
+     {
+      "text": "“I will not come back”"
+     },
+     {
+      "text": "“I will not have this robe made”"
+     },
+     {
+      "text": "ending with a decision",
+      "pali": "sanniṭṭhānantiko"
+     }
+    ]
+   },
+   {
+    "label": "6",
+    "cells": [
+     {
+      "text": "“I will not come back”"
+     },
+     {
+      "text": "has it made; it is lost while being made"
+     },
+     {
+      "text": "ending with loss",
+      "pali": "nāsanantiko"
+     }
+    ]
+   },
+   {
+    "label": "7",
+    "cells": [
+     {
+      "text": "undetermined: neither “I will come back” nor “I will not”"
+     },
+     {
+      "text": "“I will have this robe made right here; I will not come back”; has it made"
+     },
+     {
+      "text": "ending with completion",
+      "pali": "niṭṭhānantiko"
+     }
+    ]
+   },
+   {
+    "label": "8",
+    "cells": [
+     {
+      "text": "undetermined: neither “I will come back” nor “I will not”"
+     },
+     {
+      "text": "“I will neither have this robe made nor come back”"
+     },
+     {
+      "text": "ending with a decision",
+      "pali": "sanniṭṭhānantiko"
+     }
+    ]
+   },
+   {
+    "label": "9",
+    "cells": [
+     {
+      "text": "undetermined: neither “I will come back” nor “I will not”"
+     },
+     {
+      "text": "has it made; it is lost while being made"
+     },
+     {
+      "text": "ending with loss",
+      "pali": "nāsanantiko"
+     }
+    ]
+   },
+   {
+    "label": "10",
+    "cells": [
+     {
+      "text": "“I will come back”"
+     },
+     {
+      "text": "“I will have this robe made right here; I will not come back”; has it made"
+     },
+     {
+      "text": "ending with completion",
+      "pali": "niṭṭhānantiko"
+     }
+    ]
+   },
+   {
+    "label": "11",
+    "cells": [
+     {
+      "text": "“I will come back”"
+     },
+     {
+      "text": "“I will neither have this robe made nor come back”"
+     },
+     {
+      "text": "ending with a decision",
+      "pali": "sanniṭṭhānantiko"
+     }
+    ]
+   },
+   {
+    "label": "12",
+    "cells": [
+     {
+      "text": "“I will come back”"
+     },
+     {
+      "text": "has it made; it is lost while being made"
+     },
+     {
+      "text": "ending with loss",
+      "pali": "nāsanantiko"
+     }
+    ]
+   },
+   {
+    "label": "13",
+    "cells": [
+     {
+      "text": "“I will come back”"
+     },
+     {
+      "text": "outside, has it made; robe made, hears the kathina lifted there"
+     },
+     {
+      "text": "ending with hearing",
+      "pali": "savanantiko"
+     }
+    ]
+   },
+   {
+    "label": "14",
+    "cells": [
+     {
+      "text": "“I will come back”"
+     },
+     {
+      "text": "robe made, “I will come back”; lets the lifting pass outside"
+     },
+     {
+      "text": "crossing the boundary",
+      "pali": "sīmātikkantiko"
+     }
+    ]
+   },
+   {
+    "label": "15",
+    "cells": [
+     {
+      "text": "“I will come back”"
+     },
+     {
+      "text": "robe made, “I will come back”; reaches the lifting"
+     },
+     {
+      "text": "lifting together with the bhikkhus",
+      "pali": "saha bhikkhūhi kathinuddhāro"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Three intentions",
+   "text": "Nothing stated, “I will not come back”, or undetermined: three cases each, ending with completion, a decision or loss (§315).",
+   "pali": "Tikaṃ"
+  },
+  {
+   "step": "Coming back",
+   "text": "Leaving to come back: six cases, adding ending with hearing, crossing the boundary and lifting together with the bhikkhus (§315).",
+   "pali": "Chakkaṃ"
+  },
+  {
+   "step": "In short",
+   "text": "Taking along, and an unfinished robe taken, to be expanded like the sections before (§316).",
+   "pali": "evaṃ vitthāretabbaṃ"
+  },
+  {
+   "step": "Unfinished, taken along",
+   "text": "The fifteen written out again (§317); the recitation section on taking ends.",
+   "pali": "Ādāyabhāṇavāro"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "atthatakathina",
+   "meaning": "having spread the kathina"
+  },
+  {
+   "pali": "bahisīmagata",
+   "meaning": "gone outside the boundary"
+  },
+  {
+   "pali": "anadhiṭṭhita",
+   "meaning": "undetermined; not resolved"
+  },
+  {
+   "pali": "pacceti",
+   "meaning": "comes back; returns"
+  },
+  {
+   "pali": "kāreti",
+   "meaning": "has (something) made"
+  },
+  {
+   "pali": "kayiramāna",
+   "meaning": "being made"
+  },
+  {
+   "pali": "nassati",
+   "meaning": "is lost; perishes"
+  },
+  {
+   "pali": "kathinuddhāra",
+   "meaning": "lifting (removal) of the kathina"
+  },
+  {
+   "pali": "niṭṭhānantika",
+   "meaning": "ending with completion"
+  },
+  {
+   "pali": "sanniṭṭhānantika",
+   "meaning": "ending with a decision"
+  },
+  {
+   "pali": "nāsanantika",
+   "meaning": "ending with loss"
+  },
+  {
+   "pali": "savanantika",
+   "meaning": "ending with hearing"
+  },
+  {
+   "pali": "sīmātikkantika",
+   "meaning": "ending with crossing the boundary"
+  },
+  {
+   "pali": "vippakatacīvara",
+   "meaning": "unfinished robe"
+  }
+ ],
+ "inShort": "Fifteen cases of a bhikkhu who has spread the kathina and leaves with a robe: with no intention stated, intending not to return, or undetermined, the lifting of the kathina for him is one ending with completion, with a decision or with loss; intending to return, also one ending with hearing, crossing the boundary (he lets the lifting pass outside), or lifting together with the bhikkhus. The same fifteen hold for a robe taken along and for an unfinished robe."
+}

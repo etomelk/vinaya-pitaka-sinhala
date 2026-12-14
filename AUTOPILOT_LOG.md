@@ -3500,3 +3500,53 @@ CST-232 (§202 “Anāpatti vassacchedassati.” twice), CST-233 (§225 “aññ
 **For the owner.** Nothing to decide.
 
 **Next.** `mv`, guides, part 4: pages 8–9 (25 guides).
+
+## 2026-12-14 — Mahāvagga (`mv`): guides, part 4 (pages 8–9)
+
+**Sources.** tipitaka-xml 0e45bf8, tipitaka.lk aa811db, pitaka.lk-archive 59271ad (as the last run); the data of bhi
+1–15, pct 1–12, prj 1–22, cv 1–14 and mv 1–12 regenerated at the start: **no change**.
+
+**Built.** 25 guides: page 8 g1–g18 (the Bhesajjakkhandhaka, §260–305), page 9 g1–g7 (the Kathinakkhandhaka,
+§306–325); 104 of the book's 144. Drafted by six agents (8 g1–g4; 8 g5–g8; 8 g9–g13; 8 g14–g18; 9 g1–g4; 9 g5–g7;
+private scratch directories), every file passing `bd_vin.py checkfile`; reviewed by four fresh agents
+(`docs/REVIEW_BRIEF.md`; about 75 changes, all narrowings, corrections or harmonisations). Reviewers' changes in short:
+page 8 g1 the five medicines allowed to be used at the wrong time once received (no time put on receiving); g2–g3
+uccāvaca “of various kinds”, nakkhamaniyo “still unbearable”, the boil was another bhikkhu's, §268 “the bhikkhus
+thought” (not a question), gharadinnaka left in Pāli; g4 ārāmika “monastery attendant” (DPD; **part name changed** to
+“Pilindavaccha and the king's monastery attendants”), the grass ball becomes a golden garland on the girl's head, as
+the text tells it; g5 cooking again allowed before the famine, §274's dukkaṭas case by case, pavārita glossed with
+DPD's own sense; g6 two famine allowances and the fruit allowance apart, the lotus stalks given by a nāga to
+Mahāmoggallāna, the physician's mockery as the Blessed One's thought; g7 ubhatopasannā “both have faith”, potthanikā
+“dagger”, the tiger, leopard and bear “in short”; g8 taruṇapasanna mahāmatta “a minister new to faith” (**part name
+changed** to “Gruel and honey balls, and the minister new to faith”), the verse's singular; g9 the sugar thrown into
+water by Kaccāna's own choice of the two; g10 “with the divine eye”, puṭabhedana DPD's sense; g11 giñjakāvasatha
+“brick house”; g12 tapassī “an ascetic” (the “burning away” is §292's own explanation), divā divassa “by day”; g13
+tapanīya “tormenting”, the graded talk (not “sees the Dhamma”, which is in the abridgement), §294 “must not knowingly be
+eaten”; g14 the cloud over the carts, ussāvanantika DPD's sense; g15 the sectarians' question only, the king's words
+literal, the granary filled as the text tells; g16 Meṇḍaka's order literal; g17 aggaḷa “door”, “bhattapaṭipāṭi
+aṭṭhitā” “an uninterrupted succession”; g18 “urge (anyone)” (no object in the Pāli), “two boys” (dārakā),
+paṭibhāneyyaka DPD's sense, the four great standards as separate cases. Page 9: one English name for each ground of
+lifting in all seven guides (pakkamanantika “ending with departure”, niṭṭhānantika “… completion”, sanniṭṭhānantika
+“… a decision”, nāsanantika “… loss”, savanantika “… hearing”, āsāvacchedika “cutting off of hope”, sīmātikkantika
+“crossing the boundary”, sahubbhāra “lifting together”), “I will … come back”, “attends on”, “reaches the lifting of
+the kathina (sambhuṇāti kathinuddhāraṃ)”; g1 “about thirty” bhikkhus, nimittakata/parikathākata narrowed, pāpaṇika in
+Pāli; g2 katacīvara only in case 1; g3–g4 each case's own thought, §319 case 8 told apart (no “āsāya labhati”); g6
+§323 “when he has gone to that residence with it”; g7 no case of hearing in the five, the closing lines after §325.
+Read by the lead in the Pāli and settled: §273 (cooking again allowed before the famine), §312 case 3 and §294 (both
+logged below), the part renames (the mind map is written only when every page has its guides).
+Left doubtful: §279 who “that foolish man” is (the guide quotes the text without naming him); §293 “amhākaṃ senāpati”;
+§294 “jiridanti” rendered “do not tire of” (no Pāli quoted there); §306 asamādānacāra “without taking up [the robes]”;
+“reaches the lifting” for sambhuṇāti (DPD “comes to be”); §318–320 “anāsāya labhati, āsāya na labhati” rendered
+literally; §319 case 10 printed in case 4's words (said so).
+
+**Checks.** Every file `bd_vin.py checkfile` ok; `bd_vin.py check mv` 0 problems. `check_site` BAD 0 (94 pages).
+`plant_test --pages=mv:8,mv:9`: **22 of 22** caught. Playwright, pages 8 and 9 with every panel opened, at 1280 and 390
+px: no horizontal overflow.
+
+**New source errors** (each counted in the XML): CST-236 (vin02m2 §312, the third case prints “idhevimaṃ cīvaraṃ
+kāressaṃ, na paccessa” but ends sanniṭṭhānantiko; the ten other such cases read “nevimaṃ”), CST-237 (§294 “jā naṃ
+uddissakataṃ” for jānaṃ).
+
+**For the owner.** Nothing to decide.
+
+**Next.** `mv`, guides, part 5: pages 10–11 (30 guides), then page 12 (10).

@@ -1,0 +1,72 @@
+{
+ "id": "8-g12",
+ "book": "mv",
+ "page": 8,
+ "section": "g12",
+ "paras": ["290", "291"],
+ "title": "178. Sīhasenāpativatthu",
+ "titleEnglish": "General Sīha",
+ "reviewed": true,
+ "mainIdea": "Hearing well-known Licchavīs praise the Buddha, the Dhamma and the Saṅgha in their meeting hall, General Sīha, a disciple of the Nigaṇṭhas, wishes to see the Blessed One; twice Nigaṇṭha Nāṭaputta dissuades him, calling the ascetic Gotama a teacher of non-doing, and the third time he goes without asking. He asks whether those who say the ascetic Gotama teaches non-doing represent him rightly (§290). The Blessed One answers that there is a way in which one could rightly say of him eight things: that he teaches non-doing, doing, annihilation, disgust, discipline, austerity, freedom from the womb and comfort (§291; the ways are explained in §292).",
+ "items": [
+  {
+   "text": "Well-known Licchavīs, gathered in the meeting hall, speak in many ways in praise of the Buddha, the Dhamma and the Saṅgha. General Sīha, a disciple of the Nigaṇṭhas, sits in that assembly and thinks: surely that Blessed One will be an arahant, perfectly awakened; what if I went to see him?",
+   "pali": "nissaṃsayaṃ kho so bhagavā arahaṃ sammāsambuddho bhavissati",
+   "paras": "290"
+  },
+  {
+   "text": "He tells Nigaṇṭha Nāṭaputta he wishes to see the ascetic Gotama. Nāṭaputta: why should you, a believer in doing, go to see the ascetic Gotama, a teacher of non-doing, who teaches the Dhamma for non-doing and trains his disciples in it? Sīha's intention to go subsides.",
+   "pali": "Kiṃ pana tvaṃ, sīha, kiriyavādo samāno akiriyavādaṃ samaṇaṃ gotamaṃ dassanāya upasaṅkamissasi",
+   "paras": "290"
+  },
+  {
+   "text": "The same happens a second time. The third time he thinks: what can the Nigaṇṭhas do to me, whether asked or not? He resolves to go without asking them.",
+   "pali": "Yaṃnūnāhaṃ anapaloketvāva nigaṇṭhe taṃ bhagavantaṃ dassanāya upasaṅkameyyaṃ",
+   "paras": "290"
+  },
+  {
+   "text": "By day he drives out from Vesālī with five hundred chariots, goes as far as the ground allows by carriage and then on foot, greets the Blessed One and sits to one side.",
+   "pali": "Atha kho sīho senāpati pañcahi rathasatehi divā divassa vesāliyā niyyāsi bhagavantaṃ dassanāya",
+   "paras": "290"
+  },
+  {
+   "text": "Sīha has heard that the ascetic Gotama is a teacher of non-doing. Do those who say so speak as the Blessed One has spoken, not misrepresenting him with what is untrue, explaining in line with the Dhamma, so that no legitimate assertion or follow-up comes to a blameworthy point? “For we do not wish to misrepresent the Blessed One.”",
+   "pali": "Anabbhakkhātukāmā hi mayaṃ, bhante",
+   "paras": "290"
+  },
+  {
+   "text": "The Blessed One: there is a way in which one speaking rightly could say of him that the ascetic Gotama teaches non-doing, teaches the Dhamma for non-doing and trains his disciples in it; and there is a way in which one could rightly say that he teaches doing.",
+   "pali": "Atthi, sīha, pariyāyo, yena maṃ pariyāyena sammā vadamāno vadeyya",
+   "paras": "291"
+  },
+  {
+   "text": "In the same words: a way in which one could rightly say he teaches annihilation; that he is one who feels disgust; that he is a discipliner (venayika); that he is an ascetic (tapassī); that he is free from the womb (apagabbha); that he is one who has found comfort (assattha), each teaching the Dhamma for that and training his disciples in it.",
+   "pali": "assattho samaṇo gotamo, assāsāya dhammaṃ deseti, tena ca sāvake vinetīti",
+   "paras": "291"
+  }
+ ],
+ "flow": [
+  {"step": "Praise in the hall", "text": "The Licchavīs praise the three; Sīha wishes to see the Blessed One (§290).", "pali": "buddhassa vaṇṇaṃ bhāsanti, dhammassa vaṇṇaṃ bhāsanti, saṅghassa vaṇṇaṃ bhāsanti"},
+  {"step": "Dissuaded twice", "text": "Nāṭaputta calls the ascetic Gotama a teacher of non-doing; Sīha's intention subsides (§290).", "pali": "gamikābhisaṅkhāro bhagavantaṃ dassanāya, so paṭippassambhi"},
+  {"step": "The question", "text": "Going the third time without asking, Sīha asks whether the charge of non-doing is fair (§290).", "pali": "akiriyavādo samaṇo gotamo akiriyāya dhammaṃ deseti"},
+  {"step": "Eight ways", "text": "There is a way in which each of eight descriptions of him would be right (§291).", "pali": "kiriyavādo samaṇo gotamo kiriyāya dhammaṃ deseti"}
+ ],
+ "glossary": [
+  {"pali": "abhiññāta", "meaning": "well-known; distinguished"},
+  {"pali": "sandhāgāra", "meaning": "meeting hall; council hall"},
+  {"pali": "nigaṇṭhasāvaka", "meaning": "disciple of the Nigaṇṭhas"},
+  {"pali": "kiriyavāda", "meaning": "following the doctrine of action"},
+  {"pali": "akiriyavāda", "meaning": "following the doctrine of non-action"},
+  {"pali": "gamikābhisaṅkhāra", "meaning": "intention to go"},
+  {"pali": "abbhācikkhati", "meaning": "misrepresents; falsely accuses"},
+  {"pali": "vuttavādī", "meaning": "who speaks according to what was said"},
+  {"pali": "vādānuvāda", "meaning": "assertion and follow-up; criticism"},
+  {"pali": "gārayha", "meaning": "blameworthy"},
+  {"pali": "pariyāya", "meaning": "way; method"},
+  {"pali": "ucchedavāda", "meaning": "doctrine of annihilation"},
+  {"pali": "jegucchī", "meaning": "who is disgusted; who recoils (from)"},
+  {"pali": "apagabbha", "meaning": "not to be reborn (lit. away from a womb)"},
+  {"pali": "assattha", "meaning": "comforted; relieved"}
+ ],
+ "inShort": "General Sīha, a disciple of the Nigaṇṭhas, twice held back by Nāṭaputta's charge that the ascetic Gotama teaches non-doing, goes the third time without asking and puts the charge to him. The Blessed One answers that there is a way in which one could rightly call him a teacher of non-doing, and of doing, annihilation, disgust, discipline, austerity, freedom from the womb and comfort."
+}

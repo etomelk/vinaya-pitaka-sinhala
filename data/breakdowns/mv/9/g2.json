@@ -1,0 +1,336 @@
+{
+ "id": "9-g2",
+ "book": "mv",
+ "page": 9,
+ "section": "g2",
+ "paras": [
+  "311",
+  "314"
+ ],
+ "title": "188. Ādāyasattakaṃ",
+ "titleEnglish": "Sevens and sixes: leaving with a robe",
+ "reviewed": true,
+ "mainIdea": "Four sets of cases on a bhikkhu who has spread the kathina (atthatakathina) and leaves with a robe: taking it (ādāya, §311) or taking it along (samādāya, §312), seven cases each, the first with a finished robe (katacīvara); and taking an unfinished robe (vippakatacīvara) either way (§313, §314), six cases each, without the case of departure. Each case ends with the way the kathina is lifted for that bhikkhu (kathinuddhāra), named as in the eight grounds: ending with departure, ending with completion, ending with a decision, ending with loss, ending with hearing, crossing the boundary, or lifting together with the bhikkhus.",
+ "items": [
+  {
+   "text": "Case 1 (§311): a bhikkhu who has spread the kathina leaves taking a finished robe, thinking “I will not come back.” For that bhikkhu the lifting of the kathina is one ending with departure (pakkamanantika).",
+   "pali": "Bhikkhu atthatakathino katacīvaraṃ ādāya pakkamati – ‘‘na paccessa’’nti. Tassa bhikkhuno pakkamanantiko kathinuddhāro",
+   "paras": "311"
+  },
+  {
+   "text": "Case 2: he leaves taking a robe; when he has gone outside the boundary he thinks, “I will have this robe made right here; I will not come back,” and has it made. The lifting: ending with completion (niṭṭhānantika).",
+   "pali": "Tassa bahisīmagatassa evaṃ hoti – ‘‘idhevimaṃ cīvaraṃ kāressaṃ, na paccessa’’nti. So taṃ cīvaraṃ kāreti. Tassa bhikkhuno niṭṭhānantiko kathinuddhāro",
+   "paras": "311"
+  },
+  {
+   "text": "Case 3: outside the boundary he thinks, “I will neither have this robe made nor come back.” The lifting: ending with a decision (sanniṭṭhānantika).",
+   "pali": "nevimaṃ cīvaraṃ kāressaṃ, na paccessa’’nti. Tassa bhikkhuno sanniṭṭhānantiko kathinuddhāro",
+   "paras": "311"
+  },
+  {
+   "text": "Case 4: outside the boundary he thinks, “I will have this robe made right here; I will not come back,” and has it made; while it is being made the robe is lost. The lifting: ending with loss (nāsanantika).",
+   "pali": "Tassa taṃ cīvaraṃ kayiramānaṃ nassati. Tassa bhikkhuno nāsanantiko kathinuddhāro",
+   "paras": "311"
+  },
+  {
+   "text": "Case 5: he leaves thinking “I will come back”; outside the boundary he has the robe made; the robe made, he hears, “The kathina in that residence has been lifted, it is said.” The lifting: ending with hearing (savanantika).",
+   "pali": "So katacīvaro suṇāti ‘‘ubbhataṃ kira tasmiṃ āvāse kathina’’nti. Tassa bhikkhuno savanantiko kathinuddhāro",
+   "paras": "311"
+  },
+  {
+   "text": "Case 6: leaving to come back, he has the robe made outside the boundary; the robe made, thinking “I will come back, I will come back,” he lets the lifting of the kathina pass outside. The lifting: crossing the boundary (sīmātikkantika).",
+   "pali": "So katacīvaro – ‘‘paccessaṃ paccessa’’nti – bahiddhā kathinuddhāraṃ vītināmeti. Tassa bhikkhuno sīmātikkantiko kathinuddhāro",
+   "paras": "311"
+  },
+  {
+   "text": "Case 7: leaving to come back, he has the robe made outside the boundary; the robe made, thinking “I will come back, I will come back,” he reaches the lifting of the kathina (sambhuṇāti kathinuddhāraṃ). For that bhikkhu the lifting of the kathina is together with the bhikkhus: lifting together. The set closes: “The seven on taking is finished.”",
+   "pali": "sambhuṇāti kathinuddhāraṃ. Tassa bhikkhuno saha bhikkhūhi kathinuddhāro",
+   "paras": "311"
+  },
+  {
+   "text": "The same seven cases with a bhikkhu who leaves taking the robe along (samādāya): case 1 a finished robe, the others a robe, the same endings in the same order. In case 3 the thought printed is “I will have this robe made right here; I will not come back,” with no robe made, and the lifting is one ending with a decision (sanniṭṭhānantika). The set closes: “The seven on taking along is finished.”",
+   "pali": "Bhikkhu atthatakathino katacīvaraṃ samādāya pakkamati ‘‘na paccessa’’nti",
+   "paras": "312"
+  },
+  {
+   "text": "Six cases with a bhikkhu who leaves taking an unfinished robe (vippakatacīvara): there is no case of departure; the six run as cases 2–7 above, ending with completion, ending with a decision, ending with loss, ending with hearing, crossing the boundary, and lifting together with the bhikkhus. The set closes: “The six on taking is finished.”",
+   "pali": "Bhikkhu atthatakathino vippakatacīvaraṃ ādāya pakkamati",
+   "paras": "313"
+  },
+  {
+   "text": "The same six with a bhikkhu who leaves taking an unfinished robe along, the same endings in the same order. The set closes: “The six on taking along is finished.”",
+   "pali": "Bhikkhu atthatakathino vippakatacīvaraṃ samādāya pakkamati",
+   "paras": "314"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "What happens",
+   "How the kathina is lifted",
+   "§311 taking",
+   "§312 taking along",
+   "§313 unfinished, taking",
+   "§314 unfinished, taking along"
+  ],
+  "rows": [
+   {
+    "label": "1",
+    "cells": [
+     {
+      "text": "leaves with the finished robe: “I will not come back”"
+     },
+     {
+      "text": "ending with departure",
+      "pali": "pakkamanantiko"
+     },
+     {
+      "text": "yes"
+     },
+     {
+      "text": "yes"
+     },
+     {
+      "text": "—"
+     },
+     {
+      "text": "—"
+     }
+    ]
+   },
+   {
+    "label": "2",
+    "cells": [
+     {
+      "text": "outside: “made here, not come back”; has it made"
+     },
+     {
+      "text": "ending with completion",
+      "pali": "niṭṭhānantiko"
+     },
+     {
+      "text": "yes"
+     },
+     {
+      "text": "yes"
+     },
+     {
+      "text": "yes"
+     },
+     {
+      "text": "yes"
+     }
+    ]
+   },
+   {
+    "label": "3",
+    "cells": [
+     {
+      "text": "outside: “neither have it made nor come back”"
+     },
+     {
+      "text": "ending with a decision",
+      "pali": "sanniṭṭhānantiko"
+     },
+     {
+      "text": "yes"
+     },
+     {
+      "text": "yes (thought printed as in case 2)"
+     },
+     {
+      "text": "yes"
+     },
+     {
+      "text": "yes"
+     }
+    ]
+   },
+   {
+    "label": "4",
+    "cells": [
+     {
+      "text": "has it made; it is lost while being made"
+     },
+     {
+      "text": "ending with loss",
+      "pali": "nāsanantiko"
+     },
+     {
+      "text": "yes"
+     },
+     {
+      "text": "yes"
+     },
+     {
+      "text": "yes"
+     },
+     {
+      "text": "yes"
+     }
+    ]
+   },
+   {
+    "label": "5",
+    "cells": [
+     {
+      "text": "left to come back; robe made, hears the kathina lifted there"
+     },
+     {
+      "text": "ending with hearing",
+      "pali": "savanantiko"
+     },
+     {
+      "text": "yes"
+     },
+     {
+      "text": "yes"
+     },
+     {
+      "text": "yes"
+     },
+     {
+      "text": "yes"
+     }
+    ]
+   },
+   {
+    "label": "6",
+    "cells": [
+     {
+      "text": "robe made, “I will come back”; lets the lifting pass outside"
+     },
+     {
+      "text": "crossing the boundary",
+      "pali": "sīmātikkantiko"
+     },
+     {
+      "text": "yes"
+     },
+     {
+      "text": "yes"
+     },
+     {
+      "text": "yes"
+     },
+     {
+      "text": "yes"
+     }
+    ]
+   },
+   {
+    "label": "7",
+    "cells": [
+     {
+      "text": "robe made, “I will come back”; reaches the lifting"
+     },
+     {
+      "text": "lifting together with the bhikkhus",
+      "pali": "saha bhikkhūhi kathinuddhāro"
+     },
+     {
+      "text": "yes"
+     },
+     {
+      "text": "yes"
+     },
+     {
+      "text": "yes"
+     },
+     {
+      "text": "yes"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Kathina spread",
+   "text": "A bhikkhu who has spread the kathina leaves the residence with a robe (§311).",
+   "pali": "Bhikkhu atthatakathino cīvaraṃ ādāya pakkamati"
+  },
+  {
+   "step": "Not returning",
+   "text": "Leaving not to return, or deciding so outside: ending with departure, completion, a decision or loss (§311).",
+   "pali": "Tassa bhikkhuno pakkamanantiko kathinuddhāro"
+  },
+  {
+   "step": "Returning",
+   "text": "Leaving to return: ending with hearing, crossing the boundary, or lifting together with the bhikkhus (§311).",
+   "pali": "bahiddhā kathinuddhāraṃ vītināmeti"
+  },
+  {
+   "step": "Taking along",
+   "text": "The same seven when he takes the robe along (§312).",
+   "pali": "Samādāyasattakaṃ niṭṭhitaṃ"
+  },
+  {
+   "step": "Unfinished robe",
+   "text": "Six each for an unfinished robe, taken or taken along (§313, §314).",
+   "pali": "vippakatacīvaraṃ"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "atthatakathina",
+   "meaning": "having spread the kathina"
+  },
+  {
+   "pali": "katacīvara",
+   "meaning": "finished robe; whose robe is made"
+  },
+  {
+   "pali": "vippakatacīvara",
+   "meaning": "unfinished robe"
+  },
+  {
+   "pali": "samādāya",
+   "meaning": "taking along"
+  },
+  {
+   "pali": "bahisīmagata",
+   "meaning": "gone outside the boundary"
+  },
+  {
+   "pali": "pacceti",
+   "meaning": "comes back; returns"
+  },
+  {
+   "pali": "kathinuddhāra",
+   "meaning": "lifting (removal) of the kathina"
+  },
+  {
+   "pali": "pakkamanantika",
+   "meaning": "ending with departure"
+  },
+  {
+   "pali": "niṭṭhānantika",
+   "meaning": "ending with completion"
+  },
+  {
+   "pali": "sanniṭṭhānantika",
+   "meaning": "ending with a decision"
+  },
+  {
+   "pali": "nāsanantika",
+   "meaning": "ending with loss"
+  },
+  {
+   "pali": "savanantika",
+   "meaning": "ending with hearing"
+  },
+  {
+   "pali": "sīmātikkantika",
+   "meaning": "ending with crossing the boundary"
+  },
+  {
+   "pali": "vītināmeti",
+   "meaning": "lets (time) pass"
+  },
+  {
+   "pali": "sambhuṇāti",
+   "meaning": "comes to be; reaches"
+  }
+ ],
+ "inShort": "A bhikkhu who has spread the kathina leaves with a robe. Leaving not to return, or deciding outside not to return, the lifting of the kathina for him is one ending with departure, with completion, with a decision or with loss; leaving to return, one ending with hearing, crossing the boundary (he lets the lifting pass outside), or lifting together with the bhikkhus. Seven cases with a robe taken or taken along, six with an unfinished robe."
+}
