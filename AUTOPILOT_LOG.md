@@ -4105,3 +4105,39 @@ dve”. The commentary's “apaṭikkho” (on §367, twice) against the mūla's
 **For the owner.** Nothing to decide.
 
 **Next.** `pv`, hand-written parts, part 4: pages 19–20.
+
+## 2026-12-14 — Parivāra (`pv`): hand-written parts, part 4 (pages 19–20): the hand-written parts done
+
+**Sources.** `bash tools/setup.sh --dpd`: tipitaka-xml 0e45bf8, tipitaka.lk aa811db, pitaka.lk-archive 59271ad (as the
+last run); the text data of bhi, pct, prj, cv, mv and pv regenerated at the start: `git status` clean, no change.
+
+**Built.** Titles, ledes, summaries and notes bands of pages 19–20 (`src/pv/vagga-19.json`, `-20.json`, `band-19.html`,
+`band-20.html`; quotes `tools/q/pv19.py` (8), `pv20.py` (9), copied by `add_sources_vin.py --only`; 900 in
+`sources.json`): “The Sweat-Raising Verses (Sedamocanagāthā)”, “The Five Chapters (Pañcavagga)”. Ledes 149 words each,
+summaries 23 and 25. Four blocks a page, all **close**. Page 19: the commentary's answers to four riddles (the mother and
+her son, §479; the naked bhikkhu and the created Buddha, §479; the bhikkhunī who falls into four saṅghādisesas by
+crossing a river at dawn, §479; truth heavy and falsehood light, §480). Page 20: the four acts and the six weighty acts
+not done by approval (§482); the ten distinctions of the letters, four of which spoil an announcement (§485); boundaries
+that are no boundaries, beside Mahāvagga §147 (`MV_147_PV20`, its own citation; the commentary refers to it as “mahāva.
+147”) (§486); two of the nine collections (§501). The commentary's Nigamanakathā (label 'nigamana') is not quoted.
+
+**Drafting and review.** Drafted by the lead (two short pages); reviewed by one fresh agent (`docs/REVIEW_BRIEF.md`;
+7 changes), every change read by the lead and kept:
+- page 20 lede: “who in each group takes part in the act” (kammapatta, not kammāraha); “twelve persons given upasampadā
+  as faulty grounds”; “(§495–496; §497 repeats §488)”; “each rule's ground and class (gotta)” (was “lineage”).
+- page 19 band: intro “for many of them the commentary says …” (not every riddle); block 2 “does not speak of ten
+  persons and leaves aside eleven” (the verse's “na vadāmi … vivajjiya”).
+- page 20 band block 4: “how all the rules fall into these collections; two of them: …” (only two are quoted).
+Left doubtful, read and kept: “the other six do not spoil the act” (§485; the quote says “these six”, the commentary's
+elided sentence names them as the other six); “how a legal issue is taken up” (§501) compresses the procedure.
+
+**Checks.** `add_sources_vin.py --only` for both files. `check_site` BAD 0 (118 pages). `plant_test
+--pages=pv:19,pv:20`: **20 of 20** caught. Playwright, page 20 at 1280 and 390 px: no horizontal overflow; its band at
+390 px looked at.
+
+**New source errors.** None.
+
+**For the owner.** Nothing to decide. All 20 Parivāra pages now have their English parts.
+
+**Next.** `pv`, guides, part 1: draw `data/divisions/pv.json` for all 20 pages (parts of about 250–800 words at CST's
+own section headings), set `BOOKS['pv']['guides_in_progress']`, then the first guides.

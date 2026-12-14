@@ -675,6 +675,11 @@ below).
   four blocks a page, all **close**, page 17's with one sentence a **reading**), drafted by four agents and reviewed by
   three fresh ones (14 changes). Page 15 sets the twenty-four and seventeen ways beside Mahāvagga §308–309 (same items,
   same order). The bands do not name the Nikāyas (`check_site`). CST-248 logged. Next: pages 19–20.
+- **Parivāra (`pv`): hand-written parts done 2026-12-14** (autopilot): pages 19–20 (“The Sweat-Raising Verses
+  (Sedamocanagāthā)”, “The Five Chapters (Pañcavagga)”; quotes `tools/q/pv19.py`, `pv20.py`, 17 quotes, 194 in the book;
+  four blocks a page, all **close**), so all 20 pages have their title, lede, summary and band; drafted by the lead,
+  reviewed by a fresh agent (7 changes). Page 20 sets §486's river, sea and lake beside Mahāvagga §147 (`MV_147_PV20`,
+  its own citation), to which the commentary refers. No new source errors. Next: the guides.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -848,5 +853,5 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
    Mahāvagga: 12 pages, 144 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
    all 12 pages with guides and maps (finished 2026-12-08); the Pārājikapāḷi (`prj`) is finished (2026-12-09); the Cūḷavagga (`cv`) is finished (2026-12-09); the
-   Mahāvagga (`mv`) is finished (2026-12-14); the Parivāra (`pv`): text of all 20 pages done (2026-12-14), hand-written parts of pages 1–18 done, next pages 19–20.
+   Mahāvagga (`mv`) is finished (2026-12-14); the Parivāra (`pv`): text of all 20 pages done (2026-12-14), hand-written parts of all 20 pages done (2026-12-14), next the guides.
 3. Source errors waiting: CST-001–248, TLK-001–009.

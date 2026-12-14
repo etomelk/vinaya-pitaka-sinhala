@@ -9,15 +9,12 @@
   "pv"
  ],
  "book": "pv",
- "step": "parts",
- "part": 4,
+ "step": "guides",
+ "part": 1,
  "next_pages": [
-  19,
-  20
+  1
  ],
  "status": "running",
- "note": "2026-12-14: pv hand-written parts, pages 13–18 done (54 quotes; CST-248). Next: pv hand-written parts, part 4, pages 19–20.",
- "lock": {
-  "since": "2026-12-14T12:42:26Z"
- }
+ "note": "2026-12-14: pv hand-written parts done (pages 19–20, 17 quotes; all 20 pages). Next: pv guides, part 1 (draw data/divisions/pv.json for all 20 pages, then the first guides).",
+ "lock": null
 }
