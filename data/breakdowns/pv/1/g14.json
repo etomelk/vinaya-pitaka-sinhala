@@ -1,0 +1,54 @@
+{
+ "id": "1-g14",
+ "book": "pv",
+ "page": 1,
+ "section": "g14",
+ "paras": ["152", "153"],
+ "title": "3. Khambhakatavaggo",
+ "titleEnglish": "The sekhiyas: the Khambhakata and Piṇḍapāta chapters",
+ "reviewed": true,
+ "mainIdea": "Ten sekhiyas in each chapter: the Khambhakata chapter (§152) on going and sitting among the houses with arms akimbo, veiled, on tiptoe or in the pallatthikā posture, and on receiving alms food; the Piṇḍapāta chapter (§153) on eating alms food. Each rule is a dukkaṭa done out of disrespect (anādariyaṃ paṭicca). Three rules get the full answers, all at Sāvatthī concerning the group of six bhikkhus: going veiled, sitting veiled (§152), and eating curry or rice asked for for oneself when not ill (§153); the rest are given in short (…pe…). Every rule has one laying down, but the rule on asking for curry or rice has one laying down and one supplementary laying down. Every rule originates by one origin, from body and mind, not from speech, but that same rule originates by two: either from body and mind, not from speech, or from body, speech and mind.",
+ "items": [
+  {"text": "Given in short, a dukkaṭa with one laying down, from body and mind, not from speech: going, and sitting, among the houses with arms akimbo (khambhakatena).", "pali": "khambhakatena antaraghare gacchantassa dukkaṭaṃ", "paras": "152"},
+  {"text": "Going among the houses veiled (oguṇṭhitena): laid down at Sāvatthī, concerning the group of six, who went among the houses having covered themselves, head included. Sitting veiled: the same, on the case that they sat so. One laying down each; from body and mind, not from speech.", "pali": "sasīsaṃ pārupitvā antaraghare gacchiṃsu", "paras": "152"},
+  {"text": "Given in short, each with one laying down, from body and mind, not from speech: going among the houses on tiptoe (ukkuṭikāya); sitting among the houses in the pallatthikā posture; receiving alms food without care (asakkaccaṃ); receiving alms food looking here and there; receiving much curry (sūpa) alone; receiving alms food heaped up (thūpīkataṃ). The chapter closes: “The Khambhakata chapter, the third.”", "pali": "thūpīkataṃ piṇḍapātaṃ paṭiggaṇhantassa dukkaṭaṃ", "paras": "152"},
+  {"text": "Given in short, each with one laying down, from body and mind, not from speech: eating alms food without care; eating looking here and there; eating having picked here and there (omasitvā); eating much curry alone; eating having pressed down from the top (thūpakato omadditvā); covering curry or sauce (byañjana) with rice.", "pali": "sūpaṃ vā byañjanaṃ vā odanena paṭicchādentassa dukkaṭaṃ", "paras": "153"},
+  {"text": "Eating curry or rice, not being ill, having asked for it for oneself: laid down at Sāvatthī, concerning the group of six, who ate curry and rice they had asked for for themselves. One laying down, one supplementary laying down. Of the six origins it originates by two: it may originate from body and mind, not from speech; it may originate from body, speech and mind.", "pali": "agilāno attano atthāya viññāpetvā bhuñjantassa dukkaṭaṃ", "paras": "153"},
+  {"text": "Given in short, each with one laying down, from body and mind, not from speech: looking at others' bowls with a mind to find fault (ujjhānasaññinā); making a big mouthful (kabaḷa); making a long morsel (ālopa). The chapter closes: “The Piṇḍapāta chapter, the fourth.”", "pali": "ujjhānasaññinā paresaṃ pattaṃ olokentassa dukkaṭaṃ", "paras": "153"}
+ ],
+ "compare": {
+  "columns": ["Rule", "Answered", "Laying down", "Origin"],
+  "rows": [
+   {"label": "veiled (§152)", "cells": [{"text": "going or sitting among the houses veiled", "pali": "oguṇṭhitena antaraghare gacchantassa"}, {"text": "in full: Sāvatthī, the group of six", "pali": "Chabbaggiye bhikkhū ārabbha"}, {"text": "one", "pali": "Ekā paññatti"}, {"text": "one: body and mind, not speech"}]},
+   {"label": "asking for curry or rice (§153)", "cells": [{"text": "not ill, asked for for oneself", "pali": "agilāno attano atthāya viññāpetvā"}, {"text": "in full: Sāvatthī, the group of six", "pali": "Sāvatthiyaṃ paññattaṃ"}, {"text": "one, and one supplementary", "pali": "ekā anupaññatti"}, {"text": "two: body and mind, or body, speech and mind", "pali": "dvīhi samuṭṭhānehi samuṭṭhāti"}]},
+   {"label": "the other seventeen", "cells": [{"text": "posture and alms food"}, {"text": "in short (…pe…)"}, {"text": "one"}, {"text": "one: body and mind, not speech", "pali": "kāyato ca cittato ca samuṭṭhāti, na vācato"}]}
+  ]
+ },
+ "flow": [
+  {"step": "Among the houses", "text": "Arms akimbo, veiled, on tiptoe, in the pallatthikā posture (§152).", "pali": "ukkuṭikāya antaraghare gacchantassa"},
+  {"step": "Receiving", "text": "Receiving alms food without care, looking about, much curry alone, heaped up (§152).", "pali": "asakkaccaṃ piṇḍapātaṃ paṭiggaṇhantassa"},
+  {"step": "Eating", "text": "Eating without care, looking about, picking, much curry alone, pressing down, covering curry with rice (§153).", "pali": "asakkaccaṃ piṇḍapātaṃ bhuñjantassa"},
+  {"step": "Asking", "text": "Curry or rice asked for for oneself when not ill: one supplementary laying down, two origins (§153).", "pali": "ekā paññatti, ekā anupaññatti"},
+  {"step": "Mouthfuls", "text": "Looking at others' bowls to find fault, big mouthfuls, long morsels (§153).", "pali": "mahantaṃ kabaḷaṃ karontassa"}
+ ],
+ "glossary": [
+  {"pali": "khambhakata", "meaning": "(of arms) akimbo"},
+  {"pali": "oguṇṭhita", "meaning": "(of the head) covered; veiled"},
+  {"pali": "piṇḍapāta", "meaning": "alms food"},
+  {"pali": "paṭiggaṇhanta", "meaning": "receiving"},
+  {"pali": "sūpa", "meaning": "curry; sauce"},
+  {"pali": "thūpīkata", "meaning": "(of food in a bowl) heaped up"},
+  {"pali": "omadditvā", "meaning": "having pressed down"},
+  {"pali": "byañjana", "meaning": "curry; sauce"},
+  {"pali": "odana", "meaning": "boiled rice"},
+  {"pali": "agilāna", "meaning": "not ill"},
+  {"pali": "viññāpetvā", "meaning": "having asked for"},
+  {"pali": "ujjhānasaññī", "meaning": "with a mind to find fault"},
+  {"pali": "kabaḷa", "meaning": "mouthful; lump of food"},
+  {"pali": "ālopa", "meaning": "morsel"}
+ ],
+ "inShort": "Twenty more sekhiyas, each a dukkaṭa done out of disrespect and each originating from body and mind only, but one: eating curry or rice asked for for oneself when not ill, laid down at Sāvatthī concerning the group of six with one supplementary laying down, may originate from body and mind or from body, speech and mind.",
+ "readings": [
+  "ukkuṭikāya is taken as “on tiptoe” and pallatthikā is left in Pāli: this page does not say what either posture is."
+ ]
+}

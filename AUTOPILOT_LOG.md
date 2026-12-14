@@ -4141,3 +4141,57 @@ elided sentence names them as the other six); “how a legal issue is taken up�
 
 **Next.** `pv`, guides, part 1: draw `data/divisions/pv.json` for all 20 pages (parts of about 250–800 words at CST's
 own section headings), set `BOOKS['pv']['guides_in_progress']`, then the first guides.
+
+## 2026-12-14 — Parivāra (`pv`): guides, part 1 (divisions for all 20 pages; pages 1–2)
+
+**Sources.** `bash tools/setup.sh --dpd`: tipitaka-xml f94ef50 (new upstream commit since the last run's 0e45bf8),
+tipitaka.lk aa811db, pitaka.lk-archive 59271ad; the text data of bhi, pct, prj, cv, mv and pv regenerated at the start:
+`git status` clean, **no change** (the new CST commit does not touch the Vinaya files' text as read).
+
+**Divisions.** `data/divisions/pv.json` drawn for all 20 pages: **103 guides**, parts of about 250–1,050 words at CST's
+own titles and headings (kaṇḍas, vaggas, vāras), several to a part where they are short; a row of about 950 words or
+more a part of its own (the Ekuttarikanaya's twos to fives, §322–325). Per page: 15, 11, 17, g, 13, g, 8, g, 2, 4, g, g,
+g, 4, 3, 12, 2, 2, g, 3 (pages 4, 6, 8, 11, 12, 13, 19 one guide `g`). Words per part from the data, openings read.
+`BOOKS['pv']['guides_in_progress']` set.
+
+**Built.** 26 guides: page 1 g1–g15 (the bhikkhus' Katthapaññattivāra, §1–156: where each rule was laid down,
+concerning whom, on what case, layings down and origins, rule by rule, with a compare table each), page 2 g1–g11 (the
+Katāpattivāra, the Vipatti- to Samuccayavāra and the eight paccayavāras, §157–200). Drafted by six agents from a
+Parivāra brief (scratchpad; the general rules of `docs/GUIDE_BRIEF.md`, the book's catechism form, nothing filled in
+where the text gives a rule only in short) and reviewed by four fresh ones (`docs/REVIEW_BRIEF.md`; about 35 changes,
+every count recounted and found right). Three part names fitted to their units (page 1 g6 “… the Patta chapter, and
+the close of the thirty”, g11 “… the Rāja chapter, and the close of the pācittiyas”; page 2 g9 “… the saṅghādisesas and
+the last sekhiya …”, the rules between given only in short), the division file updated to match.
+Reviewers' changes in short: dummaṅku “obstinate” (DPD), not “shameless”; §25 “left their robes in bhikkhus' hands”;
+§33 abhinipphādeti “procuring”; §67 koccha “stool”; §100 no invitation named; §121 gaddhabādhipubba “vulture catcher”;
+the short origin references given as “as in the kathinaka / eḷakalomaka / padasodhamma” throughout; page 2 g3
+paripācita “procured” (with jānaṃ); page 2 g1 flow and inShort no longer say every rule has a thullaccaya (the two
+groundless-charge rules); page 2 g4 the Acelaka's ten rules a dukkaṭa then the pācittiya; glossary meanings brought to
+DPD's (uyyodhika, talasattika, antepura, ujjhānasaññī, upalāpeti).
+Read by the lead and settled:
+- a reviewer renamed page 1 g9 “… Surāmeraya chapters”: the vagga's heading on page 1 is “6. Surāpānavaggo”, its
+  closing line “Surāmerayavaggo chaṭṭho”: the name kept “Surāpāna”, the mainIdea says the closing line's name.
+- §194 (page 2 g10): “tisso āpattiyo” for the two charge rules, with the cases “āpatti saṅghādisesena dukkaṭassa” and
+  “āpatti omasavādassa” (read): “said to be three each” with the cases as printed; page 2 g1's one `readings` entry
+  takes the first as a saṅghādisesa with a dukkaṭa.
+- the `readings` in page 1 g6–g8 naming §24, §39, §57 as what “kathinake”, “eḷakalomake”, “padasodhamme” point to:
+  checked by the reviewer against those paragraphs on the same page, kept.
+Left doubtful: §110 “even after seeing the king” (literal); §135 pariṇata “allotted (to it)”; ukkuṭikā “on tiptoe” and
+pallatthikā left in Pāli (readings in page 1 g14, g15).
+
+**Checks.** Every file `bd_vin.py checkfile` ok. `check_site` BAD 0 (118 pages). `plant_test --pages=pv:1,pv:2`:
+**20 of 20** caught. Playwright, page 2 with a guide open at 1280 and 390 px: no horizontal overflow.
+
+**New source errors** (each counted in the XML, `vin02m4`): most are a word cut short where a page-break mark stands in
+it, as CST-243, 246, 248: CST-249 (§8 “Tatiye <pb/> uddesena”), CST-250 (§19 “samanubhāsanā <pb/> na”), CST-251 (§21
+“aniṃyato”), CST-252 (§22 “Eke <pb/> samuṭṭhānena”), CST-253 (§134 “Samagge <pb/> saṅghena”), CST-254 (§156 “ekena
+samuṭṭhāne <pb/> samuṭṭhāti”, twice), CST-255 (§202, the same), CST-256 (§167 “Aññātikā <pb/> bhikkhuniyā”), CST-257
+(§192 “eke <pb/> samuṭṭhānena”), CST-258 (§192 “upakkamitvā<hi rend="bold"></hi>asuciṃ”, an empty bold run and no
+space), CST-259 (§8 the lineage verse “vinayaññū maggakovido”, “-kovidā” in §3 and §22). Not logged (punctuation or
+spacing only): §169 “Acelakassa, vā”, §187 “sattannaṃ, samathānaṃ”, §149 and §152 a full stop for “?” or “–”, §199
+“sammukhāvinayena tiṇavatthārakena ca” without the first “ca”. Two reviewer reports (§161 “Attakāmapāricariyā”) not
+found in the XML: not logged.
+
+**For the owner.** Nothing to decide.
+
+**Next.** `pv`, guides, part 2: pages 3–4 (18 guides); then page 5–6 (14), 7–10 (15), and so on.

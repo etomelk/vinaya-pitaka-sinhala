@@ -1,0 +1,414 @@
+{
+ "id": "1-g6",
+ "book": "pv",
+ "page": 1,
+ "section": "g6",
+ "paras": [
+  "44",
+  "53"
+ ],
+ "title": "3. Pattavaggo",
+ "titleEnglish": "The nissaggiyas: the Patta chapter, and the close of the thirty",
+ "reviewed": true,
+ "mainIdea": "The last ten nissaggiya pācittiyas, the Patta chapter (§44–53), with the same questions: where laid down, concerning whom, on what case, how many layings down, from how many origins; the rest in short (…pe…). Eight were laid down at Sāvatthī, one at Rājagaha and one among the Sakyans. Only §44 has a supplementary laying down. The origins: two for §44 (written out), two “as in the kathinaka” for §46, 51 and 52, three for §48 and 53, six for the rest. After §53 the text closes the thirty nissaggiya pācittiyas and gives their summary verse.",
+ "items": [
+  {
+   "text": "Keeping an extra bowl beyond ten days: at Sāvatthī, concerning the group of six, who kept extra bowls. One laying down, one supplementary. Two origins: from body and speech, not from mind; or from body, speech and mind.",
+   "pali": "Chabbaggiyā bhikkhū atirekapattaṃ dhāresuṃ",
+   "paras": "44"
+  },
+  {
+   "text": "Getting another new bowl in exchange for a bowl with fewer than five mends: among the Sakyans, concerning the group of six, who asked for many bowls when a bowl was broken even a little, chipped even a little, or merely scratched. One laying down; six origins.",
+   "pali": "appamattakenapi bhinnena appamattakenapi khaṇḍena vilikhitamattenapi bahū patte viññāpesuṃ",
+   "paras": "45"
+  },
+  {
+   "text": "Accepting medicines and letting seven days pass: at Sāvatthī, concerning many bhikkhus, who did so. One laying down. Two origins, given only by the word “kathinake”, “as in the kathinaka”.",
+   "pali": "Sambahulā bhikkhū bhesajjāni paṭiggahetvā sattāhaṃ atikkāmesuṃ",
+   "paras": "46"
+  },
+  {
+   "text": "Seeking robe-cloth for the rains when more than a month of the hot season remains: at Sāvatthī, concerning the group of six, who did so. One laying down; six origins.",
+   "pali": "vassikasāṭikacīvaraṃ pariyesiṃsu",
+   "paras": "47"
+  },
+  {
+   "text": "Having given a robe to a bhikkhu oneself, snatching it back, angry and displeased: at Sāvatthī, concerning Venerable Upananda the Sakyan son, who did so. One laying down; three origins (not named here).",
+   "pali": "bhikkhussa sāmaṃ cīvaraṃ datvā kupito anattamano acchindi",
+   "paras": "48"
+  },
+  {
+   "text": "Asking for thread oneself and having a robe woven by weavers: at Rājagaha, concerning the group of six, who did so. One laying down; six origins.",
+   "pali": "sāmaṃ suttaṃ viññāpetvā tantavāyehi cīvaraṃ vāyāpesuṃ",
+   "paras": "49"
+  },
+  {
+   "text": "Not invited beforehand, going to the weavers of an unrelated householder and proposing a change about the robe: at Sāvatthī, concerning Upananda, who did so. One laying down; six origins.",
+   "pali": "pubbe appavārito aññātakassa gahapatikassa tantavāye upasaṅkamitvā cīvare vikappaṃ āpajji",
+   "paras": "50"
+  },
+  {
+   "text": "Accepting an urgent robe and letting the time of the robe season pass: at Sāvatthī, concerning many bhikkhus, who did so. One laying down; two origins “as in the kathinaka”.",
+   "pali": "accekacīvaraṃ paṭiggahetvā cīvarakālasamayaṃ atikkāmesuṃ",
+   "paras": "51"
+  },
+  {
+   "text": "Leaving one of the three robes in an inhabited area and being apart from it for more than six nights: at Sāvatthī, concerning many bhikkhus, who did so. One laying down; two origins “as in the kathinaka”.",
+   "pali": "tiṇṇaṃ cīvarānaṃ aññataraṃ cīvaraṃ antaraghare nikkhipitvā",
+   "paras": "52"
+  },
+  {
+   "text": "Knowingly diverting to oneself a gain belonging to the Saṅgha that had been allocated: at Sāvatthī, concerning the group of six, who did so. One laying down; three origins. The chapter closes (“The Patta chapter, the third”), then “The thirty nissaggiya pācittiyas are finished”, and the summary verse names them in order, from “ten (days), one night, a month” to “the Saṅgha's”.",
+   "pali": "Tiṃsa nissaggiyā pācittiyā niṭṭhitā",
+   "paras": "53"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Rule",
+   "Where laid down",
+   "Concerning whom",
+   "Laying down",
+   "Origins"
+  ],
+  "rows": [
+   {
+    "label": "§44",
+    "cells": [
+     {
+      "text": "keeping an extra bowl beyond ten days",
+      "pali": "Atirekapattaṃ dasāhaṃ atikkāmentassa"
+     },
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "the group of six bhikkhus",
+      "pali": "Chabbaggiye bhikkhū ārabbha"
+     },
+     {
+      "text": "one laying down, one supplementary laying down",
+      "pali": "Ekā paññatti, ekā anupaññatti"
+     },
+     {
+      "text": "two: from body and speech, not mind; or from body, speech and mind",
+      "pali": "siyā kāyato ca vācato ca samuṭṭhāti, na cittato"
+     }
+    ]
+   },
+   {
+    "label": "§45",
+    "cells": [
+     {
+      "text": "getting another new bowl for a bowl with fewer than five mends",
+      "pali": "Ūnapañcabandhanena pattena aññaṃ navaṃ pattaṃ cetāpentassa"
+     },
+     {
+      "text": "among the Sakyans",
+      "pali": "Sakkesu paññattaṃ"
+     },
+     {
+      "text": "the group of six bhikkhus",
+      "pali": "Chabbaggiye bhikkhū ārabbha"
+     },
+     {
+      "text": "one laying down",
+      "pali": "Ekā paññatti"
+     },
+     {
+      "text": "six",
+      "pali": "chahi samuṭṭhānehi samuṭṭhāti"
+     }
+    ]
+   },
+   {
+    "label": "§46",
+    "cells": [
+     {
+      "text": "accepting medicines and letting seven days pass",
+      "pali": "Bhesajjāni paṭiggahetvā sattāhaṃ atikkāmentassa"
+     },
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "many bhikkhus",
+      "pali": "Sambahule bhikkhū ārabbha"
+     },
+     {
+      "text": "one laying down",
+      "pali": "Ekā paññatti"
+     },
+     {
+      "text": "two, “as in the kathinaka”",
+      "pali": "dvīhi samuṭṭhānehi samuṭṭhāti kathinake"
+     }
+    ]
+   },
+   {
+    "label": "§47",
+    "cells": [
+     {
+      "text": "seeking rain-cloth when more than a month of the hot season remains",
+      "pali": "Atirekamāse sese gimhāne vassikasāṭikacīvaraṃ pariyesantassa"
+     },
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "the group of six bhikkhus",
+      "pali": "Chabbaggiye bhikkhū ārabbha"
+     },
+     {
+      "text": "one laying down",
+      "pali": "Ekā paññatti"
+     },
+     {
+      "text": "six"
+     }
+    ]
+   },
+   {
+    "label": "§48",
+    "cells": [
+     {
+      "text": "having given a robe to a bhikkhu oneself, snatching it back, angry and displeased",
+      "pali": "kupitena anattamanena acchindantassa"
+     },
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "Venerable Upananda the Sakyan son",
+      "pali": "Āyasmantaṃ upanandaṃ sakyaputtaṃ ārabbha"
+     },
+     {
+      "text": "one laying down",
+      "pali": "Ekā paññatti"
+     },
+     {
+      "text": "three",
+      "pali": "tīhi samuṭṭhānehi samuṭṭhāti"
+     }
+    ]
+   },
+   {
+    "label": "§49",
+    "cells": [
+     {
+      "text": "asking for thread oneself and having a robe woven by weavers",
+      "pali": "Sāmaṃ suttaṃ viññāpetvā tantavāyehi cīvaraṃ vāyāpentassa"
+     },
+     {
+      "text": "Rājagaha",
+      "pali": "Rājagahe paññattaṃ"
+     },
+     {
+      "text": "the group of six bhikkhus",
+      "pali": "Chabbaggiye bhikkhū ārabbha"
+     },
+     {
+      "text": "one laying down",
+      "pali": "Ekā paññatti"
+     },
+     {
+      "text": "six"
+     }
+    ]
+   },
+   {
+    "label": "§50",
+    "cells": [
+     {
+      "text": "not invited beforehand, going to an unrelated householder's weavers and proposing a change about the robe",
+      "pali": "aññātakassa gahapatikassa tantavāye upasaṅkamitvā"
+     },
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "Venerable Upananda the Sakyan son",
+      "pali": "Āyasmantaṃ upanandaṃ sakyaputtaṃ ārabbha"
+     },
+     {
+      "text": "one laying down",
+      "pali": "Ekā paññatti"
+     },
+     {
+      "text": "six"
+     }
+    ]
+   },
+   {
+    "label": "§51",
+    "cells": [
+     {
+      "text": "accepting an urgent robe and letting the robe season pass",
+      "pali": "Accekacīvaraṃ paṭiggahetvā cīvarakālasamayaṃ atikkāmentassa"
+     },
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "many bhikkhus",
+      "pali": "Sambahule bhikkhū ārabbha"
+     },
+     {
+      "text": "one laying down",
+      "pali": "Ekā paññatti"
+     },
+     {
+      "text": "two, “as in the kathinaka”"
+     }
+    ]
+   },
+   {
+    "label": "§52",
+    "cells": [
+     {
+      "text": "leaving one of the three robes in an inhabited area and being apart from it more than six nights",
+      "pali": "antaraghare nikkhipitvā atirekachārattaṃ vippavasantassa"
+     },
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "many bhikkhus",
+      "pali": "Sambahule bhikkhū ārabbha"
+     },
+     {
+      "text": "one laying down",
+      "pali": "Ekā paññatti"
+     },
+     {
+      "text": "two, “as in the kathinaka”"
+     }
+    ]
+   },
+   {
+    "label": "§53",
+    "cells": [
+     {
+      "text": "knowingly diverting to oneself a gain of the Saṅgha that had been allocated",
+      "pali": "Jānaṃ saṅghikaṃ lābhaṃ pariṇataṃ attano pariṇāmentassa"
+     },
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "the group of six bhikkhus",
+      "pali": "Chabbaggiye bhikkhū ārabbha"
+     },
+     {
+      "text": "one laying down",
+      "pali": "Ekā paññatti"
+     },
+     {
+      "text": "three"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Bowls",
+   "text": "An extra bowl beyond ten days; a new bowl for one with fewer than five mends (§44–45).",
+   "pali": "Atirekapattaṃ dasāhaṃ"
+  },
+  {
+   "step": "Medicines and rain-cloth",
+   "text": "Medicines beyond seven days; seeking rain-cloth too early (§46–47).",
+   "pali": "Bhesajjāni paṭiggahetvā sattāhaṃ"
+  },
+  {
+   "step": "Robes",
+   "text": "Snatching back a robe; thread and weavers; the householder's weavers; the urgent robe; a robe left in an inhabited area (§48–52).",
+   "pali": "cīvaraṃ vāyāpentassa"
+  },
+  {
+   "step": "The Saṅgha's gain",
+   "text": "Diverting to oneself what was allocated to the Saṅgha (§53).",
+   "pali": "saṅghikaṃ lābhaṃ pariṇataṃ"
+  },
+  {
+   "step": "Close of the thirty",
+   "text": "The chapter closes, the thirty are finished, and the summary verse follows (§53).",
+   "pali": "Tassuddānaṃ"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "atirekapatta",
+   "meaning": "extra bowl"
+  },
+  {
+   "pali": "ūnapañcabandhana",
+   "meaning": "having fewer than five mends"
+  },
+  {
+   "pali": "vilikhitamatta",
+   "meaning": "merely scratched"
+  },
+  {
+   "pali": "bhesajja",
+   "meaning": "medicine"
+  },
+  {
+   "pali": "sattāha",
+   "meaning": "seven days"
+  },
+  {
+   "pali": "gimhāna",
+   "meaning": "the hot season"
+  },
+  {
+   "pali": "vassikasāṭikacīvara",
+   "meaning": "robe-cloth for the rains"
+  },
+  {
+   "pali": "kupita",
+   "meaning": "angry"
+  },
+  {
+   "pali": "anattamana",
+   "meaning": "displeased"
+  },
+  {
+   "pali": "tantavāya",
+   "meaning": "weaver"
+  },
+  {
+   "pali": "accekacīvara",
+   "meaning": "urgent robe; extraordinary robe-cloth"
+  },
+  {
+   "pali": "cīvarakālasamaya",
+   "meaning": "the time of the robe season"
+  },
+  {
+   "pali": "antaraghara",
+   "meaning": "inhabited area (among the houses)"
+  },
+  {
+   "pali": "atirekachāratta",
+   "meaning": "more than six nights"
+  },
+  {
+   "pali": "pariṇata",
+   "meaning": "allocated; designated"
+  }
+ ],
+ "inShort": "The Patta chapter's ten nissaggiya pācittiyas, on bowls, medicines, robes and the Saṅgha's gain, each placed (eight at Sāvatthī, one at Rājagaha, one among the Sakyans) and tied to its person and case, with two, three or six origins; then the thirty nissaggiya pācittiyas are closed with their summary verse.",
+ "readings": [
+  "“Dvīhi samuṭṭhānehi samuṭṭhāti kathinake” (§46, 51, 52) is taken to refer back to the two origins written out for the first rule of the Kathina chapter (§24): from body and speech, not mind; or from body, speech and mind. The text itself gives only the word."
+ ]
+}

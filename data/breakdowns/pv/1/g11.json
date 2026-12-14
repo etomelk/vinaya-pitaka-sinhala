@@ -1,0 +1,337 @@
+{
+ "id": "1-g11",
+ "book": "pv",
+ "page": 1,
+ "section": "g11",
+ "paras": [
+  "136",
+  "145"
+ ],
+ "title": "9. Rājavaggo",
+ "titleEnglish": "The pācittiyas: the Rāja chapter, and the close of the pācittiyas",
+ "reviewed": true,
+ "mainIdea": "The questions are put to the ten pācittiyas of the ninth chapter, the Rāja chapter (§136–145): where each was laid down, concerning whom, on what case, how many layings down, and by how many of the six origins the offence arises, the rest in short (…pe…). Nine were laid down at Sāvatthī, one among the Sakyans (§139). Two arise from two origins, “as in the kathinaka” (§136, §138); the other eight from six origins. After §145 the text closes the chapter, the ninety-two pācittiyas and the minor rules, and gives the summary verses of the rules and of the nine chapters.",
+ "items": [
+  {
+   "text": "Entering a king's inner palace without being announced beforehand: Sāvatthī, Venerable Ānanda. One laying down; two origins, “as in the kathinaka”.",
+   "pali": "Āyasmā ānando pubbe appaṭisaṃvidito rañño antepuraṃ pāvisi",
+   "paras": "136"
+  },
+  {
+   "text": "Picking up a treasure: Sāvatthī, a certain bhikkhu. One laying down and two supplementary layings down; six origins.",
+   "pali": "Aññataro bhikkhu ratanaṃ uggahesi",
+   "paras": "137"
+  },
+  {
+   "text": "Entering a village at the wrong time without asking a bhikkhu who is present: Sāvatthī, the group of six. One laying down and three supplementary layings down; two origins, “as in the kathinaka”.",
+   "pali": "Ekā paññatti, tisso anupaññattiyo",
+   "paras": "138"
+  },
+  {
+   "text": "Having a needle case made of bone, ivory or horn: among the Sakyans, many bhikkhus, who, not knowing moderation, asked for many needle cases. Six origins.",
+   "pali": "na mattaṃ jānitvā bahū sūcighare viññāpesuṃ",
+   "paras": "139"
+  },
+  {
+   "text": "Having a bed or chair made beyond the measure: Sāvatthī, Venerable Upananda the Sakyan, who lay on a high bed. Six origins.",
+   "pali": "Āyasmā upanando sakyaputto ucce mañce sayi",
+   "paras": "140"
+  },
+  {
+   "text": "Having a bed or chair made upholstered with cotton: Sāvatthī, the group of six. Six origins.",
+   "pali": "Mañcaṃ vā pīṭhaṃ vā tūlonaddhaṃ kārāpentassa",
+   "paras": "141"
+  },
+  {
+   "text": "Having a sitting cloth, an itch cloth or a rains cloth made beyond the measure: Sāvatthī, the group of six, who used ones without measure. For the sitting cloth one laying down and one supplementary; six origins each.",
+   "pali": "Chabbaggiyā bhikkhū appamāṇikāni nisīdanāni dhāresuṃ",
+   "paras": "142–144"
+  },
+  {
+   "text": "Having a robe made the size of the Sugata's robe: Sāvatthī, Venerable Nanda, who wore such a robe. Six origins. The text closes “The Rāja chapter, the ninth.”",
+   "pali": "Āyasmā nando sugatacīvarappamāṇaṃ cīvaraṃ dhāresi",
+   "paras": "145"
+  },
+  {
+   "text": "Then: “The ninety-two pācittiyas are finished. The minor (rules) are complete.” The summary verse follows, naming the rules in short in their order, and a second summary names the nine chapters: Musā, Bhūta, Ovāda, Bhojana, Acelaka, Surā, Sappāṇaka, Dhamma and Rāja, “these are nine.”",
+   "pali": "Dvenavuti pācittiyā niṭṭhitā",
+   "paras": "145"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Where laid down",
+   "Concerning whom",
+   "Laying down",
+   "Origins"
+  ],
+  "rows": [
+   {
+    "label": "§136 inner palace",
+    "cells": [
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "Ānanda",
+      "pali": "Āyasmantaṃ ānandaṃ ārabbha"
+     },
+     {
+      "text": "one"
+     },
+     {
+      "text": "two, “as in the kathinaka”",
+      "pali": "dvīhi samuṭṭhānehi samuṭṭhāti kathinake"
+     }
+    ]
+   },
+   {
+    "label": "§137 treasure",
+    "cells": [
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "a certain bhikkhu",
+      "pali": "Aññataraṃ bhikkhuṃ ārabbha"
+     },
+     {
+      "text": "one, two supplementary"
+     },
+     {
+      "text": "six",
+      "pali": "chahi samuṭṭhānehi samuṭṭhāti"
+     }
+    ]
+   },
+   {
+    "label": "§138 wrong time",
+    "cells": [
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "the group of six",
+      "pali": "Chabbaggiye bhikkhū ārabbha"
+     },
+     {
+      "text": "one, three supplementary"
+     },
+     {
+      "text": "two, “as in the kathinaka”",
+      "pali": "dvīhi samuṭṭhānehi samuṭṭhāti kathinake"
+     }
+    ]
+   },
+   {
+    "label": "§139 needle case",
+    "cells": [
+     {
+      "text": "among the Sakyans",
+      "pali": "Sakkesu paññattaṃ"
+     },
+     {
+      "text": "many bhikkhus",
+      "pali": "Sambahule bhikkhū ārabbha"
+     },
+     {
+      "text": "one"
+     },
+     {
+      "text": "six",
+      "pali": "chahi samuṭṭhānehi samuṭṭhāti"
+     }
+    ]
+   },
+   {
+    "label": "§140 bed size",
+    "cells": [
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "Upananda",
+      "pali": "Āyasmantaṃ upanandaṃ sakyaputtaṃ ārabbha"
+     },
+     {
+      "text": "one"
+     },
+     {
+      "text": "six",
+      "pali": "chahi samuṭṭhānehi samuṭṭhāti"
+     }
+    ]
+   },
+   {
+    "label": "§141 cotton",
+    "cells": [
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "the group of six",
+      "pali": "Chabbaggiye bhikkhū ārabbha"
+     },
+     {
+      "text": "one"
+     },
+     {
+      "text": "six",
+      "pali": "chahi samuṭṭhānehi samuṭṭhāti"
+     }
+    ]
+   },
+   {
+    "label": "§142 sitting cloth",
+    "cells": [
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "the group of six",
+      "pali": "Chabbaggiye bhikkhū ārabbha"
+     },
+     {
+      "text": "one, one supplementary"
+     },
+     {
+      "text": "six",
+      "pali": "chahi samuṭṭhānehi samuṭṭhāti"
+     }
+    ]
+   },
+   {
+    "label": "§143–144 itch cloth, rains cloth",
+    "cells": [
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "the group of six",
+      "pali": "Chabbaggiye bhikkhū ārabbha"
+     },
+     {
+      "text": "one each"
+     },
+     {
+      "text": "six",
+      "pali": "chahi samuṭṭhānehi samuṭṭhāti"
+     }
+    ]
+   },
+   {
+    "label": "§145 Sugata's robe",
+    "cells": [
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "Nanda",
+      "pali": "Āyasmantaṃ nandaṃ ārabbha"
+     },
+     {
+      "text": "one"
+     },
+     {
+      "text": "six",
+      "pali": "chahi samuṭṭhānehi samuṭṭhāti"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "The rule",
+   "text": "The act that is a pācittiya, and where it was laid down (§136–145).",
+   "pali": "pācittiyaṃ kattha"
+  },
+  {
+   "step": "Whom, what case",
+   "text": "Ānanda, a certain bhikkhu, the group of six, many bhikkhus, Upananda, Nanda.",
+   "pali": "Āyasmantaṃ nandaṃ ārabbha"
+  },
+  {
+   "step": "Laying down",
+   "text": "One each, with supplementary ones for the treasure, the wrong time and the sitting cloth.",
+   "pali": "Ekā paññatti, dve anupaññattiyo"
+  },
+  {
+   "step": "Origins",
+   "text": "Two, “as in the kathinaka”, or six.",
+   "pali": "chahi samuṭṭhānehi samuṭṭhāti"
+  },
+  {
+   "step": "The close",
+   "text": "The ninety-two pācittiyas finished, the minor rules complete, and the summary verses (§145).",
+   "pali": "Khuddakaṃ samattaṃ"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "appaṭisaṃvidita",
+   "meaning": "not announced beforehand"
+  },
+  {
+   "pali": "antepura",
+   "meaning": "a king's inner palace"
+  },
+  {
+   "pali": "ratana",
+   "meaning": "treasure; precious thing"
+  },
+  {
+   "pali": "vikāla",
+   "meaning": "the wrong time"
+  },
+  {
+   "pali": "sūcighara",
+   "meaning": "needle case"
+  },
+  {
+   "pali": "pamāṇātikkanta",
+   "meaning": "beyond the measure"
+  },
+  {
+   "pali": "mañca",
+   "meaning": "bed"
+  },
+  {
+   "pali": "tūlonaddha",
+   "meaning": "upholstered with cotton"
+  },
+  {
+   "pali": "nisīdana",
+   "meaning": "sitting cloth"
+  },
+  {
+   "pali": "kaṇḍuppaṭicchādi",
+   "meaning": "itch cloth"
+  },
+  {
+   "pali": "vassikasāṭikā",
+   "meaning": "rains cloth"
+  },
+  {
+   "pali": "sugatacīvarappamāṇa",
+   "meaning": "the size of the Sugata's robe"
+  },
+  {
+   "pali": "anupaññatti",
+   "meaning": "supplementary laying down (of a rule)"
+  },
+  {
+   "pali": "uddāna",
+   "meaning": "summary (verse)"
+  }
+ ],
+ "inShort": "The last ten pācittiyas, from entering the king's inner palace to a robe the size of the Sugata's, each placed by where, concerning whom and on what case it was laid down and by its origins; then the ninety-two pācittiyas are closed with their summary verses."
+}

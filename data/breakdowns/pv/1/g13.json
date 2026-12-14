@@ -1,0 +1,52 @@
+{
+ "id": "1-g13",
+ "book": "pv",
+ "page": 1,
+ "section": "g13",
+ "paras": ["150", "151"],
+ "title": "1. Parimaṇḍalavaggo",
+ "titleEnglish": "The sekhiyas: the Parimaṇḍala and Ujjagghika chapters",
+ "reviewed": true,
+ "mainIdea": "The questions are now asked of the sekhiyas, the rules of conduct, ten in each chapter: the Parimaṇḍala chapter (§150) on dressing and on going and sitting among the houses, and the Ujjagghika chapter (§151) on loud laughter, loud noise and swaying. Each rule is named by what it forbids, done out of disrespect (anādariyaṃ paṭicca), with a dukkaṭa. The first two rules of §150 and the first four of §151 get the full answers: laid down at Sāvatthī, concerning the group of six bhikkhus, on the case the text tells; the rest are given in short (…pe…). Every rule has one laying down, and every one originates by one of the six origins: from body and mind, not from speech, except the four rules on loud laughter and loud noise, which originate from body, speech and mind.",
+ "items": [
+  {"text": "The question opens in full once: the dukkaṭa for one who, out of disrespect, dresses hanging it down in front or behind, laid down by the Blessed One who knows and sees, the arahant, the perfectly awakened one: where was it laid down? At Sāvatthī. Concerning whom? The group of six bhikkhus. On what case? They dressed hanging it down in front and behind. One laying down. Of the six origins of offences it originates by one: from body and mind, not from speech.", "pali": "Anādariyaṃ paṭicca purato vā pacchato vā olambentena nivāsentassa dukkaṭaṃ", "paras": "150"},
+  {"text": "Putting on (pārupati) hanging it down in front or behind: the same answers, at Sāvatthī, concerning the group of six, on the case that they put it on hanging it down in front and behind; one laying down; from body and mind, not from speech.", "pali": "puratopi pacchatopi olambentā pārupiṃsu", "paras": "150"},
+  {"text": "Given in short, each a dukkaṭa with one laying down and one origin, from body and mind, not from speech: going among the houses with the body uncovered, and sitting so; going and sitting among the houses playing with hand or foot; looking here and there; lifted up (ukkhittakāya; the text names no robe). The chapter closes: “The Parimaṇḍala chapter, the first.”", "pali": "kāyaṃ vivaritvā antaraghare gacchantassa dukkaṭaṃ", "paras": "150"},
+  {"text": "Going among the houses with loud laughter (ujjagghikāya): laid down at Sāvatthī, concerning the group of six, who went among the houses laughing a great laugh. Sitting so: the same, on the case that they sat among the houses laughing. One laying down each; these originate from body, speech and mind.", "pali": "mahāhasitaṃ hasantā antaraghare gacchiṃsu", "paras": "151"},
+  {"text": "Going, and sitting, among the houses making a high noise, a great noise: laid down at Sāvatthī, concerning the group of six, who did so; one laying down each; from body, speech and mind.", "pali": "uccāsaddaṃ mahāsaddaṃ karontena antaraghare gacchantassa dukkaṭaṃ", "paras": "151"},
+  {"text": "Given in short, each a dukkaṭa with one laying down and one origin, from body and mind, not from speech: going and sitting among the houses swaying the body, swaying the arms, swaying the head. The chapter closes: “The Ujjagghika chapter, the second.”", "pali": "kāyappacālakaṃ antaraghare gacchantassa", "paras": "151"}
+ ],
+ "compare": {
+  "columns": ["Rule (out of disrespect, a dukkaṭa)", "Answered", "Origin"],
+  "rows": [
+   {"label": "§150, 1–2", "cells": [{"text": "dressing, or putting on, hanging it down in front or behind"}, {"text": "in full: Sāvatthī, the group of six", "pali": "Sāvatthiyaṃ paññattaṃ"}, {"text": "body and mind, not speech", "pali": "kāyato ca cittato ca samuṭṭhāti, na vācato"}]},
+   {"label": "§150, 3–10", "cells": [{"text": "body uncovered; playing with hand or foot; looking here and there; lifted up; going or sitting among the houses"}, {"text": "in short (…pe…)"}, {"text": "body and mind, not speech"}]},
+   {"label": "§151, 1–4", "cells": [{"text": "loud laughter; a high, great noise; going or sitting among the houses"}, {"text": "in full: Sāvatthī, the group of six", "pali": "Chabbaggiye bhikkhū ārabbha"}, {"text": "body, speech and mind", "pali": "kāyato ca vācato ca cittato ca samuṭṭhāti"}]},
+   {"label": "§151, 5–10", "cells": [{"text": "swaying the body, the arms, the head; going or sitting among the houses"}, {"text": "in short (…pe…)"}, {"text": "body and mind, not speech"}]}
+  ]
+ },
+ "flow": [
+  {"step": "The question", "text": "Where was the dukkaṭa for the rule laid down, concerning whom, on what case? (§150)", "pali": "nivāsentassa dukkaṭaṃ kattha"},
+  {"step": "The answer", "text": "Where it is printed: at Sāvatthī, concerning the group of six bhikkhus, on what they did (§150–151).", "pali": "Sāvatthiyaṃ paññattaṃ"},
+  {"step": "One laying down", "text": "Every rule of the two chapters has one laying down (§150–151).", "pali": "Ekā paññatti"},
+  {"step": "Origins", "text": "Each originates by one of the six origins: from body and mind, or, for loud laughter and loud noise, from body, speech and mind (§150–151).", "pali": "Channaṃ āpattisamuṭṭhānānaṃ ekena samuṭṭhānena samuṭṭhāti"},
+  {"step": "In short", "text": "Most rules give only the offence, the laying down and the origin, the rest left in short (§150–151).", "pali": "dukkaṭaṃ…pe… ekā paññatti"}
+ ],
+ "glossary": [
+  {"pali": "anādariya", "meaning": "disrespect"},
+  {"pali": "olambenta", "meaning": "making hang down"},
+  {"pali": "nivāsenta", "meaning": "dressing oneself"},
+  {"pali": "pārupanta", "meaning": "putting on; wrapping oneself"},
+  {"pali": "antaraghara", "meaning": "among the houses; inhabited area"},
+  {"pali": "kīḷāpenta", "meaning": "playing (with)"},
+  {"pali": "olokenta", "meaning": "looking (at)"},
+  {"pali": "ukkhittaka", "meaning": "lifted up"},
+  {"pali": "ujjagghikā", "meaning": "loud laughter"},
+  {"pali": "mahāhasita", "meaning": "great laughter"},
+  {"pali": "uccāsadda", "meaning": "high noise; loud noise"},
+  {"pali": "pacālaka", "meaning": "swaying"},
+  {"pali": "parimaṇḍalavagga", "meaning": "the Parimaṇḍala chapter (parimaṇḍala: circular, all round)"},
+  {"pali": "ujjagghikavagga", "meaning": "the Ujjagghika chapter (on loud laughter)"}
+ ],
+ "inShort": "Twenty sekhiyas, each a dukkaṭa done out of disrespect, each with one laying down; the six answered in full were laid down at Sāvatthī concerning the group of six bhikkhus. All originate from body and mind only, except the four on loud laughter and loud noise among the houses, which originate from body, speech and mind."
+}

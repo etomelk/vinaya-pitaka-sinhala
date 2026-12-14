@@ -1,0 +1,121 @@
+{
+ "id": "2-g1",
+ "book": "pv",
+ "page": 2,
+ "section": "g1",
+ "paras": ["157", "161"],
+ "title": "1. Pārājikakaṇḍaṃ",
+ "titleEnglish": "Offences in the pārājikas and saṅghādisesas (Katāpattivāra)",
+ "reviewed": true,
+ "mainIdea": "The chapter on offences one falls into opens. For each of the four pārājika rules (§157–160) the text asks “doing this, how many offences does one fall into?” and answers: three, saying which act is a pārājika, which a thullaccaya and which a dukkaṭa. For the thirteen saṅghādisesa rules (§161) it answers in the same way without the question: three offences each, the saṅghādisesa, a thullaccaya and a dukkaṭa, and for the two rules on groundless charges a saṅghādisesa with a dukkaṭa, and an offence of insulting speech.",
+ "items": [
+  {
+   "text": "Engaging in sexual intercourse: three offences. With a body not eaten away, pārājika; with a body mostly eaten away, thullaccaya; inserting the sexual organ into an open mouth without touching, dukkaṭa.",
+   "pali": "Methunaṃ dhammaṃ paṭisevanto tisso āpattiyo āpajjati",
+   "paras": "157"
+  },
+  {
+   "text": "Taking what is not given: three offences, by the value of what is taken with intent to steal. Five māsakas or more than five, pārājika; more than one māsaka or less than five, thullaccaya; one māsaka or less than one, dukkaṭa.",
+   "pali": "Pañcamāsakaṃ vā atirekapañcamāsakaṃ vā agghanakaṃ",
+   "paras": "158"
+  },
+  {
+   "text": "Intentionally depriving a human being of life: three offences. Digging a pit aimed at a human, thinking “falling in, he will die”, dukkaṭa; when painful feeling arises in the one who has fallen, thullaccaya; when he dies, pārājika.",
+   "pali": "Manussaṃ odissa opātaṃ khaṇati",
+   "paras": "159"
+  },
+  {
+   "text": "Claiming a superhuman state that is not there: three offences. With evil wishes, overcome by wishes, claiming it, pārājika; saying “the bhikkhu who lives in your dwelling is an arahant”, thullaccaya if the other understands, dukkaṭa if not. The four pārājikas are finished.",
+   "pali": "yo te vihāre vasati, so bhikkhu arahā",
+   "paras": "160"
+  },
+  {
+   "text": "Emission of semen by effort: one intends, makes an effort and it is emitted, saṅghādisesa; one intends and makes an effort but it is not emitted, thullaccaya; in the effort, dukkaṭa.",
+   "pali": "Ceteti upakkamati muccati",
+   "paras": "161"
+  },
+  {
+   "text": "Bodily contact with a woman: touching body with body, saṅghādisesa; body with something attached to the body, thullaccaya; something attached to the body with something attached to the body, dukkaṭa.",
+   "pali": "Kāyena kāyaṃ āmasati",
+   "paras": "161"
+  },
+  {
+   "text": "Lewd words to a woman: praising or disparaging with reference to the two passages, saṅghādisesa; with reference to the body below the collar-bone and above the knees, the two passages excepted, thullaccaya; with reference to something attached to the body, dukkaṭa.",
+   "pali": "adhakkhakaṃ ubbhajāṇumaṇḍalaṃ",
+   "paras": "161"
+  },
+  {
+   "text": "Praising service to oneself as a sensual favour: in the presence of a woman, saṅghādisesa; of a paṇḍaka, thullaccaya; of an animal, dukkaṭa.",
+   "pali": "Attakāmapāricariyā vaṇṇaṃ bhāsanto",
+   "paras": "161"
+  },
+  {
+   "text": "Acting as a go-between: one accepts, investigates and reports back, saṅghādisesa; accepts and investigates but does not report back, thullaccaya; accepts but neither investigates nor reports back, dukkaṭa.",
+   "pali": "Paṭiggaṇhāti vīmaṃsati paccāharati",
+   "paras": "161"
+  },
+  {
+   "text": "Having a hut built by begging, and having a large dwelling built: in the effort of having it built, dukkaṭa; while one lump is still to come, thullaccaya; when that lump has come, saṅghādisesa.",
+   "pali": "ekaṃ piṇḍaṃ anāgate",
+   "paras": "161"
+  },
+  {
+   "text": "Charging a bhikkhu with a pārājika without ground, and on the pretext of some point of a matter belonging to another kind: speaking without having asked leave, intending to make him fall away, a saṅghādisesa with a dukkaṭa; speaking with leave asked, intending to abuse him, an offence of insulting speech.",
+   "pali": "Anokāsaṃ kārāpetvā cāvanādhippāyo vadeti",
+   "paras": "161"
+  },
+  {
+   "text": "The four rules on not giving up after the third admonition (the one who splits the Saṅgha, the bhikkhus who follow him, the bhikkhu hard to speak to, the corrupter of families): by the motion, dukkaṭa; by the two announcements, thullaccayas; at the end of the announcement, saṅghādisesa. The thirteen saṅghādisesas are finished.",
+   "pali": "Ñattiyā dukkaṭaṃ; dvīhi kammavācāhi thullaccayā",
+   "paras": "161"
+  }
+ ],
+ "compare": {
+  "columns": ["pārājika", "thullaccaya", "dukkaṭa"],
+  "rows": [
+   {"label": "sexual intercourse (§157)", "cells": [
+    {"text": "body not eaten away", "pali": "Akkhāyite sarīre"},
+    {"text": "body mostly eaten away", "pali": "yebhuyyena khāyite sarīre"},
+    {"text": "into an open mouth, not touching", "pali": "acchupantaṃ aṅgajātaṃ paveseti"}]},
+   {"label": "taking what is not given (§158)", "cells": [
+    {"text": "five māsakas or more", "pali": "Pañcamāsakaṃ vā atirekapañcamāsakaṃ"},
+    {"text": "over one, under five", "pali": "atirekamāsakaṃ vā ūnapañcamāsakaṃ"},
+    {"text": "one māsaka or less", "pali": "māsakaṃ vā ūnamāsakaṃ"}]},
+   {"label": "depriving a human of life (§159)", "cells": [
+    {"text": "he dies", "pali": "marati, āpatti pārājikassa"},
+    {"text": "painful feeling arises", "pali": "papatite dukkhā vedanā uppajjati"},
+    {"text": "digging the pit", "pali": "opātaṃ khaṇati"}]},
+   {"label": "superhuman state (§160)", "cells": [
+    {"text": "claiming it with evil wishes", "pali": "Pāpiccho icchāpakato"},
+    {"text": "“an arahant”, understood", "pali": "paṭivijānantassa āpatti thullaccayassa"},
+    {"text": "not understood", "pali": "na paṭivijānantassa āpatti dukkaṭassa"}]}
+  ]
+ },
+ "flow": [
+  {"step": "The question", "text": "Doing this, how many offences does one fall into? (§157)", "pali": "kati āpattiyo āpajjati"},
+  {"step": "Four pārājikas", "text": "Three offences each, graded by the act or its result (§157–160).", "pali": "Cattāro pārājikā niṭṭhitā"},
+  {"step": "Thirteen saṅghādisesas", "text": "Three offences each, named rule by rule (§161).", "pali": "Terasa saṅghādisesā niṭṭhitā"},
+  {"step": "Admonitions", "text": "Motion, two announcements, end of the announcement: dukkaṭa, thullaccayas, saṅghādisesa (§161).", "pali": "kammavācāpariyosāne āpatti saṅghādisesassa"}
+ ],
+ "glossary": [
+  {"pali": "akkhāyita", "meaning": "not eaten (away)"},
+  {"pali": "khāyita", "meaning": "eaten; gnawed (by animals)"},
+  {"pali": "agghanaka", "meaning": "worth; having the value of"},
+  {"pali": "theyyasaṅkhāta", "meaning": "with intent to steal"},
+  {"pali": "opāta", "meaning": "pit; hole"},
+  {"pali": "ullapati", "meaning": "claims; boasts"},
+  {"pali": "upakkamati", "meaning": "makes an effort; applies oneself"},
+  {"pali": "āmasati", "meaning": "touches"},
+  {"pali": "kāyapaṭibaddha", "meaning": "attached to the body"},
+  {"pali": "sañcaritta", "meaning": "acting as a go-between"},
+  {"pali": "saññācikā", "meaning": "by one's own begging"},
+  {"pali": "anuddhaṃsenta", "meaning": "charging; accusing"},
+  {"pali": "omasavāda", "meaning": "insulting speech"},
+  {"pali": "samanubhāsanā", "meaning": "admonition (by the Saṅgha)"},
+  {"pali": "payoga", "meaning": "effort; doing (the act)"}
+ ],
+ "inShort": "Each of the four pārājika rules and the thirteen saṅghādisesa rules carries three offences: the full offence for the completed act, and a thullaccaya and a dukkaṭa for the lesser or unfinished act, as the text names them rule by rule; for the two rules on groundless charges it names a saṅghādisesa with a dukkaṭa, and an offence of insulting speech.",
+ "readings": [
+  "“Āpatti saṅghādisesena dukkaṭassa” (§161) is taken as “a saṅghādisesa together with a dukkaṭa” for speaking without having asked leave."
+ ]
+}

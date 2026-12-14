@@ -4215,6 +4215,193 @@
    "status": "waiting",
    "found": "2026-12-14",
    "reported": null
+  },
+  {
+   "id": "CST-249",
+   "book": "pv",
+   "cst": "8",
+   "file": "vin02m4.mul.xml",
+   "where": "Parivāra, Soḷasamahāvāra §8, the first saṅghādisesa: which recitation it comes in (page 1)",
+   "given": "Tatiye uddesena uddesaṃ āgacchati",
+   "expected": "“Tatiyena uddesena …”, as “Dutiyena uddesena” (§2) and “Catutthena uddesena” (§22) in the same answer. No variant note at this place.",
+   "note": "Shown as given; the guides do not quote it.",
+   "check": {
+    "text": "Tatiye <pb ed=\"M\" n=\"0.0006\" /> uddesena",
+    "count": 1
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-250",
+   "book": "pv",
+   "cst": "19",
+   "file": "vin02m4.mul.xml",
+   "where": "Parivāra, Soḷasamahāvāra §19, the twelfth saṅghādisesa’s question (page 1)",
+   "given": "yāvatatiyaṃ samanubhāsanā na paṭinissajjantassa",
+   "expected": "“samanubhāsanāya na paṭinissajjantassa”, as in §17, §18 and §20. No variant note at this place.",
+   "note": "Shown as given; the guides do not quote it.",
+   "check": {
+    "text": "samanubhāsanā <pb ed=\"P\" n=\"5.0007\" /> na",
+    "count": 1
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-251",
+   "book": "pv",
+   "cst": "21",
+   "file": "vin02m4.mul.xml",
+   "where": "Parivāra, Soḷasamahāvāra §21, the first aniyata’s question (page 1)",
+   "given": "paṭhamo aniṃyato kattha paññatto?",
+   "expected": "“aniyato”, as later in the same paragraph. No variant note at this place.",
+   "note": "Shown as given; the guides do not quote it.",
+   "check": {
+    "text": "aniṃyato kattha",
+    "count": 1
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-252",
+   "book": "pv",
+   "cst": "22",
+   "file": "vin02m4.mul.xml",
+   "where": "Parivāra, Soḷasamahāvāra §22, the second aniyata’s origins (page 1)",
+   "given": "Eke samuṭṭhānena samuṭṭhāti",
+   "expected": "“Ekena samuṭṭhānena samuṭṭhāti”, the form used everywhere else. No variant note at this place.",
+   "note": "Shown as given; the guides do not quote it.",
+   "check": {
+    "text": "Eke <pb ed=\"M\" n=\"0.0012\" /> samuṭṭhānena",
+    "count": 1
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-253",
+   "book": "pv",
+   "cst": "134",
+   "file": "vin02m4.mul.xml",
+   "where": "Parivāra, Soḷasamahāvāra §134, the rule’s question (Sahadhammikavagga) (page 1)",
+   "given": "Samagge saṅghena cīvaraṃ datvā",
+   "expected": "“Samaggena saṅghena”, as the case sentence in the same paragraph. No variant note at this place.",
+   "note": "Shown as given; the guides do not quote it.",
+   "check": {
+    "text": "Samagge <pb ed=\"M\" n=\"0.0039\" /> saṅghena",
+    "count": 1
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-254",
+   "book": "pv",
+   "cst": "156",
+   "file": "vin02m4.mul.xml",
+   "where": "Parivāra, Soḷasamahāvāra §156 (Pādukavagga), twice: the origins of two rules (page 1)",
+   "given": "ekena samuṭṭhāne samuṭṭhāti",
+   "expected": "“ekena samuṭṭhānena samuṭṭhāti”, the form used everywhere else. No variant note at this place.",
+   "note": "Shown as given; the guides do not quote it.",
+   "check": {
+    "text": "samuṭṭhāne <pb ed=\"M\" n=\"0.005",
+    "count": 2
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-255",
+   "book": "pv",
+   "cst": "202",
+   "file": "vin02m4.mul.xml",
+   "where": "Parivāra, Soḷasamahāvāra §202, a bhikkhunī pārājika’s origins (page 3)",
+   "given": "Ekena samuṭṭhāne samuṭṭhāti",
+   "expected": "“samuṭṭhānena”, as above. No variant note at this place.",
+   "note": "Shown as given; the guides do not quote it.",
+   "check": {
+    "text": "samuṭṭhāne <pb ed=\"M\" n=\"0.0097\" />",
+    "count": 1
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-256",
+   "book": "pv",
+   "cst": "167",
+   "file": "vin02m4.mul.xml",
+   "where": "Parivāra, Soḷasamahāvāra §167 (Ovādavagga, Katāpattivāra) (page 2)",
+   "given": "Aññātikā bhikkhuniyā cīvaraṃ sibbento",
+   "expected": "“Aññātikāya bhikkhuniyā”, as in §27, 28, 40, 78, 79. No variant note at this place.",
+   "note": "Shown as given; the guides do not quote it.",
+   "check": {
+    "text": "Aññātikā <pb ed=\"P\" n=\"5.0039\" /> bhikkhuniyā",
+    "count": 1
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-257",
+   "book": "pv",
+   "cst": "192",
+   "file": "vin02m4.mul.xml",
+   "where": "Parivāra, Soḷasamahāvāra §192, the Bhedakānuvattaka rule’s origins (page 2)",
+   "given": "eke samuṭṭhānena samuṭṭhāti",
+   "expected": "“ekena samuṭṭhānena”. No variant note at this place.",
+   "note": "Shown as given; the guides do not quote it.",
+   "check": {
+    "text": "eke <pb ed=\"M\" n=\"0.0088\" /> samuṭṭhānena",
+    "count": 1
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-258",
+   "book": "pv",
+   "cst": "192",
+   "file": "vin02m4.mul.xml",
+   "where": "Parivāra, Soḷasamahāvāra §192, the first saṅghādisesa’s question: an empty bold run with no space (page 2)",
+   "given": "upakkamitvā<hi rend=\"bold\"></hi>asuciṃ (shown “upakkamitvāasuciṃ”)",
+   "expected": "“upakkamitvā asuciṃ”, as in the next sentence. No variant note at this place.",
+   "note": "Shown as given; the guides do not quote it.",
+   "check": {
+    "text": "upakkamitvā<hi rend=\"bold\"></hi>asuciṃ",
+    "count": 1
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-259",
+   "book": "pv",
+   "cst": "8",
+   "file": "vin02m4.mul.xml",
+   "where": "Parivāra, Soḷasamahāvāra §8, the lineage verses (page 1)",
+   "given": "vinayaññū maggakovido;",
+   "expected": "“maggakovidā” (plural, of the elders listed), as in the same verse in §3 and §22. No variant note at this place.",
+   "note": "Shown as given; the guides do not quote it.",
+   "check": {
+    "text": "vinayaññū maggakovido",
+    "count": 1
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
   }
  ]
 }

@@ -1,0 +1,177 @@
+{
+ "id": "2-g2",
+ "book": "pv",
+ "page": 2,
+ "section": "g2",
+ "paras": [
+  "162",
+  "164"
+ ],
+ "title": "1. Kathinavaggo",
+ "titleEnglish": "Offences in the nissaggiyas",
+ "reviewed": true,
+ "mainIdea": "The thirty nissaggiya pācittiya rules, in their three vaggas (Kathina §162, Kosiya §163, Patta §164), each with the number of offences one falls into by doing the act. Seven rules, where the fault is letting a time limit pass, carry one offence, the nissaggiya pācittiya; the other twenty-three carry two: a dukkaṭa in the effort and the nissaggiya pācittiya when the act is done.",
+ "items": [
+  {
+   "text": "One offence, nissaggiya pācittiya: keeping an extra robe beyond ten days; being apart from the three robes for one night; keeping an out-of-season robe beyond a month.",
+   "pali": "Atirekacīvaraṃ dasāhaṃ atikkāmento ekaṃ āpattiṃ āpajjati",
+   "paras": "162"
+  },
+  {
+   "text": "Two offences: having an unrelated bhikkhunī wash an old robe, or taking a robe from her hand; asking an unrelated householder or householder's wife for a robe, or for more than that; seeking an improvement in a robe from one or several unrelated householders not first invited; obtaining a robe by pressing more than three times or standing more than six times. In each, a dukkaṭa in the effort, a nissaggiya pācittiya when it is done.",
+   "pali": "Dhovāpeti, payoge dukkaṭaṃ; dhovāpite nissaggiyaṃ pācittiyaṃ",
+   "paras": "162"
+  },
+  {
+   "text": "The Kosiya vagga, all ten with two offences: having rugs made of silk mixed in, of pure black wool, without the set shares of white and brown, having one made every year, or a sitting rug without a sugata span of the old one; having an unrelated bhikkhunī wash wool; accepting money; dealing in money in its various forms; buying and selling in its various forms.",
+   "pali": "Kosiyamissakaṃ santhataṃ kārāpento dve āpattiyo āpajjati",
+   "paras": "163"
+  },
+  {
+   "text": "Carrying wool beyond three yojanas is graded by the steps: with the first foot over three yojanas, dukkaṭa; with the second, nissaggiya pācittiya.",
+   "pali": "Paṭhamaṃ pādaṃ tiyojanaṃ atikkāmeti, āpatti dukkaṭassa",
+   "paras": "163"
+  },
+  {
+   "text": "One offence, nissaggiya pācittiya: keeping an extra bowl beyond ten days; keeping medicines beyond seven days; keeping a special robe beyond the robe season; being apart from one of the three robes, left in a house, for more than six nights.",
+   "pali": "Bhesajjāni paṭiggahetvā sattāhaṃ atikkāmento ekaṃ āpattiṃ āpajjati",
+   "paras": "164"
+  },
+  {
+   "text": "Two offences: getting a new bowl while the old has fewer than five mends; seeking a rains-bathing cloth with more than a month of the hot season left; giving a robe to a bhikkhu and snatching it back, angry and displeased; having weavers weave with thread one asked for oneself; seeking an improvement from a householder's weavers not first invited; knowingly turning to oneself a gain meant for the Saṅgha. The thirty nissaggiya pācittiyas are finished.",
+   "pali": "Jānaṃ saṅghikaṃ lābhaṃ pariṇataṃ attano pariṇāmento",
+   "paras": "164"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "one offence",
+   "two offences"
+  ],
+  "rows": [
+   {
+    "label": "Kathinavagga (§162)",
+    "cells": [
+     {
+      "text": "3 rules: extra robe, being apart, out-of-season robe",
+      "pali": "ekaṃ āpattiṃ āpajjati. Nissaggiyaṃ pācittiyaṃ"
+     },
+     {
+      "text": "7 rules: dukkaṭa in the effort, then nissaggiya pācittiya",
+      "pali": "payoge dukkaṭaṃ"
+     }
+    ]
+   },
+   {
+    "label": "Kosiyavagga (§163)",
+    "cells": [
+     {
+      "text": "none"
+     },
+     {
+      "text": "all 10 rules",
+      "pali": "Kosiyavaggo dutiyo"
+     }
+    ]
+   },
+   {
+    "label": "Pattavagga (§164)",
+    "cells": [
+     {
+      "text": "4 rules: extra bowl, medicines, special robe, robe left in a house",
+      "pali": "Atirekapattaṃ dasāhaṃ atikkāmento"
+     },
+     {
+      "text": "6 rules",
+      "pali": "Pattavaggo tatiyo"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Kathina",
+   "text": "Ten robe rules: three with one offence, seven with two (§162).",
+   "pali": "Kathinavaggo paṭhamo"
+  },
+  {
+   "step": "Kosiya",
+   "text": "Rugs, wool, money and trade: two offences each (§163).",
+   "pali": "Rūpiyaṃ paṭiggaṇhanto dve āpattiyo āpajjati"
+  },
+  {
+   "step": "Patta",
+   "text": "Bowl, medicines, robes and the Saṅgha's gain: four with one offence, six with two (§164).",
+   "pali": "Atirekapattaṃ dasāhaṃ atikkāmento ekaṃ āpattiṃ āpajjati"
+  },
+  {
+   "step": "Finished",
+   "text": "The thirty nissaggiya pācittiyas are finished (§164).",
+   "pali": "Tiṃsa nissaggiyā pācittiyā niṭṭhitā"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "atirekacīvara",
+   "meaning": "extra robe"
+  },
+  {
+   "pali": "vippavasanta",
+   "meaning": "being apart from; staying away from"
+  },
+  {
+   "pali": "akālacīvara",
+   "meaning": "robe (cloth) offered out of season"
+  },
+  {
+   "pali": "dhovāpeti",
+   "meaning": "has washed; causes to wash"
+  },
+  {
+   "pali": "viññāpeti",
+   "meaning": "asks for; requests"
+  },
+  {
+   "pali": "vikappa",
+   "meaning": "improvement; alteration"
+  },
+  {
+   "pali": "santhata",
+   "meaning": "rug; felt blanket"
+  },
+  {
+   "pali": "eḷakaloma",
+   "meaning": "sheep's wool"
+  },
+  {
+   "pali": "rūpiya",
+   "meaning": "money; silver"
+  },
+  {
+   "pali": "kayavikkaya",
+   "meaning": "buying and selling"
+  },
+  {
+   "pali": "cetāpeti",
+   "meaning": "gets in exchange; obtains"
+  },
+  {
+   "pali": "accekacīvara",
+   "meaning": "special robe (cloth); urgent robe offering"
+  },
+  {
+   "pali": "tantavāya",
+   "meaning": "weaver"
+  },
+  {
+   "pali": "pariṇāmeti",
+   "meaning": "turns over; diverts (to)"
+  },
+  {
+   "pali": "payoga",
+   "meaning": "effort; doing (the act)"
+  }
+ ],
+ "inShort": "Of the thirty nissaggiya pācittiya rules, the seven broken by letting a time pass carry one offence; the twenty-three broken by an act carry two, a dukkaṭa in the effort and the nissaggiya pācittiya when it is done (for the wool, at the second foot over three yojanas)."
+}

@@ -680,6 +680,13 @@ below).
   four blocks a page, all **close**), so all 20 pages have their title, lede, summary and band; drafted by the lead,
   reviewed by a fresh agent (7 changes). Page 20 sets §486's river, sea and lake beside Mahāvagga §147 (`MV_147_PV20`,
   its own citation), to which the commentary refers. No new source errors. Next: the guides.
+- **Parivāra (`pv`): guides, pages 1–2 done 2026-12-14** (autopilot): `data/divisions/pv.json` drawn for all 20 pages
+  (103 guides: parts of about 250–1,050 words at CST's own kaṇḍa, vagga and vāra headings; pages 4, 6, 8, 11, 12, 13,
+  19 one guide `g`), `BOOKS['pv']['guides_in_progress']` until all are done. 26 guides (the bhikkhus' Katthapaññattivāra,
+  the Katāpattivāra and the paccayavāras), drafted by six agents and reviewed by four fresh ones (about 35 changes; every
+  count recounted). A guide gives only what the catechism prints: a rule given in short (…pe…) is not filled in, a short
+  origin reference is “as in the kathinaka / eḷakalomaka / padasodhamma”. CST-249–259 logged (most a word cut short at a
+  page-break mark in `vin02m4`). Next: pages 3–4.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -853,5 +860,5 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
    Mahāvagga: 12 pages, 144 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
    all 12 pages with guides and maps (finished 2026-12-08); the Pārājikapāḷi (`prj`) is finished (2026-12-09); the Cūḷavagga (`cv`) is finished (2026-12-09); the
-   Mahāvagga (`mv`) is finished (2026-12-14); the Parivāra (`pv`): text of all 20 pages done (2026-12-14), hand-written parts of all 20 pages done (2026-12-14), next the guides.
-3. Source errors waiting: CST-001–248, TLK-001–009.
+   Mahāvagga (`mv`) is finished (2026-12-14); the Parivāra (`pv`): text of all 20 pages done (2026-12-14), hand-written parts of all 20 pages done (2026-12-14), guides of pages 1–2 done (2026-12-14), next the guides of pages 3–4.
+3. Source errors waiting: CST-001–259, TLK-001–009.

@@ -1,0 +1,99 @@
+{
+ "id": "2-g4",
+ "book": "pv",
+ "page": 2,
+ "section": "g4",
+ "paras": ["169", "173"],
+ "title": "5. Acelakavaggo",
+ "titleEnglish": "Offences in the pācittiyas: the last five chapters",
+ "reviewed": true,
+ "mainIdea": "The pācittiya rules of the Acelaka, Surāmeraya, Sappāṇaka, Sahadhammika and Rāja vaggas (§169–173), with the offences one falls into: two for nearly every rule, a dukkaṭa first and then the pācittiya. Intentionally killing a living being carries four offences (§171), concealing a bhikkhu's grave offence only one, the pācittiya (§171). With §173 the minor rules (khuddaka) are finished.",
+ "items": [
+  {
+   "text": "Visiting families before or after the meal when invited: first foot over the threshold, dukkaṭa; second, pācittiya. Going to see an army on the march, or a battlefield: in going, dukkaṭa; where, standing, one sees it, pācittiya.",
+   "pali": "yattha ṭhito passati, āpatti pācittiyassa",
+   "paras": "169"
+  },
+  {
+   "text": "Drinking alcohol: accepting with the thought “I will drink”, dukkaṭa; each swallow, pācittiya. Playing in water: below the ankles, dukkaṭa; above the ankles, pācittiya. Bathing within half a month: a pācittiya at the end of the bathing.",
+   "pali": "Heṭṭhāgopphake udake kīḷati, āpatti dukkaṭassa",
+   "paras": "170"
+  },
+  {
+   "text": "Intentionally depriving a living being of life: four offences. Digging a pit not aimed at anyone, thinking “whoever falls in will die”, dukkaṭa; a human falls in and dies, pārājika; a yakkha, a peta or an animal in human form falls in and dies, thullaccaya; an animal falls in and dies, pācittiya.",
+   "pali": "Sañcicca pāṇaṃ jīvitā voropento catasso āpattiyo āpajjati",
+   "paras": "171"
+  },
+  {
+   "text": "Concealing a bhikkhu's grave offence, knowingly: one offence, pācittiya.",
+   "pali": "Bhikkhussa jānaṃ duṭṭhullaṃ āpattiṃ paṭicchādento ekaṃ āpattiṃ āpajjati",
+   "paras": "171"
+  },
+  {
+   "text": "Not giving up an evil view after the third admonition: by the motion, dukkaṭa; at the end of the announcement, pācittiya.",
+   "pali": "Ñattiyā dukkaṭaṃ; kammavācāpariyosāne āpatti pācittiyassa",
+   "paras": "171"
+  },
+  {
+   "text": "Deceiving: dukkaṭa before the charge of deceiving is laid, pācittiya after. Eavesdropping on bhikkhus who are quarrelling: going with the thought “I will listen”, dukkaṭa; where, standing, one hears, pācittiya. Leaving while a decision is under discussion without giving consent: leaving the assembly's arm's reach, dukkaṭa; having left it, pācittiya.",
+   "pali": "Parisāya hatthapāsaṃ vijahantassa āpatti dukkaṭassa",
+   "paras": "172"
+  },
+  {
+   "text": "Entering a king's inner palace unannounced: first foot over the threshold, dukkaṭa; second, pācittiya. Entering a village at the wrong time without asking a bhikkhu who is there: the same at the enclosure.",
+   "pali": "Pubbe appaṭisaṃvidito rañño antepuraṃ pavisanto",
+   "paras": "173"
+  },
+  {
+   "text": "Having made a needle case of bone, ivory or horn, a bed or bench over the measure or stuffed with cotton, a sitting cloth, itch-cover or rains-bathing cloth over the measure, and a robe of the size of the Sugata's robe: a dukkaṭa in the effort, a pācittiya when made. The minor rules are finished.",
+   "pali": "Sugatacīvarappamāṇaṃ cīvaraṃ kārāpento dve āpattiyo āpajjati",
+   "paras": "173"
+  }
+ ],
+ "compare": {
+  "columns": ["dukkaṭa", "pācittiya"],
+  "rows": [
+   {"label": "seeing an army (§169)", "cells": [
+    {"text": "going", "pali": "Gacchati, āpatti dukkaṭassa"},
+    {"text": "where, standing, one sees", "pali": "yattha ṭhito passati"}]},
+   {"label": "playing in water (§170)", "cells": [
+    {"text": "below the ankles", "pali": "Heṭṭhāgopphake udake kīḷati"},
+    {"text": "above the ankles", "pali": "uparigopphake kīḷati"}]},
+   {"label": "evil view (§171)", "cells": [
+    {"text": "by the motion", "pali": "Ñattiyā dukkaṭaṃ"},
+    {"text": "end of the announcement", "pali": "kammavācāpariyosāne"}]},
+   {"label": "eavesdropping (§172)", "cells": [
+    {"text": "going to listen", "pali": "Sossāmīti gacchati"},
+    {"text": "where, standing, one hears", "pali": "yattha ṭhito suṇāti"}]},
+   {"label": "the king's palace (§173)", "cells": [
+    {"text": "first foot over the threshold", "pali": "Paṭhamaṃ pādaṃ ummāraṃ atikkāmeti"},
+    {"text": "second foot", "pali": "dutiyaṃ pādaṃ atikkāmeti"}]}
+  ]
+ },
+ "flow": [
+  {"step": "Acelaka", "text": "Ten rules, two offences each, a dukkaṭa and then the pācittiya (§169).", "pali": "Acelakavaggo pañcamo"},
+  {"step": "Surāmeraya", "text": "Drinking alcohol, tickling, playing in water, disrespect, frightening, fire, bathing, robes, hiding a bhikkhu’s things: two offences each (§170).", "pali": "Surāmerayavaggo chaṭṭho"},
+  {"step": "Sappāṇaka", "text": "Killing a living being four offences; concealing one; the rest two (§171).", "pali": "catasso āpattiyo"},
+  {"step": "Sahadhammika", "text": "Twelve rules, two offences each (§172).", "pali": "Sahadhammikavaggo aṭṭhamo"},
+  {"step": "Rāja", "text": "The palace, treasure, the village, and things made over the measure (§173).", "pali": "Rājavaggo navamo"},
+  {"step": "Finished", "text": "The minor rules are finished (§173).", "pali": "Khuddakā niṭṭhitā"}
+ ],
+ "glossary": [
+  {"pali": "uyyojeti", "meaning": "sends away; dismisses"},
+  {"pali": "ummāra", "meaning": "threshold"},
+  {"pali": "uyyodhika", "meaning": "battleground; battlefield"},
+  {"pali": "majja", "meaning": "alcohol; intoxicating drink"},
+  {"pali": "aṅgulipatodaka", "meaning": "tickling (with the fingers)"},
+  {"pali": "gopphaka", "meaning": "ankle"},
+  {"pali": "bhiṃsāpeti", "meaning": "frightens; scares"},
+  {"pali": "opāta", "meaning": "pit; hole"},
+  {"pali": "ukkoṭeti", "meaning": "reopens (a settled legal issue)"},
+  {"pali": "upalāpeti", "meaning": "coaxes; wins over"},
+  {"pali": "talasattika", "meaning": "flat hand; threatening gesture of the hand"},
+  {"pali": "upassuti", "meaning": "eavesdropping; listening in"},
+  {"pali": "hatthapāsa", "meaning": "arm's reach"},
+  {"pali": "antepura", "meaning": "king's palace; inner chamber"},
+  {"pali": "sūcighara", "meaning": "needle case"}
+ ],
+ "inShort": "In the last five pācittiya vaggas nearly every rule carries two offences, a dukkaṭa and then the pācittiya, at the moment the text names; killing a living being carries four, by what falls into the pit, and concealing a grave offence only the pācittiya."
+}

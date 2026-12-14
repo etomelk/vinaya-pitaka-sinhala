@@ -1,0 +1,87 @@
+{
+ "id": "2-g8",
+ "book": "pv",
+ "page": 2,
+ "section": "g8",
+ "paras": ["188", "191"],
+ "title": "1. Pārājikakaṇḍaṃ",
+ "titleEnglish": "Because of: where the pārājikas were laid down",
+ "reviewed": true,
+ "mainIdea": "The first of the eight sections “because of” (paccayā) the act: of the pārājika laid down because of each act, the text asks where it was laid down, concerning whom, on what case, and the further questions of the Katthapaññattivāra. The first pārājika, because of engaging in sexual intercourse, is answered at length (§188), up to the question “by whom was it handed down?” and the verses on the lineage of teachers; the second, third and fourth (§189–191) give only where, concerning whom, on what case, the layings down and the origins, the rest in short (…pe…). The four pārājikas close the part.",
+ "items": [
+  {
+   "text": "The question: the pārājika laid down by the Blessed One, who knows and sees, the arahant, the fully awakened one, because of engaging in sexual intercourse: where was it laid down, concerning whom, on what case … by whom was it handed down?",
+   "pali": "methunaṃ dhammaṃ paṭisevanapaccayā pārājikaṃ kattha paññattaṃ",
+   "paras": "188"
+  },
+  {
+   "text": "Sexual intercourse: laid down at Vesālī, concerning Sudinna Kalandaputta, on the case that he engaged in sexual intercourse with his former wife. One laying down, two supplementary layings down; no laying down on a case not yet occurred.",
+   "pali": "Sudinno kalandaputto purāṇadutiyikāya methunaṃ dhammaṃ paṭisevi",
+   "paras": "188"
+  },
+  {
+   "text": "It is a laying down for everywhere (not for a region), common (not uncommon), for both (not for one side). In the five recitations of the Pātimokkha it is contained in and included in the introduction (nidāna); it comes into the recitation by the second recitation.",
+   "pali": "Nidānogadhaṃ nidānapariyāpannaṃ",
+   "paras": "188"
+  },
+  {
+   "text": "Of the four failures, failure in virtue; of the seven classes of offence, the class of pārājika; of the six origins it arises by one, from body and from mind, not from speech. The rest is in short up to “by whom was it handed down?”",
+   "pali": "Ekena samuṭṭhānena samuṭṭhāti – kāyato ca cittato ca samuṭṭhāti, na vācato",
+   "paras": "188"
+  },
+  {
+   "text": "Handed down in succession: Upāli, Dāsaka, Soṇaka, Siggava, Moggaliputta the fifth, these in the land called Jambusiri; …pe…; these great nāgas of great wisdom, knowers of the Vinaya, skilled in the path, made the Vinaya known in the island, the Piṭaka in Tambapaṇṇi.",
+   "pali": "Upāli dāsako ceva, soṇako siggavo tathā",
+   "paras": "188"
+  },
+  {
+   "text": "Taking what is not given: laid down at Rājagaha, concerning Dhaniya Kumbhakāraputta, on the case that he took the king's wood that was not given. One laying down, one supplementary laying down. It arises by three origins: from body and mind, not speech; from speech and mind, not body; from body, speech and mind.",
+   "pali": "Dhaniyo kumbhakāraputto rañño dārūni adinnaṃ ādiyi",
+   "paras": "189"
+  },
+  {
+   "text": "Intentionally depriving a human being of life: laid down at Vesālī, concerning many bhikkhus, on the case that many bhikkhus deprived one another of life. One laying down, one supplementary laying down; three origins, as for the second.",
+   "pali": "Sambahulā bhikkhū aññamaññaṃ jīvitā voropesuṃ",
+   "paras": "190"
+  },
+  {
+   "text": "Boasting of a superhuman state that is not real, not true: laid down at Vesālī, concerning the bhikkhus on the bank of the Vaggumudā, on the case that they spoke in praise of one another's superhuman state to householders. One laying down, one supplementary laying down; three origins, as for the second. “The four pārājikas are finished.”",
+   "pali": "Vaggumudātīriyā bhikkhū gihīnaṃ aññamaññassa uttarimanussadhammassa vaṇṇaṃ bhāsiṃsu",
+   "paras": "191"
+  }
+ ],
+ "compare": {
+  "columns": ["Because of", "Where", "Concerning whom", "Layings down", "Origins"],
+  "rows": [
+   {"label": "1 (§188)", "cells": [{"text": "engaging in sexual intercourse", "pali": "methunaṃ dhammaṃ paṭisevanapaccayā"}, {"text": "Vesālī", "pali": "Vesāliyaṃ paññattaṃ"}, {"text": "Sudinna Kalandaputta", "pali": "Sudinnaṃ kalandaputtaṃ ārabbha"}, {"text": "one, and two supplementary", "pali": "Ekā paññatti, dve anupaññattiyo"}, {"text": "one: body and mind"}]},
+   {"label": "2 (§189)", "cells": [{"text": "taking what is not given", "pali": "adinnaṃ ādiyanapaccayā"}, {"text": "Rājagaha", "pali": "Rājagahe paññattaṃ"}, {"text": "Dhaniya Kumbhakāraputta", "pali": "Dhaniyaṃ kumbhakāraputtaṃ ārabbha"}, {"text": "one, and one supplementary"}, {"text": "three"}]},
+   {"label": "3 (§190)", "cells": [{"text": "depriving a human being of life", "pali": "manussaviggahaṃ jīvitā voropanapaccayā"}, {"text": "Vesālī"}, {"text": "many bhikkhus", "pali": "Sambahule bhikkhū ārabbha"}, {"text": "one, and one supplementary"}, {"text": "three"}]},
+   {"label": "4 (§191)", "cells": [{"text": "boasting of a superhuman state", "pali": "uttarimanussadhammaṃ ullapanapaccayā"}, {"text": "Vesālī"}, {"text": "the bhikkhus on the bank of the Vaggumudā", "pali": "Vaggumudātīriye bhikkhū ārabbha"}, {"text": "one, and one supplementary"}, {"text": "three"}]}
+  ]
+ },
+ "flow": [
+  {"step": "Because of the act", "text": "The question is now asked of the pārājika laid down because of each act (§188).", "pali": "paṭisevanapaccayā pārājikaṃ kattha paññattaṃ"},
+  {"step": "The first in full", "text": "Where, concerning whom, on what case, the layings down, the recitation, failure, class, origin (§188).", "pali": "Dutiyena uddesena uddesaṃ āgacchati"},
+  {"step": "The lineage", "text": "Handed down in succession, from Upāli to Tambapaṇṇi (§188).", "pali": "Paramparābhataṃ"},
+  {"step": "The other three", "text": "Where, concerning whom, the case, the layings down and three origins each (§189–191).", "pali": "Channaṃ āpattisamuṭṭhānānaṃ tīhi samuṭṭhānehi samuṭṭhāti"},
+  {"step": "Close", "text": "The four pārājikas are finished (§191).", "pali": "Cattāro pārājikā niṭṭhitā"}
+ ],
+ "glossary": [
+  {"pali": "paññatti", "meaning": "laying down (of a rule)"},
+  {"pali": "anupaññatti", "meaning": "supplementary laying down"},
+  {"pali": "anuppannapaññatti", "meaning": "rule on a case not yet occurred"},
+  {"pali": "sabbatthapaññatti", "meaning": "rule that applies everywhere"},
+  {"pali": "sādhāraṇapaññatti", "meaning": "rule common (to bhikkhus and bhikkhunīs)"},
+  {"pali": "ubhatopaññatti", "meaning": "rule for both communities"},
+  {"pali": "pātimokkhuddesa", "meaning": "recitation of the Pātimokkha"},
+  {"pali": "nidānogadha", "meaning": "contained in the introduction"},
+  {"pali": "kenābhata", "meaning": "handed down by whom?"},
+  {"pali": "paramparābhata", "meaning": "handed down in succession"},
+  {"pali": "purāṇadutiyikā", "meaning": "former wife"},
+  {"pali": "dāru", "meaning": "wood; timber"},
+  {"pali": "manussaviggaha", "meaning": "human being"},
+  {"pali": "uttarimanussadhamma", "meaning": "superhuman state"},
+  {"pali": "vaggumudātīriya", "meaning": "living on the bank of the Vaggumudā"}
+ ],
+ "inShort": "Asked again “because of” each act, the four pārājikas get the answers of the first section: the first at length (Vesālī, Sudinna, one laying down and two supplementary, one origin, handed down from Upāli), the other three in short (Rājagaha and Dhaniya; Vesālī and many bhikkhus; Vesālī and the Vaggumudā bhikkhus; each one laying down, one supplementary, three origins)."
+}

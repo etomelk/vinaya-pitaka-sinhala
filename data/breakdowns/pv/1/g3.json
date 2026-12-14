@@ -1,0 +1,212 @@
+{
+ "id": "1-g3",
+ "book": "pv",
+ "page": 1,
+ "section": "g3",
+ "paras": [
+  "21",
+  "23"
+ ],
+ "title": "3. Aniyatakaṇḍaṃ",
+ "titleEnglish": "The two aniyatas",
+ "reviewed": true,
+ "mainIdea": "The full set of questions is asked of the first aniyata (§21) and answered for it in full, down to the ten reasons and the verses of the teachers (§22). The second aniyata is answered as far as the settlements, the rest given in short (§23). Both were laid down at Sāvatthī concerning Udāyī. Unlike the pārājikas and saṅghādisesas above, the answers allow alternatives: the failure may be in virtue or in conduct, the offence may fall in more than one class, and the issue may be settled in either of two ways. A summary verse closes the two.",
+ "items": [
+  {
+   "text": "The first aniyata was laid down at Sāvatthī, concerning Venerable Udāyī, on the case that he sat down with a woman, one man with one woman, in private, on a concealed seat suitable for the act.",
+   "pali": "raho paṭicchanne āsane alaṅkammaniye nisajjaṃ kappesi",
+   "paras": "22"
+  },
+  {
+   "text": "One laying down; no supplementary laying down and no laying down on what had not yet occurred. A rule for everywhere, not common (to bhikkhus and bhikkhunīs), for one community. Contained in and belonging to the introduction (nidāna); it comes up for recitation with the fourth recitation.",
+   "pali": "Catutthena uddesena uddesaṃ āgacchati",
+   "paras": "22"
+  },
+  {
+   "text": "Failure: it may be failure in virtue, it may be failure in conduct. Class of offence: it may be the pārājika class, the saṅghādisesa class or the pācittiya class.",
+   "pali": "Siyā pārājikāpattikkhandho siyā saṅghādisesāpattikkhandho siyā pācittiyāpattikkhandho",
+   "paras": "22"
+  },
+  {
+   "text": "One origin: from body and mind, not from speech. The legal issue of offences.",
+   "pali": "kāyato ca cittato ca samuṭṭhāti, na vācato",
+   "paras": "22"
+  },
+  {
+   "text": "It is settled by three settlements: either by settlement in the presence and acting on acknowledgment, or by settlement in the presence and covering over with grass (tiṇavatthāraka).",
+   "pali": "siyā sammukhāvinayena ca tiṇavatthārakena ca",
+   "paras": "22"
+  },
+  {
+   "text": "The remaining answers are given in full as for the first pārājika: laying down and analysis, restraint and non-restraint, the practice, the ten reasons, who train, whose word, and the verses of the teachers by whom it was handed down.",
+   "pali": "Dasa atthavase paṭicca bhagavatā paṭhamo aniyato paññatto",
+   "paras": "22"
+  },
+  {
+   "text": "The second aniyata was laid down at Sāvatthī, concerning Venerable Udāyī, on the case that he sat down with a woman, one man with one woman, in private. One laying down, no other; for everywhere, not common, for one community; in the introduction, the fourth recitation.",
+   "pali": "Āyasmā udāyī mātugāmena saddhiṃ eko ekāya raho nisajjaṃ kappesi",
+   "paras": "23"
+  },
+  {
+   "text": "Failure in virtue or in conduct; the class may be saṅghādisesa or pācittiya. Three origins: body and mind, not speech; speech and mind, not body; body, speech and mind. The legal issue of offences; the same three settlements. The rest is given in short.",
+   "pali": "Siyā saṅghādisesāpattikkhandho, siyā pācittiyāpattikkhandho",
+   "paras": "23"
+  },
+  {
+   "text": "“The two aniyatas are finished.” The summary verse: “suitable for the act”, and likewise “not indeed”: the aniyatas, well laid down by the best of Buddhas, the one who is such.",
+   "pali": "Aniyatā supaññattā, buddhaseṭṭhena",
+   "paras": "23"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "First aniyata (§22)",
+   "Second aniyata (§23)"
+  ],
+  "rows": [
+   {
+    "label": "case",
+    "cells": [
+     {
+      "text": "alone with a woman, in private, on a concealed seat suitable for the act",
+      "pali": "paṭicchanne āsane alaṅkammaniye"
+     },
+     {
+      "text": "alone with a woman, in private",
+      "pali": "eko ekāya raho nisajjaṃ kappesi"
+     }
+    ]
+   },
+   {
+    "label": "failure",
+    "cells": [
+     {
+      "text": "in virtue or in conduct",
+      "pali": "Siyā sīlavipatti siyā ācāravipatti"
+     },
+     {
+      "text": "in virtue or in conduct"
+     }
+    ]
+   },
+   {
+    "label": "class",
+    "cells": [
+     {
+      "text": "pārājika, saṅghādisesa or pācittiya"
+     },
+     {
+      "text": "saṅghādisesa or pācittiya"
+     }
+    ]
+   },
+   {
+    "label": "origins",
+    "cells": [
+     {
+      "text": "one: body and mind"
+     },
+     {
+      "text": "three",
+      "pali": "Tīhi samuṭṭhānehi samuṭṭhāti"
+     }
+    ]
+   },
+   {
+    "label": "settlements",
+    "cells": [
+     {
+      "text": "three: presence with acknowledgment, or presence with covering over with grass",
+      "pali": "Tīhi samathehi sammati"
+     },
+     {
+      "text": "the same three"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "The questions",
+   "text": "The full set of questions, asked of the first aniyata (§21).",
+   "pali": "kati atthavase paṭicca bhagavatā paṭhamo aniyato paññatto"
+  },
+  {
+   "step": "First aniyata",
+   "text": "Sāvatthī, Udāyī, a concealed seat; one laying down; fourth recitation (§22).",
+   "pali": "Sāvatthiyaṃ paññatto"
+  },
+  {
+   "step": "Alternatives",
+   "text": "Failure in virtue or conduct; one of three classes; settled one of two ways (§22).",
+   "pali": "Siyā sīlavipatti siyā ācāravipatti"
+  },
+  {
+   "step": "Lineage",
+   "text": "The ten reasons and the verses of the teachers (§22).",
+   "pali": "Paramparābhataṃ"
+  },
+  {
+   "step": "Second aniyata",
+   "text": "Sāvatthī, Udāyī, in private; two classes, three origins; the rest in short (§23).",
+   "pali": "dutiyo aniyato kattha paññattoti"
+  },
+  {
+   "step": "Summary verse",
+   "text": "The two aniyatas, well laid down (§23).",
+   "pali": "Dve aniyatā niṭṭhitā"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "raho",
+   "meaning": "in private; in seclusion"
+  },
+  {
+   "pali": "paṭicchanna",
+   "meaning": "concealed; screened"
+  },
+  {
+   "pali": "alaṅkammaniya",
+   "meaning": "suitable for the act (of intercourse)"
+  },
+  {
+   "pali": "nisajjā",
+   "meaning": "sitting"
+  },
+  {
+   "pali": "ekatopaññatti",
+   "meaning": "rule for one community"
+  },
+  {
+   "pali": "asādhāraṇapaññatti",
+   "meaning": "rule not common to bhikkhus and bhikkhunīs"
+  },
+  {
+   "pali": "vipatti",
+   "meaning": "failure"
+  },
+  {
+   "pali": "āpattikkhandha",
+   "meaning": "class of offences"
+  },
+  {
+   "pali": "sammukhāvinaya",
+   "meaning": "settlement in the presence"
+  },
+  {
+   "pali": "paṭiññātakaraṇa",
+   "meaning": "acting on acknowledgment"
+  },
+  {
+   "pali": "tiṇavatthāraka",
+   "meaning": "covering over with grass"
+  },
+  {
+   "pali": "paramparābhata",
+   "meaning": "handed down in succession"
+  }
+ ],
+ "inShort": "Both aniyatas were laid down at Sāvatthī concerning Udāyī sitting alone with a woman: the first on a concealed seat suitable for the act, the second simply in private. Their answers leave room: the failure may be in virtue or conduct, the offence may fall in one of three classes (the second, two), and it is settled with acknowledgment or by covering over with grass."
+}

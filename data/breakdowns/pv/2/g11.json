@@ -1,0 +1,245 @@
+{
+ "id": "2-g11",
+ "book": "pv",
+ "page": 2,
+ "section": "g11",
+ "paras": [
+  "195",
+  "200"
+ ],
+ "title": "3. Vipattivāro",
+ "titleEnglish": "Because of: failures, classes, origins, legal issues and settlements, and all together",
+ "reviewed": true,
+ "mainIdea": "The third to eighth sections “because of” the act: of the offences one falls into because of each act, which failures (§195), which classes of offence (§196), which origins (§197), which legal issue (§198), which settlements (§199), and then all together with the offences counted (§200). As in §182–187, each is printed in full only for sexual intercourse and for defecating, urinating or spitting into water out of disrespect, the rules between in short (…pe…). Because of sexual intercourse the offences fall into four classes, not three as in §183: the pācittiya is among them.",
+ "items": [
+  {
+   "text": "Failures: because of sexual intercourse, two of the four, either failure in virtue or failure in conduct; because of the water rule, one, failure in conduct.",
+   "pali": "siyā sīlavipattiṃ siyā ācāravipattiṃ",
+   "paras": "195"
+  },
+  {
+   "text": "Classes: because of sexual intercourse, four of the seven classes of offence: pārājika, thullaccaya, pācittiya or dukkaṭa; because of the water rule, one, the class of dukkaṭa.",
+   "pali": "siyā pārājikāpattikkhandhena, siyā thullaccayāpattikkhandhena, siyā pācittiyāpattikkhandhena, siyā dukkaṭāpattikkhandhena",
+   "paras": "196"
+  },
+  {
+   "text": "Origins: for both, one of the six, from body and from mind, not from speech.",
+   "pali": "kāyato ca cittato ca samuṭṭhanti, na vācato",
+   "paras": "197"
+  },
+  {
+   "text": "Legal issues: for both, of the four legal issues, the legal issue of offences.",
+   "pali": "catunnaṃ adhikaraṇānaṃ āpattādhikaraṇaṃ",
+   "paras": "198"
+  },
+  {
+   "text": "Settlements: for both, three of the seven: either settlement in the presence and acting on acknowledgment, or settlement in the presence and covering over with grass.",
+   "pali": "siyā sammukhāvinayena ca paṭiññātakaraṇena ca",
+   "paras": "199"
+  },
+  {
+   "text": "All together: because of sexual intercourse one falls into four offences: in a body not eaten, a pārājika; in a body mostly eaten, a thullaccaya; inserting the male organ into an open mouth without touching (it), a dukkaṭa; in the case of a jatumaṭṭhaka, a pācittiya. The five questions are then asked and answered at once: two failures, four classes, one origin (body and mind), the legal issue of offences, three settlements.",
+   "pali": "Methunaṃ dhammaṃ paṭisevanapaccayā catasso āpattiyo āpajjati",
+   "paras": "200"
+  },
+  {
+   "text": "Because of the water rule one falls into one offence, a dukkaṭa: failure in conduct, the class of dukkaṭa, from body and mind, the legal issue of offences, settled by three settlements. “The Samuccayavāra, the eighth, is finished.”",
+   "pali": "Samuccayavāro niṭṭhito aṭṭhamo",
+   "paras": "200"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Question",
+   "Because of sexual intercourse",
+   "Because of the water rule"
+  ],
+  "rows": [
+   {
+    "label": "failures (§195)",
+    "cells": [
+     {
+      "text": "of the four"
+     },
+     {
+      "text": "two: virtue or conduct",
+      "pali": "dve vipattiyo bhajanti"
+     },
+     {
+      "text": "one: conduct",
+      "pali": "ekaṃ vipattiṃ bhajati – ācāravipattiṃ"
+     }
+    ]
+   },
+   {
+    "label": "classes (§196)",
+    "cells": [
+     {
+      "text": "of the seven"
+     },
+     {
+      "text": "four: pārājika, thullaccaya, pācittiya, dukkaṭa",
+      "pali": "catūhi āpattikkhandhehi saṅgahitā"
+     },
+     {
+      "text": "one: dukkaṭa",
+      "pali": "ekena āpattikkhandhena saṅgahitā"
+     }
+    ]
+   },
+   {
+    "label": "origins (§197)",
+    "cells": [
+     {
+      "text": "of the six"
+     },
+     {
+      "text": "one: body and mind"
+     },
+     {
+      "text": "one: body and mind"
+     }
+    ]
+   },
+   {
+    "label": "legal issue (§198)",
+    "cells": [
+     {
+      "text": "of the four"
+     },
+     {
+      "text": "legal issue of offences",
+      "pali": "āpattādhikaraṇaṃ"
+     },
+     {
+      "text": "legal issue of offences",
+      "pali": "āpattādhikaraṇaṃ"
+     }
+    ]
+   },
+   {
+    "label": "settlements (§199)",
+    "cells": [
+     {
+      "text": "of the seven"
+     },
+     {
+      "text": "three",
+      "pali": "tīhi samathehi sammanti"
+     },
+     {
+      "text": "three",
+      "pali": "tīhi samathehi sammati"
+     }
+    ]
+   },
+   {
+    "label": "offences (§200)",
+    "cells": [
+     {
+      "text": "how many?"
+     },
+     {
+      "text": "four",
+      "pali": "catasso āpattiyo āpajjati"
+     },
+     {
+      "text": "one: dukkaṭa",
+      "pali": "ekaṃ āpattiṃ āpajjati"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Failure",
+   "text": "Which of the four failures? (§195)",
+   "pali": "Vipattivāro niṭṭhito tatiyo"
+  },
+  {
+   "step": "Class",
+   "text": "Which of the seven classes? Four for sexual intercourse (§196).",
+   "pali": "catūhi āpattikkhandhehi saṅgahitā"
+  },
+  {
+   "step": "Origin",
+   "text": "Which of the six origins? (§197)",
+   "pali": "Samuṭṭhānavāro niṭṭhito pañcamo"
+  },
+  {
+   "step": "Legal issue",
+   "text": "Which of the four legal issues? (§198)",
+   "pali": "Adhikaraṇavāro niṭṭhito chaṭṭho"
+  },
+  {
+   "step": "Settlement",
+   "text": "Which of the seven settlements? (§199)",
+   "pali": "Samathavāro niṭṭhito sattamo"
+  },
+  {
+   "step": "All together",
+   "text": "The offences counted and all five questions at once (§200).",
+   "pali": "Samuccayavāro niṭṭhito aṭṭhamo"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "vipatti",
+   "meaning": "failure"
+  },
+  {
+   "pali": "sīlavipatti",
+   "meaning": "failure in virtue"
+  },
+  {
+   "pali": "ācāravipatti",
+   "meaning": "failure in conduct"
+  },
+  {
+   "pali": "āpattikkhandha",
+   "meaning": "class of offence"
+  },
+  {
+   "pali": "pācittiyāpattikkhandha",
+   "meaning": "class of pācittiya offences"
+  },
+  {
+   "pali": "āpattisamuṭṭhāna",
+   "meaning": "origin of an offence"
+  },
+  {
+   "pali": "āpattādhikaraṇa",
+   "meaning": "legal issue of offences"
+  },
+  {
+   "pali": "samatha",
+   "meaning": "settlement (of a legal issue)"
+  },
+  {
+   "pali": "sammukhāvinaya",
+   "meaning": "settlement in the presence"
+  },
+  {
+   "pali": "paṭiññātakaraṇa",
+   "meaning": "acting on acknowledgment"
+  },
+  {
+   "pali": "tiṇavatthāraka",
+   "meaning": "covering over with grass"
+  },
+  {
+   "pali": "jatumaṭṭhaka",
+   "meaning": "dildo (lit. smoothed with lac)"
+  },
+  {
+   "pali": "anādariya",
+   "meaning": "disrespect"
+  },
+  {
+   "pali": "samuccayavāra",
+   "meaning": "section on all together"
+  }
+ ],
+ "inShort": "The offences one falls into “because of” each act are classed by failure, class, origin, legal issue and settlement, and then all at once. Because of sexual intercourse there are four offences in four classes (the pācittiya among them), two failures, one origin and three settlements; because of the water rule one dukkaṭa, failure in conduct."
+}

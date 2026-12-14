@@ -1,0 +1,409 @@
+{
+ "id": "1-g4",
+ "book": "pv",
+ "page": 1,
+ "section": "g4",
+ "paras": [
+  "24",
+  "33"
+ ],
+ "title": "1. Kathinavaggo",
+ "titleEnglish": "The nissaggiyas: the Kathina chapter",
+ "reviewed": true,
+ "mainIdea": "The first ten nissaggiya pācittiyas, the Kathina chapter (§24–33), each put to the same questions: where was it laid down, concerning whom, on what case; how many layings down; from how many of the six origins of offences does it arise. §24 opens with the full formula, “that which was laid down by the Blessed One, who knows and sees, the Arahant, the perfectly Enlightened One”. Each answer ends with “…pe…”: the further questions are not printed. Eight of the ten rules were laid down at Sāvatthī, one at Vesālī, one at Rājagaha; the first three arise from two origins, the other seven from six.",
+ "items": [
+  {
+   "text": "Keeping an extra robe beyond ten days: laid down at Vesālī concerning the group of six bhikkhus, on the case that they kept extra robes. One laying down and one supplementary laying down. It arises from two of the six origins: either from body and speech, not from mind, or from body, speech and mind.",
+   "pali": "Chabbaggiyā bhikkhū atirekacīvaraṃ dhāresuṃ",
+   "paras": "24"
+  },
+  {
+   "text": "Being apart from the three robes for one night: at Sāvatthī, concerning many bhikkhus, who left their robes in bhikkhus' hands and set out on a tour of the country in their under and upper robes. One laying down, one supplementary; the same two origins, written out again.",
+   "pali": "bhikkhūnaṃ hatthe cīvaraṃ nikkhipitvā santaruttarena janapadacārikaṃ pakkamiṃsu",
+   "paras": "25"
+  },
+  {
+   "text": "Accepting out-of-season robe-cloth and letting a month pass: at Sāvatthī, concerning many bhikkhus, who did just that. One laying down, one supplementary; the same two origins.",
+   "pali": "Sambahulā bhikkhū akālacīvaraṃ paṭiggahetvā māsaṃ atikkāmesuṃ",
+   "paras": "26"
+  },
+  {
+   "text": "Having an old robe washed by an unrelated bhikkhunī: at Sāvatthī, concerning Venerable Udāyī, who had that done. One laying down; six origins.",
+   "pali": "Āyasmā udāyī aññātikāya bhikkhuniyā purāṇacīvaraṃ dhovāpesi",
+   "paras": "27"
+  },
+  {
+   "text": "Accepting a robe from the hand of an unrelated bhikkhunī: at Rājagaha, concerning Venerable Udāyī, who did so. One laying down, one supplementary; six origins.",
+   "pali": "Rājagahe paññattaṃ",
+   "paras": "28"
+  },
+  {
+   "text": "Asking an unrelated householder or householder's wife for a robe: at Sāvatthī, concerning Venerable Upananda the Sakyan son, who asked an unrelated son of a wealthy man for a robe. One laying down, one supplementary; six origins.",
+   "pali": "aññātakaṃ seṭṭhiputtaṃ cīvaraṃ viññāpesi",
+   "paras": "29"
+  },
+  {
+   "text": "Asking for robe-cloth beyond that: at Sāvatthī, concerning the group of six, who, not knowing moderation, asked for much robe-cloth. One laying down; six origins.",
+   "pali": "na mattaṃ jānitvā bahuṃ cīvaraṃ viññāpesuṃ",
+   "paras": "30"
+  },
+  {
+   "text": "Not invited beforehand, going to an unrelated householder and proposing a change about the robe: at Sāvatthī, concerning Upananda, who did so. One laying down; six origins.",
+   "pali": "pubbe appavārito aññātakaṃ gahapatikaṃ upasaṅkamitvā cīvare vikappaṃ āpajji",
+   "paras": "31"
+  },
+  {
+   "text": "The same, going to unrelated householders (the plural): at Sāvatthī, concerning Upananda. One laying down; six origins.",
+   "pali": "aññātake gahapatike upasaṅkamitvā cīvare vikappaṃ āpajji",
+   "paras": "32"
+  },
+  {
+   "text": "Procuring a robe by prompting more than three times and standing more than six times: at Sāvatthī, concerning Upananda, who, when a lay follower said to him “Wait, venerable sir, for today”, did not wait. One laying down; six origins. The chapter closes: “The Kathina chapter, the first.”",
+   "pali": "upāsakena ajjaṇho bhante āgamehī",
+   "paras": "33"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Rule",
+   "Where laid down",
+   "Concerning whom",
+   "Laying down",
+   "Origins"
+  ],
+  "rows": [
+   {
+    "label": "§24",
+    "cells": [
+     {
+      "text": "keeping an extra robe beyond ten days",
+      "pali": "atirekacīvaraṃ dasāhaṃ atikkāmentassa"
+     },
+     {
+      "text": "Vesālī",
+      "pali": "Vesāliyaṃ paññattaṃ"
+     },
+     {
+      "text": "the group of six bhikkhus",
+      "pali": "Chabbaggiye bhikkhū ārabbha"
+     },
+     {
+      "text": "one laying down, one supplementary laying down",
+      "pali": "Ekā paññatti, ekā anupaññatti"
+     },
+     {
+      "text": "two: from body and speech, not mind; or from body, speech and mind",
+      "pali": "siyā kāyato ca vācato ca samuṭṭhāti, na cittato"
+     }
+    ]
+   },
+   {
+    "label": "§25",
+    "cells": [
+     {
+      "text": "being apart from the three robes for one night",
+      "pali": "Ekarattaṃ ticīvarena vippavasantassa"
+     },
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "many bhikkhus",
+      "pali": "Sambahule bhikkhū ārabbha"
+     },
+     {
+      "text": "one laying down, one supplementary laying down",
+      "pali": "Ekā paññatti, ekā anupaññatti"
+     },
+     {
+      "text": "two: from body and speech, not mind; or from body, speech and mind"
+     }
+    ]
+   },
+   {
+    "label": "§26",
+    "cells": [
+     {
+      "text": "accepting out-of-season robe-cloth and letting a month pass",
+      "pali": "Akālacīvaraṃ paṭiggahetvā māsaṃ atikkāmentassa"
+     },
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "many bhikkhus",
+      "pali": "Sambahule bhikkhū ārabbha"
+     },
+     {
+      "text": "one laying down, one supplementary laying down",
+      "pali": "Ekā paññatti, ekā anupaññatti"
+     },
+     {
+      "text": "two: from body and speech, not mind; or from body, speech and mind"
+     }
+    ]
+   },
+   {
+    "label": "§27",
+    "cells": [
+     {
+      "text": "having an old robe washed by an unrelated bhikkhunī",
+      "pali": "aññātikāya bhikkhuniyā purāṇacīvaraṃ dhovāpentassa"
+     },
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "Venerable Udāyī",
+      "pali": "Āyasmantaṃ udāyiṃ ārabbha"
+     },
+     {
+      "text": "one laying down",
+      "pali": "Ekā paññatti"
+     },
+     {
+      "text": "six",
+      "pali": "chahi samuṭṭhānehi samuṭṭhāti"
+     }
+    ]
+   },
+   {
+    "label": "§28",
+    "cells": [
+     {
+      "text": "accepting a robe from the hand of an unrelated bhikkhunī",
+      "pali": "bhikkhuniyā hatthato cīvaraṃ paṭiggaṇhantassa"
+     },
+     {
+      "text": "Rājagaha",
+      "pali": "Rājagahe paññattaṃ"
+     },
+     {
+      "text": "Venerable Udāyī",
+      "pali": "Āyasmantaṃ udāyiṃ ārabbha"
+     },
+     {
+      "text": "one laying down, one supplementary laying down",
+      "pali": "Ekā paññatti ekā anupaññatti"
+     },
+     {
+      "text": "six"
+     }
+    ]
+   },
+   {
+    "label": "§29",
+    "cells": [
+     {
+      "text": "asking an unrelated householder or householder's wife for a robe",
+      "pali": "gahapatiṃ vā gahapatāniṃ vā cīvaraṃ viññāpentassa"
+     },
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "Venerable Upananda the Sakyan son",
+      "pali": "Āyasmantaṃ upanandaṃ sakyaputtaṃ ārabbha"
+     },
+     {
+      "text": "one laying down, one supplementary laying down",
+      "pali": "Ekā paññatti ekā anupaññatti"
+     },
+     {
+      "text": "six"
+     }
+    ]
+   },
+   {
+    "label": "§30",
+    "cells": [
+     {
+      "text": "asking such a person for robe-cloth beyond that",
+      "pali": "tatuttari cīvaraṃ viññāpentassa"
+     },
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "the group of six bhikkhus",
+      "pali": "Chabbaggiye bhikkhū ārabbha"
+     },
+     {
+      "text": "one laying down",
+      "pali": "Ekā paññatti"
+     },
+     {
+      "text": "six"
+     }
+    ]
+   },
+   {
+    "label": "§31",
+    "cells": [
+     {
+      "text": "not invited beforehand, going to an unrelated householder and proposing a change about the robe",
+      "pali": "aññātakaṃ gahapatikaṃ upasaṅkamitvā cīvare vikappaṃ āpajjantassa"
+     },
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "Venerable Upananda the Sakyan son",
+      "pali": "Āyasmantaṃ upanandaṃ sakyaputtaṃ ārabbha"
+     },
+     {
+      "text": "one laying down",
+      "pali": "Ekā paññatti"
+     },
+     {
+      "text": "six"
+     }
+    ]
+   },
+   {
+    "label": "§32",
+    "cells": [
+     {
+      "text": "the same, going to unrelated householders (plural)",
+      "pali": "aññātake gahapatike upasaṅkamitvā"
+     },
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "Venerable Upananda the Sakyan son",
+      "pali": "Āyasmantaṃ upanandaṃ sakyaputtaṃ ārabbha"
+     },
+     {
+      "text": "one laying down",
+      "pali": "Ekā paññatti"
+     },
+     {
+      "text": "six"
+     }
+    ]
+   },
+   {
+    "label": "§33",
+    "cells": [
+     {
+      "text": "getting a robe by prompting more than three times and standing more than six times",
+      "pali": "Atirekatikkhattuṃ codanāya atirekachakkhattuṃ ṭhānena"
+     },
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "Venerable Upananda the Sakyan son",
+      "pali": "Āyasmantaṃ upanandaṃ sakyaputtaṃ ārabbha"
+     },
+     {
+      "text": "one laying down",
+      "pali": "Ekā paññatti"
+     },
+     {
+      "text": "six"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Opening formula",
+   "text": "The first rule is introduced as laid down by the Blessed One, who knows and sees (§24).",
+   "pali": "Yaṃ tena bhagavatā jānatā passatā arahatā sammāsambuddhena"
+  },
+  {
+   "step": "Where, whom, what case",
+   "text": "For each rule: the place, the person or group, and the case (§24–33).",
+   "pali": "Kaṃ ārabbhāti"
+  },
+  {
+   "step": "Layings down",
+   "text": "One laying down; a supplementary one for five of the ten (§24–26, 28, 29).",
+   "pali": "Ekā paññatti, ekā anupaññatti"
+  },
+  {
+   "step": "Origins",
+   "text": "Two origins for the first three rules, six for the rest (§24–33).",
+   "pali": "Channaṃ āpattisamuṭṭhānānaṃ chahi samuṭṭhānehi samuṭṭhāti"
+  },
+  {
+   "step": "The rest in short",
+   "text": "Each answer breaks off with “…pe…”; the chapter closes after §33.",
+   "pali": "Kathinavaggo paṭhamo"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "atirekacīvara",
+   "meaning": "extra robe; surplus robe-cloth"
+  },
+  {
+   "pali": "dasāha",
+   "meaning": "ten days"
+  },
+  {
+   "pali": "vippavasanta",
+   "meaning": "being apart (from); being separated (from)"
+  },
+  {
+   "pali": "ticīvara",
+   "meaning": "the set of three robes"
+  },
+  {
+   "pali": "santaruttara",
+   "meaning": "under robe and upper robe"
+  },
+  {
+   "pali": "akālacīvara",
+   "meaning": "out-of-season robe-cloth"
+  },
+  {
+   "pali": "purāṇacīvara",
+   "meaning": "old robe; used robe"
+  },
+  {
+   "pali": "aññātaka",
+   "meaning": "unrelated; not a relative"
+  },
+  {
+   "pali": "seṭṭhiputta",
+   "meaning": "son of a wealthy man"
+  },
+  {
+   "pali": "appavārita",
+   "meaning": "not invited (to ask)"
+  },
+  {
+   "pali": "vikappa",
+   "meaning": "alteration; change proposed (to the robe)"
+  },
+  {
+   "pali": "codanā",
+   "meaning": "prompting; urging"
+  },
+  {
+   "pali": "anupaññatti",
+   "meaning": "supplementary laying down (of a rule)"
+  },
+  {
+   "pali": "āpattisamuṭṭhāna",
+   "meaning": "origin of an offence"
+  },
+  {
+   "pali": "ārabbha",
+   "meaning": "concerning; with reference to"
+  }
+ ],
+ "inShort": "The Kathina chapter's ten nissaggiya pācittiyas, each placed by the text (eight at Sāvatthī, one at Vesālī, one at Rājagaha), tied to the person and the case that occasioned it, counted by its layings down, and given two origins (the first three) or six (the rest); the further questions are given only in short."
+}

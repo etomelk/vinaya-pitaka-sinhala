@@ -1,0 +1,150 @@
+{
+ "id": "2-g5",
+ "book": "pv",
+ "page": 2,
+ "section": "g5",
+ "paras": [
+  "174",
+  "177"
+ ],
+ "title": "5. Pāṭidesanīyakaṇḍaṃ",
+ "titleEnglish": "Offences in the pāṭidesanīyas and the first three sekhiya chapters",
+ "reviewed": true,
+ "mainIdea": "The four pāṭidesanīya rules carry two offences each: a dukkaṭa on accepting the food with the thought “I will eat”, and a pāṭidesanīya for each mouthful (§174). Then the sekhiya rules of the Parimaṇḍala, Ujjagghika and Khambhakata vaggas, ten each (§175–177): each done out of disrespect carries one offence, a dukkaṭa. The first is asked and answered in full; the rest are printed in short.",
+ "items": [
+  {
+   "text": "Eating food taken with one's own hand from the hand of an unrelated bhikkhunī who has entered among the houses: two offences, dukkaṭa on accepting, pāṭidesanīya for each mouthful.",
+   "pali": "Bhuñjissāmīti paṭiggaṇhāti, āpatti dukkaṭassa; ajjhohāre ajjhohāre āpatti pāṭidesanīyassa",
+   "paras": "174"
+  },
+  {
+   "text": "Eating without stopping a bhikkhunī who is giving directions; eating food taken with one's own hand in families agreed to be in training; and, at a forest lodging, eating food not announced beforehand, taken with one's own hand inside the monastery: two offences each, as before. The four pāṭidesanīyas are finished.",
+   "pali": "Cattāro pāṭidesanīyā niṭṭhitā",
+   "paras": "174"
+  },
+  {
+   "text": "The sekhiyas: out of disrespect, wearing the lower robe hanging down in front or behind: one offence, dukkaṭa. So too the upper robe, and going or sitting in inhabited areas with the body uncovered, playing with hand or foot, looking here and there, or lifting up (ukkhittakāya).",
+   "pali": "Anādariyaṃ paṭicca purato vā pacchato vā olambento nivāsento ekaṃ āpattiṃ āpajjati",
+   "paras": "175"
+  },
+  {
+   "text": "The Ujjagghika vagga: going or sitting in inhabited areas with loud laughter, making a loud noise, swaying the body, swinging the arms, or swaying the head, out of disrespect: a dukkaṭa each.",
+   "pali": "Anādariyaṃ paṭicca ujjagghikāya antaraghare gacchanto",
+   "paras": "176"
+  },
+  {
+   "text": "The Khambhakata vagga: going or sitting in inhabited areas with arms akimbo, or with the head covered; going there on tiptoe; sitting there clasping the knees; receiving almsfood without care, looking here and there, with much curry, or heaped up: a dukkaṭa each.",
+   "pali": "Anādariyaṃ paṭicca thūpīkataṃ piṇḍapātaṃ paṭiggaṇhanto",
+   "paras": "177"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "first offence",
+   "second offence"
+  ],
+  "rows": [
+   {
+    "label": "pāṭidesanīyas (§174)",
+    "cells": [
+     {
+      "text": "dukkaṭa on accepting “I will eat”",
+      "pali": "Bhuñjissāmīti paṭiggaṇhāti, āpatti dukkaṭassa"
+     },
+     {
+      "text": "pāṭidesanīya for each mouthful",
+      "pali": "ajjhohāre ajjhohāre āpatti pāṭidesanīyassa"
+     }
+    ]
+   },
+   {
+    "label": "sekhiyas (§175–177)",
+    "cells": [
+     {
+      "text": "dukkaṭa, out of disrespect",
+      "pali": "ekaṃ āpattiṃ āpajjati. Dukkaṭaṃ"
+     },
+     {
+      "text": "no second offence: one offence only"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Pāṭidesanīyas",
+   "text": "Four rules about food: a dukkaṭa, then a pāṭidesanīya for each mouthful (§174).",
+   "pali": "ajjhohāre ajjhohāre"
+  },
+  {
+   "step": "Out of disrespect",
+   "text": "Each sekhiya done out of disrespect: one offence, dukkaṭa (§175–177).",
+   "pali": "Anādariyaṃ paṭicca"
+  },
+  {
+   "step": "Three vaggas",
+   "text": "Parimaṇḍala, Ujjagghika, Khambhakata, ten rules each (§175–177).",
+   "pali": "Khambhakatavaggo tatiyo"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "antaraghara",
+   "meaning": "inhabited area; among the houses"
+  },
+  {
+   "pali": "vosāsanta",
+   "meaning": "giving directions (how to serve)"
+  },
+  {
+   "pali": "sekkhasammata",
+   "meaning": "agreed to be in training"
+  },
+  {
+   "pali": "āraññaka",
+   "meaning": "in the forest; forest (lodging)"
+  },
+  {
+   "pali": "ajjhārāma",
+   "meaning": "inside the monastery"
+  },
+  {
+   "pali": "anādariya",
+   "meaning": "disrespect; lack of regard"
+  },
+  {
+   "pali": "olambenta",
+   "meaning": "letting hang down"
+  },
+  {
+   "pali": "ujjagghikā",
+   "meaning": "loud laughter"
+  },
+  {
+   "pali": "uccāsadda",
+   "meaning": "loud noise"
+  },
+  {
+   "pali": "khambhakata",
+   "meaning": "with arms akimbo; with hands on hips"
+  },
+  {
+   "pali": "oguṇṭhita",
+   "meaning": "covered (the head)"
+  },
+  {
+   "pali": "ukkuṭikā",
+   "meaning": "(walking) on tiptoe"
+  },
+  {
+   "pali": "pallatthikā",
+   "meaning": "clasping the knees (when sitting)"
+  },
+  {
+   "pali": "thūpīkata",
+   "meaning": "heaped up"
+  }
+ ],
+ "inShort": "The four pāṭidesanīyas carry a dukkaṭa on accepting the food and a pāṭidesanīya for each mouthful; each sekhiya of the first three vaggas, done out of disrespect, carries one offence, a dukkaṭa."
+}

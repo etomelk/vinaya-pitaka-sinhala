@@ -1,0 +1,205 @@
+{
+ "id": "1-g12",
+ "book": "pv",
+ "page": 1,
+ "section": "g12",
+ "paras": [
+  "146",
+  "149"
+ ],
+ "title": "6. Pāṭidesanīyakaṇḍaṃ",
+ "titleEnglish": "The four pāṭidesanīyas",
+ "reviewed": true,
+ "mainIdea": "The questions are put to the four pāṭidesanīyas (§146–149). The first opens with the full form of the question, “that which was laid down by the Blessed One, who knows, who sees, the arahant, the perfectly awakened one”. Each answer gives where the rule was laid down, concerning whom, the case, the layings down, and the origins, which here are two for every rule and are written out; the rest is left in short (…pe…). Two rules arise either from body alone or from body and mind (§146, §148); two either from body and speech or from body, speech and mind (§147, §149). The text closes “The four pāṭidesanīyas are finished” and gives the summary verse.",
+ "items": [
+  {
+   "text": "Eating food taken with one's own hand from the hand of an unrelated bhikkhunī who has entered among the houses: Sāvatthī, a certain bhikkhu, who accepted food from her hand. One laying down. Two origins: either from body, not from speech or mind; or from body and mind, not from speech.",
+   "pali": "aññātikāya bhikkhuniyā antaragharaṃ paviṭṭhāya hatthato āmisaṃ paṭiggahesi",
+   "paras": "146"
+  },
+  {
+   "text": "Eating without stopping a bhikkhunī who is giving directions: Rājagaha, the group of six, who did not stop the bhikkhunīs giving directions. One laying down. Two origins: either from body and speech, not from mind; or from body, speech and mind.",
+   "pali": "Chabbaggiyā bhikkhū bhikkhuniyo vosāsantiyo na nivāresuṃ",
+   "paras": "147"
+  },
+  {
+   "text": "Eating food taken with one's own hand in families agreed on as in training: Sāvatthī, many bhikkhus, who accepted not knowing moderation. One laying down and two supplementary layings down. Two origins: either from body alone, or from body and mind.",
+   "pali": "Sambahulā bhikkhū na mattaṃ jānitvā paṭiggahesuṃ",
+   "paras": "148"
+  },
+  {
+   "text": "In forest lodgings, eating food not announced beforehand, taken with one's own hand inside the monastery: among the Sakyans, many bhikkhus, who did not report that thieves were living in the monastery. One laying down and one supplementary. Two origins: either from body and speech, or from body, speech and mind.",
+   "pali": "Sambahulā bhikkhū ārāme core paṭivasante nārocesuṃ",
+   "paras": "149"
+  },
+  {
+   "text": "The close: “The four pāṭidesanīyas are finished,” and the summary verse naming them (unrelated, directing, in training, forest) ends “the four pāṭidesanīyas, made known by the Perfectly Awakened One.”",
+   "pali": "Pāṭidesanīyā cattāro, sambuddhena",
+   "paras": "149"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Where laid down",
+   "Concerning whom",
+   "Laying down",
+   "Origins"
+  ],
+  "rows": [
+   {
+    "label": "§146 unrelated bhikkhunī",
+    "cells": [
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "a certain bhikkhu",
+      "pali": "Aññataraṃ bhikkhuṃ ārabbha"
+     },
+     {
+      "text": "one"
+     },
+     {
+      "text": "body; body and mind",
+      "pali": "siyā kāyato samuṭṭhāti, na vācato na cittato"
+     }
+    ]
+   },
+   {
+    "label": "§147 directing",
+    "cells": [
+     {
+      "text": "Rājagaha",
+      "pali": "Rājagahe paññattaṃ"
+     },
+     {
+      "text": "the group of six",
+      "pali": "Chabbaggiye bhikkhū ārabbha"
+     },
+     {
+      "text": "one"
+     },
+     {
+      "text": "body and speech; body, speech and mind",
+      "pali": "siyā kāyato ca vācato ca samuṭṭhāti, na cittato"
+     }
+    ]
+   },
+   {
+    "label": "§148 families in training",
+    "cells": [
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "many bhikkhus",
+      "pali": "Sambahule bhikkhū ārabbha"
+     },
+     {
+      "text": "one, two supplementary"
+     },
+     {
+      "text": "body; body and mind",
+      "pali": "siyā kāyato ca cittato ca samuṭṭhāti, na vācato"
+     }
+    ]
+   },
+   {
+    "label": "§149 forest lodgings",
+    "cells": [
+     {
+      "text": "among the Sakyans",
+      "pali": "Sakkesu paññattaṃ"
+     },
+     {
+      "text": "many bhikkhus",
+      "pali": "Sambahule bhikkhū ārabbha"
+     },
+     {
+      "text": "one, one supplementary"
+     },
+     {
+      "text": "body and speech; body, speech and mind",
+      "pali": "siyā kāyato ca vācato ca cittato ca samuṭṭhāti"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "The full question",
+   "text": "The first rule is asked in full: laid down by the Blessed One, who knows and sees (§146).",
+   "pali": "Yaṃ tena bhagavatā jānatā passatā arahatā sammāsambuddhena"
+  },
+  {
+   "step": "Where, whom, what case",
+   "text": "Sāvatthī, Rājagaha or among the Sakyans; a certain bhikkhu, the group of six, many bhikkhus.",
+   "pali": "Sakkesu paññattaṃ"
+  },
+  {
+   "step": "Laying down",
+   "text": "One each, with supplementary ones for the third and fourth rules (§148–149).",
+   "pali": "Ekā paññatti, ekā anupaññatti"
+  },
+  {
+   "step": "Two origins",
+   "text": "Each rule's two origins written out, with body in every one.",
+   "pali": "dvīhi samuṭṭhānehi samuṭṭhāti"
+  },
+  {
+   "step": "The close",
+   "text": "The four pāṭidesanīyas finished, with their summary verse (§149).",
+   "pali": "Cattāro pāṭidesanīyā niṭṭhitā"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "pāṭidesanīya",
+   "meaning": "(an offence) to be acknowledged"
+  },
+  {
+   "pali": "aññātaka",
+   "meaning": "unrelated"
+  },
+  {
+   "pali": "antaraghara",
+   "meaning": "among the houses; inhabited area"
+  },
+  {
+   "pali": "āmisa",
+   "meaning": "food"
+  },
+  {
+   "pali": "vosāsanta",
+   "meaning": "giving directions"
+  },
+  {
+   "pali": "sekkhasammata",
+   "meaning": "agreed on as in training"
+  },
+  {
+   "pali": "āraññaka",
+   "meaning": "of the forest"
+  },
+  {
+   "pali": "senāsana",
+   "meaning": "lodging"
+  },
+  {
+   "pali": "ajjhārāma",
+   "meaning": "inside the monastery"
+  },
+  {
+   "pali": "cora",
+   "meaning": "thief"
+  },
+  {
+   "pali": "sammāsambuddha",
+   "meaning": "the perfectly awakened one"
+  }
+ ],
+ "inShort": "The four pāṭidesanīyas, all on eating food: where, concerning whom and on what case each was laid down, its layings down, and its two origins, written out; then the summary verse."
+}

@@ -1,0 +1,404 @@
+{
+ "id": "1-g5",
+ "book": "pv",
+ "page": 1,
+ "section": "g5",
+ "paras": [
+  "34",
+  "43"
+ ],
+ "title": "2. Kosiyavaggo",
+ "titleEnglish": "The nissaggiyas: the Kosiya chapter",
+ "reviewed": true,
+ "mainIdea": "The second ten nissaggiya pācittiyas, the Kosiya chapter (§34–43): five rules on having rugs (santhata) made, two on rams' wool, and three on money and trade. Of each the text says where it was laid down, concerning whom, on what case, how many layings down, and from how many of the six origins it arises; the further questions are given only in short (…pe…). Six of the ten were laid down at Sāvatthī, one each at Āḷavī, Vesālī, Rājagaha and among the Sakyans. Only §37 has a supplementary laying down; only §39 arises from two origins, all the others from six.",
+ "items": [
+  {
+   "text": "Having a rug made mixed with silk: at Āḷavī, concerning the group of six, who went to the silk-makers and said, “Friends, cook many silkworms; give to us too; we too want to make a rug mixed with silk.” One laying down; six origins.",
+   "pali": "bahū, āvuso, kosakārake pacatha",
+   "paras": "34"
+  },
+  {
+   "text": "Having a rug made of pure black rams' wool: at Vesālī, concerning the group of six, who did so. One laying down; six origins.",
+   "pali": "Vesāliyaṃ paññattaṃ",
+   "paras": "35"
+  },
+  {
+   "text": "Having a new rug made without taking a portion of white and a portion of brown wool: at Sāvatthī, concerning the group of six, who took only a little white at the edge and had a rug of pure black rams' wool made just the same. One laying down; six origins.",
+   "pali": "thokaññeva odātaṃ ante",
+   "paras": "36"
+  },
+  {
+   "text": "Having a rug made every year: at Sāvatthī, concerning many bhikkhus, who did so. One laying down and one supplementary laying down; six origins.",
+   "pali": "Sambahulā bhikkhū anuvassaṃ santhataṃ kārāpesuṃ",
+   "paras": "37"
+  },
+  {
+   "text": "Having a new sitting rug made without taking a sugata span from around the old rug: at Sāvatthī, concerning many bhikkhus, who discarded their rugs and undertook the forest-dweller's practice, the alms-food eater's practice and the rag-robe wearer's practice. One laying down; six origins.",
+   "pali": "santhatāni ujjhitvā āraññikaṅgaṃ piṇḍapātikaṅgaṃ paṃsukūlikaṅgaṃ samādiyiṃsu",
+   "paras": "38"
+  },
+  {
+   "text": "Accepting rams' wool and carrying it beyond three yojanas: at Sāvatthī, concerning a certain bhikkhu, who did so. One laying down. Two origins: from body, not from speech or mind; or from body and mind, not from speech.",
+   "pali": "siyā kāyato ca cittato ca samuṭṭhāti, na vācato",
+   "paras": "39"
+  },
+  {
+   "text": "Having rams' wool washed by an unrelated bhikkhunī: laid down among the Sakyans, concerning the group of six, who had unrelated bhikkhunīs wash rams' wool. One laying down; six origins.",
+   "pali": "aññātikāhi bhikkhunīhi eḷakalomāni dhovāpesuṃ",
+   "paras": "40"
+  },
+  {
+   "text": "Accepting money: at Rājagaha, concerning Venerable Upananda the Sakyan son, who accepted money. One laying down; six origins.",
+   "pali": "Āyasmā upanando sakyaputto rūpiyaṃ paṭiggahesi",
+   "paras": "41"
+  },
+  {
+   "text": "Engaging in various kinds of dealing in money: at Sāvatthī, concerning the group of six, who did so. One laying down; six origins.",
+   "pali": "rūpiyasaṃvohāraṃ samāpajjiṃsu",
+   "paras": "42"
+  },
+  {
+   "text": "Engaging in various kinds of buying and selling: at Sāvatthī, concerning Upananda, who engaged in buying and selling with a wanderer. One laying down; six origins. The chapter closes: “The Kosiya chapter, the second.”",
+   "pali": "paribbājakena saddhiṃ kayavikkayaṃ samāpajji",
+   "paras": "43"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Rule",
+   "Where laid down",
+   "Concerning whom",
+   "Laying down",
+   "Origins"
+  ],
+  "rows": [
+   {
+    "label": "§34",
+    "cells": [
+     {
+      "text": "having a rug made mixed with silk",
+      "pali": "Kosiyamissakaṃ santhataṃ kārāpentassa"
+     },
+     {
+      "text": "Āḷavī",
+      "pali": "Āḷaviyaṃ paññattaṃ"
+     },
+     {
+      "text": "the group of six bhikkhus",
+      "pali": "Chabbaggiye bhikkhū ārabbha"
+     },
+     {
+      "text": "one laying down",
+      "pali": "Ekā paññatti"
+     },
+     {
+      "text": "six",
+      "pali": "chahi samuṭṭhānehi samuṭṭhāti"
+     }
+    ]
+   },
+   {
+    "label": "§35",
+    "cells": [
+     {
+      "text": "having a rug made of pure black rams' wool",
+      "pali": "Suddhakāḷakānaṃ eḷakalomānaṃ santhataṃ kārāpentassa"
+     },
+     {
+      "text": "Vesālī",
+      "pali": "Vesāliyaṃ paññattaṃ"
+     },
+     {
+      "text": "the group of six bhikkhus",
+      "pali": "Chabbaggiye bhikkhū ārabbha"
+     },
+     {
+      "text": "one laying down",
+      "pali": "Ekā paññatti"
+     },
+     {
+      "text": "six"
+     }
+    ]
+   },
+   {
+    "label": "§36",
+    "cells": [
+     {
+      "text": "having a new rug made without taking a portion of white and a portion of brown",
+      "pali": "Anādiyitvā tulaṃ odātānaṃ tulaṃ gocariyānaṃ"
+     },
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "the group of six bhikkhus",
+      "pali": "Chabbaggiye bhikkhū ārabbha"
+     },
+     {
+      "text": "one laying down",
+      "pali": "Ekā paññatti"
+     },
+     {
+      "text": "six"
+     }
+    ]
+   },
+   {
+    "label": "§37",
+    "cells": [
+     {
+      "text": "having a rug made every year",
+      "pali": "Anuvassaṃ santhataṃ kārāpentassa"
+     },
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "many bhikkhus",
+      "pali": "Sambahule bhikkhū ārabbha"
+     },
+     {
+      "text": "one laying down, one supplementary laying down",
+      "pali": "Ekā paññatti, ekā anupaññatti"
+     },
+     {
+      "text": "six"
+     }
+    ]
+   },
+   {
+    "label": "§38",
+    "cells": [
+     {
+      "text": "having a new sitting rug made without taking a sugata span from around the old rug",
+      "pali": "purāṇasanthatassa sāmantā sugatavidatthiṃ"
+     },
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "many bhikkhus",
+      "pali": "Sambahule bhikkhū ārabbha"
+     },
+     {
+      "text": "one laying down",
+      "pali": "Ekā paññatti"
+     },
+     {
+      "text": "six"
+     }
+    ]
+   },
+   {
+    "label": "§39",
+    "cells": [
+     {
+      "text": "accepting rams' wool and carrying it beyond three yojanas",
+      "pali": "Eḷakalomāni paṭiggahetvā tiyojanaṃ atikkāmentassa"
+     },
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "a certain bhikkhu",
+      "pali": "Aññataraṃ bhikkhuṃ ārabbha"
+     },
+     {
+      "text": "one laying down",
+      "pali": "Ekā paññatti"
+     },
+     {
+      "text": "two: from body, not speech, not mind; or from body and mind, not speech",
+      "pali": "siyā kāyato samuṭṭhāti, na vācato na cittato"
+     }
+    ]
+   },
+   {
+    "label": "§40",
+    "cells": [
+     {
+      "text": "having rams' wool washed by an unrelated bhikkhunī",
+      "pali": "bhikkhuniyā eḷakalomāni dhovāpentassa"
+     },
+     {
+      "text": "among the Sakyans",
+      "pali": "Sakkesu paññattaṃ"
+     },
+     {
+      "text": "the group of six bhikkhus",
+      "pali": "Chabbaggiye bhikkhū ārabbha"
+     },
+     {
+      "text": "one laying down",
+      "pali": "Ekā paññatti"
+     },
+     {
+      "text": "six"
+     }
+    ]
+   },
+   {
+    "label": "§41",
+    "cells": [
+     {
+      "text": "accepting money",
+      "pali": "Rūpiyaṃ paṭiggaṇhantassa"
+     },
+     {
+      "text": "Rājagaha",
+      "pali": "Rājagahe paññattaṃ"
+     },
+     {
+      "text": "Venerable Upananda the Sakyan son",
+      "pali": "Āyasmantaṃ upanandaṃ sakyaputtaṃ ārabbha"
+     },
+     {
+      "text": "one laying down",
+      "pali": "Ekā paññatti"
+     },
+     {
+      "text": "six"
+     }
+    ]
+   },
+   {
+    "label": "§42",
+    "cells": [
+     {
+      "text": "engaging in various kinds of dealing in money",
+      "pali": "Nānappakārakaṃ rūpiyasaṃvohāraṃ samāpajjantassa"
+     },
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "the group of six bhikkhus",
+      "pali": "Chabbaggiye bhikkhū ārabbha"
+     },
+     {
+      "text": "one laying down",
+      "pali": "Ekā paññatti"
+     },
+     {
+      "text": "six"
+     }
+    ]
+   },
+   {
+    "label": "§43",
+    "cells": [
+     {
+      "text": "engaging in various kinds of buying and selling",
+      "pali": "Nānappakārakaṃ kayavikkayaṃ samāpajjantassa"
+     },
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "Venerable Upananda the Sakyan son",
+      "pali": "Āyasmantaṃ upanandaṃ sakyaputtaṃ ārabbha"
+     },
+     {
+      "text": "one laying down",
+      "pali": "Ekā paññatti"
+     },
+     {
+      "text": "six"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Rugs",
+   "text": "Five rules on having rugs made: silk, black wool, the portions, every year, the sitting rug (§34–38).",
+   "pali": "santhataṃ kārāpentassa"
+  },
+  {
+   "step": "Rams' wool",
+   "text": "Carrying it beyond three yojanas; having it washed by an unrelated bhikkhunī (§39–40).",
+   "pali": "Eḷakalomāni paṭiggahetvā"
+  },
+  {
+   "step": "Money and trade",
+   "text": "Accepting money, dealing in money, buying and selling (§41–43).",
+   "pali": "Rūpiyaṃ paṭiggaṇhantassa"
+  },
+  {
+   "step": "The answers",
+   "text": "Place, person, case, layings down, origins; the rest in short (§34–43).",
+   "pali": "Channaṃ āpattisamuṭṭhānānaṃ"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "santhata",
+   "meaning": "(felt) rug"
+  },
+  {
+   "pali": "kosiyakāraka",
+   "meaning": "silk-maker"
+  },
+  {
+   "pali": "kosakāraka",
+   "meaning": "silkworm"
+  },
+  {
+   "pali": "eḷakaloma",
+   "meaning": "rams' wool"
+  },
+  {
+   "pali": "suddhakāḷaka",
+   "meaning": "pure black"
+  },
+  {
+   "pali": "odāta",
+   "meaning": "white"
+  },
+  {
+   "pali": "gocariya",
+   "meaning": "brown; tawny"
+  },
+  {
+   "pali": "tulā",
+   "meaning": "portion; measure"
+  },
+  {
+   "pali": "anuvassaṃ",
+   "meaning": "every year"
+  },
+  {
+   "pali": "nisīdanasanthata",
+   "meaning": "sitting rug"
+  },
+  {
+   "pali": "sugatavidatthi",
+   "meaning": "a sugata span (a measure of length)"
+  },
+  {
+   "pali": "tiyojana",
+   "meaning": "three yojanas"
+  },
+  {
+   "pali": "rūpiya",
+   "meaning": "money; silver"
+  },
+  {
+   "pali": "rūpiyasaṃvohāra",
+   "meaning": "dealing in money"
+  },
+  {
+   "pali": "kayavikkaya",
+   "meaning": "buying and selling"
+  }
+ ],
+ "inShort": "The Kosiya chapter's ten nissaggiya pācittiyas, on rugs, rams' wool, money and trade, each placed (six at Sāvatthī, one each at Āḷavī, Vesālī, Rājagaha and among the Sakyans), tied to its person and case, and given six origins, except the rams' wool carried beyond three yojanas (§39), which has two."
+}

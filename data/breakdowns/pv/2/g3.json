@@ -1,0 +1,102 @@
+{
+ "id": "2-g3",
+ "book": "pv",
+ "page": 2,
+ "section": "g3",
+ "paras": ["165", "168"],
+ "title": "1. Musāvādavaggo",
+ "titleEnglish": "Offences in the pācittiyas: the first four chapters",
+ "reviewed": true,
+ "mainIdea": "The pācittiya rules of the Musāvāda, Bhūtagāma, Ovāda and Bhojana vaggas (§165–168), ten each, with the offences one falls into. Deliberate lying carries five offences, from pārājika to pācittiya (§165); insulting and slander carry a pācittiya towards one fully ordained and a dukkaṭa towards one who is not; every other rule carries two, a dukkaṭa first and then the pācittiya, the text naming the moment the pācittiya falls.",
+ "items": [
+  {
+   "text": "Telling a deliberate lie: five offences. Claiming a superhuman state that is not there with evil wishes, pārājika; charging a bhikkhu with a pārājika without ground, saṅghādisesa; “the bhikkhu who lives in your dwelling is an arahant”, thullaccaya if understood, dukkaṭa if not; in the deliberate lie, pācittiya.",
+   "pali": "Sampajānamusāvādaṃ bhāsanto pañca āpattiyo āpajjati",
+   "paras": "165"
+  },
+  {
+   "text": "Insulting and slander: to one fully ordained, pācittiya; to one not fully ordained, dukkaṭa.",
+   "pali": "Upasampannaṃ omasati, āpatti pācittiyassa; anupasampannaṃ omasati, āpatti dukkaṭassa",
+   "paras": "165"
+  },
+  {
+   "text": "Where the act repeats, the pācittiya falls for each part: for each word in teaching the Dhamma word by word to one not fully ordained, or to a woman beyond five or six sentences; for each blow in digging the earth.",
+   "pali": "pade pade āpatti pācittiyassa",
+   "paras": "165"
+  },
+  {
+   "text": "The rest of the Musāvāda vagga: lying down with one not fully ordained beyond two or three nights, or with a woman (a pācittiya when lain down); telling a true superhuman state, or a bhikkhu's grave offence, to one not fully ordained (when told). In the effort, dukkaṭa.",
+   "pali": "Nipajjati, payoge dukkaṭaṃ; nipanne āpatti pācittiyassa",
+   "paras": "165"
+  },
+  {
+   "text": "Felling plant life, for each blow; evading by talking of something else, dukkaṭa before the charge of evasion is laid, pācittiya after.",
+   "pali": "Anāropite aññavādake aññenaññaṃ paṭicarati, āpatti dukkaṭassa",
+   "paras": "166"
+  },
+  {
+   "text": "Leaving without putting away the Saṅgha's furniture set out in the open, or bedding set out in the Saṅgha's dwelling, without asking: dukkaṭa when the first foot crosses a clod's throw, or the enclosure; pācittiya with the second.",
+   "pali": "Paṭhamaṃ pādaṃ leḍḍupātaṃ atikkāmeti, āpatti dukkaṭassa",
+   "paras": "166"
+  },
+  {
+   "text": "The other Bhūtagāma rules (making others complain of a bhikkhu, encroaching on a bhikkhu who came first, throwing a bhikkhu out, sitting on a bed with detachable legs on an upper floor, laying more than two or three courses, sprinkling water with living beings in it): a dukkaṭa in the effort, a pācittiya when it is done.",
+   "pali": "Bhūtagāmavaggo dutiyo",
+   "paras": "166"
+  },
+  {
+   "text": "The Ovāda vagga: exhorting bhikkhunīs unappointed, after sunset, or at their quarters; saying the bhikkhus exhort them for gain; giving a robe to, or sewing one for, an unrelated bhikkhunī (for each stitch); travelling or boarding a boat with a bhikkhunī by arrangement; knowingly eating almsfood procured through a bhikkhunī (dukkaṭa on accepting “I will eat”, pācittiya for each mouthful); sitting alone with a bhikkhunī in private.",
+   "pali": "ārāpathe ārāpathe āpatti pācittiyassa",
+   "paras": "167"
+  },
+  {
+   "text": "The Bhojana vagga: most rules have a dukkaṭa on accepting with the thought “I will eat” and a pācittiya for each mouthful; accepting more than two or three bowlfuls of cakes, a pācittiya when taken; urging a bhikkhu who has finished and refused to eat, a pācittiya at the end of his meal.",
+   "pali": "bhojanapariyosāne āpatti pācittiyassa",
+   "paras": "168"
+  }
+ ],
+ "compare": {
+  "columns": ["dukkaṭa", "pācittiya"],
+  "rows": [
+   {"label": "teaching word by word (§165)", "cells": [
+    {"text": "in the effort", "pali": "Vāceti, payoge dukkaṭaṃ"},
+    {"text": "for each word", "pali": "pade pade"}]},
+   {"label": "digging the earth (§165)", "cells": [
+    {"text": "in the effort", "pali": "Khaṇati, payoge dukkaṭaṃ"},
+    {"text": "for each blow", "pali": "pahāre pahāre"}]},
+   {"label": "furniture in the open (§166)", "cells": [
+    {"text": "first foot over a clod's throw", "pali": "Paṭhamaṃ pādaṃ leḍḍupātaṃ"},
+    {"text": "second foot", "pali": "dutiyaṃ pādaṃ atikkāmeti"}]},
+   {"label": "sewing for a bhikkhunī (§167)", "cells": [
+    {"text": "in the effort", "pali": "Sibbeti, payoge dukkaṭaṃ"},
+    {"text": "for each stitch", "pali": "ārāpathe ārāpathe"}]},
+   {"label": "eating (§168)", "cells": [
+    {"text": "accepting “I will eat”", "pali": "Bhuñjissāmīti paṭiggaṇhāti"},
+    {"text": "for each mouthful", "pali": "ajjhohāre ajjhohāre"}]}
+  ]
+ },
+ "flow": [
+  {"step": "Lying", "text": "Five offences, from pārājika to pācittiya (§165).", "pali": "pañca āpattiyo"},
+  {"step": "Two offences", "text": "Every other rule: a dukkaṭa, then the pācittiya (§165–168).", "pali": "dve āpattiyo āpajjati"},
+  {"step": "The moment", "text": "The pācittiya falls when done, or for each word, blow, stitch or mouthful (§165–168).", "pali": "ajjhohāre ajjhohāre āpatti pācittiyassa"},
+  {"step": "Four vaggas", "text": "Musāvāda, Bhūtagāma, Ovāda, Bhojana (§165–168).", "pali": "Bhojanavaggo catuttho"}
+ ],
+ "glossary": [
+  {"pali": "sampajānamusāvāda", "meaning": "deliberate lie"},
+  {"pali": "omasati", "meaning": "insults; abuses"},
+  {"pali": "pesuñña", "meaning": "slander; malicious talk"},
+  {"pali": "padaso", "meaning": "word by word"},
+  {"pali": "sahaseyyā", "meaning": "lying down together; sharing a sleeping place"},
+  {"pali": "bhūtagāma", "meaning": "plant life; vegetation"},
+  {"pali": "aññavādaka", "meaning": "(charge of) evasive talk"},
+  {"pali": "leḍḍupāta", "meaning": "a clod's throw (as a distance)"},
+  {"pali": "anupakhajja", "meaning": "encroaching; intruding"},
+  {"pali": "sappāṇaka", "meaning": "with living beings (in it)"},
+  {"pali": "ārāpatha", "meaning": "stitch (lit. path of the needle)"},
+  {"pali": "paripācita", "meaning": "procured; arranged (through someone)"},
+  {"pali": "ajjhohāra", "meaning": "swallowing; mouthful"},
+  {"pali": "anatiritta", "meaning": "not left over"},
+  {"pali": "sannidhikāraka", "meaning": "stored up"}
+ ],
+ "inShort": "In the first four pācittiya vaggas the deliberate lie carries five offences, insulting and slander a pācittiya or a dukkaṭa by whom they are aimed at, and every other rule two: a dukkaṭa first, then the pācittiya when the act is done or for each word, blow, stitch or mouthful."
+}
