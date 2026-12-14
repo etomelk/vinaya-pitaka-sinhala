@@ -707,6 +707,14 @@ below).
   wrong course” and “How one does not go by a wrong course, and what can be made clear” (§379–382, §383–386). The
   Sedamocanagāthā's riddles are given without answers (the text has none); the Upālipañcaka's guides say “Upāli asks”
   and name no answerer. CST-270–275 logged. Next: the maps.
+- **Parivāra (`pv`): finished 2026-12-14** (autopilot): the maps. Master map (`tools/maps_pv.py`, on `maps_mv.py`'s
+  pattern: the 20 pages; the Soḷasamahāvāra's sixteen sections in each Vibhaṅga, by their 32 centred closing lines,
+  names and ordinals asserted; the Katthapaññattivāras' printed answers "kattha paññattanti/paññattoti? <place>
+  paññattaṃ/paññatto." counted by place (page 1: 160; page 3 §201–227: 129) beside the Gāthāsaṅgaṇika's stated
+  numbers (9 §335, 350 in seven cities; not counted against each other); how each chapter closes (closing lines,
+  summary-verse headings, centred section closings); the 103 guides one by one). Mind map: 20 branches, 103 leaves, no
+  lines (seven kaṇḍa, vagga and vāra names on two or three of pages 1–3). Independent review: one count wrong (the
+  masculine answers), wordings narrowed. **All six books are built.** Next: the Extras (`AUTOPILOT.md`).
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -877,8 +885,8 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
 1. The owner merges `autopilot` into `main` when he wants its pages published (the whole Bhikkhunīvibhaṅga is
    ready: 15 pages, 125 guides, three maps; so are the Pācittiyapāḷi's bhikkhus' part: 12 pages, 109 guides, three maps,
    the Pārājikapāḷi: 22 pages, 109 guides, three maps, the Cūḷavagga: 14 pages, 150 guides, three maps, and the
-   Mahāvagga: 12 pages, 144 guides, three maps).
+   Mahāvagga: 12 pages, 144 guides, three maps, and the Parivāra: 20 pages, 103 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
    all 12 pages with guides and maps (finished 2026-12-08); the Pārājikapāḷi (`prj`) is finished (2026-12-09); the Cūḷavagga (`cv`) is finished (2026-12-09); the
-   Mahāvagga (`mv`) is finished (2026-12-14); the Parivāra (`pv`): text of all 20 pages done (2026-12-14), hand-written parts of all 20 pages done (2026-12-14), guides of all 20 pages done (2026-12-14, 103 guides), next the maps.
+   Mahāvagga (`mv`) is finished (2026-12-14); the Parivāra (`pv`): text of all 20 pages done (2026-12-14), hand-written parts of all 20 pages done (2026-12-14), guides of all 20 pages done (2026-12-14, 103 guides), maps done: the Parivāra is finished (2026-12-14), so all six books are built; next the Extras (source-error and sync tools, search).
 3. Source errors waiting: CST-001–275, TLK-001–009.

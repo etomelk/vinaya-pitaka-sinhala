@@ -108,6 +108,8 @@ BOOKS = {
     # (the Antarapeyyāla with the Samathabheda, a title inside it)
     'pv': _b(6, 6, 'Parivāra', 'Parivārapāḷi', 'vin02m4',
              ['vp-pv.json', 'vp-pv-2.json', 'vp-pv-5.json', 'vp-pv-14.json'], 20, cst_a='vin02a4', parivara=True, built=list(range(1, 21)),
+             maps=[('master-map.html', 'master map'), ('mind-map.html', 'mind map'),
+                   ('abhidhamma-map.html', 'map of the notes')],
              plan=[('titles', 1, 1, 2), ('titles', 1, 3, 17), ('titles', 1, 18, 20)]
                   + [('chapter', k) for k in range(2, 19)],
              # Buddha Jayanthi (read 2026-12-14): the book's heading "පරිවාරපාළි" of level 5; the two vibhaṅgas'

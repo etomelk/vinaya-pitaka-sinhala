@@ -4336,3 +4336,46 @@ horizontal overflow.
 **For the owner.** Nothing to decide. When the maps (next run) are done, the whole Vinaya Piṭaka is built.
 
 **Next.** `pv`, maps: `tools/maps_pv.py` (master map) and the mind map (103 leaves), then the plan's `status` `done`.
+
+## 2026-12-14, Parivāra (`pv`): maps; the book is finished
+
+**Sources.** `bash tools/setup.sh --dpd`: tipitaka-xml 5cca802, tipitaka.lk aa811db, pitaka.lk-archive 59271ad (as the
+last run); the text data of bhi, pct, prj, cv, mv and pv regenerated: **no change**.
+
+**Built.** `tools/maps_pv.py` (on `maps_mv.py`'s pattern) and `python3 tools/gen_maps.py pv`: the master map, the mind
+map and the map of the notes; `BOOKS['pv']['maps']` set, the book's pages and contents page rebuilt.
+Master map: the 20 pages (part, §, headings, guides, words; 215 headings, 61,293 words); **the sixteen sections**: the
+32 centred closing lines "<name>vāro niṭṭhito <ordinal>." of the bhikkhus' and bhikkhunīs' eight vāras and eight
+paccayavāras, each name and ordinal asserted in order (the bhikkhus' first closes "Mahāvibhaṅge katthapaññattivāro
+niṭṭhito." in page 1's closing block; "Saṅgahita-" / "Saṅgaha-" as printed; 2 §187 "Ime aṭṭha vārā sajjhāyamaggena
+likhitā."); **where the rules were laid down**: the Katthapaññattivāras' printed answers counted by place (page 1: 160;
+page 3 §201–227: 129; the paccayavāras' answers not counted), beside the numbers the Gāthāsaṅgaṇika's verse states
+(9 §335: 10, 21, 294, 6, 8, 8, 3 = 350 "aḍḍhuḍḍhasatāni"; the verse's own tally of 56 in six cities asserted), not
+counted against each other; **how each chapter closes**: each closing block's closing lines, the summary-verse headings
+(“Tassuddānaṃ –”, “Tesaṃ vaggānaṃ uddānaṃ”) and the centred lines closing a section inside, per page; page 8's
+"mahāvaggassa saṅgaho"; the book's "Parivāro niṭṭhito." and "Parivārapāḷi niṭṭhitā."; the 103 guides one by one. Every
+count in `EXPECT`. Mind map: 20 branches, 103 leaves, no lines (seven headings stand on two or three of pages 1–3:
+kaṇḍa and vagga names the Soḷasamahāvāra goes through again, and "Vipattivāro"; `check_shared`). Map of the notes:
+80 links (2 same words, 73 close, 5 reading).
+
+**Independent review** (a fresh agent, `docs/REVIEW_BRIEF.md`; every point read by the lead): **one count wrong**: the
+answers pattern missed the masculine "… kattha paññattoti? Sāvatthiyaṃ paññatto." of the saṅghādisesas and aniyatas
+(page 1 145 → 160, page 3 → 129), and page 3's column had mixed in the paccaya Katthapaññattivāra (§247–248): now the
+two Katthapaññattivāras only (`KPV`), unanswered opening questions asserted (3, 2). Wordings changed: the first vāra
+asks more than "where" (about whom, on what matter, and further questions); "seven cities" ("sattasu nagaresu"); the
+verse's own 56 + 294 = 350 cited; both spellings of the vaggas' summary heading; page 8's verse "whose items are found
+on pages 1–8", with what it names; the mind map's note ("divided mostly at the edition's own headings", "Vipattivāro"
+named); the "18 chapters" tile asserted.
+
+**Checks.** `check_site` BAD 0 (121 pages). `plant_test --pages=pv:1,pv:16`: **20 of 20** caught. Playwright, the three maps
+at 1280 and 390 px (and the mind map's full-screen view): no horizontal overflow.
+
+**No new source errors.**
+
+**For the owner.** **The Parivāra is finished, and with it all six books of the Vinaya Piṭaka** (bhi, pct, prj, cv, mv,
+pv: 95 pages with guides and maps). `autopilot` can be merged into `main`. Reading taken: `AUTOPILOT.md` still lists
+the Extras (source-error tool, monthly sync tool, search) after the last set, so the autopilot goes on with them and
+sets `done` after them.
+
+**Next.** Extras part 1: `tools/source_errors.py` and `tools/sync_sources.py` (ported from the Khuddaka site; the prompt
+for a monthly sync task written into the log).
