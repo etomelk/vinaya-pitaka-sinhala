@@ -4379,3 +4379,50 @@ sets `done` after them.
 
 **Next.** Extras part 1: `tools/source_errors.py` and `tools/sync_sources.py` (ported from the Khuddaka site; the prompt
 for a monthly sync task written into the log).
+
+## 2026-12-14, Extras, part 1: the source-error and source-sync tools
+
+**Sources.** `bash tools/setup.sh --dpd`: tipitaka-xml **3c1f432** (new since the last run, 5cca802: a change in
+`e0807n`, not a file this site reads), tipitaka.lk aa811db, pitaka.lk-archive 59271ad; the text data of bhi, pct, prj,
+cv, mv and pv regenerated: **no change**.
+
+**Built.**
+- `tools/source_errors.py` (ported from the Khuddaka site; `list`, `report tipitaka.lk|cst`, `mark`, `check`, `add`):
+  this site's two logs only (no de Zoysa), a bare CST file name read under `tipitaka-xml/romn` (UTF-16 XML as it stands),
+  a tipitaka.lk path from the clone's root. `check` finds all 9 TLK and 275 CST check texts again. It first reported
+  **CST-013** as "probably fixed": read, it is not: the entry's check text “Dhammikonāma” was taken from the flattened
+  text, while the XML has `<hi rend="bold">Dhammiko</hi>nāma` (the missing space still stands; the page shows it as
+  given). The check text is now the XML as it stands (count 1); nothing else in the entry changed. `add` and `mark`
+  tried on a copy of the log (restored).
+- `tools/sync_sources.py --bjt=…` (ported from the Khuddaka site, without `--plk`): regenerates every built page's text
+  data (`gen_text`, one process per book), rebuilds the pages, contents and home page (`build_site`), every book's maps
+  (`gen_maps`), `ux_nav`, `credit_link`; diffs the data page by page and row by row (CST, Buddha Jayanthi with its Pāli,
+  closing lines, the aligner's report; likeness and edge numbers left out); runs `check_site` and `source_errors.py
+  check`; exit 0 nothing changed (report printed, no file), 10 changed (SYNC_REPORT.md), 1 failed.
+  **Tested:** from this run's sources, exit 0 in 4 min 23 s and `git status` clean (only the new file); with one word
+  planted in the tipitaka.lk clone (`vp-pct-2.json`, “දණමඬලෙන්” → “දණමඩලෙන්” in Bhikkhunīvibhaṅga §659), exit 10 and the
+  report named exactly that place (“Bhikkhunīvibhaṅga · vagga-1.html · row §659”, the word), 0 problems (check_site BAD 0
+  on the rebuilt page); the clone and the repository restored afterwards.
+
+**Prompt for the monthly sync task** (not created: the owner creates it if he wants it; it should run on `main` once
+`autopilot` is merged):
+
+  > Monthly source sync of the Vinaya Piṭaka site (GitHub etomelk/vinaya-pitaka-sinhala; Netlify publishes `main` at
+  > vinaya-pitaka.netlify.app). Attach the repository with push access (add_repo) and clone it; stay on `main`. Run
+  > `bash tools/setup.sh --dpd` (it prints `BJT=…` and an `export CST_ROMN=…` line: run the export), then
+  > `python3 tools/sync_sources.py --bjt=<BJT>`. Exit 0: nothing changed upstream; stop without committing and without
+  > notifying. Exit 10 or 1: create a branch `sync-YYYY-MM` (this month), commit everything the sync changed together
+  > with SYNC_REPORT.md, push that branch (never `main`, never force), and notify the owner with the report's first
+  > lines (how many places changed, any problem). If a page could not be regenerated (exit 1: a source re-divided its
+  > paragraphs, or the aligner flags a row not yet read), do not edit tools/tr_spec.py or the text: say which page and
+  > why. Pāli and Sinhala stay verbatim; source errors are logged, never fixed or reported.
+
+**Checks.** `check_site` BAD 0 (121 pages); `plant_test --pages=pv:20` **11 of 11** caught (the footnote plant skipped:
+the Parivāra's Sinhala has no footnote). No page changed in this run.
+
+**No new source errors.** (CST-013's check text corrected, as above.)
+
+**English parts:** none in this run, so no review.
+
+**Next.** Extras part 2: search (`tools/gen_search.py`, `site/search.html`, the Khuddaka site's, with this site's one
+translation), then `status` `done`.

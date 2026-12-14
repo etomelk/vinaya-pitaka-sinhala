@@ -10,11 +10,9 @@
  ],
  "book": null,
  "step": "extras",
- "part": 1,
+ "part": 2,
  "next_pages": [],
  "status": "running",
- "note": "2026-12-14: extras part 1 in progress: tools/source_errors.py ported (CST-013 check text now the raw XML form); next tools/sync_sources.py.",
- "lock": {
-  "since": "2026-12-14T17:42:15Z"
- }
+ "note": "2026-12-14: extras part 1 done (tools/source_errors.py, tools/sync_sources.py; the monthly-sync prompt in AUTOPILOT_LOG.md). Next: extras part 2, search (tools/gen_search.py, site/search.html, the Khuddaka site's), then status done.",
+ "lock": null
 }
