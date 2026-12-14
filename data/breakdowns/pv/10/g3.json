@@ -1,0 +1,82 @@
+{
+ "id": "10-g3",
+ "book": "pv",
+ "page": 10,
+ "section": "g3",
+ "paras": ["348", "351"],
+ "title": "5. Adhikaraṇādhippāyo",
+ "titleEnglish": "The intention, question and answer, and the mixed",
+ "reviewed": true,
+ "mainIdea": "(§348–351) Does one legal issue become another? No, but because of each the other three arise; the text defines each and shows the chain: the Saṅgha disputes, disputing one accuses, accusing one falls into an offence, and for that offence the Saṅgha does an act. Then a question on whether sammukhāvinaya goes with each of the other six settlements, its answer, and the statement that sammukhāvinaya and each of the others are mixed and cannot be told apart.",
+ "items": [
+  {
+   "text": "The legal issue arising from dispute does not become the issue from accusation, offence or duties; yet because of it those arise. The same is said of each of the four in turn.",
+   "pali": "api ca, vivādādhikaraṇapaccayā hoti anuvādādhikaraṇaṃ",
+   "paras": "348"
+  },
+  {
+   "text": "The legal issue arising from dispute: bhikkhus dispute whether something is Dhamma or not Dhamma, or whether an offence is grave (duṭṭhulla) or not; the quarrelling, contention, wrangling, dispute, differing views, contrary views, heated talk and strife (medhaka) there is called that legal issue.",
+   "pali": "Idha bhikkhū vivadanti – dhammoti vā adhammoti vā",
+   "paras": "348"
+  },
+  {
+   "text": "The legal issue arising from accusation: bhikkhus accuse a bhikkhu of failure in virtue, conduct, view or livelihood; the accusing, charging and lending support to it is called that legal issue.",
+   "pali": "Idha bhikkhū bhikkhuṃ anuvadanti sīlavipattiyā vā ācāravipattiyā vā diṭṭhivipattiyā vā ājīvavipattiyā vā",
+   "paras": "348"
+  },
+  {
+   "text": "The legal issue arising from offence: the five classes of offence, and the seven classes of offence.",
+   "pali": "Pañcapi āpattikkhandhā āpattādhikaraṇaṃ, sattapi āpattikkhandhā āpattādhikaraṇaṃ",
+   "paras": "348"
+  },
+  {
+   "text": "The legal issue arising from duties: whatever is the Saṅgha's business, what is to be done, the act by consultation (apalokana), the act by motion (ñatti), the act by motion and one announcement, the act by motion and three announcements.",
+   "pali": "Yā saṅghassa kiccayatā karaṇīyatā apalokanakammaṃ ñattikammaṃ",
+   "paras": "348"
+  },
+  {
+   "text": "The chain, the same for each starting point: about the legal issue the Saṅgha disputes (from dispute); disputing, one accuses (from accusation); accusing, one falls into an offence (from offence); for that offence the Saṅgha does an act (from duties).",
+   "pali": "Tāya āpattiyā saṅgho kammaṃ karoti kiccādhikaraṇaṃ",
+   "paras": "348"
+  },
+  {
+   "text": "The questions: where there is sativinaya, is there sammukhāvinaya, and where there is sammukhāvinaya, is there sativinaya? And so for amūḷhavinaya, paṭiññātakaraṇa, yebhuyyasikā, tassapāpiyasikā and tiṇavatthāraka.",
+   "pali": "Yattha sativinayo tattha sammukhāvinayo",
+   "paras": "349"
+  },
+  {
+   "text": "The answers: when a legal issue is settled by sammukhāvinaya and sativinaya, where the one is the other is, and none of the other five is there; and so, in short, for each pair down to sammukhāvinaya and tiṇavatthāraka.",
+   "pali": "na tattha amūḷhavinayo, na tattha paṭiññātakaraṇaṃ",
+   "paras": "350"
+  },
+  {
+   "text": "Are sammukhāvinaya and sativinaya (and each of the others with sammukhāvinaya) mixed or unmixed, and can a difference be shown by separating them again and again? They are mixed, not unmixed, and no difference can be shown by separating them.",
+   "pali": "ime dhammā saṃsaṭṭhā, no visaṃsaṭṭhā",
+   "paras": "351"
+  }
+ ],
+ "flow": [
+  {"step": "Not the same", "text": "No legal issue becomes another, but each gives rise to the other three (§348).", "pali": "Vivādādhikaraṇaṃ na hoti anuvādādhikaraṇaṃ"},
+  {"step": "The chain", "text": "Dispute, accusation, offence, act of the Saṅgha (§348).", "pali": "Vivadamāno anuvadati anuvādādhikaraṇaṃ"},
+  {"step": "Question", "text": "Sammukhāvinaya with each of the other six settlements (§349).", "pali": "Yattha sammukhāvinayo tattha tiṇavatthārako"},
+  {"step": "Answer", "text": "Each pair goes together, without the other five (§350).", "pali": "adhikaraṇaṃ vūpasammati"},
+  {"step": "Mixed", "text": "Mixed, and not to be told apart (§351).", "pali": "na ca labbhā imesaṃ dhammānaṃ vinibbhujitvā vinibbhujitvā nānākaraṇaṃ paññāpetuṃ"}
+ ],
+ "glossary": [
+  {"pali": "vivadati", "meaning": "disputes; argues; quarrels"},
+  {"pali": "anuvadati", "meaning": "blames; accuses"},
+  {"pali": "bhaṇḍana", "meaning": "quarrelling; conflict"},
+  {"pali": "kalaha", "meaning": "quarrel; dispute"},
+  {"pali": "vipaccatā", "meaning": "heated speech; quarrelsome talk"},
+  {"pali": "anubalappadāna", "meaning": "lending support (to an accusation)"},
+  {"pali": "kiccayatā", "meaning": "business; what is to be done"},
+  {"pali": "apalokanakamma", "meaning": "act by consultation"},
+  {"pali": "ñatticatutthakamma", "meaning": "act of motion and three announcements"},
+  {"pali": "vūpasammati", "meaning": "is settled; subsides"},
+  {"pali": "saṃsaṭṭha", "meaning": "mixed; joined together"},
+  {"pali": "visaṃsaṭṭha", "meaning": "unmixed; separate"},
+  {"pali": "vinibbhujitvā", "meaning": "having separated; having distinguished"},
+  {"pali": "nānākaraṇa", "meaning": "difference; distinction"}
+ ],
+ "inShort": "No legal issue is another, but each gives rise to the rest: the Saṅgha disputes, the disputant accuses, the accuser falls into an offence, and the Saṅgha acts on it. Sammukhāvinaya goes with each of the other six settlements, without the other five, and the two are mixed and cannot be told apart."
+}

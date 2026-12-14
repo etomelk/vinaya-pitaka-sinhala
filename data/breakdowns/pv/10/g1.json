@@ -1,0 +1,100 @@
+{
+ "id": "10-g1",
+ "book": "pv",
+ "page": 10,
+ "section": "g1",
+ "paras": ["340", "343"],
+ "title": "1. Ukkoṭanabhedādi",
+ "titleEnglish": "Reopening, the source and the root of legal issues",
+ "reviewed": true,
+ "mainIdea": "Questions and answers on the four legal issues (§340–343): how many reopenings each has and how many settlements one who reopens each of them reopens; the twelve reopenings, the ten ways reopening comes about, the four factors of one who reopens, and the four persons who fall into an offence by reopening; the source of each legal issue; and the thirty-three roots and thirty-three origins of the four.",
+ "items": [
+  {
+   "text": "The four legal issues: the legal issue arising from dispute, from accusation, from offence and from duties.",
+   "pali": "Vivādādhikaraṇaṃ, anuvādādhikaraṇaṃ, āpattādhikaraṇaṃ, kiccādhikaraṇaṃ",
+   "paras": "340"
+  },
+  {
+   "text": "The text says the four have ten reopenings: two for the legal issue arising from dispute, four for that from accusation, three for that from offence, one for that from duties.",
+   "pali": "Imesaṃ catunnaṃ adhikaraṇānaṃ dasa ukkoṭā",
+   "paras": "340"
+  },
+  {
+   "text": "One who reopens the legal issue arising from dispute reopens two settlements; from accusation, four; from offence, three; from duties, one.",
+   "pali": "Vivādādhikaraṇaṃ ukkoṭento dve samathe ukkoṭeti",
+   "paras": "340"
+  },
+  {
+   "text": "Asked again, the text answers: twelve reopenings; reopening comes about in ten ways; a person with four factors reopens a legal issue; four persons fall into an offence by reopening a legal issue.",
+   "pali": "Dvādasa ukkoṭā. Dasahākārehi ukkoṭanaṃ pasavati",
+   "paras": "341"
+  },
+  {
+   "text": "The twelve reopenings: an act not done, badly done, to be done again; (an issue) not closed, badly closed, to be closed again; not decided, badly decided, to be decided again; not settled, badly settled, to be settled again.",
+   "pali": "Akataṃ kammaṃ, dukkaṭaṃ kammaṃ, puna kātabbaṃ kammaṃ",
+   "paras": "341"
+  },
+  {
+   "text": "The ten ways: one reopens a legal issue arisen right there, or one arisen there and settled; one on the way, or one settled on the way; one gone there, or one gone there and settled; and one reopens a sativinaya, an amūḷhavinaya, a tassapāpiyasikā or a tiṇavatthāraka.",
+   "pali": "Tattha jātakaṃ adhikaraṇaṃ ukkoṭeti",
+   "paras": "341"
+  },
+  {
+   "text": "The four factors: one reopens a legal issue going the wrong way through desire, through hatred, through delusion, through fear.",
+   "pali": "Chandāgatiṃ gacchanto adhikaraṇaṃ ukkoṭeti",
+   "paras": "341"
+  },
+  {
+   "text": "The four persons: one ordained that same day, a newcomer, the one who did the act (kāraka) and one who gave his consent; each who reopens commits the pācittiya for reopening.",
+   "pali": "Tadahupasampanno ukkoṭeti ukkoṭanakaṃ pācittiyaṃ",
+   "paras": "341"
+  },
+  {
+   "text": "Asked what each legal issue has as its source, origin, birth, production, make-up and origination, the text answers first with the issue itself: the legal issue arising from dispute has dispute as its source, and so on for the four (that from duties has “kiccaya”); asked again, it answers “cause” (hetu), and asked again “condition” (paccaya), the middle two issues in short.",
+   "pali": "Vivādādhikaraṇaṃ vivādanidānaṃ vivādasamudayaṃ",
+   "paras": "342"
+  },
+  {
+   "text": "The text says the four have thirty-three roots: twelve for the legal issue arising from dispute, fourteen for that from accusation, six for that from offence, and one for that from duties, the Saṅgha.",
+   "pali": "kiccādhikaraṇassa ekaṃ mūlaṃ, saṅgho",
+   "paras": "343"
+  },
+  {
+   "text": "And thirty-three origins: for dispute the eighteen grounds of schism; for accusation the four failures; for offence the seven classes of offence; for duties the four acts.",
+   "pali": "Vivādādhikaraṇassa aṭṭhārasabhedakaravatthūni samuṭṭhānā",
+   "paras": "343"
+  }
+ ],
+ "compare": {
+  "columns": ["roots", "origins"],
+  "rows": [
+   {"label": "from dispute (§343)", "cells": [{"text": "twelve", "pali": "Vivādādhikaraṇassa dvādasa mūlāni"}, {"text": "the eighteen grounds of schism", "pali": "aṭṭhārasabhedakaravatthūni samuṭṭhānā"}]},
+   {"label": "from accusation (§343)", "cells": [{"text": "fourteen", "pali": "anuvādādhikaraṇassa cuddasa mūlāni"}, {"text": "the four failures", "pali": "catasso vipattiyo samuṭṭhānā"}]},
+   {"label": "from offence (§343)", "cells": [{"text": "six", "pali": "āpattādhikaraṇassa cha mūlāni"}, {"text": "the seven classes of offence", "pali": "sattāpattikkhandhā samuṭṭhānā"}]},
+   {"label": "from duties (§343)", "cells": [{"text": "one, the Saṅgha", "pali": "ekaṃ mūlaṃ, saṅgho"}, {"text": "the four acts", "pali": "cattāri kammāni samuṭṭhānā"}]}
+  ]
+ },
+ "flow": [
+  {"step": "Four issues", "text": "Dispute, accusation, offence, duties; ten reopenings among them (§340).", "pali": "imāni cattāri adhikaraṇāni"},
+  {"step": "Reopening", "text": "Twelve reopenings, ten ways, four factors, four persons with a pācittiya (§341).", "pali": "ukkoṭanakaṃ pācittiyaṃ"},
+  {"step": "Source", "text": "Each issue has itself, a cause and a condition as its source (§342).", "pali": "paccayanidānaṃ, paccayasamudayaṃ"},
+  {"step": "Roots and origins", "text": "Thirty-three roots and thirty-three origins (§343).", "pali": "tettiṃsa mūlāni, tettiṃsa samuṭṭhānā"}
+ ],
+ "glossary": [
+  {"pali": "ukkoṭa", "meaning": "re-opening (of a legal question already settled)"},
+  {"pali": "ukkoṭeti", "meaning": "(of a legal case) re-opens"},
+  {"pali": "ukkoṭana", "meaning": "re-opening a closed legal case"},
+  {"pali": "anihata", "meaning": "not settled; not closed; not put to rest"},
+  {"pali": "duvinicchita", "meaning": "badly decided; poorly judged"},
+  {"pali": "avūpasanta", "meaning": "not settled; not calmed"},
+  {"pali": "antarāmagge", "meaning": "along the road; on the way"},
+  {"pali": "chandāgati", "meaning": "going the wrong way through desire"},
+  {"pali": "bhayāgati", "meaning": "going the wrong way through fear"},
+  {"pali": "tadahupasampanna", "meaning": "ordained on that very day"},
+  {"pali": "āgantuka", "meaning": "newcomer; visitor"},
+  {"pali": "chandadāyaka", "meaning": "one who gives consent (by proxy)"},
+  {"pali": "kiṃnidāna", "meaning": "what is the source?"},
+  {"pali": "mūla", "meaning": "(of a legal action) root; beginning"}
+ ],
+ "inShort": "The four legal issues are taken by their reopenings (ten, then twelve), the ten ways and four factors of reopening, the four persons who commit a pācittiya by reopening, their source (the issue itself, a cause, a condition), and their thirty-three roots and thirty-three origins."
+}

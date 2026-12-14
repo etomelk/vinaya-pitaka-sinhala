@@ -1,0 +1,95 @@
+{
+ "id": "5-g5",
+ "book": "pv",
+ "page": 5,
+ "section": "g5",
+ "paras": ["283", "287"],
+ "title": "3. Āpattisamuṭṭhānagāthā",
+ "titleEnglish": "Verses on the origins of offences, and offences because of failure",
+ "reviewed": true,
+ "mainIdea": "Verses (§283) ask, for each of the six origins of offences (body; speech; body and speech; body and mind; speech and mind; body, speech and mind), how many offences originate from it, and answer five, four, five, six, six and six. Then the section on failure as condition (§284–287) asks how many offences one falls into because of failure in virtue, in conduct, in view and in livelihood, names them, and puts them through the same questions: which failures they belong to, which classes of offence include them, from how many origins they originate, which legal issue they are, and by how many settlements they are settled.",
+ "items": [
+  {
+   "text": "The verses: “The origins of the bodily kind have been declared by the one of endless vision, who works for the world's welfare, who sees distinctions: how many offences originate from it? I ask you, tell me, you who are skilled in the analysis.” The answer for the bodily origin: five.",
+   "pali": "Āpattiyo tena samuṭṭhitā pañca",
+   "paras": "283"
+  },
+  {
+   "text": "The same question and answer for the other origins: from speech, four; from body and speech, five; from body and mind, six; from speech and mind, six; from body, speech and mind, six. The verses on the origins of offences close, the third section.",
+   "pali": "Āpattisamuṭṭhānagāthā niṭṭhitā tatiyā",
+   "paras": "283"
+  },
+  {
+   "text": "Because of failure in virtue (sīlavipatti), four offences: a bhikkhunī knowingly conceals a pārājika matter, pārājika; a bhikkhunī in doubt conceals it, thullaccaya; a bhikkhu conceals a saṅghādisesa, pācittiya; one conceals one's own grave (duṭṭhulla) offence, dukkaṭa.",
+   "pali": "bhikkhunī jānaṃ pārājikaṃ dhammaṃ paṭicchādeti, āpatti pārājikassa",
+   "paras": "284"
+  },
+  {
+   "text": "These four belong to two failures, virtue and conduct; they are included in four classes (pārājika, thullaccaya, pācittiya, dukkaṭa); they originate from one origin, body, speech and mind; they are the legal issue from offences (āpattādhikaraṇa); they are settled by three settlements: by sammukhāvinaya with paṭiññātakaraṇa, or by sammukhāvinaya with tiṇavatthāraka. The same legal issue and settlements are given in each of §284–287.",
+   "pali": "siyā sammukhāvinayena ca paṭiññātakaraṇena ca, siyā sammukhāvinayena ca tiṇavatthārakena ca",
+   "paras": "284"
+  },
+  {
+   "text": "Because of failure in conduct (ācāravipatti), one offence: concealing a failure in conduct, dukkaṭa. It belongs to the one failure in conduct, the class of dukkaṭa, and originates from body, speech and mind.",
+   "pali": "Ācāravipattiṃ paṭicchādeti, āpatti dukkaṭassa",
+   "paras": "285"
+  },
+  {
+   "text": "Because of failure in view (diṭṭhivipatti), two offences: one who does not give up an evil view when admonished up to the third time has a dukkaṭa at the motion and a pācittiya at the end of the announcement (kammavācāpariyosāne). They belong to failure in conduct, the classes of pācittiya and dukkaṭa, and originate from body, speech and mind.",
+   "pali": "Pāpikāya diṭṭhiyā yāvatatiyaṃ samanubhāsanāya na paṭinissajjati",
+   "paras": "286"
+  },
+  {
+   "text": "Because of failure in livelihood (ājīvavipatti), six offences, each “for the sake of livelihood”: with evil wishes, claiming a superhuman state that is not there, pārājika; acting as go-between (sañcaritta), saṅghādisesa; saying “the bhikkhu who lives in your dwelling is an arahant”, thullaccaya when it is understood (paṭivijānantassa).",
+   "pali": "ājīvahetu ājīvakāraṇā sañcarittaṃ samāpajjati, āpatti saṅghādisesassa",
+   "paras": "287"
+  },
+  {
+   "text": "Further: a bhikkhu who has fine foods asked for for himself and eats them, pācittiya; a bhikkhunī who does so, pāṭidesanīya; one not ill who has curry or rice asked for for himself and eats it, dukkaṭa. The six belong to the failures in virtue and conduct, are included in six classes, and originate from all six origins. The section on failure as condition closes as the fourth.",
+   "pali": "sūpaṃ vā odanaṃ vā agilāno attano atthāya viññāpetvā bhuñjati, āpatti dukkaṭassa",
+   "paras": "287"
+  }
+ ],
+ "compare": {
+  "columns": ["Offences, as the text says", "Origins"],
+  "rows": [
+   {"label": "failure in virtue (§284)", "cells": [
+    {"text": "four", "pali": "Sīlavipattipaccayā catasso āpattiyo āpajjati"},
+    {"text": "one: body, speech and mind", "pali": "kāyato ca vācato ca cittato ca samuṭṭhanti"}]},
+   {"label": "failure in conduct (§285)", "cells": [
+    {"text": "one", "pali": "Ācāravipattipaccayā ekaṃ āpattiṃ āpajjati"},
+    {"text": "one: body, speech and mind", "pali": "kāyato ca vācato ca cittato ca samuṭṭhāti"}]},
+   {"label": "failure in view (§286)", "cells": [
+    {"text": "two", "pali": "Diṭṭhivipattipaccayā dve āpattiyo āpajjati"},
+    {"text": "one: body, speech and mind", "pali": "Channaṃ āpattisamuṭṭhānānaṃ ekena samuṭṭhānena samuṭṭhanti"}]},
+   {"label": "failure in livelihood (§287)", "cells": [
+    {"text": "six", "pali": "Ājīvavipattipaccayā cha āpattiyo āpajjati"},
+    {"text": "all six", "pali": "Channaṃ āpattisamuṭṭhānānaṃ chahi samuṭṭhānehi samuṭṭhanti"}]}
+  ]
+ },
+ "flow": [
+  {"step": "The verses", "text": "How many offences originate from each of the six origins: five, four, five, six, six, six (§283).", "pali": "Pucchāmi taṃ brūhi vibhaṅgakovida"},
+  {"step": "Virtue and conduct", "text": "Four offences because of failure in virtue, one because of failure in conduct, all about concealing (§284–285).", "pali": "Ācāravipattipaccayā ekaṃ āpattiṃ āpajjati"},
+  {"step": "View", "text": "Two offences for not giving up an evil view when admonished (§286).", "pali": "Diṭṭhivipattipaccayā dve āpattiyo āpajjati"},
+  {"step": "Livelihood", "text": "Six offences done for the sake of livelihood, one in each of six classes (§287).", "pali": "Ājīvavipattipaccayā cha āpattiyo āpajjati"},
+  {"step": "The same answers", "text": "Each set is the legal issue from offences, settled by three settlements (§284–287).", "pali": "Vipattipaccayavāro niṭṭhito catuttho"}
+ ],
+ "glossary": [
+  {"pali": "samuṭṭhāna", "meaning": "origin; origination"},
+  {"pali": "vibhaṅgakovida", "meaning": "skilled in the analysis (of the Vinaya rules)"},
+  {"pali": "anantadassī", "meaning": "of endless vision"},
+  {"pali": "vivekadassī", "meaning": "who sees with discrimination; who examines distinctions"},
+  {"pali": "sīlavipatti", "meaning": "failure in virtue"},
+  {"pali": "ācāravipatti", "meaning": "failure in conduct"},
+  {"pali": "paṭicchādeti", "meaning": "conceals; hides"},
+  {"pali": "vematika", "meaning": "in doubt; unsure"},
+  {"pali": "āpattikkhandha", "meaning": "class of offences"},
+  {"pali": "samanubhāsanā", "meaning": "admonition"},
+  {"pali": "paṭinissajjati", "meaning": "gives up; relinquishes"},
+  {"pali": "ñatti", "meaning": "motion (in a formal act)"},
+  {"pali": "kammavācā", "meaning": "announcement; proclamation (in a formal act)"},
+  {"pali": "ājīvahetu", "meaning": "for the sake of livelihood"},
+  {"pali": "paṇītabhojana", "meaning": "fine food"}
+ ],
+ "inShort": "From the six origins five, four, five, six, six and six offences originate, as the verses answer. Because of failure in virtue one falls into four offences, in conduct one, in view two, in livelihood six; each set is the legal issue from offences and is settled by three settlements."
+}

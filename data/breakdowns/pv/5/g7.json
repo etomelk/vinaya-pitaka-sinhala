@@ -1,0 +1,103 @@
+{
+ "id": "5-g7",
+ "book": "pv",
+ "page": 5,
+ "section": "g7",
+ "paras": ["292", "296"],
+ "title": "6. Adhikaraṇapariyāyavāro",
+ "titleEnglish": "The legal issues by way of their grounds, roots and ways (Adhikaraṇapariyāyavāra)",
+ "reviewed": true,
+ "mainIdea": "For each of the four legal issues the text asks the same questions (§292): what goes before it, how many places, grounds and bases it has, how many causes, how many roots, in how many ways it comes about, and by how many settlements it is settled. §293–296 answer them issue by issue. Then the seven settlements are named, and the text says that in a manner of speaking, by way of the matter, the seven are ten and the ten are seven: two for the legal issue from dispute, four from accusation, three from offence, one from duties. This is the sixth section, on manners of speaking.",
+ "items": [
+  {
+   "text": "The questions, asked for each of the four legal issues: what goes before it? How many places, grounds, bases? How many causes, how many roots? In how many ways does one dispute (accuse, fall into an offence; in how many ways do duties arise)? By how many settlements is it settled?",
+   "pali": "Vivādādhikaraṇassa – kiṃ pubbaṅgamaṃ? Kati ṭhānāni? Kati vatthūni? Kati bhūmiyo",
+   "paras": "292"
+  },
+  {
+   "text": "For all four legal issues the same six go before: greed, hatred, delusion, non-greed, non-hatred, non-delusion.",
+   "pali": "Lobho pubbaṅgamo, doso pubbaṅgamo, moho pubbaṅgamo, alobho pubbaṅgamo, adoso pubbaṅgamo, amoho pubbaṅgamo",
+   "paras": "293"
+  },
+  {
+   "text": "The legal issue arising from dispute: its places, grounds and bases are the eighteen grounds for causing schism; nine causes (three wholesome, three unwholesome, three indeterminate); twelve roots. One disputes in two ways: with the view that it is Dhamma, or that it is not Dhamma. It is settled by two settlements: sammukhāvinaya and yebhuyyasikā.",
+   "pali": "Dvīhākārehi vivadati – dhammadiṭṭhi vā adhammadiṭṭhi vā",
+   "paras": "293"
+  },
+  {
+   "text": "The legal issue from accusation: its places, grounds and bases are the four failures; nine causes; fourteen roots. One accuses in two ways: on account of the matter or on account of the offence. It is settled by four settlements: sammukhāvinaya, sativinaya, amūḷhavinaya and tassapāpiyasikā.",
+   "pali": "Dvīhākārehi anuvadati – vatthuto vā āpattito vā",
+   "paras": "294"
+  },
+  {
+   "text": "The legal issue from offence: its places, grounds and bases are the seven classes of offence; six causes (three unwholesome, three indeterminate); its roots are the six origins of offences.",
+   "pali": "Kati mūlānīti? Cha āpattisamuṭṭhānāni mūlāni",
+   "paras": "295"
+  },
+  {
+   "text": "One falls into an offence in six ways: by shamelessness, by not knowing, by being overcome by worry, by perceiving what is not allowable as allowable, by perceiving what is allowable as not allowable, by lapse of mindfulness. It is settled by three settlements: by sammukhāvinaya with paṭiññātakaraṇa, or by sammukhāvinaya with tiṇavatthāraka.",
+   "pali": "alajjitā, aññāṇatā, kukkuccapakatatā, akappiye kappiyasaññitā, kappiye akappiyasaññitā, satisammosā",
+   "paras": "295"
+  },
+  {
+   "text": "The legal issue from duties: its places, grounds and bases are the four formal acts; nine causes; one root, the Saṅgha. Duties arise in two ways: by motion or by giving notice (apalokana). It is settled by one settlement, sammukhāvinaya.",
+   "pali": "Ekaṃ mūlaṃ – saṅgho",
+   "paras": "296"
+  },
+  {
+   "text": "The seven settlements: sammukhāvinaya, sativinaya, amūḷhavinaya, paṭiññātakaraṇa, yebhuyyasikā, tassapāpiyasikā, tiṇavatthāraka.",
+   "pali": "Sammukhāvinayo, sativinayo, amūḷhavinayo, paṭiññātakaraṇaṃ, yebhuyyasikā, tassapāpiyasikā, tiṇavatthārako – ime satta samathā",
+   "paras": "296"
+  },
+  {
+   "text": "By way of the matter, in a manner of speaking, the seven settlements are ten and the ten are seven: two for the legal issue from dispute, four from accusation, three from offence, one from duties.",
+   "pali": "Evaṃ ime satta samathā dasa samathā honti, dasa samathā satta samathā honti vatthuvasena pariyāyena",
+   "paras": "296"
+  }
+ ],
+ "compare": {
+  "columns": ["Places, grounds and bases", "Roots", "Settlements"],
+  "rows": [
+   {"label": "from dispute (§293)", "cells": [
+    {"text": "the eighteen grounds for causing schism", "pali": "Aṭṭhārasa bhedakaravatthūni ṭhānāni"},
+    {"text": "twelve", "pali": "Dvādasa mūlāni"},
+    {"text": "two: sammukhāvinaya, yebhuyyasikā", "pali": "sammukhāvinayena ca yebhuyyasikāya ca"}]},
+   {"label": "from accusation (§294)", "cells": [
+    {"text": "the four failures", "pali": "Catasso vipattiyo ṭhānāni"},
+    {"text": "fourteen", "pali": "Cuddasa mūlāni"},
+    {"text": "four", "pali": "Anuvādādhikaraṇaṃ catūhi samathehi sammati"}]},
+   {"label": "from offence (§295)", "cells": [
+    {"text": "the seven classes of offence", "pali": "Satta āpattikkhandhā ṭhānāni"},
+    {"text": "the six origins of offences", "pali": "Cha āpattisamuṭṭhānāni mūlāni"},
+    {"text": "three", "pali": "Āpattādhikaraṇaṃ tīhi samathehi sammati"}]},
+   {"label": "from duties (§296)", "cells": [
+    {"text": "the four formal acts", "pali": "Cattāri kammāni ṭhānāni"},
+    {"text": "one: the Saṅgha", "pali": "Ekaṃ mūlaṃ – saṅgho"},
+    {"text": "one: sammukhāvinaya", "pali": "Kiccādhikaraṇaṃ ekena samathena sammati – sammukhāvinayena"}]}
+  ]
+ },
+ "flow": [
+  {"step": "The questions", "text": "The same questions asked of each of the four legal issues (§292).", "pali": "Anuvādādhikaraṇaṃ katihi samathehi sammati"},
+  {"step": "What goes before", "text": "The same six for all four (§293–296).", "pali": "Lobho pubbaṅgamo"},
+  {"step": "Four answers", "text": "Places, causes, roots, ways and settlements, issue by issue (§293–296).", "pali": "Dvīhākārehi kiccaṃ jāyati – ñattito vā apalokanato vā"},
+  {"step": "Seven settlements", "text": "Named one by one (§296).", "pali": "ime satta samathā"},
+  {"step": "Seven are ten", "text": "Counted by legal issue, 2, 4, 3 and 1 (§296).", "pali": "Pariyāyavāro niṭṭhito chaṭṭho"}
+ ],
+ "glossary": [
+  {"pali": "pubbaṅgama", "meaning": "going before; forerunner"},
+  {"pali": "bhedakaravatthu", "meaning": "ground for causing schism"},
+  {"pali": "kusalahetu", "meaning": "wholesome cause"},
+  {"pali": "akusalahetu", "meaning": "unwholesome cause"},
+  {"pali": "abyākatahetu", "meaning": "indeterminate cause"},
+  {"pali": "dhammadiṭṭhi", "meaning": "view that it is Dhamma"},
+  {"pali": "anuvadati", "meaning": "accuses; blames"},
+  {"pali": "alajjitā", "meaning": "shamelessness"},
+  {"pali": "aññāṇatā", "meaning": "not knowing; ignorance"},
+  {"pali": "kukkuccapakatatā", "meaning": "being overcome by worry"},
+  {"pali": "kappiyasaññitā", "meaning": "perceiving as allowable"},
+  {"pali": "akappiyasaññitā", "meaning": "perceiving as not allowable"},
+  {"pali": "apalokana", "meaning": "(vinaya) obtaining permission; giving notice"},
+  {"pali": "ñatti", "meaning": "motion (in a formal act)"}
+ ],
+ "inShort": "Each legal issue is preceded by greed, hatred, delusion or their opposites; dispute rests on the eighteen grounds for schism, accusation on the four failures, offence on the seven classes, duties on the four formal acts; they are settled by two, four, three and one settlements, so that the seven settlements, counted this way, are ten."
+}

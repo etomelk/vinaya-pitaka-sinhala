@@ -693,6 +693,12 @@ below).
   sādiyati is “consents to a hold on something connected to the body”, pavāritā stays in Pāli, a short origin reference
   is “as in the …” with a `readings` entry only where page 1 writes that rule's origins out; page 4 gives each verse's
   count and origins as stated. CST-260–262 logged. Next: pages 5–6.
+- **Parivāra (`pv`): guides, pages 5–10 done 2026-12-14** (autopilot): 29 guides (the Antarapeyyāla's thirteen, the
+  Khandhakapucchāvāra, the Ekuttarikanaya's eight, the Uposathādipucchāvissajjanā, the Gāthāsaṅgaṇika's two, the
+  Adhikaraṇabheda's four; 73 of 103), drafted by seven agents and reviewed by four fresh ones (about 130 changes, most
+  of them counts the text does not state taken out). A guide gives a count only where the text states it; the
+  Ekuttarikanaya's guides give a selection of each number's items. Two part names fitted to their units (page 5 g7,
+  g8). CST-263–269 logged. Next: pages 11–20, then the maps.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -866,5 +872,5 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
    Mahāvagga: 12 pages, 144 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
    all 12 pages with guides and maps (finished 2026-12-08); the Pārājikapāḷi (`prj`) is finished (2026-12-09); the Cūḷavagga (`cv`) is finished (2026-12-09); the
-   Mahāvagga (`mv`) is finished (2026-12-14); the Parivāra (`pv`): text of all 20 pages done (2026-12-14), hand-written parts of all 20 pages done (2026-12-14), guides of pages 1–4 done (2026-12-14), next the guides of pages 5–6.
-3. Source errors waiting: CST-001–262, TLK-001–009.
+   Mahāvagga (`mv`) is finished (2026-12-14); the Parivāra (`pv`): text of all 20 pages done (2026-12-14), hand-written parts of all 20 pages done (2026-12-14), guides of pages 1–10 done (2026-12-14), next the guides of pages 11–20.
+3. Source errors waiting: CST-001–269, TLK-001–009.

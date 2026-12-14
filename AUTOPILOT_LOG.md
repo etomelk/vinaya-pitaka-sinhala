@@ -4238,3 +4238,51 @@ in the questions, “Avassutāya” in the answers). Not logged: §227 “Chabba
 **For the owner.** Nothing to decide.
 
 **Next.** `pv`, guides, part 3: pages 5–6 (14 guides); then 7–10 (15), and so on.
+
+## 2026-12-14 — Parivāra (`pv`): guides, part 3 (pages 5–10)
+
+**Sources.** `bash tools/setup.sh --dpd`: tipitaka-xml 5cca802, tipitaka.lk aa811db, pitaka.lk-archive 59271ad (as the
+last run); the text data of bhi, pct, prj, cv, mv and pv regenerated: **no change**.
+
+**Built.** 29 guides: page 5 g1–g13 (the Antarapeyyāla, §271–319: the Katipucchāvāra, the six origins of offences, the
+failures and legal issues as conditions, the legal issues' grounds, roots and ways, the settlements' common and own,
+discipline and the wholesome, what settles what, what raises and associates), page 6 `g` (the Khandhakapucchāvāra,
+§320), page 7 g1–g8 (the Ekuttarikanaya, §321–331, a selection of each number's items), page 8 `g` (beginning, middle
+and end, and the ten reasons, §332–334), page 9 g1–g2 (the Gāthāsaṅgaṇika, §335–339), page 10 g1–g4 (the
+Adhikaraṇabheda, §340–358). Drafted by seven agents from a Parivāra brief (scratchpad: the general rules of
+`docs/GUIDE_BRIEF.md`, pages 2 and 4's guides as models, stated counts as stated, nothing in short filled in) and
+reviewed by four fresh ones (about 130 changes, nearly all removals of counts the text does not state, or narrowings).
+Reviewers' changes in short: page 5 §272–273 “for the loss, harm and suffering of many people”; the hut cases of
+§276–282 no longer said to be built by one's own begging (§278–279 by others, by arrangement); vematikā “a bhikkhunī in
+doubt” (§284, §290); kammavācāpariyosāne “at the end of the announcement”; §287 the thullaccaya “when it is understood”;
+§310 “each settlement but sammukhāvinaya”; page 7 the fool/wise vinayadhara pairs are eight, not seven (now no number);
+ānantarika kamma “deeds with immediate result”; pādukā dhuvaṭṭhānikā “footwear kept in its place”; page 8 what the text
+gives in short (the acts from tajjanīya to abbhāna, the revocations, the settlements) said to be in short, dummaṅku
+“unrepentant; obstinate”; page 9 the stated 294 (Sāvatthī) and 21 (Rājagaha) given as stated, the Bhaggas' three as the
+verse words them; page 10 §358 the four acts named.
+Read by the lead and settled: two drafted counts the text does not state removed before the review (page 7 g1 “sixty-three”,
+g3 “sixteen statements”); the two `readings` (page 9 g1 the six cities' 7, 8 and 32; g2 §338's “dvīhi catūhi tīhi” for
+the dispute, accusation and offence issues) reworded from “usually read” to “our reading”, kept; two part names fitted
+to their units in `data/divisions/pv.json` and the guides (page 5 g7 “The legal issues by way of their grounds, roots
+and ways (Adhikaraṇapariyāyavāra)”, for the drafted “Synonyms … (Samathabheda)”, which is the Antarapeyyāla's own title;
+g8 adds “each a settlement and itself”, §301).
+Left as they are: page 5 g5–g7 name the settlements in Pāli, g8–g13 mostly in English with the Pāli in the glossary
+(both stand in earlier pages' guides too); page 9 g1 does not remark that the lists of Sāvatthī and Rājagaha add up
+otherwise than the stated 294 and 21 (by the drafter's count 284 and about 19); page 7 g6 calls the sets of six
+“first set … seventh” by their place in the text.
+
+**Checks.** Every file `bd_vin.py checkfile` ok; `bd_vin.py check` 0 problems. `check_site` BAD 0 (118 pages).
+`plant_test --pages=pv:5,pv:7`: **20 of 20** caught. Playwright, page 7 with its guides open at 1280 and 390 px: no
+horizontal overflow.
+
+**New source errors** (each counted in the XML, `vin02m4`): CST-263 (§353 “chabbī <pb/> mūlāni” for chabbīsa), CST-264
+(§331 “Ekāda <pb/> puggalā”), CST-265 (§323 “kuladūkako”), CST-266 (§304 “kātuna”), CST-267 (§332 “kiṃ majje”), CST-268
+(§325 “āpattiṃ jānati”), CST-269 (§310 “na <pb/> sammāti”). Not logged (punctuation, a missing “ca”, or not certain):
+§276 “Catutthe”, §282 the stray “Channaṃ āpattisamuṭṭhānānaṃ”, §290 and §297 semicolons, §287 a full stop for “?”, §308
+“tassapāpiyasikā ca”, §312, §319 a missing “ca”, §322 the āsava pair “yo ca kukkuccāyitabbaṃ kukkuccāyati” twice (looks
+like a dropped “na”; to be read against another edition before logging), §325 “kāyato ca vācato ca samuṭṭhanti, cittato”,
+§326 “sīlakkhandhe”, §332 “Sāṭiyaggāhāpakasammutiyo”, §341 a “?” after an answer.
+
+**For the owner.** Nothing to decide.
+
+**Next.** `pv`, guides, part 4: pages 11–20 (30 guides); then the maps.

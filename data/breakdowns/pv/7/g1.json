@@ -1,0 +1,50 @@
+{
+ "id": "7-g1",
+ "book": "pv",
+ "page": 7,
+ "section": "g1",
+ "paras": ["321", "321"],
+ "title": "1. Ekakavāro",
+ "titleEnglish": "The ones",
+ "reviewed": true,
+ "mainIdea": "The ones (§321): a list of single things, each followed by “to be known” (jānitabbā, jānitabbo). Among them: things that cause an offence and do not; offences of many kinds, mostly in contrasting pairs (light and heavy, with and without remainder, to be confessed and not); kinds of rule-making; kinds of persons (the first offender, the accuser and the accused, the suspended and the expelled); and, last, the setting aside. It closes “Ekakaṃ niṭṭhitaṃ” and a summary verse.",
+ "items": [
+  {"text": "Things that cause an offence are to be known; things that do not cause an offence are to be known.", "pali": "Āpattikarā dhammā jānitabbā. Anāpattikarā dhammā jānitabbā", "paras": "321"},
+  {"text": "An offence and no offence; a light offence and a heavy one.", "pali": "Lahukā āpatti jānitabbā. Garukā āpatti jānitabbā", "paras": "321"},
+  {"text": "An offence with remainder and one without remainder; a gross offence and one not gross.", "pali": "Sāvasesā āpatti jānitabbā. Anavasesā āpatti jānitabbā", "paras": "321"},
+  {"text": "An offence that can be remedied and one that cannot; one that goes by confession and one that does not; one that is an obstruction and one that is not.", "pali": "Desanāgāminī āpatti jānitabbā. Adesanāgāminī āpatti jānitabbā", "paras": "321"},
+  {"text": "Offences by the way they arise: from doing, from not doing, and from doing and not doing.", "pali": "Kiriyākiriyato samuṭṭhitā āpatti jānitabbā", "paras": "321"},
+  {"text": "An earlier offence and a later one; an offence confessed that comes into the count and one confessed that does not.", "pali": "Desitā gaṇanūpagā āpatti jānitabbā", "paras": "321"},
+  {"text": "Kinds of rule-making: the laying down, the supplementary laying down, the laying down on what had not yet occurred; the rule for everywhere and for a region; common and not common; for one community and for both.", "pali": "Anuppannapaññatti jānitabbā", "paras": "321"},
+  {"text": "An offence connected with householders and one not; a fixed offence and one not fixed.", "pali": "Gihipaṭisaṃyuttā āpatti jānitabbā", "paras": "321"},
+  {"text": "Persons: the one who did it first and one who did not; one who offends now and then and one who offends often.", "pali": "Adhiccāpattiko puggalo jānitabbo. Abhiṇhāpattiko puggalo jānitabbo", "paras": "321"},
+  {"text": "The accuser and the accused; one who accuses or is accused not in accordance with the Dhamma, and one who accuses or is accused in accordance with it.", "pali": "Dhammacodako puggalo jānitabbo. Dhammacuditako puggalo jānitabbo", "paras": "321"},
+  {"text": "One who is incapable of an offence and one capable; the suspended and the not suspended; the expelled and the not expelled; one of the same communion and one of a different communion.", "pali": "Samānasaṃvāsako puggalo jānitabbo. Asamānasaṃvāsako puggalo jānitabbo", "paras": "321"},
+  {"text": "The last: the setting aside is to be known.", "pali": "Ṭhapanaṃ jānitabbanti", "paras": "321"}
+ ],
+ "flow": [
+  {"step": "Things", "text": "What causes an offence and what does not.", "pali": "Āpattikarā dhammā jānitabbā"},
+  {"step": "Offences", "text": "Offences of many kinds, mostly in pairs.", "pali": "Lahukā āpatti jānitabbā"},
+  {"step": "Rule-making", "text": "The kinds of laying down of rules.", "pali": "Paññatti jānitabbā"},
+  {"step": "Persons", "text": "Kinds of persons, from the first offender to one of a different communion.", "pali": "Ādikaro puggalo jānitabbo"},
+  {"step": "Close", "text": "The setting aside; “the ones are finished”, and the summary verse.", "pali": "Ekakaṃ niṭṭhitaṃ"}
+ ],
+ "glossary": [
+  {"pali": "āpattikara", "meaning": "causing an offence"},
+  {"pali": "lahuka", "meaning": "(of an offence) light"},
+  {"pali": "garuka", "meaning": "(of an offence) heavy; serious"},
+  {"pali": "sāvasesa", "meaning": "(of an offence) with remainder; curable"},
+  {"pali": "duṭṭhulla", "meaning": "(of an offence) gross; serious"},
+  {"pali": "sappaṭikamma", "meaning": "(of an offence) that can be remedied"},
+  {"pali": "antarāyika", "meaning": "obstructive"},
+  {"pali": "gaṇanūpaga", "meaning": "to be counted"},
+  {"pali": "anuppannapaññatti", "meaning": "rule concerning a case not yet occurred"},
+  {"pali": "ekatopaññatti", "meaning": "rule for one community"},
+  {"pali": "ādikara", "meaning": "who does something first"},
+  {"pali": "abhiṇhāpattika", "meaning": "frequently offending"},
+  {"pali": "ukkhittaka", "meaning": "(vinaya) suspended monk"},
+  {"pali": "nāsitaka", "meaning": "expelled monk"},
+  {"pali": "ṭhapana", "meaning": "setting aside; suspending"}
+ ],
+ "inShort": "The ones list things “to be known”: what causes an offence, kinds of offence, kinds of rule-making, kinds of persons, and the setting aside."
+}

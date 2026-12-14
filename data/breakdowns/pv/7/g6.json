@@ -1,0 +1,47 @@
+{
+ "id": "7-g6",
+ "book": "pv",
+ "page": 7,
+ "section": "g6",
+ "paras": ["326", "326"],
+ "title": "6. Chakkavāro",
+ "titleEnglish": "The sixes",
+ "reviewed": true,
+ "mainIdea": "The sixes (§326): sets of six, most only named (six kinds of disrespect and of respect, six roots of dispute, six things to be remembered), and then sets of six factors, each beginning “Chahaṅgehi samannāgatena bhikkhunā upasampādetabbaṃ …”, by which a bhikkhu may give full ordination, give dependence and have a novice attend on him; each set ends with having ten rains or more. The section closes with six illegitimate and six legitimate suspensions of the Pātimokkha, “Chakkaṃ niṭṭhitaṃ” and a summary verse.",
+ "items": [
+  {"text": "Sets only named: six kinds of disrespect, six of respect, six case rulings, six proper courses, six origins of offences, six offences involving cutting; one falls into an offence in six ways; six benefits in a vinayadhara; six “at most”.", "pali": "Cha agāravā. Cha gāravā", "paras": "326"},
+  {"text": "One may be away from the three robes for six nights; six robes, six dyes.", "pali": "Chārattaṃ ticīvarena vippavasitabbaṃ", "paras": "326"},
+  {"text": "Six offences originate from body and mind, not speech; six from speech and mind, not body; six from body, speech and mind.", "pali": "Cha āpattiyo kāyato ca vācato ca cittato ca samuṭṭhanti", "paras": "326"},
+  {"text": "Six formal acts, six roots of dispute, six roots of accusation, six things to be remembered; six spans by the Sugata's span, and six spans across.", "pali": "Cha vivādamūlāni. Cha anuvādamūlāni", "paras": "326"},
+  {"text": "Six ways dependence on the teacher ends; six supplementary rules on bathing, the text going on: one leaves taking an unfinished robe, one leaves having undertaken an unfinished robe.", "pali": "Cha nahāne anupaññattiyo", "paras": "326"},
+  {"text": "First set of six factors: he has the aggregates of virtue, concentration, wisdom, liberation, and the knowledge and vision of liberation of one beyond training, and ten rains or more.", "pali": "asekkhena sīlakkhandhena samannāgato hoti", "paras": "326"},
+  {"text": "Second set: he himself has each of those aggregates and leads another to it, with ten rains or more.", "pali": "paraṃ asekkhe sīlakkhandhe samādapetā", "paras": "326"},
+  {"text": "Third set: he has faith, conscience, shame of wrongdoing, energy aroused, mindfulness established, and ten rains or more. Fourth: he has not failed in virtue, conduct or view, is learned, is wise, and has ten rains or more.", "pali": "saddho hoti, hirimā hoti, ottappī hoti, āraddhavīriyo hoti, upaṭṭhitassati hoti", "paras": "326"},
+  {"text": "Fifth set: he is able to nurse a pupil or co-resident who is sick, or have him nursed; to dispel his discontent or have it dispelled; to dispel remorse that has arisen; he knows offence and knows rising from offence; ten rains or more.", "pali": "uppannaṃ kukkuccaṃ dhammato vinodetuṃ", "paras": "326"},
+  {"text": "Sixth set: he is able to train a pupil in the training of proper conduct and the training basic to the holy life, to guide him in the Abhidhamma and the Abhivinaya, to dislodge a view that has arisen; ten rains or more. Seventh: he knows offence and non-offence, light and heavy offences, has both Pātimokkhas well learned in detail, and ten rains or more.", "pali": "abhidhamme vinetuṃ, abhivinaye vinetuṃ", "paras": "326"},
+  {"text": "Six illegitimate and six legitimate suspensions of the Pātimokkha.", "pali": "Cha adhammikāni pātimokkhaṭṭhapanāni, cha dhammikāni pātimokkhaṭṭhapanānīti", "paras": "326"}
+ ],
+ "flow": [
+  {"step": "Named sets", "text": "Disrespect, respect, rulings, origins, roots of dispute and accusation (§326).", "pali": "Cha sāraṇīyā dhammā"},
+  {"step": "Origins", "text": "Six offences from each combination of body, speech and mind given (§326).", "pali": "Cha āpattiyo vācato ca cittato ca samuṭṭhanti na kāyato"},
+  {"step": "The teacher", "text": "Sets of six factors for giving full ordination and dependence, each with ten rains (§326).", "pali": "nissayo dātabbo sāmaṇero upaṭṭhāpetabbo"},
+  {"step": "Close", "text": "Suspensions of the Pātimokkha; “Chakkaṃ niṭṭhitaṃ” and the summary verse (§326).", "pali": "Chakkaṃ niṭṭhitaṃ"}
+ ],
+ "glossary": [
+  {"pali": "agārava", "meaning": "disrespectful; without esteem"},
+  {"pali": "sāmīci", "meaning": "proper course; proper procedure"},
+  {"pali": "chāratta", "meaning": "six nights"},
+  {"pali": "vippavasitabba", "meaning": "may be apart (from)"},
+  {"pali": "rajana", "meaning": "dye"},
+  {"pali": "vivādamūla", "meaning": "root of dispute"},
+  {"pali": "anuvādamūla", "meaning": "root of accusation"},
+  {"pali": "sugatavidatthi", "meaning": "the Sugata's span (a measure of length)"},
+  {"pali": "vippakatacīvara", "meaning": "unfinished robe"},
+  {"pali": "asekkha", "meaning": "one beyond training"},
+  {"pali": "samādapetar", "meaning": "one who leads (others) to undertake"},
+  {"pali": "vūpakāsetuṃ", "meaning": "to take away; to remove"},
+  {"pali": "abhivinaya", "meaning": "the finer points of discipline"},
+  {"pali": "dasavassa", "meaning": "of ten rains (years)"}
+ ],
+ "inShort": "The sixes name sets of six (disrespect and respect, origins of offences, roots of dispute and accusation) and give sets of six factors by which a bhikkhu of ten rains or more may give full ordination and dependence and have a novice attend on him."
+}

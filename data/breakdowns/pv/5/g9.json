@@ -1,0 +1,196 @@
+{
+ "id": "5-g9",
+ "book": "pv",
+ "page": 5,
+ "section": "g9",
+ "paras": [
+  "302",
+  "305"
+ ],
+ "title": "12. Vinayavāro",
+ "titleEnglish": "Discipline, the wholesome, where and which settlement",
+ "reviewed": true,
+ "mainIdea": "Sections of questions on the seven settlements (§302–305), which the text numbers the twelfth to the fifteenth: whether discipline (vinaya) is each settlement; whether each settlement, and each of the four legal issues, is wholesome, unwholesome or indeterminate; and, for each settlement but settlement in presence, that where it is found settlement in presence is found and none of the other five.",
+ "items": [
+  {
+   "text": "The question: is discipline settlement in presence, and is settlement in presence discipline? So for each of the seven settlements.",
+   "pali": "Vinayo sammukhāvinayo, sammukhāvinayo vinayo?",
+   "paras": "302"
+  },
+  {
+   "text": "The answer: discipline may be settlement in presence, or may not be; settlement in presence is both discipline and settlement in presence. The same is said of yebhuyyasikā, sativinaya, amūḷhavinaya, paṭiññātakaraṇa, tassapāpiyasikā and tiṇavatthāraka. “The section on discipline is finished, the twelfth.”",
+   "pali": "Vinayo siyā sammukhāvinayo siyā na sammukhāvinayo. Sammukhāvinayo vinayo ceva sammukhāvinayo ca",
+   "paras": "302"
+  },
+  {
+   "text": "Settlement in presence may be wholesome or indeterminate; there is no unwholesome settlement in presence.",
+   "pali": "Natthi sammukhāvinayo akusalo",
+   "paras": "303"
+  },
+  {
+   "text": "Each of the other six settlements may be wholesome, unwholesome or indeterminate.",
+   "pali": "Yebhuyyasikā siyā kusalā, siyā akusalā, siyā abyākatā",
+   "paras": "303"
+  },
+  {
+   "text": "The legal issue arising from dispute, from accusation and from duties may each be wholesome, unwholesome or indeterminate; the legal issue arising from offence may be unwholesome or indeterminate, and there is none that is wholesome. “The section on the wholesome is finished, the thirteenth.”",
+   "pali": "Āpattādhikaraṇaṃ siyā akusalaṃ, siyā abyākataṃ. Natthi āpattādhikaraṇaṃ kusalaṃ",
+   "paras": "303"
+  },
+  {
+   "text": "Where: where yebhuyyasikā is found, settlement in presence is found, and where settlement in presence is found, yebhuyyasikā is found; sativinaya, amūḷhavinaya, paṭiññātakaraṇa, tassapāpiyasikā and tiṇavatthāraka are not found there. The same is said of each of the other five, each paired with settlement in presence alone.",
+   "pali": "Yattha yebhuyyasikā labbhati, tattha sammukhāvinayo labbhati",
+   "paras": "304"
+  },
+  {
+   "text": "The pattern is then said again without the verb, for yebhuyyasikā and sativinaya, and the rest in short (…pe…), taking settlement in presence as the root, as far as tiṇavatthāraka; the text calls it a wheel repetition. “The section on where is finished, the fourteenth.”",
+   "pali": "Sammukhāvinayaṃ kātuna mūlaṃ",
+   "paras": "304"
+  },
+  {
+   "text": "Settlement: at the time when a legal issue is settled by settlement in presence and by yebhuyyasikā, where yebhuyyasikā is found settlement in presence is found, and none of the other five. So for sativinaya, amūḷhavinaya, paṭiññātakaraṇa, tassapāpiyasikā and tiṇavatthāraka. “The section on settlement is finished, the fifteenth.”",
+   "pali": "Yasmiṃ samaye sammukhāvinayena ca yebhuyyasikāya ca adhikaraṇaṃ vūpasammati",
+   "paras": "305"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "wholesome",
+   "unwholesome",
+   "indeterminate"
+  ],
+  "rows": [
+   {
+    "label": "settlement in presence (§303)",
+    "cells": [
+     {
+      "text": "may be"
+     },
+     {
+      "text": "never",
+      "pali": "Natthi sammukhāvinayo akusalo"
+     },
+     {
+      "text": "may be"
+     }
+    ]
+   },
+   {
+    "label": "the other six settlements (§303)",
+    "cells": [
+     {
+      "text": "may be"
+     },
+     {
+      "text": "may be"
+     },
+     {
+      "text": "may be"
+     }
+    ]
+   },
+   {
+    "label": "legal issues from dispute, accusation, duties (§303)",
+    "cells": [
+     {
+      "text": "may be"
+     },
+     {
+      "text": "may be"
+     },
+     {
+      "text": "may be"
+     }
+    ]
+   },
+   {
+    "label": "legal issue from offence (§303)",
+    "cells": [
+     {
+      "text": "never",
+      "pali": "Natthi āpattādhikaraṇaṃ kusalaṃ"
+     },
+     {
+      "text": "may be"
+     },
+     {
+      "text": "may be"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Discipline",
+   "text": "Discipline may or may not be a given settlement; each settlement is discipline (§302).",
+   "pali": "Vinayavāro niṭṭhito dvādasamo"
+  },
+  {
+   "step": "The wholesome",
+   "text": "Settlement in presence never unwholesome; the legal issue from offence never wholesome (§303).",
+   "pali": "Kusalavāro niṭṭhito terasamo"
+  },
+  {
+   "step": "Where",
+   "text": "Each settlement goes with settlement in presence and with none of the other five (§304).",
+   "pali": "Yatthavāro niṭṭhito cuddasamo"
+  },
+  {
+   "step": "Settlement",
+   "text": "The same said of the time when a legal issue is settled by two settlements (§305).",
+   "pali": "Samathavāro niṭṭhito pannarasamo"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "vinaya",
+   "meaning": "discipline; settlement"
+  },
+  {
+   "pali": "sammukhāvinaya",
+   "meaning": "settlement in presence (face to face)"
+  },
+  {
+   "pali": "yebhuyyasikā",
+   "meaning": "settlement by majority"
+  },
+  {
+   "pali": "sativinaya",
+   "meaning": "settlement by memory"
+  },
+  {
+   "pali": "amūḷhavinaya",
+   "meaning": "settlement for one no longer insane"
+  },
+  {
+   "pali": "paṭiññātakaraṇa",
+   "meaning": "acting on acknowledgement"
+  },
+  {
+   "pali": "tassapāpiyasikā",
+   "meaning": "further penalty (for one who denies)"
+  },
+  {
+   "pali": "tiṇavatthāraka",
+   "meaning": "covering over with grass"
+  },
+  {
+   "pali": "abyākata",
+   "meaning": "indeterminate (neither wholesome nor unwholesome)"
+  },
+  {
+   "pali": "labbhati",
+   "meaning": "is found"
+  },
+  {
+   "pali": "vūpasammati",
+   "meaning": "is settled; is resolved"
+  },
+  {
+   "pali": "cakkapeyyāla",
+   "meaning": "wheel repetition (an elided cycle)"
+  }
+ ],
+ "inShort": "Each settlement is discipline, though discipline is not always that settlement; settlement in presence is never unwholesome and the legal issue from offence never wholesome, the rest may be any of the three; and wherever one of the other six settlements is found, settlement in presence is found with it and none of the remaining five."
+}

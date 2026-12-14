@@ -245,6 +245,59 @@ body.bd-off .bdd{display:none}
 
 .pane.bjt{display:block}.joinnote.bjt{display:block}
 h1,.sub{overflow-wrap:anywhere}
+
+h2.sec .bd-chip{font-size:11px;padding:4px 10px;min-height:26px;font-weight:400}
+.bd-chip{margin-left:auto;align-self:center;font-family:var(--f-latin);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);background:var(--surface);border:1px solid var(--accent);border-radius:999px;padding:5px 12px;min-height:30px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.bd-chip:hover{background:var(--accent-soft)}
+.bd-chip span{font:inherit;color:inherit;letter-spacing:inherit}
+.bd-chip .bd-arr::before{content:"▾"}
+.bd-chip[aria-expanded="true"] .bd-arr::before{content:"▴"}
+.bd{width:100%;box-sizing:border-box;margin:16px 0 4px;padding:22px 26px 14px;background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:0 4px 4px 0;font-family:var(--f-latin);color:var(--ink);font-size:16px;line-height:1.6}
+.bd[hidden]{display:none}
+.bd-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin-bottom:6px}
+.bd-kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.bd-title{font-size:20px;font-weight:600}
+.bd-draft{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8A5E08;background:var(--gold-soft);border:1px solid var(--gold);border-radius:999px;padding:0 9px}
+.bd h4{margin:18px 0 6px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:500}
+.bd h5{margin:0 0 6px;font-size:15px;font-weight:600;color:var(--accent)}
+.bd .bd-p,.bd-short p{margin:0}
+.bd-pali{font-family:var(--f-si);color:var(--muted);overflow-wrap:anywhere;display:inline-block;max-width:100%}
+.bd-items,.bd-readings{list-style:none;margin:0;padding:0}
+.bd-items li{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:0 10px;align-items:baseline;padding:4px 0;border-bottom:1px dotted var(--rule)}
+.bd-items li:last-child{border-bottom:0}
+.bd-n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.bd-n a{color:var(--accent);text-decoration:none;font-weight:600}
+.bd-n a:hover{text-decoration:underline}
+.bd-body{min-width:0}
+.bd-items .bd-t{margin-right:4px}
+.bd-flow{margin:0;padding-left:1.4em}
+.bd-flow li{padding:3px 0}
+.bd-flow li b{font-weight:600;margin-right:8px}
+.bd-flow .bd-t{margin-right:6px}
+.bd-gloss{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 32px}
+/* a meaning always starts in the meanings column: beside its key word when the word fits the word column, otherwise
+   on the next line (hanging indent). The script marks a row "wrap" when its word is wider than the column, measured on
+   the reader's screen (owner, 2026-10-25); a word breaks only if wider than the panel */
+.bd-gloss div{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;padding:3px 0 3px calc(7em + 10px);border-bottom:1px dotted var(--rule)}
+.bd-gloss dt{flex:0 0 auto;min-width:7em;max-width:calc(100% + 7em + 10px);margin-left:calc(-7em - 10px);overflow-wrap:anywhere;font-weight:600}
+.bd-gloss dd{flex:1 1 9em;margin:0;color:var(--muted)}
+.bd-gloss div.wrap dd{flex-basis:100%}
+.bd-short{background:var(--bg);border:1px solid var(--rule);border-radius:4px;padding:12px 16px}
+.bd-readings li{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;padding:3px 0}
+.bd .xb-type{font-family:var(--f-latin);font-size:12px;letter-spacing:.1em;text-transform:uppercase;border:1px solid currentColor;border-radius:999px;padding:0 8px}
+.bd .xb-reading{color:var(--accent)}
+.bd-cmp{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:0 20px}
+.bd-col{display:grid;grid-template-rows:subgrid;grid-row:span var(--r)}
+.bd-cell{padding:6px 0;border-top:1px dotted var(--rule)}
+.bd-cell .bd-lab{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+.bd-cell.bd-hl{color:var(--good)}
+.bd-cell.bd-hl .bd-t{font-weight:600}
+.bd-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;margin:18px 0 0;padding-top:10px;border-top:1px solid var(--rule);font-size:13px;font-style:italic;color:var(--faint)}
+.bd-close{font-family:var(--f-latin);font-style:normal;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);background:none;border:1px solid var(--rule);border-radius:999px;padding:4px 12px;min-height:30px;cursor:pointer}
+.bd-close:hover{border-color:var(--accent)}
+.row .bdwrap{grid-column:1 / -1}
+body.bd-off .bd-chip,body.bd-off .bd{display:none}
+@media (max-width:480px){.bd-en{display:none}.bd{padding:16px 14px 10px}.bd-items li{grid-template-columns:4.4em minmax(0,1fr)}.bd-gloss{grid-template-columns:1fr}.bd-cmp{display:block}.bd-col{display:block;margin-top:14px;padding:10px 14px;background:var(--bg);border:1px solid var(--rule);border-radius:4px}}
 </style>
 <style id="ux-nav">
 .site-bar .srch{gap:6px}
@@ -308,13 +361,68 @@ h1,.sub{overflow-wrap:anywhere}
     <p class="lede">Questions and answers on the four legal issues (adhikaraṇa), of disputes, accusations, offences and duties, and on the seven settlements (samatha). The four issues have ten reopenings: reopening each reopens two, four, three and one settlements (§340). There are twelve reopenings, ten ways in which reopening arises, four factors of one who reopens (going by desire, hatred, delusion or fear), and four persons who commit a pācittiya by reopening (§341). Then each issue’s source, cause and condition (§342); its roots and origins, thirty-three of each (§343); the offences committed on account of each issue and how they are settled (§344–347); how each issue gives rise to the others (§348); each settlement found together with face-to-face settlement, not to be told apart from it (§349–351); the settlements’ sources, twenty-six roots and thirty-six origins (§352–353); their differing meanings, and when a dispute, accusation, offence or duty is a legal issue (§354–358).</p>
   </div>
   <nav class="tools" aria-label="Page">
-    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button>
+    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button><button type="button" id="bd-toggle" data-on="true">Hide English guides</button>
   </nav>
   <nav aria-label="Sections on this page"><ol class="rules"><li><a href="#p340"><i>§340</i><span lang="pi">1. උක්කොටනභෙදාදි</span></a></li><li><a href="#p342"><i>§342</i><span lang="pi">2. අධිකරණනිදානාදි</span></a></li><li><a href="#p343"><i>§343</i><span lang="pi">3. අධිකරණමූලාදි</span></a></li><li><a href="#p344"><i>§344</i><span lang="pi">4. අධිකරණපච්චයාපත්ති</span></a></li><li><a href="#p348"><i>§348</i><span lang="pi">5. අධිකරණාධිප්පායො</span></a></li><li><a href="#p349"><i>§349</i><span lang="pi">6. පුච්ඡාවාරො</span></a></li><li><a href="#p350"><i>§350</i><span lang="pi">7. විස්සජ්ජනාවාරො</span></a></li><li><a href="#p351"><i>§351</i><span lang="pi">8. සංසට්ඨවාරො</span></a></li><li><a href="#p352"><i>§352</i><span lang="pi">9. සත්තසමථනිදානං</span></a></li><li><a href="#p354"><i>§354</i><span lang="pi">10. සත්තසමථනානත්ථාදි</span></a></li></ol></nav>
 </header>
 
 <div class="textlist" id="text">
 <!-- BEGIN TEXT -->
+<p class="bd0"><span class="bd0-h">Reopening, the source and the root of legal issues · §340–343</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g1">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g1" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">Reopening, the source and the root of legal issues</strong></div>
+<h4>The main idea</h4><p class="bd-p">Questions and answers on the four legal issues (§340–343): how many reopenings each has and how many settlements one who reopens each of them reopens; the twelve reopenings, the ten ways reopening comes about, the four factors of one who reopens, and the four persons who fall into an offence by reopening; the source of each legal issue; and the thirty-three roots and thirty-three origins of the four.</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p340">§340</a></span><span class="bd-body"><span class="bd-t">The four legal issues: the legal issue arising from dispute, from accusation, from offence and from duties.</span> <span class="bd-pali" lang="pi">විවාදාධිකරණං, අනුවාදාධිකරණං, ආපත්තාධිකරණං, කිච්චාධිකරණං</span></span></li>
+<li><span class="bd-n"><a href="#p340">§340</a></span><span class="bd-body"><span class="bd-t">The text says the four have ten reopenings: two for the legal issue arising from dispute, four for that from accusation, three for that from offence, one for that from duties.</span> <span class="bd-pali" lang="pi">ඉමෙසං චතුන්නං අධිකරණානං දස උක්කොටා</span></span></li>
+<li><span class="bd-n"><a href="#p340">§340</a></span><span class="bd-body"><span class="bd-t">One who reopens the legal issue arising from dispute reopens two settlements; from accusation, four; from offence, three; from duties, one.</span> <span class="bd-pali" lang="pi">විවාදාධිකරණං උක්කොටෙන්තො ද්වෙ සමථෙ උක්කොටෙති</span></span></li>
+<li><span class="bd-n"><a href="#p341">§341</a></span><span class="bd-body"><span class="bd-t">Asked again, the text answers: twelve reopenings; reopening comes about in ten ways; a person with four factors reopens a legal issue; four persons fall into an offence by reopening a legal issue.</span> <span class="bd-pali" lang="pi">ද්වාදස උක්කොටා. දසහාකාරෙහි උක්කොටනං පසවති</span></span></li>
+<li><span class="bd-n"><a href="#p341">§341</a></span><span class="bd-body"><span class="bd-t">The twelve reopenings: an act not done, badly done, to be done again; (an issue) not closed, badly closed, to be closed again; not decided, badly decided, to be decided again; not settled, badly settled, to be settled again.</span> <span class="bd-pali" lang="pi">අකතං කම්මං, දුක්කටං කම්මං, පුන කාතබ්බං කම්මං</span></span></li>
+<li><span class="bd-n"><a href="#p341">§341</a></span><span class="bd-body"><span class="bd-t">The ten ways: one reopens a legal issue arisen right there, or one arisen there and settled; one on the way, or one settled on the way; one gone there, or one gone there and settled; and one reopens a sativinaya, an amūḷhavinaya, a tassapāpiyasikā or a tiṇavatthāraka.</span> <span class="bd-pali" lang="pi">තත්ථ ජාතකං අධිකරණං උක්කොටෙති</span></span></li>
+<li><span class="bd-n"><a href="#p341">§341</a></span><span class="bd-body"><span class="bd-t">The four factors: one reopens a legal issue going the wrong way through desire, through hatred, through delusion, through fear.</span> <span class="bd-pali" lang="pi">ඡන්දාගතිං ගච්ඡන්තො අධිකරණං උක්කොටෙති</span></span></li>
+<li><span class="bd-n"><a href="#p341">§341</a></span><span class="bd-body"><span class="bd-t">The four persons: one ordained that same day, a newcomer, the one who did the act (kāraka) and one who gave his consent; each who reopens commits the pācittiya for reopening.</span> <span class="bd-pali" lang="pi">තදහුපසම්පන්නො උක්කොටෙති උක්කොටනකං පාචිත්තියං</span></span></li>
+<li><span class="bd-n"><a href="#p342">§342</a></span><span class="bd-body"><span class="bd-t">Asked what each legal issue has as its source, origin, birth, production, make-up and origination, the text answers first with the issue itself: the legal issue arising from dispute has dispute as its source, and so on for the four (that from duties has “kiccaya”); asked again, it answers “cause” (hetu), and asked again “condition” (paccaya), the middle two issues in short.</span> <span class="bd-pali" lang="pi">විවාදාධිකරණං විවාදනිදානං විවාදසමුදයං</span></span></li>
+<li><span class="bd-n"><a href="#p343">§343</a></span><span class="bd-body"><span class="bd-t">The text says the four have thirty-three roots: twelve for the legal issue arising from dispute, fourteen for that from accusation, six for that from offence, and one for that from duties, the Saṅgha.</span> <span class="bd-pali" lang="pi">කිච්චාධිකරණස්ස එකං මූලං, සඞ්ඝො</span></span></li>
+<li><span class="bd-n"><a href="#p343">§343</a></span><span class="bd-body"><span class="bd-t">And thirty-three origins: for dispute the eighteen grounds of schism; for accusation the four failures; for offence the seven classes of offence; for duties the four acts.</span> <span class="bd-pali" lang="pi">විවාදාධිකරණස්ස අට්ඨාරසභෙදකරවත්ථූනි සමුට්ඨානා</span></span></li>
+</ul>
+<h4>Side by side</h4><div class="bd-cmp" style="--n:2">
+<div class="bd-col" style="--r:5"><h5>roots</h5>
+<div class="bd-cell"><span class="bd-lab">from dispute (§343)</span><span class="bd-t">twelve</span> <span class="bd-pali" lang="pi">විවාදාධිකරණස්ස ද්වාදස මූලානි</span></div>
+<div class="bd-cell"><span class="bd-lab">from accusation (§343)</span><span class="bd-t">fourteen</span> <span class="bd-pali" lang="pi">අනුවාදාධිකරණස්ස චුද්දස මූලානි</span></div>
+<div class="bd-cell"><span class="bd-lab">from offence (§343)</span><span class="bd-t">six</span> <span class="bd-pali" lang="pi">ආපත්තාධිකරණස්ස ඡ මූලානි</span></div>
+<div class="bd-cell"><span class="bd-lab">from duties (§343)</span><span class="bd-t">one, the Saṅgha</span> <span class="bd-pali" lang="pi">එකං මූලං, සඞ්ඝො</span></div>
+</div>
+<div class="bd-col" style="--r:5"><h5>origins</h5>
+<div class="bd-cell"><span class="bd-lab">from dispute (§343)</span><span class="bd-t">the eighteen grounds of schism</span> <span class="bd-pali" lang="pi">අට්ඨාරසභෙදකරවත්ථූනි සමුට්ඨානා</span></div>
+<div class="bd-cell"><span class="bd-lab">from accusation (§343)</span><span class="bd-t">the four failures</span> <span class="bd-pali" lang="pi">චතස්සො විපත්තියො සමුට්ඨානා</span></div>
+<div class="bd-cell"><span class="bd-lab">from offence (§343)</span><span class="bd-t">the seven classes of offence</span> <span class="bd-pali" lang="pi">සත්තාපත්තික්ඛන්ධා සමුට්ඨානා</span></div>
+<div class="bd-cell"><span class="bd-lab">from duties (§343)</span><span class="bd-t">the four acts</span> <span class="bd-pali" lang="pi">චත්තාරි කම්මානි සමුට්ඨානා</span></div>
+</div>
+</div>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>Four issues</b><span class="bd-t">Dispute, accusation, offence, duties; ten reopenings among them (§340).</span> <span class="bd-pali" lang="pi">ඉමානි චත්තාරි අධිකරණානි</span></li>
+<li><b>Reopening</b><span class="bd-t">Twelve reopenings, ten ways, four factors, four persons with a pācittiya (§341).</span> <span class="bd-pali" lang="pi">උක්කොටනකං පාචිත්තියං</span></li>
+<li><b>Source</b><span class="bd-t">Each issue has itself, a cause and a condition as its source (§342).</span> <span class="bd-pali" lang="pi">පච්චයනිදානං, පච්චයසමුදයං</span></li>
+<li><b>Roots and origins</b><span class="bd-t">Thirty-three roots and thirty-three origins (§343).</span> <span class="bd-pali" lang="pi">තෙත්තිංස මූලානි, තෙත්තිංස සමුට්ඨානා</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">උක්කොට</span></dt><dd>re-opening (of a legal question already settled)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උක්කොටෙති</span></dt><dd>(of a legal case) re-opens</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උක්කොටන</span></dt><dd>re-opening a closed legal case</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අනිහත</span></dt><dd>not settled; not closed; not put to rest</dd></div>
+<div><dt><span class="bd-pali" lang="pi">දුවිනිච්ඡිත</span></dt><dd>badly decided; poorly judged</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අවූපසන්ත</span></dt><dd>not settled; not calmed</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අන්තරාමග්ගෙ</span></dt><dd>along the road; on the way</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඡන්දාගති</span></dt><dd>going the wrong way through desire</dd></div>
+<div><dt><span class="bd-pali" lang="pi">භයාගති</span></dt><dd>going the wrong way through fear</dd></div>
+<div><dt><span class="bd-pali" lang="pi">තදහුපසම්පන්න</span></dt><dd>ordained on that very day</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ආගන්තුක</span></dt><dd>newcomer; visitor</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඡන්දදායක</span></dt><dd>one who gives consent (by proxy)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කිංනිදාන</span></dt><dd>what is the source?</dd></div>
+<div><dt><span class="bd-pali" lang="pi">මූල</span></dt><dd>(of a legal action) root; beginning</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>The four legal issues are taken by their reopenings (ten, then twelve), the ten ways and four factors of reopening, the four persons who commit a pācittiya by reopening, their source (the issue itself, a cause, a condition), and their thirty-three roots and thirty-three origins.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g1">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row rule" id="p340">
   <div class="gut"><a class="pn" href="#p340" aria-label="Paragraph 340">340</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">1. උක්කොටනභෙදාදි</h4><p>(චූළව. 215; පරි. 275) චත්තාරි අධිකරණානි. විවාදාධිකරණං, අනුවාදාධිකරණං, ආපත්තාධිකරණං, කිච්චාධිකරණං – ඉමානි චත්තාරි අධිකරණානි.</p><p>ඉමෙසං චතුන්නං අධිකරණානං කති උක්කොටා? ඉමෙසං චතුන්නං අධිකරණානං දස උක්කොටා. විවාදාධිකරණස්ස ද්වෙ උක්කොටා, අනුවාදාධිකරණස්ස චත්තාරො උක්කොටා, ආපත්තාධිකරණස්ස තයො උක්කොටා, කිච්චාධිකරණස්ස එකො උක්කොටො – ඉමෙසං චතුන්නං අධිකරණානං ඉමෙ දස උක්කොටා.</p><p>විවාදාධිකරණං උක්කොටෙන්තො කති සමථෙ උක්කොටෙති? අනුවාදාධිකරණං උක්කොටෙන්තො කති සමථෙ උක්කොටෙති? ආපත්තාධිකරණං උක්කොටෙන්තො කති සමථෙ උක්කොටෙති? කිච්චාධිකරණං උක්කොටෙන්තො කති සමථෙ උක්කොටෙති?</p><p>විවාදාධිකරණං උක්කොටෙන්තො ද්වෙ සමථෙ උක්කොටෙති. අනුවාදාධිකරණං උක්කොටෙන්තො චත්තාරො සමථෙ උක්කොටෙති. ආපත්තාධිකරණං උක්කොටෙන්තො තයො සමථෙ උක්කොටෙති. කිච්චාධිකරණං උක්කොටෙන්තො එකං සමථං උක්කොටෙති.</p></div>
@@ -335,6 +443,58 @@ h1,.sub{overflow-wrap:anywhere}
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">3. අධිකරණමූලාදි</h4><p>චතුන්නං අධිකරණානං කති මූලානි, කති සමුට්ඨානා? චතුන්නං අධිකරණානං තෙත්තිංස මූලානි, තෙත්තිංස සමුට්ඨානා.</p><p>චතුන්නං අධිකරණානං කතමානි තෙත්තිංස මූලානි? විවාදාධිකරණස්ස ද්වාදස මූලානි, අනුවාදාධිකරණස්ස චුද්දස මූලානි, ආපත්තාධිකරණස්ස ඡ මූලානි, කිච්චාධිකරණස්ස එකං මූලං, සඞ්ඝො – චතුන්නං අධිකරණානං ඉමානි තෙත්තිංස මූලානි.</p><p>චතුන්නං අධිකරණානං කතමෙ තෙත්තිංස සමුට්ඨානා? විවාදාධිකරණස්ස අට්ඨාරසභෙදකරවත්ථූනි සමුට්ඨානා, අනුවාදාධිකරණස්ස චතස්සො විපත්තියො සමුට්ඨානා, ආපත්තාධිකරණස්ස සත්තාපත්තික්ඛන්ධා සමුට්ඨානා, කිච්චාධිකරණස්ස චත්තාරි කම්මානි සමුට්ඨානා – චතුන්නං අධිකරණානං ඉමෙ තෙත්තිංස සමුට්ඨානා.</p></div>
   <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p class="ctr">අධිකරණමූලාදිය</p><p>1. සතර අධිකරණයන්ගේ මුල් කෙතෙක් ද, සමුට්ඨාන කෙතෙක් ද යත්:</p><p>සතර අධිකරණයන්ගේ මුල් තෙතිසෙක, සමුට්ඨාන තෙතිසෙකි.</p><p>2. සතර අධිකරණයන්ගේ මුල් තෙතිස කවර යත්:</p><p>විවාදාධිකරණයාගේ මුල් දොළොසෙකැ, අනුවාදාධිකරණයාගේ මුල් තුදුසෙකැ, ආපත්තාධිකරණයාගේ මුල් සයෙකැ, කිච්චාධිකරණයාගේ මුල් එකෙකි, සඞ්ඝ තෙමේ යි. සතර අධිකරණයන්ගේ මේ මුල් තෙතිස යි.</p><p>3. සතර අධිකරණයන්ගේ සමුට්ඨාන තෙතිස කවර යත්:</p><p>විවාදාධිකරණයට අටළොස් භේදකර වස්තු සමුට්ඨානයෝ යැ, අනුවාදාධිකරණයට සතර විපත්තීහු සමුට්ඨානයෝ යැ, ආපත්තාධිකරණයට සත්තාපත්තිස්කන්‍ධයෝ සමුට්ඨානයෝ යැ, කිච්චාධිකරණයට සතර කර්‍මයෝ සමුට්ඨානයෝ යි. මේ තෙතිස සතර අධිකරණයන්ගේ සමුට්ඨාන යි.</p></div>
 </div>
+<p class="bd0"><span class="bd0-h">Offences because of legal issues · §344–347</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g2">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g2" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">Offences because of legal issues</strong></div>
+<h4>The main idea</h4><p class="bd-p">For each of the four legal issues in turn (§344–347) the text asks whether it is an offence, whether one may fall into an offence because of it, and how many; it names those offences, and then says which failures they belong to, which legal issue they are, in how many classes of offence they are included, from how many origins they originate, and by which legal issue, in which places and by which settlements they are settled.</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p344">§344</a></span><span class="bd-body"><span class="bd-t">The legal issue arising from dispute is not an offence, but because of it one may fall into two: insulting one fully ordained, a pācittiya; one not fully ordained, a dukkaṭa.</span> <span class="bd-pali" lang="pi">විවාදාධිකරණපච්චයා ද්වෙ ආපත්තියො ආපජ්ජති</span></span></li>
+<li><span class="bd-n"><a href="#p344">§344</a></span><span class="bd-body"><span class="bd-t">These two belong to one failure, failure of conduct; they are the legal issue arising from offence; they are included in two classes (pācittiya, dukkaṭa); they originate from three origins; they are settled by one legal issue (that arising from duties), in three places (in the midst of the Saṅgha, of a group, in the presence of a person), by three settlements: either by sammukhāvinaya and paṭiññātakaraṇa, or by sammukhāvinaya and tiṇavatthāraka.</span> <span class="bd-pali" lang="pi">තීසු ඨානෙසු – සඞ්ඝමජ්ඣෙ, ගණමජ්ඣෙ, පුග්ගලස්ස සන්තිකෙ</span></span></li>
+<li><span class="bd-n"><a href="#p345">§345</a></span><span class="bd-body"><span class="bd-t">The legal issue arising from accusation is not an offence; because of it one may fall into three: charging a bhikkhu with a groundless pārājika, a saṅghādisesa; with a groundless saṅghādisesa, a pācittiya; with a groundless failure of conduct, a dukkaṭa.</span> <span class="bd-pali" lang="pi">භික්ඛුං අමූලකෙන පාරාජිකෙන ධම්මෙන අනුද්ධංසෙති, ආපත්ති සඞ්ඝාදිසෙසස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p345">§345</a></span><span class="bd-body"><span class="bd-t">These belong to two failures, of virtue or of conduct; three classes; three origins. The grave ones are settled by the legal issue arising from duties, in one place, the midst of the Saṅgha, by two settlements, sammukhāvinaya and paṭiññātakaraṇa; the light ones in the three places by the three settlements.</span> <span class="bd-pali" lang="pi">යා තා ආපත්තියො ගරුකා තා ආපත්තියො එකෙන අධිකරණෙන – කිච්චාධිකරණෙන</span></span></li>
+<li><span class="bd-n"><a href="#p346">§346</a></span><span class="bd-body"><span class="bd-t">The legal issue arising from offence is an offence; because of it one may fall into four: a bhikkhunī who knowingly conceals a pārājika, a pārājika; in doubt, a thullaccaya; a bhikkhu who conceals a saṅghādisesa, a pācittiya; who conceals a failure of conduct, a dukkaṭa.</span> <span class="bd-pali" lang="pi">ආපත්තාධිකරණං ආපත්ති</span></span></li>
+<li><span class="bd-n"><a href="#p346">§346</a></span><span class="bd-body"><span class="bd-t">These belong to two failures; four classes; they originate from one origin, from body, speech and mind. The offence without remainder (anavasesā) is settled by no legal issue, in no place, by no settlement; the light ones as before.</span> <span class="bd-pali" lang="pi">යා සා ආපත්ති අනවසෙසා සා ආපත්ති න කතමෙන අධිකරණෙන</span></span></li>
+<li><span class="bd-n"><a href="#p347">§347</a></span><span class="bd-body"><span class="bd-t">The legal issue arising from duties is not an offence; because of it one may fall into five: a bhikkhunī who follows one who has been suspended and does not give it up when admonished up to the third time, a dukkaṭa at the motion, thullaccayas at two announcements, a pārājika at the end of the announcement; bhikkhus who follow a schismatic and do not give it up, a saṅghādisesa; who do not give up an evil view, a pācittiya.</span> <span class="bd-pali" lang="pi">කම්මවාචාපරියොසානෙ ආපත්ති පාරාජිකස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p347">§347</a></span><span class="bd-body"><span class="bd-t">These belong to two failures; five classes; one origin, from body, speech and mind. The offence without remainder is settled by none; the grave one by the legal issue arising from duties in the midst of the Saṅgha by sammukhāvinaya and paṭiññātakaraṇa; the light ones in the three places by the three settlements.</span> <span class="bd-pali" lang="pi">යා සා ආපත්ති ගරුකා සා ආපත්ති එකෙන අධිකරණෙන</span></span></li>
+</ul>
+<h4>Side by side</h4><div class="bd-cmp" style="--n:2">
+<div class="bd-col" style="--r:5"><h5>offences because of it</h5>
+<div class="bd-cell"><span class="bd-lab">dispute (§344)</span><span class="bd-t">two</span> <span class="bd-pali" lang="pi">ද්වෙ ආපත්තියො ආපජ්ජති</span></div>
+<div class="bd-cell"><span class="bd-lab">accusation (§345)</span><span class="bd-t">three</span> <span class="bd-pali" lang="pi">තිස්සො ආපත්තියො ආපජ්ජති</span></div>
+<div class="bd-cell"><span class="bd-lab">offence (§346)</span><span class="bd-t">four</span> <span class="bd-pali" lang="pi">චතස්සො ආපත්තියො ආපජ්ජති</span></div>
+<div class="bd-cell"><span class="bd-lab">duties (§347)</span><span class="bd-t">five</span> <span class="bd-pali" lang="pi">පඤ්ච ආපත්තියො ආපජ්ජති</span></div>
+</div>
+<div class="bd-col" style="--r:5"><h5>failures</h5>
+<div class="bd-cell"><span class="bd-lab">dispute (§344)</span><span class="bd-t">one: conduct</span> <span class="bd-pali" lang="pi">එකං විපත්තිං භජන්ති – ආචාරවිපත්තිං</span></div>
+<div class="bd-cell"><span class="bd-lab">accusation (§345)</span><span class="bd-t">two: virtue or conduct</span> <span class="bd-pali" lang="pi">ද්වෙ විපත්තියො භජන්ති – සියා සීලවිපත්තිං, සියා ආචාරවිපත්තිං</span></div>
+<div class="bd-cell"><span class="bd-lab">offence (§346)</span><span class="bd-t">two: virtue or conduct</span> <span class="bd-pali" lang="pi">ද්වෙ විපත්තියො භජන්ති</span></div>
+<div class="bd-cell"><span class="bd-lab">duties (§347)</span><span class="bd-t">two: virtue or conduct</span> <span class="bd-pali" lang="pi">ද්වෙ විපත්තියො භජන්ති</span></div>
+</div>
+</div>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>Is it an offence?</b><span class="bd-t">Only the legal issue arising from offence is an offence (§344–347).</span> <span class="bd-pali" lang="pi">ආපත්තාධිකරණං ආපත්ති</span></li>
+<li><b>Offences because of it</b><span class="bd-t">Two, three, four and five offences, each named (§344–347).</span> <span class="bd-pali" lang="pi">ආම, විවාදාධිකරණපච්චයා ආපත්තිං ආපජ්ජෙය්‍ය</span></li>
+<li><b>Classified</b><span class="bd-t">By failure, legal issue, class of offence and origin (§344–347).</span> <span class="bd-pali" lang="pi">සත්තන්නං ආපත්තික්ඛන්ධානං කතිහි ආපත්තික්ඛන්ධෙහි සඞ්ගහිතා</span></li>
+<li><b>Settled</b><span class="bd-t">Grave and light offences settled apart; the one without remainder not at all (§345–347).</span> <span class="bd-pali" lang="pi">න කතමෙන සමථෙන සම්මති</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">ආපත්තානාපත්ති</span></dt><dd>offence or non-offence</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඔමසති</span></dt><dd>insults; abuses</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අනුද්ධංසෙති</span></dt><dd>charges; accuses (falsely)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අමූලක</span></dt><dd>groundless; baseless</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පටිච්ඡාදෙති</span></dt><dd>conceals; hides</dd></div>
+<div><dt><span class="bd-pali" lang="pi">වෙමතික</span></dt><dd>in doubt; uncertain</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ගරුක</span></dt><dd>grave; serious</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ලහුක</span></dt><dd>light; minor</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අනවසෙස</span></dt><dd>without remainder; complete</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උක්ඛිත්තානුවත්තක</span></dt><dd>follower of one who has been suspended</dd></div>
+<div><dt><span class="bd-pali" lang="pi">භෙදකානුවත්තක</span></dt><dd>follower of a schismatic</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සමනුභාසනා</span></dt><dd>admonition; formal warning</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පටිනිස්සජ්ජති</span></dt><dd>gives up; relinquishes</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ගණමජ්ඣ</span></dt><dd>the midst of a group</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>Of the four legal issues only that arising from offence is itself an offence; because of them one may fall into two, three, four and five named offences, which the text classifies by failure, class and origin, and settles: the light ones in three places by three settlements, the grave ones in the Saṅgha by sammukhāvinaya and paṭiññātakaraṇa, the one without remainder by none.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g2">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row rule" id="p344">
   <div class="gut"><a class="pn" href="#p344" aria-label="Paragraph 344">344</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">4. අධිකරණපච්චයාපත්ති</h4><p>විවාදාධිකරණං ආපත්තානාපත්තීති? විවාදාධිකරණං න ආපත්ති. කිං පන විවාදාධිකරණපච්චයා ආපත්තිං ආපජ්ජෙය්‍යාති? ආම, විවාදාධිකරණපච්චයා ආපත්තිං ආපජ්ජෙය්‍ය. විවාදාධිකරණපච්චයා කති ආපත්තියො ආපජ්ජති? විවාදාධිකරණපච්චයා ද්වෙ ආපත්තියො ආපජ්ජති. උපසම්පන්නං ඔමසති, ආපත්ති පාචිත්තියස්ස; අනුපසම්පන්නං ඔමසති, ආපත්ති දුක්කටස්ස – විවාදාධිකරණපච්චයා ඉමා ද්වෙ ආපත්තියො ආපජ්ජති.</p><p>තා ආපත්තියො චතුන්නං විපත්තීනං කති විපත්තියො භජන්ති? චතුන්නං අධිකරණානං කතමං අධිකරණං? සත්තන්නං ආපත්තික්ඛන්ධානං කතිහි ආපත්තික්ඛන්ධෙහි සඞ්ගහිතා? ඡන්නං ආපත්තිසමුට්ඨානානං කතිහි සමුට්ඨානෙහි සමුට්ඨන්ති? කතිහි අධිකරණෙහි කතිසු ඨානෙසු කතිහි සමථෙහි සම්මන්ති?</p><p>තා ආපත්තියො චතුන්නං විපත්තීනං එකං විපත්තිං භජන්ති – ආචාරවිපත්තිං. චතුන්නං අධිකරණානං, ආපත්තාධිකරණං. සත්තන්නං ආපත්තික්ඛන්ධානං ද්වීහි ආපත්තික්ඛන්ධෙහි සඞ්ගහිතා – සියා පාචිත්තියාපත්තික්ඛන්ධෙන, සියා දුක්කටාපත්තික්ඛන්ධෙන. ඡන්නං ආපත්තිසමුට්ඨානානං තීහි සමුට්ඨානෙහි සමුට්ඨන්ති. එකෙන අධිකරණෙන – කිච්චාධිකරණෙන; තීසු ඨානෙසු – සඞ්ඝමජ්ඣෙ, ගණමජ්ඣෙ, පුග්ගලස්ස සන්තිකෙ; තීහි සමථෙහි සම්මන්ති – සියා සම්මුඛාවිනයෙන ච පටිඤ්ඤාතකරණෙන ච, සියා සම්මුඛාවිනයෙන ච තිණවත්ථාරකෙන ච.</p></div>
@@ -355,6 +515,46 @@ h1,.sub{overflow-wrap:anywhere}
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>කිච්චාධිකරණං ආපත්තානාපත්තීති? කිච්චාධිකරණං න ආපත්ති. කිං පන කිච්චාධිකරණපච්චයා ආපත්තිං ආපජ්ජෙය්‍යාති? ආම, කිච්චාධිකරණපච්චයා ආපත්තිං ආපජ්ජෙය්‍ය. කිච්චාධිකරණපච්චයා කති ආපත්තියො ආපජ්ජති? කිච්චාධිකරණපච්චයා පඤ්ච ආපත්තියො ආපජ්ජති. උක්ඛිත්තානුවත්තිකා භික්ඛුනී යාවතතියං සමනුභාසනාය න පටිනිස්සජ්ජති, ඤත්තියා දුක්කටං; ද්වීහි කම්මවාචාහි ථුල්ලච්චයා; කම්මවාචාපරියොසානෙ ආපත්ති පාරාජිකස්ස; භෙදකානුවත්තකා භික්ඛූ යාවතතියං සමනුභාසනාය න පටිනිස්සජ්ජන්ති, ආපත්ති සඞ්ඝාදිසෙසස්ස; පාපිකාය දිට්ඨියා යාවතතියං සමනුභාසනාය න පටිනිස්සජ්ජන්ති, ආපත්ති පාචිත්තියස්ස – කිච්චාධිකරණපච්චයා ඉමා පඤ්ච ආපත්තියො ආපජ්ජති.</p><p>තා ආපත්තියො චතුන්නං විපත්තීනං කති විපත්තියො භජන්ති? චතුන්නං අධිකරණානං කතමං අධිකරණං? සත්තන්නං ආපත්තික්ඛන්ධානං කතිහි ආපත්තික්ඛන්ධෙහි සඞ්ගහිතා? ඡන්නං ආපත්තිසමුට්ඨානානං කතිහි සමුට්ඨානෙහි සමුට්ඨන්ති? කතිහි අධිකරණෙහි කතිසු ඨානෙසු කතිහි සමථෙහි සම්මන්ති?</p><p>තා ආපත්තියො චතුන්නං විපත්තීනං ද්වෙ විපත්තියො භජන්ති – සියා සීලවිපත්තිං සියා ආචාරවිපත්තිං. චතුන්නං අධිකරණානං – ආපත්තාධිකරණං. සත්තන්නං ආපත්තික්ඛන්ධානං පඤ්චහි ආපත්තික්ඛන්ධෙහි සඞ්ගහිතා – සියා පාරාජිකාපත්තික්ඛන්ධෙන, සියා සඞ්ඝාදිසෙසාපත්තික්ඛන්ධෙන, සියා ථුල්ලච්චයාපත්තික්ඛන්ධෙන, සියා පාචිත්තියාපත්තික්ඛන්ධෙන, සියා දුක්කටාපත්තික්ඛන්ධෙන. ඡන්නං ආපත්තිසමුට්ඨානානං එකෙන සමුට්ඨානෙන සමුට්ඨන්ති – කායතො ච වාචතො ච චිත්තතො ච සමුට්ඨන්ති. යා සා ආපත්ති අනවසෙසා සා ආපත්ති න කතමෙන අධිකරණෙන, න කතමම්හි ඨානෙ, න කතමෙන සමථෙන සම්මති. යා සා ආපත්ති ගරුකා සා ආපත්ති එකෙන අධිකරණෙන – කිච්චාධිකරණෙන; එකම්හි ඨානෙ – සඞ්ඝමජ්ඣෙ; ද්වීහි සමථෙහි සම්මති – සම්මුඛාවිනයෙන ච පටිඤ්ඤාතකරණෙන ච. යා තා ආපත්තියො ලහුකා තා ආපත්තියො එකෙන අධිකරණෙන – කිච්චාධිකරණෙන; තීසු ඨානෙසු – සඞ්ඝමජ්ඣෙ, ගණමජ්ඣෙ, පුග්ගලස්ස සන්තිකෙ; තීහි සමථෙහි සම්මන්ති – සියා සම්මුඛාවිනයෙන ච පටිඤ්ඤාතකරණෙන ච, සියා සම්මුඛාවිනයෙන ච තිණවත්ථාරකෙන ච.</p></div>
   <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>7. කිච්චාධිකරණය ආපත්ති ද අනාපත්ති ද යත්: කිච්චාධිකරණය ආපත්ති නොවේ.</p><p>කිම, කිච්චාධිකරණ හේතුයෙන් ඇවැත් අවදනේ ද යත්: එසේ යැ, කිච්චාධිකරණ හේතුයෙන් ඇවැත් අවදනේ යැ.</p><p>කිච්චාධිකරණ හේතුයෙන් කෙතෙක් ඇවැත් අවදනේ ද යත්: කිච්චාධිකරණ හේතුයෙන් පස් ඇවැත් අවදනේ යැ: උඛෙව්නීකම් අනුව වැටෙන මෙහෙණ තුන් යළ තෙක් සමනුභාසනකම් කරණ කල්හි එය නො හරී නම් ඤත්තියෙහි දුකුළා වෙයි, දෙකම්වදනින් ථුලසීහු වෙති, කම්වදන් පිරියතැ පරිජි ඇවැත් වේ. භේදානුවර්‍තක භික්‍ෂූහු තුන්යළ තෙක් සමනුභාසනකම් කරණ කල්හි එය නො හරිත් නම් සඟවෙසෙස් ඇවැත් වෙයි, ලාමකදෘෂ්ටියෙහි තුන් යළ තෙක් සමනුභාසනකම් කරණ කල්හි එය නො හරිත් නම් පචිති ඇවැත් වේ. කිච්චාධිකරණ හේතුයෙන් මේ පස් ඇවැත් අවදනේ යි.</p><p>8. ඒ ඇවැත් සතර විපත් අතුරෙන් කෙතෙක් විපත් බෙජෙත් ද, සතර අධිකරණ අතුරෙන් කිනම් අධිකරණයෙක් ද, සත්වැදෑරුම් ආපත්තිස්කන්‍ධ අතුරෙන් කෙතෙක් ආපත්තිස්කන්‍ධයෙන් සඞ්ග්‍රහ කරණ ලදහු ද, සවැදෑරුම් ආපත්තිසමුට්ඨාන අතුරෙන් කෙතෙක් සමුට්ඨානයෙන් නගිත් ද, කෙතෙක් අධිකරණයෙන් කෙතෙක් තන්හි කෙතෙක් ශමථයෙන් සන්හිඳෙත් ද යත්:</p><p>ඒ ඇවැත්හු සතර විපත්ති අතුරෙන් කිසිවිටෙක ශීලවිපත්තිය ද කිසිවිටෙක ආචාරවිපත්තිය දැ යි විපත් දෙකක් බෙජෙත්. සතර අධිකරණ අතුරෙන් ආපත්තාධිකරණ යි. සත්වැදෑරුම් ආපත්තිස්කන්‍ධ අතුරෙන් කිසිවිටෙක පාරාජිකාපත්තිස්කන්‍ධයෙන් ද, කිසිවිටෙක සඞ්ඝාදිසේසාපත්තිස්කන්‍ධයෙන් ද, කිසිවිටෙක ථුල්ලච්චයාපත්තිස්කන්‍ධයෙන් ද, කිසිවිටෙක පාචිත්තියාපත්තිස්කන්‍ධයෙන් ද, කිසිවිටෙක දුක්කටාපත්තිස්කන්‍ධයෙන් දැ යි පස් ආපත්තිස්කන්‍ධයෙන් සඞ්ග්‍රහ කරණ ලදහු යැ. සවැදෑරුම් ආපත්තිසමුට්ඨාන අතුරෙන් එක් සමුට්ඨානයෙකින් නගිත්: කයින් ද වචනයෙන් ද සිතින් ද නගිත්. යම් ඒ පරිජි ඇවැතෙක් වේ ද, ඒ ඇවැත කවර අධිකරණයෙනුදු නො සන්හිඳෙයි, කවර තැනෙක්හිදු නො සන්හිඳෙයි, කවර ශමථයෙනුදු නො සන්හිඳේ. යම් ඒ ගරු ඇවැතෙක් වේ ද, ඒ ඇවැත කිච්චාධිකරණ නම් වූ එක් මැ අධිකරණයෙන් ද සඟමැද නම් වූ එක් තැනෙක්හි ද සම්මුඛාවිනයෙන් හා පටිඤ්ඤාතකරණයෙන් දැ යි දෙ ශමථයෙන් ද සන්හිඳෙයි. යම් ඒ ලුහු ඇවැත්හු වෙත් ද, ඒ ඇවැත්හු කිච්චාධිකරණ නම් වූ එක් ම අධිකරණයෙන් ද සඟමැද ගණමැද පුඟුලක්හු වෙතැ යන තුන් තන්හි ද කිසිවිටෙක සම්මුඛාවිනයෙන් ද පටිඤ්ඤාතකරණයෙන් ද, කිසිවිටෙක සම්මුඛාවිනයෙන් ද තිණවත්‍ථාරකයෙන් දැයි තුන් ශමථයෙන් සන්හිඳෙත්.</p></div>
 </div>
+<p class="bd0"><span class="bd0-h">The intention, question and answer, and the mixed · §348–351</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g3">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g3" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">The intention, question and answer, and the mixed</strong></div>
+<h4>The main idea</h4><p class="bd-p">(§348–351) Does one legal issue become another? No, but because of each the other three arise; the text defines each and shows the chain: the Saṅgha disputes, disputing one accuses, accusing one falls into an offence, and for that offence the Saṅgha does an act. Then a question on whether sammukhāvinaya goes with each of the other six settlements, its answer, and the statement that sammukhāvinaya and each of the others are mixed and cannot be told apart.</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p348">§348</a></span><span class="bd-body"><span class="bd-t">The legal issue arising from dispute does not become the issue from accusation, offence or duties; yet because of it those arise. The same is said of each of the four in turn.</span> <span class="bd-pali" lang="pi">අපි ච, විවාදාධිකරණපච්චයා හොති අනුවාදාධිකරණං</span></span></li>
+<li><span class="bd-n"><a href="#p348">§348</a></span><span class="bd-body"><span class="bd-t">The legal issue arising from dispute: bhikkhus dispute whether something is Dhamma or not Dhamma, or whether an offence is grave (duṭṭhulla) or not; the quarrelling, contention, wrangling, dispute, differing views, contrary views, heated talk and strife (medhaka) there is called that legal issue.</span> <span class="bd-pali" lang="pi">ඉධ භික්ඛූ විවදන්ති – ධම්මොති වා අධම්මොති වා</span></span></li>
+<li><span class="bd-n"><a href="#p348">§348</a></span><span class="bd-body"><span class="bd-t">The legal issue arising from accusation: bhikkhus accuse a bhikkhu of failure in virtue, conduct, view or livelihood; the accusing, charging and lending support to it is called that legal issue.</span> <span class="bd-pali" lang="pi">ඉධ භික්ඛූ භික්ඛුං අනුවදන්ති සීලවිපත්තියා වා ආචාරවිපත්තියා වා දිට්ඨිවිපත්තියා වා ආජීවවිපත්තියා වා</span></span></li>
+<li><span class="bd-n"><a href="#p348">§348</a></span><span class="bd-body"><span class="bd-t">The legal issue arising from offence: the five classes of offence, and the seven classes of offence.</span> <span class="bd-pali" lang="pi">පඤ්චපි ආපත්තික්ඛන්ධා ආපත්තාධිකරණං, සත්තපි ආපත්තික්ඛන්ධා ආපත්තාධිකරණං</span></span></li>
+<li><span class="bd-n"><a href="#p348">§348</a></span><span class="bd-body"><span class="bd-t">The legal issue arising from duties: whatever is the Saṅgha's business, what is to be done, the act by consultation (apalokana), the act by motion (ñatti), the act by motion and one announcement, the act by motion and three announcements.</span> <span class="bd-pali" lang="pi">යා සඞ්ඝස්ස කිච්චයතා කරණීයතා අපලොකනකම්මං ඤත්තිකම්මං</span></span></li>
+<li><span class="bd-n"><a href="#p348">§348</a></span><span class="bd-body"><span class="bd-t">The chain, the same for each starting point: about the legal issue the Saṅgha disputes (from dispute); disputing, one accuses (from accusation); accusing, one falls into an offence (from offence); for that offence the Saṅgha does an act (from duties).</span> <span class="bd-pali" lang="pi">තාය ආපත්තියා සඞ්ඝො කම්මං කරොති කිච්චාධිකරණං</span></span></li>
+<li><span class="bd-n"><a href="#p349">§349</a></span><span class="bd-body"><span class="bd-t">The questions: where there is sativinaya, is there sammukhāvinaya, and where there is sammukhāvinaya, is there sativinaya? And so for amūḷhavinaya, paṭiññātakaraṇa, yebhuyyasikā, tassapāpiyasikā and tiṇavatthāraka.</span> <span class="bd-pali" lang="pi">යත්ථ සතිවිනයො තත්ථ සම්මුඛාවිනයො</span></span></li>
+<li><span class="bd-n"><a href="#p350">§350</a></span><span class="bd-body"><span class="bd-t">The answers: when a legal issue is settled by sammukhāvinaya and sativinaya, where the one is the other is, and none of the other five is there; and so, in short, for each pair down to sammukhāvinaya and tiṇavatthāraka.</span> <span class="bd-pali" lang="pi">න තත්ථ අමූළ්හවිනයො, න තත්ථ පටිඤ්ඤාතකරණං</span></span></li>
+<li><span class="bd-n"><a href="#p351">§351</a></span><span class="bd-body"><span class="bd-t">Are sammukhāvinaya and sativinaya (and each of the others with sammukhāvinaya) mixed or unmixed, and can a difference be shown by separating them again and again? They are mixed, not unmixed, and no difference can be shown by separating them.</span> <span class="bd-pali" lang="pi">ඉමෙ ධම්මා සංසට්ඨා, නො විසංසට්ඨා</span></span></li>
+</ul>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>Not the same</b><span class="bd-t">No legal issue becomes another, but each gives rise to the other three (§348).</span> <span class="bd-pali" lang="pi">විවාදාධිකරණං න හොති අනුවාදාධිකරණං</span></li>
+<li><b>The chain</b><span class="bd-t">Dispute, accusation, offence, act of the Saṅgha (§348).</span> <span class="bd-pali" lang="pi">විවදමානො අනුවදති අනුවාදාධිකරණං</span></li>
+<li><b>Question</b><span class="bd-t">Sammukhāvinaya with each of the other six settlements (§349).</span> <span class="bd-pali" lang="pi">යත්ථ සම්මුඛාවිනයො තත්ථ තිණවත්ථාරකො</span></li>
+<li><b>Answer</b><span class="bd-t">Each pair goes together, without the other five (§350).</span> <span class="bd-pali" lang="pi">අධිකරණං වූපසම්මති</span></li>
+<li><b>Mixed</b><span class="bd-t">Mixed, and not to be told apart (§351).</span> <span class="bd-pali" lang="pi">න ච ලබ්භා ඉමෙසං ධම්මානං විනිබ්භුජිත්වා විනිබ්භුජිත්වා නානාකරණං පඤ්ඤාපෙතුං</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">විවදති</span></dt><dd>disputes; argues; quarrels</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අනුවදති</span></dt><dd>blames; accuses</dd></div>
+<div><dt><span class="bd-pali" lang="pi">භණ්ඩන</span></dt><dd>quarrelling; conflict</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කලහ</span></dt><dd>quarrel; dispute</dd></div>
+<div><dt><span class="bd-pali" lang="pi">විපච්චතා</span></dt><dd>heated speech; quarrelsome talk</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අනුබලප්පදාන</span></dt><dd>lending support (to an accusation)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කිච්චයතා</span></dt><dd>business; what is to be done</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අපලොකනකම්ම</span></dt><dd>act by consultation</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඤත්තිචතුත්ථකම්ම</span></dt><dd>act of motion and three announcements</dd></div>
+<div><dt><span class="bd-pali" lang="pi">වූපසම්මති</span></dt><dd>is settled; subsides</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සංසට්ඨ</span></dt><dd>mixed; joined together</dd></div>
+<div><dt><span class="bd-pali" lang="pi">විසංසට්ඨ</span></dt><dd>unmixed; separate</dd></div>
+<div><dt><span class="bd-pali" lang="pi">විනිබ්භුජිත්වා</span></dt><dd>having separated; having distinguished</dd></div>
+<div><dt><span class="bd-pali" lang="pi">නානාකරණ</span></dt><dd>difference; distinction</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>No legal issue is another, but each gives rise to the rest: the Saṅgha disputes, the disputant accuses, the accuser falls into an offence, and the Saṅgha acts on it. Sammukhāvinaya goes with each of the other six settlements, without the other five, and the two are mixed and cannot be told apart.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g3">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row rule" id="p348">
   <div class="gut"><a class="pn" href="#p348" aria-label="Paragraph 348">348</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">5. අධිකරණාධිප්පායො</h4><p>විවාදාධිකරණං හොති අනුවාදාධිකරණං, හොති ආපත්තාධිකරණං, හොති කිච්චාධිකරණං. විවාදාධිකරණං න හොති අනුවාදාධිකරණං, න හොති ආපත්තාධිකරණං, න හොති කිච්චාධිකරණං; අපි ච, විවාදාධිකරණපච්චයා හොති අනුවාදාධිකරණං, හොති ආපත්තාධිකරණං, හොති කිච්චාධිකරණං. යථා කථං විය? (චූළව. 215; පරි. 314) ඉධ භික්ඛූ විවදන්ති – ධම්මොති වා අධම්මොති වා දුට්ඨුල්ලාපත්තීති වා අදුට්ඨුල්ලාපත්තීති වා. යං තත්ථ භණ්ඩනං කලහො විග්ගහො විවාදො නානාවාදො අඤ්ඤථාවාදො විපච්චතාය වොහාරො මෙධකං, ඉදං වුච්චති විවාදාධිකරණං. විවාදාධිකරණෙ සඞ්ඝො විවදති විවාදාධිකරණං. විවදමානො අනුවදති අනුවාදාධිකරණං. අනුවදමානො ආපත්තිං ආපජ්ජති ආපත්තාධිකරණං. තාය ආපත්තියා සඞ්ඝො කම්මං කරොති කිච්චාධිකරණං. එවං විවාදාධිකරණපච්චයා හොති අනුවාදාධිකරණං, හොති ආපත්තාධිකරණං, හොති කිච්චාධිකරණං.</p><p>අනුවාදාධිකරණං හොති ආපත්තාධිකරණං, හොති කිච්චාධිකරණං, හොති විවාදාධිකරණං. අනුවාදාධිකරණං න හොති ආපත්තාධිකරණං, න හොති කිච්චාධිකරණං, න හොති විවාදාධිකරණං; අපි ච, අනුවාදාධිකරණපච්චයා හොති ආපත්තාධිකරණං, හොති කිච්චාධිකරණං, හොති විවාදාධිකරණං. යථා කථං විය? ඉධ භික්ඛූ භික්ඛුං අනුවදන්ති සීලවිපත්තියා වා ආචාරවිපත්තියා වා දිට්ඨිවිපත්තියා වා ආජීවවිපත්තියා වා. යො තත්ථ අනුවාදො අනුවදනා අනුල්ලපනා අනුභණනා අනුසම්පවඞ්කතා අබ්භුස්සහනතා අනුබලප්පදානං, ඉදං වුච්චති අනුවාදාධිකරණං. අනුවාදාධිකරණෙ සඞ්ඝො විවදති, විවාදාධිකරණං. විවදමානො අනුවදති, අනුවාදාධිකරණං. අනුවදමානො ආපත්තිං ආපජ්ජති, ආපත්තාධිකරණං. තාය ආපත්තියා සඞ්ඝො කම්මං කරොති, කිච්චාධිකරණං. එවං අනුවාදාධිකරණපච්චයා හොති ආපත්තාධිකරණං, හොති කිච්චාධිකරණං, හොති විවාදාධිකරණං.</p><p>ආපත්තාධිකරණං හොති කිච්චාධිකරණං, හොති විවාදාධිකරණං, හොති අනුවාදාධිකරණං. ආපත්තාධිකරණං න හොති කිච්චාධිකරණං, න හොති විවාදාධිකරණං, න හොති අනුවාදාධිකරණං; අපි ච, ආපත්තාධිකරණපච්චයා හොති කිච්චාධිකරණං, හොති විවාදාධිකරණං, හොති අනුවාදාධිකරණං. යථා කථං විය? (චූළව. 215; පරි. 348) පඤ්චපි ආපත්තික්ඛන්ධා ආපත්තාධිකරණං, සත්තපි ආපත්තික්ඛන්ධා ආපත්තාධිකරණං, ඉදං වුච්චති ආපත්තාධිකරණං. ආපත්තාධිකරණෙ සඞ්ඝො විවදති විවාදාධිකරණං. විවදමානො අනුවදති අනුවාදාධිකරණං. අනුවදමානො ආපත්තිං ආපජ්ජති ආපත්තාධිකරණං. තාය ආපත්තියා සඞ්ඝො කම්මං කරොති කිච්චාධිකරණං. එවං ආපත්තාධිකරණපච්චයා හොති කිච්චාධිකරණං, හොති විවාදාධිකරණං, හොති අනුවාදාධිකරණං.</p><p>කිච්චාධිකරණං හොති විවාදාධිකරණං, හොති අනුවාදාධිකරණං, හොති ආපත්තාධිකරණං. කිච්චාධිකරණං න හොති විවාදාධිකරණං, න හොති අනුවාදාධිකරණං, න හොති ආපත්තාධිකරණං; අපි ච, කිච්චාධිකරණපච්චයා හොති විවාදාධිකරණං, හොති අනුවාදාධිකරණං, හොති ආපත්තාධිකරණං. යථා කථං විය? යා සඞ්ඝස්ස කිච්චයතා කරණීයතා අපලොකනකම්මං ඤත්තිකම්මං ඤත්තිදුතියකම්මං ඤත්තිචතුත්ථකම්මං, ඉදං වුච්චති කිච්චාධිකරණං. කිච්චාධිකරණෙ සඞ්ඝො විවදති විවාදාධිකරණං. විවදමානො අනුවදති අනුවාදාධිකරණං. අනුවදමානො ආපත්තිං ආපජ්ජති ආපත්තාධිකරණං. තාය ආපත්තියා සඞ්ඝො කම්මං කරොති කිච්චාධිකරණං. එවං කිච්චාධිකරණපච්චයා හොති විවාදාධිකරණං, හොති අනුවාදාධිකරණං, හොති ආපත්තාධිකරණං.</p></div>
@@ -375,6 +575,60 @@ h1,.sub{overflow-wrap:anywhere}
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">8. සංසට්ඨවාරො</h4><p>සම්මුඛාවිනයොති වා සතිවිනයොති වා – ඉමෙ ධම්මා සංසට්ඨා උදාහු විසංසට්ඨා? ලබ්භා ච පනිමෙසං ධම්මානං විනිබ්භුජිත්වා විනිබ්භුජිත්වා නානාකරණං පඤ්ඤාපෙතුං? සම්මුඛාවිනයොති වා අමූළ්හවිනයොති වා…පෙ… සම්මුඛාවිනයොති වා පටිඤ්ඤාතකරණන්ති වා… සම්මුඛාවිනයොති වා යෙභුය්‍යසිකාති වා… සම්මුඛාවිනයොති වා තස්සපාපියසිකාති වා… සම්මුඛාවිනයොති වා තිණවත්ථාරකොති – ඉමෙ ධම්මා සංසට්ඨා උදාහු විසංසට්ඨා? ලබ්භා ච පනිමෙසං ධම්මානං විනිබ්භුජිත්වා විනිබ්භුජිත්වා නානාකරණං පඤ්ඤාපෙතුං?</p><p>සම්මුඛාවිනයොති වා සතිවිනයොති වා – ඉමෙ ධම්මා සංසට්ඨා, නො විසංසට්ඨා; න ච ලබ්භා ඉමෙසං ධම්මානං විනිබ්භුජිත්වා විනිබ්භුජිත්වා නානාකරණං පඤ්ඤාපෙතුං. සම්මුඛාවිනයොති වා අමූළ්හවිනයොති වා…පෙ… සම්මුඛාවිනයොති වා පටිඤ්ඤාතකරණන්ති වා… සම්මුඛාවිනයොති වා යෙභුය්‍යසිකාති වා… සම්මුඛාවිනයොති වා තස්සපාපියසිකාති වා… සම්මුඛාවිනයොති වා තිණවත්ථාරකොති වා – ඉමෙ ධම්මා සංසට්ඨා, නො විසංසට්ඨා; න ච ලබ්භා ඉමෙසං ධම්මානං විනිබ්භුජිත්වා විනිබ්භුජිත්වා නානාකරණං පඤ්ඤාපෙතුං.</p></div>
   <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><h4 class="sih">සංසෘෂ්ටවාරය</h4><p>1. සම්මුඛාවිනයැ යි හෝ සතිවිනයැ යි හෝ මේ ධර්‍මයෝ මිශ්‍රයෝ ද නැතහොත් අමිශ්‍රයෝ ද, මේ ධර්‍මයන් වෙන් වෙන් කොට වෙනස දක්වන්නට ලැබේ ද යත්: සම්මුඛාවිනයැ යි හෝ අමූළ්හවිනයැ යි හෝ ... සම්මුඛාවිනයැ යි හෝ පටිඤ්ඤාතකරණය යි හෝ ... සම්මුඛාවිනයැ යි හෝ යේභුය්‍යසිකායැ යි හෝ ... සම්මුඛාවිනයැ යි හෝ තස්සපාපිය්‍යාසිකා යැ යි හෝ ... සම්මුඛාවිනයැ යි හෝ තිණවත්‍ථාරක යැ යි හෝ මේ ධර්‍මයෝ මිශ්‍රයෝ ද නැතහොත් අමිශ්‍රයෝ ද, මේ ධර්‍මයන් වෙන් වෙන් කොට වෙනස දක්වන්නට ලැබේ ද යත්:</p><p>2. සම්මුඛාවිනයැ යි හෝ සතිවිනයැ යි හෝ මේ ධර්‍මයෝ මිශ්‍රයහ, අමිශ්‍රයෝ නො වෙත්. මේ ධර්‍මයන් වෙන් වෙන් කොට වෙනස දක්වන්නට නො ලැබිය හැක්කැ. සම්මුඛාවිනයැ යි හෝ අමූළ්හවිනයැ යි හෝ ... සම්මුඛාවිනයැ යි හෝ පටිඤ්ඤාතකරණයැ යි හෝ ... සම්මුඛාවිනයැ හෝ යෙභූය්‍යසිකායැ යි හෝ ... සම්මුඛාවිනයැ යි හෝ තස්සපාපිය්‍යසිකායැ යි හෝ ... සම්මුඛාවිනයැ යි හෝ තිණවත්‍ථාරකයැ යි හෝ මේ ධර්‍මයෝ මිශ්‍රයහ, අමිශ්‍රයෝ නො වෙත්. මේ ධර්‍මයන් වෙන් වෙන් කොට වෙනස දක්වන්නට නො ලැබිය හැකියි.</p></div>
 </div>
+<p class="bd0"><span class="bd0-h">The sources of the seven settlements, and their meanings · §352–358</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g4">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g4" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">The sources of the seven settlements, and their meanings</strong></div>
+<h4>The main idea</h4><p class="bd-p">The seven settlements are taken as the legal issues were (§352–354): their source (asked three times and answered “source”, “cause”, “condition”), their twenty-six roots and thirty-six origins, and whether sammukhāvinaya and each of the others differ in meaning and in wording. Then each of the four legal issues is set out four ways (§355–358): what is that kind of thing and a legal issue, what is that kind of thing but not a legal issue, what is a legal issue but not that kind of thing, and what is both.</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p352">§352</a></span><span class="bd-body"><span class="bd-t">Asked what each of the seven settlements has as its source, origin, birth, production, make-up and origination, the text answers “source” (nidāna), then “cause” (hetu), then “condition” (paccaya), most of the seven in short.</span> <span class="bd-pali" lang="pi">සම්මුඛාවිනයො නිදානනිදානො, නිදානසමුදයො</span></span></li>
+<li><span class="bd-n"><a href="#p353">§353</a></span><span class="bd-body"><span class="bd-t">The text says the seven have twenty-six roots: four each for sammukhāvinaya, sativinaya, amūḷhavinaya, yebhuyyasikā, tassapāpiyasikā and tiṇavatthāraka, and two for paṭiññātakaraṇa.</span> <span class="bd-pali" lang="pi">සත්තන්නං සමථානං ඡබ්බීස මූලානි, ඡත්තිංස සමුට්ඨානා</span></span></li>
+<li><span class="bd-n"><a href="#p353">§353</a></span><span class="bd-body"><span class="bd-t">The four roots of sammukhāvinaya (and, at the end, of tiṇavatthāraka): presence of the Saṅgha, of the Dhamma, of the Vinaya, of the person.</span> <span class="bd-pali" lang="pi">සඞ්ඝසම්මුඛතා, ධම්මසම්මුඛතා, විනයසම්මුඛතා, පුග්ගලසම්මුඛතා</span></span></li>
+<li><span class="bd-n"><a href="#p353">§353</a></span><span class="bd-body"><span class="bd-t">The two roots of paṭiññātakaraṇa: the one who confesses and the one to whom he confesses.</span> <span class="bd-pali" lang="pi">යො ච දෙසෙති යස්ස ච දෙසෙති</span></span></li>
+<li><span class="bd-n"><a href="#p353">§353</a></span><span class="bd-body"><span class="bd-t">The thirty-six origins: for the act of each of sativinaya, amūḷhavinaya, paṭiññātakaraṇa, yebhuyyasikā, tassapāpiyasikā and tiṇavatthāraka, its doing, making, approaching, undertaking, consenting and not protesting (for amūḷhavinaya to tassapāpiyasikā in short).</span> <span class="bd-pali" lang="pi">කිරියා, කරණං, උපගමනං, අජ්ඣුපගමනං, අධිවාසනා, අප්පටික්කොසනා</span></span></li>
+<li><span class="bd-n"><a href="#p354">§354</a></span><span class="bd-body"><span class="bd-t">Are sammukhāvinaya and sativinaya (and each of the others with sammukhāvinaya) different in meaning and different in wording, or one in meaning and different only in wording? Different in meaning and different in wording.</span> <span class="bd-pali" lang="pi">ඉමෙ ධම්මා නානත්ථා චෙව නානාබ්‍යඤ්ජනා ච</span></span></li>
+<li><span class="bd-n"><a href="#p355">§355</a></span><span class="bd-body"><span class="bd-t">Dispute: the dispute among bhikkhus over Dhamma and not Dhamma … is a dispute and a legal issue; a mother disputing with her son, a son with his mother, a father with his son, a son with his father, brother with brother, brother with sister, sister with brother, friend with friend, is a dispute but not a legal issue; the issues from accusation, offence and duties are legal issues but not disputes; the issue from dispute is both.</span> <span class="bd-pali" lang="pi">මාතාපි පුත්තෙන විවදති</span></span></li>
+<li><span class="bd-n"><a href="#p356">§356</a></span><span class="bd-body"><span class="bd-t">Accusation: the same four ways; bhikkhus accusing a bhikkhu of failure in virtue, conduct, view or livelihood is the legal issue; mother, father, son, brother, sister and friend accusing one another is accusation but not a legal issue.</span> <span class="bd-pali" lang="pi">මාතාපි පුත්තං අනුවදති</span></span></li>
+<li><span class="bd-n"><a href="#p357">§357</a></span><span class="bd-body"><span class="bd-t">Offence (āpatti): the five classes and the seven classes of offence are the legal issue; stream-entry (sotāpatti) and attainment (samāpatti) are an āpatti but not a legal issue.</span> <span class="bd-pali" lang="pi">සොතාපත්ති සමාපත්ති – අයං ආපත්ති නො අධිකරණං</span></span></li>
+<li><span class="bd-n"><a href="#p358">§358</a></span><span class="bd-body"><span class="bd-t">Duties (kicca): the Saṅgha's business, what is to be done, and the acts by consultation, by motion, by motion and one announcement and by motion and three announcements are the legal issue; duties to a teacher, to a preceptor, to one with the same preceptor and to one with the same teacher are duties but not a legal issue.</span> <span class="bd-pali" lang="pi">ආචරියකිච්චං උපජ්ඣායකිච්චං</span></span></li>
+</ul>
+<h4>Side by side</h4><div class="bd-cmp" style="--n:2">
+<div class="bd-col" style="--r:5"><h5>that kind of thing, not a legal issue</h5>
+<div class="bd-cell"><span class="bd-lab">dispute (§355)</span><span class="bd-t">mother, father, son, brother, sister, friend disputing</span> <span class="bd-pali" lang="pi">අයං විවාදො නො අධිකරණං</span></div>
+<div class="bd-cell"><span class="bd-lab">accusation (§356)</span><span class="bd-t">mother, father, son, brother, sister, friend accusing</span> <span class="bd-pali" lang="pi">අයං අනුවාදො නො අධිකරණං</span></div>
+<div class="bd-cell"><span class="bd-lab">offence (§357)</span><span class="bd-t">stream-entry, attainment</span> <span class="bd-pali" lang="pi">අයං ආපත්ති නො අධිකරණං</span></div>
+<div class="bd-cell"><span class="bd-lab">duties (§358)</span><span class="bd-t">duties to teacher, preceptor and fellows</span> <span class="bd-pali" lang="pi">ඉදං කිච්චං නො අධිකරණං</span></div>
+</div>
+<div class="bd-col" style="--r:5"><h5>a legal issue, not that kind of thing</h5>
+<div class="bd-cell"><span class="bd-lab">dispute (§355)</span><span class="bd-t">the issues from accusation, offence, duties</span> <span class="bd-pali" lang="pi">අනුවාදාධිකරණං, ආපත්තාධිකරණං, කිච්චාධිකරණං – ඉදං අධිකරණං නො විවාදො</span></div>
+<div class="bd-cell"><span class="bd-lab">accusation (§356)</span><span class="bd-t">the issues from offence, duties, dispute</span> <span class="bd-pali" lang="pi">ඉදං අධිකරණං නො අනුවාදො</span></div>
+<div class="bd-cell"><span class="bd-lab">offence (§357)</span><span class="bd-t">the issues from duties, dispute, accusation</span> <span class="bd-pali" lang="pi">ඉදං අධිකරණං නො ආපත්ති</span></div>
+<div class="bd-cell"><span class="bd-lab">duties (§358)</span><span class="bd-t">the issues from dispute, accusation, offence</span> <span class="bd-pali" lang="pi">ඉදං අධිකරණං නො කිච්චං</span></div>
+</div>
+</div>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>Source</b><span class="bd-t">Each settlement has source, cause and condition as its source (§352).</span> <span class="bd-pali" lang="pi">පච්චයනිදානො, පච්චයසමුදයො</span></li>
+<li><b>Roots and origins</b><span class="bd-t">Twenty-six roots and thirty-six origins (§353).</span> <span class="bd-pali" lang="pi">සත්තන්නං සමථානං ඉමෙ ඡත්තිංස සමුට්ඨානා</span></li>
+<li><b>Meaning</b><span class="bd-t">Different in meaning and in wording (§354).</span> <span class="bd-pali" lang="pi">නානත්ථා චෙව නානාබ්‍යඤ්ජනා ච</span></li>
+<li><b>Four ways</b><span class="bd-t">Each legal issue set out four ways (§355–358).</span> <span class="bd-pali" lang="pi">අධිකරණඤ්චෙව විවාදො ච</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">නිදානනිදාන</span></dt><dd>having source as source</dd></div>
+<div><dt><span class="bd-pali" lang="pi">හෙතුසමුදය</span></dt><dd>arising from a cause</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පච්චයසමුට්ඨාන</span></dt><dd>arising from conditions</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සඞ්ඝසම්මුඛතා</span></dt><dd>being face to face with the community</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පුග්ගලසම්මුඛතා</span></dt><dd>being face to face with the individual</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අජ්ඣුපගමන</span></dt><dd>undertaking; agreeing to</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අප්පටික්කොසනා</span></dt><dd>not objecting; not protesting</dd></div>
+<div><dt><span class="bd-pali" lang="pi">නානත්ථ</span></dt><dd>different in meaning</dd></div>
+<div><dt><span class="bd-pali" lang="pi">නානාබ්‍යඤ්ජන</span></dt><dd>different in wording</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සහාය</span></dt><dd>friend; companion</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සොතාපත්ති</span></dt><dd>stream-entry</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සමාපත්ති</span></dt><dd>attainment</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උපජ්ඣායකිච්ච</span></dt><dd>duty to a preceptor</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සමානාචරියකිච්ච</span></dt><dd>duty to one with the same teacher</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>The seven settlements have source, cause and condition as their source, twenty-six roots and thirty-six origins, and differ in meaning and in wording; and each legal issue is set out four ways, from disputes and accusations among family and friends, stream-entry and attainment, and duties to teachers, which are not legal issues, to the legal issues themselves.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g4">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row rule" id="p352">
   <div class="gut"><a class="pn" href="#p352" aria-label="Paragraph 352">352</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">9. සත්තසමථනිදානං</h4><p>සම්මුඛාවිනයො කිංනිදානො, කිංසමුදයො, කිංජාතිකො, කිංපභවො, කිංසම්භාරො කිංසමුට්ඨානො? සතිවිනයො කිංනිදානො, කිංසමුදයො, කිංජාතිකො, කිංපභවො, කිංසම්භාරො, කිංසමුට්ඨානො? අමූළ්හවිනයො කිංනිදානො, කිංසමුදයො, කිංජාතිකො, කිංපභවො, කිංසම්භාරො, කිංසමුට්ඨානො? පටිඤ්ඤාතකරණං කිංනිදානං, කිංසමුදයං, කිංජාතිකං, කිංපභවං, කිංසම්භාරං, කිංසමුට්ඨානං? යෙභුය්‍යසිකා කිංනිදානා, කිංසමුදයා, කිංජාතිකා, කිංපභවා, කිංසම්භාරා, කිංසමුට්ඨානා? තස්සපාපියසිකා කිංනිදානා, කිංසමුදයා, කිංජාතිකා, කිංපභවා, කිංසම්භාරා, කිංසමුට්ඨානා තිණවත්ථාරකො කිංනිදානො, කිංසමුදයො, කිංජාතිකො, කිංපභවො, කිංසම්භාරො, කිංසමුට්ඨානො?</p><p>සම්මුඛාවිනයො නිදානනිදානො, නිදානසමුදයො, නිදානජාතිකො, නිදානපභවො, නිදානසම්භාරො, නිදානසමුට්ඨානො. සතිවිනයො…පෙ… අමූළ්හවිනයො…පෙ… පටිඤ්ඤාතකරණං නිදානනිදානං, නිදානසමුදයං, නිදානජාතිකං, නිදානපභවං, නිදානසම්භාරං, නිදානසමුට්ඨානං. යෙභුය්‍යසිකා…පෙ… තස්සපාපියසිකා නිදානනිදානා, නිදානසමුදයා, නිදානජාතිකා, නිදානපභවා, නිදානසම්භාරා, නිදානසමුට්ඨානා. තිණවත්ථාරකො නිදානනිදානො, නිදානසමුදයො, නිදානජාතිකො, නිදානපභවො, නිදානසම්භාරො, නිදානසමුට්ඨානො.</p><p>සම්මුඛාවිනයො කිංනිදානො, කිංසමුදයො, කිංජාතිකො, කිංපභවො, කිංසම්භාරො, කිංසමුට්ඨානො? සතිවිනයො…පෙ… අමූළ්හවිනයො…පෙ… පටිඤ්ඤාතකරණං…පෙ… යෙභුය්‍යසිකා…පෙ… තස්සපාපියසිකා…පෙ… තිණවත්ථාරකො කිංනිදානො, කිංසමුදයො, කිංජාතිකො, කිංපභවො, කිංසම්භාරො, කිංසමුට්ඨානො?</p><p>සම්මුඛාවිනයො හෙතුනිදානො, හෙතුසමුදයො, හෙතුජාතිකො, හෙතුපභවො, හෙතුසම්භාරො, හෙතුසමුට්ඨානො. සතිවිනයො…පෙ… අමූළ්හවිනයො…පෙ… පටිඤ්ඤාතකරණං හෙතුනිදානං, හෙතුසමුදයං, හෙතුජාතිකං, හෙතුපභවං, හෙතුසම්භාරං, හෙතුසමුට්ඨානං. යෙභුය්‍යසිකා…පෙ… තස්සපාපියසිකා හෙතුනිදානා, හෙතුසමුදයා, හෙතුජාතිකා, හෙතුපභවා, හෙතුසම්භාරා, හෙතුසමුට්ඨානා. තිණවත්ථාරකො හෙතුනිදානො, හෙතුසමුදයො, හෙතුජාතිකො, හෙතුපභවො, හෙතුසම්භාරො, හෙතුසමුට්ඨානො.</p><p>සම්මුඛාවිනයො කිංනිදානො, කිංසමුදයො, කිංජාතිකො, කිංපභවො, කිංසම්භාරො, කිංසමුට්ඨානො? සතිවිනයො…පෙ… අමූළ්හවිනයො…පෙ… පටිඤ්ඤාතකරණං…පෙ… යෙභුය්‍යසිකා…පෙ… තස්සපාපියසිකා…පෙ… තිණවත්ථාරකො කිංනිදානො, කිංසමුදයො, කිංජාතිකො, කිංපභවො, කිංසම්භාරො, කිංසමුට්ඨානො? සම්මුඛාවිනයො පච්චයනිදානො, පච්චයසමුදයො, පච්චයජාතිකො, පච්චයපභවො, පච්චයසම්භාරො, පච්චයසමුට්ඨානො. සතිවිනයො…පෙ… අමූළ්හවිනයො…පෙ… පටිඤ්ඤාතකරණං පච්චයනිදානං, පච්චයසමුදයං, පච්චයජාතිකං, පච්චයපභවං, පච්චයසම්භාරං, පච්චයසමුට්ඨානං. යෙභුය්‍යසිකා…පෙ… තස්සපාපියසිකා පච්චයනිදානා, පච්චයසමුදයා, පච්චයජාතිකා, පච්චයපභවා, පච්චයසම්භාරා, පච්චයසමුට්ඨානා. තිණවත්ථාරකො පච්චයනිදානො, පච්චයසමුදයො, පච්චයජාතිකො, පච්චයපභවො, පච්චයසම්භාරො, පච්චයසමුට්ඨානො.</p></div>
@@ -469,6 +723,30 @@ h1,.sub{overflow-wrap:anywhere}
     var id=location.hash.slice(1);if(!id)return;var el=document.getElementById(id);
     if(el&&el.classList.contains("anc")){var r=el.closest(".row");if(r)r.classList.add("hit");}}
   window.addEventListener("hashchange",hit);hit();
+})();
+</script>
+<script>
+(function(){
+  var K="kn-bd-shown",chips=document.querySelectorAll(".bd-chip"),tog=document.getElementById("bd-toggle");
+  function panel(b){return document.getElementById(b.getAttribute("aria-controls"));}
+  function open(b,on){var s=panel(b);if(!s)return;b.setAttribute("aria-expanded",String(on));s.hidden=!on;}
+  chips.forEach(function(b){open(b,false);b.addEventListener("click",function(){open(b,b.getAttribute("aria-expanded")!=="true");});});
+  document.querySelectorAll(".bd-close").forEach(function(c){c.addEventListener("click",function(){
+    var id=c.getAttribute("aria-controls");chips.forEach(function(b){if(b.getAttribute("aria-controls")===id){open(b,false);b.focus();}});});});
+  if(tog){
+    function set(on){document.body.classList.toggle("bd-off",!on);tog.setAttribute("data-on",String(on));
+      tog.textContent=on?"Hide English guides":"Show English guides";if(!on)chips.forEach(function(b){open(b,false);});}
+    var v=true;try{v=localStorage.getItem(K)!=="0";}catch(e){}
+    set(v);
+    tog.addEventListener("click",function(){var on=tog.getAttribute("data-on")!=="true";set(on);try{localStorage.setItem(K,on?"1":"0");}catch(e){}});
+  }
+  /* key words wider than the word column put their meaning on the next line, in the meanings column; measured when a
+     panel opens, when the fonts arrive and when the window changes size */
+  var gl=document.querySelectorAll(".bd-gloss dt");
+  function fit(dt){var m=parseFloat(getComputedStyle(dt).minWidth)||0,w=dt.getBoundingClientRect().width;
+    if(w>0)dt.parentNode.classList.toggle("wrap",w>m+1);}
+  if(window.ResizeObserver){var ro=new ResizeObserver(function(es){es.forEach(function(e){fit(e.target);});});
+    gl.forEach(function(d){ro.observe(d);});}else gl.forEach(fit);
 })();
 </script>
 <script id="ux-nav-js">

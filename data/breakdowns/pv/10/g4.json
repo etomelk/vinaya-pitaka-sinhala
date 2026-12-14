@@ -1,0 +1,95 @@
+{
+ "id": "10-g4",
+ "book": "pv",
+ "page": 10,
+ "section": "g4",
+ "paras": ["352", "358"],
+ "title": "9. Sattasamathanidānaṃ",
+ "titleEnglish": "The sources of the seven settlements, and their meanings",
+ "reviewed": true,
+ "mainIdea": "The seven settlements are taken as the legal issues were (§352–354): their source (asked three times and answered “source”, “cause”, “condition”), their twenty-six roots and thirty-six origins, and whether sammukhāvinaya and each of the others differ in meaning and in wording. Then each of the four legal issues is set out four ways (§355–358): what is that kind of thing and a legal issue, what is that kind of thing but not a legal issue, what is a legal issue but not that kind of thing, and what is both.",
+ "items": [
+  {
+   "text": "Asked what each of the seven settlements has as its source, origin, birth, production, make-up and origination, the text answers “source” (nidāna), then “cause” (hetu), then “condition” (paccaya), most of the seven in short.",
+   "pali": "Sammukhāvinayo nidānanidāno, nidānasamudayo",
+   "paras": "352"
+  },
+  {
+   "text": "The text says the seven have twenty-six roots: four each for sammukhāvinaya, sativinaya, amūḷhavinaya, yebhuyyasikā, tassapāpiyasikā and tiṇavatthāraka, and two for paṭiññātakaraṇa.",
+   "pali": "Sattannaṃ samathānaṃ chabbīsa mūlāni, chattiṃsa samuṭṭhānā",
+   "paras": "353"
+  },
+  {
+   "text": "The four roots of sammukhāvinaya (and, at the end, of tiṇavatthāraka): presence of the Saṅgha, of the Dhamma, of the Vinaya, of the person.",
+   "pali": "Saṅghasammukhatā, dhammasammukhatā, vinayasammukhatā, puggalasammukhatā",
+   "paras": "353"
+  },
+  {
+   "text": "The two roots of paṭiññātakaraṇa: the one who confesses and the one to whom he confesses.",
+   "pali": "yo ca deseti yassa ca deseti",
+   "paras": "353"
+  },
+  {
+   "text": "The thirty-six origins: for the act of each of sativinaya, amūḷhavinaya, paṭiññātakaraṇa, yebhuyyasikā, tassapāpiyasikā and tiṇavatthāraka, its doing, making, approaching, undertaking, consenting and not protesting (for amūḷhavinaya to tassapāpiyasikā in short).",
+   "pali": "kiriyā, karaṇaṃ, upagamanaṃ, ajjhupagamanaṃ, adhivāsanā, appaṭikkosanā",
+   "paras": "353"
+  },
+  {
+   "text": "Are sammukhāvinaya and sativinaya (and each of the others with sammukhāvinaya) different in meaning and different in wording, or one in meaning and different only in wording? Different in meaning and different in wording.",
+   "pali": "ime dhammā nānatthā ceva nānābyañjanā ca",
+   "paras": "354"
+  },
+  {
+   "text": "Dispute: the dispute among bhikkhus over Dhamma and not Dhamma … is a dispute and a legal issue; a mother disputing with her son, a son with his mother, a father with his son, a son with his father, brother with brother, brother with sister, sister with brother, friend with friend, is a dispute but not a legal issue; the issues from accusation, offence and duties are legal issues but not disputes; the issue from dispute is both.",
+   "pali": "Mātāpi puttena vivadati",
+   "paras": "355"
+  },
+  {
+   "text": "Accusation: the same four ways; bhikkhus accusing a bhikkhu of failure in virtue, conduct, view or livelihood is the legal issue; mother, father, son, brother, sister and friend accusing one another is accusation but not a legal issue.",
+   "pali": "Mātāpi puttaṃ anuvadati",
+   "paras": "356"
+  },
+  {
+   "text": "Offence (āpatti): the five classes and the seven classes of offence are the legal issue; stream-entry (sotāpatti) and attainment (samāpatti) are an āpatti but not a legal issue.",
+   "pali": "Sotāpatti samāpatti – ayaṃ āpatti no adhikaraṇaṃ",
+   "paras": "357"
+  },
+  {
+   "text": "Duties (kicca): the Saṅgha's business, what is to be done, and the acts by consultation, by motion, by motion and one announcement and by motion and three announcements are the legal issue; duties to a teacher, to a preceptor, to one with the same preceptor and to one with the same teacher are duties but not a legal issue.",
+   "pali": "Ācariyakiccaṃ upajjhāyakiccaṃ",
+   "paras": "358"
+  }
+ ],
+ "compare": {
+  "columns": ["that kind of thing, not a legal issue", "a legal issue, not that kind of thing"],
+  "rows": [
+   {"label": "dispute (§355)", "cells": [{"text": "mother, father, son, brother, sister, friend disputing", "pali": "ayaṃ vivādo no adhikaraṇaṃ"}, {"text": "the issues from accusation, offence, duties", "pali": "Anuvādādhikaraṇaṃ, āpattādhikaraṇaṃ, kiccādhikaraṇaṃ – idaṃ adhikaraṇaṃ no vivādo"}]},
+   {"label": "accusation (§356)", "cells": [{"text": "mother, father, son, brother, sister, friend accusing", "pali": "ayaṃ anuvādo no adhikaraṇaṃ"}, {"text": "the issues from offence, duties, dispute", "pali": "idaṃ adhikaraṇaṃ no anuvādo"}]},
+   {"label": "offence (§357)", "cells": [{"text": "stream-entry, attainment", "pali": "ayaṃ āpatti no adhikaraṇaṃ"}, {"text": "the issues from duties, dispute, accusation", "pali": "idaṃ adhikaraṇaṃ no āpatti"}]},
+   {"label": "duties (§358)", "cells": [{"text": "duties to teacher, preceptor and fellows", "pali": "idaṃ kiccaṃ no adhikaraṇaṃ"}, {"text": "the issues from dispute, accusation, offence", "pali": "idaṃ adhikaraṇaṃ no kiccaṃ"}]}
+  ]
+ },
+ "flow": [
+  {"step": "Source", "text": "Each settlement has source, cause and condition as its source (§352).", "pali": "paccayanidāno, paccayasamudayo"},
+  {"step": "Roots and origins", "text": "Twenty-six roots and thirty-six origins (§353).", "pali": "sattannaṃ samathānaṃ ime chattiṃsa samuṭṭhānā"},
+  {"step": "Meaning", "text": "Different in meaning and in wording (§354).", "pali": "nānatthā ceva nānābyañjanā ca"},
+  {"step": "Four ways", "text": "Each legal issue set out four ways (§355–358).", "pali": "adhikaraṇañceva vivādo ca"}
+ ],
+ "glossary": [
+  {"pali": "nidānanidāna", "meaning": "having source as source"},
+  {"pali": "hetusamudaya", "meaning": "arising from a cause"},
+  {"pali": "paccayasamuṭṭhāna", "meaning": "arising from conditions"},
+  {"pali": "saṅghasammukhatā", "meaning": "being face to face with the community"},
+  {"pali": "puggalasammukhatā", "meaning": "being face to face with the individual"},
+  {"pali": "ajjhupagamana", "meaning": "undertaking; agreeing to"},
+  {"pali": "appaṭikkosanā", "meaning": "not objecting; not protesting"},
+  {"pali": "nānattha", "meaning": "different in meaning"},
+  {"pali": "nānābyañjana", "meaning": "different in wording"},
+  {"pali": "sahāya", "meaning": "friend; companion"},
+  {"pali": "sotāpatti", "meaning": "stream-entry"},
+  {"pali": "samāpatti", "meaning": "attainment"},
+  {"pali": "upajjhāyakicca", "meaning": "duty to a preceptor"},
+  {"pali": "samānācariyakicca", "meaning": "duty to one with the same teacher"}
+ ],
+ "inShort": "The seven settlements have source, cause and condition as their source, twenty-six roots and thirty-six origins, and differ in meaning and in wording; and each legal issue is set out four ways, from disputes and accusations among family and friends, stream-entry and attainment, and duties to teachers, which are not legal issues, to the legal issues themselves."
+}

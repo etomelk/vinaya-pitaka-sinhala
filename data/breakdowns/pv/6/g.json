@@ -1,0 +1,192 @@
+{
+ "id": "6-g",
+ "book": "pv",
+ "page": 6,
+ "section": "g",
+ "paras": [
+  "320",
+  "320"
+ ],
+ "title": "Khandhakapucchāvāro",
+ "titleEnglish": "Questions on the Khandhakas",
+ "reviewed": true,
+ "mainIdea": "One paragraph (§320) of questions and answers, one pair for each Khandhaka chapter it names, from the Upasampadā to the Sattasatika. Each pair has the same form: “I shall ask about the <chapter>, with its source and its details: by the samukkaṭṭhapadas, how many offences?”, and “I shall answer about the <chapter> …”, giving a number: two, three, one, or none at all.",
+ "items": [
+  {
+   "text": "The question, the same for every chapter: “I shall ask about the Upasampadā, with its source, with its details: by the samukkaṭṭhapadas, how many offences?”",
+   "pali": "Upasampadaṃ pucchissaṃ sanidānaṃ saniddesaṃ; Samukkaṭṭhapadānaṃ kati āpattiyo",
+   "paras": "320"
+  },
+  {
+   "text": "The answer, in the same words with “I shall answer”: for the Upasampadā, two offences.",
+   "pali": "Upasampadaṃ vissajjissaṃ sanidānaṃ saniddesaṃ; Samukkaṭṭhapadānaṃ dve āpattiyo",
+   "paras": "320"
+  },
+  {
+   "text": "Two offences: the Upasampadā, the Samatha, the Saṅghabheda and the Bhikkhunikkhandhaka.",
+   "pali": "Bhikkhunikkhandhakaṃ vissajjissaṃ sanidānaṃ saniddesaṃ; Samukkaṭṭhapadānaṃ dve āpattiyo",
+   "paras": "320"
+  },
+  {
+   "text": "Three offences: the Uposatha, the Pavāraṇā, the Cammasaññutta (leather), the Bhesajja (medicine), the Cīvarasaññutta (robes), the Khuddakavatthuka (minor matters) and the Senāsana (lodgings).",
+   "pali": "Uposathaṃ vissajjissaṃ sanidānaṃ saniddesaṃ; Samukkaṭṭhapadānaṃ tisso āpattiyo",
+   "paras": "320"
+  },
+  {
+   "text": "One offence: the Vassūpanāyika (entering the rains), the Campeyyaka, the Kosambaka, the Kammakkhandhaka, the Pārivāsika, the Samuccaya, the Samācāra and the Ṭhapana.",
+   "pali": "Vassūpanāyikaṃ vissajjissaṃ sanidānaṃ saniddesaṃ; Samukkaṭṭhapadānaṃ ekā āpatti",
+   "paras": "320"
+  },
+  {
+   "text": "No offence there: the Kathinaka, the Pañcasatika and the Sattasatika.",
+   "pali": "Kathinakaṃ vissajjissaṃ sanidānaṃ saniddesaṃ; Samukkaṭṭhapadānaṃ natthi tattha āpatti",
+   "paras": "320"
+  },
+  {
+   "text": "The last answer closes the paragraph: for the Sattasatika, there is no offence there.",
+   "pali": "Sattasatikaṃ vissajjissaṃ sanidānaṃ saniddesaṃ; Samukkaṭṭhapadānaṃ natthi tattha",
+   "paras": "320"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Chapters",
+   "Offences, as the answer gives them"
+  ],
+  "rows": [
+   {
+    "label": "two",
+    "cells": [
+     {
+      "text": "Upasampadā, Samatha, Saṅghabheda, Bhikkhunikkhandhaka"
+     },
+     {
+      "text": "two",
+      "pali": "dve āpattiyo"
+     }
+    ]
+   },
+   {
+    "label": "three",
+    "cells": [
+     {
+      "text": "Uposatha, Pavāraṇā, Cammasaññutta, Bhesajja, Cīvarasaññutta, Khuddakavatthuka, Senāsana"
+     },
+     {
+      "text": "three",
+      "pali": "tisso āpattiyo"
+     }
+    ]
+   },
+   {
+    "label": "one",
+    "cells": [
+     {
+      "text": "Vassūpanāyika, Campeyyaka, Kosambaka, Kammakkhandhaka, Pārivāsika, Samuccaya, Samācāra, Ṭhapana"
+     },
+     {
+      "text": "one",
+      "pali": "ekā āpatti"
+     }
+    ]
+   },
+   {
+    "label": "none",
+    "cells": [
+     {
+      "text": "Kathinaka, Pañcasatika, Sattasatika"
+     },
+     {
+      "text": "no offence there",
+      "pali": "natthi tattha āpatti"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Ask",
+   "text": "For each chapter: with its source and details, how many offences by the samukkaṭṭhapadas? (§320)",
+   "pali": "Samukkaṭṭhapadānaṃ kati āpattiyo"
+  },
+  {
+   "step": "Answer",
+   "text": "The same words with “I shall answer”, and a number (§320).",
+   "pali": "Upasampadaṃ vissajjissaṃ sanidānaṃ saniddesaṃ"
+  },
+  {
+   "step": "The chapters",
+   "text": "From the Upasampadā and Uposatha to the Pañcasatika and Sattasatika (§320).",
+   "pali": "Pañcasatikaṃ pucchissaṃ sanidānaṃ saniddesaṃ"
+  },
+  {
+   "step": "None",
+   "text": "The Kathinaka and the two last chapters: no offence there (§320).",
+   "pali": "Sattasatikaṃ vissajjissaṃ sanidānaṃ saniddesaṃ"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "pucchati",
+   "meaning": "asks; questions"
+  },
+  {
+   "pali": "vissajjati",
+   "meaning": "lets go; (here) answers"
+  },
+  {
+   "pali": "sanidāna",
+   "meaning": "with its basis; with its source"
+  },
+  {
+   "pali": "saniddesa",
+   "meaning": "together with the details"
+  },
+  {
+   "pali": "samukkaṭṭhapada",
+   "meaning": "exalted saying; prominent statement"
+  },
+  {
+   "pali": "kati",
+   "meaning": "how many?"
+  },
+  {
+   "pali": "upasampadā",
+   "meaning": "(vinaya) full ordination"
+  },
+  {
+   "pali": "vassūpanāyikā",
+   "meaning": "(vinaya) entering the rains retreat"
+  },
+  {
+   "pali": "cammasaññutta",
+   "meaning": "rules connected with leather"
+  },
+  {
+   "pali": "kathinaka",
+   "meaning": "rule about the kathina"
+  },
+  {
+   "pali": "cīvarasaññutta",
+   "meaning": "rules connected with robes"
+  },
+  {
+   "pali": "kammakkhandhaka",
+   "meaning": "chapter on legal actions"
+  },
+  {
+   "pali": "khuddakavatthuka",
+   "meaning": "section on minor matters"
+  },
+  {
+   "pali": "saṅghabheda",
+   "meaning": "schism in the Saṅgha"
+  },
+  {
+   "pali": "sattasatikā",
+   "meaning": "(the council) of seven hundred"
+  }
+ ],
+ "inShort": "For each Khandhaka chapter it names the page asks how many offences there are by the samukkaṭṭhapadas and answers with a number: two, three or one, and none for the Kathinaka, the Pañcasatika and the Sattasatika."
+}

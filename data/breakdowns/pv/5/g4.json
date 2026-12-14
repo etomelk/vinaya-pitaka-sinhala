@@ -1,0 +1,83 @@
+{
+ "id": "5-g4",
+ "book": "pv",
+ "page": 5,
+ "section": "g4",
+ "paras": ["280", "282"],
+ "title": "2. Katāpattivāro",
+ "titleEnglish": "What offences arise from each origin (2)",
+ "reviewed": true,
+ "mainIdea": "The Katāpattivāra goes on with the last three origins of offences (§280–282): by each one falls into six offences, and the text gives an example of each, a pārājika first, then the hut (now perceiving it as not allowable) and further rules. For each origin it again says which failures, classes, origin, legal issue and settlements those offences belong to. The vāra closes as the second.",
+ "items": [
+  {
+   "text": "By the fourth origin, six offences: a bhikkhu engages in sexual intercourse, pārājika. A bhikkhu perceiving it as not allowable has a hut made by his own begging, on a site not marked out, beyond the measure, involving harm, without access around it: in the effort, dukkaṭa; with one lump still to come, thullaccaya; when that lump comes, saṅghādisesa. Eating at the wrong time, pācittiya. Taking with his own hand and eating food from an unrelated bhikkhunī who has entered among the houses, pāṭidesanīya.",
+   "pali": "bhikkhu methunaṃ dhammaṃ paṭisevati, āpatti pārājikassa",
+   "paras": "280"
+  },
+  {
+   "text": "Those offences: two failures, virtue or conduct; six classes (pārājika, saṅghādisesa, thullaccaya, pācittiya, pāṭidesanīya, dukkaṭa); one origin, from body and mind, not speech; āpattādhikaraṇa; settled by three settlements, by sammukhāvinaya with paṭiññātakaraṇa, or by sammukhāvinaya with tiṇavatthāraka.",
+   "pali": "kāyato ca cittato ca samuṭṭhanti, na vācato",
+   "paras": "280"
+  },
+  {
+   "text": "By the fifth origin, six offences: a bhikkhu with evil wishes, overcome by desire, claims a superhuman state that is not there, not real, pārājika. Perceiving it as not allowable, he instructs “make a hut for me” and they make it on such a site: dukkaṭa, thullaccaya, saṅghādisesa. Making one not fully ordained recite the Dhamma word by word, pācittiya. Without wishing to scorn, revile or shame, in the wish to joke, speaking of what is low by what is low (hīnena hīnaṃ), dubbhāsita.",
+   "pali": "Na khuṃsetukāmo na vambhetukāmo na maṅkukattukāmo davakamyatā hīnena hīnaṃ vadeti, āpatti dubbhāsitassa",
+   "paras": "281"
+  },
+  {
+   "text": "Those offences: two failures; six classes (pārājika, saṅghādisesa, thullaccaya, pācittiya, dukkaṭa, dubbhāsita); one origin, from speech and mind, not body; āpattādhikaraṇa; three settlements as before.",
+   "pali": "vācato ca cittato ca samuṭṭhanti, na kāyato",
+   "paras": "281"
+  },
+  {
+   "text": "By the sixth origin, six offences: a bhikkhu by arrangement takes away goods, pārājika. Perceiving it as not allowable, he makes a hut by arrangement on such a site: dukkaṭa, thullaccaya, saṅghādisesa. Having fine foods asked for, for himself, and eating them, pācittiya. Eating without checking a bhikkhunī who gives directions, pāṭidesanīya.",
+   "pali": "bhikkhu saṃvidahitvā bhaṇḍaṃ avaharati, āpatti pārājikassa",
+   "paras": "282"
+  },
+  {
+   "text": "Those offences: two failures; six classes (pārājika, saṅghādisesa, thullaccaya, pācittiya, pāṭidesanīya, dukkaṭa); one origin, from body, speech and mind; āpattādhikaraṇa; three settlements as before. “The second, the Katāpattivāra, is finished.”",
+   "pali": "Katāpattivāro niṭṭhito dutiyo",
+   "paras": "282"
+  }
+ ],
+ "compare": {
+  "columns": ["pārājika", "pācittiya", "the last offence"],
+  "rows": [
+   {"label": "fourth origin (§280)", "cells": [
+    {"text": "sexual intercourse", "pali": "methunaṃ dhammaṃ paṭisevati"},
+    {"text": "eating at the wrong time", "pali": "Bhikkhu akappiyasaññī vikāle bhojanaṃ bhuñjati"},
+    {"text": "pāṭidesanīya: food from an unrelated bhikkhunī", "pali": "aññātikāya bhikkhuniyā antaragharaṃ paviṭṭhāya"}]},
+   {"label": "fifth origin (§281)", "cells": [
+    {"text": "claiming a superhuman state not there", "pali": "asantaṃ abhūtaṃ uttarimanussadhammaṃ ullapati"},
+    {"text": "reciting word by word", "pali": "anupasampannaṃ padaso dhammaṃ vāceti"},
+    {"text": "dubbhāsita: joking speech", "pali": "davakamyatā hīnena hīnaṃ vadeti"}]},
+   {"label": "sixth origin (§282)", "cells": [
+    {"text": "taking away goods by arrangement", "pali": "saṃvidahitvā bhaṇḍaṃ avaharati"},
+    {"text": "asking for fine foods", "pali": "paṇītabhojanāni attano atthāya viññāpetvā bhuñjati"},
+    {"text": "pāṭidesanīya: not checking a bhikkhunī", "pali": "bhikkhuniyā vosāsantiyā na nivāretvā bhuñjati"}]}
+  ]
+ },
+ "flow": [
+  {"step": "Six by each", "text": "By the fourth, fifth and sixth origins one falls into six offences each (§280–282).", "pali": "imā cha āpattiyo āpajjati"},
+  {"step": "Pārājika first", "text": "Intercourse, a false superhuman claim, taking away goods by arrangement (§280–282).", "pali": "āpatti pārājikassa"},
+  {"step": "The hut", "text": "Perceiving it as not allowable: dukkaṭa, thullaccaya, saṅghādisesa (§280–282).", "pali": "tasmiṃ piṇḍe āgate āpatti saṅghādisesassa"},
+  {"step": "Where they belong", "text": "Two failures, six classes, one origin, āpattādhikaraṇa, three settlements (§280–282).", "pali": "Catunnaṃ adhikaraṇānaṃ, āpattādhikaraṇaṃ"},
+  {"step": "Close", "text": "The Katāpattivāra ends as the second (§282).", "pali": "Katāpattivāro niṭṭhito dutiyo"}
+ ],
+ "glossary": [
+  {"pali": "akappiyasaññī", "meaning": "perceiving (something) as not allowable"},
+  {"pali": "methuna", "meaning": "sexual intercourse"},
+  {"pali": "icchāpakata", "meaning": "overcome by desire"},
+  {"pali": "uttarimanussadhamma", "meaning": "superhuman state"},
+  {"pali": "ullapati", "meaning": "speaks up (about); here, claims"},
+  {"pali": "davakamyatā", "meaning": "wish to joke"},
+  {"pali": "hīna", "meaning": "low; inferior"},
+  {"pali": "avaharati", "meaning": "takes away; steals"},
+  {"pali": "bhaṇḍa", "meaning": "goods; article"},
+  {"pali": "pamāṇātikkanta", "meaning": "exceeding the measure"},
+  {"pali": "paṇītabhojana", "meaning": "fine food"},
+  {"pali": "vosāsanta", "meaning": "giving directions; directing"},
+  {"pali": "āpattādhikaraṇa", "meaning": "legal issue arising from offence"}
+ ],
+ "inShort": "By the fourth, fifth and sixth origins one falls into six offences each, from a pārājika down; the offences of each origin belong to failure in virtue or conduct, are of one origin, are āpattādhikaraṇa, and are settled by sammukhāvinaya with paṭiññātakaraṇa or with tiṇavatthāraka."
+}

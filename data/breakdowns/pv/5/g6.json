@@ -1,0 +1,94 @@
+{
+ "id": "5-g6",
+ "book": "pv",
+ "page": 5,
+ "section": "g6",
+ "paras": ["288", "291"],
+ "title": "5. Adhikaraṇapaccayavāro",
+ "titleEnglish": "Because of legal issues",
+ "reviewed": true,
+ "mainIdea": "The section on legal issues as condition (§288–291) asks how many offences one falls into because of each of the four legal issues (from dispute, from accusation, from offence, from duties), names them, and puts them through the same questions as before: failures, classes of offence, origins, legal issue, settlements. It closes by asking about offences other than the seven offences and seven classes, and answers that there are no others. With that the Antarapeyyāla ends, and a summary verse names its parts.",
+ "items": [
+  {
+   "text": "Because of the legal issue arising from dispute (vivādādhikaraṇa), two offences: insulting one fully ordained, pācittiya; insulting one not fully ordained, dukkaṭa. They belong to failure in conduct, the classes of pācittiya and dukkaṭa, and originate from three origins: body and mind, not speech; speech and mind, not body; body, speech and mind.",
+   "pali": "Vivādādhikaraṇapaccayā dve āpattiyo āpajjati",
+   "paras": "288"
+  },
+  {
+   "text": "Because of the legal issue from accusation (anuvādādhikaraṇa), three offences: charging a bhikkhu with a groundless pārājika, saṅghādisesa; with a groundless saṅghādisesa, pācittiya; with a groundless failure in conduct, dukkaṭa. They belong to failure in virtue and in conduct, three classes, and the same three origins as §288.",
+   "pali": "Bhikkhuṃ amūlakena pārājikena dhammena anuddhaṃseti, āpatti saṅghādisesassa",
+   "paras": "289"
+  },
+  {
+   "text": "Because of the legal issue from offence (āpattādhikaraṇa), four offences: a bhikkhunī knowingly conceals a pārājika matter, pārājika; a bhikkhunī in doubt conceals it, thullaccaya; a bhikkhu conceals a saṅghādisesa, pācittiya; concealing a failure in conduct, dukkaṭa. They belong to failure in virtue and in conduct, four classes, and one origin: body, speech and mind.",
+   "pali": "Āpattādhikaraṇapaccayā catasso āpattiyo āpajjati",
+   "paras": "290"
+  },
+  {
+   "text": "Because of the legal issue from duties (kiccādhikaraṇa), five offences: a bhikkhunī who sides with one who has been suspended and does not give it up when admonished up to the third time has a dukkaṭa at the motion, thullaccayas with the two announcements, and a pārājika at the end of the announcement; bhikkhus who side with a schismatic and do not give it up, saṅghādisesa; not giving up an evil view, pācittiya.",
+   "pali": "Ukkhittānuvattikā bhikkhunī yāvatatiyaṃ samanubhāsanāya na paṭinissajjati",
+   "paras": "291"
+  },
+  {
+   "text": "These five belong to failure in virtue and in conduct, are included in five classes (pārājika, saṅghādisesa, thullaccaya, pācittiya, dukkaṭa), and originate from one origin: body, speech and mind.",
+   "pali": "Sattannaṃ āpattikkhandhānaṃ pañcahi āpattikkhandhehi saṅgahitā",
+   "paras": "291"
+  },
+  {
+   "text": "In each of §288–291 the offences are the legal issue from offences, settled by three settlements: by sammukhāvinaya with paṭiññātakaraṇa, or by sammukhāvinaya with tiṇavatthāraka.",
+   "pali": "Catunnaṃ adhikaraṇānaṃ, āpattādhikaraṇaṃ",
+   "paras": "291"
+  },
+  {
+   "text": "Apart from the seven offences and the seven classes of offence, to which failure do the remaining offences belong, which class includes them, from which origin, which legal issue, which settlement? To none, for there are no other offences apart from the seven offences and seven classes.",
+   "pali": "Taṃ kissa hetu? Ṭhapetvā satta āpattiyo satta āpattikkhandhe, natthaññā",
+   "paras": "291"
+  },
+  {
+   "text": "The section on legal issues as condition closes as the fifth, and the Antarapeyyāla ends. Its summary verse: how-many questions, origins, which offences, origins, failure, and legal issues.",
+   "pali": "Katipucchā samuṭṭhānā, katāpatti tatheva ca",
+   "paras": "291"
+  }
+ ],
+ "compare": {
+  "columns": ["Offences, as the text says", "Classes of offence"],
+  "rows": [
+   {"label": "from dispute (§288)", "cells": [
+    {"text": "two", "pali": "Vivādādhikaraṇapaccayā dve āpattiyo āpajjati"},
+    {"text": "pācittiya, dukkaṭa", "pali": "siyā pācittiyāpattikkhandhena, siyā dukkaṭāpattikkhandhena"}]},
+   {"label": "from accusation (§289)", "cells": [
+    {"text": "three", "pali": "Anuvādādhikaraṇapaccayā tisso āpattiyo āpajjati"},
+    {"text": "saṅghādisesa, pācittiya, dukkaṭa", "pali": "Sattannaṃ āpattikkhandhānaṃ tīhi āpattikkhandhehi saṅgahitā"}]},
+   {"label": "from offence (§290)", "cells": [
+    {"text": "four", "pali": "Āpattādhikaraṇapaccayā catasso āpattiyo āpajjati"},
+    {"text": "pārājika, thullaccaya, pācittiya, dukkaṭa", "pali": "Sattannaṃ āpattikkhandhānaṃ catūhi āpattikkhandhehi saṅgahitā"}]},
+   {"label": "from duties (§291)", "cells": [
+    {"text": "five", "pali": "Kiccādhikaraṇapaccayā pañca āpattiyo āpajjati"},
+    {"text": "pārājika, saṅghādisesa, thullaccaya, pācittiya, dukkaṭa", "pali": "Sattannaṃ āpattikkhandhānaṃ pañcahi āpattikkhandhehi saṅgahitā"}]}
+  ]
+ },
+ "flow": [
+  {"step": "Dispute", "text": "Two offences, for insulting (§288).", "pali": "upasampannaṃ omasati, āpatti pācittiyassa"},
+  {"step": "Accusation", "text": "Three offences, for groundless charges (§289).", "pali": "Anuvādādhikaraṇapaccayā tisso āpattiyo āpajjati"},
+  {"step": "Offence", "text": "Four offences, for concealing (§290).", "pali": "Āpattādhikaraṇapaccayā catasso āpattiyo āpajjati"},
+  {"step": "Duties", "text": "Five offences, for not giving up when admonished (§291).", "pali": "Kiccādhikaraṇapaccayā pañca āpattiyo āpajjati"},
+  {"step": "No other offences", "text": "Outside the seven offences and seven classes there are none (§291).", "pali": "Catunnaṃ adhikaraṇānaṃ na katamaṃ adhikaraṇaṃ"},
+  {"step": "End of the Antarapeyyāla", "text": "The fifth section closes the Antarapeyyāla, with its summary verse (§291).", "pali": "Adhikaraṇapaccayavāro niṭṭhito pañcamo"}
+ ],
+ "glossary": [
+  {"pali": "vivādādhikaraṇapaccayā", "meaning": "because of a legal issue arising from dispute"},
+  {"pali": "anuvādādhikaraṇapaccayā", "meaning": "because of a legal issue from accusation"},
+  {"pali": "āpattādhikaraṇapaccayā", "meaning": "because of a legal issue from offence"},
+  {"pali": "kiccādhikaraṇapaccayā", "meaning": "because of a legal issue from duties"},
+  {"pali": "omasati", "meaning": "insults; abuses"},
+  {"pali": "amūlaka", "meaning": "groundless; unfounded"},
+  {"pali": "anuddhaṃseti", "meaning": "charges; accuses"},
+  {"pali": "ukkhittānuvattaka", "meaning": "siding with one who has been suspended"},
+  {"pali": "bhedakānuvattaka", "meaning": "siding with a schismatic"},
+  {"pali": "samanubhāsanā", "meaning": "admonition"},
+  {"pali": "paṭinissajjati", "meaning": "gives up; relinquishes"},
+  {"pali": "vematika", "meaning": "in doubt; unsure"},
+  {"pali": "antarapeyyāla", "meaning": "series with repetitions given in short"}
+ ],
+ "inShort": "Because of the legal issue from dispute one falls into two offences, from accusation three, from offence four, from duties five; each set is the legal issue from offences, settled by three settlements. There are no offences beyond the seven offences and seven classes."
+}

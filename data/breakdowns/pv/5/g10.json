@@ -1,0 +1,79 @@
+{
+ "id": "5-g10",
+ "book": "pv",
+ "page": 5,
+ "section": "g10",
+ "paras": ["306", "307"],
+ "title": "16. Saṃsaṭṭhavāro",
+ "titleEnglish": "Mixed, and what the settlements settle",
+ "reviewed": true,
+ "mainIdea": "The sixteenth and seventeenth sections (§306–307): whether legal issues and settlements are conjoined or separate, answered with a saying of the Blessed One; and by how many settlements each legal issue, and the combinations of two, three and four legal issues it asks about, are settled, the settlements named.",
+ "items": [
+  {
+   "text": "The question: are legal issues and settlements conjoined or separate, and can a difference between them be made known by separating them again and again?",
+   "pali": "Adhikaraṇanti vā samathāti vā ime dhammā saṃsaṭṭhā udāhu visaṃsaṭṭhā?",
+   "paras": "306"
+  },
+  {
+   "text": "One who says they are separate, not conjoined, and that a difference can be made known by separating them, should be told “Not so!”",
+   "pali": "Adhikaraṇanti vā samathāti vā ime dhammā visaṃsaṭṭhā, no saṃsaṭṭhā",
+   "paras": "306"
+  },
+  {
+   "text": "They are conjoined, not separate, and a difference cannot be made known by separating them.",
+   "pali": "ime dhammā saṃsaṭṭhā, no visaṃsaṭṭhā. No ca labbhā",
+   "paras": "306"
+  },
+  {
+   "text": "The reason: the Blessed One said, “Bhikkhus, there are these four legal issues and seven settlements. Legal issues are settled by settlements; settlements are settled by legal issues.” So they are conjoined. “The section on the conjoined is finished, the sixteenth.”",
+   "pali": "Adhikaraṇā samathehi sammanti, samathā adhikaraṇehi sammanti",
+   "paras": "306"
+  },
+  {
+   "text": "Each legal issue alone: the legal issue arising from dispute is settled by two settlements, settlement in presence and yebhuyyasikā; from accusation by four, settlement in presence, sativinaya, amūḷhavinaya and tassapāpiyasikā; from offence by three, settlement in presence, paṭiññātakaraṇa and tiṇavatthāraka; from duties by one, settlement in presence.",
+   "pali": "Kiccādhikaraṇaṃ ekena samathena sammati – sammukhāvinayena",
+   "paras": "307"
+  },
+  {
+   "text": "Two together: dispute and accusation, five; dispute and offence, four; dispute and duties, two; accusation and offence, six; accusation and duties, four; offence and duties, three. The text names the settlements of each.",
+   "pali": "Anuvādādhikaraṇañca āpattādhikaraṇañca chahi samathehi sammanti",
+   "paras": "307"
+  },
+  {
+   "text": "Three and four together: dispute, accusation and offence, seven; dispute, accusation and duties, five; accusation, offence and duties, six; all four, seven. “The section on is settled is finished, the seventeenth.”",
+   "pali": "Vivādādhikaraṇañca anuvādādhikaraṇañca āpattādhikaraṇañca kiccādhikaraṇañca katihi samathehi sammanti?",
+   "paras": "307"
+  }
+ ],
+ "compare": {
+  "columns": ["number of settlements", "the settlements named"],
+  "rows": [
+   {"label": "dispute (§307)", "cells": [{"text": "two", "pali": "dvīhi samathehi sammati"}, {"text": "settlement in presence, yebhuyyasikā"}]},
+   {"label": "accusation (§307)", "cells": [{"text": "four", "pali": "catūhi samathehi sammati"}, {"text": "settlement in presence, sativinaya, amūḷhavinaya, tassapāpiyasikā"}]},
+   {"label": "offence (§307)", "cells": [{"text": "three", "pali": "tīhi samathehi sammati"}, {"text": "settlement in presence, paṭiññātakaraṇa, tiṇavatthāraka"}]},
+   {"label": "duties (§307)", "cells": [{"text": "one", "pali": "ekena samathena sammati"}, {"text": "settlement in presence"}]}
+  ]
+ },
+ "flow": [
+  {"step": "The question", "text": "Conjoined or separate? (§306)", "pali": "saṃsaṭṭhā udāhu visaṃsaṭṭhā"},
+  {"step": "Not so", "text": "Whoever calls them separate is to be told “Not so!” (§306)."},
+  {"step": "The saying", "text": "Four legal issues, seven settlements, each settled by the other (§306).", "pali": "cattārimāni, bhikkhave, adhikaraṇāni, satta samathā"},
+  {"step": "One by one", "text": "Two, four, three and one settlements for the four legal issues (§307)."},
+  {"step": "In combination", "text": "Pairs, groups of three, and all four together, with their settlements (§307).", "pali": "Sammativāro niṭṭhito sattarasamo"}
+ ],
+ "glossary": [
+  {"pali": "saṃsaṭṭha", "meaning": "joined; connected (with)"},
+  {"pali": "visaṃsaṭṭha", "meaning": "separate; disconnected"},
+  {"pali": "vinibbhujitvā", "meaning": "having separated; having disjoined"},
+  {"pali": "nānākaraṇa", "meaning": "difference (between)"},
+  {"pali": "paññāpetuṃ", "meaning": "to make known; to define"},
+  {"pali": "vacanīya", "meaning": "should be told"},
+  {"pali": "samatha", "meaning": "settlement (of a legal issue)"},
+  {"pali": "sammati", "meaning": "is settled"},
+  {"pali": "vivādādhikaraṇa", "meaning": "legal issue arising from dispute"},
+  {"pali": "anuvādādhikaraṇa", "meaning": "legal issue arising from accusation"},
+  {"pali": "āpattādhikaraṇa", "meaning": "legal issue arising from offence"},
+  {"pali": "kiccādhikaraṇa", "meaning": "legal issue arising from duties"}
+ ],
+ "inShort": "Legal issues and settlements are conjoined and cannot be told apart by separating them, for the Blessed One said each is settled by the other; the legal issue arising from dispute is settled by two settlements, from accusation by four, from offence by three and from duties by one, and the text counts the settlements of every combination named."
+}

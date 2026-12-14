@@ -1,0 +1,91 @@
+{
+ "id": "5-g8",
+ "book": "pv",
+ "page": 5,
+ "section": "g8",
+ "paras": ["297", "301"],
+ "title": "7. Sādhāraṇavāro",
+ "titleEnglish": "Common to, and belonging to, the settlements; each a settlement and itself",
+ "reviewed": true,
+ "mainIdea": "Short sections, which the text numbers the seventh to the eleventh, on the seven settlements. §297 asks which settlements are common (sādhāraṇa) to each legal issue and which are not; §298 asks the same with “belonging to it” (tabbhāgiya) and “belonging to another” (aññabhāgiya), and gives the same lists. §299–300 ask the same of the settlements among themselves: each of the other six is common to, and belongs to, settlement in presence, and not to the other five. §301 asks whether each settlement is that settlement and answers: the other six are settlements and not it; it is both a settlement and itself.",
+ "items": [
+  {
+   "text": "Common to the legal issue arising from dispute: two settlements, in presence and by majority; not common: five, by memory, for one no longer insane, by acknowledgement, further penalty, covering over with grass.",
+   "pali": "Dve samathā vivādādhikaraṇassa sādhāraṇā – sammukhāvinayo, yebhuyyasikā",
+   "paras": "297"
+  },
+  {
+   "text": "Common to the legal issue from accusation: four, in presence, by memory, for one no longer insane, further penalty; not common: three, by majority, by acknowledgement, covering over with grass.",
+   "pali": "Cattāro samathā anuvādādhikaraṇassa sādhāraṇā",
+   "paras": "297"
+  },
+  {
+   "text": "Common to the legal issue from offence: three, in presence, by acknowledgement, covering over with grass; not common: four, by majority, by memory, for one no longer insane, further penalty.",
+   "pali": "Tayo samathā āpattādhikaraṇassa sādhāraṇā – sammukhāvinayo, paṭiññātakaraṇaṃ, tiṇavatthārako",
+   "paras": "297"
+  },
+  {
+   "text": "Common to the legal issue from duties: one, settlement in presence; not common: the other six. The section on what is common closes as the seventh.",
+   "pali": "Eko samatho kiccādhikaraṇassa sādhāraṇo – sammukhāvinayo",
+   "paras": "297"
+  },
+  {
+   "text": "The same lists are given for “belonging to it” and “belonging to another”: two, four, three and one settlements belong to the legal issues from dispute, accusation, offence and duties; five, three, four and six belong to another. This closes as the eighth.",
+   "pali": "Eko samatho kiccādhikaraṇassa tabbhāgiyo – sammukhāvinayo",
+   "paras": "298"
+  },
+  {
+   "text": "Settlements are in part common to a settlement and in part not. Settlement by majority is common to settlement in presence, not common to by memory, for one no longer insane, by acknowledgement, further penalty, covering over with grass; each of the other five likewise is common to settlement in presence and not to the rest. This closes as the ninth.",
+   "pali": "Yebhuyyasikā sammukhāvinayassa sādhāraṇā",
+   "paras": "299"
+  },
+  {
+   "text": "In the same words with “belonging to it” and “belonging to another”: each of the six belongs to settlement in presence and belongs to another with respect to the other five. This closes as the tenth.",
+   "pali": "Tiṇavatthārako sammukhāvinayassa tabbhāgiyo",
+   "paras": "300"
+  },
+  {
+   "text": "Is a settlement settlement in presence, and settlement in presence a settlement? (and so for each of the seven). Majority, memory, no longer insane, acknowledgement, further penalty and covering over with grass are settlements, not settlement in presence; settlement in presence is both a settlement and settlement in presence. The same is said in turn of each of the others. This closes as the eleventh.",
+   "pali": "Sammukhāvinayo samatho ceva sammukhāvinayo ca",
+   "paras": "301"
+  }
+ ],
+ "compare": {
+  "columns": ["Common (belonging to it)", "Not common (belonging to another)"],
+  "rows": [
+   {"label": "from dispute (§297)", "cells": [
+    {"text": "two", "pali": "Dve samathā vivādādhikaraṇassa sādhāraṇā"},
+    {"text": "five", "pali": "Pañca samathā vivādādhikaraṇassa asādhāraṇā"}]},
+   {"label": "from accusation (§297)", "cells": [
+    {"text": "four", "pali": "Cattāro samathā anuvādādhikaraṇassa sādhāraṇā"},
+    {"text": "three", "pali": "Tayo samathā anuvādādhikaraṇassa asādhāraṇā"}]},
+   {"label": "from offence (§297)", "cells": [
+    {"text": "three", "pali": "Tayo samathā āpattādhikaraṇassa sādhāraṇā"},
+    {"text": "four", "pali": "Cattāro samathā āpattādhikaraṇassa asādhāraṇā"}]},
+   {"label": "from duties (§297)", "cells": [
+    {"text": "one", "pali": "Eko samatho kiccādhikaraṇassa sādhāraṇo"},
+    {"text": "six", "pali": "Cha samathā kiccādhikaraṇassa asādhāraṇā"}]}
+  ]
+ },
+ "flow": [
+  {"step": "Common", "text": "Which settlements are common to each legal issue (§297).", "pali": "Sādhāraṇavāro niṭṭhito sattamo"},
+  {"step": "Belonging", "text": "The same lists, as belonging to it or to another (§298).", "pali": "Tabbhāgiyavāro niṭṭhito aṭṭhamo"},
+  {"step": "Among the settlements", "text": "Each of six is common to, and belongs to, settlement in presence alone (§299–300).", "pali": "Evaṃ siyā samathā samathassa sādhāraṇā"},
+  {"step": "Settlement and its name", "text": "Each settlement is a settlement and itself; the others are settlements, not it (§301).", "pali": "Samathasammukhāvinayavāro niṭṭhito ekādasamo"}
+ ],
+ "glossary": [
+  {"pali": "samatha", "meaning": "settlement (of a legal issue)"},
+  {"pali": "tabbhāgiya", "meaning": "belonging to that (class)"},
+  {"pali": "aññabhāgiya", "meaning": "belonging to another (class)"},
+  {"pali": "sādhāraṇavāra", "meaning": "section on what is common"},
+  {"pali": "tabbhāgiyavāra", "meaning": "section on what belongs to it"},
+  {"pali": "sammukhāvinaya", "meaning": "settlement in presence"},
+  {"pali": "yebhuyyasikā", "meaning": "settlement by majority"},
+  {"pali": "sativinaya", "meaning": "settlement by memory"},
+  {"pali": "amūḷhavinaya", "meaning": "settlement for one no longer insane"},
+  {"pali": "paṭiññātakaraṇa", "meaning": "settlement by acknowledgement"},
+  {"pali": "tassapāpiyasikā", "meaning": "further penalty"},
+  {"pali": "tiṇavatthāraka", "meaning": "covering over with grass"}
+ ],
+ "inShort": "Two, four, three and one settlements are common to, and belong to, the legal issues from dispute, accusation, offence and duties, the rest not; among the settlements, each of the other six is common to and belongs to settlement in presence alone; and each settlement is both a settlement and itself."
+}

@@ -245,6 +245,59 @@ body.bd-off .bdd{display:none}
 
 .pane.bjt{display:block}.joinnote.bjt{display:block}
 h1,.sub{overflow-wrap:anywhere}
+
+h2.sec .bd-chip{font-size:11px;padding:4px 10px;min-height:26px;font-weight:400}
+.bd-chip{margin-left:auto;align-self:center;font-family:var(--f-latin);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);background:var(--surface);border:1px solid var(--accent);border-radius:999px;padding:5px 12px;min-height:30px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.bd-chip:hover{background:var(--accent-soft)}
+.bd-chip span{font:inherit;color:inherit;letter-spacing:inherit}
+.bd-chip .bd-arr::before{content:"▾"}
+.bd-chip[aria-expanded="true"] .bd-arr::before{content:"▴"}
+.bd{width:100%;box-sizing:border-box;margin:16px 0 4px;padding:22px 26px 14px;background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:0 4px 4px 0;font-family:var(--f-latin);color:var(--ink);font-size:16px;line-height:1.6}
+.bd[hidden]{display:none}
+.bd-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin-bottom:6px}
+.bd-kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.bd-title{font-size:20px;font-weight:600}
+.bd-draft{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8A5E08;background:var(--gold-soft);border:1px solid var(--gold);border-radius:999px;padding:0 9px}
+.bd h4{margin:18px 0 6px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:500}
+.bd h5{margin:0 0 6px;font-size:15px;font-weight:600;color:var(--accent)}
+.bd .bd-p,.bd-short p{margin:0}
+.bd-pali{font-family:var(--f-si);color:var(--muted);overflow-wrap:anywhere;display:inline-block;max-width:100%}
+.bd-items,.bd-readings{list-style:none;margin:0;padding:0}
+.bd-items li{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:0 10px;align-items:baseline;padding:4px 0;border-bottom:1px dotted var(--rule)}
+.bd-items li:last-child{border-bottom:0}
+.bd-n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.bd-n a{color:var(--accent);text-decoration:none;font-weight:600}
+.bd-n a:hover{text-decoration:underline}
+.bd-body{min-width:0}
+.bd-items .bd-t{margin-right:4px}
+.bd-flow{margin:0;padding-left:1.4em}
+.bd-flow li{padding:3px 0}
+.bd-flow li b{font-weight:600;margin-right:8px}
+.bd-flow .bd-t{margin-right:6px}
+.bd-gloss{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 32px}
+/* a meaning always starts in the meanings column: beside its key word when the word fits the word column, otherwise
+   on the next line (hanging indent). The script marks a row "wrap" when its word is wider than the column, measured on
+   the reader's screen (owner, 2026-10-25); a word breaks only if wider than the panel */
+.bd-gloss div{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;padding:3px 0 3px calc(7em + 10px);border-bottom:1px dotted var(--rule)}
+.bd-gloss dt{flex:0 0 auto;min-width:7em;max-width:calc(100% + 7em + 10px);margin-left:calc(-7em - 10px);overflow-wrap:anywhere;font-weight:600}
+.bd-gloss dd{flex:1 1 9em;margin:0;color:var(--muted)}
+.bd-gloss div.wrap dd{flex-basis:100%}
+.bd-short{background:var(--bg);border:1px solid var(--rule);border-radius:4px;padding:12px 16px}
+.bd-readings li{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;padding:3px 0}
+.bd .xb-type{font-family:var(--f-latin);font-size:12px;letter-spacing:.1em;text-transform:uppercase;border:1px solid currentColor;border-radius:999px;padding:0 8px}
+.bd .xb-reading{color:var(--accent)}
+.bd-cmp{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:0 20px}
+.bd-col{display:grid;grid-template-rows:subgrid;grid-row:span var(--r)}
+.bd-cell{padding:6px 0;border-top:1px dotted var(--rule)}
+.bd-cell .bd-lab{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+.bd-cell.bd-hl{color:var(--good)}
+.bd-cell.bd-hl .bd-t{font-weight:600}
+.bd-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;margin:18px 0 0;padding-top:10px;border-top:1px solid var(--rule);font-size:13px;font-style:italic;color:var(--faint)}
+.bd-close{font-family:var(--f-latin);font-style:normal;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);background:none;border:1px solid var(--rule);border-radius:999px;padding:4px 12px;min-height:30px;cursor:pointer}
+.bd-close:hover{border-color:var(--accent)}
+.row .bdwrap{grid-column:1 / -1}
+body.bd-off .bd-chip,body.bd-off .bd{display:none}
+@media (max-width:480px){.bd-en{display:none}.bd{padding:16px 14px 10px}.bd-items li{grid-template-columns:4.4em minmax(0,1fr)}.bd-gloss{grid-template-columns:1fr}.bd-cmp{display:block}.bd-col{display:block;margin-top:14px;padding:10px 14px;background:var(--bg);border:1px solid var(--rule);border-radius:4px}}
 </style>
 <style id="ux-nav">
 .site-bar .srch{gap:6px}
@@ -308,13 +361,76 @@ h1,.sub{overflow-wrap:anywhere}
     <p class="lede">Two short sections close the Great Chapter. The first asks the beginning, middle and end of each act (§332), answering, many in short (§333): for the uposatha and the invitation (pavāraṇā), concord is the beginning, the doing the middle, the finishing the end; for the act of censure (tajjanīya) and the acts after it to rehabilitation, the ground and the person are the beginning, the motion the middle, the announcement the end; for full admission, the person alone; for lifting the five acts, proper conduct; for the settlements from recollection on and the agreements, to the last on the staff and carrying net, again the ground and the person. The second (§334) names the ten reasons for which the Tathāgata laid down training rules for his disciples, joins each to the others, and closes with a verse: a hundred meanings, a hundred states, two hundred expressions, four hundred knowledges.</p>
   </div>
   <nav class="tools" aria-label="Page">
-    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button>
+    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button><button type="button" id="bd-toggle" data-on="true">Hide English guides</button>
   </nav>
   <nav aria-label="Sections on this page"><ol class="rules"><li><a href="#p332"><i>§332</i><span lang="pi">ආදිමජ්ඣන්තපුච්ඡනං</span></a></li><li><a href="#p333"><i>§333</i><span lang="pi">ආදිමජ්ඣන්තවිස්සජ්ජනා</span></a></li><li><a href="#p334"><i>§334</i><span lang="pi">අත්ථවසපකරණං</span></a></li></ol></nav>
 </header>
 
 <div class="textlist" id="text">
 <!-- BEGIN TEXT -->
+<p class="bd0"><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">The beginning, middle and end of the Saṅgha's acts, and the ten reasons for the training rules</strong></div>
+<h4>The main idea</h4><p class="bd-p">§332 asks, act by act, “what is the beginning, what the middle, what the end?” of the uposatha, the pavāraṇā, the tajjanīya and the other acts to rehabilitation (abbhāna), full ordination, the revocation of five acts, the settlements and the appointments and permissions, many in short; §333 answers, again many in short: for the uposatha and pavāraṇā, concord, the doing, the finishing; where the other answers are printed, a ground and a person (the person alone for full ordination, proper conduct for a revocation), the motion, and the proclamation. §334 gives the ten reasons for which the Tathāgata laid down training rules for his disciples, links each reason with the others, and closes with a verse counting the section's meanings, dhammas, expressions and knowledges.</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p332">§332</a></span><span class="bd-body"><span class="bd-t">The question: of the uposatha act, what is the beginning, what the middle, what the end? The same is asked of the pavāraṇā act and the tajjanīya act, then (in short) the niyassa, pabbājanīya, paṭisāraṇīya and ukkhepanīya acts, giving probation, sending back to the beginning, giving mānatta, rehabilitation (abbhāna), and the act of full ordination.</span> <span class="bd-pali" lang="pi">උපොසථකම්මස්ස කො ආදි, කිං මජ්ඣෙ, කිං පරියොසානං</span></span></li>
+<li><span class="bd-n"><a href="#p332">§332</a></span><span class="bd-body"><span class="bd-t">It is asked again of the revocation of the tajjanīya, niyassa, pabbājanīya, paṭisāraṇīya and ukkhepanīya acts; of sativinaya, amūḷhavinaya, tassapāpiyasikā and tiṇavatthāraka; and of the appointments and permissions: exhorter of bhikkhunīs, not being apart from the three robes, the rug, the discarder of silver, the distributor of rain-cloths, the distributor of bowls, the staff, the carrying net, the staff and carrying net.</span> <span class="bd-pali" lang="pi">තජ්ජනීයකම්මස්ස පටිප්පස්සද්ධියා කො ආදි, කිං මජ්ඣෙ, කිං පරියොසානං</span></span></li>
+<li><span class="bd-n"><a href="#p333">§333</a></span><span class="bd-body"><span class="bd-t">The uposatha and the pavāraṇā: concord is the beginning, the doing the middle, the finishing the end.</span> <span class="bd-pali" lang="pi">උපොසථකම්මස්ස සාමග්ගී ආදි, කිරියා මජ්ඣෙ, නිට්ඨානං පරියොසානං</span></span></li>
+<li><span class="bd-n"><a href="#p333">§333</a></span><span class="bd-body"><span class="bd-t">The tajjanīya act: the ground and the person are the beginning, the motion the middle, the proclamation the end. The acts after it are given in short up to rehabilitation (abbhāna), whose answer is printed in the same words.</span> <span class="bd-pali" lang="pi">තජ්ජනීයකම්මස්ස වත්ථු ච පුග්ගලො ච ආදි, ඤත්ති මජ්ඣෙ, කම්මවාචා පරියොසානං</span></span></li>
+<li><span class="bd-n"><a href="#p333">§333</a></span><span class="bd-body"><span class="bd-t">Full ordination: the person is the beginning, the motion the middle, the proclamation the end.</span> <span class="bd-pali" lang="pi">උපසම්පදාකම්මස්ස පුග්ගලො ආදි, ඤත්ති මජ්ඣෙ, කම්මවාචා පරියොසානං</span></span></li>
+<li><span class="bd-n"><a href="#p333">§333</a></span><span class="bd-body"><span class="bd-t">The revocation of the tajjanīya act: proper conduct is the beginning, the motion the middle, the proclamation the end. The revocations after it are given in short up to the ukkhepanīya act's, whose answer is printed in the same words.</span> <span class="bd-pali" lang="pi">තජ්ජනීයකම්මස්ස පටිප්පස්සද්ධියා සම්මාවත්තනා ආදි, ඤත්ති මජ්ඣෙ, කම්මවාචා පරියොසානං</span></span></li>
+<li><span class="bd-n"><a href="#p333">§333</a></span><span class="bd-body"><span class="bd-t">Sativinaya: the ground and the person, the motion, the proclamation. The other settlements and the appointments and permissions are given in short up to the staff and carrying net, whose answer is printed in the same words.</span> <span class="bd-pali" lang="pi">දණ්ඩසික්කාසම්මුතියා වත්ථු ච පුග්ගලො ච ආදි, ඤත්ති මජ්ඣෙ, කම්මවාචා පරියොසානං</span></span></li>
+<li><span class="bd-n"><a href="#p334">§334</a></span><span class="bd-body"><span class="bd-t">The ten reasons for which the Tathāgata laid down a training rule for his disciples: the well-being of the Saṅgha, the comfort of the Saṅgha, the restraint of obstinate persons (dummaṅku), the comfortable living of well-behaved bhikkhus, the restraint of the āsavas (influxes) of this life, the warding off of the āsavas of the next life, faith in those without faith, the increase of those with faith, the lasting of the true Dhamma, and support for the Vinaya.</span> <span class="bd-pali" lang="pi">දස අත්ථවසෙ පටිච්ච තථාගතෙන සාවකානං සික්ඛාපදං පඤ්ඤත්තං</span></span></li>
+<li><span class="bd-n"><a href="#p334">§334</a></span><span class="bd-body"><span class="bd-t">The reasons linked: first as a chain, each to the next (“what is for the well-being of the Saṅgha is for its comfort …”); then each reason with every other, partly in short, ending with support for the Vinaya.</span> <span class="bd-pali" lang="pi">යං සඞ්ඝසුට්ඨු තං සඞ්ඝඵාසු</span></span></li>
+<li><span class="bd-n"><a href="#p334">§334</a></span><span class="bd-body"><span class="bd-t">The closing verse says: a hundred meanings, a hundred dhammas, two hundred expressions and four hundred knowledges in the section on the reasons.</span> <span class="bd-pali" lang="pi">අත්ථසතං ධම්මසතං, ද්වෙ ච නිරුත්තිසතානි</span></span></li>
+</ul>
+<h4>Side by side</h4><div class="bd-cmp" style="--n:3">
+<div class="bd-col" style="--r:5"><h5>Beginning</h5>
+<div class="bd-cell"><span class="bd-lab">uposatha, pavāraṇā (§333)</span><span class="bd-t">concord</span> <span class="bd-pali" lang="pi">සාමග්ගී ආදි</span></div>
+<div class="bd-cell"><span class="bd-lab">tajjanīya, abbhāna, sativinaya, the staff and carrying net, as printed (§333)</span><span class="bd-t">ground and person</span> <span class="bd-pali" lang="pi">වත්ථු ච පුග්ගලො ච ආදි</span></div>
+<div class="bd-cell"><span class="bd-lab">full ordination (§333)</span><span class="bd-t">the person</span> <span class="bd-pali" lang="pi">පුග්ගලො ආදි</span></div>
+<div class="bd-cell"><span class="bd-lab">revocation of the tajjanīya and ukkhepanīya acts, as printed (§333)</span><span class="bd-t">proper conduct</span> <span class="bd-pali" lang="pi">සම්මාවත්තනා ආදි</span></div>
+</div>
+<div class="bd-col" style="--r:5"><h5>Middle</h5>
+<div class="bd-cell"><span class="bd-lab">uposatha, pavāraṇā (§333)</span><span class="bd-t">the doing</span> <span class="bd-pali" lang="pi">කිරියා මජ්ඣෙ</span></div>
+<div class="bd-cell"><span class="bd-lab">tajjanīya, abbhāna, sativinaya, the staff and carrying net, as printed (§333)</span><span class="bd-t">the motion</span> <span class="bd-pali" lang="pi">ඤත්ති මජ්ඣෙ</span></div>
+<div class="bd-cell"><span class="bd-lab">full ordination (§333)</span><span class="bd-t">the motion</span> <span class="bd-pali" lang="pi">ඤත්ති මජ්ඣෙ</span></div>
+<div class="bd-cell"><span class="bd-lab">revocation of the tajjanīya and ukkhepanīya acts, as printed (§333)</span><span class="bd-t">the motion</span> <span class="bd-pali" lang="pi">ඤත්ති මජ්ඣෙ</span></div>
+</div>
+<div class="bd-col" style="--r:5"><h5>End</h5>
+<div class="bd-cell"><span class="bd-lab">uposatha, pavāraṇā (§333)</span><span class="bd-t">the finishing</span> <span class="bd-pali" lang="pi">නිට්ඨානං පරියොසානං</span></div>
+<div class="bd-cell"><span class="bd-lab">tajjanīya, abbhāna, sativinaya, the staff and carrying net, as printed (§333)</span><span class="bd-t">the proclamation</span> <span class="bd-pali" lang="pi">කම්මවාචා පරියොසානං</span></div>
+<div class="bd-cell"><span class="bd-lab">full ordination (§333)</span><span class="bd-t">the proclamation</span> <span class="bd-pali" lang="pi">කම්මවාචා පරියොසානං</span></div>
+<div class="bd-cell"><span class="bd-lab">revocation of the tajjanīya and ukkhepanīya acts, as printed (§333)</span><span class="bd-t">the proclamation</span> <span class="bd-pali" lang="pi">කම්මවාචා පරියොසානං</span></div>
+</div>
+</div>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>Questions</b><span class="bd-t">Beginning, middle and end of each act, revocation, settlement and appointment (§332).</span> <span class="bd-pali" lang="pi">කො ආදි, කිං මජ්ඣෙ, කිං පරියොසානං</span></li>
+<li><b>Uposatha and pavāraṇā</b><span class="bd-t">Concord, the doing, the finishing (§333).</span> <span class="bd-pali" lang="pi">සාමග්ගී ආදි, කිරියා මජ්ඣෙ, නිට්ඨානං පරියොසානං</span></li>
+<li><b>Legal acts</b><span class="bd-t">Ground and person, or the person, or proper conduct; then motion and proclamation (§333).</span> <span class="bd-pali" lang="pi">ඤත්ති මජ්ඣෙ, කම්මවාචා පරියොසානං</span></li>
+<li><b>Ten reasons</b><span class="bd-t">Why training rules were laid down (§334).</span> <span class="bd-pali" lang="pi">දස අත්ථවසෙ පටිච්ච</span></li>
+<li><b>Linked</b><span class="bd-t">Each reason set with the others (§334).</span> <span class="bd-pali" lang="pi">යං විනයානුග්ගහාය තං සඞ්ඝසුට්ඨු</span></li>
+<li><b>Verse</b><span class="bd-t">Meanings, dhammas, expressions and knowledges counted (§334).</span> <span class="bd-pali" lang="pi">චත්තාරි ඤාණසතානි, අත්ථවසෙ</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">ආදි</span></dt><dd>beginning; start</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පරියොසාන</span></dt><dd>end; conclusion</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සාමග්ගී</span></dt><dd>concord; unity</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කිරියා</span></dt><dd>act; doing; performance</dd></div>
+<div><dt><span class="bd-pali" lang="pi">නිට්ඨාන</span></dt><dd>ending; completion</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඤත්ති</span></dt><dd>(vinaya) motion</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කම්මවාචා</span></dt><dd>(vinaya) proclamation of the legal act</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සම්මාවත්තනා</span></dt><dd>right conduct</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පටිප්පස්සද්ධි</span></dt><dd>(vinaya) revocation; rescinding</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අත්ථවස</span></dt><dd>reason; purpose</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සඞ්ඝසුට්ඨුතා</span></dt><dd>well-being of the Saṅgha</dd></div>
+<div><dt><span class="bd-pali" lang="pi">දුම්මඞ්කු</span></dt><dd>unrepentant; obstinate (lit. difficult to embarrass into silence)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පෙසල</span></dt><dd>well-behaved; virtuous</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සද්ධම්මට්ඨිති</span></dt><dd>continuance of the true Dhamma</dd></div>
+<div><dt><span class="bd-pali" lang="pi">විනයානුග්ගහ</span></dt><dd>support for the Vinaya</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>The text asks the beginning, middle and end of each act, revocation, settlement and appointment, and answers many in short: for the uposatha and pavāraṇā concord, the doing and the finishing; where the other answers are printed, a ground and a person (the person alone for full ordination, proper conduct for a revocation), the motion and the proclamation. Training rules were laid down for ten reasons, each linked with the others.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row rule" id="p332">
   <div class="gut"><a class="pn" href="#p332" aria-label="Paragraph 332">332</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">ආදිමජ්ඣන්තපුච්ඡනං</h4><p>උපොසථකම්මස්ස කො ආදි, කිං මජ්ඣෙ, කිං පරියොසානං? පවාරණාකම්මස්ස කො ආදි, කිං මජ්ඣෙ, කිං පරියොසානං? තජ්ජනීයකම්මස්ස කො ආදි, කිං මජ්ඣෙ, කිං පරියොසානං? නියස්සකම්මස්ස…පෙ… පබ්බාජනීයකම්මස්ස…පෙ… පටිසාරණීයකම්මස්ස…පෙ… උක්ඛෙපනීයකම්මස්ස…පෙ… පරිවාසදානස්ස…පෙ… මූලායපටිකස්සනාය…පෙ… මානත්තදානස්ස…පෙ… අබ්භානස්ස…පෙ… උපසම්පදාකම්මස්ස කො ආදි, කිං මජ්ඣෙ, කිං පරියොසානං? තජ්ජනීයකම්මස්ස පටිප්පස්සද්ධියා කො ආදි, කිං මජ්ඣෙ, කිං පරියොසානං? නියස්සකම්මස්ස පටිප්පස්සද්ධියා කො ආදි, කිං මජ්ඣෙ, කිං පරියොසානං? පබ්බාජනීයකම්මස්ස පටිප්පස්සද්ධියා කො ආදි, කිං මජ්ඣෙ, කිං පරියොසානං? පටිසාරණීයකම්මස්ස පටිප්පස්සද්ධියා කො ආදි, කිං මජ්ඣෙ, කිං පරියොසානං? උක්ඛෙපනීයකම්මස්ස පටිප්පස්සද්ධියා කො ආදි, කිං මජ්ඣෙ, කිං පරියොසානං? සතිවිනයස්ස කො ආදි, කිං මජ්ජෙ, කිං පරියොසානං? අමූළ්හවිනයස්ස කො ආදි, කිං මජ්ඣෙ, කිං පරියොසානං? තස්සපාපියසිකාය කො ආදි, කිං මජ්ඣෙ, කිං පරියොසානං? තිණවත්ථාරකස්ස කො ආදි, කිං මජ්ඣෙ, කිං පරියොසානං? භික්ඛුනොවාදකසම්මුතියා කො ආදි, කිං මජ්ඣෙ, කිං පරියොසානං? තිචීවරෙන අවිප්පවාසසම්මුතියා කො ආදි, කිං මජ්ඣෙ, කිං පරියොසානං? සන්ථතසම්මුතියා කො ආදි, කිං මජ්ඣෙ, කිං පරියොසානං? රූපියඡඩ්ඩකසම්මුතියා කො ආදි, කිං මජ්ඣෙ, කිං පරියොසානං? සාටියග්ගාහාපකසම්මුතියො කො ආදි, කිං මජ්ඣෙ, කිං පරියොසානං? පත්තග්ගාහාපකසම්මුතියා කො ආදි, කිං මජ්ඣෙ, කිං පරියොසානං? දණ්ඩසම්මුතියා කො ආදි, කිං මජ්ඣෙ, කිං පරියොසානං? සික්කාසම්මුතියා කො ආදි, කිං මජ්ඣෙ, කිං පරියොසානං? දණ්ඩසික්කාසම්මුතියා කො ආදි, කිං මජ්ඣෙ, කිං පරියොසානං?</p></div>
@@ -389,6 +505,30 @@ h1,.sub{overflow-wrap:anywhere}
     var id=location.hash.slice(1);if(!id)return;var el=document.getElementById(id);
     if(el&&el.classList.contains("anc")){var r=el.closest(".row");if(r)r.classList.add("hit");}}
   window.addEventListener("hashchange",hit);hit();
+})();
+</script>
+<script>
+(function(){
+  var K="kn-bd-shown",chips=document.querySelectorAll(".bd-chip"),tog=document.getElementById("bd-toggle");
+  function panel(b){return document.getElementById(b.getAttribute("aria-controls"));}
+  function open(b,on){var s=panel(b);if(!s)return;b.setAttribute("aria-expanded",String(on));s.hidden=!on;}
+  chips.forEach(function(b){open(b,false);b.addEventListener("click",function(){open(b,b.getAttribute("aria-expanded")!=="true");});});
+  document.querySelectorAll(".bd-close").forEach(function(c){c.addEventListener("click",function(){
+    var id=c.getAttribute("aria-controls");chips.forEach(function(b){if(b.getAttribute("aria-controls")===id){open(b,false);b.focus();}});});});
+  if(tog){
+    function set(on){document.body.classList.toggle("bd-off",!on);tog.setAttribute("data-on",String(on));
+      tog.textContent=on?"Hide English guides":"Show English guides";if(!on)chips.forEach(function(b){open(b,false);});}
+    var v=true;try{v=localStorage.getItem(K)!=="0";}catch(e){}
+    set(v);
+    tog.addEventListener("click",function(){var on=tog.getAttribute("data-on")!=="true";set(on);try{localStorage.setItem(K,on?"1":"0");}catch(e){}});
+  }
+  /* key words wider than the word column put their meaning on the next line, in the meanings column; measured when a
+     panel opens, when the fonts arrive and when the window changes size */
+  var gl=document.querySelectorAll(".bd-gloss dt");
+  function fit(dt){var m=parseFloat(getComputedStyle(dt).minWidth)||0,w=dt.getBoundingClientRect().width;
+    if(w>0)dt.parentNode.classList.toggle("wrap",w>m+1);}
+  if(window.ResizeObserver){var ro=new ResizeObserver(function(es){es.forEach(function(e){fit(e.target);});});
+    gl.forEach(function(d){ro.observe(d);});}else gl.forEach(fit);
 })();
 </script>
 <script id="ux-nav-js">

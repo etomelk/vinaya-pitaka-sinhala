@@ -1,0 +1,85 @@
+{
+ "id": "10-g2",
+ "book": "pv",
+ "page": 10,
+ "section": "g2",
+ "paras": ["344", "347"],
+ "title": "4. Adhikaraṇapaccayāpatti",
+ "titleEnglish": "Offences because of legal issues",
+ "reviewed": true,
+ "mainIdea": "For each of the four legal issues in turn (§344–347) the text asks whether it is an offence, whether one may fall into an offence because of it, and how many; it names those offences, and then says which failures they belong to, which legal issue they are, in how many classes of offence they are included, from how many origins they originate, and by which legal issue, in which places and by which settlements they are settled.",
+ "items": [
+  {
+   "text": "The legal issue arising from dispute is not an offence, but because of it one may fall into two: insulting one fully ordained, a pācittiya; one not fully ordained, a dukkaṭa.",
+   "pali": "Vivādādhikaraṇapaccayā dve āpattiyo āpajjati",
+   "paras": "344"
+  },
+  {
+   "text": "These two belong to one failure, failure of conduct; they are the legal issue arising from offence; they are included in two classes (pācittiya, dukkaṭa); they originate from three origins; they are settled by one legal issue (that arising from duties), in three places (in the midst of the Saṅgha, of a group, in the presence of a person), by three settlements: either by sammukhāvinaya and paṭiññātakaraṇa, or by sammukhāvinaya and tiṇavatthāraka.",
+   "pali": "tīsu ṭhānesu – saṅghamajjhe, gaṇamajjhe, puggalassa santike",
+   "paras": "344"
+  },
+  {
+   "text": "The legal issue arising from accusation is not an offence; because of it one may fall into three: charging a bhikkhu with a groundless pārājika, a saṅghādisesa; with a groundless saṅghādisesa, a pācittiya; with a groundless failure of conduct, a dukkaṭa.",
+   "pali": "Bhikkhuṃ amūlakena pārājikena dhammena anuddhaṃseti, āpatti saṅghādisesassa",
+   "paras": "345"
+  },
+  {
+   "text": "These belong to two failures, of virtue or of conduct; three classes; three origins. The grave ones are settled by the legal issue arising from duties, in one place, the midst of the Saṅgha, by two settlements, sammukhāvinaya and paṭiññātakaraṇa; the light ones in the three places by the three settlements.",
+   "pali": "Yā tā āpattiyo garukā tā āpattiyo ekena adhikaraṇena – kiccādhikaraṇena",
+   "paras": "345"
+  },
+  {
+   "text": "The legal issue arising from offence is an offence; because of it one may fall into four: a bhikkhunī who knowingly conceals a pārājika, a pārājika; in doubt, a thullaccaya; a bhikkhu who conceals a saṅghādisesa, a pācittiya; who conceals a failure of conduct, a dukkaṭa.",
+   "pali": "Āpattādhikaraṇaṃ āpatti",
+   "paras": "346"
+  },
+  {
+   "text": "These belong to two failures; four classes; they originate from one origin, from body, speech and mind. The offence without remainder (anavasesā) is settled by no legal issue, in no place, by no settlement; the light ones as before.",
+   "pali": "Yā sā āpatti anavasesā sā āpatti na katamena adhikaraṇena",
+   "paras": "346"
+  },
+  {
+   "text": "The legal issue arising from duties is not an offence; because of it one may fall into five: a bhikkhunī who follows one who has been suspended and does not give it up when admonished up to the third time, a dukkaṭa at the motion, thullaccayas at two announcements, a pārājika at the end of the announcement; bhikkhus who follow a schismatic and do not give it up, a saṅghādisesa; who do not give up an evil view, a pācittiya.",
+   "pali": "kammavācāpariyosāne āpatti pārājikassa",
+   "paras": "347"
+  },
+  {
+   "text": "These belong to two failures; five classes; one origin, from body, speech and mind. The offence without remainder is settled by none; the grave one by the legal issue arising from duties in the midst of the Saṅgha by sammukhāvinaya and paṭiññātakaraṇa; the light ones in the three places by the three settlements.",
+   "pali": "Yā sā āpatti garukā sā āpatti ekena adhikaraṇena",
+   "paras": "347"
+  }
+ ],
+ "compare": {
+  "columns": ["offences because of it", "failures"],
+  "rows": [
+   {"label": "dispute (§344)", "cells": [{"text": "two", "pali": "dve āpattiyo āpajjati"}, {"text": "one: conduct", "pali": "ekaṃ vipattiṃ bhajanti – ācāravipattiṃ"}]},
+   {"label": "accusation (§345)", "cells": [{"text": "three", "pali": "tisso āpattiyo āpajjati"}, {"text": "two: virtue or conduct", "pali": "dve vipattiyo bhajanti – siyā sīlavipattiṃ, siyā ācāravipattiṃ"}]},
+   {"label": "offence (§346)", "cells": [{"text": "four", "pali": "catasso āpattiyo āpajjati"}, {"text": "two: virtue or conduct", "pali": "dve vipattiyo bhajanti"}]},
+   {"label": "duties (§347)", "cells": [{"text": "five", "pali": "pañca āpattiyo āpajjati"}, {"text": "two: virtue or conduct", "pali": "dve vipattiyo bhajanti"}]}
+  ]
+ },
+ "flow": [
+  {"step": "Is it an offence?", "text": "Only the legal issue arising from offence is an offence (§344–347).", "pali": "Āpattādhikaraṇaṃ āpatti"},
+  {"step": "Offences because of it", "text": "Two, three, four and five offences, each named (§344–347).", "pali": "Āma, vivādādhikaraṇapaccayā āpattiṃ āpajjeyya"},
+  {"step": "Classified", "text": "By failure, legal issue, class of offence and origin (§344–347).", "pali": "Sattannaṃ āpattikkhandhānaṃ katihi āpattikkhandhehi saṅgahitā"},
+  {"step": "Settled", "text": "Grave and light offences settled apart; the one without remainder not at all (§345–347).", "pali": "na katamena samathena sammati"}
+ ],
+ "glossary": [
+  {"pali": "āpattānāpatti", "meaning": "offence or non-offence"},
+  {"pali": "omasati", "meaning": "insults; abuses"},
+  {"pali": "anuddhaṃseti", "meaning": "charges; accuses (falsely)"},
+  {"pali": "amūlaka", "meaning": "groundless; baseless"},
+  {"pali": "paṭicchādeti", "meaning": "conceals; hides"},
+  {"pali": "vematika", "meaning": "in doubt; uncertain"},
+  {"pali": "garuka", "meaning": "grave; serious"},
+  {"pali": "lahuka", "meaning": "light; minor"},
+  {"pali": "anavasesa", "meaning": "without remainder; complete"},
+  {"pali": "ukkhittānuvattaka", "meaning": "follower of one who has been suspended"},
+  {"pali": "bhedakānuvattaka", "meaning": "follower of a schismatic"},
+  {"pali": "samanubhāsanā", "meaning": "admonition; formal warning"},
+  {"pali": "paṭinissajjati", "meaning": "gives up; relinquishes"},
+  {"pali": "gaṇamajjha", "meaning": "the midst of a group"}
+ ],
+ "inShort": "Of the four legal issues only that arising from offence is itself an offence; because of them one may fall into two, three, four and five named offences, which the text classifies by failure, class and origin, and settles: the light ones in three places by three settlements, the grave ones in the Saṅgha by sammukhāvinaya and paṭiññātakaraṇa, the one without remainder by none."
+}

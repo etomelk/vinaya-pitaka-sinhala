@@ -4453,6 +4453,125 @@
    "status": "waiting",
    "found": "2026-12-14",
    "reported": null
+  },
+  {
+   "id": "CST-263",
+   "book": "pv",
+   "cst": "353",
+   "file": "vin02m4.mul.xml",
+   "where": "Parivāra, Adhikaraṇabheda §353, the question on the twenty-six roots (page 10)",
+   "given": "katamāni chabbī <pb …/> mūlāni?",
+   "expected": "“katamāni chabbīsa mūlāni?”, as the question before it (“chabbīsa mūlāni”); the word cut short at a page-break mark, as CST-249ff.",
+   "note": "Shown as given; the guides do not remark on it.",
+   "check": {
+    "text": "katamāni chabbī <pb ed=",
+    "count": 1
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-264",
+   "book": "pv",
+   "cst": "331",
+   "file": "vin02m4.mul.xml",
+   "where": "Parivāra, Ekuttarikanaya §331, the elevens (page 7)",
+   "given": "Ekāda <pb …/> puggalā",
+   "expected": "“Ekādasa puggalā”, as every other item of the elevens; cut short at a page-break mark.",
+   "note": "Shown as given; the guides do not remark on it.",
+   "check": {
+    "text": "Ekāda <pb ed=",
+    "count": 1
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-265",
+   "book": "pv",
+   "cst": "323",
+   "file": "vin02m4.mul.xml",
+   "where": "Parivāra, Ekuttarikanaya §323, the threes: the pabbājanīya act (page 7)",
+   "given": "kuladūkako hoti pāpasamācāro",
+   "expected": "“kuladūsako”",
+   "note": "Shown as given; the guides do not remark on it.",
+   "check": {
+    "text": "kuladūkako",
+    "count": 1
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-266",
+   "book": "pv",
+   "cst": "304",
+   "file": "vin02m4.mul.xml",
+   "where": "Parivāra, Antarapeyyāla §304 (page 5)",
+   "given": "Sammukhāvinayaṃ kātuna mūlaṃ",
+   "expected": "“kātūna”",
+   "note": "Shown as given; the guides do not remark on it.",
+   "check": {
+    "text": "kātuna mūlaṃ",
+    "count": 1
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-267",
+   "book": "pv",
+   "cst": "332",
+   "file": "vin02m4.mul.xml",
+   "where": "Parivāra, Uposathādipucchāvissajjanā §332 (page 8)",
+   "given": "Sativinayassa ko ādi, kiṃ majje, kiṃ pariyosānaṃ",
+   "expected": "“kiṃ majjhe”, as in every other question of the run",
+   "note": "Shown as given; the guides do not remark on it.",
+   "check": {
+    "text": "kiṃ majje",
+    "count": 1
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-268",
+   "book": "pv",
+   "cst": "325",
+   "file": "vin02m4.mul.xml",
+   "where": "Parivāra, Ekuttarikanaya §325, the fives: the sixth set of the wise vinayadhara (page 7)",
+   "given": "sāvasesānavasesaṃ āpattiṃ jānati",
+   "expected": "“jānāti”, as the other sets",
+   "note": "Shown as given; the guides do not remark on it.",
+   "check": {
+    "text": "āpattiṃ jānati",
+    "count": 1
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-269",
+   "book": "pv",
+   "cst": "310",
+   "file": "vin02m4.mul.xml",
+   "where": "Parivāra, Antarapeyyāla §310 (page 5)",
+   "given": "paṭiññātakaraṇena na <pb …/> sammāti",
+   "expected": "“na sammati”, as the clauses around it; a long ā at a page-break mark",
+   "note": "Shown as given; the guides do not remark on it.",
+   "check": {
+    "text": "<pb ed=\"V\" n=\"0.0223\" /> sammāti",
+    "count": 1
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
   }
  ]
 }

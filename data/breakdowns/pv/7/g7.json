@@ -1,0 +1,57 @@
+{
+ "id": "7-g7",
+ "book": "pv",
+ "page": 7,
+ "section": "g7",
+ "paras": ["327", "327"],
+ "title": "7. Sattakavāro",
+ "titleEnglish": "The sevens",
+ "reviewed": true,
+ "mainIdea": "The sevens (§327): sets of seven, most only named (seven offences, seven settlements, seven kinds of raw grain), then four sets of seven factors by which a bhikkhu is a vinayadhara and four by which a vinayadhara shines, and the seven bad and seven good qualities. Each of the eight sets of factors opens with knowing offence and non-offence, light and heavy offences; in the sets that shine, the further factors are partly given in short (…pe…). The section closes “Sattakaṃ niṭṭhitaṃ” and a summary verse.",
+ "items": [
+  {"text": "Sets only named: seven offences, seven classes of offences, seven case rulings, seven proper courses, seven illegitimate and seven legitimate acts by acknowledgement.", "pali": "Satta adhammikā paṭiññātakaraṇā. Satta dhammikā paṭiññātakaraṇā", "paras": "327"},
+  {"text": "For seven there is no offence in going on business to be done within seven days; seven benefits in a vinayadhara; seven “at most”; at the seventh dawn it becomes nissaggiya.", "pali": "Sattannaṃ anāpatti sattāhakaraṇīyena gantuṃ", "paras": "327"},
+  {"text": "Seven settlements, seven formal acts, seven kinds of raw grain, seven across; seven supplementary rules on the group meal; medicines, once received, are to be used stored for seven days at most.", "pali": "Bhesajjāni paṭiggahetvā sattāhaparamaṃ sannidhikārakaṃ paribhuñjitabbāni", "paras": "327"},
+  {"text": "Short lines follow: one leaves taking a finished robe; one leaves having undertaken a finished robe; a bhikkhu has no offence to be seen; a bhikkhu has an offence to be seen (given twice); then seven illegitimate and seven legitimate suspensions of the Pātimokkha.", "pali": "Bhikkhussa na hoti āpatti daṭṭhabbā", "paras": "327"},
+  {"text": "First set by which a bhikkhu is a vinayadhara: he knows offence, non-offence, light and heavy offences; he is virtuous, restrained by the Pātimokkha; he gains the four jhānas at will; with the destruction of the influxes he dwells in the liberation of mind and by wisdom, having realised it himself in this very life.", "pali": "Sattahaṅgehi samannāgato bhikkhu vinayadharo hoti", "paras": "327"},
+  {"text": "Second set: knowing offences; he is learned, bearing and storing what he has heard; the four jhānas; the destruction of the influxes.", "pali": "bahussuto hoti sutadharo sutasannicayo", "paras": "327"},
+  {"text": "Third set: knowing offences; both Pātimokkhas well learned in detail, well analysed, well mastered, well decided rule by rule and phrase by phrase; the four jhānas; the destruction of the influxes.", "pali": "ubhayāni kho panassa pātimokkhāni vitthārena svāgatāni honti", "paras": "327"},
+  {"text": "Fourth set: knowing offences; he recollects his many former lives, one birth, two births and on through many aeons; with the divine eye he sees beings passing away and reappearing according to their deeds; the destruction of the influxes.", "pali": "anekavihitaṃ pubbenivāsaṃ anussarati", "paras": "327"},
+  {"text": "Four sets by which a vinayadhara shines: the same four sets of factors again, partly given in short.", "pali": "Sattahaṅgehi samannāgato vinayadharo sobhati", "paras": "327"},
+  {"text": "Seven bad qualities: without faith, without conscience, without shame of wrongdoing, of little learning, lazy, unmindful, unwise. Seven good qualities: faith, conscience, shame of wrongdoing, learning, energy aroused, mindfulness established, wisdom.", "pali": "Satta asaddhammā – assaddho hoti, ahiriko hoti, anottappī hoti", "paras": "327"}
+ ],
+ "compare": {
+  "columns": ["seven bad qualities", "seven good qualities"],
+  "rows": [
+   {"label": "faith", "cells": [{"pali": "assaddho hoti"}, {"pali": "saddho hoti"}]},
+   {"label": "conscience", "cells": [{"pali": "ahiriko hoti"}, {"pali": "hirimā hoti"}]},
+   {"label": "shame of wrongdoing", "cells": [{"pali": "anottappī hoti"}, {"pali": "ottappī hoti"}]},
+   {"label": "learning", "cells": [{"pali": "appassuto hoti"}, {"pali": "bahussuto hoti"}]},
+   {"label": "energy", "cells": [{"pali": "kusīto hoti"}, {"pali": "āraddhavīriyo hoti"}]},
+   {"label": "mindfulness", "cells": [{"pali": "muṭṭhassati hoti"}, {"pali": "upaṭṭhitassati hoti"}]},
+   {"label": "wisdom", "cells": [{"pali": "duppañño hoti"}, {"pali": "paññavā hotīti"}]}
+  ]
+ },
+ "flow": [
+  {"step": "Named sets", "text": "Offences, rulings, acts by acknowledgement, settlements, raw grain (§327).", "pali": "Satta samathā"},
+  {"step": "Seven days", "text": "Going on seven-day business, the seventh dawn, medicines kept seven days (§327).", "pali": "Sattame aruṇuggamane nissaggiyaṃ hoti"},
+  {"step": "The vinayadhara", "text": "Four sets of seven factors by which he is a vinayadhara, four by which he shines (§327).", "pali": "vinayadharo hoti"},
+  {"step": "Bad and good", "text": "Seven bad and seven good qualities; “Sattakaṃ niṭṭhitaṃ” and the summary verse (§327).", "pali": "Satta saddhammā"}
+ ],
+ "glossary": [
+  {"pali": "paṭiññātakaraṇa", "meaning": "acting on acknowledgement"},
+  {"pali": "sattāhakaraṇīya", "meaning": "business that can be done within seven days"},
+  {"pali": "aruṇuggamana", "meaning": "dawn"},
+  {"pali": "āmakadhañña", "meaning": "raw grain"},
+  {"pali": "sannidhikāraka", "meaning": "stored up"},
+  {"pali": "katacīvara", "meaning": "finished robe"},
+  {"pali": "daṭṭhabba", "meaning": "to be seen"},
+  {"pali": "pātimokkhasaṃvarasaṃvuta", "meaning": "restrained by the restraint of the Pātimokkha"},
+  {"pali": "nikāmalābhī", "meaning": "gaining at will"},
+  {"pali": "pubbenivāsa", "meaning": "former lives"},
+  {"pali": "asaddhamma", "meaning": "unvirtuous quality; bad quality"},
+  {"pali": "kusīta", "meaning": "lazy"},
+  {"pali": "muṭṭhassatī", "meaning": "unmindful; forgetful"}
+ ],
+ "inShort": "The sevens name sets of seven (offences, settlements, raw grain), give four sets of seven factors by which a bhikkhu is a vinayadhara and four by which a vinayadhara shines, each opening with knowing offences, and set seven bad qualities against seven good."
+}

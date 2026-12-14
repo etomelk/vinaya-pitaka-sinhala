@@ -1,0 +1,77 @@
+{
+ "id": "5-g11",
+ "book": "pv",
+ "page": 5,
+ "section": "g11",
+ "paras": ["308", "308"],
+ "title": "18. Sammanti na sammantivāro",
+ "titleEnglish": "What settles and what does not",
+ "reviewed": true,
+ "mainIdea": "The eighteenth section (§308) asks the questions of the seventeenth again with a second half: by how many settlements each legal issue, and each combination of legal issues it asks about, is settled, and by how many it is not settled. Both are counted and named; where all seven settle, no “not settled” is given.",
+ "items": [
+  {
+   "text": "The question, for each legal issue: by how many settlements is it settled, by how many is it not settled?",
+   "pali": "Vivādādhikaraṇaṃ katihi samathehi sammati, katihi samathehi na sammati?",
+   "paras": "308"
+  },
+  {
+   "text": "The legal issue arising from dispute is settled by two (settlement in presence, yebhuyyasikā), not by five (sativinaya, amūḷhavinaya, paṭiññātakaraṇa, tassapāpiyasikā, tiṇavatthāraka).",
+   "pali": "Pañcahi samathehi na sammati – sativinayena ca amūḷhavinayena ca paṭiññātakaraṇena ca tassapāpiyasikāya ca tiṇavatthārakena ca",
+   "paras": "308"
+  },
+  {
+   "text": "From accusation: settled by four (settlement in presence, sativinaya, amūḷhavinaya, tassapāpiyasikā), not by three (yebhuyyasikā, paṭiññātakaraṇa, tiṇavatthāraka).",
+   "pali": "Tīhi samathehi na sammati – yebhuyyasikāya ca paṭiññātakaraṇena ca tiṇavatthārakena ca",
+   "paras": "308"
+  },
+  {
+   "text": "From offence: settled by three (settlement in presence, paṭiññātakaraṇa, tiṇavatthāraka), not by four (yebhuyyasikā, sativinaya, amūḷhavinaya, tassapāpiyasikā).",
+   "pali": "Catūhi samathehi na sammati – yebhuyyasikāya ca sativinayena ca amūḷhavinayena ca tassapāpiyasikāya ca",
+   "paras": "308"
+  },
+  {
+   "text": "From duties: settled by one, settlement in presence; not by six, the others.",
+   "pali": "Chahi samathehi na sammati",
+   "paras": "308"
+  },
+  {
+   "text": "Pairs: dispute and accusation, settled by five, not by two (paṭiññātakaraṇa, tiṇavatthāraka); dispute and offence, by four, not by three (sativinaya, amūḷhavinaya, tassapāpiyasikā); dispute and duties, by two, not by five; accusation and offence, by six, not by one, yebhuyyasikā; accusation and duties, by four, not by three; offence and duties, by three, not by four.",
+   "pali": "Ekena samathena na sammanti – yebhuyyasikāya",
+   "paras": "308"
+  },
+  {
+   "text": "Three and four together: dispute, accusation and offence, settled by seven; dispute, accusation and duties, by five, not by two; accusation, offence and duties, by six, not by one, yebhuyyasikā; all four, by seven. For the two combinations settled by seven no settlement is named as not settling. “The section on are settled and are not settled is finished, the eighteenth.”",
+   "pali": "Sammanti na sammantivāro niṭṭhito aṭṭhārasamo",
+   "paras": "308"
+  }
+ ],
+ "compare": {
+  "columns": ["settled by", "not settled by"],
+  "rows": [
+   {"label": "dispute", "cells": [{"text": "two", "pali": "dvīhi samathehi sammati"}, {"text": "five", "pali": "Pañcahi samathehi na sammati"}]},
+   {"label": "accusation", "cells": [{"text": "four", "pali": "catūhi samathehi sammati"}, {"text": "three", "pali": "Tīhi samathehi na sammati"}]},
+   {"label": "offence", "cells": [{"text": "three", "pali": "tīhi samathehi sammati"}, {"text": "four", "pali": "Catūhi samathehi na sammati"}]},
+   {"label": "duties", "cells": [{"text": "one", "pali": "ekena samathena sammati"}, {"text": "six", "pali": "Chahi samathehi na sammati"}]}
+  ]
+ },
+ "flow": [
+  {"step": "Two questions", "text": "Settled by how many, not settled by how many (§308).", "pali": "katihi samathehi na sammati"},
+  {"step": "One by one", "text": "Two and five, four and three, three and four, one and six."},
+  {"step": "Pairs", "text": "Pairs, each with what settles it and what does not."},
+  {"step": "Three and four", "text": "Groups of three and all four; where all seven settle, nothing is named as not settling."}
+ ],
+ "glossary": [
+  {"pali": "kati", "meaning": "how many?"},
+  {"pali": "samatha", "meaning": "settlement (of a legal issue)"},
+  {"pali": "sammati", "meaning": "is settled"},
+  {"pali": "sammukhāvinaya", "meaning": "settlement in presence (face to face)"},
+  {"pali": "yebhuyyasikā", "meaning": "settlement by majority"},
+  {"pali": "sativinaya", "meaning": "settlement by memory"},
+  {"pali": "amūḷhavinaya", "meaning": "settlement for one no longer insane"},
+  {"pali": "paṭiññātakaraṇa", "meaning": "acting on acknowledgement"},
+  {"pali": "tassapāpiyasikā", "meaning": "further penalty (for one who denies)"},
+  {"pali": "tiṇavatthāraka", "meaning": "covering over with grass"},
+  {"pali": "aṭṭhārasama", "meaning": "eighteenth"}
+ ],
+ "inShort": "Of the seven settlements, the text names for each legal issue, and for each combination it asks about, those that settle it and those that do not: two and five for dispute, four and three for accusation, three and four for offence, one and six for duties."
+}

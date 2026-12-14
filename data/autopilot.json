@@ -10,14 +10,20 @@
  ],
  "book": "pv",
  "step": "guides",
- "part": 3,
+ "part": 4,
  "next_pages": [
-  5,
-  6
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20
  ],
  "status": "running",
- "note": "2026-12-14: pv guides part 2 done (pages 3–4, 18 guides; 44 of 103). Next: pv guides, part 3 (pages 5–6, 14 guides).",
- "lock": {
-  "since": "2026-12-14T15:12:03Z"
- }
+ "note": "2026-12-14: pv guides part 3 done (pages 5–10, 29 guides; 73 of 103). Next: pv guides, part 4 (pages 11–20, 30 guides), then the maps.",
+ "lock": null
 }

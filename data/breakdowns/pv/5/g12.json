@@ -1,0 +1,70 @@
+{
+ "id": "5-g12",
+ "book": "pv",
+ "page": 5,
+ "section": "g12",
+ "paras": ["309", "313"],
+ "title": "19. Samathādhikaraṇavāro",
+ "titleEnglish": "Settlements and legal issues",
+ "reviewed": true,
+ "mainIdea": "The nineteenth section (§309–313) asks: are settlements settled by settlements, settlements by legal issues, legal issues by settlements, legal issues by legal issues? Each may be so and may not be so, and the text shows how for each, closing that six settlements and the four legal issues are settled by settlement in presence, while settlement in presence is settled by nothing.",
+ "items": [
+  {
+   "text": "The questions, and the answer: each may be settled, and each may not be settled.",
+   "pali": "Siyā samathā samathehi sammanti, siyā samathā samathehi na sammanti",
+   "paras": "309"
+  },
+  {
+   "text": "Settlements by settlements: yebhuyyasikā is settled by settlement in presence and not by sativinaya, amūḷhavinaya, paṭiññātakaraṇa, tassapāpiyasikā or tiṇavatthāraka. So each of the other five: settled by settlement in presence, not by the rest.",
+   "pali": "Yebhuyyasikā sammukhāvinayena sammati; sativinayena na sammati",
+   "paras": "310"
+  },
+  {
+   "text": "Settlements by legal issues: each of the seven settlements, settlement in presence included, is not settled by the legal issues arising from dispute, from accusation or from offence, and is settled by the legal issue arising from duties.",
+   "pali": "Sammukhāvinayo vivādādhikaraṇena na sammati, anuvādādhikaraṇena na sammati, āpattādhikaraṇena na sammati; kiccādhikaraṇena sammati",
+   "paras": "311"
+  },
+  {
+   "text": "Legal issues by settlements: dispute is settled by settlement in presence and yebhuyyasikā, not by the other five; accusation by settlement in presence, sativinaya, amūḷhavinaya and tassapāpiyasikā, not by yebhuyyasikā, paṭiññātakaraṇa or tiṇavatthāraka; offence by settlement in presence, paṭiññātakaraṇa and tiṇavatthāraka, not by the other four; duties by settlement in presence, not by the other six.",
+   "pali": "Kiccādhikaraṇaṃ sammukhāvinayena sammati",
+   "paras": "312"
+  },
+  {
+   "text": "Legal issues by legal issues: each of the four legal issues is not settled by the legal issues arising from dispute, from accusation or from offence, and is settled by the legal issue arising from duties.",
+   "pali": "Kiccādhikaraṇaṃ vivādādhikaraṇena na sammati, anuvādādhikaraṇena na sammati, āpattādhikaraṇena na sammati; kiccādhikaraṇena sammati",
+   "paras": "313"
+  },
+  {
+   "text": "The close: six settlements and the four legal issues are settled by settlement in presence; settlement in presence is not settled by anything. “The section on settlements and legal issues is finished, the nineteenth.”",
+   "pali": "Chāpi samathā cattāropi adhikaraṇā sammukhāvinayena sammanti; sammukhāvinayo na kenaci sammati",
+   "paras": "313"
+  }
+ ],
+ "compare": {
+  "columns": ["settled by", "not settled by"],
+  "rows": [
+   {"label": "each settlement but settlement in presence, by settlements (§310)", "cells": [{"text": "settlement in presence"}, {"text": "the other five"}]},
+   {"label": "each settlement, by legal issues (§311)", "cells": [{"text": "the legal issue from duties"}, {"text": "dispute, accusation, offence"}]},
+   {"label": "each legal issue, by legal issues (§313)", "cells": [{"text": "the legal issue from duties"}, {"text": "dispute, accusation, offence"}]}
+  ]
+ },
+ "flow": [
+  {"step": "The questions", "text": "Settlements and legal issues, each by each (§309).", "pali": "Samathā adhikaraṇehi sammanti?"},
+  {"step": "By settlements", "text": "Each settlement but settlement in presence is settled by settlement in presence alone (§310)."},
+  {"step": "By legal issues", "text": "Settlements and legal issues are settled by the legal issue from duties alone (§311, §313).", "pali": "kiccādhikaraṇena sammati"},
+  {"step": "Legal issues by settlements", "text": "Each legal issue settled by its own settlements and not by the rest, all named (§312)."},
+  {"step": "The close", "text": "Settlement in presence settles the rest and is settled by nothing (§313).", "pali": "sammukhāvinayo na kenaci sammati"}
+ ],
+ "glossary": [
+  {"pali": "samatha", "meaning": "settlement (of a legal issue)"},
+  {"pali": "adhikaraṇa", "meaning": "legal issue"},
+  {"pali": "sammati", "meaning": "is settled"},
+  {"pali": "siyā", "meaning": "may be"},
+  {"pali": "sammukhāvinaya", "meaning": "settlement in presence (face to face)"},
+  {"pali": "kiccādhikaraṇa", "meaning": "legal issue arising from duties"},
+  {"pali": "vivādādhikaraṇa", "meaning": "legal issue arising from dispute"},
+  {"pali": "kenaci", "meaning": "by anything; by anyone"},
+  {"pali": "ekūnavīsatima", "meaning": "nineteenth"}
+ ],
+ "inShort": "Each settlement but settlement in presence is settled by settlement in presence and not by the other settlements; settlements and legal issues alike are settled by the legal issue arising from duties and not by the other three; each legal issue has its own settlements; and settlement in presence, which settles the rest, is settled by nothing."
+}
