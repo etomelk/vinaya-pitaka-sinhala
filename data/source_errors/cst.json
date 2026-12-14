@@ -4079,6 +4079,40 @@
    "status": "waiting",
    "found": "2026-12-14",
    "reported": null
+  },
+  {
+   "id": "CST-241",
+   "book": "pv",
+   "cst": "320",
+   "file": "vin02a4.att.xml",
+   "where": "Parivāra-aṭṭhakathā, Khandhakapucchāvāra, on §320 (page 6)",
+   "given": "<hi rend=\"bold\">Saṅghabhede</hi>bhedakānuvattakānaṃ",
+   "expected": "“Saṅghabhede bhedakānuvattakānaṃ”: the space after the bold lemma is missing, so the two words run together.",
+   "note": "Not quoted on the page.",
+   "check": {
+    "text": "Saṅghabhede</hi>bhedakānuvattakānaṃ",
+    "count": 1
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-242",
+   "book": "pv",
+   "cst": "248",
+   "file": "vin02m4.mul.xml",
+   "where": "Parivāra, Soḷasamahāvāra, the bhikkhunīs' Katthapaññattivāra on account of a ground, §248 (page 3)",
+   "given": "Mā tamhe nānā",
+   "expected": "“Mā tumhe nānā”, as the same words stand elsewhere in the file (five times “tumhe nānā”, e.g. §216).",
+   "note": "Shown as given.",
+   "check": {
+    "text": "Mā tamhe nānā",
+    "count": 1
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
   }
  ]
 }

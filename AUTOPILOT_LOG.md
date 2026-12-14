@@ -3957,3 +3957,53 @@ BAD 0 (118 pages). `plant_test --pages=pv:16,pv:17,pv:18,pv:20`: **40 of 40** pl
 
 **Next.** `pv`, hand-written parts, part 1: pages 1–6 (page 3 has no commentary part: its band quotes the commentary's
 §188, which says the bhikkhunīs' vāras follow the same method).
+
+## 2026-12-14 — Parivāra (`pv`): hand-written parts, part 1 (pages 1–6)
+
+**Sources.** `bash tools/setup.sh --dpd`: tipitaka-xml 0e45bf8, tipitaka.lk aa811db, pitaka.lk-archive 59271ad (as the
+last run); the text data of bhi, pct, prj, cv, mv and pv regenerated at the start: `git status` clean, no change.
+
+**Built.** Titles, ledes, summaries and notes bands of pages 1–6 (`src/pv/vagga-1…6.json`, `band-1…6.html`; quotes
+`tools/q/pv1.py` … `pv6.py`, 64 quotes, copied by `add_sources_vin.py --only`): “The Sixteen Great Sections
+(Soḷasamahāvāra) (1): Where Each Rule Was Laid Down (Bhikkhuvibhaṅga, Katthapaññattivāra)”, “… (2): The Bhikkhus’
+Rules, from Offences Incurred to the Sections on Grounds (Katāpattivāra … Aṭṭhapaccayavārā)”, “… (3): The Bhikkhunīs’
+Own Rules (Katthapaññattivāra … Aṭṭha paccayavārā)”, “The Summary of the Heads of Origination
+(Samuṭṭhānasīsasaṅkhepa)”, “The Intermediate Repetition (Antarapeyyāla)”, “The Questions on the Khandhakas
+(Khandhakapucchāvāra)”. Ledes 110–149 words, summaries 19–30. Three or four blocks a page, all **close** but page 4's
+third (23 + 53 = 76, our count) and page 6's third (which offence the commentary's pācittiya for chewing the cud is),
+both **reading**. **This book's keys:** the commentary `SPV<page>_<k>`, the text `PV<page>_<§>_PV<page>`, other books
+`PRJ_/PCT_/BHI_/MV_/CV_<§>_PV<page>` with their own citations. The commentary is thin here (page 1 §1–3, page 2 §157 and
+§188, page 4 §257–267, page 5 §271–274, page 6 §320; **page 3 none**: its band quotes page 2's §188, `SPV2_188_PV3`), so
+the bands also set the Parivāra's answers beside the Vibhaṅgas' and the khandhakas' own text.
+
+**Tools.** `add_sources_vin.py`: a text quote of the Parivāra cites its chapter with “-a” for CST's nominative “-o”
+(“Parivāra, Soḷasamahāvāra §2”); pv only, every earlier quote unchanged (`--check` exact, 770 quotes).
+
+**Drafting and review.** Drafted by four agents (page 1; pages 2–3; page 4; pages 5–6); reviewed by three fresh agents
+(`docs/REVIEW_BRIEF.md`, two pages each; 11 changes), every changed point read by the lead:
+- page 1 band: the Sudinna block relabelled **close** (Parivāra §2 states the matter, Pārājikapāḷi §39 asks it).
+- page 2: the jatumaṭṭhaka block relabelled **close** (§193 “jatumaṭṭhake pācittiyaṃ”, the rule §807 “… pācittiya”);
+  read: §193 does stand in the bhikkhus' grounds section, as the fourth offence for sexual intercourse; the note says
+  the text does not say why; lede follows §193's words; “one who” for §808 (no “bhikkhunī” in the quote).
+- page 3 lede: answered in full for the fifth pārājika (§202), to the origins for the first saṅghādisesa (§207, then
+  “…pe…”); shortened to 149 words.
+- page 4 band: the last three heads' wording clarified (claim unchanged).
+- page 5 lede: §271's three triads (offences, classes, things disciplined; five, seven, six) given in order; band:
+  whose spelling paṭisanthāra is.
+- page 6 band: the commentary's words have no “knowingly” (§403 beside it); the reading of block 3 said exactly.
+Left doubtful, read and kept: page 1's “twenty-three further questions” (§1, counted by question sentences; two ask a
+pair); page 4 §266's seven (the verse: “ete byūhena sattamā”); page 4 §259: the verse says 70, the commentary's list read
+rule by rule may give 71 (only the verse's number is on the page); page 5's lede leaves out sections 11–12 and 14–15.
+
+**Checks.** `add_sources_vin.py --check` exact (770 quotes). `check_site` BAD 0 (118 pages). `plant_test
+--pages=pv:1,pv:4,pv:6`: **27 of 27** caught. Playwright, page 4 at 1280 and 390 px: no horizontal overflow; its band at 390 px looked
+at.
+
+**New source errors.** CST-241 (vin02a4 on §320, “Saṅghabhede</hi>bhedakānuvattakānaṃ”, a missing space), CST-242
+(vin02m4 §248 “Mā tamhe nānā”, five times “tumhe nānā” in the file). Not logged (unsure or not found as reported):
+§8 “maggakovido” (§3 “maggakovidā”); “Avassutā bhikkhuniyā” in the questions of §204, 241, 244, 251; vin02a4 on §259
+“Gaṇaṃ vibhaṅga dubbalanti”.
+
+**For the owner.** Nothing to decide.
+
+**Next.** `pv`, hand-written parts, part 2: pages 7–12.
