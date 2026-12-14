@@ -14,5 +14,7 @@
  "next_pages": [],
  "status": "running",
  "note": "2026-12-14: extras part 1 done (tools/source_errors.py, tools/sync_sources.py; the monthly-sync prompt in AUTOPILOT_LOG.md). Next: extras part 2, search (tools/gen_search.py, site/search.html, the Khuddaka site's), then status done.",
- "lock": null
+ "lock": {
+  "since": "2026-12-14T18:42:14Z"
+ }
 }
