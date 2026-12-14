@@ -3807,6 +3807,108 @@
    "status": "waiting",
    "found": "2026-12-14",
    "reported": null
+  },
+  {
+   "id": "CST-225",
+   "book": "mv",
+   "cst": "86",
+   "file": "vin02m2.mul.xml",
+   "where": "Mahāvagga, Mahākhandhaka §86 (page 3)",
+   "given": "(yo so pasuraparibbājako aññatitthiyapubbo (ka.)) pajjhāyena sahadhammikaṃ",
+   "expected": "upajjhāyena sahadhammikaṃ (as twice more in §86)",
+   "note": "Shown as given; noticed while drafting the page’s study guide.",
+   "check": {
+    "count": 1,
+    "text": "(ka.)</note> pajjhāyena"
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-226",
+   "book": "mv",
+   "cst": "126",
+   "file": "vin02m2.mul.xml",
+   "where": "Mahāvagga, Mahākhandhaka §126 (page 3)",
+   "given": "kuṭṭhaṃ gaṇḍo kileso soso apamāro",
+   "expected": "kuṭṭhaṃ gaṇḍo kilāso soso apamāro (as in §125 and earlier in §126)",
+   "note": "Shown as given; noticed while drafting the page’s study guide.",
+   "check": {
+    "count": 1,
+    "text": "gaṇḍo kileso soso"
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-227",
+   "book": "mv",
+   "cst": "142",
+   "file": "vin02m2.mul.xml",
+   "where": "Mahāvagga, Uposathakkhandhaka §142 (page 4)",
+   "given": "mayañcamhā asammatāya bhūmiyā nisinno pātimokkhaṃ assumhā",
+   "expected": "nisinnā (plural, with mayaṃ … assumhā)",
+   "note": "Shown as given; noticed while drafting the page’s study guide.",
+   "check": {
+    "count": 1,
+    "text": "bhūmiyā nisinno pātimokkhaṃ"
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-228",
+   "book": "mv",
+   "cst": "167",
+   "file": "vin02m2.mul.xml",
+   "where": "Mahāvagga, Uposathakkhandhaka §167 (page 4)",
+   "given": "ummattakassa ummattakasammuttiṃ dātuṃ",
+   "expected": "ummattakasammutiṃ (as elsewhere in §167)",
+   "note": "Shown as given; noticed while drafting the page’s study guide.",
+   "check": {
+    "count": 1,
+    "text": "ummattakasammuttiṃ"
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-229",
+   "book": "mv",
+   "cst": "167",
+   "file": "vin02m2.mul.xml",
+   "where": "Mahāvagga, Uposathakkhandhaka §167 (page 4)",
+   "given": "sareyya vā saṅghakammaṃ na vā sareyyaṃ",
+   "expected": "na vā sareyya (as in every other repetition)",
+   "note": "Shown as given; noticed while drafting the page’s study guide.",
+   "check": {
+    "count": 1,
+    "text": "na vā sareyyaṃ"
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-230",
+   "book": "mv",
+   "cst": "172",
+   "file": "vin02m2.mul.xml",
+   "where": "Mahāvagga, Uposathakkhandhaka §172 (page 4)",
+   "given": "vaggā samaggāsaññino",
+   "expected": "samaggasaññino",
+   "note": "Shown as given; noticed while drafting the page’s study guide.",
+   "check": {
+    "count": 1,
+    "text": "vaggā samaggāsaññino"
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
   }
  ]
 }

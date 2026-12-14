@@ -1,0 +1,103 @@
+{
+ "id": "3-g10",
+ "book": "mv",
+ "page": 3,
+ "section": "g10",
+ "paras": ["129", "131"],
+ "title": "65. Cattāri akaraṇīyāni",
+ "titleEnglish": "The four things not to be done, the suspended bhikkhu, and the summary verses",
+ "reviewed": true,
+ "mainIdea": "A newly ordained bhikkhu, left to come back alone, meets his former wife on the road and has intercourse with her: the Blessed One allows a companion to be given after upasampadā and the four things never to be done to be told, each with its simile (§129). A bhikkhu suspended for not seeing an offence, not making amends for it, or not giving up an evil view, who disrobes and comes back asking for upasampadā, is asked at each step whether he will now do so (§130). The Mahākhandhaka closes with its summary verses (§131).",
+ "items": [
+  {
+   "text": "Bhikkhus give a bhikkhu upasampadā and leave him alone. Coming after them alone, he meets his former wife on the road. “Have you gone forth now?” “Yes.” “Sexual intercourse is hard to get for those gone forth; come, have intercourse.” He does so and arrives late, and tells the bhikkhus why.",
+   "pali": "Dullabho kho pabbajitānaṃ methuno dhammo",
+   "paras": "129"
+  },
+  {
+   "text": "“I allow, bhikkhus, after giving upasampadā, giving a companion and telling the four things not to be done.”",
+   "pali": "Anujānāmi, bhikkhave, upasampādetvā dutiyaṃ dātuṃ, cattāri ca akaraṇīyāni ācikkhituṃ",
+   "paras": "129"
+  },
+  {
+   "text": "First: a bhikkhu with upasampadā is not to engage in sexual intercourse, even with an animal. A bhikkhu who does is no ascetic, no son of the Sakyan: as a man whose head is cut off cannot live with that body joined, so a bhikkhu who has had sexual intercourse is no ascetic, no son of the Sakyan. That is not to be done by you as long as you live.",
+   "pali": "Seyyathāpi nāma puriso sīsacchinno abhabbo tena sarīrabandhanena jīvituṃ",
+   "paras": "129"
+  },
+  {
+   "text": "Second: he is not to take what is not given, reckoned as theft, even a blade of grass. A bhikkhu who takes a pāda, or what is worth a pāda, or more than a pāda, not given, reckoned as theft, is no ascetic, no son of the Sakyan: as a pale leaf loosed from its stalk cannot become green again.",
+   "pali": "Seyyathāpi nāma paṇḍupalāso bandhanā pamutto abhabbo haritatthāya",
+   "paras": "129"
+  },
+  {
+   "text": "Third: he is not intentionally to deprive a living being of life, even an ant. A bhikkhu who intentionally deprives a human being of life, even by causing an abortion, is no ascetic, no son of the Sakyan: as a broad rock split in two cannot be joined again.",
+   "pali": "Seyyathāpi nāma puthusilā dvedhā bhinnā appaṭisandhikā hoti",
+   "paras": "129"
+  },
+  {
+   "text": "Fourth: he is not to boast of a superhuman state, even “I delight in an empty dwelling”. A bhikkhu of evil wishes, overcome by desire, who boasts of a superhuman state that is not there and not true, jhāna, liberation, concentration, attainment, path or fruit, is no ascetic, no son of the Sakyan: as a palm with its crown cut off cannot grow again. So end the four things not to be done.",
+   "pali": "Seyyathāpi nāma tālo matthakacchinno abhabbo puna viruḷhiyā",
+   "paras": "129"
+  },
+  {
+   "text": "A bhikkhu suspended (ukkhittaka) for not seeing an offence disrobes, comes back and asks for upasampadā. He is asked: “Will you see that offence?” If he says he will, he is to be given the going forth; if not, not. After the going forth he is asked again: if he will, he is to be given upasampadā; if not, not. After upasampadā, again: if he will, he is to be restored (osāretabbo); if not, not.",
+   "pali": "Sacāhaṃ passissāmīti, pabbājetabbo",
+   "paras": "130"
+  },
+  {
+   "text": "After he is restored he is told: “See that offence.” If he sees it, that is good. If not, he is to be suspended again if unity can be had; if unity cannot be had, there is no offence in eating and living together with him.",
+   "pali": "Alabbhamānāya sāmaggiyā anāpatti sambhoge saṃvāse",
+   "paras": "130"
+  },
+  {
+   "text": "The same steps, in the same words, for a bhikkhu suspended for not making amends for an offence (“Will you make amends for that offence?”) and for one suspended for not giving up an evil view (“Will you give up that evil view?”). With this the Mahākhandhaka, the first, ends.",
+   "pali": "pāpikāya diṭṭhiyā appaṭinissagge ukkhittako vibbhamati",
+   "paras": "130"
+  },
+  {
+   "text": "The summary verses open with verses on the Vinaya: one who does not know cows does not guard the herd; so, not knowing virtue, how would he guard restraint? When the suttanta and the abhidhamma are forgotten, while the Vinaya is not lost, the teaching stands again. So the summary is told in order: listen.",
+   "pali": "Yo gavaṃ na vijānāti, na so rakkhati gogaṇaṃ",
+   "paras": "131"
+  },
+  {
+   "text": "The summary then names the khandhaka's matters in order, from the awakening (“Bodhi”), the Rājāyatana tree, the goatherds' banyan and Sahampati, to the excluded persons, dependence on the shameless, the procedure of upasampadā, the supports (nissayo), the one left alone (ekako) and the three (tayo).",
+   "pali": "Bodhi rājāyatanañca, ajapālo sahampati",
+   "paras": "131"
+  }
+ ],
+ "compare": {
+  "columns": ["Not to be done", "Simile"],
+  "rows": [
+   {"label": "sex", "cells": [{"text": "sexual intercourse, even with an animal"}, {"text": "a man with his head cut off", "pali": "puriso sīsacchinno"}]},
+   {"label": "theft", "cells": [{"text": "taking a pāda or more, not given, as theft; not even a blade of grass"}, {"text": "a pale leaf loosed from its stalk", "pali": "paṇḍupalāso bandhanā pamutto"}]},
+   {"label": "killing", "cells": [{"text": "intentionally killing a human being, even by abortion; not even an ant"}, {"text": "a broad rock split in two", "pali": "puthusilā dvedhā bhinnā"}]},
+   {"label": "boasting", "cells": [{"text": "a superhuman state not there; not even “I delight in an empty dwelling”"}, {"text": "a palm with its crown cut off", "pali": "tālo matthakacchinno"}]}
+  ]
+ },
+ "flow": [
+  {"step": "Left alone", "text": "A new bhikkhu meets his former wife on the road (§129).", "pali": "antarāmagge purāṇadutiyikāya samāgañchi"},
+  {"step": "A companion", "text": "After upasampadā a companion is given and four things are told (§129).", "pali": "upasampādetvā dutiyaṃ dātuṃ"},
+  {"step": "Four never", "text": "Sex, theft, killing a human being, a false claim: no ascetic (§129).", "pali": "assamaṇo hoti asakyaputtiyo"},
+  {"step": "The suspended", "text": "Asked at the going forth, at upasampadā, at restoring (§130).", "pali": "Pabbājetvā vattabbo"},
+  {"step": "Again suspended", "text": "If he still does not, suspended again where unity can be had (§130).", "pali": "labbhamānāya sāmaggiyā puna ukkhipitabbo"},
+  {"step": "Summary", "text": "The khandhaka's summary verses (§131).", "pali": "uddānaṃ anupubbaso"}
+ ],
+ "glossary": [
+  {"pali": "purāṇadutiyikā", "meaning": "former wife"},
+  {"pali": "akaraṇīya", "meaning": "a thing not to be done"},
+  {"pali": "sīsacchinna", "meaning": "with head cut off"},
+  {"pali": "paṇḍupalāsa", "meaning": "pale (withered) leaf"},
+  {"pali": "theyyasaṅkhāta", "meaning": "reckoned as theft; with intent to steal"},
+  {"pali": "tiṇasalākā", "meaning": "blade of grass"},
+  {"pali": "manussaviggaha", "meaning": "human being"},
+  {"pali": "gabbhapātana", "meaning": "causing an abortion"},
+  {"pali": "puthusilā", "meaning": "broad rock"},
+  {"pali": "icchāpakata", "meaning": "overcome by desire"},
+  {"pali": "ukkhittaka", "meaning": "suspended (bhikkhu)"},
+  {"pali": "appaṭinissagga", "meaning": "not giving up"},
+  {"pali": "sāmaggī", "meaning": "unity; concord"},
+  {"pali": "sambhoga", "meaning": "eating together; communion"},
+  {"pali": "uddāna", "meaning": "summary"}
+ ],
+ "inShort": "After a new bhikkhu left alone has intercourse with his former wife, a companion is given after upasampadā and four things are told that make one no ascetic, each with a simile: sexual intercourse, theft, killing a human being and a false claim to a superhuman state. A suspended bhikkhu who disrobes and returns is asked at the going forth, at upasampadā and at restoring whether he will see or amend the offence or give up the view. Summary verses close the Mahākhandhaka."
+}

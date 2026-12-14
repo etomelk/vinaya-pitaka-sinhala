@@ -1,0 +1,100 @@
+{
+ "id": "3-g5",
+ "book": "mv",
+ "page": 3,
+ "section": "g5",
+ "paras": ["102", "104"],
+ "title": "39. Āhundarikavatthu",
+ "titleEnglish": "Āhundarika, and living without dependence",
+ "reviewed": true,
+ "mainIdea": "The Blessed One spends the rains, winter and summer at Rājagaha, and people complain that the quarters are crowded and dark for the ascetics; when he invites the bhikkhus to walk with him to Dakkhiṇāgiri, those bound to ten years of dependence will not go without their teachers and preceptors, and he goes with a small following (§102). On his return he allows a competent and able bhikkhu to live in dependence for five years, one who is not competent for life, and sets out, in pairs of five and of six factors, the bhikkhu who should not and the bhikkhu who may live without dependence (§103–104).",
+ "items": [
+  {
+   "text": "The Blessed One spends the rains at Rājagaha, and the winter and summer there too. People complain: the quarters are āhundarika (crowded) and dark for the ascetics who are sons of the Sakyan; the quarters are not clear to them.",
+   "pali": "āhundarikā samaṇānaṃ sakyaputtiyānaṃ disā andhakārā, na imesaṃ disā pakkhāyantī",
+   "paras": "102"
+  },
+  {
+   "text": "The Blessed One has Ānanda take the key and announce from cell to cell: the Blessed One wishes to set out walking to Dakkhiṇāgiri; let any venerable one who wants to come.",
+   "pali": "icchatāvuso bhagavā dakkhiṇāgiriṃ cārikaṃ pakkamituṃ",
+   "paras": "102"
+  },
+  {
+   "text": "The bhikkhus answer: the Blessed One has laid down that one is to live ten years in dependence and that one of ten years is to give dependence; there they would have to take dependence, the stay would be short, they would have to come back and take dependence again. If their teachers and preceptors go, they will go; if not, not; or their fickleness will show. The Blessed One sets out for Dakkhiṇāgiri with a small following of bhikkhus.",
+   "pali": "dasavassāni nissāya vatthuṃ, dasavassena nissayaṃ dātuṃ",
+   "paras": "102"
+  },
+  {
+   "text": "Back at Rājagaha, he asks Ānanda why the Tathāgata set out with a small following; Ānanda tells him. “I allow, bhikkhus, a competent and able bhikkhu to live in dependence for five years, one who is not competent for as long as life lasts.”",
+   "pali": "byattena bhikkhunā paṭibalena pañcavassāni nissāya vatthuṃ, abyattena yāvajīvaṃ",
+   "paras": "103"
+  },
+  {
+   "text": "Five factors, first pair: one who is not endowed with the aggregates of virtue, concentration, wisdom, liberation and knowledge and vision of liberation of one beyond training (asekkha) should not live without dependence; one endowed with them may.",
+   "pali": "Asekkhena sīlakkhandhena samannāgato hoti asekkhena samādhikkhandhena",
+   "paras": "103"
+  },
+  {
+   "text": "Second pair: one without faith, without shame, without fear of wrongdoing, lazy, of muddled mindfulness should not; one with faith, shame, fear of wrongdoing, energy aroused and mindfulness established may.",
+   "pali": "Assaddho hoti, ahiriko hoti, anottappī hoti, kusīto hoti, muṭṭhassati hoti",
+   "paras": "103"
+  },
+  {
+   "text": "Third pair: one failed in virtue (adhisīle sīlavipanno), failed in conduct (ajjhācāre ācāravipanno), failed in view (atidiṭṭhiyā diṭṭhivipanno), of little learning, unwise should not; one not failed in these, learned and wise may.",
+   "pali": "Adhisīle sīlavipanno hoti, ajjhācāre ācāravipanno hoti, atidiṭṭhiyā diṭṭhivipanno hoti, appassuto hoti, duppañño hoti",
+   "paras": "103"
+  },
+  {
+   "text": "Fourth pair: one who does not know an offence, a non-offence, a light offence, a heavy offence, and has not learnt both Pātimokkhas well in detail, well analysed, well recited, well decided, by rule and by detail, should not; one who knows them and has learnt them well may.",
+   "pali": "ubhayāni kho panassa pātimokkhāni vitthārena na svāgatāni honti",
+   "paras": "103"
+  },
+  {
+   "text": "Fifth pair: one who does not know an offence, a non-offence, a light and a heavy offence, and is of less than five years, should not; one who knows them and is of five years or more may. Here the account of release from dependence ends, and the section of the ten fives.",
+   "pali": "pañcavasso vā hoti atireka pañcavasso vā",
+   "paras": "103"
+  },
+  {
+   "text": "Six factors: the same four pairs again (the five aggregates of one beyond training; faith and the rest; virtue, conduct, view, learning and wisdom; offences and the two Pātimokkhas), each with a sixth factor: one of less than five years should not live without dependence; one of five years or more may. Here the Abhayūvara recitation section, the eighth, ends.",
+   "pali": "ūnapañcavasso hoti – imehi kho, bhikkhave, chahaṅgehi samannāgatena bhikkhunā na anissitena vatthabbaṃ",
+   "paras": "104"
+  }
+ ],
+ "compare": {
+  "columns": ["Should not live without dependence", "May live without dependence"],
+  "rows": [
+   {"label": "asekkha", "cells": [{"text": "not endowed with the five aggregates of one beyond training"}, {"text": "endowed with them"}]},
+   {"label": "faculties", "cells": [{"text": "without faith, shame, fear of wrongdoing; lazy; muddled mindfulness"}, {"text": "faith, shame, fear of wrongdoing, energy, mindfulness"}]},
+   {"label": "virtue and learning", "cells": [{"text": "failed in virtue, conduct, view; little learning; unwise"}, {"text": "not failed; learned; wise"}]},
+   {"label": "offences", "cells": [{"text": "does not know offences; Pātimokkhas not learnt"}, {"text": "knows them; Pātimokkhas learnt"}]},
+   {"label": "fifth set of five", "cells": [{"text": "does not know offences; under five years", "pali": "ūnapañcavasso"}, {"text": "knows them; five years or more", "pali": "atirekapañcavasso"}]},
+   {"label": "sets of six", "cells": [{"text": "the first four sets, with: under five years"}, {"text": "the first four sets, with: five years or more"}]}
+  ]
+ },
+ "flow": [
+  {"step": "Complaint", "text": "People complain the quarters are crowded and dark for the ascetics (§102).", "pali": "āhundarikā samaṇānaṃ sakyaputtiyānaṃ disā andhakārā"},
+  {"step": "Few follow", "text": "Bound to ten years' dependence, the bhikkhus will not go without their teachers; he goes with a small following (§102).", "pali": "ogaṇena bhikkhusaṅghena"},
+  {"step": "Five years", "text": "A competent bhikkhu lives five years in dependence, one not competent for life (§103).", "pali": "pañcavassāni nissāya vatthuṃ"},
+  {"step": "Fives", "text": "Five pairs of five factors (§103).", "pali": "pañcahaṅgehi samannāgatena bhikkhunā anissitena vatthabbaṃ"},
+  {"step": "Sixes", "text": "Four pairs of six factors, the sixth his years (§104).", "pali": "chahaṅgehi samannāgatena bhikkhunā anissitena vatthabbaṃ"}
+ ],
+ "glossary": [
+  {"pali": "āhundarika", "meaning": "crowded; blocked up"},
+  {"pali": "pakkhāyati", "meaning": "is visible; is clear"},
+  {"pali": "avāpuraṇa", "meaning": "key"},
+  {"pali": "nissaya", "meaning": "(vinaya) formal dependence on a teacher"},
+  {"pali": "ittara", "meaning": "brief; short-lived"},
+  {"pali": "lahucittakatā", "meaning": "fickleness"},
+  {"pali": "ogaṇa", "meaning": "with a small company"},
+  {"pali": "byatta", "meaning": "competent; learned"},
+  {"pali": "anissita", "meaning": "(vinaya) without formal dependence"},
+  {"pali": "asekkha", "meaning": "beyond training"},
+  {"pali": "pātimokkha", "meaning": "the code of training rules"},
+  {"pali": "ūnapañcavassa", "meaning": "of less than five years (as a bhikkhu)"},
+  {"pali": "atirekapañcavassa", "meaning": "of five years or more"}
+ ],
+ "inShort": "After bhikkhus bound to ten years' dependence would not follow him to Dakkhiṇāgiri, the Blessed One allowed a competent and able bhikkhu to live in dependence for five years, one not competent for life, and set out in pairs of five and six factors who should not, and who may, live without dependence.",
+ "readings": [
+  "āhundarika is read as “crowded”: the people say the quarters are dark and the way cannot be seen."
+ ]
+}

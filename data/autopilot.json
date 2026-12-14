@@ -10,14 +10,13 @@
  ],
  "book": "mv",
  "step": "guides",
- "part": 2,
+ "part": 3,
  "next_pages": [
-  3,
-  4
+  5,
+  6,
+  7
  ],
  "status": "running",
- "note": "2026-12-14: mv guides part 1 done: data/divisions/mv.json drawn for all 12 pages (144 parts), guides_in_progress set; pages 1-2 have their 25 guides (reviewed). Next: guides part 2, pages 3-4 (24 guides; bd_work from bd_vin.py dpd mv).",
- "lock": {
-  "since": "2026-12-14T00:42:02Z"
- }
+ "note": "2026-12-14: mv guides part 2 done: pages 3-4 have their 24 guides (reviewed); 49 of 144. Next: guides part 3, pages 5-7 (30 guides; bd_work from bd_vin.py dpd mv).",
+ "lock": null
 }

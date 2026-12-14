@@ -1,0 +1,191 @@
+{
+ "id": "4-g14",
+ "book": "mv",
+ "page": 4,
+ "section": "g14",
+ "paras": [
+  "181",
+  "183"
+ ],
+ "title": "103. Nagantabbavāro",
+ "titleEnglish": "Where not to go and where to go on the uposatha day, and persons to be avoided",
+ "reviewed": true,
+ "mainIdea": "On the uposatha day one is not to go from a residence or non-residence with bhikkhus to one without bhikkhus, or to one with bhikkhus of another communion, except with the Saṅgha or in case of danger (§181); one may go to a place with bhikkhus of the same communion that one knows one can reach that very day (§182). The Pātimokkha is not to be recited in an assembly where certain persons are seated: for most, a dukkaṭa; for the three kinds of suspended bhikkhu, the reciter is to be dealt with according to the rule. The uposatha is not to be done by giving a pārivāsika purity, nor on a day that is not the uposatha, with their exceptions (§183). The third recitation section ends.",
+ "items": [
+  {
+   "text": "On the uposatha day, bhikkhus, from a residence with bhikkhus one is not to go to a residence without bhikkhus, except with the Saṅgha, except in case of danger. Likewise not to a non-residence (anāvāsa) without bhikkhus, nor to a residence or non-residence without bhikkhus.",
+   "pali": "Na, bhikkhave, tadahuposathe sabhikkhukā āvāsā abhikkhuko āvāso gantabbo, aññatra saṅghena aññatra antarāyā",
+   "paras": "181"
+  },
+  {
+   "text": "The same three from a non-residence with bhikkhus, and from a residence or non-residence with bhikkhus: nine rulings in all, each written out.",
+   "pali": "sabhikkhukā āvāsā vā anāvāsā vā abhikkhuko āvāso gantabbo",
+   "paras": "181"
+  },
+  {
+   "text": "Nine more: from the same three places with bhikkhus, one is not to go to a residence, a non-residence, or either, with bhikkhus, where the bhikkhus are of another communion, except with the Saṅgha, except in case of danger. The section closes: “The section on where not to go is finished.”",
+   "pali": "yatthassu bhikkhū nānāsaṃvāsakā, aññatra saṅghena aññatra antarāyā",
+   "paras": "181"
+  },
+  {
+   "text": "On the uposatha day one may go from a residence with bhikkhus to a residence with bhikkhus where the bhikkhus are of the same communion, one which one would know: “I can go there this very day.” Likewise to a non-residence, or to either, with bhikkhus; and the same from a non-residence, and from a residence or non-residence, with bhikkhus: given in short. The section closes: “The section on where to go is finished.”",
+   "pali": "yatthassu bhikkhū samānasaṃvāsakā, yaṃ jaññā – ‘‘sakkomi ajjeva gantu’’nti",
+   "paras": "182"
+  },
+  {
+   "text": "The Pātimokkha is not to be recited in an assembly where a bhikkhunī is seated; whoever recites it: dukkaṭa. Nor where a sikkhamānā, a sāmaṇera, a sāmaṇerī, one who has renounced the training, or one who has committed an extreme offence (antimavatthu) is seated: dukkaṭa.",
+   "pali": "Na, bhikkhave, bhikkhuniyā nisinnaparisāya pātimokkhaṃ uddisitabbaṃ. Yo uddiseyya, āpatti dukkaṭassa",
+   "paras": "183"
+  },
+  {
+   "text": "Nor where one suspended for not seeing an offence, suspended for not making amends for an offence, or suspended for not giving up a bad view is seated: whoever recites it is to be dealt with according to the rule (yathādhammo).",
+   "pali": "Yo uddiseyya, yathādhammo kāretabbo",
+   "paras": "183"
+  },
+  {
+   "text": "Nor where a paṇḍaka, one living in communion by theft (theyyasaṃvāsaka), one who has gone over to the sectarians, an animal, a matricide, a patricide, a killer of an arahant, a corrupter of a bhikkhunī, a schismatic, one who has shed blood (lohituppādaka), or one with the characteristics of both sexes (ubhatobyañjanaka) is seated: dukkaṭa.",
+   "pali": "na ubhatobyañjanakassa nisinnaparisāya pātimokkhaṃ uddisitabbaṃ",
+   "paras": "183"
+  },
+  {
+   "text": "The uposatha is not to be done by giving a pārivāsika purity, except when the assembly has not risen. Nor is the uposatha to be done on a day that is not the uposatha, except for the concord of the Saṅgha. The section closes: “The pointing out of persons to be avoided is finished. The third recitation section is finished.”",
+   "pali": "Na ca, bhikkhave, anuposathe uposatho kātabbo",
+   "paras": "183"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Seated in the assembly",
+   "Whoever recites the Pātimokkha"
+  ],
+  "rows": [
+   {
+    "label": "§183 (1)",
+    "cells": [
+     {
+      "text": "a bhikkhunī, sikkhamānā, sāmaṇera, sāmaṇerī; one who has renounced the training; one who has committed an extreme offence",
+      "pali": "na antimavatthuṃ ajjhāpannakassa"
+     },
+     {
+      "text": "dukkaṭa",
+      "pali": "āpatti dukkaṭassa"
+     }
+    ]
+   },
+   {
+    "label": "§183 (2)",
+    "cells": [
+     {
+      "text": "one suspended for not seeing an offence, for not making amends, or for not giving up a bad view",
+      "pali": "na pāpikāya diṭṭhiyā appaṭinissagge ukkhittakassa"
+     },
+     {
+      "text": "to be dealt with according to the rule",
+      "pali": "yathādhammo kāretabbo"
+     }
+    ]
+   },
+   {
+    "label": "§183 (3)",
+    "cells": [
+     {
+      "text": "a paṇḍaka, theyyasaṃvāsaka, one gone over to the sectarians, an animal, matricide, patricide, killer of an arahant, corrupter of a bhikkhunī, schismatic, lohituppādaka, ubhatobyañjanaka",
+      "pali": "Na paṇḍakassa nisinnaparisāya"
+     },
+     {
+      "text": "dukkaṭa",
+      "pali": "āpatti dukkaṭassa"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Not to go",
+   "text": "Not to a place without bhikkhus, or with bhikkhus of another communion, except with the Saṅgha or in danger (§181).",
+   "pali": "aññatra saṅghena aññatra antarāyā"
+  },
+  {
+   "step": "To go",
+   "text": "To a place with bhikkhus of the same communion one can reach that very day (§182).",
+   "pali": "yaṃ jaññā – ‘‘sakkomi ajjeva gantu’’nti"
+  },
+  {
+   "step": "Persons excluded",
+   "text": "Not to recite the Pātimokkha with certain persons seated in the assembly (§183).",
+   "pali": "nisinnaparisāya pātimokkhaṃ uddisitabbaṃ"
+  },
+  {
+   "step": "Two more limits",
+   "text": "No uposatha by a pārivāsika purity, none on a non-uposatha day, with their exceptions (§183).",
+   "pali": "pārivāsikapārisuddhidānena uposatho kātabbo"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "sabhikkhuka",
+   "meaning": "with bhikkhus"
+  },
+  {
+   "pali": "abhikkhuka",
+   "meaning": "without bhikkhus"
+  },
+  {
+   "pali": "anāvāsa",
+   "meaning": "non-residence"
+  },
+  {
+   "pali": "antarāya",
+   "meaning": "danger; obstacle"
+  },
+  {
+   "pali": "gantabba",
+   "meaning": "to be gone to"
+  },
+  {
+   "pali": "nānāsaṃvāsaka",
+   "meaning": "belonging to another communion"
+  },
+  {
+   "pali": "samānasaṃvāsaka",
+   "meaning": "belonging to the same communion"
+  },
+  {
+   "pali": "nisinnaparisa",
+   "meaning": "(an assembly) where one is seated"
+  },
+  {
+   "pali": "sikkhāpaccakkhātaka",
+   "meaning": "one who has renounced the training"
+  },
+  {
+   "pali": "antimavatthu",
+   "meaning": "extreme offence"
+  },
+  {
+   "pali": "ukkhittaka",
+   "meaning": "suspended (bhikkhu)"
+  },
+  {
+   "pali": "theyyasaṃvāsaka",
+   "meaning": "one living in communion by theft"
+  },
+  {
+   "pali": "ubhatobyañjanaka",
+   "meaning": "having the characteristics of both sexes"
+  },
+  {
+   "pali": "pārivāsikapārisuddhidāna",
+   "meaning": "giving of a pārivāsika (stale) purity"
+  },
+  {
+   "pali": "anuposatha",
+   "meaning": "not an uposatha day"
+  }
+ ],
+ "inShort": "On the uposatha day one is not to leave bhikkhus for a place without them, or with bhikkhus of another communion, except with the Saṅgha or in danger; one may go where bhikkhus of the same communion are, if one knows one can get there that day. The Pātimokkha is not recited with excluded persons seated: a dukkaṭa, or for the suspended, dealt with according to the rule. The uposatha is not done by a pārivāsika purity or on a non-uposatha day, with their exceptions.",
+ "readings": [
+  "pārivāsikapārisuddhidāna is read in the dictionary as the giving of a “stale” purity, one carried over (DPD: “giving of stale purity”)."
+ ]
+}

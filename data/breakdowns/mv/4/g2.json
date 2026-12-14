@@ -1,0 +1,81 @@
+{
+ "id": "4-g2",
+ "book": "mv",
+ "page": 4,
+ "section": "g2",
+ "paras": ["137", "140"],
+ "title": "70. Mahākappinavatthu",
+ "titleEnglish": "Mahākappina, and the boundary",
+ "reviewed": true,
+ "mainIdea": "Mahākappina wonders whether he need go to the uposatha and the acts of the Saṅgha, being purified with the highest purity; the Blessed One appears before him and tells him to go (§137). To settle how far one residence reaches, the Blessed One allows a boundary (sīmā) to be agreed on by the Saṅgha, its signs announced first, with a motion and an announcement (§138–139); a boundary is not to be over three yojanas, nor across a river unless there is a permanent boat or bridge (§140).",
+ "items": [
+  {
+   "text": "Venerable Mahākappina is staying at Rājagaha in the Maddakucchi deer park. Alone in seclusion he thinks: should I go to the uposatha or not, to the act of the Saṅgha or not? I am purified with the highest purity.",
+   "pali": "atha khvāhaṃ visuddho paramāya visuddhiyā",
+   "paras": "137"
+  },
+  {
+   "text": "The Blessed One, knowing his thought, vanishes from the Vulture's Peak and appears before him, as quickly as a strong man might stretch out his bent arm or bend his stretched arm. He sits on the seat prepared, and asks Kappina whether he had that thought; Kappina says yes.",
+   "pali": "gijjhakūṭe pabbate antarahito maddakucchimhi migadāye āyasmato mahākappinassa sammukhe pāturahosi",
+   "paras": "137"
+  },
+  {
+   "text": "“If you brahmins do not honour, respect, revere and venerate the uposatha, who then will? Go to the uposatha, brahmin; do not fail to go. Go to the act of the Saṅgha; do not fail to go.” Kappina assents; the Blessed One instructs him with a talk on Dhamma and returns in the same way to the Vulture's Peak.",
+   "pali": "Gaccha tvaṃ, brāhmaṇa, uposathaṃ, mā no agamāsi",
+   "paras": "137"
+  },
+  {
+   "text": "The bhikkhus wonder: it has been laid down that unity is as far as one residence; how far is one residence? “I allow, bhikkhus, a boundary (sīmā) to be agreed on.” First the signs are to be announced: a mountain, a rock, a wood, a tree, a road, an anthill, a river, water. Then a competent and able bhikkhu is to inform the Saṅgha.",
+   "pali": "Anujānāmi, bhikkhave, sīmaṃ sammannituṃ",
+   "paras": "138"
+  },
+  {
+   "text": "The motion: the signs all around have been announced; if it is the right time for the Saṅgha, the Saṅgha should agree on a boundary by these signs, of common communion and one uposatha. The announcement: the Saṅgha agrees on it; whoever approves is silent, whoever does not should speak; then the conclusion that the boundary has been agreed on, and the Saṅgha's silence held as approval.",
+   "pali": "saṅgho etehi nimittehi sīmaṃ sammanneyya samānasaṃvāsaṃ ekuposathaṃ",
+   "paras": "139"
+  },
+  {
+   "text": "The group of six bhikkhus agree on very large boundaries, of four, five and six yojanas. Bhikkhus coming to the uposatha arrive while the Pātimokkha is being recited, or just after it has been recited, or stay over on the way. A boundary of that size is not to be agreed on; whoever does so, an offence of dukkaṭa. “I allow, bhikkhus, a boundary of three yojanas at most to be agreed on.”",
+   "pali": "Anujānāmi, bhikkhave, tiyojanaparamaṃ sīmaṃ",
+   "paras": "140"
+  },
+  {
+   "text": "The group of six agree on a boundary across a river. Coming to the uposatha, bhikkhus are carried away, bowls are carried away, robes are carried away. A boundary across a river is not to be agreed on; whoever does so, an offence of dukkaṭa. “I allow, bhikkhus, a boundary across a river to be agreed on where there is a permanent boat or a permanent bridge.”",
+   "pali": "yatthassa dhuvanāvā vā dhuvasetu vā, evarūpaṃ nadīpārasīmaṃ",
+   "paras": "140"
+  }
+ ],
+ "compare": {
+  "columns": ["Not to be agreed on (dukkaṭa)", "Allowed"],
+  "rows": [
+   {"label": "size", "cells": [{"text": "four, five or six yojanas", "pali": "catuyojanikā vā pañcayojanikā vā chayojanikā vā"}, {"text": "three yojanas at most", "pali": "tiyojanaparamaṃ sīmaṃ"}]},
+   {"label": "a river", "cells": [{"text": "a boundary across a river", "pali": "Na, bhikkhave, nadīpārasīmā sammannitabbā"}, {"text": "where there is a permanent boat or bridge", "pali": "dhuvanāvā vā dhuvasetu vā"}]}
+  ]
+ },
+ "flow": [
+  {"step": "Kappina's thought", "text": "Purified, need he go to the uposatha? (§137)", "pali": "gaccheyyaṃ vāhaṃ uposathaṃ na vā gaccheyyaṃ"},
+  {"step": "Go", "text": "The Blessed One appears and tells him to go to the uposatha and the act of the Saṅgha (§137).", "pali": "Gaccha tvaṃ saṅghakammaṃ, mā no agamāsī"},
+  {"step": "One residence?", "text": "How far is one residence? (§138)", "pali": "kittāvatā nu kho ekāvāso hotī"},
+  {"step": "The boundary", "text": "Signs announced, then motion and announcement (§138–139).", "pali": "paṭhamaṃ nimittā kittetabbā"},
+  {"step": "Limits", "text": "Three yojanas at most; across a river only with a permanent boat or bridge (§140).", "pali": "Na, bhikkhave, atimahatī sīmā sammannitabbā"}
+ ],
+ "glossary": [
+  {"pali": "migadāya", "meaning": "deer park"},
+  {"pali": "samiñjati", "meaning": "bends (the arm)"},
+  {"pali": "sakkaroti", "meaning": "honours"},
+  {"pali": "garukaroti", "meaning": "respects"},
+  {"pali": "sīmā", "meaning": "(vinaya) boundary"},
+  {"pali": "sammannati", "meaning": "agrees on; authorises (by an act of the Saṅgha)"},
+  {"pali": "nimitta", "meaning": "sign; mark (of a boundary)"},
+  {"pali": "samānasaṃvāsa", "meaning": "of common communion"},
+  {"pali": "ekuposatha", "meaning": "with one uposatha"},
+  {"pali": "nadīpāra", "meaning": "the far side of a river"},
+  {"pali": "dhuvanāvā", "meaning": "permanent boat; ferry"},
+  {"pali": "dhuvasetu", "meaning": "permanent bridge"},
+  {"pali": "vuyhati", "meaning": "is carried away"}
+ ],
+ "inShort": "Even Mahākappina, purified with the highest purity, is told by the Blessed One to go to the uposatha and the acts of the Saṅgha. One residence is fixed by a boundary the Saṅgha agrees on by announced signs, with a motion and announcement: of common communion and one uposatha, three yojanas at most, and across a river only where there is a permanent boat or bridge; otherwise a dukkaṭa.",
+ "readings": [
+  "“Antarāpi parivasanti” (§140) is taken in its plain sense, “stay over on the way”, not in the sense of probation."
+ ]
+}

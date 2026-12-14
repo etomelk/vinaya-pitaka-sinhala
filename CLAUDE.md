@@ -560,6 +560,11 @@ below).
   pema, pasāda, hirī, gārava, bhāvanā “affection, confidence, shame, respect and esteem (bhāvanā)”; §66 uddisitabbo and
   §78 uddisāpetabbo rendered apart; “if he is ill” opens only the morning duties (§67, §79). CST-222–224 logged. Next:
   pages 3–4.
+- **Mahāvagga (`mv`): guides, pages 3–4 done 2026-12-14** (autopilot): 24 guides (the Mahākhandhaka's third part and
+  the Uposathakkhandhaka, the three sets of fifteen a guide each; 49 of 144), drafted by five agents and reviewed by four
+  fresh ones (about 55 changes); two part names fitted to their units (page 3 g3 “… a kammārabhaṇḍu boy”, g7 “… and
+  others not to be given upasampadā”). In the guides māṇavaka is “a young man”, the double negative of §155 “must not
+  fail to go”, uddiṭṭhamatte “just recited” (a reading), gantabbo “one may go”. CST-225–230 logged. Next: pages 5–7.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -732,5 +737,5 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
    the Pārājikapāḷi: 22 pages, 109 guides, three maps, and the Cūḷavagga: 14 pages, 150 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
    all 12 pages with guides and maps (finished 2026-12-08); the Pārājikapāḷi (`prj`) is finished (2026-12-09); the Cūḷavagga (`cv`) is finished (2026-12-09); the
-   Mahāvagga (`mv`) has all 12 pages built with their hand-written parts (2026-12-14) and is in its guides (pages 1–2 done), then the Parivāra (`pv`).
-3. Source errors waiting: CST-001–224, TLK-001–009.
+   Mahāvagga (`mv`) has all 12 pages built with their hand-written parts (2026-12-14) and is in its guides (pages 1–4 done), then the Parivāra (`pv`).
+3. Source errors waiting: CST-001–230, TLK-001–009.

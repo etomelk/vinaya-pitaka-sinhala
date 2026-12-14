@@ -1,0 +1,91 @@
+{
+ "id": "3-g2",
+ "book": "mv",
+ "page": 3,
+ "section": "g2",
+ "paras": ["88", "90"],
+ "title": "26. Pañcābādhavatthu",
+ "titleEnglish": "The five diseases, and the king's soldiers",
+ "reviewed": true,
+ "mainIdea": "People of Magadha afflicted by five diseases go forth so that the bhikkhus will nurse them and Jīvaka Komārabhacca treat them; one man disrobes once cured, and at Jīvaka's request the Blessed One forbids giving the going forth to one afflicted by the five diseases, with an offence of dukkaṭa (§88–89). Soldiers go forth to abstain from evil and do good, the king's officers complain, and at King Bimbisāra's request the Blessed One forbids giving the going forth to a king's soldier, with an offence of dukkaṭa (§90).",
+ "items": [
+  {
+   "text": "Five diseases are widespread in Magadha: kuṭṭha, boils, kilāsa, consumption and epilepsy. People afflicted by them ask Jīvaka Komārabhacca to treat them; he says he has much to do: he must attend on King Seniya Bimbisāra of Magadha, the women's quarters and the Saṅgha of bhikkhus headed by the Buddha. Even when they offer him all their wealth and themselves as his slaves, he says he cannot treat them.",
+   "pali": "kuṭṭhaṃ, gaṇḍo, kilāso, soso, apamāro",
+   "paras": "88"
+  },
+  {
+   "text": "They think: these ascetics who are sons of the Sakyan are of pleasant habits and pleasant conduct; having eaten good meals, they sleep in beds sheltered from the wind; if we go forth among them, the bhikkhus will nurse us and Jīvaka will treat us. They ask for the going forth, and the bhikkhus give them the going forth and upasampadā.",
+   "pali": "Tattha bhikkhū ceva upaṭṭhahissanti, jīvako ca komārabhacco tikicchissatī",
+   "paras": "88"
+  },
+  {
+   "text": "The bhikkhus, nursing many sick bhikkhus, live full of requests and intimations: “Give food for the sick, give food for the nurse of the sick, give medicine for the sick.” Jīvaka, treating many sick bhikkhus, neglects a duty to the king.",
+   "pali": "yācanabahulā viññattibahulā viharanti",
+   "paras": "88"
+  },
+  {
+   "text": "A certain man afflicted by the five diseases, refused in the same way, goes forth with the thought that once healthy he will disrobe. The bhikkhus nurse him, Jīvaka treats him, and when healthy he disrobes. Jīvaka sees him, hears what happened and complains: how can the venerable ones give the going forth to one afflicted by the five diseases?",
+   "pali": "Yaṃnūnāhaṃ samaṇesu sakyaputtiyesu pabbajeyyaṃ",
+   "paras": "89"
+  },
+  {
+   "text": "Jīvaka goes to the Blessed One and asks that the venerable ones not give the going forth to one afflicted by the five diseases. The Blessed One instructs him with a talk on the Dhamma, and he leaves.",
+   "pali": "Atha kho jīvako komārabhacco yena bhagavā tenupasaṅkami",
+   "paras": "89"
+  },
+  {
+   "text": "The ruling: one afflicted by the five diseases is not to be given the going forth; whoever gives it, an offence of dukkaṭa.",
+   "pali": "na, bhikkhave, pañcahi ābādhehi phuṭṭho pabbājetabbo. Yo pabbājeyya, āpatti dukkaṭassā",
+   "paras": "89"
+  },
+  {
+   "text": "King Bimbisāra's border region is in revolt; he orders his army commanders, the chief ministers, to go and clear the border. Well-known soldiers think: we who delight in fighting, going, do evil and produce much demerit; the ascetics who are sons of the Sakyan live by the Dhamma, live evenly, live the holy life, speak the truth, are virtuous and of good character; if we go forth among them we will abstain from evil and do good. They ask for the going forth and are given the going forth and upasampadā.",
+   "pali": "Sace kho mayaṃ samaṇesu sakyaputtiyesu pabbajeyyāma, evaṃ mayaṃ pāpā ca virameyyāma kalyāṇañca kareyyāmā",
+   "paras": "90"
+  },
+  {
+   "text": "The army commanders learn that the soldiers have gone forth and complain: how can the ascetics give the going forth to a king's soldier? They tell the king. He asks the judicial ministers what one who gives the going forth to a king's soldier incurs; they answer: the preceptor's head is to be cut off, the announcer's tongue pulled out, and half the ribs of the group broken.",
+   "pali": "Upajjhāyassa, deva, sīsaṃ chetabbaṃ",
+   "paras": "90"
+  },
+  {
+   "text": "The king tells the Blessed One that there are kings without faith or confidence who might harass the bhikkhus even over a trifle, and asks that the venerable ones not give the going forth to a king's soldier. The Blessed One instructs him with a talk on the Dhamma.",
+   "pali": "Te appamattakenapi bhikkhū viheṭheyyuṃ",
+   "paras": "90"
+  },
+  {
+   "text": "The ruling: a king's soldier is not to be given the going forth; whoever gives it, an offence of dukkaṭa.",
+   "pali": "na, bhikkhave, rājabhaṭo pabbājetabbo. Yo pabbājeyya, āpatti dukkaṭassā",
+   "paras": "90"
+  }
+ ],
+ "flow": [
+  {"step": "Five diseases", "text": "The sick go forth to be nursed and treated (§88).", "pali": "pañca ābādhā ussannā honti"},
+  {"step": "Burden", "text": "Bhikkhus full of requests; Jīvaka neglects the king's work (§88).", "pali": "aññataraṃ rājakiccaṃ parihāpesi"},
+  {"step": "Cured, disrobed", "text": "One man disrobes when cured; Jīvaka asks the Blessed One (§89).", "pali": "So arogo vibbhami"},
+  {"step": "First ruling", "text": "No going forth for one afflicted by the five diseases: dukkaṭa (§89).", "pali": "na, bhikkhave, pañcahi ābādhehi phuṭṭho pabbājetabbo"},
+  {"step": "Soldiers", "text": "Soldiers go forth to abstain from evil; the king's officers complain (§90).", "pali": "kathañhi nāma samaṇā sakyaputtiyā rājabhaṭaṃ pabbājessantī"},
+  {"step": "Second ruling", "text": "At the king's request: no going forth for a king's soldier: dukkaṭa (§90).", "pali": "na, bhikkhave, rājabhaṭo pabbājetabbo"}
+ ],
+ "glossary": [
+  {"pali": "kuṭṭha", "meaning": "leprosy; severe skin inflammation"},
+  {"pali": "gaṇḍa", "meaning": "boil; abscess"},
+  {"pali": "kilāsa", "meaning": "vitiligo"},
+  {"pali": "sosa", "meaning": "consumption; pulmonary tuberculosis"},
+  {"pali": "apamāra", "meaning": "epilepsy"},
+  {"pali": "tikicchati", "meaning": "heals; treats"},
+  {"pali": "itthāgāra", "meaning": "the king's women's quarters"},
+  {"pali": "sāpateyya", "meaning": "one's own property; wealth"},
+  {"pali": "vibbhamati", "meaning": "leaves the monkhood; disrobes"},
+  {"pali": "paccanta", "meaning": "border region; frontier"},
+  {"pali": "yodha", "meaning": "soldier; warrior"},
+  {"pali": "rājabhaṭa", "meaning": "king's soldier"},
+  {"pali": "vohārika", "meaning": "judge; magistrate"},
+  {"pali": "upaḍḍhaphāsukā", "meaning": "half of the ribs"}
+ ],
+ "inShort": "One afflicted by the five diseases (kuṭṭha, boils, kilāsa, consumption, epilepsy) is not to be given the going forth, and neither is a king's soldier: whoever gives it, an offence of dukkaṭa. The first ruling follows Jīvaka's request, the second King Bimbisāra's.",
+ "readings": [
+  "kuṭṭha and kilāsa are kept in Pāli: kuṭṭha is usually read as leprosy or a severe skin disease, kilāsa as a skin disease such as vitiligo."
+ ]
+}

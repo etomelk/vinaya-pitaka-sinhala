@@ -3409,3 +3409,50 @@ the glossary only); §60–61's verse “Eseva dhammo yadi tāvadeva …” cons
 **For the owner.** Nothing to decide.
 
 **Next.** `mv`, guides, part 2: pages 3–4 (24 guides).
+
+## 2026-12-14 — Mahāvagga (`mv`): guides, part 2 (pages 3–4)
+
+**Sources.** tipitaka-xml 0e45bf8, tipitaka.lk aa811db, pitaka.lk-archive 59271ad (as the last run); the data of bhi
+1–15, pct 1–12, prj 1–22, cv 1–14 and mv 1–12 regenerated at the start: **no change**.
+
+**Built.** 24 guides: page 3 g1–g10 (the Mahākhandhaka's third part, §86–131: one formerly of another sect, the five
+diseases, those not to be given the going forth, Upāli and the boys, Āhundarika and dependence, Rāhula and the novices,
+paṇḍakas and the others not to be given upasampadā, the procedure of upasampadā, the four things not to be done and the
+summary verses), page 4 g1–g14 (the Uposathakkhandhaka, §132–183, the three sets of fifteen each a guide), drafted by
+five agents and reviewed by four fresh ones (`docs/REVIEW_BRIEF.md`; about 55 changes); 49 of the book's 144.
+Reviewers' changes in short: page 3 g1 upajjhāyamūlakaṃ “sought from the preceptor”, yācitabbo passive; g2 the
+soldiers' own reason (to abstain from evil and do good), kiṃ so pasavati “incurs”; g3 kammārabhaṇḍu kept in Pāli
+throughout; g4 jānaṃ with the giving, Ānanda reports the case (no request); g5 adhisīle/ajjhācāre/atidiṭṭhiyā rendered
+plainly (DPD), suppavattīni “well recited”; g6 ekena “a single … bhikkhu”; g7 māṇavaka “a young man” (not a brahmin),
+karotipi kārāpetipi “does it and has it done”; g8 §120 the waiting bhikkhu's own thought; g10 the summary verse's
+nissayo = the four supports. Page 4 g1 each compare row names the act given a dukkaṭa; g4 savara “savages” (DPD);
+g5 a reading bringing in §150 removed; g6 the double negative of §155/§159 “must not fail to go” (dukkaṭa for not
+going); g7 the dukkaṭa on the teachers who let them go and on those who go without leave; g8 ñāpetabbā “after
+informing them” (no motion); g13 the §179 grading in full, as printed; g14 gantabbo “one may go”.
+Read by the lead and settled:
+- A reviewer's rūpa reading on page 3 g4 cited the commentary's sense (examining coins): narrowed to “the text does
+  not say what skill it is” (no commentary in the guides).
+- A reviewer added to page 4 g13 a reading “satta tikasatāni = seven hundred”: removed (arithmetic of ours, not
+  standard); the item keeps the Pāli.
+- A reviewer added to page 4 g11 a remark that §173's second case prints “vaggā samaggasaññino”: removed (a guide makes
+  no remark on the Pāli's wording); not logged, since the same words stand rightly 32 times in the book and the case
+  could not be told apart by a check text.
+- Two part names changed to what the units hold (`data/divisions/mv.json` and the guides): page 3 g3 “… slaves and a
+  kammārabhaṇḍu boy” (the sense of kammārabhaṇḍu is uncertain), g7 “… animals, and others not to be given upasampadā”
+  (the text does not call §112–115 heinous).
+- uddiṭṭhamatte “just recited” (pages 4 g10, g12), a reading from the text's order of moments; §118's closing line
+  “ekavīsativāro” named, no count of ours; lohituppādaka's glossary keeps DPD's headword meaning, the items neutral.
+Left doubtful: page 3 g1 thullakumārikā “grown-up girls” (DPD “promiscuous women (lit. fat girls)”); page 4 g6 “senior”
+and “elder” both for thera; §155 “na me vattatī” “it is not possible for me”; §178 nākāmā (a reading).
+
+**Checks.** Every file `bd_vin.py checkfile` ok. `check_site` BAD 0 (94 pages). `plant_test --pages=mv:3,mv:4`:
+**23 of 23** caught. Playwright, page 4 with its guides open at 1280 and 390 px: no horizontal overflow.
+
+**New source errors** (each counted in the XML): CST-225 (vin02m2 §86 “pajjhāyena” after a variant note, for
+upajjhāyena), CST-226 (§126 “kileso” for kilāso), CST-227 (§142 “mayañcamhā … nisinno”), CST-228 (§167
+“ummattakasammuttiṃ”), CST-229 (§167 “na vā sareyyaṃ”), CST-230 (§172 “vaggā samaggāsaññino”). Not logged (unsure):
+§145 “Evañca pana, bhikkhave, sīmā …” without samūhantabbā; §173 above; §163's note repeating the main reading.
+
+**For the owner.** Nothing to decide.
+
+**Next.** `mv`, guides, part 3: pages 5–7 (30 guides).

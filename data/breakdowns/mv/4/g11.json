@@ -1,0 +1,197 @@
+{
+ "id": "4-g11",
+ "book": "mv",
+ "page": 4,
+ "section": "g11",
+ "paras": [
+  "173",
+  "175"
+ ],
+ "title": "96. Vaggāvaggasaññīpannarasakaṃ",
+ "titleEnglish": "Fifteen cases: perceiving the group, in doubt, with scruples",
+ "reviewed": true,
+ "mainIdea": "Three more sets of fifteen, in the frame of the fifteen without offence, but now the resident bhikkhus know that other resident bhikkhus have not come. In the first they are an incomplete group perceiving themselves as incomplete (§173); in the second they are in doubt whether it is allowable for them to do the uposatha (§174); in the third, overcome by scruples, they think it is allowable (§175). In each set the rulings on those who arrive are as before, and the reciters have an offence of dukkaṭa. Each set writes out only the three cases while the Pātimokkha is being recited and gives the others in short.",
+ "items": [
+  {
+   "text": "Many resident bhikkhus, four or more, assemble on the uposatha day. They know that there are other resident bhikkhus who have not come. Perceiving it as Dhamma and as Vinaya, being an incomplete group and perceiving themselves as incomplete (vaggasaññino), they do the uposatha and recite the Pātimokkha.",
+   "pali": "Te dhammasaññino vinayasaññino vaggā vaggasaññino uposathaṃ karonti",
+   "paras": "173"
+  },
+  {
+   "text": "While it is being recited, more arrive: the Pātimokkha is to be recited again; for the reciters, an offence of dukkaṭa. Equal in number, or fewer: what has been recited is well recited, the rest is to be heard; a dukkaṭa for the reciters.",
+   "pali": "Uddesakānaṃ āpatti dukkaṭassa",
+   "paras": "173"
+  },
+  {
+   "text": "The rest in short: when it has just been recited …, with the assembly not risen …, part risen …, all risen, others arrive, more … equal … fewer. The ruling printed at the end: what has been recited is well recited; purity is to be declared in their presence; a dukkaṭa for the reciters. The set closes: “The fifteen on an incomplete group perceiving itself as incomplete is finished.”",
+   "pali": "Vaggāvaggasaññipannarasakaṃ niṭṭhitaṃ",
+   "paras": "173"
+  },
+  {
+   "text": "Again they know that others have not come; thinking “Is it allowable for us to do the uposatha, or is it not?”, in doubt (vematikā), they do the uposatha and recite the Pātimokkha.",
+   "pali": "kappati nu kho amhākaṃ uposatho kātuṃ, na nu kho kappatīti, vematikā uposathaṃ karonti",
+   "paras": "174"
+  },
+  {
+   "text": "While it is being recited, more, equal or fewer arrive: the same three rulings; in each, a dukkaṭa for the reciters. The other cases in short, as in §173, ending: purity is to be declared in their presence; a dukkaṭa for the reciters. The set closes: “The fifteen on those in doubt is finished.”",
+   "pali": "Vematikapannarasakaṃ niṭṭhitaṃ",
+   "paras": "174"
+  },
+  {
+   "text": "Again they know that others have not come; thinking “It is indeed allowable for us to do the uposatha; it is not unallowable for us”, overcome by scruples (kukkuccapakatā), they do the uposatha and recite the Pātimokkha.",
+   "pali": "kappateva amhākaṃ uposatho kātuṃ nāmhākaṃ na kappatīti, kukkuccapakatā uposathaṃ karonti",
+   "paras": "175"
+  },
+  {
+   "text": "While it is being recited, more, equal or fewer arrive: the same three rulings, a dukkaṭa for the reciters in each; the other cases in short, ending as in §173–174. The set closes: “The fifteen on those overcome by scruples is finished.”",
+   "pali": "Kukkuccapakatapannarasakaṃ niṭṭhitaṃ",
+   "paras": "175"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Set",
+   "The residents",
+   "How they do the uposatha",
+   "For the reciters"
+  ],
+  "rows": [
+   {
+    "label": "§173",
+    "cells": [
+     {
+      "text": "incomplete group, perceiving it as incomplete",
+      "pali": "Vaggāvaggasaññipannarasakaṃ"
+     },
+     {
+      "text": "know others have not come"
+     },
+     {
+      "text": "as an incomplete group perceiving itself incomplete",
+      "pali": "vaggā vaggasaññino"
+     },
+     {
+      "text": "dukkaṭa",
+      "pali": "āpatti dukkaṭassa"
+     }
+    ]
+   },
+   {
+    "label": "§174",
+    "cells": [
+     {
+      "text": "in doubt",
+      "pali": "Vematikapannarasakaṃ"
+     },
+     {
+      "text": "know others have not come"
+     },
+     {
+      "text": "in doubt whether it is allowable",
+      "pali": "vematikā uposathaṃ karonti"
+     },
+     {
+      "text": "dukkaṭa",
+      "pali": "āpatti dukkaṭassa"
+     }
+    ]
+   },
+   {
+    "label": "§175",
+    "cells": [
+     {
+      "text": "overcome by scruples",
+      "pali": "Kukkuccapakatapannarasakaṃ"
+     },
+     {
+      "text": "know others have not come"
+     },
+     {
+      "text": "overcome by scruples, thinking it allowable",
+      "pali": "kukkuccapakatā uposathaṃ karonti"
+     },
+     {
+      "text": "dukkaṭa",
+      "pali": "āpatti dukkaṭassa"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Knowing",
+   "text": "The residents now know that others have not come (§173).",
+   "pali": "Te jānanti atthaññe āvāsikā bhikkhū anāgatāti"
+  },
+  {
+   "step": "Three states",
+   "text": "Perceiving the group as incomplete (§173), in doubt (§174), overcome by scruples (§175)."
+  },
+  {
+   "step": "Same rulings",
+   "text": "More arrive: recite again; equal or fewer: well recited, the rest heard or purity declared."
+  },
+  {
+   "step": "Written out",
+   "text": "Only the three cases while the Pātimokkha is being recited are written out; the rest in short.",
+   "pali": "Tehi uddiṭṭhamatte pātimokkhe…pe… avuṭṭhitāya parisāya"
+  },
+  {
+   "step": "Dukkaṭa",
+   "text": "In every set, a dukkaṭa for the reciters.",
+   "pali": "Uddesakānaṃ āpatti dukkaṭassa"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "jānāti",
+   "meaning": "knows"
+  },
+  {
+   "pali": "anāgata",
+   "meaning": "not come; not arrived"
+  },
+  {
+   "pali": "vaggasaññī",
+   "meaning": "perceiving (the community) as not all present, incomplete"
+  },
+  {
+   "pali": "kappati",
+   "meaning": "is allowable; is proper"
+  },
+  {
+   "pali": "vematika",
+   "meaning": "in doubt; uncertain"
+  },
+  {
+   "pali": "kukkuccapakata",
+   "meaning": "overcome by scruples; afflicted with anxiety"
+  },
+  {
+   "pali": "uddisati",
+   "meaning": "recites"
+  },
+  {
+   "pali": "uddisitabba",
+   "meaning": "to be recited"
+  },
+  {
+   "pali": "sotabba",
+   "meaning": "to be listened to"
+  },
+  {
+   "pali": "ārocetabba",
+   "meaning": "to be declared; to be told"
+  },
+  {
+   "pali": "uddesaka",
+   "meaning": "reciter"
+  },
+  {
+   "pali": "dukkaṭa",
+   "meaning": "class of Vinaya offence; wrong-doing"
+  }
+ ],
+ "inShort": "Where the residents know that others have not come and still recite the Pātimokkha, perceiving their group as incomplete, or in doubt whether it is allowable, or overcome by scruples, the rulings on those who arrive are those of the fifteen without offence, but the reciters have a dukkaṭa. Each set writes out three cases and gives the other twelve in short."
+}

@@ -1,0 +1,102 @@
+{
+ "id": "4-g4",
+ "book": "mv",
+ "page": 4,
+ "section": "g4",
+ "paras": ["147", "150"],
+ "title": "76. Gāmasīmādi",
+ "titleEnglish": "Village boundaries, kinds of uposatha, and recitation in brief",
+ "reviewed": true,
+ "mainIdea": "Where no boundary has been agreed on, the village or town boundary, in the wilds seven abbhantaras around, and on water a man's water-throw around are of common communion and one uposatha (§147). A boundary is not to be run into or over another, and a gap is to be left (§148). There are two uposathas and four uposatha acts, of which only the valid one in unity is allowed (§149); five ways of reciting the Pātimokkha, recitation in brief only when there is a danger, and Dhamma spoken in the Saṅgha only when asked or by an elder (§150).",
+ "items": [
+  {
+   "text": "Where no boundary has been agreed on or set, the boundary of the village or town one lives near is there of common communion and one uposatha. In the wilds with no village, seven abbhantaras all around. Every river, sea and natural lake is no boundary; in a river, sea or natural lake, a man of average build's water-throw all around.",
+   "pali": "Sabbā, bhikkhave, nadī asīmā; sabbo samuddo asīmo; sabbo jātassaro asīmo",
+   "paras": "147"
+  },
+  {
+   "text": "The group of six run a boundary into another boundary. For those whose boundary was agreed on first, their act is valid, not to be overturned, fit to stand; for those whose boundary was agreed on afterwards, their act is invalid, to be overturned, not fit to stand. A boundary is not to be run into a boundary; whoever does so, an offence of dukkaṭa.",
+   "pali": "Na, bhikkhave, sīmāya sīmā sambhinditabbā",
+   "paras": "148"
+  },
+  {
+   "text": "The group of six lay a boundary over another boundary: the same ruling on the earlier and later boundary; not to be done, an offence of dukkaṭa. “I allow, bhikkhus, one who agrees on a boundary to agree on it leaving a gap between boundaries (sīmantarikā).”",
+   "pali": "sīmaṃ sammannantena sīmantarikaṃ ṭhapetvā sīmaṃ",
+   "paras": "148"
+  },
+  {
+   "text": "How many uposathas are there? Two: that of the fourteenth and that of the fifteenth.",
+   "pali": "Dveme, bhikkhave, uposathā – cātuddasiko ca pannarasiko ca",
+   "paras": "149"
+  },
+  {
+   "text": "How many uposatha acts? Four: not according to the Dhamma by an incomplete group, not according to the Dhamma in unity, according to the Dhamma by an incomplete group, according to the Dhamma in unity. The first three are not to be done and are not allowed by the Blessed One; the last is to be done and is allowed. So the bhikkhus are to train: we will do such an uposatha act, according to the Dhamma and in unity.",
+   "pali": "Tasmātiha, bhikkhave, evarūpaṃ uposathakammaṃ karissāma yadidaṃ dhammena samagganti",
+   "paras": "149"
+  },
+  {
+   "text": "How many recitations of the Pātimokkha? Five: (1) the introduction (nidāna) recited, the rest to be announced as heard (sutena); (2) the introduction and the four pārājikas recited, the rest so; (3) with the thirteen saṅghādisesas too; (4) with the two aniyatas too; (5) in full.",
+   "pali": "Nidānaṃ uddisitvā avasesaṃ sutena sāvetabbaṃ. Ayaṃ paṭhamo pātimokkhuddeso",
+   "paras": "150"
+  },
+  {
+   "text": "Since recitation in brief has been allowed, bhikkhus always recite in brief. Not to be recited in brief; whoever does so, an offence of dukkaṭa.",
+   "pali": "Na, bhikkhave, saṃkhittena pātimokkhaṃ uddisitabbaṃ",
+   "paras": "150"
+  },
+  {
+   "text": "In a residence in the Kosala country there is a danger from savages on the uposatha day, and the bhikkhus cannot recite the Pātimokkha in full. “I allow, bhikkhus, the Pātimokkha to be recited in brief when there is a danger.”",
+   "pali": "Anujānāmi, bhikkhave, sati antarāye saṃkhittena pātimokkhaṃ",
+   "paras": "150"
+  },
+  {
+   "text": "The group of six recite in brief even when there is no danger: not to be done, an offence of dukkaṭa. The dangers: from kings, thieves, fire, water, human beings, non-human beings, wild beasts, creeping things, to life, to the holy life. In such dangers it is recited in brief, without danger in full.",
+   "pali": "rājantarāyo, corantarāyo, agyantarāyo, udakantarāyo, manussantarāyo, amanussantarāyo, vāḷantarāyo, sarīsapantarāyo, jīvitantarāyo",
+   "paras": "150"
+  },
+  {
+   "text": "The group of six speak Dhamma in the midst of the Saṅgha without being asked. Not to be done; whoever does so, an offence of dukkaṭa. “I allow, bhikkhus, an elder bhikkhu to speak Dhamma himself or to ask another to.”",
+   "pali": "Na, bhikkhave, saṅghamajjhe anajjhiṭṭhena dhammo bhāsitabbo",
+   "paras": "150"
+  }
+ ],
+ "compare": {
+  "columns": ["Recited", "The rest"],
+  "rows": [
+   {"label": "1", "cells": [{"text": "the introduction"}, {"text": "announced as heard", "pali": "avasesaṃ sutena sāvetabbaṃ"}]},
+   {"label": "2", "cells": [{"text": "the introduction, the four pārājikas", "pali": "cattāri pārājikāni uddisitvā"}, {"text": "announced as heard"}]},
+   {"label": "3", "cells": [{"text": "… and the thirteen saṅghādisesas", "pali": "terasa saṅghādisese uddisitvā"}, {"text": "announced as heard"}]},
+   {"label": "4", "cells": [{"text": "… and the two aniyatas", "pali": "dve aniyate uddisitvā"}, {"text": "announced as heard"}]},
+   {"label": "5", "cells": [{"text": "in full", "pali": "Vitthāreneva pañcamo"}, {"text": "—"}]}
+  ]
+ },
+ "flow": [
+  {"step": "No agreed boundary", "text": "Village or town boundary; seven abbhantaras in the wilds; a water-throw on water (§147).", "pali": "ayaṃ tattha samānasaṃvāsā ekuposathā"},
+  {"step": "Overlaps", "text": "No boundary into or over another; the earlier one stands; leave a gap (§148).", "pali": "sīmantarikaṃ ṭhapetvā"},
+  {"step": "Two and four", "text": "Two uposathas; four uposatha acts, only the valid one in unity allowed (§149).", "pali": "dhammena samaggaṃ uposathakammaṃ"},
+  {"step": "Five recitations", "text": "From the introduction alone to the whole (§150).", "pali": "Pañcime, bhikkhave, pātimokkhuddesā"},
+  {"step": "In brief", "text": "Only in one of the ten dangers (§150).", "pali": "evarūpesu antarāyesu saṃkhittena pātimokkhaṃ uddisituṃ, asati antarāye"},
+  {"step": "Speaking Dhamma", "text": "Not unasked in the Saṅgha; an elder speaks or asks another (§150).", "pali": "therena bhikkhunā sāmaṃ vā dhammaṃ bhāsituṃ paraṃ vā"}
+ ],
+ "glossary": [
+  {"pali": "aṭṭhapita", "meaning": "(of a boundary) not set"},
+  {"pali": "gāmasīmā", "meaning": "village boundary"},
+  {"pali": "agāmaka", "meaning": "without a village; uninhabited"},
+  {"pali": "sattabbhantara", "meaning": "seven abbhantaras (a measure)"},
+  {"pali": "jātassara", "meaning": "natural lake"},
+  {"pali": "udakukkhepa", "meaning": "a throw of water"},
+  {"pali": "sambhindati", "meaning": "mixes; runs (one boundary) into (another)"},
+  {"pali": "ajjhottharati", "meaning": "covers over; overlaps"},
+  {"pali": "akuppa", "meaning": "(vinaya) not to be overturned"},
+  {"pali": "ṭhānāraha", "meaning": "fit to stand"},
+  {"pali": "sīmantarikā", "meaning": "gap between boundaries"},
+  {"pali": "nidāna", "meaning": "(vinaya) the introduction (of the Pātimokkha)"},
+  {"pali": "antarāya", "meaning": "danger"},
+  {"pali": "savarabhaya", "meaning": "danger from savages (savara)"},
+  {"pali": "anajjhiṭṭha", "meaning": "unasked"}
+ ],
+ "inShort": "Without an agreed boundary the village or town boundary, seven abbhantaras in the wilds, or a water-throw on water marks one communion. Boundaries are not to run into or over one another (the earlier stands; a gap is left). Of four uposatha acts only the valid one in unity is allowed. The Pātimokkha has five recitations; it is recited in brief only in one of ten dangers, and Dhamma is spoken in the Saṅgha only by an elder or at his asking; otherwise a dukkaṭa.",
+ "readings": [
+  "“Avasesaṃ sutena sāvetabbaṃ” (§150) is taken as: the rest is announced as already heard, not recited."
+ ]
+}
