@@ -1,0 +1,89 @@
+{
+ "id": "5-g1",
+ "book": "mv",
+ "page": 5,
+ "section": "g1",
+ "paras": ["184", "186"],
+ "title": "107. Vassūpanāyikānujānanā",
+ "titleEnglish": "Entering the rains, and not walking on tour in the rains",
+ "reviewed": true,
+ "mainIdea": "Bhikkhus walk on tour in all three seasons and people complain; the Blessed One allows entering the rains, in the rainy season, and names two entries into the rains, the earlier and the later (§184). Having entered, one must not set out on tour without staying the earlier or the later three months (dukkaṭa, §185); one must not fail to enter the rains, nor, not wanting to enter, deliberately pass by a residence on the day of entering (dukkaṭa each); and complying with kings is allowed (§186).",
+ "items": [
+  {
+   "text": "At Rājagaha, in the Veḷuvana, the Kalandakanivāpa. The rains residence has not yet been laid down for the bhikkhus, and they walk on tour in the cold season, the hot season and the rains.",
+   "pali": "Tena kho pana samayena bhagavatā bhikkhūnaṃ vassāvāso apaññatto hoti",
+   "paras": "184"
+  },
+  {
+   "text": "People complain: how can the ascetics, sons of the Sakyan, walk on tour in all three seasons, trampling green grass, harming life with one faculty, bringing many small creatures to destruction? Even sectarians whose teaching is badly proclaimed settle down for the rains residence; even little birds make nests in the treetops and settle down for the rains residence.",
+   "pali": "haritāni tiṇāni sammaddantā, ekindriyaṃ jīvaṃ viheṭhentā, bahū khuddake pāṇe saṅghātaṃ āpādentā",
+   "paras": "184"
+  },
+  {
+   "text": "The bhikkhus hear and tell the Blessed One. After a talk on the Dhamma: “I allow, bhikkhus, entering the rains.” When is it to be entered? “I allow, bhikkhus, entering the rains in the rainy season.”",
+   "pali": "Anujānāmi, bhikkhave, vassāne vassaṃ upagantunti",
+   "paras": "184"
+  },
+  {
+   "text": "How many entries into the rains are there? Two: the earlier and the later. The earlier is to be entered when a day has passed after the Āsāḷhī, the later when a month has passed after the Āsāḷhī. The section closes: the allowance of entering the rains is finished.",
+   "pali": "Aparajjugatāya āsāḷhiyā purimikā upagantabbā, māsagatāya āsāḷhiyā pacchimikā upagantabbā",
+   "paras": "184"
+  },
+  {
+   "text": "The group-of-six bhikkhus, having entered the rains, walk on tour during the rains. People complain in the same words; the bhikkhus who are of few wishes … complain too, and tell the Blessed One.",
+   "pali": "chabbaggiyā bhikkhū vassaṃ upagantvā antarāvassaṃ cārikaṃ caranti",
+   "paras": "185"
+  },
+  {
+   "text": "The rule: having entered the rains, one must not set out on tour without having stayed the earlier three months or the later three months. Whoever sets out, an offence of dukkaṭa.",
+   "pali": "na, bhikkhave, vassaṃ upagantvā purimaṃ vā temāsaṃ pacchimaṃ vā temāsaṃ avasitvā cārikā pakkamitabbā",
+   "paras": "185"
+  },
+  {
+   "text": "The group-of-six bhikkhus do not want to enter the rains. One must not fail to enter the rains; whoever does not enter, an offence of dukkaṭa.",
+   "pali": "Na, bhikkhave, vassaṃ na upagantabbaṃ. Yo na upagaccheyya, āpatti dukkaṭassāti",
+   "paras": "186"
+  },
+  {
+   "text": "On the day of entering the rains, not wanting to enter, they deliberately pass by a residence. One who does not want to enter the rains must not deliberately pass by a residence on the day of entering the rains; whoever passes by, an offence of dukkaṭa.",
+   "pali": "Na, bhikkhave, tadahu vassūpanāyikāya vassaṃ anupagantukāmena sañcicca āvāso atikkamitabbo",
+   "paras": "186"
+  },
+  {
+   "text": "King Seniya Bimbisāra of Magadha, wishing to put off the rains, sends a messenger to the bhikkhus: “Would the venerables enter the rains at the coming bright fortnight?” “I allow, bhikkhus, complying with kings.” The section closes: the rejection of walking on tour in the rains, and so on, is finished.",
+   "pali": "Anujānāmi, bhikkhave, rājūnaṃ anuvattitunti",
+   "paras": "186"
+  }
+ ],
+ "compare": {
+  "columns": ["When entered", "Three months stayed"],
+  "rows": [
+   {"label": "the earlier entry", "cells": [{"text": "a day after the Āsāḷhī", "pali": "Aparajjugatāya āsāḷhiyā purimikā upagantabbā"}, {"text": "the earlier three months", "pali": "purimaṃ vā temāsaṃ"}]},
+   {"label": "the later entry", "cells": [{"text": "a month after the Āsāḷhī", "pali": "māsagatāya āsāḷhiyā pacchimikā upagantabbā"}, {"text": "the later three months", "pali": "pacchimaṃ vā temāsaṃ"}]}
+  ]
+ },
+ "flow": [
+  {"step": "Complaint", "text": "Touring in all three seasons harms plants and small creatures (§184).", "pali": "ekindriyaṃ jīvaṃ viheṭhentā"},
+  {"step": "Allowance", "text": "Entering the rains, in the rainy season (§184).", "pali": "anujānāmi, bhikkhave, vassaṃ upagantunti"},
+  {"step": "Two entries", "text": "The earlier and the later (§184).", "pali": "Dvemā, bhikkhave, vassūpanāyikā – purimikā, pacchimikā"},
+  {"step": "No touring", "text": "Not before the three months are stayed: dukkaṭa (§185).", "pali": "Yo pakkameyya, āpatti dukkaṭassā"},
+  {"step": "No avoiding", "text": "Not failing to enter, not passing a residence on purpose: dukkaṭa each (§186).", "pali": "Yo atikkameyya, āpatti dukkaṭassāti"},
+  {"step": "Kings", "text": "Complying with kings is allowed (§186).", "pali": "rājūnaṃ anuvattitunti"}
+ ],
+ "glossary": [
+  {"pali": "vassāvāsa", "meaning": "the rains residence"},
+  {"pali": "cārikā", "meaning": "walking tour"},
+  {"pali": "ekindriya", "meaning": "with a single sense faculty"},
+  {"pali": "sakuntaka", "meaning": "little bird"},
+  {"pali": "kulāvaka", "meaning": "nest"},
+  {"pali": "allīyati", "meaning": "clings; settles down (for the rains)"},
+  {"pali": "vassāna", "meaning": "the rainy season"},
+  {"pali": "vassūpanāyikā", "meaning": "the entry into the rains"},
+  {"pali": "āsāḷhī", "meaning": "connected with the Āsāḷha constellation; the Āsāḷhī"},
+  {"pali": "anupagantukāma", "meaning": "not wanting to enter (the rains)"},
+  {"pali": "sañcicca", "meaning": "deliberately"},
+  {"pali": "atikkamati", "meaning": "passes by; goes past"},
+  {"pali": "juṇha", "meaning": "bright"}
+ ],
+ "inShort": "Entering the rains is allowed, in the rainy season, by the earlier entry (a day after the Āsāḷhī) or the later (a month after). Having entered, setting out on tour without staying the earlier or later three months is a dukkaṭa; so is failing to enter, and deliberately passing a residence on the day of entering so as not to enter. Complying with kings is allowed."
+}

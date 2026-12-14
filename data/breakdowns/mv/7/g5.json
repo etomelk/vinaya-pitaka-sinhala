@@ -1,0 +1,103 @@
+{
+ "id": "7-g5",
+ "book": "mv",
+ "page": 7,
+ "section": "g5",
+ "paras": ["255", "256"],
+ "title": "155. Sabbacammapaṭikkhepo",
+ "titleEnglish": "All hides refused, and what householders' hides are allowed",
+ "reviewed": true,
+ "mainIdea": "With the high and large beds forbidden, the group of six keep great hides cut to the size of beds and chairs, then cow hides. A bad bhikkhu asks for a bad lay follower's calf's hide and the calf is killed for it. The Blessed One rules that one must not incite to killing (he is to be dealt with according to the rule), and that cow hide, and any hide at all, must not be kept: a dukkaṭa (§255). Sitting, but not lying, is then allowed on householders' furniture covered with hide, and sitting on what is only bound with hide strips; entering a village in sandals is forbidden, but allowed to one who is ill (§256).",
+ "items": [
+  {
+   "text": "Since high and large beds are forbidden, the group of six keep great hides: lion, tiger and leopard hide, cut to the size of a bed or a chair and laid out inside or outside them. People complain: like householders enjoying sensual pleasures. Great hides must not be kept: a dukkaṭa.",
+   "pali": "Na, bhikkhave, mahācammāni dhāretabbāni",
+   "paras": "255"
+  },
+  {
+   "text": "Since great hides are forbidden, they keep cow hides in the same way.",
+   "pali": "bhagavatā mahācammāni paṭikkhittānīti – gocammāni dhārenti",
+   "paras": "255"
+  },
+  {
+   "text": "A bad bhikkhu frequents the family of a bad lay follower. The lay follower has a young calf, beautiful and spotted like a leopard cub; the bhikkhu stares at it and says he has need of its hide. The lay follower kills the calf, strips the hide and gives it to him; the bhikkhu goes off with it hidden under his outer robe.",
+   "pali": "Attho me, āvuso, imassa vacchakassa cammenā",
+   "paras": "255"
+  },
+  {
+   "text": "The cow, longing for her calf, follows him; his outer robe is smeared with blood. Asked by the bhikkhus, he tells them, and admits he incited to killing. The bhikkhus of few wishes complain that the Blessed One has censured killing and praised abstaining from it.",
+   "pali": "Kiṃ pana tvaṃ, āvuso, pāṇātipāte samādapesī",
+   "paras": "255"
+  },
+  {
+   "text": "The Blessed One has the Saṅgha assembled, questions the bhikkhu and rebukes him. One must not incite to killing: whoever incites, he is to be dealt with according to the rule. Cow hide must not be kept: a dukkaṭa. And no hide at all is to be kept: a dukkaṭa.",
+   "pali": "Na ca, bhikkhave, kiñci cammaṃ dhāretabbaṃ. Yo dhāreyya, āpatti dukkaṭassā",
+   "paras": "255"
+  },
+  {
+   "text": "People's beds and chairs are covered and bound with hide; scrupulous, the bhikkhus do not sit on them. What householders have made (gihivikata) may be sat on, but not lain on.",
+   "pali": "Anujānāmi, bhikkhave, gihivikataṃ abhinisīdituṃ, na tveva abhinipajjitunti",
+   "paras": "256"
+  },
+  {
+   "text": "Dwellings are tied with hide straps; scrupulous, the bhikkhus do not sit down. Sitting on what is only bound (bandhanamatta) is allowed.",
+   "pali": "Anujānāmi, bhikkhave, bandhanamattaṃ abhinisīditunti",
+   "paras": "256"
+  },
+  {
+   "text": "The group of six enter a village wearing sandals; people complain. A village must not be entered in sandals: a dukkaṭa. A bhikkhu who is ill cannot enter a village without sandals: a bhikkhu who is ill may enter a village wearing sandals.",
+   "pali": "Na, bhikkhave, saupāhanena gāmo pavisitabbo",
+   "paras": "256"
+  }
+ ],
+ "compare": {
+  "columns": ["What", "Ruling"],
+  "rows": [
+   {"label": "§255", "cells": [{"text": "great hides (lion, tiger, leopard)"}, {"text": "dukkaṭa"}]},
+   {"label": "§255", "cells": [{"text": "inciting to killing", "pali": "Yo samādapeyya, yathādhammo kāretabbo"}, {"text": "dealt with according to the rule"}]},
+   {"label": "§255", "cells": [{"text": "cow hide; any hide"}, {"text": "dukkaṭa"}]},
+   {"label": "§256", "cells": [{"text": "householders' hide-covered furniture"}, {"text": "sitting allowed, not lying"}]},
+   {"label": "§256", "cells": [{"text": "what is only bound with hide"}, {"text": "sitting allowed"}]},
+   {"label": "§256", "cells": [{"text": "entering a village in sandals"}, {"text": "dukkaṭa; allowed to the ill"}]}
+  ]
+ },
+ "flow": [
+  {
+   "step": "Great hides",
+   "text": "Lion, tiger and leopard hides forbidden (§255).",
+   "pali": "sīhacammaṃ byagghacammaṃ dīpicammaṃ"
+  },
+  {
+   "step": "The calf's hide",
+   "text": "A bad bhikkhu's asking leads to a calf's death (§255).",
+   "pali": "taṃ vacchakaṃ vadhitvā cammaṃ vidhunitvā"
+  },
+  {
+   "step": "No hide at all",
+   "text": "Inciting to killing dealt with by the rule; cow hide and any hide a dukkaṭa (§255).",
+   "pali": "na, bhikkhave, pāṇātipāte samādapetabbaṃ"
+  },
+  {
+   "step": "Householders' things and villages",
+   "text": "Sitting on householders' hide-covered furniture allowed; sandals in a village only for the ill (§256).",
+   "pali": "Anujānāmi, bhikkhave, gilānena bhikkhunā saupāhanena gāmaṃ pavisitunti"
+  }
+ ],
+ "glossary": [
+  {"pali": "mahācamma", "meaning": "great hides"},
+  {"pali": "gocamma", "meaning": "cow hide"},
+  {"pali": "pāpabhikkhu", "meaning": "bad bhikkhu"},
+  {"pali": "pāpupāsaka", "meaning": "bad lay follower"},
+  {"pali": "kulūpaka", "meaning": "who frequents families"},
+  {"pali": "dīpicchāpa", "meaning": "leopard cub"},
+  {"pali": "vacchagiddhī", "meaning": "longing for one's calf"},
+  {"pali": "makkhita", "meaning": "smeared; stained"},
+  {"pali": "samādapeti", "meaning": "incites; instigates"},
+  {"pali": "cammonaddha", "meaning": "covered with hide"},
+  {"pali": "gihivikata", "meaning": "householder's possessions; what householders have made"},
+  {"pali": "ogumphiyati", "meaning": "is tied; is strung together"},
+  {"pali": "bandhanamatta", "meaning": "mere binding"},
+  {"pali": "saupāhana", "meaning": "wearing sandals"}
+ ],
+ "inShort": "Great hides, then cow hides, then any hide at all are forbidden (dukkaṭa), after a calf is killed for a bad bhikkhu who asked for its hide; inciting to killing is dealt with according to the rule. Householders' hide-covered furniture may be sat on, not lain on, and what is only bound with hide may be sat on. Sandals in a village are forbidden except to the ill."
+}

@@ -1,0 +1,240 @@
+{
+ "id": "5-g6",
+ "book": "mv",
+ "page": 5,
+ "section": "g6",
+ "paras": [
+  "200",
+  "202"
+ ],
+ "title": "113. Antarāye anāpattivassacchedavāro",
+ "titleEnglish": "Obstacles and schism: breaking the rains without offence",
+ "reviewed": true,
+ "mainIdea": "Cases in which a bhikkhu who has entered the rains may leave, with no offence of breaking the rains. Where wild animals, creeping things, thieves or pisācas trouble the bhikkhus, or the village or the lodging is burnt or carried away by water (§200), or where food, suitable food, suitable medicine or a proper attendant are not to be had (§201): “this is itself an obstacle”. Where he is invited with gifts and a wife, or sees an ownerless treasure, and thinks there might be an obstacle to his holy life (§201). When the village moves away because of thieves, going where the village is is allowed; when it splits, going where the greater number are, or those with faith (§201). And he may leave on account of a schism among bhikkhus or bhikkhunīs, seen or heard of (§202).",
+ "items": [
+  {
+   "text": "In the Kosala country, in a certain residence, bhikkhus who had entered the rains were troubled by wild animals (vāḷa), which seized them and attacked them. The Blessed One was told.",
+   "pali": "vassūpagatā bhikkhū vāḷehi ubbāḷhā honti",
+   "paras": "200"
+  },
+  {
+   "text": "The rulings: where those who have entered the rains are troubled by wild animals that seize and attack, by creeping things (sarīsapa) that bite and attack, by thieves who plunder and beat, by pisācas that possess and kill: “This is itself an obstacle”, so one may leave; there is no offence of breaking the rains.",
+   "pali": "Eseva antarāyoti pakkamitabbaṃ. Anāpatti vassacchedassa",
+   "paras": "200"
+  },
+  {
+   "text": "Likewise where the village is burnt by fire and the bhikkhus suffer for almsfood; the lodging is burnt by fire and they suffer for lodging; the village is carried away by water; the lodging is carried away by water.",
+   "pali": "senāsanaṃ udakena vūḷhaṃ hoti",
+   "paras": "200"
+  },
+  {
+   "text": "In a certain residence the village of those who had entered the rains moved away because of thieves: “I allow, bhikkhus, going where the village is.” The village split in two: going where the greater number is. The greater number are without faith and without confidence: going where those with faith and confidence are.",
+   "pali": "Anujānāmi, bhikkhave, yena saddhā pasannā tena gantunti",
+   "paras": "201"
+  },
+  {
+   "text": "In the Kosala country bhikkhus in the rains did not get as much coarse or fine food as they needed. The cases: they do not get food to the full; they get it but not suitable food; they get suitable food but not suitable medicine; they get these but not a proper attendant: in each, “this is itself an obstacle”, one may leave, no offence of breaking the rains.",
+   "pali": "na labhanti patirūpaṃ upaṭṭhākaṃ",
+   "paras": "201"
+  },
+  {
+   "text": "A woman invites a bhikkhu who has entered the rains: “Come, venerable sir, I give you money or gold, or a field, a site, a bull, a cow, a male or a female slave, my daughter as a wife; or I will be your wife, or bring you another wife.” If the bhikkhu thinks: “The mind is quick to change, the Blessed One has said; there might be an obstacle to my holy life”, he may leave; no offence of breaking the rains.",
+   "pali": "lahuparivattaṃ kho cittaṃ vuttaṃ bhagavatā, siyāpi me brahmacariyassa antarāyo",
+   "paras": "201"
+  },
+  {
+   "text": "In short, the same where a prostitute, a grown girl (thullakumārī), a paṇḍaka, relatives, kings, thieves or rogues invite him with the same gifts; and where he sees an ownerless treasure (nidhi) and has the same thought. The section closes: “The cases of no offence in breaking the rains on account of an obstacle are finished.”",
+   "pali": "vassūpagato bhikkhu assāmikaṃ nidhiṃ passati",
+   "paras": "201"
+  },
+  {
+   "text": "A bhikkhu who has entered the rains sees many bhikkhus striving for a schism in the Saṅgha, or hears that in such-and-such a residence they are; if he thinks: “A schism in the Saṅgha has been called grave by the Blessed One; may the Saṅgha not split while I am present”, he may leave; no offence of breaking the rains.",
+   "pali": "garuko kho saṅghabhedo vutto bhagavatā; mā mayi sammukhībhūte saṅgho bhijjī",
+   "paras": "202"
+  },
+  {
+   "text": "He hears that many bhikkhus there are striving for schism and thinks: “Those bhikkhus are my friends; I will tell them: ‘A schism has been called grave by the Blessed One; may schism not please the venerables.’ They will do as I say, listen, and lend an ear”: he may leave. Or: “They are not my friends, but their friends are mine; I will tell those, and they, told, will tell them”: he may leave.",
+   "pali": "te kho me bhikkhū na mittā; api ca ye tesaṃ mittā, te me mittā",
+   "paras": "202"
+  },
+  {
+   "text": "The same two cases where he hears that the Saṅgha has been split by many bhikkhus; and again where he hears that many bhikkhunīs are striving for schism, or that the Saṅgha has been split by many bhikkhunīs (“may schism not please the sisters”). In each: he may leave; no offence of breaking the rains. The section closes.",
+   "pali": "Saṅghabhede anāpattivassacchedavāro niṭṭhito",
+   "paras": "202"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Striving for schism",
+   "The Saṅgha split"
+  ],
+  "rows": [
+   {
+    "label": "seen (bhikkhus)",
+    "cells": [
+     {
+      "text": "may leave",
+      "pali": "passati sambahule bhikkhū saṅghabhedāya parakkamante"
+     },
+     {
+      "text": "—"
+     }
+    ]
+   },
+   {
+    "label": "heard (bhikkhus): not to split in his presence",
+    "cells": [
+     {
+      "text": "may leave"
+     },
+     {
+      "text": "—"
+     }
+    ]
+   },
+   {
+    "label": "heard (bhikkhus): his friends",
+    "cells": [
+     {
+      "text": "may leave"
+     },
+     {
+      "text": "may leave",
+      "pali": "sambahulehi bhikkhūhi saṅgho bhinno"
+     }
+    ]
+   },
+   {
+    "label": "heard (bhikkhus): friends of friends",
+    "cells": [
+     {
+      "text": "may leave"
+     },
+     {
+      "text": "may leave"
+     }
+    ]
+   },
+   {
+    "label": "heard (bhikkhunīs): his friends",
+    "cells": [
+     {
+      "text": "may leave",
+      "pali": "sambahulā bhikkhuniyo saṅghabhedāya parakkamantī"
+     },
+     {
+      "text": "may leave",
+      "pali": "sambahulāhi bhikkhunīhi saṅgho bhinno"
+     }
+    ]
+   },
+   {
+    "label": "heard (bhikkhunīs): friends of friends",
+    "cells": [
+     {
+      "text": "may leave"
+     },
+     {
+      "text": "may leave"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Dangers",
+   "text": "Wild animals, creeping things, thieves, pisācas (§200).",
+   "pali": "Eseva antarāyoti pakkamitabbaṃ"
+  },
+  {
+   "step": "Fire and water",
+   "text": "Village or lodging burnt or carried away (§200).",
+   "pali": "gāmo agginā daḍḍho hoti"
+  },
+  {
+   "step": "Following the village",
+   "text": "Where it goes, the greater number, those with faith (§201).",
+   "pali": "yena gāmo tena gantunti"
+  },
+  {
+   "step": "Lack of support",
+   "text": "Food, suitable food, medicine, an attendant (§201).",
+   "pali": "na labhanti sappāyāni bhesajjāni"
+  },
+  {
+   "step": "Risk to the holy life",
+   "text": "Invitations, an ownerless treasure (§201).",
+   "pali": "siyāpi me brahmacariyassa antarāyo"
+  },
+  {
+   "step": "Schism",
+   "text": "Seen or heard, among bhikkhus or bhikkhunīs (§202).",
+   "pali": "garuko kho saṅghabhedo vutto bhagavatā"
+  },
+  {
+   "step": "No offence",
+   "text": "In every case (§200–202).",
+   "pali": "Anāpatti vassacchedassa"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "vāḷa",
+   "meaning": "wild animal; beast of prey"
+  },
+  {
+   "pali": "ubbāḷha",
+   "meaning": "troubled; harassed"
+  },
+  {
+   "pali": "sarīsapa",
+   "meaning": "creeping thing; snake"
+  },
+  {
+   "pali": "pisāca",
+   "meaning": "goblin; evil spirit"
+  },
+  {
+   "pali": "antarāya",
+   "meaning": "obstacle; danger"
+  },
+  {
+   "pali": "vassaccheda",
+   "meaning": "breaking the rains"
+  },
+  {
+   "pali": "sappāya",
+   "meaning": "suitable"
+  },
+  {
+   "pali": "upaṭṭhāka",
+   "meaning": "attendant"
+  },
+  {
+   "pali": "thullakumārī",
+   "meaning": "grown girl"
+  },
+  {
+   "pali": "dhutta",
+   "meaning": "rogue"
+  },
+  {
+   "pali": "assāmika",
+   "meaning": "without an owner"
+  },
+  {
+   "pali": "nidhi",
+   "meaning": "treasure"
+  },
+  {
+   "pali": "saṅghabheda",
+   "meaning": "schism in the Saṅgha"
+  },
+  {
+   "pali": "parakkamati",
+   "meaning": "strives; exerts oneself"
+  }
+ ],
+ "inShort": "A bhikkhu who has entered the rains may leave with no offence of breaking the rains when wild animals, creeping things, thieves or pisācas trouble him, when fire or water takes the village or lodging, when food, suitable food, medicine or an attendant is lacking, when an invitation or a treasure puts his holy life at risk, and on account of a schism among bhikkhus or bhikkhunīs, seen or heard of. When the village moves or splits, going with it, with the greater number or with those who have faith is allowed."
+}

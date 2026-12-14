@@ -1,0 +1,78 @@
+{
+ "id": "5-g3",
+ "book": "mv",
+ "page": 5,
+ "section": "g3",
+ "paras": ["190", "192"],
+ "title": "109. Sattāhakaraṇīyānujānanā",
+ "titleEnglish": "Seven-day business: a laywoman's, a bhikkhu's and others' dwellings",
+ "reviewed": true,
+ "mainIdea": "The cases of seven-day business go on with a laywoman: a dwelling or other building made for the Saṅgha or its members (§190), and buildings made for her own sake, a child's marriage, illness, a well-known suttanta, or other business (§191). Then, in short, buildings made by a bhikkhu, a bhikkhunī, a sikkhamānā, a sāmaṇera or a sāmaṇerī, for the Saṅgha, for its members or for their own sake (§192). Each time one may go on seven-day business when sent for, not when not sent for, and the return is to be made within seven days.",
+ "items": [
+  {
+   "text": "A laywoman has had a dwelling built for the Saṅgha and sends a messenger: “Let the venerables come; I wish to give gifts, to hear the Dhamma and to see the bhikkhus.” One may go on seven-day business, when sent for, not when not sent for; the return is to be made within seven days.",
+   "pali": "upāsikāya saṅghaṃ uddissa vihāro kārāpito hoti",
+   "paras": "190"
+  },
+  {
+   "text": "The same, in short, for the other buildings made for the Saṅgha, from an aḍḍhayoga to a park site.",
+   "pali": "upāsikāya saṅghaṃ uddissa aḍḍhayogo kārāpito hoti",
+   "paras": "190"
+  },
+  {
+   "text": "Then, in short only, for many bhikkhus or one, the bhikkhunī Saṅgha, many bhikkhunīs or one, many sikkhamānās or one, many sāmaṇeras or one, many sāmaṇerīs or one.",
+   "pali": "upāsikāya sambahule bhikkhū uddissa",
+   "paras": "190"
+  },
+  {
+   "text": "A laywoman has had built for her own sake a house, a bedroom and the rest, from a shed to a park site (in short); or there is the marriage of a son or of a daughter; or she is ill.",
+   "pali": "upāsikāya attano atthāya nivesanaṃ kārāpitaṃ hoti",
+   "paras": "191"
+  },
+  {
+   "text": "Or she recites a well-known suttanta and sends a messenger: “Let the venerables come; they will learn this suttanta before this suttanta is lost.”",
+   "pali": "āgacchantu ayyā, imaṃ suttantaṃ pariyāpuṇissanti",
+   "paras": "191"
+  },
+  {
+   "text": "Or she has some other duty or business and sends a messenger with the invitation to give gifts, hear the Dhamma and see the bhikkhus. One may go on seven-day business when sent for, not when not sent for; the return is to be made within seven days.",
+   "pali": "Aññataraṃ vā panassā kiccaṃ hoti karaṇīyaṃ vā",
+   "paras": "191"
+  },
+  {
+   "text": "In short: a building made by a bhikkhu for the Saṅgha, or by a bhikkhunī, a sikkhamānā, a sāmaṇera or a sāmaṇerī for the Saṅgha.",
+   "pali": "bhikkhunā saṅghaṃ uddissa",
+   "paras": "192"
+  },
+  {
+   "text": "In short: one made for many bhikkhus or one, the bhikkhunī Saṅgha, many bhikkhunīs or one, many sikkhamānās or one, many sāmaṇeras or one, many sāmaṇerīs or one; or for one's own sake: a dwelling, an aḍḍhayoga, a mansion, and the rest to a park site.",
+   "pali": "attano atthāya vihāro kārāpito hoti",
+   "paras": "192"
+  },
+  {
+   "text": "If a messenger is sent with the invitation, one may go on seven-day business when sent for, not when not sent for; the return is to be made within seven days. The section closes: the allowance of seven-day business is finished.",
+   "pali": "Sattāhakaraṇīyānujānatā niṭṭhitā",
+   "paras": "192"
+  }
+ ],
+ "flow": [
+  {"step": "A laywoman's gift", "text": "Buildings for the Saṅgha or its members (§190).", "pali": "upāsikāya saṅghaṃ uddissa"},
+  {"step": "Her own affairs", "text": "Her buildings, a marriage, illness, a suttanta, other business (§191).", "pali": "dhītuyā vā vāreyyaṃ hoti"},
+  {"step": "The five", "text": "Buildings by bhikkhu, bhikkhunī, sikkhamānā, sāmaṇera, sāmaṇerī (§192).", "pali": "sāmaṇeriyā saṅghaṃ uddissa"},
+  {"step": "The ruling", "text": "Go when sent for, not when not sent for; return within seven days (§190–192).", "pali": "pahite, na tveva appahite"}
+ ],
+ "glossary": [
+  {"pali": "upāsikā", "meaning": "laywoman; female lay follower"},
+  {"pali": "sattāhakaraṇīya", "meaning": "business to be done within seven days"},
+  {"pali": "appahita", "meaning": "not sent for"},
+  {"pali": "sannivatta", "meaning": "return; coming back"},
+  {"pali": "nivesana", "meaning": "house; home"},
+  {"pali": "sayanighara", "meaning": "bedroom"},
+  {"pali": "aṭṭa", "meaning": "tower; watchtower"},
+  {"pali": "āpaṇa", "meaning": "shop"},
+  {"pali": "vāreyya", "meaning": "marriage"},
+  {"pali": "suttanta", "meaning": "discourse"},
+  {"pali": "pariyāpuṇāti", "meaning": "learns thoroughly"}
+ ],
+ "inShort": "As for a lay follower, so for a laywoman: buildings for the Saṅgha or its members, her own buildings, a child's marriage, her illness, a well-known suttanta or other business. And buildings made by a bhikkhu, bhikkhunī, sikkhamānā, sāmaṇera or sāmaṇerī, for the Saṅgha, its members or themselves. When sent for, one may go on seven-day business, not when not sent for, and return within seven days."
+}

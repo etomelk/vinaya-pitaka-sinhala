@@ -1,0 +1,223 @@
+{
+ "id": "5-g8",
+ "book": "mv",
+ "page": 5,
+ "section": "g8",
+ "paras": [
+  "207",
+  "208"
+ ],
+ "title": "118. Paṭissavadukkaṭāpatti",
+ "titleEnglish": "Breaking a promise of the rains residence",
+ "reviewed": true,
+ "mainIdea": "A bhikkhu has promised a rains residence for the earlier period (§207) or the later period (§208). Case by case the text says whether his earlier (or later) period is recognised and whether there is an offence for the promise: where he spends the rains in two other residences (§207), or leaves the same day or after two or three days, with or without business, or goes on seven-day business and spends the seven days outside, his period is not recognised and there is an offence of dukkaṭa for the promise; where he comes back within the seven days, or leaves with business seven days before the pavāraṇā (for the later period, before the Komudī of the fourth month), his period is recognised and there is no offence, whether he comes back or not.",
+ "items": [
+  {
+   "text": "A bhikkhu has promised a rains residence for the earlier period. Going to that residence he sees on the way two residences with much robe-cloth, thinks “Why not spend the rains in these two? So much robe-cloth will come to me”, and spends the rains in the two. For that bhikkhu the earlier period is not recognised, and for the promise there is an offence of dukkaṭa.",
+   "pali": "Tassa, bhikkhave, bhikkhuno purimikā ca na paññāyati, paṭissave ca āpatti dukkaṭassa",
+   "paras": "207"
+  },
+  {
+   "text": "Going to that residence he does the uposatha outside, on the first day of the fortnight comes to the dwelling, lays out his lodging, sets out drinking and washing water, sweeps the grounds (pariveṇa), and leaves that same day with no business: not recognised; dukkaṭa for the promise. Leaving that same day with business: the same.",
+   "pali": "So tadaheva akaraṇīyo pakkamati",
+   "paras": "207"
+  },
+  {
+   "text": "Having stayed two or three days he leaves with no business: not recognised; dukkaṭa. Having stayed two or three days he leaves with business: the same.",
+   "pali": "So dvīhatīhaṃ vasitvā sakaraṇīyo pakkamati",
+   "paras": "207"
+  },
+  {
+   "text": "Having stayed two or three days he leaves on seven-day business and spends those seven days outside: not recognised; dukkaṭa. He leaves on seven-day business and makes the return within the seven days: the earlier period is recognised, and for the promise there is no offence.",
+   "pali": "So taṃ sattāhaṃ anto sannivattaṃ karoti. Tassa, bhikkhave, bhikkhuno purimikā ca paññāyati, paṭissave ca anāpatti",
+   "paras": "207"
+  },
+  {
+   "text": "He leaves with business when the pavāraṇā is seven days off: whether he comes back to that residence or not, the earlier period is recognised; no offence for the promise.",
+   "pali": "So sattāhaṃ anāgatāya pavāraṇāya sakaraṇīyo pakkamati",
+   "paras": "207"
+  },
+  {
+   "text": "The same cases again where he has gone to that residence and does the uposatha there: leaving that same day with no business, not recognised, dukkaṭa; the rest in short: the same day with business, two or three days with or without business, seven-day business spent outside (not recognised, dukkaṭa), returning within the seven days (recognised, no offence), leaving with business seven days before the pavāraṇā (recognised, no offence).",
+   "pali": "So taṃ āvāsaṃ gantvā uposathaṃ karoti",
+   "paras": "207"
+  },
+  {
+   "text": "A bhikkhu has promised a rains residence for the later period. While going, uposatha outside and the duties done: leaving the same day with no business or with business, after two or three days with no business or with business, on seven-day business spending the seven days outside: in each the later period is not recognised, and for the promise, dukkaṭa. Returning within the seven days: recognised, no offence.",
+   "pali": "Tassa, bhikkhave, bhikkhuno pacchimikā ca na paññāyati, paṭissave ca āpatti dukkaṭassa",
+   "paras": "208"
+  },
+  {
+   "text": "He leaves with business when the Komudī full moon of the fourth month is seven days off: whether he comes back or not, the later period is recognised; no offence.",
+   "pali": "So sattāhaṃ anāgatāya komudiyā cātumāsiniyā sakaraṇīyo pakkamati",
+   "paras": "208"
+  },
+  {
+   "text": "The same where he has gone to that residence and does the uposatha there: the same day with no business, dukkaṭa; the rest in short, to returning within the seven days (no offence); and leaving with business seven days before the Komudī: recognised, no offence. The section closes: “The offence of dukkaṭa for a promise is finished.”",
+   "pali": "Paṭissavadukkaṭāpatti niṭṭhitā",
+   "paras": "208"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Earlier period (§207)",
+   "Later period (§208)"
+  ],
+  "rows": [
+   {
+    "label": "spends the rains in two other residences",
+    "cells": [
+     {
+      "text": "not recognised; dukkaṭa"
+     },
+     {
+      "text": "not printed"
+     }
+    ]
+   },
+   {
+    "label": "leaves the same day, without or with business",
+    "cells": [
+     {
+      "text": "not recognised; dukkaṭa"
+     },
+     {
+      "text": "not recognised; dukkaṭa"
+     }
+    ]
+   },
+   {
+    "label": "leaves after two or three days, without or with business",
+    "cells": [
+     {
+      "text": "not recognised; dukkaṭa"
+     },
+     {
+      "text": "not recognised; dukkaṭa"
+     }
+    ]
+   },
+   {
+    "label": "seven-day business, the seven days spent outside",
+    "cells": [
+     {
+      "text": "not recognised; dukkaṭa",
+      "pali": "So taṃ sattāhaṃ bahiddhā vītināmeti"
+     },
+     {
+      "text": "not recognised; dukkaṭa"
+     }
+    ]
+   },
+   {
+    "label": "seven-day business, back within the seven days",
+    "cells": [
+     {
+      "text": "recognised; no offence"
+     },
+     {
+      "text": "recognised; no offence"
+     }
+    ]
+   },
+   {
+    "label": "leaves with business seven days before",
+    "cells": [
+     {
+      "text": "the pavāraṇā: recognised; no offence"
+     },
+     {
+      "text": "the Komudī: recognised; no offence",
+      "pali": "komudiyā cātumāsiniyā"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "The promise",
+   "text": "A rains residence promised for the earlier or the later period (§207–208).",
+   "pali": "bhikkhunā vassāvāso paṭissuto hoti purimikāya"
+  },
+  {
+   "step": "On the way or there",
+   "text": "Uposatha outside while going, or after arriving; lodging, water, sweeping (§207–208).",
+   "pali": "senāsanaṃ paññapeti, pānīyaṃ paribhojanīyaṃ upaṭṭhāpeti, pariveṇaṃ sammajjati"
+  },
+  {
+   "step": "Leaving early",
+   "text": "The same day or after two or three days, or seven days spent outside: dukkaṭa (§207–208).",
+   "pali": "paṭissave ca āpatti dukkaṭassa"
+  },
+  {
+   "step": "Back in seven days",
+   "text": "Recognised; no offence (§207–208).",
+   "pali": "paṭissave ca anāpatti"
+  },
+  {
+   "step": "Near the end",
+   "text": "Leaving with business seven days before the pavāraṇā or the Komudī: no offence (§207–208).",
+   "pali": "Āgaccheyya vā so, bhikkhave, bhikkhu taṃ āvāsaṃ na vā āgaccheyya"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "paṭissuta",
+   "meaning": "promised"
+  },
+  {
+   "pali": "paṭissava",
+   "meaning": "promise"
+  },
+  {
+   "pali": "bahucīvaraka",
+   "meaning": "with much robe-cloth"
+  },
+  {
+   "pali": "paññāyati",
+   "meaning": "is recognised; is known"
+  },
+  {
+   "pali": "pāṭipada",
+   "meaning": "first day of the lunar fortnight"
+  },
+  {
+   "pali": "pariveṇa",
+   "meaning": "grounds around a building"
+  },
+  {
+   "pali": "akaraṇīya",
+   "meaning": "with no business to do"
+  },
+  {
+   "pali": "sakaraṇīya",
+   "meaning": "with business to do"
+  },
+  {
+   "pali": "dvīhatīha",
+   "meaning": "two or three days"
+  },
+  {
+   "pali": "sattāhakaraṇīya",
+   "meaning": "business that can be done within seven days"
+  },
+  {
+   "pali": "vītināmeti",
+   "meaning": "spends (time)"
+  },
+  {
+   "pali": "sannivatta",
+   "meaning": "return"
+  },
+  {
+   "pali": "komudī",
+   "meaning": "the full moon of Kattika"
+  },
+  {
+   "pali": "cātumāsinī",
+   "meaning": "full moon of the fourth month"
+  }
+ ],
+ "inShort": "Having promised a rains residence for the earlier or the later period, a bhikkhu who spends the rains elsewhere (said for the earlier), leaves the same day or after two or three days, with or without business, or spends the seven days of seven-day business outside, has his period not recognised and a dukkaṭa for the promise. If he returns within the seven days, or leaves with business seven days before the pavāraṇā (or the Komudī), his period is recognised and there is no offence."
+}

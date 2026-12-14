@@ -1,0 +1,199 @@
+{
+ "id": "6-g2",
+ "book": "mv",
+ "page": 6,
+ "section": "g2",
+ "paras": [
+  "210",
+  "212"
+ ],
+ "title": "120. Aphāsukavihāro",
+ "titleEnglish": "The pavāraṇā motion, seniors and juniors, and the kinds of pavāraṇā",
+ "reviewed": true,
+ "mainIdea": "The motion for the pavāraṇā and the words a senior and a junior bhikkhu say three times, inviting the Saṅgha by what is seen, heard or suspected (§210). Bhikkhus must not stay on their seats while the elders squat and invite (dukkaṭa); all are to invite squatting; after an elder faints, one may squat in the meantime until he invites, and then sit on a seat (§211). There are two pavāraṇās, of the fourteenth and of the fifteenth, and four pavāraṇā acts, of which only the one according to the Dhamma and in unity is to be done (§212).",
+ "items": [
+  {
+   "text": "The motion: “Venerable sirs, let the Saṅgha hear me. Today is the pavāraṇā. If it is the right time for the Saṅgha, the Saṅgha should invite.”",
+   "pali": "Suṇātu me, bhante, saṅgho. Ajja pavāraṇā. Yadi saṅghassa pattakallaṃ, saṅgho pavāreyyā",
+   "paras": "210"
+  },
+  {
+   "text": "A senior bhikkhu arranges the upper robe over one shoulder, squats, raises his joined hands and says: “Friends, I invite the Saṅgha by what is seen, heard or suspected. Let the venerable ones speak to me out of compassion. Seeing, I will make amends.” He says it a second and a third time.",
+   "pali": "saṅghaṃ, āvuso, pavāremi diṭṭhena vā sutena vā parisaṅkāya vā. Vadantu maṃ āyasmanto anukampaṃ upādāya. Passanto paṭikarissāmi",
+   "paras": "210"
+  },
+  {
+   "text": "A junior bhikkhu, in the same posture, says the same three times, addressing them as “bhante” (the second time in short).",
+   "pali": "saṅghaṃ, bhante, pavāremi diṭṭhena vā sutena vā parisaṅkāya vā",
+   "paras": "210"
+  },
+  {
+   "text": "The group-of-six bhikkhus stay on their seats while the elder bhikkhus are squatting and inviting. Bhikkhus of few wishes complain; the Blessed One asks whether it is true, and rebukes them.",
+   "pali": "chabbaggiyā bhikkhū theresu bhikkhūsu ukkuṭikaṃ nisinnesu pavārayamānesu āsanesu acchanti",
+   "paras": "211"
+  },
+  {
+   "text": "Ruling: while the elder bhikkhus are squatting and inviting, one must not stay on a seat; whoever does, an offence of dukkaṭa. “I allow, bhikkhus, all to invite squatting.”",
+   "pali": "Yo accheyya, āpatti dukkaṭassa. Anujānāmi, bhikkhave, sabbeheva ukkuṭikaṃ nisinnehi pavāretu’’nti",
+   "paras": "211"
+  },
+  {
+   "text": "An elder, worn with age, squatting and waiting until all have invited, faints and falls. “I allow, bhikkhus, squatting in the meantime until one invites, and having invited, sitting on a seat.” This closes the section on living uncomfortably.",
+   "pali": "Anujānāmi, bhikkhave, tadamantarā ukkuṭikaṃ nisīdituṃ yāva pavāreti, pavāretvā āsane nisīditunti",
+   "paras": "211"
+  },
+  {
+   "text": "How many pavāraṇās are there? Two: that of the fourteenth and that of the fifteenth.",
+   "pali": "Dvemā, bhikkhave, pavāraṇā – cātuddasikā ca pannarasikā ca",
+   "paras": "212"
+  },
+  {
+   "text": "How many pavāraṇā acts? Four: not according to the Dhamma by an incomplete group, not according to the Dhamma in unity, according to the Dhamma by an incomplete group, according to the Dhamma in unity.",
+   "pali": "Cattārimāni, bhikkhave, pavāraṇakammāni",
+   "paras": "212"
+  },
+  {
+   "text": "The first three are not to be done and have not been allowed by the Blessed One; the act according to the Dhamma and in unity is to be done and has been allowed. So the bhikkhus are to train: “We will do such a pavāraṇā act, according to the Dhamma and in unity.”",
+   "pali": "evarūpaṃ pavāraṇakammaṃ karissāma yadidaṃ dhammena samagganti, evañhi vo, bhikkhave, sikkhitabbanti",
+   "paras": "212"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Pavāraṇā act",
+   "Ruling"
+  ],
+  "rows": [
+   {
+    "label": "1",
+    "cells": [
+     {
+      "text": "not according to the Dhamma, by an incomplete group",
+      "pali": "adhammena vaggaṃ pavāraṇakammaṃ"
+     },
+     {
+      "text": "not to be done; not allowed"
+     }
+    ]
+   },
+   {
+    "label": "2",
+    "cells": [
+     {
+      "text": "not according to the Dhamma, in unity",
+      "pali": "adhammena samaggaṃ pavāraṇakammaṃ"
+     },
+     {
+      "text": "not to be done; not allowed"
+     }
+    ]
+   },
+   {
+    "label": "3",
+    "cells": [
+     {
+      "text": "according to the Dhamma, by an incomplete group",
+      "pali": "dhammena vaggaṃ pavāraṇakammaṃ"
+     },
+     {
+      "text": "not to be done; not allowed"
+     }
+    ]
+   },
+   {
+    "label": "4",
+    "cells": [
+     {
+      "text": "according to the Dhamma, in unity",
+      "pali": "dhammena samaggaṃ pavāraṇakammaṃ"
+     },
+     {
+      "text": "to be done; allowed",
+      "pali": "evarūpañca mayā pavāraṇakammaṃ anuññātaṃ"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Motion",
+   "text": "A competent bhikkhu informs the Saṅgha: today is the pavāraṇā (§210).",
+   "pali": "Ajja pavāraṇā"
+  },
+  {
+   "step": "Inviting",
+   "text": "Senior and junior each invite the Saṅgha three times, by what is seen, heard or suspected (§210).",
+   "pali": "Passanto paṭikarissāmi"
+  },
+  {
+   "step": "Squatting",
+   "text": "No one stays on a seat while the elders invite (dukkaṭa); one squats until he has invited (§211).",
+   "pali": "yāva pavāreti, pavāretvā āsane nisīditunti"
+  },
+  {
+   "step": "Kinds",
+   "text": "Two pavāraṇās; of four pavāraṇā acts only the one according to the Dhamma and in unity (§212).",
+   "pali": "dhammena samaggaṃ pavāraṇakammaṃ"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "pattakalla",
+   "meaning": "right time; suitable occasion"
+  },
+  {
+   "pali": "pavāraṇā",
+   "meaning": "(vinaya) invitation ceremony at the end of the rains"
+  },
+  {
+   "pali": "uttarāsaṅga",
+   "meaning": "upper robe"
+  },
+  {
+   "pali": "ukkuṭika",
+   "meaning": "squatting"
+  },
+  {
+   "pali": "añjali",
+   "meaning": "palms placed together"
+  },
+  {
+   "pali": "anukampā",
+   "meaning": "compassion"
+  },
+  {
+   "pali": "paṭikaroti",
+   "meaning": "makes amends; corrects oneself"
+  },
+  {
+   "pali": "acchati",
+   "meaning": "sits; remains"
+  },
+  {
+   "pali": "jarādubbala",
+   "meaning": "old and weak"
+  },
+  {
+   "pali": "mucchita",
+   "meaning": "fainted"
+  },
+  {
+   "pali": "cātuddasika",
+   "meaning": "of the fourteenth day of the fortnight"
+  },
+  {
+   "pali": "pannarasika",
+   "meaning": "of the fifteenth day"
+  },
+  {
+   "pali": "pavāraṇakamma",
+   "meaning": "act of the pavāraṇā"
+  },
+  {
+   "pali": "samagga",
+   "meaning": "(of the Saṅgha) all present; in unity"
+  }
+ ],
+ "inShort": "After the motion, senior and junior bhikkhus each invite the Saṅgha three times by what is seen, heard or suspected, asking to be spoken to out of compassion. No one is to stay on a seat while the elders invite (dukkaṭa); all invite squatting, sitting down once they have invited. There are two pavāraṇās, of the fourteenth and the fifteenth, and of the four pavāraṇā acts only the one according to the Dhamma and in unity is to be done."
+}

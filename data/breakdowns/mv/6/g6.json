@@ -1,0 +1,236 @@
+{
+ "id": "6-g6",
+ "book": "mv",
+ "page": 6,
+ "section": "g6",
+ "paras": [
+  "222",
+  "222"
+ ],
+ "title": "128. Anāpattipannarasakaṃ",
+ "titleEnglish": "Fifteen cases without offence",
+ "reviewed": true,
+ "mainIdea": "On the pavāraṇā day five or more resident bhikkhus assemble, not knowing that other resident bhikkhus have not come. Perceiving it as Dhamma and as Vinaya, an incomplete group perceiving itself as complete, they invite (pavārenti); then other resident bhikkhus arrive. The text sets out fifteen cases: the others arrive while the pavāraṇā is being made, when it has just been made, or when it has just been made and the assembly has not risen, part of it has risen, or all of it has risen; and in each the arrivals are more, equal in number or fewer. If they are more, those bhikkhus are to invite again; if equal or fewer, those who have invited have invited well, and either the rest are to invite or invitation is to be made in their presence. In all fifteen there is no offence for those who have invited (§222).",
+ "items": [
+  {
+   "text": "The occasion: in a certain residence, on the pavāraṇā day, many resident bhikkhus assemble, five or more. They do not know that there are other resident bhikkhus who have not come. Perceiving it as Dhamma, perceiving it as Vinaya, being an incomplete group (vaggā) while perceiving themselves as complete, they invite. While the pavāraṇā is being made, other resident bhikkhus arrive, more in number. They tell the Blessed One.",
+   "pali": "Te dhammasaññino vinayasaññino vaggā samaggasaññino pavāresuṃ",
+   "paras": "222"
+  },
+  {
+   "text": "Cases 1–3, while the pavāraṇā is being made (pavāriyamāne). If those who arrive are more: those bhikkhus are to invite again; no offence for those who have invited.",
+   "pali": "Tehi, bhikkhave, bhikkhūhi puna pavāretabbaṃ. Pavāritānaṃ anāpatti",
+   "paras": "222"
+  },
+  {
+   "text": "If they are equal in number (samasamā), or fewer (thokatarā): those who have invited have invited well; the rest (avasesehi) are to invite. No offence for those who have invited.",
+   "pali": "Pavāritā suppavāritā, avasesehi pavāretabbaṃ",
+   "paras": "222"
+  },
+  {
+   "text": "Cases 4–6, when the pavāraṇā has just been made (pavāritamatte). If more arrive: to invite again. If equal or fewer: those who have invited have invited well; invitation is to be made in their presence. No offence for those who have invited, in each.",
+   "pali": "Pavāritā suppavāritā, tesaṃ santike pavāretabbaṃ",
+   "paras": "222"
+  },
+  {
+   "text": "Cases 7–9: just made, the assembly not yet risen. More: to invite again; equal or fewer: invited well, invitation to be made in their presence. No offence for those who have invited.",
+   "pali": "Tehi pavāritamatte, avuṭṭhitāya parisāya",
+   "paras": "222"
+  },
+  {
+   "text": "Cases 10–12: just made, part of the assembly risen. The same three rulings, no offence for those who have invited.",
+   "pali": "ekaccāya vuṭṭhitāya parisāya",
+   "paras": "222"
+  },
+  {
+   "text": "Cases 13–15: just made, the whole assembly risen. The same three rulings: more, to invite again; equal or fewer, invited well, invitation to be made in their presence; no offence for those who have invited. The set closes: “The fifteen without offence is finished.”",
+   "pali": "Anāpattipannarasakaṃ niṭṭhitaṃ",
+   "paras": "222"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Others arrive",
+   "more (bahutarā)",
+   "equal (samasamā)",
+   "fewer (thokatarā)"
+  ],
+  "rows": [
+   {
+    "label": "1–3",
+    "cells": [
+     {
+      "text": "while the pavāraṇā is being made",
+      "pali": "pavāriyamāne"
+     },
+     {
+      "text": "to invite again"
+     },
+     {
+      "text": "well invited; the rest to invite"
+     },
+     {
+      "text": "well invited; the rest to invite"
+     }
+    ]
+   },
+   {
+    "label": "4–6",
+    "cells": [
+     {
+      "text": "when the pavāraṇā has just been made",
+      "pali": "pavāritamatte"
+     },
+     {
+      "text": "to invite again"
+     },
+     {
+      "text": "well invited; invitation to be made in their presence"
+     },
+     {
+      "text": "well invited; invitation to be made in their presence"
+     }
+    ]
+   },
+   {
+    "label": "7–9",
+    "cells": [
+     {
+      "text": "just made, the assembly not risen",
+      "pali": "avuṭṭhitāya parisāya"
+     },
+     {
+      "text": "to invite again"
+     },
+     {
+      "text": "well invited; invitation to be made in their presence"
+     },
+     {
+      "text": "well invited; invitation to be made in their presence"
+     }
+    ]
+   },
+   {
+    "label": "10–12",
+    "cells": [
+     {
+      "text": "just made, part of the assembly risen",
+      "pali": "ekaccāya vuṭṭhitāya parisāya"
+     },
+     {
+      "text": "to invite again"
+     },
+     {
+      "text": "well invited; invitation to be made in their presence"
+     },
+     {
+      "text": "well invited; invitation to be made in their presence"
+     }
+    ]
+   },
+   {
+    "label": "13–15",
+    "cells": [
+     {
+      "text": "just made, the whole assembly risen",
+      "pali": "sabbāya vuṭṭhitāya parisāya"
+     },
+     {
+      "text": "to invite again"
+     },
+     {
+      "text": "well invited; invitation to be made in their presence"
+     },
+     {
+      "text": "well invited; invitation to be made in their presence"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Not knowing",
+   "text": "Residents invite not knowing others have not come (§222).",
+   "pali": "Te na jānanti ‘‘atthaññe āvāsikā bhikkhū anāgatā’’ti"
+  },
+  {
+   "step": "Others arrive",
+   "text": "Other resident bhikkhus arrive: more, equal in number, or fewer (§222).",
+   "pali": "athaññe āvāsikā bhikkhū āgacchanti bahutarā"
+  },
+  {
+   "step": "Five moments",
+   "text": "While being made; just made; the assembly not risen, part risen, all risen (§222)."
+  },
+  {
+   "step": "Rulings",
+   "text": "More: invite again; equal or fewer: invited well, the rest to invite or invitation made in their presence (§222).",
+   "pali": "Pavāritā suppavāritā"
+  },
+  {
+   "step": "No offence",
+   "text": "In all fifteen, no offence for those who have invited (§222).",
+   "pali": "Pavāritānaṃ anāpatti"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "āvāsika",
+   "meaning": "resident; living (in a residence)"
+  },
+  {
+   "pali": "sambahula",
+   "meaning": "many; numerous"
+  },
+  {
+   "pali": "sannipatati",
+   "meaning": "assembles; gathers together"
+  },
+  {
+   "pali": "atireka",
+   "meaning": "surplus; more (pañca vā atirekā vā, five or more)"
+  },
+  {
+   "pali": "dhammasaññī",
+   "meaning": "perceiving (something) as Dhamma"
+  },
+  {
+   "pali": "vinayasaññī",
+   "meaning": "perceiving (something) as Vinaya"
+  },
+  {
+   "pali": "samaggasaññī",
+   "meaning": "perceiving (the community) as complete, in unity"
+  },
+  {
+   "pali": "pavāriyamāna",
+   "meaning": "performing the pavāraṇā; being invited"
+  },
+  {
+   "pali": "pavāritamatta",
+   "meaning": "just finished the invitation"
+  },
+  {
+   "pali": "suppavārita",
+   "meaning": "well invited; properly done (of the pavāraṇā)"
+  },
+  {
+   "pali": "avasesa",
+   "meaning": "remaining; the rest"
+  },
+  {
+   "pali": "samasama",
+   "meaning": "exactly the same; equal (in number)"
+  },
+  {
+   "pali": "thokatara",
+   "meaning": "fewer"
+  },
+  {
+   "pali": "avuṭṭhita",
+   "meaning": "not risen"
+  }
+ ],
+ "inShort": "When resident bhikkhus invite not knowing that others have not come, and others then arrive, the text gives fifteen cases: five moments of arrival, three sizes of the arriving group. If more arrive, the pavāraṇā is made again; if equal or fewer, the invitation made stands and the rest invite, or invitation is made in their presence. Those who have invited have no offence in any of them."
+}

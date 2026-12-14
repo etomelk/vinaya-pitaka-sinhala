@@ -1,0 +1,183 @@
+{
+ "id": "6-g13",
+ "book": "mv",
+ "page": 6,
+ "section": "g13",
+ "paras": [
+  "238",
+  "239"
+ ],
+ "title": "142. Thullaccayavatthukādi",
+ "titleEnglish": "A grave offence or a matter in question at the pavāraṇā",
+ "reviewed": true,
+ "mainIdea": "Where a bhikkhu has committed a thullaccaya on the pavāraṇā day and some bhikkhus see it as a thullaccaya, others as another offence, those who see it as a thullaccaya take him aside, have him act according to the rule, and tell the Saṅgha it may do the pavāraṇā; the same, in short and then for the dubbhāsita, with the other offences (§238). Where a bhikkhu asks the Saṅgha to set aside a matter, a person, or both, and do the pavāraṇā, he is told to speak of it now. If the matter is known before the pavāraṇā and the person after, or the person before and the matter after, it is proper to speak of it; if both are known before and one reopens it once the pavāraṇā is done, the reopening is a pācittiya (§239).",
+ "items": [
+  {
+   "text": "On the pavāraṇā day a bhikkhu has committed a thullaccaya. Some bhikkhus see it as a thullaccaya, some as a saṅghādisesa. Those who see it as a thullaccaya are to take that bhikkhu aside, have him act according to the rule, approach the Saṅgha and say: “The offence, friends, that this bhikkhu committed has been made amends for according to the rule. If it is suitable for the Saṅgha, the Saṅgha may do the pavāraṇā.”",
+   "pali": "yaṃ kho so, āvuso, bhikkhu āpattiṃ āpanno, sāssa yathādhammaṃ paṭikatā. Yadi saṅghassa pattakallaṃ, saṅgho pavāreyyā",
+   "paras": "238"
+  },
+  {
+   "text": "In short, the same where he has committed a thullaccaya and some see it as a thullaccaya, others as a pācittiya, a pāṭidesanīya, a dukkaṭa or a dubbhāsita: those who see it as a thullaccaya act in the same way.",
+   "pali": "ekacce bhikkhū thullaccayadiṭṭhino honti, ekacce bhikkhū dubbhāsitadiṭṭhino honti",
+   "paras": "238"
+  },
+  {
+   "text": "In short, he has committed a pācittiya … a pāṭidesanīya … a dukkaṭa … a dubbhāsita; as printed, some see it as a dubbhāsita, some as a saṅghādisesa, and those who see it as a dubbhāsita act in the same way.",
+   "pali": "Ekacce bhikkhū dubbhāsitadiṭṭhino honti, ekacce bhikkhū saṅghādisesadiṭṭhino honti",
+   "paras": "238"
+  },
+  {
+   "text": "He has committed a dubbhāsita; some see it as a dubbhāsita, others (in short) as a thullaccaya, a pācittiya, a pāṭidesanīya or a dukkaṭa: those who see it as a dubbhāsita act in the same way. The section closes: “The thullaccaya matter and so on is finished.”",
+   "pali": "Ye te, bhikkhave, bhikkhū dubbhāsitadiṭṭhino, tehi so, bhikkhave, bhikkhu ekamantaṃ apanetvā yathādhammaṃ kārāpetvā",
+   "paras": "238"
+  },
+  {
+   "text": "On the pavāraṇā day a bhikkhu declares in the midst of the Saṅgha: “This matter is known, not the person. If it is suitable for the Saṅgha, let the Saṅgha set the matter aside and do the pavāraṇā.” He is to be told: “The Blessed One, friend, has laid down the pavāraṇā for the pure. If the matter is known but not the person, speak of it right now.”",
+   "pali": "bhagavatā kho, āvuso, visuddhānaṃ pavāraṇā paññattā",
+   "paras": "239"
+  },
+  {
+   "text": "If he says the person is known, not the matter, and asks that the person be set aside: “The Blessed One, friend, has laid down the pavāraṇā for those in unity. … speak of it right now.” If he says both the matter and the person are known and asks that both be set aside: “The Blessed One has laid down the pavāraṇā for the pure and for those in unity. … speak of it right now.”",
+   "pali": "bhagavatā kho, āvuso, visuddhānañca samaggānañca pavāraṇā paññattā",
+   "paras": "239"
+  },
+  {
+   "text": "If before the pavāraṇā the matter is known and afterwards the person, it is proper to speak of it; if before the pavāraṇā the person is known and afterwards the matter, it is proper to speak of it. If before the pavāraṇā both the matter and the person are known, and one reopens it once the pavāraṇā has been done, for the reopening, a pācittiya. The section closes: “Setting aside a matter and so on is finished.”",
+   "pali": "taṃ ce katāya pavāraṇāya ukkoṭeti, ukkoṭanakaṃ pācittiyanti",
+   "paras": "239"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Known before the pavāraṇā",
+   "Ruling"
+  ],
+  "rows": [
+   {
+    "label": "Matter, then person",
+    "cells": [
+     {
+      "text": "the matter before, the person after"
+     },
+     {
+      "text": "proper to speak of it",
+      "pali": "kallaṃ vacanāya"
+     }
+    ]
+   },
+   {
+    "label": "Person, then matter",
+    "cells": [
+     {
+      "text": "the person before, the matter after"
+     },
+     {
+      "text": "proper to speak of it",
+      "pali": "kallaṃ vacanāya"
+     }
+    ]
+   },
+   {
+    "label": "Both",
+    "cells": [
+     {
+      "text": "matter and person both before; reopened once the pavāraṇā is done"
+     },
+     {
+      "text": "pācittiya for the reopening",
+      "pali": "ukkoṭanakaṃ pācittiyanti"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Disputed offence",
+   "text": "An offence on the pavāraṇā day, and the bhikkhus see it as different offences (§238)."
+  },
+  {
+   "step": "Amends aside",
+   "text": "Those who see it as a thullaccaya (in the last case, a dubbhāsita) take him aside and have him act according to the rule (§238).",
+   "pali": "ekamantaṃ apanetvā yathādhammaṃ kārāpetvā"
+  },
+  {
+   "step": "Tell the Saṅgha",
+   "text": "The offence is made amends for; the Saṅgha may do the pavāraṇā (§238)."
+  },
+  {
+   "step": "Set aside?",
+   "text": "One asks to set aside a matter, a person or both (§239).",
+   "pali": "vatthuṃ ṭhapetvā saṅgho pavāreyyā"
+  },
+  {
+   "step": "Speak now",
+   "text": "He is told the pavāraṇā is for the pure and those in unity: speak of it now (§239).",
+   "pali": "idāneva naṃ vadehī"
+  },
+  {
+   "step": "Reopening",
+   "text": "Matter and person both known before the pavāraṇā, reopened after it: pācittiya (§239)."
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "thullaccayadiṭṭhi",
+   "meaning": "seeing (an offence) as a thullaccaya"
+  },
+  {
+   "pali": "ekamantaṃ",
+   "meaning": "aside"
+  },
+  {
+   "pali": "apanetvā",
+   "meaning": "having taken away"
+  },
+  {
+   "pali": "yathādhammaṃ",
+   "meaning": "according to the rule"
+  },
+  {
+   "pali": "paṭikata",
+   "meaning": "remedied; made amends for"
+  },
+  {
+   "pali": "vatthu",
+   "meaning": "matter; case"
+  },
+  {
+   "pali": "puggala",
+   "meaning": "person"
+  },
+  {
+   "pali": "paññāyati",
+   "meaning": "is known; is evident"
+  },
+  {
+   "pali": "visuddha",
+   "meaning": "pure"
+  },
+  {
+   "pali": "samagga",
+   "meaning": "in unity"
+  },
+  {
+   "pali": "kalla",
+   "meaning": "proper"
+  },
+  {
+   "pali": "ukkoṭeti",
+   "meaning": "reopens (a settled matter)"
+  },
+  {
+   "pali": "ukkoṭanaka",
+   "meaning": "consisting in reopening"
+  },
+  {
+   "pali": "pācittiya",
+   "meaning": "offence requiring confession"
+  }
+ ],
+ "inShort": "Where the bhikkhus differ on which offence one of them committed on the pavāraṇā day, those who see it as a thullaccaya (in the last case, a dubbhāsita) have him make amends aside and tell the Saṅgha it may do the pavāraṇā. One who asks that a matter or a person be set aside is told to speak of it now; where only the matter or only the person was known before the pavāraṇā it is proper to speak of it, but reopening what was wholly known before it, matter and person, once the pavāraṇā is done is a pācittiya."
+}

@@ -1,0 +1,197 @@
+{
+ "id": "6-g7",
+ "book": "mv",
+ "page": 6,
+ "section": "g7",
+ "paras": [
+  "223",
+  "225"
+ ],
+ "title": "129. Vaggāvaggasaññīpannarasakaṃ",
+ "titleEnglish": "Fifteen cases: perceiving the group, in doubt, with scruples",
+ "reviewed": true,
+ "mainIdea": "Three more sets of fifteen, in the frame of the fifteen without offence, but now the resident bhikkhus know that other resident bhikkhus have not come. In the first they are an incomplete group perceiving themselves as incomplete (§223); in the second they are in doubt whether it is allowable for them to invite (§224); in the third, overcome by scruples, they think it is allowable (§225). In each set the rulings on those who arrive are as before, and those who have invited have an offence of dukkaṭa. Each set writes out only the three cases while the pavāraṇā is being made and gives the others in short.",
+ "items": [
+  {
+   "text": "Many resident bhikkhus, five or more, assemble on the pavāraṇā day. They know that there are other resident bhikkhus who have not come. Perceiving it as Dhamma and as Vinaya, being an incomplete group and perceiving themselves as incomplete (vaggasaññino), they invite.",
+   "pali": "Te dhammasaññino vinayasaññino vaggā vaggasaññino pavārenti",
+   "paras": "223"
+  },
+  {
+   "text": "While the pavāraṇā is being made, more arrive: those bhikkhus are to invite again; for those who have invited, an offence of dukkaṭa. Equal in number, or fewer: those who have invited have invited well, the rest are to invite; a dukkaṭa for those who have invited.",
+   "pali": "Pavāritānaṃ āpatti dukkaṭassa",
+   "paras": "223"
+  },
+  {
+   "text": "The rest in short: when it has just been made …, with the assembly not risen …, part risen …, all risen, others arrive, more … equal … fewer. The ruling printed at the end: those who have invited have invited well; invitation is to be made in their presence; a dukkaṭa for those who have invited. The set closes: “The fifteen on an incomplete group perceiving itself as incomplete is finished.”",
+   "pali": "Vaggāvaggasaññīpannarasakaṃ niṭṭhitaṃ",
+   "paras": "223"
+  },
+  {
+   "text": "Again they know that others have not come; thinking “Is it allowable for us to invite, or is it not?”, in doubt (vematikā), they invite.",
+   "pali": "kappati nu kho amhākaṃ pavāretuṃ, na nu kho kappatī’’ti vematikā pavārenti",
+   "paras": "224"
+  },
+  {
+   "text": "While it is being made, more, equal or fewer arrive: the same three rulings; in each, a dukkaṭa for those who have invited. The other cases in short, as in §223, ending: invitation is to be made in their presence; a dukkaṭa for those who have invited. The set closes: “The fifteen on those in doubt is finished.”",
+   "pali": "Vematikapannarasakaṃ niṭṭhitaṃ",
+   "paras": "224"
+  },
+  {
+   "text": "Again they know that others have not come; thinking “It is indeed allowable for us to invite; it is not unallowable for us”, overcome by scruples (kukkuccapakatā), they invite.",
+   "pali": "kappateva amhākaṃ pavāretuṃ, nāmhākaṃ na kappatī’’ti kukkuccapakatā pavārenti",
+   "paras": "225"
+  },
+  {
+   "text": "While it is being made, more, equal or fewer arrive: the same three rulings, a dukkaṭa for those who have invited in each; the other cases in short, ending as in §223–224. The set closes: “The fifteen on those overcome by scruples is finished.”",
+   "pali": "Kukkuccapakatapannarasakaṃ niṭṭhitaṃ",
+   "paras": "225"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Set",
+   "The residents",
+   "How they invite",
+   "For those who have invited"
+  ],
+  "rows": [
+   {
+    "label": "§223",
+    "cells": [
+     {
+      "text": "incomplete group, perceiving it as incomplete",
+      "pali": "Vaggāvaggasaññīpannarasakaṃ"
+     },
+     {
+      "text": "know others have not come"
+     },
+     {
+      "text": "as an incomplete group perceiving itself incomplete",
+      "pali": "vaggā vaggasaññino"
+     },
+     {
+      "text": "dukkaṭa",
+      "pali": "āpatti dukkaṭassa"
+     }
+    ]
+   },
+   {
+    "label": "§224",
+    "cells": [
+     {
+      "text": "in doubt",
+      "pali": "Vematikapannarasakaṃ"
+     },
+     {
+      "text": "know others have not come"
+     },
+     {
+      "text": "in doubt whether it is allowable",
+      "pali": "vematikā pavārenti"
+     },
+     {
+      "text": "dukkaṭa",
+      "pali": "āpatti dukkaṭassa"
+     }
+    ]
+   },
+   {
+    "label": "§225",
+    "cells": [
+     {
+      "text": "overcome by scruples",
+      "pali": "Kukkuccapakatapannarasakaṃ"
+     },
+     {
+      "text": "know others have not come"
+     },
+     {
+      "text": "overcome by scruples, thinking it allowable",
+      "pali": "kukkuccapakatā pavārenti"
+     },
+     {
+      "text": "dukkaṭa",
+      "pali": "āpatti dukkaṭassa"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Knowing",
+   "text": "The residents now know that others have not come (§223).",
+   "pali": "Te jānanti ‘‘atthaññe āvāsikā bhikkhū anāgatā’’ti"
+  },
+  {
+   "step": "Three states",
+   "text": "Perceiving the group as incomplete (§223), in doubt (§224), overcome by scruples (§225)."
+  },
+  {
+   "step": "Same rulings",
+   "text": "More arrive: invite again; equal or fewer: invited well, the rest to invite or invitation made in their presence."
+  },
+  {
+   "step": "Written out",
+   "text": "Only the three cases while the pavāraṇā is being made are written out; the rest in short.",
+   "pali": "Tehi pavāritamatte…pe… avuṭṭhitāya parisāya"
+  },
+  {
+   "step": "Dukkaṭa",
+   "text": "In every set, a dukkaṭa for those who have invited.",
+   "pali": "Pavāritānaṃ āpatti dukkaṭassa"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "jānāti",
+   "meaning": "knows"
+  },
+  {
+   "pali": "anāgata",
+   "meaning": "not come; not arrived"
+  },
+  {
+   "pali": "vaggasaññī",
+   "meaning": "perceiving (the community) as not all present, incomplete"
+  },
+  {
+   "pali": "kappati",
+   "meaning": "is allowable; is proper"
+  },
+  {
+   "pali": "vematika",
+   "meaning": "in doubt; uncertain"
+  },
+  {
+   "pali": "kukkuccapakata",
+   "meaning": "overcome by scruples; afflicted with anxiety"
+  },
+  {
+   "pali": "pavāreti",
+   "meaning": "invites; does the pavāraṇā"
+  },
+  {
+   "pali": "pavāretabba",
+   "meaning": "to be invited; (impersonal) invitation is to be made"
+  },
+  {
+   "pali": "pavārita",
+   "meaning": "invited; who has done the pavāraṇā"
+  },
+  {
+   "pali": "suppavārita",
+   "meaning": "well invited; properly done (of the pavāraṇā)"
+  },
+  {
+   "pali": "avasesa",
+   "meaning": "remaining; the rest"
+  },
+  {
+   "pali": "dukkaṭa",
+   "meaning": "class of Vinaya offence; wrong-doing"
+  }
+ ],
+ "inShort": "Where the residents know that others have not come and still invite, perceiving their group as incomplete, or in doubt whether it is allowable, or overcome by scruples, the rulings on those who arrive are those of the fifteen without offence, but those who have invited have a dukkaṭa. Each set writes out three cases and gives the other twelve in short."
+}

@@ -1,0 +1,98 @@
+{
+ "id": "5-g4",
+ "book": "mv",
+ "page": 5,
+ "section": "g4",
+ "paras": ["193", "194"],
+ "title": "110. Pañcannaṃ appahitepi anujānanā",
+ "titleEnglish": "Going though not sent for: a sick bhikkhu or bhikkhunī",
+ "reviewed": true,
+ "mainIdea": "A sick bhikkhu sends for the bhikkhus, and the Blessed One allows going on seven-day business for five, a bhikkhu, a bhikkhunī, a sikkhamānā, a sāmaṇera and a sāmaṇerī, even when not sent for, how much more when sent for; the return is to be made within seven days (§193). The cases are given for a bhikkhu: illness, dissatisfaction, worry, a wrong view, a heavy offence deserving parivāsa, being sent back to the beginning, mānatta, abbhāna, an act the Saṅgha wishes to do against him or has done (§193); then for a bhikkhunī, the same but for parivāsa, and with only taking trouble as the purpose for her mānatta, being sent back and abbhāna (§194). Each case names the purpose for which one goes.",
+ "items": [
+  {
+   "text": "A certain bhikkhu is ill and sends a messenger: “I am ill; let the bhikkhus come; I wish the bhikkhus to come.” “I allow, bhikkhus, going on seven-day business for five even when not sent for, how much more when sent for”: a bhikkhu, a bhikkhunī, a sikkhamānā, a sāmaṇera, a sāmaṇerī. The return is to be made within seven days.",
+   "pali": "Anujānāmi, bhikkhave, pañcannaṃ sattāhakaraṇīyena appahitepi gantuṃ, pageva pahite",
+   "paras": "193"
+  },
+  {
+   "text": "A bhikkhu is ill and sends a messenger: one may go on seven-day business, even when not sent for, how much more when sent for, thinking: “I will look for food for the sick, or food for the nurse, or medicine for the sick; or I will ask after him, or attend on him.” The return is to be made within seven days.",
+   "pali": "gilānabhattaṃ vā pariyesissāmi, gilānupaṭṭhākabhattaṃ vā pariyesissāmi, gilānabhesajjaṃ vā pariyesissāmi",
+   "paras": "193"
+  },
+  {
+   "text": "Dissatisfaction has arisen in a bhikkhu: one may go, thinking: “I will take the dissatisfied one away, or have him taken away, or give him a talk on the Dhamma.”",
+   "pali": "anabhirataṃ vūpakāsessāmi vā, vūpakāsāpessāmi vā, dhammakathaṃ vāssa karissāmī",
+   "paras": "193"
+  },
+  {
+   "text": "Worry (kukkucca) has arisen in a bhikkhu: “I will dispel the worry, or have it dispelled, or give him a talk on the Dhamma.” A wrong view has arisen in him: “I will separate him from the view, or have him separated, or give him a talk on the Dhamma.”",
+   "pali": "diṭṭhigataṃ vivecessāmi vā, vivecāpessāmi vā",
+   "paras": "193"
+  },
+  {
+   "text": "A bhikkhu has committed a heavy offence and deserves parivāsa: “I will take trouble over the giving of parivāsa, or make the announcement, or be one who completes the group.” The same for one who deserves being sent back to the beginning (mūlāya paṭikassana), one who deserves mānatta, and one who deserves abbhāna.",
+   "pali": "parivāsadānaṃ ussukkaṃ karissāmi vā, anussāvessāmi vā, gaṇapūrako vā bhavissāmī",
+   "paras": "193"
+  },
+  {
+   "text": "The Saṅgha wishes to do an act against a bhikkhu: a tajjanīya, niyassa, pabbājanīya, paṭisāraṇīya or ukkhepanīya act. One may go, thinking: “How might the Saṅgha not do the act, or change it to a lighter one?”",
+   "pali": "kinti nu kho saṅgho kammaṃ na kareyya, lahukāya vā pariṇāmeyyā",
+   "paras": "193"
+  },
+  {
+   "text": "Or the Saṅgha has done such an act against him: one may go, thinking: “How might he conduct himself properly, be subdued (lomaṃ pāteyya), behave so as to get clear, and the Saṅgha revoke that act?” Each time the return is to be made within seven days.",
+   "pali": "kinti nu kho sammā vatteyya, lomaṃ pāteyya, netthāraṃ vatteyya, saṅgho taṃ kammaṃ paṭippassambheyyā",
+   "paras": "193"
+  },
+  {
+   "text": "A bhikkhunī is ill and sends a messenger: “I am ill; let the venerables come; I wish the venerables to come.” One may go on seven-day business, even when not sent for, how much more when sent for, with the same purposes as for a sick bhikkhu. The same for dissatisfaction, worry and a wrong view arisen in her, with the same purposes.",
+   "pali": "ahañhi gilānā, āgacchantu ayyā, icchāmi ayyānaṃ āgatanti",
+   "paras": "194"
+  },
+  {
+   "text": "A bhikkhunī has committed a heavy offence and deserves mānatta: one may go, thinking only: “I will take trouble over the giving of mānatta.” The same for one who deserves being sent back to the beginning, and one who deserves abbhāna.",
+   "pali": "ahañhi garudhammaṃ ajjhāpannā mānattārahā",
+   "paras": "194"
+  },
+  {
+   "text": "The Saṅgha wishes to do an act against a bhikkhunī, or has done one: the same five acts and the same purposes as for a bhikkhu. Each time the return is to be made within seven days.",
+   "pali": "Kataṃ vā panassā hoti saṅghena kammaṃ",
+   "paras": "194"
+  }
+ ],
+ "compare": {
+  "columns": ["A bhikkhu (§193)", "A bhikkhunī (§194)"],
+  "rows": [
+   {"label": "ill; dissatisfied; worried; a wrong view", "cells": [{"text": "food, medicine, care; remove, dispel, separate, or a Dhamma talk"}, {"text": "the same"}]},
+   {"label": "parivāsa", "cells": [{"text": "take trouble, announce, complete the group", "pali": "garudhammaṃ ajjhāpanno hoti parivāsāraho"}, {"text": "not printed"}]},
+   {"label": "sent back to the beginning", "cells": [{"text": "take trouble, announce, complete the group"}, {"text": "take trouble only", "pali": "mūlāya paṭikassanaṃ ussukkaṃ karissāmī"}]},
+   {"label": "mānatta", "cells": [{"text": "take trouble, announce, complete the group"}, {"text": "take trouble only", "pali": "mānattadānaṃ ussukkaṃ karissāmī"}]},
+   {"label": "abbhāna", "cells": [{"text": "take trouble, announce, complete the group"}, {"text": "take trouble only", "pali": "abbhānaṃ ussukkaṃ karissāmī"}]},
+   {"label": "an act to be done; an act done", "cells": [{"text": "that it not be done or be lighter; that it be revoked"}, {"text": "the same"}]}
+  ]
+ },
+ "flow": [
+  {"step": "A sick bhikkhu", "text": "He sends for the bhikkhus (§193).", "pali": "ahañhi gilāno, āgacchantu bhikkhū"},
+  {"step": "Allowance", "text": "For five, even when not sent for (§193).", "pali": "imesaṃ pañcannaṃ sattāhakaraṇīyena appahitepi gantuṃ"},
+  {"step": "A bhikkhu's cases", "text": "Illness, dissatisfaction, worry, wrong view, parivāsa and the rest, acts (§193).", "pali": "bhikkhussa anabhirati uppannā hoti"},
+  {"step": "A bhikkhunī's cases", "text": "The same, with only taking trouble over her mānatta, sending back or abbhāna (§194).", "pali": "bhikkhunī abbhānārahā hoti"},
+  {"step": "Return", "text": "Within seven days each time (§193–194).", "pali": "Sattāhaṃ sannivatto kātabbo"}
+ ],
+ "glossary": [
+  {"pali": "appahita", "meaning": "not sent for"},
+  {"pali": "gilānupaṭṭhākabhatta", "meaning": "food for the one nursing the sick"},
+  {"pali": "anabhirati", "meaning": "dissatisfaction"},
+  {"pali": "vūpakāseti", "meaning": "takes away; removes"},
+  {"pali": "vinodeti", "meaning": "dispels"},
+  {"pali": "diṭṭhigata", "meaning": "wrong view"},
+  {"pali": "viveceti", "meaning": "separates; dissuades (from)"},
+  {"pali": "garudhamma", "meaning": "heavy offence"},
+  {"pali": "parivāsāraha", "meaning": "deserving parivāsa"},
+  {"pali": "ussukka", "meaning": "effort; taking trouble"},
+  {"pali": "gaṇapūraka", "meaning": "one who completes the quorum"},
+  {"pali": "abbhāna", "meaning": "reinstatement"},
+  {"pali": "netthāra", "meaning": "getting clear; acquittance"},
+  {"pali": "paṭippassambheti", "meaning": "revokes"}
+ ],
+ "inShort": "For a bhikkhu, bhikkhunī, sikkhamānā, sāmaṇera or sāmaṇerī, one may go on seven-day business even when not sent for, returning within seven days. For a bhikkhu: to help him when ill, dissatisfied, worried or holding a wrong view, to help with his parivāsa, being sent back, mānatta or abbhāna, and over an act of the Saṅgha against him. For a bhikkhunī the same, with no parivāsa and only taking trouble over her mānatta, sending back or abbhāna."
+}

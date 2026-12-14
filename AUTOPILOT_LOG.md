@@ -3456,3 +3456,47 @@ upajjhāyena), CST-226 (§126 “kileso” for kilāso), CST-227 (§142 “maya�
 **For the owner.** Nothing to decide.
 
 **Next.** `mv`, guides, part 3: pages 5–7 (30 guides).
+
+## 2026-12-14 — Mahāvagga (`mv`): guides, part 3 (pages 5–7)
+
+**Sources.** tipitaka-xml 0e45bf8, tipitaka.lk aa811db, pitaka.lk-archive 59271ad (as the last run); the data of bhi
+1–15, pct 1–12, prj 1–22, cv 1–14 and mv 1–12 regenerated at the start: **no change**.
+
+**Built.** 30 guides: page 5 g1–g8 (the Vassūpanāyikakkhandhaka, §184–208), page 6 g1–g15 (the Pavāraṇākkhandhaka,
+§209–241, the three sets of fifteen each a guide, worded as page 4's), page 7 g1–g7 (the Cammakkhandhaka, §242–259);
+79 of the book's 144. Drafted by six agents (5 g1–g4; 5 g5–g8; 6 g1–g5; 6 g6–g10; 6 g11–g15; 7 g1–g7; private scratch
+directories), every file passing `bd_vin.py checkfile`; reviewed by four fresh agents (`docs/REVIEW_BRIEF.md`; about 55
+changes). Reviewers' changes in short: page 5 g4 the bhikkhu's heavy offence named by the text's own steps (parivāsa,
+sending back, mānatta, abbhāna; not “rehabilitation”), lomaṃ pāteyya “be subdued”; g5 “how much more when sent for”,
+“worry”, “take trouble over”, bhaṇḍa “material”; g6 the village moving or splitting (§201) told apart from the “eseva
+antarāyo” cases; g7–g8 purimikā “the earlier (period)”. Page 6 g2 §211 an allowance to squat in the meantime (not a
+restriction); g3 the pavāraṇā “is to be given to another conveyor”; g4 the five-row now rests on §216's recollection,
+not §215; g5 the rule on one with an offence given as the bhikkhu's recollection, the obstruction clause only where
+the text has it; g9 the dukkaṭa is for inviting without searching; g11 “normally” removed; g12 the four silencing cases
+(§237) all of a suspender foolish and unable to answer, whatever his conduct; g13 §239's three cases as printed (only
+both matter and person known before, reopened after: pācittiya); g15 the two cases examined. Page 7 g1 the teaching
+named by its four items (the text does not say “truths”); g2 the verse's “phassā ca kevalā / iṭṭhā dhammā aniṭṭhā ca”;
+g3 §248's rebuke as CST prints it (“agāravā appatissā”, the drafter had reversed it); g4 §252 only the offences printed
+(climbing a cow's back dukkaṭa, touching its genitals with lustful mind thullaccaya, killing a heifer “dealt with
+according to the rule”; none named for the horns, ears, neck or tail); g6 Ānanda prepares the lodging in the Blessed
+One's dwelling (his own inference), the grass names left in Pāli; g7 mahāsālā not a place name, “gone outside the
+boundary”.
+Read by the lead in the Pāli and settled: §248 (CST's main reading agāravā, the variant “sagāravā” in a note), §252,
+§237, §239 as the reviewers have them. Page 7 g7 keeps the title “157. Soṇakuṭikaṇṇavatthu” (CST's “158.
+Mahākaccānassa pañcavaraparidassanā” stands inside §257, not before a unit; `checkfile` takes the unit's heading).
+Left doubtful: page 5 §186 “āgame juṇhe” “at the coming bright fortnight”; §196–197 “vassaṃ pucchitukāmo”; page 6 §228
+nākāmā (page 4's reading kept); §233 pārivāsika left in Pāli; §238 the abridged run as printed; §240 vikkhitvā (DPD
+“having distracted”); page 7 §253 purisayuttaṃ hatthavaṭṭakaṃ as two things.
+
+**Checks.** Every file `bd_vin.py checkfile` ok; `bd_vin.py check mv` 0 problems. `check_site` BAD 0 (94 pages).
+`plant_test --pages=mv:5,mv:6,mv:7`: **32 of 32** caught. Playwright, page 6 with its last guide open at 1280 and 390 px: no
+horizontal overflow.
+
+**New source errors** (each counted in the XML): CST-231 (vin02m2 §247 “disvā upāhanā ārohitvā” for orohitvā),
+CST-232 (§202 “Anāpatti vassacchedassati.” twice), CST-233 (§225 “aññarasmiṃ”), CST-234 (the closing line after §226
+“Pañcavīsattikā”), CST-235 (heading “133. Sīmottantikapeyyālaṃ”, its closing line Sīmokkantika-). Not logged (unsure):
+§189 “na palujjatī” beside §191 “palujjatī”; §192's feminine “Sā ce” for builders of both sexes; §238's abridgement.
+
+**For the owner.** Nothing to decide.
+
+**Next.** `mv`, guides, part 4: pages 8–9 (25 guides).

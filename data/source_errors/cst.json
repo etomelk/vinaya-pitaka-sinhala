@@ -3909,6 +3909,91 @@
    "status": "waiting",
    "found": "2026-12-14",
    "reported": null
+  },
+  {
+   "id": "CST-231",
+   "book": "mv",
+   "cst": "247",
+   "file": "vin02m2.mul.xml",
+   "where": "Mahāvagga, Cammakkhandhaka §247 (page 7)",
+   "given": "disvā upāhanā ārohitvā",
+   "expected": "disvā upāhanā orohitvā",
+   "note": "Shown as given; noticed while drafting the page’s study guide. The lay follower takes his sandals off on seeing the Blessed One; the first “guṇaṅguṇūpāhanā ārohitvā” (putting them on) is right.",
+   "check": {
+    "count": 1,
+    "text": "disvā upāhanā ārohitvā"
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-232",
+   "book": "mv",
+   "cst": "202",
+   "file": "vin02m2.mul.xml",
+   "where": "Mahāvagga, Vassūpanāyikakkhandhaka §202 (page 5)",
+   "given": "Anāpatti vassacchedassati.",
+   "expected": "Anāpatti vassacchedassāti.",
+   "note": "Shown as given; noticed while drafting the page’s study guide. Twice, in the bhikkhunī cases; elsewhere in the section “vassacchedassāti”.",
+   "check": {
+    "count": 2,
+    "text": "Anāpatti vassacchedassati."
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-233",
+   "book": "mv",
+   "cst": "225",
+   "file": "vin02m2.mul.xml",
+   "where": "Mahāvagga, Pavāraṇākkhandhaka §225 (page 6)",
+   "given": "aññarasmiṃ āvāse",
+   "expected": "aññatarasmiṃ āvāse",
+   "note": "Shown as given; noticed while drafting the page’s study guide. The third case of the Kukkuccapakata set; every other case reads aññatarasmiṃ.",
+   "check": {
+    "count": 1,
+    "text": "aññarasmiṃ āvāse"
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-234",
+   "book": "mv",
+   "cst": "226",
+   "file": "vin02m2.mul.xml",
+   "where": "Mahāvagga, Pavāraṇākkhandhaka, closing line after §226 (page 6)",
+   "given": "Pañcavīsattikā niṭṭhitā.",
+   "expected": "Pañcavīsatikā niṭṭhitā.",
+   "note": "Shown as given; noticed while drafting the page’s study guide. The Uposathakkhandhaka's parallel closing line (§176) reads “Pañcavīsatikā”.",
+   "check": {
+    "count": 1,
+    "text": "Pañcavīsattikā niṭṭhitā."
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-235",
+   "book": "mv",
+   "cst": "227",
+   "file": "vin02m2.mul.xml",
+   "where": "Mahāvagga, Pavāraṇākkhandhaka, heading before §227 (page 6)",
+   "given": "133. Sīmottantikapeyyālaṃ",
+   "expected": "133. Sīmokkantikapeyyālaṃ",
+   "note": "Shown as given; noticed while drafting the page’s study guide. Its own closing line reads “Sīmokkantikapeyyālaṃ niṭṭhitaṃ”, as does the Uposathakkhandhaka's.",
+   "check": {
+    "count": 1,
+    "text": "133. Sīmottantikapeyyālaṃ"
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
   }
  ]
 }

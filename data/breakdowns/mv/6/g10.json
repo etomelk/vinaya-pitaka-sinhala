@@ -1,0 +1,188 @@
+{
+ "id": "6-g10",
+ "book": "mv",
+ "page": 6,
+ "section": "g10",
+ "paras": [
+  "231",
+  "233"
+ ],
+ "title": "137. Na gantabbavāro",
+ "titleEnglish": "Where not to go and where to go on the pavāraṇā day, and persons to be avoided",
+ "reviewed": true,
+ "mainIdea": "On the pavāraṇā day one is not to go from a residence or non-residence with bhikkhus to one without bhikkhus, or to one with bhikkhus of another communion, except with the Saṅgha or in case of danger (§231); one may go to a place with bhikkhus of the same communion that one knows one can reach that very day (§232). The pavāraṇā is not to be made in an assembly where certain persons are seated: for most, a dukkaṭa; for the three kinds of suspended bhikkhu, whoever invites is to be dealt with according to the rule. The pavāraṇā is not to be made by giving a pārivāsika pavāraṇā, nor on a day that is not the pavāraṇā, with their exceptions (§233). The second recitation section ends.",
+ "items": [
+  {
+   "text": "On the pavāraṇā day, bhikkhus, from a residence with bhikkhus one is not to go to a residence without bhikkhus, except with the Saṅgha, except in case of danger. Likewise not to a non-residence (anāvāsa) without bhikkhus, nor to a residence or non-residence without bhikkhus.",
+   "pali": "Na, bhikkhave, tadahu pavāraṇāya sabhikkhukā āvāsā abhikkhuko āvāso gantabbo, aññatra saṅghena, aññatra antarāyā",
+   "paras": "231"
+  },
+  {
+   "text": "The same three from a non-residence with bhikkhus, and from a residence or non-residence with bhikkhus: nine rulings in all, each written out.",
+   "pali": "sabhikkhukā āvāsā vā anāvāsā vā abhikkhuko āvāso gantabbo",
+   "paras": "231"
+  },
+  {
+   "text": "Nine more: from the same three places with bhikkhus, one is not to go to a residence, a non-residence, or either, with bhikkhus, where the bhikkhus are of another communion, except with the Saṅgha, except in case of danger. The section closes: “The section on where not to go is finished.”",
+   "pali": "yatthassu bhikkhū nānāsaṃvāsakā, aññatra saṅghena, aññatra antarāyā",
+   "paras": "231"
+  },
+  {
+   "text": "On the pavāraṇā day one may go from a residence with bhikkhus to a residence with bhikkhus where the bhikkhus are of the same communion, one which one would know: “I can go there this very day.” Likewise to a non-residence, or to either, with bhikkhus; and the same from a non-residence, and from a residence or non-residence, with bhikkhus: given in short. The section closes: “The section on where to go is finished.”",
+   "pali": "yatthassu bhikkhū samānasaṃvāsakā, yaṃ jaññā ‘‘sakkomi ajjeva gantu’’nti",
+   "paras": "232"
+  },
+  {
+   "text": "The pavāraṇā is not to be made in an assembly where a bhikkhunī is seated; whoever invites: dukkaṭa. Nor where a sikkhamānā, a sāmaṇera, a sāmaṇerī, one who has renounced the training, or one who has committed an extreme offence (antimavatthu) is seated: dukkaṭa.",
+   "pali": "Na, bhikkhave, bhikkhuniyā nisinnaparisāya pavāretabbaṃ. Yo pavāreyya, āpatti dukkaṭassa",
+   "paras": "233"
+  },
+  {
+   "text": "Nor where one suspended for not seeing an offence, suspended for not making amends for an offence, or suspended for not giving up a bad view is seated: whoever invites is to be dealt with according to the rule (yathādhammo).",
+   "pali": "Yo pavāreyya, yathādhammo kāretabbo",
+   "paras": "233"
+  },
+  {
+   "text": "Nor where a paṇḍaka, one living in communion by theft (theyyasaṃvāsaka), one who has gone over to the sectarians, an animal, a matricide, a patricide, a killer of an arahant, a corrupter of a bhikkhunī, a schismatic, one who has shed blood (lohituppādaka), or one with the characteristics of both sexes (ubhatobyañjanaka) is seated: dukkaṭa.",
+   "pali": "na ubhatobyañjanakassa nisinnaparisāya pavāretabbaṃ",
+   "paras": "233"
+  },
+  {
+   "text": "The pavāraṇā is not to be made by giving a pārivāsika pavāraṇā, except when the assembly has not risen. Nor is the pavāraṇā to be made on a day that is not the pavāraṇā (appavāraṇāya), except for the concord of the Saṅgha. The section closes: “The pointing out of persons to be avoided is finished. The second recitation section is finished.”",
+   "pali": "Na ca, bhikkhave, appavāraṇāya pavāretabbaṃ",
+   "paras": "233"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Seated in the assembly",
+   "Whoever invites"
+  ],
+  "rows": [
+   {
+    "label": "§233 (1)",
+    "cells": [
+     {
+      "text": "a bhikkhunī, sikkhamānā, sāmaṇera, sāmaṇerī; one who has renounced the training; one who has committed an extreme offence",
+      "pali": "na antimavatthuṃ ajjhāpannakassa"
+     },
+     {
+      "text": "dukkaṭa",
+      "pali": "āpatti dukkaṭassa"
+     }
+    ]
+   },
+   {
+    "label": "§233 (2)",
+    "cells": [
+     {
+      "text": "one suspended for not seeing an offence, for not making amends, or for not giving up a bad view",
+      "pali": "na pāpikāya diṭṭhiyā appaṭinissagge ukkhittakassa"
+     },
+     {
+      "text": "to be dealt with according to the rule",
+      "pali": "yathādhammo kāretabbo"
+     }
+    ]
+   },
+   {
+    "label": "§233 (3)",
+    "cells": [
+     {
+      "text": "a paṇḍaka, theyyasaṃvāsaka, one gone over to the sectarians, an animal, matricide, patricide, killer of an arahant, corrupter of a bhikkhunī, schismatic, lohituppādaka, ubhatobyañjanaka",
+      "pali": "Na paṇḍakassa nisinnaparisāya"
+     },
+     {
+      "text": "dukkaṭa",
+      "pali": "āpatti dukkaṭassa"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Not to go",
+   "text": "Not to a place without bhikkhus, or with bhikkhus of another communion, except with the Saṅgha or in danger (§231).",
+   "pali": "aññatra saṅghena, aññatra antarāyā"
+  },
+  {
+   "step": "To go",
+   "text": "To a place with bhikkhus of the same communion one can reach that very day (§232).",
+   "pali": "yaṃ jaññā ‘‘sakkomi ajjeva gantu’’nti"
+  },
+  {
+   "step": "Persons excluded",
+   "text": "Not to make the pavāraṇā with certain persons seated in the assembly (§233).",
+   "pali": "nisinnaparisāya pavāretabbaṃ"
+  },
+  {
+   "step": "Two more limits",
+   "text": "No pavāraṇā by giving a pārivāsika pavāraṇā, none on a day that is not the pavāraṇā, with their exceptions (§233).",
+   "pali": "pārivāsikapavāraṇādānena pavāretabbaṃ"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "sabhikkhuka",
+   "meaning": "with bhikkhus"
+  },
+  {
+   "pali": "abhikkhuka",
+   "meaning": "without bhikkhus"
+  },
+  {
+   "pali": "anāvāsa",
+   "meaning": "non-residence"
+  },
+  {
+   "pali": "antarāya",
+   "meaning": "danger; obstacle"
+  },
+  {
+   "pali": "gantabba",
+   "meaning": "to be gone to"
+  },
+  {
+   "pali": "nānāsaṃvāsaka",
+   "meaning": "belonging to another communion"
+  },
+  {
+   "pali": "samānasaṃvāsaka",
+   "meaning": "belonging to the same communion"
+  },
+  {
+   "pali": "nisinnaparisa",
+   "meaning": "(an assembly) where one is seated"
+  },
+  {
+   "pali": "paccakkhātaka",
+   "meaning": "one who has renounced (the training)"
+  },
+  {
+   "pali": "antimavatthu",
+   "meaning": "extreme offence"
+  },
+  {
+   "pali": "ukkhittaka",
+   "meaning": "suspended (bhikkhu)"
+  },
+  {
+   "pali": "theyyasaṃvāsaka",
+   "meaning": "one living in communion by theft"
+  },
+  {
+   "pali": "ubhatobyañjanaka",
+   "meaning": "having the characteristics of both sexes"
+  },
+  {
+   "pali": "appavāraṇā",
+   "meaning": "not the day of the pavāraṇā"
+  },
+  {
+   "pali": "saṅghasāmaggī",
+   "meaning": "concord within the Saṅgha"
+  }
+ ],
+ "inShort": "On the pavāraṇā day one is not to leave bhikkhus for a place without them, or with bhikkhus of another communion, except with the Saṅgha or in danger; one may go where bhikkhus of the same communion are, if one knows one can get there that day. The pavāraṇā is not made with excluded persons seated: a dukkaṭa, or for the suspended, dealt with according to the rule. It is not made by giving a pārivāsika pavāraṇā or on a day that is not the pavāraṇā, with their exceptions."
+}

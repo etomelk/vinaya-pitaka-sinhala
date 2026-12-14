@@ -1,0 +1,177 @@
+{
+ "id": "6-g5",
+ "book": "mv",
+ "page": 6,
+ "section": "g5",
+ "paras": [
+  "219",
+  "221"
+ ],
+ "title": "125. Āpattipaṭikammavidhi",
+ "titleEnglish": "Making amends for an offence, and an offence all share",
+ "reviewed": true,
+ "mainIdea": "As a bhikkhu recalls, the Blessed One has laid down that the pavāraṇā is not to be done by one with an offence. A bhikkhu who has an offence on the pavāraṇā day confesses it to one bhikkhu; one in doubt says he will make amends when he is free of doubt (§219); one who remembers an offence, or is in doubt, while inviting tells the bhikkhu next to him (§220); having said so, the one in doubt and the one who remembers invite, and the pavāraṇā is not to be obstructed on that account. Where the whole Saṅgha has a shared offence, a bhikkhu is sent to make amends elsewhere, or the Saṅgha is informed and the pavāraṇā done; where the whole Saṅgha is in doubt, the Saṅgha is informed and the pavāraṇā done (§221).",
+ "items": [
+  {
+   "text": "A bhikkhu has committed an offence on the pavāraṇā day and remembers that the Blessed One has laid down that the pavāraṇā is not to be done by one with an offence. Ruling: he goes to one bhikkhu, arranges the upper robe over one shoulder, squats, raises the joined hands and says: “I, friend, have committed such-and-such an offence; I confess it.” The other is to say: “Do you see it?” “Yes, I see it.” “You should restrain yourself in future.”",
+   "pali": "ahaṃ, āvuso, itthannāmaṃ āpattiṃ āpanno, taṃ paṭidesemī",
+   "paras": "219"
+  },
+  {
+   "text": "A bhikkhu in doubt about an offence on the pavāraṇā day says to one bhikkhu, in the same posture: “I, friend, am in doubt about such-and-such an offence; when I am free of doubt, I will make amends for it.” Having said this, he is to invite; the pavāraṇā is not to be obstructed on that account.",
+   "pali": "yadā nibbematiko bhavissāmi tadā taṃ āpattiṃ paṭikarissāmī’’ti vatvā pavāretabbaṃ",
+   "paras": "219"
+  },
+  {
+   "text": "A bhikkhu remembers an offence while inviting. Ruling: he says to the bhikkhu next to him, “I, friend, have committed such-and-such an offence. When I have risen from here, I will make amends for it”, and having said this he is to invite; the pavāraṇā is not to be obstructed on that account.",
+   "pali": "Ito vuṭṭhahitvā taṃ āpattiṃ paṭikarissāmī",
+   "paras": "220"
+  },
+  {
+   "text": "One in doubt about an offence while inviting says to the bhikkhu next to him that he will make amends when he is free of doubt; the same follows.",
+   "pali": "Idha pana, bhikkhave, bhikkhu pavārayamāno āpattiyā vematiko hoti",
+   "paras": "220"
+  },
+  {
+   "text": "On the pavāraṇā day the whole Saṅgha in a residence has committed a shared offence; the bhikkhus recall that the Blessed One has laid down that a shared offence is not to be confessed and not to be received.",
+   "pali": "na sabhāgā āpatti desetabbā, na sabhāgā āpatti paṭiggahetabbā",
+   "paras": "221"
+  },
+  {
+   "text": "Ruling: one bhikkhu is to be sent at once to a neighbouring residence: “Go, friend, make amends for that offence and come back; we will make amends for it in your presence.” If that fails, a competent and able bhikkhu informs the Saṅgha: the whole Saṅgha has committed a shared offence; when it sees another bhikkhu who is pure and without offence, it will make amends for that offence in his presence. Having said this, the pavāraṇā is to be done; it is not to be obstructed on that account.",
+   "pali": "Yadā aññaṃ bhikkhuṃ suddhaṃ anāpattikaṃ passissati tadā tassa santike taṃ āpattiṃ paṭikarissatī",
+   "paras": "221"
+  },
+  {
+   "text": "Where the whole Saṅgha is in doubt about a shared offence, a competent and able bhikkhu informs the Saṅgha that it will make amends when it is free of doubt, and the pavāraṇā is done. With this the first recitation section ends.",
+   "pali": "Ayaṃ sabbo saṅgho sabhāgāya āpattiyā vematiko",
+   "paras": "221"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Committed an offence",
+   "In doubt about it"
+  ],
+  "rows": [
+   {
+    "label": "on the pavāraṇā day (§219)",
+    "cells": [
+     {
+      "text": "confesses it to one bhikkhu",
+      "pali": "taṃ paṭidesemī"
+     },
+     {
+      "text": "will make amends when free of doubt"
+     }
+    ]
+   },
+   {
+    "label": "while inviting (§220)",
+    "cells": [
+     {
+      "text": "tells the bhikkhu next to him; amends after rising",
+      "pali": "Ito vuṭṭhahitvā"
+     },
+     {
+      "text": "tells the bhikkhu next to him; amends when free of doubt"
+     }
+    ]
+   },
+   {
+    "label": "the whole Saṅgha (§221)",
+    "cells": [
+     {
+      "text": "one sent to make amends; else the Saṅgha informed",
+      "pali": "gacchāvuso, taṃ āpattiṃ paṭikaritvā āgaccha"
+     },
+     {
+      "text": "the Saṅgha informed"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Confessing",
+   "text": "One with an offence on the pavāraṇā day confesses it to one bhikkhu (§219).",
+   "pali": "taṃ paṭidesemī"
+  },
+  {
+   "step": "In doubt",
+   "text": "One in doubt declares he will make amends later and invites (§219).",
+   "pali": "vatvā pavāretabbaṃ"
+  },
+  {
+   "step": "While inviting",
+   "text": "One who remembers an offence, or is in doubt, tells the bhikkhu next to him (§220).",
+   "pali": "Tena, bhikkhave, bhikkhunā sāmanto bhikkhu evamassa vacanīyo"
+  },
+  {
+   "step": "The whole Saṅgha",
+   "text": "One is sent to make amends elsewhere, or the Saṅgha is informed and invites (§221).",
+   "pali": "Ayaṃ sabbo saṅgho sabhāgaṃ āpattiṃ āpanno"
+  },
+  {
+   "step": "No obstruction",
+   "text": "Where one declares and then invites, the pavāraṇā is not to be obstructed on that account (§219–221).",
+   "pali": "na tveva tappaccayā pavāraṇāya antarāyo kātabbo"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "sāpattika",
+   "meaning": "having committed an offence"
+  },
+  {
+   "pali": "itthannāma",
+   "meaning": "such-and-such"
+  },
+  {
+   "pali": "paṭideseti",
+   "meaning": "confesses; acknowledges"
+  },
+  {
+   "pali": "āyati",
+   "meaning": "future"
+  },
+  {
+   "pali": "saṃvarati",
+   "meaning": "restrains"
+  },
+  {
+   "pali": "vematika",
+   "meaning": "in doubt; uncertain"
+  },
+  {
+   "pali": "nibbematika",
+   "meaning": "free of doubt"
+  },
+  {
+   "pali": "sāmanta",
+   "meaning": "next to; neighbouring"
+  },
+  {
+   "pali": "tappaccayā",
+   "meaning": "on that account"
+  },
+  {
+   "pali": "antarāya",
+   "meaning": "obstacle; obstruction"
+  },
+  {
+   "pali": "sabhāga",
+   "meaning": "shared; in common"
+  },
+  {
+   "pali": "sajjukaṃ",
+   "meaning": "at once"
+  },
+  {
+   "pali": "anāpattika",
+   "meaning": "without offence"
+  }
+ ],
+ "inShort": "A bhikkhu with an offence on the pavāraṇā day confesses it to one bhikkhu; one in doubt, or one who remembers an offence or doubts while inviting, says he will make amends and invites, and the pavāraṇā is never to be obstructed on that account. A whole Saṅgha with a shared offence sends a bhikkhu to a neighbouring residence to make amends, or, informed by a competent bhikkhu, invites; so too a whole Saṅgha in doubt about one."
+}

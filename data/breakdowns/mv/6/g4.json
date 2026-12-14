@@ -1,0 +1,197 @@
+{
+ "id": "6-g4",
+ "book": "mv",
+ "page": 6,
+ "section": "g4",
+ "paras": [
+  "216",
+  "218"
+ ],
+ "title": "124. Saṅghapavāraṇādippabhedā",
+ "titleEnglish": "The pavāraṇā by the saṅgha, by a group and by one",
+ "reviewed": true,
+ "mainIdea": "Four or three bhikkhus invite one another after a competent bhikkhu has informed them, each senior and junior saying the formula three times (§216); two invite one another without a motion (§217); one alone prepares the place and, if no one comes, determines “Today is my pavāraṇā”, with a dukkaṭa if he does not (§218). Where five, four, three or two live, the rest are not to invite, bringing the pavāraṇā of one, as a Saṅgha, by one another or by determining: each a dukkaṭa (§218).",
+ "items": [
+  {
+   "text": "Four bhikkhus live in a residence on the pavāraṇā day. The Blessed One has allowed five to invite as a Saṅgha, and they are four. “I allow, bhikkhus, four to invite one another.”",
+   "pali": "Anujānāmi, bhikkhave, catunnaṃ aññamaññaṃ pavāretuṃ",
+   "paras": "216"
+  },
+  {
+   "text": "A competent and able bhikkhu informs them: “Let the venerable ones hear me. Today is the pavāraṇā. If it is the right time for the venerable ones, let us invite one another.”",
+   "pali": "Suṇantu me āyasmanto. Ajja pavāraṇā. Yadāyasmantānaṃ pattakallaṃ, mayaṃ aññamaññaṃ pavāreyyāmā",
+   "paras": "216"
+  },
+  {
+   "text": "The senior, robe over one shoulder, squatting, with joined hands, says to them three times (the second in short): “Friends, I invite the venerable ones by what is seen, heard or suspected. Let the venerable ones speak to me out of compassion. Seeing, I will make amends.” The junior says the same three times, with “bhante”.",
+   "pali": "ahaṃ, āvuso, āyasmante pavāremi diṭṭhena vā sutena vā parisaṅkāya vā",
+   "paras": "216"
+  },
+  {
+   "text": "Three bhikkhus: “I allow, bhikkhus, three to invite one another”, with the same motion and the same words of the senior and the junior.",
+   "pali": "Anujānāmi, bhikkhave, tiṇṇaṃ aññamaññaṃ pavāretuṃ",
+   "paras": "216"
+  },
+  {
+   "text": "Two bhikkhus: “I allow, bhikkhus, two to invite one another.” The senior says three times to the junior, “Friend, I invite the venerable one … Let the venerable one speak to me out of compassion. Seeing, I will make amends”, and the junior to the senior, with “bhante”.",
+   "pali": "ahaṃ, āvuso, āyasmantaṃ pavāremi diṭṭhena vā sutena vā parisaṅkāya vā. Vadatu maṃ āyasmā anukampaṃ upādāya",
+   "paras": "217"
+  },
+  {
+   "text": "One bhikkhu alone on the pavāraṇā day asks how he is to invite. Ruling: he is to sweep the place where the bhikkhus come back to, an attendance hall, a pavilion or the root of a tree, set out drinking and washing water, lay out a seat, make a lamp and sit down.",
+   "pali": "upaṭṭhānasālāya vā maṇḍape vā rukkhamūle vā, so deso sammajjitvā",
+   "paras": "218"
+  },
+  {
+   "text": "If other bhikkhus come, he is to invite with them. If they do not, he is to determine: “Today is my pavāraṇā.” If he does not determine it, an offence of dukkaṭa.",
+   "pali": "no ce āgacchanti, ‘ajja me pavāraṇā’ti adhiṭṭhātabbaṃ. No ce adhiṭṭheyya, āpatti dukkaṭassa",
+   "paras": "218"
+  },
+  {
+   "text": "Where five live, four are not to invite as a Saṅgha bringing the pavāraṇā of one; where four live, three are not to invite one another bringing the pavāraṇā of one; where three live, two are not to invite one another bringing the pavāraṇā of one; where two live, one is not to determine it bringing the pavāraṇā of one. Each, if done, an offence of dukkaṭa.",
+   "pali": "Tatra, bhikkhave, yattha dve bhikkhū viharanti, na ekassa pavāraṇaṃ āharitvā ekena adhiṭṭhātabbaṃ. Adhiṭṭheyya ce, āpatti dukkaṭassāti",
+   "paras": "218"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Pavāraṇā allowed",
+   "Not to be done (dukkaṭa)"
+  ],
+  "rows": [
+   {
+    "label": "five",
+    "cells": [
+     {
+      "text": "invite as a Saṅgha, as the four recall it allowed",
+      "pali": "bhagavatā anuññātaṃ pañcannaṃ saṅghe pavāretunti"
+     },
+     {
+      "text": "four inviting as a Saṅgha, bringing the pavāraṇā of one"
+     }
+    ]
+   },
+   {
+    "label": "four",
+    "cells": [
+     {
+      "text": "invite one another, after informing them",
+      "pali": "catunnaṃ aññamaññaṃ pavāretuṃ"
+     },
+     {
+      "text": "three inviting one another, bringing the pavāraṇā of one"
+     }
+    ]
+   },
+   {
+    "label": "three",
+    "cells": [
+     {
+      "text": "invite one another, after informing them",
+      "pali": "tiṇṇaṃ aññamaññaṃ pavāretuṃ"
+     },
+     {
+      "text": "two inviting one another, bringing the pavāraṇā of one"
+     }
+    ]
+   },
+   {
+    "label": "two",
+    "cells": [
+     {
+      "text": "invite one another",
+      "pali": "dvinnaṃ aññamaññaṃ pavāretuṃ"
+     },
+     {
+      "text": "one determining it, bringing the pavāraṇā of one"
+     }
+    ]
+   },
+   {
+    "label": "one",
+    "cells": [
+     {
+      "text": "determining “today is my pavāraṇā”",
+      "pali": "ajja me pavāraṇā’ti adhiṭṭhātabbaṃ"
+     },
+     {
+      "text": "not determining it"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Four or three",
+   "text": "A competent bhikkhu informs them; they invite one another three times each (§216).",
+   "pali": "mayaṃ aññamaññaṃ pavāreyyāmā"
+  },
+  {
+   "step": "Two",
+   "text": "Senior and junior invite each other, with no motion (§217).",
+   "pali": "Anujānāmi, bhikkhave, dvinnaṃ aññamaññaṃ pavāretuṃ"
+  },
+  {
+   "step": "One alone",
+   "text": "He prepares the place and, if no one comes, determines the pavāraṇā (§218).",
+   "pali": "Sace aññe bhikkhū āgacchanti, tehi saddhiṃ pavāretabbaṃ"
+  },
+  {
+   "step": "Not bringing one's pavāraṇā",
+   "text": "Where five, four, three or two live, the rest are not to act bringing the pavāraṇā of one: dukkaṭa (§218).",
+   "pali": "na ekassa pavāraṇaṃ āharitvā tīhi aññamaññaṃ pavāretabbaṃ"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "aññamañña",
+   "meaning": "one another; mutual"
+  },
+  {
+   "pali": "byatta",
+   "meaning": "competent; experienced"
+  },
+  {
+   "pali": "paṭibala",
+   "meaning": "able; competent"
+  },
+  {
+   "pali": "ñāpetabba",
+   "meaning": "to be informed"
+  },
+  {
+   "pali": "navaka",
+   "meaning": "junior; new bhikkhu"
+  },
+  {
+   "pali": "ekaka",
+   "meaning": "alone"
+  },
+  {
+   "pali": "upaṭṭhānasālā",
+   "meaning": "attendance hall; meeting hall"
+  },
+  {
+   "pali": "maṇḍapa",
+   "meaning": "pavilion"
+  },
+  {
+   "pali": "rukkhamūla",
+   "meaning": "root of a tree"
+  },
+  {
+   "pali": "padīpa",
+   "meaning": "lamp"
+  },
+  {
+   "pali": "adhiṭṭhāti",
+   "meaning": "determines; resolves"
+  },
+  {
+   "pali": "adhiṭṭhātabba",
+   "meaning": "should be determined"
+  }
+ ],
+ "inShort": "Four or three bhikkhus, informed by a competent bhikkhu, invite one another, senior and junior each three times; two invite each other without a motion; one alone prepares the place and, if no one comes, determines “Today is my pavāraṇā”, a dukkaṭa if he does not. Where five, four, three or two live, inviting as a Saṅgha, inviting one another or determining it, bringing the pavāraṇā of one, is a dukkaṭa."
+}
