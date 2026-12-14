@@ -4113,6 +4113,91 @@
    "status": "waiting",
    "found": "2026-12-14",
    "reported": null
+  },
+  {
+   "id": "CST-243",
+   "book": "pv",
+   "cst": "331",
+   "file": "vin02m4.mul.xml",
+   "where": "Parivāra, Ekuttarikanaya, Ekādasaka, §331 (page 7)",
+   "given": "Ekāda <pb ed=\"M\" n=\"0.0249\" /> puggalā",
+   "expected": "“Ekādasa puggalā anupasampannā na upasampādetabbā”: every other item of the section opens “Ekādasa”, and the commentary on it reads “ekādasāti paṇḍakādayo ekādasa”; a syllable lost at the page-break mark.",
+   "note": "Shown as given.",
+   "check": {
+    "text": "Ekāda <pb",
+    "count": 1
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-244",
+   "book": "pv",
+   "cst": "332",
+   "file": "vin02m4.mul.xml",
+   "where": "Parivāra, Uposathādipucchāvissajjanā, §332 (page 8)",
+   "given": "kiṃ majje,",
+   "expected": "“kiṃ majjhe,”, as in every other question of the paragraph (23 times “majjhe, kiṃ pariyosānaṃ” in the file) and in the same item in §333.",
+   "note": "Shown as given.",
+   "check": {
+    "text": "kiṃ majje,",
+    "count": 1
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-245",
+   "book": "pv",
+   "cst": "332",
+   "file": "vin02m4.mul.xml",
+   "where": "Parivāra, Uposathādipucchāvissajjanā, §332 (page 8)",
+   "given": "Sāṭiyaggāhāpakasammutiyo ko ādi",
+   "expected": "“Sāṭiyaggāhāpakasammutiyā ko ādi”, a genitive as the other “-sammutiyā” items of the paragraph and as §333 has it.",
+   "note": "Shown as given.",
+   "check": {
+    "text": "Sāṭiyaggāhāpakasammutiyo",
+    "count": 1
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-246",
+   "book": "pv",
+   "cst": "353",
+   "file": "vin02m4.mul.xml",
+   "where": "Parivāra, Adhikaraṇabheda, §353 (page 10)",
+   "given": "katamāni chabbī <pb ed=\"M\" n=\"0.0275\" /> mūlāni?",
+   "expected": "“katamāni chabbīsa mūlāni?”: the question before it and the closing “imāni chabbīsa mūlāni” both have chabbīsa; letters lost at the page-break mark.",
+   "note": "Shown as given.",
+   "check": {
+    "text": "chabbī <pb",
+    "count": 1
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-247",
+   "book": "pv",
+   "cst": "359",
+   "file": "vin02a4.att.xml",
+   "where": "Parivāra-aṭṭhakathā on the Aparagāthāsaṅgaṇika, §359 (page 11)",
+   "given": "Sā ahampi jānāmī</hi>ti yaṃ tumhehi vuttaṃ, taṃ saccaṃ",
+   "expected": "“Saccaṃ ahampi jānāmīti …”: the lemma glosses the verse's “Saccaṃ ahampi jānāmi” (six times in the mūla's §359). Not quoted on the page.",
+   "note": "Shown as given.",
+   "check": {
+    "text": "Sā ahampi jānāmī",
+    "count": 1
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
   }
  ]
 }

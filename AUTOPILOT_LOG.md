@@ -4007,3 +4007,53 @@ at.
 **For the owner.** Nothing to decide.
 
 **Next.** `pv`, hand-written parts, part 2: pages 7–12.
+
+## 2026-12-14 — Parivāra (`pv`): hand-written parts, part 2 (pages 7–12)
+
+**Sources.** `bash tools/setup.sh --dpd`: tipitaka-xml 0e45bf8, tipitaka.lk aa811db, pitaka.lk-archive 59271ad (as the
+last run); the text data of bhi, pct, prj, cv, mv and pv regenerated at the start: `git status` clean, no change.
+
+**Built.** Titles, ledes, summaries and notes bands of pages 7–12 (`src/pv/vagga-7…12.json`, `band-7…12.html`; quotes
+`tools/q/pv7.py` … `pv12.py`, 59 quotes, copied by `add_sources_vin.py --only`; 829 in `sources.json`): “The Numerical
+Method (Ekuttarikanaya)”, “Beginning, Middle and End, and the Ten Reasons (Uposathādipucchāvissajjanā)”, “The
+Collection of Verses (Gāthāsaṅgaṇika)”, “The Analysis of Legal Issues (Adhikaraṇabheda)”, “The Further Collection of
+Verses (Aparagāthāsaṅgaṇika)”, “The Section on Accusation (Codanākaṇḍa)”. Ledes 145–150 words, summaries 27–30. Four
+blocks a page, all **close** but page 8's third (the ten reasons of §334 beside Pārājikapāḷi §39: **same words** for the
+list, the reviewer read item by item: same items, order and dative forms; the note says the words around it differ),
+page 7's fourth (the commentary's eleven yāvatatiyakas **close**, the sum one + eight + one + one **reading**, two labels
+in one note) and page 11's fourth (the commentary's two and five classes of offence set beside page 12 §360,
+**reading**). Other books quoted with their own citations: Pārājikapāḷi §39 (page 8), Cūḷavagga §3 (page 8),
+Pācittiyapāḷi §517, §527 (page 9; the lead added the rule names to the citations, Sūcighara-, Tūlonaddhasikkhāpada),
+§393–394 (page 10); page 11 quotes page 12's §360 (`PV12_360_PV11`).
+
+**Drafting and review.** Drafted by four agents (page 7; pages 8–9; page 10; pages 11–12); reviewed by three fresh
+agents (`docs/REVIEW_BRIEF.md`; about 25 changes), every changed point read by the lead:
+- page 7 lede: “ten” → “ten grounds of resentment (§330)”; band block 4: “name eight” (the text has no word for
+  offences), “one who is suspended” (the commentary has only ukkhittānuvattikā), the count relabelled **reading**.
+- page 8 lede: the answers in §333's order; “the settlements from recollection on and the agreements” (CST in short).
+- page 9 band: “a broad stone” (puthusilā; “split” is not in the text).
+- page 10: “reopens” for ukkoṭeti throughout (“sets aside” was the commentary's gloss); “factors” (aṅga); anihata
+  “disposed of”, avinicchita “decided”, avūpasanta “settled” (each set of three in full); ajjhupagamana “the accepting”
+  (“at request” was the commentary's gloss); the lead: block 3 “seeing the bhikkhus downcast (maṅkubhūta) over a
+  decision” (whose defeat the commentary's “so vinicchaye parājayaṃ patvā” means is not clear).
+- page 11 lede: anatthasaṃhitena added; “for livelihood” (the verse: “Ājīvenapi codeti”, no “failure”); summary
+  reworded so the shameless and conscientious are not called accusers; band block 3: “not dismissing either party,
+  decide by acknowledgment and connection (paṭiññānusandhita)”, leaving the compound open to both explanations.
+- page 12 lede: “from whom” only for what was heard or suspected (§360); the §361 verse as it runs (“agrees, but he
+  does not admit”); “acting as the Dhamma is”.
+Left doubtful, read and kept: matikamma “the taking of counsel” (the commentary's mantaggahaṇa; DPD has no headword);
+page 9's “eleven offences on the third admonition” for “ekādasa yāvatatiyakā” (loose but short); page 12 §364's
+fourteen stanzas (counted by script).
+
+**Checks.** `add_sources_vin.py --check` exact (829 quotes). `check_site` BAD 0 (118 pages). `plant_test
+--pages=pv:7,pv:10,pv:12`: **30 of 30** caught. Playwright, page 10 at 1280 and 390 px: no horizontal overflow; its band at 390 px
+looked at.
+
+**New source errors.** CST-243 (vin02m4 §331 “Ekāda <pb …/> puggalā”), CST-244 (§332 “kiṃ majje,”), CST-245 (§332
+“Sāṭiyaggāhāpakasammutiyo”), CST-246 (§353 “chabbī <pb …/> mūlāni”), CST-247 (vin02a4 on §359 “Sā ahampi jānāmī” for
+“Saccaṃ …”). Not logged (punctuation only): §341's answer “… āpattiṃ āpajjanti?” ending with a question mark, §352 a
+question without “?” after “kiṃsamuṭṭhānā”.
+
+**For the owner.** Nothing to decide.
+
+**Next.** `pv`, hand-written parts, part 3: pages 13–18.
