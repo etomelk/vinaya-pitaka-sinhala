@@ -647,6 +647,11 @@ below).
   rows below 0.9 or with an edge below 0.8 (page 12 §360, page 14 §389–390: one edition gives in short what the other
   writes out) read in both Pāli texts and right (comments in `tools/tr_spec.py`). `check_site` BAD 0 (113 pages),
   `plant_test` 39 of 39 on pages 11, 12, 14, 15; no overflow. No new source errors. Next: the text of pages 16–20.
+- **Parivāra (`pv`): text done 2026-12-14** (autopilot, part 4): pages 16–20, the Upālipañcaka, Atthāpattisamuṭṭhāna,
+  Dutiyagāthāsaṅgaṇika, Sedamocanagāthā and Pañcavagga (§417–501, with the book's closing lines), so all 20 pages are
+  built; every CST paragraph a row of its own. Every row's first and last units read against CST's in both Pāli texts;
+  the one flagged row, page 17 §473 (the same text, repetitive), recorded in `tools/tr_spec.py`. `check_site` BAD 0
+  (118 pages), `plant_test` 40 of 40 on pages 16, 17, 18, 20; no overflow. CST-240 logged. Next: the hand-written parts, pages 1–6.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -820,5 +825,5 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
    Mahāvagga: 12 pages, 144 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
    all 12 pages with guides and maps (finished 2026-12-08); the Pārājikapāḷi (`prj`) is finished (2026-12-09); the Cūḷavagga (`cv`) is finished (2026-12-09); the
-   Mahāvagga (`mv`) is finished (2026-12-14); the Parivāra (`pv`): text of pages 1–15 done (2026-12-14), next the text of pages 16–20.
-3. Source errors waiting: CST-001–239, TLK-001–009.
+   Mahāvagga (`mv`) is finished (2026-12-14); the Parivāra (`pv`): text of all 20 pages done (2026-12-14), next the hand-written parts.
+3. Source errors waiting: CST-001–240, TLK-001–009.

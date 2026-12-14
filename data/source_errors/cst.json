@@ -4062,6 +4062,23 @@
    "status": "waiting",
    "found": "2026-12-14",
    "reported": null
+  },
+  {
+   "id": "CST-240",
+   "book": "pv",
+   "cst": "473",
+   "file": "vin02m4.mul.xml",
+   "where": "Parivāra, Atthāpattisamuṭṭhāna, “3. Pārājikādi” §473 (page 17), the thirteen saṅghādisesas' third way of originating",
+   "given": "siyā kāyato ca vācato na samuṭṭhanti, na cittato;",
+   "expected": "“siyā kāyato ca vācato ca samuṭṭhanti, na cittato”, as in the same paragraph's thirty nissaggiyas and ninety-two pācittiyas (eight times “kāyato ca vācato ca samuṭṭhanti, na cittato” in the file) and in Buddha Jayanthi's Pāli of the same sentence (“සියා කායතො ච වාචතො ච සමුට්ඨන්ති න චිත්තතො”). A reading: the printed edition was not seen.",
+   "note": "Shown as given.",
+   "check": {
+    "text": "kāyato ca vācato na samuṭṭhanti",
+    "count": 1
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
   }
  ]
 }

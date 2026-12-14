@@ -9,18 +9,17 @@
   "pv"
  ],
  "book": "pv",
- "step": "text",
- "part": 4,
+ "step": "parts",
+ "part": 1,
  "next_pages": [
-  16,
-  17,
-  18,
-  19,
-  20
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
  ],
  "status": "running",
- "note": "2026-12-14: pv text part 3 done (pages 11–15, nothing flagged; three rows read). Next: pv text part 4, pages 16–20 (page 16 counts as two).",
- "lock": {
-  "since": "2026-12-14T08:42:06Z"
- }
+ "note": "2026-12-14: pv text done (part 4, pages 16–20; page 17 §473 read; CST-240). Next: pv hand-written parts, part 1, pages 1–6.",
+ "lock": null
 }

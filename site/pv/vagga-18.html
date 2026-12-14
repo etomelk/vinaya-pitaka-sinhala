@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="si">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>දුතියගාථාසඞ්ගණිකං · පරිවාරපාළි 18</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+Sinhala:wght@400;600;700&family=Spectral:ital,wght@0,400;0,600;1,400&display=swap">
+<style>
+/* Shared theme; the Dīgha text rows follow at the end */
+/* Palette: the five colours of the Buddhist flag on a white-robe ground, saffron-rust robe as the text accent; light only */
+:root{
+  color-scheme:light;
+  --bg:#FFFBF2; --surface:#FFFFFF; --ink:#2A1A12; --muted:#5E4A3C; --faint:#7A6656; --rule:#E6D7BE;
+  --accent:#9A3412; --accent-soft:#FBE8D2; --gold:#C98A12; --gold-soft:#F8EFD9; --good:#1B4F9C; --good-soft:#E3ECF8;
+  --flag-blue:#0052A5; --flag-yellow:#FFC72C; --flag-red:#DA291C; --flag-white:#FFFFFF; --flag-orange:#FF8F1C;
+  --f-si:'Noto Serif Sinhala','Iskoola Pota','Nirmala UI',serif;
+  --f-latin:Spectral,Georgia,'Times New Roman',serif;
+}
+.flag{display:grid;grid-template-columns:repeat(6,1fr);height:14px;border-radius:2px;overflow:hidden;border:1px solid var(--rule)}
+.flag span:nth-child(1){background:var(--flag-blue)} .flag span:nth-child(2){background:var(--flag-yellow)}
+.flag span:nth-child(3){background:var(--flag-red)} .flag span:nth-child(4){background:var(--flag-white)}
+.flag span:nth-child(5){background:var(--flag-orange)}
+.flag span:nth-child(6){background:linear-gradient(var(--flag-blue) 0 20%,var(--flag-yellow) 20% 40%,var(--flag-red) 40% 60%,var(--flag-white) 60% 80%,var(--flag-orange) 80%)}
+.flag.thin{height:6px;max-width:240px;width:100%;margin:0 auto}
+
+body{background:var(--bg);color:var(--ink);font-family:var(--f-si);font-size:16px;line-height:1.6}
+.page{padding-inline:20px;padding-block:56px 96px;display:flex;flex-direction:column;gap:64px}
+.col{max-width:1120px;width:100%;margin:0 auto;display:flex;flex-direction:column;gap:40px}
+.eyebrow{font-family:var(--f-latin);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 14px}
+.eyebrow .dot{color:var(--gold)}
+h1{margin:0;font-size:clamp(40px,8vw,72px);line-height:1.15;font-weight:700;text-wrap:balance;color:var(--accent)}
+h2{margin:0;font-size:clamp(24px,3.6vw,32px);font-weight:600;text-wrap:balance;color:var(--accent)}
+h3{margin:0;font-size:21px;font-weight:600}
+.sub{margin:0;font-size:20px;color:var(--muted)}
+.lede{margin:0;flex:1 1 340px;max-width:62ch;font-family:var(--f-latin);font-style:italic;font-size:19px;line-height:1.55;color:var(--muted)}
+header.top{display:flex;flex-direction:column;gap:24px;border-bottom:1px solid var(--rule);padding-bottom:40px}
+.titlerow{display:flex;flex-wrap:wrap;gap:24px 56px;align-items:flex-start;justify-content:space-between}
+.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.tools a,.tools button{font-family:var(--f-latin);font-size:15px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;cursor:pointer}
+.tools button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent)}
+.tools a:hover,.tools button:hover{border-color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.tag{font-family:var(--f-latin);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.lang{font-family:var(--f-latin);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);display:block;margin-bottom:6px}
+body.no-pali .pali{display:none}
+
+/* At a glance: the five pairs of the vagga */
+.glance{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.glance a{background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:12px 14px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:2px;min-height:44px}
+.glance a:hover{border-color:var(--accent)}
+.glance .r{font-family:var(--f-latin);font-size:13px;color:var(--faint);font-variant-numeric:tabular-nums}
+.glance b{font-size:17px}
+.glance span.en{font-family:var(--f-latin);font-size:15px;color:var(--muted)}
+
+/* Text */
+.nidana{background:var(--surface);border:1px solid var(--rule);border-top:4px solid var(--gold);border-radius:4px;padding:32px;display:flex;flex-wrap:wrap;gap:24px 48px}
+.nidana .head{flex:1 1 100%;display:flex;gap:14px;align-items:baseline;flex-wrap:wrap}
+.nid-si{font-size:17px;color:var(--muted)}
+.pane{flex:1 1 380px;min-width:0}
+.pane p{margin:0;font-size:18px;line-height:1.9;overflow-wrap:anywhere}
+.pane p + p{margin-top:12px}
+.pali p{color:var(--muted)}
+.textlist{display:flex;flex-direction:column}
+article.sutta{display:flex;flex-wrap:wrap;gap:16px 48px;padding:32px 0;border-bottom:1px solid var(--rule);scroll-margin-top:72px}
+article.sutta:target{background:var(--gold-soft);box-shadow:0 0 0 12px var(--gold-soft)}
+article .meta{flex:1 1 100%;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline}
+article .num{font-family:var(--f-latin);font-size:40px;line-height:1;color:var(--accent);min-width:48px;font-variant-numeric:tabular-nums;text-decoration:none}
+article .num:hover{text-decoration:underline}
+article .pt{font-size:15px;color:var(--faint)}
+.vend{display:flex;flex-wrap:wrap;gap:16px 48px;padding:28px 32px;background:var(--surface);border:1px solid var(--rule);border-radius:4px}
+.vend p{font-size:17px}
+.vend p.ud{font-size:16px;color:var(--faint)}
+.vend p.ud:first-of-type{margin-top:14px}
+.sih{margin:0 0 6px;font-size:17px;font-weight:600;color:var(--muted)}
+.pane p + .sih{margin-top:18px}
+.joinnote{flex:1 1 100%;margin:0;font-family:var(--f-latin);font-size:15px;line-height:1.6;color:#8A5E08;background:var(--gold-soft);border-left:3px solid var(--gold);padding:8px 14px;border-radius:0 4px 4px 0}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media (max-width:900px){.three{grid-template-columns:minmax(0,1fr)}}
+.three > div{background:var(--surface);border:1px solid var(--good);border-radius:8px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.three .s{font-family:var(--f-latin);font-size:14px;color:var(--faint)}
+.three .s a{color:inherit}
+.three b{font-size:19px;color:var(--good)}
+.three p{margin:0;font-family:var(--f-latin);font-size:16px;line-height:1.6;color:var(--muted)}
+.flow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (max-width:720px){.flow{grid-template-columns:minmax(0,1fr)}}
+.flow .row{grid-column:1 / -1;font-family:var(--f-latin);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);padding-top:6px;border-top:1px dashed var(--rule)}
+.flow .row:first-child{border-top:none;padding-top:0}
+.cell{background:var(--surface);border:1px solid var(--good);border-radius:8px;padding:14px 16px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cell.cut{border-color:var(--accent);background:var(--accent-soft)}
+.cell b{font-size:18px;color:var(--good)} .cell.cut b{color:var(--accent)}
+.cell p{margin:0;font-family:var(--f-latin);font-size:16px;line-height:1.6;color:var(--muted)}
+.cell.span{grid-column:1 / -1}
+.arrow{font-family:var(--f-latin);font-size:15px;color:var(--faint);text-align:center}
+.srcnote{margin:0;font-family:var(--f-latin);font-size:15px;line-height:1.6;color:var(--faint);max-width:80ch}
+
+/* Abhidhamma */
+.band{max-width:1120px;width:100%;margin:0 auto;display:flex;flex-direction:column;gap:32px}
+.band .intro{display:flex;flex-direction:column;gap:12px}
+.band p.note{margin:0;max-width:none;font-family:var(--f-latin);font-size:18px;line-height:1.6;color:var(--muted)}
+.block{display:flex;flex-direction:column;gap:14px}
+.strength{display:inline-block;font-family:var(--f-latin);font-size:12px;letter-spacing:.1em;text-transform:uppercase;border:1px solid currentColor;border-radius:999px;padding:0 8px;vertical-align:2px}
+.st-same{color:var(--good)} .st-close{color:#8A5E08} .st-reading{color:var(--accent)}
+.fork{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (max-width:720px){.fork{grid-template-columns:minmax(0,1fr)}}
+.side{border-radius:10px;padding:20px 22px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.side.neg{background:var(--accent-soft);border:2px solid var(--accent)}
+.side.pos{background:var(--good-soft);border:2px solid var(--good)}
+.side .k{font-family:var(--f-latin);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+.side h4{margin:0;font-size:21px}
+.side.neg h4{color:var(--accent)} .side.pos h4{color:var(--good)}
+.side p{margin:0;font-family:var(--f-latin),var(--f-si);font-size:16px;line-height:1.6}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:15px;border-radius:999px;padding:1px 12px;background:var(--surface);border:1px solid var(--rule);color:var(--muted)}
+.neg .chips span.on{border:2px solid var(--accent);color:var(--accent);font-weight:600}
+.pos .chips span.on{border:2px solid var(--good);color:var(--good);font-weight:600}
+.chips span.more{border-style:dashed}
+.step{border-top:1px dashed var(--rule);padding-top:12px;display:flex;flex-direction:column;gap:8px}
+.step .s{font-family:var(--f-latin);font-size:14px;color:var(--faint)}
+.step a{color:inherit}
+.twin{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (max-width:720px){.twin{grid-template-columns:minmax(0,1fr)}}
+.twin > div{background:var(--surface);border:1px solid var(--rule);border-top:4px solid var(--good);border-radius:6px;padding:20px 22px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.twin h4{margin:0;font-size:21px;color:var(--good)}
+.twin p{margin:0;font-family:var(--f-latin);font-size:16px;line-height:1.6;color:var(--muted)}
+blockquote.q{margin:0;padding:10px 14px;border-left:3px solid var(--gold);background:var(--surface);border-radius:0 4px 4px 0}
+blockquote.q p{margin:0;font-family:var(--f-si);font-size:16px;line-height:1.8;color:var(--ink)}
+blockquote.q cite{display:block;margin-top:4px;font-family:var(--f-latin);font-style:italic;font-size:14px;color:var(--faint)}
+.tablewrap{overflow-x:auto;border:1px solid var(--rule);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:760px;font-size:16px}
+th,td{text-align:left;padding:12px 16px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-family:var(--f-latin);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);font-weight:400;background:var(--gold-soft)}
+td{font-family:var(--f-latin),var(--f-si);line-height:1.6}
+td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+td.n a{color:var(--accent)}
+td .en{display:block;font-style:italic;color:var(--muted);font-size:15px}
+td blockquote.q{margin-top:8px}
+tr:last-child td{border-bottom:none}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.cards div{background:var(--surface);border:1px solid var(--rule);border-radius:4px;padding:20px;font-family:var(--f-latin),var(--f-si);font-size:16px;line-height:1.6}
+.cards b{display:block;margin-bottom:6px;font-family:var(--f-si);color:var(--accent)}
+footer{font-family:var(--f-latin);font-size:15px;color:var(--muted);text-align:center}
+td.shed{font-family:var(--f-latin);font-size:15px}
+td.shed b{display:block;font-family:var(--f-si);font-size:16px;color:var(--accent)}
+td.shed.free b{color:var(--good)}
+.grid2{display:grid;grid-template-columns:minmax(0,.7fr) repeat(2,minmax(0,1fr));gap:10px;align-items:stretch}
+@media (max-width:760px){.grid2{grid-template-columns:minmax(0,1fr)}.grid2 .gh.c{display:none}}
+.grid2 .gh{font-family:var(--f-latin);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);align-self:end}
+.grid2 .rh{font-size:18px;font-weight:600;color:var(--accent);align-self:center}
+.grid2 .rh span{display:block;font-family:var(--f-latin);font-weight:400;font-size:14px;color:var(--muted)}
+.path{background:var(--surface);border:1px solid var(--good);border-radius:8px;padding:12px 14px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.path .when{font-family:var(--f-latin);font-size:12px;color:var(--faint)}
+.path ol{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:4px}
+.path li{display:flex;flex-wrap:wrap;gap:2px 8px;align-items:baseline;font-size:17px}
+.path li b{color:var(--good)}
+.path li span{font-family:var(--f-latin);font-size:14px;color:var(--muted)}
+.path .tagc{font-family:var(--f-latin);font-size:13px;color:var(--faint)}
+td.y{color:var(--good);font-weight:600;text-align:center}
+td.nn{color:var(--faint);text-align:center}
+td.fore{color:var(--good)}
+.sinote{font-family:var(--f-latin);font-size:15px;font-style:italic;color:var(--faint)}
+.band p,.band li,.band td,.band th,.band h4,.band .q p{overflow-wrap:anywhere}
+
+/* ---- Dīgha text: one row per group of CST paragraphs (anchor #p<CST number>), Pāli | Sinhala ---- */
+.textlist{display:flex;flex-direction:column}
+.row{display:grid;grid-template-columns:64px minmax(0,1fr) minmax(0,1fr);gap:8px 40px;padding:22px 0;border-bottom:1px solid var(--rule)}
+body.no-pali .row{grid-template-columns:64px minmax(0,1fr)}
+.row .gut{display:flex;flex-direction:column;gap:2px;padding-top:4px}
+.row .gut a.pn{font-family:var(--f-latin);font-size:22px;line-height:1.2;color:var(--accent);text-decoration:none;font-variant-numeric:tabular-nums}
+.row .gut a.pn:hover{text-decoration:underline}
+.row .gut .anc{display:block;height:0;scroll-margin-top:72px}
+.row{scroll-margin-top:72px}
+.row:target,.row.hit{background:var(--gold-soft);box-shadow:0 0 0 10px var(--gold-soft)}
+.row .pane p{font-size:18px;line-height:1.9}
+.row .pane p.g{margin-left:1.4em;line-height:1.75}
+.row .pane p.g + p.g{margin-top:2px}
+.pane p.ctr{text-align:center;color:var(--muted)}
+.row .pane .pl{font-family:var(--f-latin);font-size:13px;color:var(--faint);margin-right:6px;font-variant-numeric:tabular-nums}
+.row .pane .sih{margin:0 0 6px;font-size:16px;font-weight:600;color:var(--muted)}
+.row .pane * + .sih{margin-top:16px}
+.row .pane h4.isec{margin:16px 0 8px;font-size:17px;color:var(--accent)}
+.row .pane .bjn{font-family:var(--f-latin);font-size:13px;color:var(--faint);display:block;margin-bottom:6px}
+h2.sec{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline;margin:40px 0 0;padding:0 0 10px;border-bottom:2px solid var(--accent);font-size:24px;scroll-margin-top:72px}
+h2.sec .en{font-family:var(--f-latin);font-size:16px;font-weight:400;color:var(--muted)}
+h2.sec .r{font-family:var(--f-latin);font-size:14px;font-weight:400;color:var(--faint);margin-left:auto}
+h2.sec:target{background:var(--gold-soft)}
+h2.sec span[lang=pi]{min-width:0;overflow-wrap:anywhere}
+.glance{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+.vend{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 40px;padding:24px 28px;margin:28px 0 0;background:var(--surface);border:1px solid var(--rule);border-radius:4px}
+body.no-pali .vend{grid-template-columns:minmax(0,1fr)}
+.vend p{margin:0;font-size:17px;line-height:1.8}
+.vend p + p{margin-top:6px}
+.vend p.ud{font-size:16px;color:var(--faint)}
+@media (max-width:760px){
+  .row,body.no-pali .row{grid-template-columns:minmax(0,1fr);gap:10px}
+  .row .gut{flex-direction:row;gap:8px}
+  .vend{grid-template-columns:minmax(0,1fr)}
+}
+.pane.bjt{display:none}
+body.tr-bjt .pane.bjt{display:block}
+body.tr-bjt .pane.apz{display:none}
+.pane p.fn{font-size:15px;line-height:1.7;color:var(--faint)}
+.pane p.fn:first-of-type{margin-top:14px}
+.pane p.fn:first-of-type::before{content:"";display:block;width:56px;border-top:1px solid var(--rule);margin-bottom:8px}
+.pane sup{font-size:12px;color:var(--faint)}
+.trsw{display:inline-flex;align-items:center;gap:0;border:1px solid var(--rule);border-radius:999px;overflow:hidden;background:var(--surface)}
+.trsw span{font-family:var(--f-latin);font-size:13px;color:var(--faint);padding:0 4px 0 16px}
+.tools .trsw button{border:0;border-radius:0;min-height:44px;font-family:var(--f-si);font-size:16px}
+.tools .trsw button[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent)}
+.site-bar{position:sticky;top:0;z-index:10;background:var(--surface);border-bottom:1px solid var(--rule);padding-inline:20px}
+.site-bar .in{max-width:1120px;margin:0 auto;min-height:52px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;font-family:var(--f-latin);font-size:15px}
+.site-bar a{color:var(--accent);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.site-bar a:hover{text-decoration:underline}
+.site-bar .home{font-family:var(--f-si);font-weight:600;color:var(--ink)}
+.site-bar .pn{display:flex;gap:16px;flex-wrap:wrap}
+.site-bar .off{color:var(--faint)}
+.pager{max-width:1120px;width:100%;margin:0 auto;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+.pager a,.pager span{font-family:var(--f-si);font-size:17px;min-height:44px;padding:8px 18px;border-radius:999px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);text-decoration:none;display:inline-flex;align-items:center}
+.pager a:hover{border-color:var(--accent);color:var(--accent)}
+.pager span{color:var(--faint)}
+.credsrc a{color:inherit}
+body{margin:0}
+.row .joinnote{grid-column:1 / -1;margin:0;font-family:var(--f-latin);font-size:15px;line-height:1.6;color:#8A5E08;background:var(--gold-soft);border-left:3px solid var(--gold);padding:8px 14px;border-radius:0 4px 4px 0}
+.joinnote.bjt{display:none} body.tr-bjt .joinnote.bjt{display:block} body.tr-bjt .joinnote.apz{display:none}
+.pane .sinote{font-family:var(--f-latin);font-size:15px;font-style:italic;color:var(--faint)}
+.bd0{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:18px 0 0}
+.bd0-h{font-size:17px;color:var(--accent);min-width:0;overflow-wrap:anywhere}
+/* our division of a long sutta into parts, each with its study guide (data/divisions) */
+.bdd{gap:4px 12px;margin:22px 0 0}
+.bdd-n{font-family:var(--f-latin);font-size:17px;font-weight:600;color:var(--accent)}
+.bdd-r{font-family:var(--f-latin);font-size:14px;color:var(--faint)}
+.bdd-tag{font-family:var(--f-latin);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);border:1px solid var(--rule);border-radius:999px;padding:0 8px}
+body.bd-off .bdd{display:none}
+/* Khuddaka: a new stanza inside a verse unit (CST gives several stanzas under one number, BJT one entry per verse) */
+.row .pane p.g + p.g.gs{margin-top:12px}
+.row.nonum .gut{min-height:1px}
+/* Vinaya site (2026-12-07): the first paragraph of a training rule, the list of a page's rules, CST's bold */
+.row.rule{border-top:2px solid var(--gold);margin-top:10px}
+.row.rule .pane .sih{font-size:19px;color:var(--accent)}
+.pane.pali b{font-weight:700}
+.rules{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.rules a{display:inline-flex;gap:6px;align-items:baseline;min-height:40px;padding:6px 14px;border:1px solid var(--rule);border-radius:999px;font-size:16px;text-decoration:none;color:var(--ink);background:var(--surface)}
+.rules a:hover{border-color:var(--accent);color:var(--accent)}
+.rules a i{font-style:normal;font-family:var(--f-latin);font-size:13px;color:var(--faint)}
+
+.pane.bjt{display:block}.joinnote.bjt{display:block}
+h1,.sub{overflow-wrap:anywhere}
+</style>
+<style id="ux-nav">
+.site-bar .srch{gap:6px}
+.site-bar .srch .ic{flex:0 0 auto}
+.site-bar{padding-inline:20px}
+.site-bar .in{flex-wrap:nowrap;gap:8px 18px}
+.site-bar .l{display:flex;align-items:center;gap:4px 16px;min-width:0;flex-wrap:wrap}
+.site-bar .toc{font-family:var(--f-si);font-weight:600}
+.site-bar .toc .ic,.site-bar .home .ic{font-family:var(--f-latin);margin-right:6px}
+.site-bar .toc .pw{margin-left:.35em}
+.site-bar .mapsx{display:flex;gap:4px 16px;flex-wrap:wrap}
+.site-bar details.maps{position:relative;display:none}
+.site-bar details.maps summary{list-style:none;cursor:pointer;color:var(--accent);min-height:44px;display:inline-flex;align-items:center;gap:4px;padding:0 4px}
+.site-bar details.maps summary::-webkit-details-marker{display:none}
+.site-bar details.maps .menu{position:absolute;left:0;top:100%;z-index:20;display:flex;flex-direction:column;min-width:200px;background:var(--surface);border:1px solid var(--rule);border-radius:6px;box-shadow:0 6px 18px rgba(42,26,18,.12);padding:4px 0}
+.site-bar details.maps .menu a{padding:0 16px}
+.site-bar .pn{flex-wrap:nowrap;flex:0 0 auto;margin-left:auto}
+.site-bar .pn a{white-space:nowrap}
+.site-bar .pn .ar{font-family:var(--f-latin)}
+.site-bar .pn .prev .ar{margin-right:6px}.site-bar .pn .next .ar{margin-left:6px}
+.eyebrow a{color:inherit;text-decoration:none;border-bottom:1px solid var(--rule)}
+.eyebrow a:hover{color:var(--accent);border-color:var(--accent)}
+@media (max-width:899px){
+  .site-bar .mapsx{display:none}
+  .site-bar details.maps{display:block}
+  .site-bar .pn .t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .site-bar .pn{gap:8px}
+  .site-bar .pn a{width:44px;height:44px;justify-content:center;border:1px solid var(--rule);border-radius:50%;padding:0}
+  .site-bar .pn .ar{margin:0 !important}
+}
+@media (max-width:560px){
+  .site-bar{padding-inline:12px}
+  .site-bar .l{flex-wrap:nowrap;gap:4px 12px}
+  .site-bar .toc .pw{margin-left:0}
+  .site-bar .home .t,.site-bar .toc .bk,.site-bar .srch .t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .site-bar .home{min-width:32px;justify-content:center;font-size:20px}
+  .site-bar .home .ic{margin:0}
+  .site-bar details.maps summary{font-size:14px}
+}
+.totop{position:fixed;left:max(16px,env(safe-area-inset-left));bottom:max(20px,calc(env(safe-area-inset-bottom) + 12px));z-index:15;width:48px;height:48px;border-radius:50%;border:1px solid var(--rule);background:var(--surface);color:var(--accent);font-family:var(--f-latin);font-size:22px;line-height:1;cursor:pointer;box-shadow:0 4px 14px rgba(42,26,18,.14);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s,transform .2s,visibility .2s}
+.totop.on{opacity:1;visibility:visible;transform:none}
+.totop:hover{border-color:var(--accent)}
+@media (prefers-reduced-motion:reduce){.totop{transition:none}}
+@media print{.totop{display:none}}
+</style>
+</head>
+<body>
+<nav class="site-bar" aria-label="Site" data-ux="1"><div class="in"><div class="l"><a class="home" href="../index.html" aria-label="Home · විනය පිටකය"><span class="ic" aria-hidden="true">⌂</span><span class="t">විනය පිටකය</span></a><a class="toc" href="index.html" title="Contents of පරිවාරපාළි"><span class="ic" aria-hidden="true">☰</span><span class="bk">පරිවාරපාළි</span><span class="pw">පටුන</span></a></div><div class="pn"><a class="prev" href="vagga-17.html" aria-label="Previous: 17. අත්ථාපත්තිසමුට්ඨානං" title="17. අත්ථාපත්තිසමුට්ඨානං"><span class="ar" aria-hidden="true">←</span><span class="t">17. අත්ථාපත්තිසමුට්ඨානං</span></a><a class="next" href="vagga-19.html" aria-label="Next: 19. සෙදමොචනගාථා" title="19. සෙදමොචනගාථා"><span class="t">19. සෙදමොචනගාථා</span><span class="ar" aria-hidden="true">→</span></a></div></div></nav>
+<div class="page">
+<div class="col">
+
+<header class="top">
+  <div class="flag" role="img" aria-label="Buddhist flag colours"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  <div class="eyebrow"><a href="../index.html">Vinaya Piṭaka</a><span class="dot">·</span><a href="index.html">Parivāra</a><span class="dot">·</span><span>Page 18 of 20</span><span class="dot">·</span><span>CST §474–478</span></div>
+  <div class="titlerow">
+    <div style="display:flex;flex-direction:column;gap:8px">
+      <h1>දුතියගාථාසඞ්ගණිකං</h1>
+      <p class="sub"><span lang="pi">දුතියගාථාසඞ්ගණිකං</span> · පරිවාරපාළි</p>
+      
+    </div>
+    <p class="lede">The Dutiyagāthāsaṅgaṇikaṃ of the Parivāra: five headings of CST’s (Kāyikādiāpatti … Soḷasakammādi). CST §474–478: 5 numbered paragraphs, about 1,060 words of Pāli. Each row is one numbered paragraph of CST.</p>
+  </div>
+  <nav class="tools" aria-label="Page">
+    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button>
+  </nav>
+  <nav aria-label="Sections on this page"><ol class="rules"><li><a href="#p474"><i>§474</i><span lang="pi">1. කායිකාදිආපත්ති</span></a></li><li><a href="#p475"><i>§475</i><span lang="pi">2. දෙසනාගාමිනියාදිආපත්ති</span></a></li><li><a href="#p476"><i>§476</i><span lang="pi">3. පාචිත්තියං</span></a></li><li><a href="#p477"><i>§477</i><span lang="pi">4. අවන්දනීයපුග්ගලාදි</span></a></li><li><a href="#p478"><i>§478</i><span lang="pi">5. සොළසකම්මාදි</span></a></li></ol></nav>
+</header>
+
+<div class="textlist" id="text">
+<!-- BEGIN TEXT -->
+<div class="row rule" id="p474">
+  <div class="gut"><a class="pn" href="#p474" aria-label="Paragraph 474">474</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">1. කායිකාදිආපත්ති</h4><p>කති ආපත්තියො කායිකා, කති වාචසිකා කතා.</p><p class="g gs">ඡාදෙන්තස්ස කති ආපත්තියො, කති සංසග්ගපච්චයා.</p><p class="g gs">ඡාපත්තියො කායිකා, ඡ වාචසිකා කතා;</p><p class="g">ඡාදෙන්තස්ස තිස්සො ආපත්තියො, පඤ්ච සංසග්ගපච්චයා.</p><p class="g gs">අරුණුග්ගෙ කති ආපත්තියො, කති යාවතතියකා;</p><p class="g">කතෙත්ථ අට්ඨ වත්ථුකා, කතිහි සබ්බසඞ්ගහො.</p><p class="g gs">අරුණුග්ගෙ තිස්සො ආපත්තියො, ද්වෙ යාවතතියකා;</p><p class="g">එකෙත්ථ අට්ඨ වත්ථුකා, එකෙන සබ්බසඞ්ගහො.</p><p class="g gs">විනයස්ස කති මූලානි, යානි බුද්ධෙන පඤ්ඤත්තා;</p><p class="g">විනයගරුකා කති වුත්තා, දුට්ඨුල්ලච්ඡාදනා කති.</p><p class="g gs">විනයස්ස ද්වෙ මූලානි, යානි බුද්ධෙන පඤ්ඤත්තා;</p><p class="g">විනයගරුකා ද්වෙ වුත්තා, ද්වෙ දුට්ඨුල්ලච්ඡාදනා.</p><p class="g gs">ගාමන්තරෙ කති ආපත්තියො, කති නදිපාරපච්චයා;</p><p class="g">කතිමංසෙසු ථුල්ලච්චයං, කතිමංසෙසු දුක්කටං.</p><p class="g gs">ගාමන්තරෙ චතස්සො ආපත්තියො, චතස්සො නදිපාරපච්චයා;</p><p class="g">එකමංසෙ ථුල්ලච්චයං, නවමංසෙසු දුක්කටං.</p><p class="g gs">කති වාචසිකා රත්තිං, කති වාචසිකා දිවා;</p><p class="g">දදමානස්ස කති ආපත්තියො, පටිග්ගණ්හන්තස්ස කිත්තකා.</p><p class="g gs">ද්වෙ වාචසිකා රත්තිං, ද්වෙ වාචසිකා දිවා;</p><p class="g">දදමානස්ස තිස්සො ආපත්තියො, චත්තාරො ච පටිග්ගහෙ.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>1. කයින් හටගන්නා ඇවැත්හු කෙතෙකැ, වචනයෙන් හටගන්නා ඇවැත්හු කෙතෙක් (නියම) කරණ ලදහු ද, ඇවැත් වසන්නහුට ඇවැත්හු කෙතෙකැ, කායසංසර්‍ග හේතුවෙන් වන ඇවැත්හු කෙතෙක යත්:</p><p>2. කායික ආපත්තීහු සදෙනෙකි, වාචසිකාපත්තීහු සදෙනෙකැයි (නියම) කරණ ලදහ. ඇවැත් වසන්නහුට ඇවැත් තුණෙකි, සංසර්‍ග හේතුවෙන් වන ඇවැත් පසෙකි.</p><p>3. අරුණු නැඟීමෙහි සිදුවන ඇවැත් කෙතෙකැ, තුන් යළක් සමනුභාසනකම් කිරීමෙන් පසු සිදුවන ඇවැත් කෙතෙකැ, මෙහි අෂ්ට වස්තුක ශික්‍ෂා කෙතෙකැ, කොපමණකින් ශික්‍ෂාපදයන්ගේ සර්‍වසඞ්ග්‍රහය වේ යැ යත්:</p><p>4. අරුණු නැඟීමෙහි (නිසඟි පචිති, සඟ වෙසෙස්, දුකුළා විසින්) ඇවැත් තුණෙකි. යාවතතියකාපත්ති (භික්‍ෂු - භික්‍ෂුණී භේදයෙන්) දෙකෙකි. අෂ්ට වස්තුකාපත්ති මේ ශාසනයෙහි (භික්‍ෂුණීන්ට පමණක් වූ) එකෙකි, එක් නිදානෝද්දේසයෙන් සියලු සිකපදයන් ගේ හා සියලු පාමොක් උදෙසීම්හුගේ සඞ්ග්‍රහය වේ.</p><p>5. යම් ඒ විනය මූලයෝ බුදුරදුන් විසින් පණවන ලදහු ද ඔහු කෙතෙකැ, විනයගරුකාපත්තීහු කෙතෙක් වදාරණ ලදහු ද, ඡාදනක දුට්ඨුල්ලාපත්තීහු කෙතෙකැ යත්:</p><p>6. බුදුරජුන් විසින් යම් විනය මූල කෙනෙක් පණවන ලදහු ද, ඔහු (කාය වාක් විසින්) දෙදෙනෙක. විනය ගරුකාපත්තීහු (පරිජි-සඟවෙසෙස් විසින්) දෙදෙනෙකැ යි වදාරණ ලදහ. ඡාදනක් දුට්ඨුල්ලාපත්තීහු (පරිජි - සඟ වෙසෙස් විසින්) දෙදෙනෙකි.</p><p>7. අන් ගමකට යාමෙන් වන ඇවැත් කෙතෙකැ, නදියෙකින් තෙරට යාමෙන් වන ඇවැත් කෙතෙකැ, කෙතෙක් මාංසයන්හි ථුලැසි ද, කෙතෙක් මාංසයන්හි දුකුළා ද යත්:</p><p>8. අන් ගමකට යාමෙන් සිදුවන (දුකුළා-පචිති-ථුලැසි-සඟවෙසෙසැ යි) ඇවැත් සතරෙකැ. නදියෙහි පරතෙරට යාමෙන් සතරෙකැ. එක මැ මිනිස් මසෙහි ථුලැසි වෙයි. (ඇත්, අස්, බලු, දිවි, සප්, සිහ, වග, කළු හිස් වලස් හා කරබාන වලස් යන) නව මසෙහි දුකුළා ඇවැත් වේ.</p><p>9. රාත්‍රියෙහි වචනයෙන් වන ඇවැත් කෙතෙකැ, දහවල්හි වචනයෙන් වන ඇවැත් කෙතෙකැ, දෙන්නහුට ඇවැත් කෙතෙකැ, පිළිගන්නහුට ඇවැත් කෙතෙකැ යත්:</p><p>10. රාත්‍රියෙහි වචනයෙන් වන ඇවැත් (පචිති - දුකුළා විසින්) දෙකෙකැ. දහවල්හි වාචසිකාපත්තීහු (පචිති - දුකුළා විසින්) දෙදෙනෙකැ. දෙන්නහුට (පරිජි - ථුලැසි - පචිති) ඇවැත්හු තිදෙනෙකැ. පිළිගැන්මෙහි (සඟවෙසෙස් - පරිජි - නිසඟිපචිති හා ථුලැසි යි) ඇවැත්හු සිවු දෙනෙකි.</p></div>
+</div>
+<div class="row rule" id="p475">
+  <div class="gut"><a class="pn" href="#p475" aria-label="Paragraph 475">475</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">2. දෙසනාගාමිනියාදිආපත්ති</h4><p class="g">කති දෙසනාගාමිනියො, කති සප්පටිකම්මා කතා;</p><p class="g">කතෙත්ථ අප්පටිකම්මා වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා.</p><p class="g gs">පඤ්ච දෙසනාගාමිනියො, ඡ සප්පටිකම්මා කතා;</p><p class="g">එකෙත්ථ අප්පටිකම්මා වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා.</p><p class="g gs">විනයගරුකා කති වුත්තා, කායවාචසිකානි ච;</p><p class="g">කති විකාලෙ ධඤ්ඤරසො, කති ඤත්තිචතුත්ථෙන සම්මුති.</p><p class="g gs">විනයගරුකා ද්වෙ වුත්තා, කායවාචසිකානි ච;</p><p class="g">එකො විකාලෙ ධඤ්ඤරසො, එකා ඤත්තිචතුත්ථෙන සම්මුති.</p><p class="g gs">පාරාජිකා කායිකා කති, කති සංවාසකභූමියො;</p><p class="g">කතිනං රත්තිච්ඡෙදො, පඤ්ඤත්තා ද්වඞ්ගුලා කති.</p><p class="g gs">පාරාජිකා කායිකා ද්වෙ, ද්වෙ සංවාසකභූමියො;</p><p class="g">ද්වින්නං රත්තිච්ඡෙදො, පඤ්ඤත්තා ද්වඞ්ගුලා දුවෙ.</p><p class="g gs">කතත්තානං වධිත්වාන, කතිහි සඞ්ඝො භිජ්ජති;</p><p class="g">කතෙත්ථ පඨමාපත්තිකා, ඤත්තියා කරණා කති.</p><p class="g gs">ද්වෙ අත්තානං වධිත්වාන, ද්වීහි සඞ්ඝො භිජ්ජති;</p><p class="g">ද්වෙත්ථ පඨමාපත්තිකා, ඤත්තියා කරණා දුවෙ.</p><p class="g gs">පාණාතිපාතෙ කති ආපත්තියො, වාචා පාරාජිකා කති;</p><p class="g">ඔභාසනා කති වුත්තා, සඤ්චරිත්තෙන වා කති.</p><p class="g gs">පාණාතිපාතෙ තිස්සො ආපත්තියො;</p><p class="g">වාචා පාරාජිකා තයො;</p><p class="g">ඔභාසනා තයො වුත්තා;</p><p class="g">සඤ්චරිත්තෙන වා තයො.</p><p class="g gs">කති පුග්ගලා න උපසම්පාදෙතබ්බා, කති කම්මානං සඞ්ගහා;</p><p class="g">නාසිතකා කති වුත්තා, කතිනං එකවාචිකා.</p><p class="g gs">තයො පුග්ගලා න උපසම්පාදෙතබ්බා, තයො කම්මානං සඞ්ගහා;</p><p class="g">නාසිතකා තයො වුත්තා, තිණ්ණන්නං එකවාචිකා.</p><p class="g gs">අදින්නාදානෙ කති ආපත්තියො, කති මෙථුනපච්චයා;</p><p class="g">ඡින්දන්තස්ස කති ආපත්තියො, කති ඡඩ්ඩිතපච්චයා.</p><p class="g gs">අදින්නාදානෙ තිස්සො ආපත්තියො, චතස්සො මෙථුනපච්චයා;</p><p class="g">ඡින්දන්තස්ස තිස්සො ආපත්තියො, පඤ්ච ඡඩ්ඩිතපච්චයා.</p><p class="g gs">භික්ඛුනොවාදකවග්ගස්මිං, පාචිත්තියෙන දුක්කටා;</p><p class="g">කතෙත්ථ නවකා වුත්තා, කතිනං චීවරෙන ච.</p><p class="g gs">භික්ඛුනොවාදකවග්ගස්මිං, පාචිත්තියෙන දුක්කටා කතා;</p><p class="g">චතුරෙත්ථ නවකා වුත්තා, ද්වින්නං චීවරෙන ච.</p><p class="g gs">භික්ඛුනීනඤ්ච අක්ඛාතා, පාටිදෙසනියා කති;</p><p class="g">භුඤ්ජන්තාමකධඤ්ඤෙන, පාචිත්තියෙන දුක්කටා කති.</p><p class="g gs">භික්ඛුනීනඤ්ච අක්ඛාතා, අට්ඨ පාටිදෙසනීයා කතා;</p><p class="g">භුඤ්ජන්තාමකධඤ්ඤෙන, පාචිත්තියෙන දුක්කටා කතා.</p><p class="g gs">ගච්ඡන්තස්ස කති ආපත්තියො, ඨිතස්ස චාපි කිත්තකා;</p><p class="g">නිසින්නස්ස කති ආපත්තියො, නිපන්නස්සාපි කිත්තකා.</p><p class="g gs">ගච්ඡන්තස්ස චතස්සො ආපත්තියො, ඨිතස්ස චාපි තත්තකා;</p><p class="g">නිසින්නස්ස චතස්සො ආපත්තියො, නිපන්නස්සාපි තත්තකා.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>11. දේසනාගාමිනී ඇවැත් කෙතෙකැ, ප්‍රතිකර්‍ම සහිතයැ යි නියම කරණ ලද ඇවැත් කෙතෙකැ, මේ ශාසනයෙහි කෙතෙක් ඇවැත් ප්‍රතිකර්‍ම රහිත යැ යි සූර්‍ය්‍යබන්‍ධු වූ බුදුරදුන් විසින් වදාරණ ලද ද යත්:</p><p>12. දේසනාගාමිනී (දෙසීමෙන් පිරිසිදු වන) ඇවැත් පසෙකැ, ප්‍රතිකර්‍ම රහිත ය යි නියම කරණ ලද පරිජිය හැර සෙසු ඇවැත් සයෙකැ, හිරුගොත් බුදුරදුන් විසින් විසින් මෙ සසුන්හි එක ම පරිජි ඇවැත පිළියම් රහිත යැ යි වදාරණ ලදී.</p><p>13. විනය ගරුකාපත්තීහු කෙතෙක් වදාරණ ලදහු ද, කායික හා වාචසික ශික්‍ෂා කෙතෙකැ, විකාලයෙහි ධාන්‍යරස කෙතෙකැ, ඥප්තිචතුර්‍ත්‍ථකර්‍මයෙන් සම්මුති කෙතෙකැ යත්:</p><p>14. විනයගරුකාපත්තීහු (පරිජි - සඟවෙසෙස් විසින්) දෙදෙනෙකැ යි වදාරණ ලදහ. (සියලු ශික්‍ෂාවෝ) කායවාචසික වෙති, විකාලයෙහි එක මැ (ලෝණසෝවීරක) ධාන්‍යරසය වටියි, ඥප්තිචතුර්‍ත්‍ථකර්‍මයෙන් එක් මැ (භික්ඛුනෝවාදක) සම්මුතිය වේ.</p><p>15. කායික වූ පාරාජිකා කෙතෙකැ, සංවාසභූමි කෙතෙකැ, කෙතෙක් දෙනකුන්හට රාත්‍රිච්ජෙදය වේ ද, ද්වඩ්ගුලප්‍රඥප්ති කෙතෙකැ යත්:</p><p>16. කායික වූ පාරාජිකාපත්ති දෙකෙකැ, සංවාසභූමි දෙකෙකැ, (පාරිවාසිකයාහට ද මානත්තචාරිකයාහට ද යන) දෙදෙනකුන්හට රාත්‍රිච්ඡේදය වෙයි, ද්වඞ්ගුල ප්‍රඥප්ති දෙකෙකි.</p><p>17. තමාහට පැහැරැ කෙතෙක් ඇවැත් අවදී ද, සඞ්ඝතෙමේ කරුණු කීයකින් බිඳේ ද, මෙහි ප්‍රථමාපත්තීහු කෙතෙක් ද, ඥත්තිකරණ කෙතෙක් ද යත්:</p><p>18. තමාහට පැහැරැ අවදනා ඇවැත් (පචිති හා දුකුළා විසින්) දෙකෙකැ, කර්‍මයෙන් ද සලාකයෙන් දැ යි දෙ කරුණෙන් සඞ්ඝයා බිඳෙයි, මෙහි ප්‍රථමාපත්තීහු (භික්‍ෂු භික්‍ෂුණීන් වශයෙන්) දෙදෙනෙකැ, ඥප්තිකරණ (කර්‍මය-කර්‍මපාදක යැ යි) දෙකෙකි.</p><p>19. ප්‍රාණඝාතයෙහි ආපත්ති කෙතෙකැ, වචනයෙන් අවදනා පරිජි කෙතෙකැ, අසභ්‍යභාෂණ කෙතෙක් වදාරණ ලද ද, සඤ්චරිත්තය කරණ කොට ඇවැත් කඳු කෙතෙක් වේ යැ යත්:</p><p>20. ප්‍රාණඝාතයෙහි (පරිජි-ථුලැසි-පචිති) ඇවැත් තිදෙනෙකි. වචනයෙන් අවදනා පරිජි දහම් (වජ්ජපටිච්ඡාදක-උක්ඛිත්තානුවත්තක-අට්ඨවත්‍ථුක ය යි) තුණෙකි. අසභ්‍යභාෂණයෝ (සඟවෙසෙස්-ථුලැසි හා දුකුළා යි) ඇවැත්හු තිදෙනෙක් වදාරණ ලදහ. සඤ්චරිත්තය කරණ කොට (සඟවෙසෙස්-ථුලැසි හා දුකුළා යි) ඇවැත් කඳු තුණෙකි.</p><p>21. කෙතෙක් පුද්ගලයෝ උපසපන් නො කටයුත්තෝ ද, කර්‍මයන්ගේ සඞ්ග්‍රහයෝ කෙතෙක් ද, නාසිතකයෝ කෙතෙක් වදාරණ ලදහු ද, කී දෙනකුන්හට එක් අනුසාවනයෙක් වේ ද යත්:</p><p>22. උපසපන් නො කටයුතු පුද්ගලයෝ (අද්ධානහීන, අඞ්ගහීන, වත්‍ථුවිපන්න යි) තිදෙනෙක් වෙති, කර්‍මයන්ගේ සඩ්ග්‍රහයෝ (ඤත්තිකප්පන, විප්පකතපච්චත්ත හා අතීතකරණ විසින්) තිදෙනෙකි. නාසිතකයෝ (ලිඞ්ග-සංවාස හා දණ්ඩකම්ම විසින්) තිදෙනෙක් වදාරණ ලදහ. තිදෙනකුන්හට එක් අනුසාවනයෙක් වේ.</p><p>23. අදත්තාදානයෙහි ඇවැත් කෙතෙකැ, මෙවුන්දම් හේතුයෙන් ඇවැත් කෙතෙකැ, (වෘක්‍ෂාදිය) සිඳින්නහුට ඇවැත් කෙතෙකැ, විස දැමීම් ආදි හේතුයෙන් ඇවැත් කෙතෙකැ යත්:</p><p>24. අදත්තාදානයෙහි (පරිජි, ථුලැසි, දුකුළා යි) ඇවැත්හු තිදෙනෙකැ. මෙවුන්දම් පසයෙන් (පරිජි, ථුලැසි, දුකුළා, පචිති යි) ඇවැත්හු සිවු දෙනෙකි. සිඳින්නහුට (පරිජි, පචිති, ථුලැසි යි) ඇවැත්හු තිදෙනෙකි. විස දැමීම් ආදි හේතුයෙන් (පරිජි ථුලැසි, පචිති, සඟවෙසෙස්, දුකුළා යි) ඇවැත්හු පස් දෙනෙකි.</p><p>25. මෙහෙණ ඔවා වගෙහි පචිති ඇවැත හා සමග දුකුළා ඇවැත් ප්‍රකාශිත ද, මෙහි කෙතෙක් නවකාපත්ති වදාරණ ලද ද, කී දෙනකුන්හට චීවර හේතුයෙන් ඇවැත් වේ යැ යත්:</p><p>26. මෙහෙණ ඔවා වගෙහි පචිතිය සහිත දුකුළා ඇවැත්හු (ප්‍රකාශ) කරණ ලදහ. මෙහි නවකාපත්තීහු සිවු දෙනෙක. (භික්‍ෂු, භික්‍ෂුණි දෙපස හමුයෙහි උපසපන් මෙහෙණහට සිවුරු දෙන) දෙදෙනකුන්හට සිවුරු දීම් හේතුයෙන් (පචිති, දුකුළා) ඇවැත් වේ.</p><p>27. භික්‍ෂුණීන්ට වදාරණ ලද පාටිදේසනීයාපත්තීහු කෙතෙක් ද, අමු ධාන්‍ය (විනවා ගෙණ) වළඳන මෙහෙණහට පචිති ඇවැත සමග දුකුළා ඇවැත්හු කෙතෙක් ද යත්:</p><p>28. භික්‍ෂුණීන්හට වදාරණ ලද පාටිදේසනීය සිකපදයෝ අටදෙනෙකි (හැල් වී ආදී) අමු ධාන්‍යයන් විනවා වැලඳීමෙන් පචිති ඇවැත සමග දුකුළා වේ යයි ප්‍රකාශ කරණ ලදි.</p><p>29. යන්නහුට ඇවැත්හු කෙතෙක් ද, සිටියහුට ඇවැත්හු කෙතෙක් ද, හුන්නහුට ඇවැත්හු කෙතෙක් ද, හොත්තනුට ඇවැත්හු කෙතෙක් ද යත්:</p><p>30. යන්නහුට (දුකුළා, පචිති, ථුලැසි, සඟවෙසෙස්) ඇවැත්හු සිවු දෙනෙකි. සිටියහුට ද එපමණෙකි. හුන්නහුට ඇවැත්හු සිවු දෙනෙකි. හොත්තහුට ද එපමණෙකි.</p></div>
+</div>
+<div class="row rule" id="p476">
+  <div class="gut"><a class="pn" href="#p476" aria-label="Paragraph 476">476</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">3. පාචිත්තියං</h4><p class="g">කති පාචිත්තියානි, සබ්බානි නානාවත්ථුකානි;</p><p class="g">අපුබ්බං අචරිමං, ආපජ්ජෙය්‍ය එකතො.</p><p class="g gs">පඤ්ච පාචිත්තියානි, සබ්බානි නානාවත්ථුකානි;</p><p class="g">අපුබ්බං අචරිමං, ආපජ්ජෙය්‍ය එකතො.</p><p class="g gs">කති පාචිත්තියානි, සබ්බානි නානාවත්ථුකානි;</p><p class="g">අපුබ්බං අචරිමං, ආපජ්ජෙය්‍ය එකතො.</p><p class="g gs">න පාචිත්තියානි, සබ්බානි නානාවත්ථුකානි;</p><p class="g">අපුබ්බං අචරිමං, ආපජ්ජෙය්‍ය එකතො.</p><p class="g gs">කති පාචිත්තියානි, සබ්බානි නානාවත්ථුකානි;</p><p class="g">කති වාචාය දෙසෙය්‍ය, වුත්තා ආදිච්චබන්ධුනා.</p><p class="g gs">පඤ්ච පාචිත්තියානි, සබ්බානි නානාවත්ථුකානි;</p><p class="g">එකවාචාය දෙසෙය්‍ය, වුත්තා ආදිච්චබන්ධුනා.</p><p class="g gs">කති පාචිත්තියානි, සබ්බානි නානාවත්ථුකානි;</p><p class="g">කති වාචාය දෙසෙය්‍ය, වුත්තා ආදිච්චබන්ධුනා.</p><p class="g gs">නව පාචිත්තියානි, සබ්බානි නානාවත්ථුකානි;</p><p class="g">එකවාචාය දෙසෙය්‍ය, වුත්තා ආදිච්චබන්ධුනා.</p><p class="g gs">කති පාචිත්තියානි, සබ්බානි නානාවත්ථුකානි;</p><p class="g">කිඤ්ච කිත්තෙත්වා දෙසෙය්‍ය, වුත්තා ආදිච්චබන්ධුනා.</p><p class="g gs">පඤ්ච පාචිත්තියානි, සබ්බානි නානාවත්ථුකානි;</p><p class="g">වත්ථුං කිත්තෙත්වා දෙසෙය්‍ය, වුත්තා ආදිච්චබන්ධුනා.</p><p class="g gs">කති පාචිත්තියානි, සබ්බානි නානාවත්ථුකානි;</p><p class="g">කිඤ්ච කිත්තෙත්වා දෙසෙය්‍ය, වුත්තා ආදිච්චබන්ධුනා.</p><p class="g gs">නව පාචිත්තියානි, සබ්බානි නානාවත්ථුකානි;</p><p class="g">වත්ථුං කිත්තෙත්වා දෙසෙය්‍ය, වුත්තා ආදිච්චබන්ධුනා.</p><p class="g gs">යාවතතියකෙ කති ආපත්තියො, කති වොහාරපච්චයා;</p><p class="g">ඛාදන්තස්ස කති ආපත්තියො, කති භොජනපච්චයා.</p><p class="g gs">යාවතතියකෙ තිස්සො ආපත්තියො, ඡ වොහාරපච්චයා;</p><p class="g">ඛාදන්තස්ස තිස්සො ආපත්තියො, පඤ්ච භොජනපච්චයා.</p><p class="g gs">සබ්බා යාවතතියකා, කති ඨානානි ගච්ඡන්ති;</p><p class="g">කතිනඤ්චෙව ආපත්ති, කතිනං අධිකරණෙන ච.</p><p class="g gs">සබ්බා යාවතතියකා, පඤ්ච ඨානානි ගච්ඡන්ති;</p><p class="g">පඤ්චන්නඤ්චෙව ආපත්ති, පඤ්චන්නං අධිකරණෙන ච.</p><p class="g gs">කතිනං විනිච්ඡයො හොති, කතිනං වූපසමෙන ච;</p><p class="g">කතිනඤ්චෙව අනාපත්ති, කතිහි ඨානෙහි සොභති.</p><p class="g gs">පඤ්චන්නං විනිච්ඡයො හොති, පඤ්චන්නං වූපසමෙන ච;</p><p class="g">පඤ්චන්නඤ්චෙව අනාපත්ති, තීහි ඨානෙහි සොභති.</p><p class="g gs">කති කායිකා රත්තිං, කති කායිකා දිවා;</p><p class="g">නිජ්ඣායන්තස්ස කති ආපත්ති, කති පිණ්ඩපාතපච්චයා.</p><p class="g gs">ද්වෙ කායිකා රත්තිං, ද්වෙ කායිකා දිවා;</p><p class="g">නිජ්ඣායන්තස්ස එකා ආපත්ති, එකා පිණ්ඩපාතපච්චයා.</p><p class="g gs">කතානිසංසෙ සම්පස්සං, පරෙසං සද්ධාය දෙසයෙ;</p><p class="g">උක්ඛිත්තකා කති වුත්තා, කති සම්මාවත්තනා.</p><p class="g gs">අට්ඨානිසංසෙ සම්පස්සං, පරෙසං සද්ධාය දෙසයෙ;</p><p class="g">උක්ඛිත්තකා තයො වුත්තා, තෙචත්තාලීස සම්මාවත්තනා.</p><p class="g gs">කති ඨානෙ මුසාවාදො, කති පරමන්ති වුච්චති;</p><p class="g">කති පාටිදෙසනීයා, කතිනං දෙසනාය ච.</p><p class="g gs">පඤ්ච ඨානෙ මුසාවාදො, චුද්දස පරමන්ති වුච්චති;</p><p class="g">ද්වාදස පාටිදෙසනීයා, චතුන්නං දෙසනාය ච.</p><p class="g gs">කතඞ්ගිකො මුසාවාදො, කති උපොසථඞ්ගානි;</p><p class="g">කති දූතෙය්‍යඞ්ගානි, කති තිත්ථියවත්තනා.</p><p class="g gs">අට්ඨඞ්ගිකො මුසාවාදො, අට්ඨ උපොසථඞ්ගානි;</p><p class="g">අට්ඨ දූතෙය්‍යඞ්ගානි, අට්ඨ තිත්ථියවත්තනා.</p><p class="g gs">කතිවාචිකා උපසම්පදා, කතිනං පච්චුට්ඨාතබ්බං;</p><p class="g">කතිනං ආසනං දාතබ්බං, භික්ඛුනොවාදකො කතිහි.</p><p class="g gs">අට්ඨවාචිකා උපසම්පදා, අට්ඨන්නං පච්චුට්ඨාතබ්බං;</p><p class="g">අට්ඨන්නං ආසනං දාතබ්බං, භික්ඛුනොවාදකො අට්ඨහි.</p><p class="g gs">කතිනං ඡෙජ්ජං හොති, කතිනං ථුල්ලච්චයං;</p><p class="g">කතිනඤ්චෙව අනාපත්ති, සබ්බෙසං එකවත්ථුකා.</p><p class="g gs">එකස්ස ඡෙජ්ජං හොති, චතුන්නං ථුල්ලච්චයං;</p><p class="g">චතුන්නඤ්චෙව අනාපත්ති, සබ්බෙසං එකවත්ථුකා.</p><p class="g gs">කති ආඝාතවත්ථූනි, කතිහි සඞ්ඝො භිජ්ජති;</p><p class="g">කතෙත්ථ පඨමාපත්තිකා, ඤත්තියා කරණා කති.</p><p class="g gs">නව ආඝාතවත්ථූනි, නවහි සඞ්ඝො භිජ්ජති;</p><p class="g">නවෙත්ථ පඨමාපත්තිකා, ඤත්තියා කරණා නව.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>31. සියල්ල නානාවස්තු ඇති කෙතෙක් පචිති ඇවැතුන්ට පෙරපසු නො ව එකවර අවදනේ ද යත්:</p><p>32. (තෙල්, මී, සකුරු, ගිතෙල්, වෙඬරු යන පස් බෙහෙත් නඟා තබා සත් දින ඉක්මවීමෙන්) සියල්ල නානාවස්තුක වූ පචිති ඇවැත් පස් දෙනකුන්ට පෙර පසු නො වැ එක්වර ම අවදනේ ය.</p><p>33. සියල්ල නානාවස්තු ඇති කෙතෙක් පචිති ඇවැතුන්ට පෙර පෙසු නො ව එකවර අවදනේ ද යත්:</p><p>34. (දී, මී, කිරි, තෙල්, ගිතෙල්, වෙඬරු, සකුරු, දියමස්, ගොඩමස් යන පිනී බොජුන් එකවර වළඳන මහණ) සියල්ල නානාවස්තුක වූ පචිති ඇවැත් නව දෙනකුන්ට පෙර පසු නො වැ එකවර ම අවදනේ යි.</p><p>35. සියල්ල නානාවස්තුක වූ කෙතෙක් පචිති ඇවැතුන් කෙතෙක් බසින් දෙසන්නේ දැ යි බුදුරජුන් විසින් වදාරණ ලද ද යත්:</p><p>36. සියල්ල නානාවස්තුක වූ (පස් බෙහෙත් පිළිබඳ) පචිති පසක් එක් ම වචනයෙන් දෙසන්නේ යැ යි බුදුරජුන් විසින් වදාරණ ලදි.</p><p>37. සියල්ල නානාවස්තුක වූ කෙතෙක් පචිති කෙතෙක් බසින් දෙසන්නේ දැ යි බුදුරජුන් විසින් වදාරණ ලද ද යත්:</p><p>38. සියල්ල නානාවස්තුක වූ පචිති ඇවැත් නවයක් එක් ම වචනයෙන් දෙසන්නේ යැ යි බුදුරජුන් විසින් වදාරණ ලදි.</p><p>39. සියල්ල නානවස්තුක වූ කෙතෙක් පචිති කුමක් කීර්‍තනය කොට දෙසන්නේ දැ යි බුදුරජුන් විසින් වදාරණ ලද ද යත්:</p><p>40. සියල්ල නානාවස්තුක වූ පචිති පසක් වස්තු කීර්‍තනය කොට දෙසන්නේ යැයි බුදුරජුන් විසින් වදාරණ ලදි.</p><p>41. සියල්ල නානාවස්තුක වූ කෙතෙක් පචිති කුමක් කීර්‍තනය කොට දෙසන්නේ දැ යි බුදුරජුන් විසින් වදාරණ ලද ද යත්:</p><p>42. සියල්ල නානාවස්තුක වූ පචිති ඇවැත් නවයක් වස්තු කීර්‍තනය කොට දෙසන්නේ යැ යි බුදුරජුන් විසින් වදාරණ ලදි.</p><p>43. යාවතතියකයෙහි ඇවැත්හු කෙතෙක් ද, වාග්ව්‍යවහාර හේතුවෙන් ඇවැත්හු කෙතෙක් ද, වළඳන්නහුට ඇවැත්හු කෙතෙක් ද, භෝජන හේතුවෙන් ඇවැත්හු කෙතෙක් ද යත්:</p><p>44. යාවතතියකයෙහි (පරිජි, සඟවෙසෙස්, පචිති) ඇවැත්හු තිදෙනෙකි, වාග්ව්‍යවහාර හේතුවෙන් (පරිජි, සඟවෙසෙස්, ථුලැසි, පචිති, පාටිදේසනීය, දුකුළා) ඇවැත්හු සදෙනෙකි. වළඳන්නහුට (ථුලැසි, දුකුළා, පචිති) ඇවැත්හු තිදෙනෙකි. භෝජන හේතුවෙන් (සඟවෙසෙස්, ථුලැසි, පචිති, පාටිදේසනීය, දුකුළා) ඇවැත්හු පස්දෙනෙකි.</p><p>45. සියලු යාවතතියක ආපත්තීහු කෙතෙක් තැනට යෙත් ද, කීදෙනකුන්හට ඇවැත් වේ ද, අධිකරණය කීදෙනකුන් පිළිබඳ ද යත්:</p><p>46. සියලු යාවතතියක ආපත්තීහු (දුකුළා, ථුලැසි, පරිජි, සඟවෙසෙස්, පචිති) පස් තැනකට යෙත්. ඇවැත් නම් පස්සහදැමියනට වෙයි. (යුක්ති විචාරණ සඞ්ඛ්‍යාත) අධිකරණය ද පස් සහදැමියනට ම වේ.</p><p>47. කීදෙනකුන්හට අධිකරණ විනිශ්චය වේ ද, කීදෙනකුන්හට අධිකරණ ශමථය වේ ද, කීදෙනකුන්හට ඇවැත් නො වේ ද, කෙතෙක් කරුණෙන් හොබී ද යත්:</p><p>48. අධිකරණ විනිශ්චය පස් සහදැමියනට වෙයි. පස්සහදැමියනට අධිකරණ ශමථය වෙයි. ඇවැත් නො වීම ද පස් සහදමියනට මැයි. (සඞ්ඝ, ගණ, පුද්ගල) තුන් කරුණෙන් හොබී.</p><p>49. රාත්‍රියෙති කායිකාපත්තීහු කෙතෙක් ද, දහවල්හි කායිකාපත්තීහු කෙතෙක් ද බලන්නහුට ඇවැත්හු කෙතෙක් ද, පිණ්ඩපාත හේතුවෙන් ඇවැත්හු කෙතෙක් ද යත්:</p><p>50. රාත්‍රියෙහි කායිකාපත්තීහු (පචිති, දුකුළා) දෙදෙනෙකැ. දහවල්හි කායිකා පත්තීහු දෙදෙනෙකැ. (අසවල් තැන ඇතැයි) බලන්නහුට එක් දුකුළා ඇවතෙකැ. පිණ්ඩපාත හේතුවෙන් එක් දුකුළා ඇවතෙකි.</p><p>51. කෙතෙක් අනුසස් දක්නේ මෙරමාහට සැදෑයෙන් ඇවැත දෙසන්නේ ද, උක්ඛිත්තකයෝ කෙතෙකැයි වදාරණ ලදහ. ද, ඒ උක්ඛිත්තකයන්ගේ ද මනා පැවැතුම්හු කෙතෙක් ද යත්:</p><p>52. අට අනුසස් දක්නේ මෙරමාහට සැදෑයෙන් ඇවැත දෙසන්නේ ය. උත්ක්‍ෂේපණීය කර්‍මය කරණු ලැබූවෝ තිදෙනෙකැ යි වදාරණ ලදහ. මනා පැවැතුම්හු තෙසාලිසෙකි.</p><p>53. මුසාවාදය කෙතෙක් ආපත්තිස්ථානගත වේ දී කෙතෙක් පරම යැ යි කියනු ලැබේ ද, පාටිදේසනීයයෝ කෙතෙක් ද, කීදෙනකුන්හට වරද දෙසීම් වේ ද යත්:</p><p>54. මුසාවාදය (පරිජි, සඟවෙසෙස්, ථුලැසි, පචිති, දුකුළා) පස් තැනකට යන්නේ වෙයි. පරම තුදුසෙකැ යි කියනු ලැබෙයි. පාටිදේසනීයයෝ (භික්‍ෂුන්ගේ සතරක් හා භික්‍ෂුණීන්ගේ අටෙකැයි) දොළොසෙකි. (දෙව්දත් ආදි) සතර දෙනකුන් ගේ වරද දෙසීම් වේ.</p><p>55. මුසාවාදය කෙතෙක් අඞ්ග ඇත්තේ ද, උපෝසථාඞ්ගයෝ කෙතෙක් ද, දුතාඞ්ගයෝ කෙතෙක් ද, තීර්‍ත්‍ථකයන් විසින් පිරියයුතු වත් කෙතෙක් ද යත්:</p><p>56. මුසාවාදය අටඟක් ඇත්තේ වේ. උපෝසථාඞ්ගයෝ අටදෙනෙකි ධූතාඞ්ගයෝ අටදෙනෙකි. තීර්‍ත්‍ථකයන්ගේ වත් අටෙකි.</p><p>57. (භික්‍ෂුණීන්ගේ) උපසම්පදා කෙතෙක් වාක්‍යයන්ගෙන් යුක්ත වන්නී ද, කීදෙනකුන් දැක හුනස්නෙන් නැඟිටිය යුතු ද, කීදෙනකුන්හට අසුන් දියයුතු ද, භික්ඛුනෝවාදක මහණ අඞ්ග කීයකින් යුක්ත වියයුතු ද, යත්:</p><p>58. (භික්‍ෂුණීන්ගේ) උපසම්පදා ඤත්තිචතුත්‍ථකම්ම වාක්‍යය භික්‍ෂුභික්‍ෂුණී දෙපසෙහි වශයෙන්) අෂ්ට වාක්‍යයකින් යුක්ත වන්නී ය. (භික්‍ෂුණින්) අටදෙනකුන් හට (බත්හලෙහි වැඩිමහලු පිළිවෙළින්) දැක හුනස්නෙන් නැඟිය යුතු යි. (භික්‍ෂුණීන්) අටදෙනකුන්හට (වැඩිමහලු පිළිවෙළින්) අසුන් දියයුතු යි. භික්ඛුනෝවාදක මහණ (සීලවා හොති යනාදි) අටඟින් යුක්ත වියයුතු යි.</p><p>59. සියල්ලන්ට (සඞ්ඝභේද සඞ්ඛ්‍යාත) එක් වස්තුවක් ඇත්තේ කීදෙනකුන් හට පරිජි වේද, කී දෙනකුන්හට ථුලැසි වේ ද, කීදෙනකුන්හට ඇවැත් නො වේ ද යත්:</p><p>60. සියල්ලන්ට (සඞ්ඝභේද සඞ්ඛ්‍යාත) එක් වස්තුවක් ඇත්තේ ඒ එකකුහට (භේදකානුවර්‍තක) සතර දෙනාහට ථුලැසි වෙයි. (ධර්‍මවාදී ඉතිරි) සතරදෙනාහට ඇවැත් නො වේ.</p><p>61. ආඝාත වස්තූහු කෙතෙක් ද, කී දෙනකුන්ගෙන් සඞ්ඝයා බිඳේ ද, මෙහි ප්‍රථමාපත්තිකයෝ කෙතෙක් ද, ඤත්තියෙන් කටයුතු කර්‍මයෝ කෙතෙක් ද යත්:</p><p>62. ආඝාතවස්තූහු නවයෙකි. භික්‍ෂූන් නවදෙනකුන්ගෙන් සඞ්ඝයා බිඳේ. මෙහි ප්‍රථමාපත්තිකයෝ නවදෙනෙකි. ඤත්තියෙන් කටයුතු කර්‍මයෝ නවදෙනෙකි.</p></div>
+</div>
+<div class="row rule" id="p477">
+  <div class="gut"><a class="pn" href="#p477" aria-label="Paragraph 477">477</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">4. අවන්දනීයපුග්ගලාදි</h4><p class="g">කති පුග්ගලා නාභිවාදෙතබ්බා, අඤ්ජලිසාමිචෙන ච;</p><p class="g">කතිනං දුක්කටං හොති, කති චීවරධාරණා.</p><p class="g gs">දස පුග්ගලා නාභිවාදෙතබ්බා, අඤ්ජලිසාමිචෙන ච;</p><p class="g">දසන්නං දුක්කටං හොති, දස චීවරධාරණා.</p><p class="g gs">කතිනං වස්සංවුට්ඨානං, දාතබ්බං ඉධ චීවරං;</p><p class="g">කතිනං භන්තෙ දාතබ්බං, කතිනඤ්චෙව න දාතබ්බං.</p><p class="g gs">පඤ්චන්නං වස්සංවුට්ඨානං, දාතබ්බං ඉධ චීවරං;</p><p class="g">සත්තන්නං සන්තෙ දාතබ්බං, සොළසන්නං න දාතබ්බං.</p><p class="g gs">කතිසතං රත්තිසතං, ආපත්තියො ඡාදයිත්වාන;</p><p class="g">කති රත්තියො වසිත්වාන, මුච්චෙය්‍ය පාරිවාසිකො.</p><p class="g gs">දසසතං රත්තිසතං, ආපත්තියො ඡාදයිත්වාන;</p><p class="g">දස රත්තියො වසිත්වාන, මුච්චෙය්‍ය පාරිවාසිකො.</p><p class="g gs">කති කම්මදොසා වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">චම්පායං විනයවත්ථුස්මිං, සබ්බෙව අධම්මිකා (සබ්බෙ අධම්මිකා (සී. ස්‍යා.)) කති.</p><p class="g gs">ද්වාදස කම්මදොසා වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">චම්පායං විනයවත්ථුස්මිං, සබ්බෙව අධම්මිකා (සබ්බෙවාධම්මිකා (සී.), සබ්බෙ අධම්මිකා (ස්‍යා.)) කතා.</p><p class="g gs">කති කම්මසම්පත්තියො වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">චම්පායං විනයවත්ථුස්මිං, සබ්බෙව ධම්මිකා කති.</p><p class="g gs">චතස්සො කම්මසම්පත්තියො වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">චම්පායං විනයවත්ථුස්මිං, සබ්බෙව ධම්මිකා කතා.</p><p class="g gs">කති කම්මානි වුත්තානි, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">චම්පායං විනයවත්ථුස්මිං, ධම්මිකා අධම්මිකා කති.</p><p class="g gs">ඡ කම්මානි වුත්තානි, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">චම්පායං විනයවත්ථුස්මිං, එකෙත්ථ ධම්මිකා කතා;</p><p class="g">පඤ්ච අධම්මිකා වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා.</p><p class="g gs">කති කම්මානි වුත්තානි, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">චම්පායං විනයවත්ථුස්මිං, ධම්මිකා අධම්මිකා කති.</p><p class="g gs">චත්තාරි කම්මානි වුත්තානි, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">චම්පායං විනයවත්ථුස්මිං, එකෙත්ථ ධම්මිකා කතා;</p><p class="g">තයො අධම්මිකා වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා.</p><p class="g gs">යං දෙසිතංනන්තජිනෙන තාදිනා;</p><p class="g">ආපත්තික්ඛන්ධානි විවෙකදස්සිනා;</p><p class="g">කතෙත්ථ සම්මන්ති විනා සමථෙහි;</p><p class="g">පුච්ඡාමි තං බ්‍රූහි විභඞ්ගකොවිද.</p><p class="g gs">යං දෙසිතංනන්තජිනෙන තාදිනා;</p><p class="g">ආපත්තික්ඛන්ධානි විවෙකදස්සිනා;</p><p class="g">එකෙත්ථ සම්මති විනා සමථෙහි;</p><p class="g">එතං තෙ අක්ඛාමි විභඞ්ගකොවිද.</p><p class="g gs">කති ආපායිකා වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">විනයං පටිජානන්තස්ස, විනයානි (විසයානි (සී. ස්‍යා. එවමුපරිපි)) සුණොම තෙ.</p><p class="g gs">ඡඌනදියඩ්ඪසතා වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">ආපායිකා නෙරයිකා, කප්පට්ඨා සඞ්ඝභෙදකා;</p><p class="g">විනයං පටිජානන්තස්ස, විනයානි සුණොහි මෙ.</p><p class="g gs">කති නාපායිකා වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">විනයං පටිජානන්තස්ස, විනයානි සුණොම තෙ.</p><p class="g gs">අට්ඨාරස නාපායිකා වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">විනයං පටිජානන්තස්ස, විනයානි සුණොහි මෙ.</p><p class="g gs">කති අට්ඨකා වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">විනයං පටිජානන්තස්ස, විනයානි සුණොම තෙ.</p><p class="g gs">අට්ඨාරස අට්ඨකා වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">විනයං පටිජානන්තස්ස, විනයානි සුණොහි මෙ.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>63. කෙතෙක් පුඟුලෝ නො වැන්ද යුත්තෝ ද, (කීදෙනකුන්හට) සාමීචිකර්‍ම සහිත අඤ්ජලිකර්‍ම නො කටයුතු ද, කීදෙනකුන්හට දුකුළා වේ ද, අතිරේක සිවුරු දැරීම් කෙතෙක් ද යත්:</p><p>64. දස පුඟුලෝ නො වැන්ද යුත්තාහ. සාමීචිකර්‍ම සහිත අඤ්ජලිකර්‍ම ඔවුනට නොකටයුතු යි. (ඒ දසදෙනාට වත් කරන්නහුට) දුකුළා වේ. අතිරේක සිවුරු දැරීම දස දිනක් පමණි.</p><p>65. වැස නිමවූ වස් ඇති කී දෙනකුන්හට මෙහි සිවුරු දිය යුතු ද, කීදෙනකුන්හට (සුදුසු ප්‍රතිග්‍රාහකයකු) ඇති කල්හි දියයුතු ද, කීදෙනකුන්හට නොදියයුතු ද යත්:</p><p>66. විසූ වස් ඇති පස්සහදැමියනට මෙහි සිවුරු (සම්මුඛයෙහි) දියයුතු යි. (උම්මත්තක උක්ඛිත්තකාදි) සත්දෙනාහට අසම්මුඛයෙහිදු දියයුතු යි. (පණ්ඩකාදි) සොළොස් දෙනාහට සිවුරු නො දියයුතු යි.</p><p>67. කී සියයක් ඇවැත් රෑ සියයක් සඟවා පිරිවෙස් වසන තැනැත්තේ කී රැයක් වැස මිදෙන්නේ ද යත්:</p><p>68. සියක් රැයක් තුළ ඇවැත් දහසක් සඟවා පිරිවෙස් වසන තැනැත්තේ දස රැයක් වැස මිදෙන්නේ යි.</p><p>69. කෙතෙක් සියල්ල ම දැහැමි නො වූ කෙතෙක් කර්‍ම දෝෂයෝ සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් චම්පා නුවරැ විනය වස්තුවෙහි වදාරණ ලදහු ද යත්:</p><p>70. චම්පා නුවරැ විනය වස්තුවෙහි සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් සියල්ල ම දැහැමි නො වූ අපලෝකන ආදි කර්‍ම සතර “අධම්මේන වග්ගා” ආදි තුන් තුන් අයුරින් දොළොස් කර්‍ම දෝෂයෝ වදාරණ ලදහ.</p><p>71. චම්පා නුවරැ විනය වස්තුවෙහි කෙතෙක් සියල්ල ම දැහැමි වූ කෙතෙක් කර්‍ම සම්පත්තීහු සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් වදාරණ ලදහු ද යත්:</p><p>72. චම්පා නුවරැ විනය වස්තුවෙහි සූර්‍ය්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් සියල්ල ම දැහැමි වූ (අපලෝකන ආදි සතර “ධම්මේන සමග්ගං” ආදි විසින්) සතර සම්පත්තීහු වදාරණ ලදහ.</p><p>73. සූර්‍ය්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් චම්පා නුවරැ විනය වස්තුවෙහි කෙතෙක් කර්‍මයෝ වදාරණ ලදහු ද ධාර්මික වූවෝ කෙතෙක් ද, අධාර්මික වූවෝ කෙතෙක් ද යත්:</p><p>74. සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් චම්පා නුවරැ විනය වස්තුවෙහි (“අධම්මේන වග්ගකම්මං ආදි”) ෂට් කර්‍ම කෙනෙක් දේශිතයහ. මෙහි (ධර්‍මයෙන් කරණ සමනුභාසන) කර්‍මය වූ එකම කර්‍මය ධාර්මික යයි ප්‍රකාශිත යැ. සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් කර්‍ම පසෙක් අධාර්මික යයි වදාරණ ලදී.</p><p>75. චම්පා නුවරැ විනය වස්තුවෙහි සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් කෙතෙක් කර්‍මයෝ වදාරණ ලදහ. ද ධාර්මික වූවෝ කෙතෙක් ද, අධාර්මික වූවෝ කෙතෙක් ද යත්:</p><p>76. චම්පා නුවරැ විනය වස්තුවෙහි සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් (අධම්මේන වග්ග කම්මං යනාදි) කර්‍ම සතරෙක් වදාරණ ලදී. මෙහි (“ධම්මෙන සමග්ග කම්මං” යන) එකම කර්‍මය ධාර්මික යයි ප්‍රකාශ කරණ ලදී. සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් කර්‍ම තුණෙක් අධාර්මික යයි වදාරණ ලදී.</p><p>77. තාදී වූ විවේකදර්ශී වූ අනන්තජිනයන් විසින් දෙසන ලද යම් ඇවැත් කඳුහු වෙත් ද, මෙහි කෙතෙක් ඇවැත් ශමථයෙන් තොර වැ සන්හිඳේ දැයි විභඞ්ගකෝවිදය, ඔබ විචාරමි, වදාළ මැනැවැ.</p><p>78. තාදී වූ විවේකදර්ශී වූ අනන්තජිනයන් විසින් දෙසන ලද යම් ඇවැත් කඳුහු වෙත් ද, ඔවුනතුරෙන් එක ම සම්මුඛථාවිනය හෝ පාරාජිකාපත්තිස්කන්‍ධය හෝ ශමථයෙන් තොර වැ සන්හිඳේ. විභඞ්ගකෝවිදය, ඔබට මෙය කියමි.</p><p>79. සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් කීදෙනෙක් ආපායිකයහ යි වදාරණ ලදහු ද? විනය දන්නා වූ ඔබගේ විනය නය අසම්හ.</p><p>80. සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් සයක් අඩු එක්සියපණස් දෙනෙක් සඞ්ඝභේදක පුද්ගලයෝ ආපායිකයහ, නේරයිකයහ, කල්පස්ථායීහ යි වදාරණ ලද්දාහ. විනය දන්නා වූ මාගේ විනය නය අසව.</p><p>81. සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් කී දෙනෙක් ආපායික නො වන්නාහ යි වදාරණ ලදහු ද? විනය දන්නා වූ ඔබගේ විනය නය අසම්හ.</p><p>82. සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් අටළොස් දෙනෙක් ආපායික නො වන්නාහ යි වදාරණ ලදහ. විනය දන්නා වූ මාගේ විනය නය අසව.</p><p>83. සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් කෙතෙක් අෂ්ටකයෝ වදාරණ ලදහ. ද? විනය දන්නා වූ ඔබගේ විනය නය අසමු.</p><p>84. සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් අෂ්ටකයෝ අටළොසක් වදාරණ ලදහ. විනය දන්නා වූ මාගේ විනය නය අසව.</p></div>
+</div>
+<div class="row rule" id="p478">
+  <div class="gut"><a class="pn" href="#p478" aria-label="Paragraph 478">478</a></div>
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">5. සොළසකම්මාදි</h4><p class="g">කති කම්මානි වුත්තානි, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">විනයං පටිජානන්තස්ස, විනයානි සුණොම තෙ.</p><p class="g gs">සොළස කම්මානි වුත්තානි, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">විනයං පටිජානන්තස්ස, විනයානි සුණොහි මෙ.</p><p class="g gs">කති කම්මදොසා වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">විනයං පටිජානන්තස්ස, විනයානි සුණොම තෙ.</p><p class="g gs">ද්වාදස කම්මදොසා වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">විනයං පටිජානන්තස්ස, විනයානි සුණොහි මෙ.</p><p class="g gs">කති කම්මසම්පත්තියො වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">විනයං පටිජානන්තස්ස, විනයානි සුණොම තෙ.</p><p class="g gs">චතස්සො කම්මසම්පත්තියො වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">විනයං පටිජානන්තස්ස, විනයානි සුණොහි මෙ.</p><p class="g gs">කති කම්මානි වුත්තානි, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">විනයං පටිජානන්තස්ස, විනයානි සුණොම තෙ.</p><p class="g gs">ඡ කම්මානි වුත්තානි, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">විනයං පටිජානන්තස්ස, විනයානි සුණොහි මෙ.</p><p class="g gs">කති කම්මානි වුත්තානි, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">විනයං පටිජානන්තස්ස, විනයානි සුණොම තෙ.</p><p class="g gs">චත්තාරි කම්මානි වුත්තානි, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">විනයං පටිජානන්තස්ස, විනයානි සුණොහි මෙ.</p><p class="g gs">කති පාරාජිකා වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">විනයං පටිජානන්තස්ස, විනයානි සුණොම තෙ.</p><p class="g gs">අට්ඨ පාරාජිකා වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">විනයං පටිජානන්තස්ස, විනයානි සුණොහි මෙ.</p><p class="g gs">කති සඞ්ඝාදිසෙසා වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">විනයං පටිජානන්තස්ස, විනයානි සුණොම තෙ.</p><p class="g gs">තෙවීස සඞ්ඝාදිසෙසා වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">විනයං පටිජානන්තස්ස, විනයානි සුණොහි මෙ.</p><p class="g gs">කති අනියතා වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">විනයං පටිජානන්තස්ස, විනයානි සුණොම තෙ.</p><p class="g gs">ද්වෙ අනියතා වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">විනයං පටිජානන්තස්ස, විනයානි සුණොහි මෙ.</p><p class="g gs">කති නිස්සග්ගියා වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">විනයං පටිජානන්තස්ස, විනයානි සුණොම තෙ.</p><p class="g gs">ද්වෙචත්තාලීස නිස්සග්ගියා වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">විනයං පටිජානන්තස්ස, විනයානි සුණොහි මෙ.</p><p class="g gs">කති පාචිත්තියා වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">විනයං පටිජානන්තස්ස, විනයානි සුණොම තෙ.</p><p class="g gs">අට්ඨාසීතිසතං පාචිත්තියා වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">විනයං පටිජානන්තස්ස, විනයානි සුණොහි මෙ.</p><p class="g gs">කති පාටිදෙසනීයා වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">විනයං පටිජානන්තස්ස, විනයානි සුණොම තෙ.</p><p class="g gs">ද්වාදස පාටිදෙසනීයා වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">විනයං පටිජානන්තස්ස, විනයානි සුණොහි මෙ.</p><p class="g gs">කති සෙඛියා වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">විනයං පටිජානන්තස්ස, විනයානි සුණොම තෙ.</p><p class="g gs">පඤ්චසත්තති සෙඛියා වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">විනයං පටිජානන්තස්ස, විනයානි සුණොහි මෙ.</p><p class="g gs">යාව සුපුච්ඡිතං තයා, යාව සුවිස්සජ්ජිතං මයා;</p><p class="g">පුච්ඡාවිස්සජ්ජනාය වා, නත්ථි කිඤ්චි අසුත්තකන්ති.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>85. සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් කෙතෙක් කර්‍මයෝ වදාරණ ලදහ. ද? විනය දන්නා වූ ඔබගේ විනය නය අසමු.</p><p>86. සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් කර්‍මයෝ සොළොසක් වදාරණ ලදහ. විනය දන්නා වූ මාගේ විනය නය අසව.</p><p>87. සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් කෙතෙක් කර්‍මදෝෂයෝ වදාරණ ලදහ. ද? විනය දන්නා වූ ඔබගේ විනය නය අසමු.</p><p>88. සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් කර්‍මදෝෂයෝ දොළොසක් වදාරණ ලදහ. විනය දන්නා වූ මාගේ විනය නය අසව.</p><p>89. සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් කෙතෙක් කර්‍මසම්පත්තීහු වදාරණ ලදහු ද? විනය දන්නා වූ ඔබගේ විනය නය අසමු.</p><p>90 සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් කර්‍මසම්පත්තීහු සතරක් වදාරණ ලදහ, විනය දන්නාවූ මාගේ විනය නය අසව.</p><p>91. සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් කෙතෙක් කර්‍මයෝ වදාරණ ලදහු ද? විනය දන්නා වූ ඔබගේ විනය නය අසමු.</p><p>92. සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් කර්‍මයෝ සයක් වදාරණ ලදහ. විනය දන්නා වූ මාගේ විනය නය අසව.</p><p>93. සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් කෙතෙක් කර්‍මයෝ වදාරණ ලදහුද? විනය දන්නා වූ ඔබගේ විනය නය අසමු.</p><p>94. සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් කර්‍මයෝ සතරක් වදාරණ ලදහ. විනය දන්නා වූ මාගේ විනය නය අසව.</p><p>95. සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් කෙතෙක් පාරාජිකාපත්තීහු වදාරණ ලදහු ද? විනය දන්නා වූ ඔබගේ විනය නය අසමු.</p><p>96. සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් (භික්‍ෂු භික්‍ෂුණීන්ගේ වශයෙන්) පාරාජිකාපත්තීහු අටක් වදාරණ ලදහ. විනය දන්නාවූ මාගේ විනය නය අසව.</p><p>97. සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් කෙතෙක් සඞ්ඝාදිසේසාපත්තීහු වදාරණ ලදහු ද? විනය දන්නා වූ ඔබගේ විනය නය අසමු.</p><p>98. සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් සඞ්ඝාදිසේසාපත්තීහු තෙවිස්සක් වදාරණ ලදහ. විනය දන්නා වූ මාගේ විනය නය අසව.</p><p>99. සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් කෙතෙක් අනියතාපත්තීහු වදාරණ ලදහු ද? විනය දන්නා වූ ඔබගේ විනය නය අසමු.</p><p>100. සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් අනියතාපත්තීහු දෙදෙනෙක් වදාරණ ලදහ, විනය දන්නා වූ මාගේ විනය නය අසව.</p><p>101. සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් කෙතෙක් නිස්සග්ගියාපත්තීහු වදාරණ ලදහු ද? විනය දන්නා වූ ඔබගේ විනය නය අසමු.</p><p>102. සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් නිස්සග්ගියාපත්තීහු දෙසාළිසක් වදාරණ ලදහ. විනය දන්නා වූ මාගේ විනය නය අසව.</p><p>103. සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් කෙතෙක් පාචිත්තියාපත්තීහු වදාරණ ලදහු ද? විනය දන්නා වූ ඔබගේ විනය නය අසමු.</p><p>104. සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් පාචිත්තියාපත්තීහු එක්සිය අටාසුවක් වදාරණ ලදහ. විනය දන්නා වූ මාගේ විනයනය අසව.</p><p>105. සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් කෙතෙක් පාටිදේසනීයාපත්තීහු වදාරණ ලදහු ද? විනය දන්නා වූ ඔබගේ විනය නය අසමු.</p><p>106. සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් පාටිදේසනීයාපත්තීහු දොළොසක් වදාරණ ලදහ. විනය දන්නා වූ මාගේ විනය නය අසව.</p><p>107. සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් කෙතෙක් සෙබියා ධර්‍මයෝ වදාරණ ලදහු ද? විනය දන්නා වූ ඔබගේ විනය නය අසමු.</p><p>108. සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් පන්සැත්තෑවක් සෙබියා ධර්‍මයෝ වදාරණ ලදහ. විනය දන්නා වූ මාගේ විනය නය අසව.</p><p>109. ඔබ විසින් යම්තාක් මොනොවට විචාරණ ලද්දේ ද? මා විසින් යම්තාක් මොනොවට විසඳන ලද්දේ ද, (ඒ තාක්ම) ප්‍රශ්න ඇසීමෙහි හෝ විසඳීමෙහි හෝ කිසි අයුත්තෙක් නැත්තේ යි.</p></div>
+</div>
+<section class="vend" aria-label="End of the text">
+  <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>දුතියගාථාසඞ්ගණිකං නිට්ඨිතං.</p></div>
+  <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p class="ctr">දෙවන ගාථා සඩ්ගණිකය නිමි.</p></div>
+</section>
+<!-- END TEXT -->
+</div>
+
+<p class="srcnote">Pāli: Chaṭṭha Saṅgāyana (VRI), Parivārapāḷi, Dutiyagāthāsaṅgaṇikaṃ, §474–478, in Sinhala script; notes in brackets are its variant readings, and the bold is the edition’s. Sinhala: the Buddha Jayanthi translation, as published on tipitaka.lk, with its own paragraph numbers and footnotes (it is the only Sinhala translation of the Vinaya Piṭaka among this site’s sources). Each row holds one numbered paragraph of CST and the Buddha Jayanthi paragraphs that cover the same text, found by comparing the two editions’ Pāli and read by hand where they divide it differently. All texts are shown as given.</p>
+
+</div>
+
+
+<nav class="pager" aria-label="Pages"><a href="vagga-17.html">← 17. අත්ථාපත්තිසමුට්ඨානං</a><a href="index.html">All pages</a><a href="vagga-19.html">19. සෙදමොචනගාථා →</a></nav>
+<div class="flag thin" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+<footer>දුතියගාථාසඞ්ගණිකං නිට්ඨිතං.</footer><!--credline--><p class="credline" style="margin:10px 0 0;text-align:center;font-family:var(--f-latin);font-size:14px;color:var(--faint)"><a href="../credits.html" style="color:var(--accent)">Sources &amp; credits · මූලාශ්‍ර</a></p>
+</div>
+<script>
+(function(){
+  var btn=document.getElementById("pali-toggle");
+  if(btn)btn.addEventListener("click",function(){
+    var on=btn.getAttribute("data-on")!=="true";
+    btn.setAttribute("data-on",String(on));btn.textContent=on?"Hide Pāli":"Show Pāli";
+    document.body.classList.toggle("no-pali",!on);
+  });
+  /* a link to a paragraph that sits inside a row (#p11 in the row of §10–11): mark the row */
+  function hit(){document.querySelectorAll(".row.hit").forEach(function(r){r.classList.remove("hit");});
+    var id=location.hash.slice(1);if(!id)return;var el=document.getElementById(id);
+    if(el&&el.classList.contains("anc")){var r=el.closest(".row");if(r)r.classList.add("hit");}}
+  window.addEventListener("hashchange",hit);hit();
+})();
+</script>
+<script id="ux-nav-js">
+(function(){
+  /* back to top: shown once the reader is more than a screen and a half down */
+  var b=document.createElement("button");b.type="button";b.className="totop";b.textContent="\u2191";
+  b.setAttribute("aria-label","Back to top \u00b7 \u0d89\u0dc4\u0dc5\u0da7");b.title="Back to top";
+  document.body.appendChild(b);
+  var rm=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+  b.addEventListener("click",function(){window.scrollTo({top:0,behavior:rm?"auto":"smooth"});
+    var h=document.querySelector(".site-bar a, h1");if(h&&h.focus)h.focus({preventScroll:true});});
+  var tick=false;
+  function upd(){tick=false;b.classList.toggle("on",window.scrollY>window.innerHeight*1.5);}
+  window.addEventListener("scroll",function(){if(!tick){tick=true;requestAnimationFrame(upd);}},{passive:true});upd();
+  /* the maps menu closes on a click elsewhere or Esc */
+  var d=document.querySelector(".site-bar details.maps");
+  if(d){document.addEventListener("click",function(e){if(d.open&&!d.contains(e.target))d.open=false;});
+    document.addEventListener("keydown",function(e){if(e.key==="Escape"&&d.open){d.open=false;d.querySelector("summary").focus();}});}
+  /* a sutta page remembers where the reader is (the paragraph row at the top of the screen) */
+  var m=/([a-z]+)\/((?:text|vagga|sutta)-\d+\.html)$/.exec(location.pathname);
+  if(m){
+    var K="vp-last-read",arts=document.querySelectorAll(".row[id^='p']"),h1=document.querySelector("h1"),
+        bk=document.querySelector(".site-bar .toc .bk"),t=null;
+    function save(){t=null;var id="",y=document.querySelector(".site-bar");y=y?y.getBoundingClientRect().bottom+8:60;
+      for(var i=0;i<arts.length;i++){var r=arts[i].getBoundingClientRect();if(r.bottom>y){id=arts[i].id;break;}}
+      var rec={href:m[1]+"/"+m[2]+(id&&window.scrollY>200?"#"+id:""),book:bk?bk.textContent.trim():"",
+               vagga:h1?h1.textContent.trim():"",sutta:id?id.replace(/^p/,""):"",at:Date.now()};
+      try{localStorage.setItem(K,JSON.stringify(rec));}catch(e){}}
+    window.addEventListener("scroll",function(){if(!t)t=setTimeout(save,800);},{passive:true});
+    window.addEventListener("pagehide",save);save();
+  }
+})();
+</script>
+</body>
+</html>

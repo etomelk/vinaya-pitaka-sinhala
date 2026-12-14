@@ -1,0 +1,831 @@
+{
+ "book": "pv",
+ "n": 17,
+ "cst": "vin02m4",
+ "cst_head": "Atthāpattisamuṭṭhānaṃ",
+ "name": "Atthāpattisamuṭṭhānaṃ",
+ "labels": [
+  "470",
+  "471",
+  "472",
+  "473"
+ ],
+ "plk_file": null,
+ "bjt_file": [
+  "vp-pv-14.json"
+ ],
+ "bjt_pali_title": "සමුට්ඨානං",
+ "bjt_si_title": "සමුට්ඨානය",
+ "bjt_page": 266,
+ "khandhaka": true,
+ "rows": [
+  {
+   "labels": [
+    "470"
+   ],
+   "likeness": [
+    0.99
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "470",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Atthāpatti acittako āpajjati, sacittako vuṭṭhāti. Atthāpatti sacittako āpajjati, acittako vuṭṭhāti. Atthāpatti acittako āpajjati, acittako vuṭṭhāti. Atthāpatti sacittako āpajjati, sacittako vuṭṭhāti. Atthāpatti kusalacitto āpajjati, kusalacitto vuṭṭhāti. Atthāpatti kusalacitto āpajjati, akusalacitto vuṭṭhāti. Atthāpatti kusalacitto āpajjati, abyākatacitto vuṭṭhāti. Atthāpatti akusalacitto āpajjati, kusalacitto vuṭṭhāti. Atthāpatti akusalacitto āpajjati, akusalacitto vuṭṭhāti. Atthāpatti akusalacitto āpajjati, abyākatacitto vuṭṭhāti. Atthāpatti abyākatacitto āpajjati, kusalacitto vuṭṭhāti. Atthāpatti abyākatacitto āpajjati, akusalacitto vuṭṭhāti. Atthāpatti abyākatacitto āpajjati, abyākatacitto vuṭṭhāti."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Paṭhamaṃ pārājikaṃ katihi samuṭṭhānehi samuṭṭhāti? Paṭhamaṃ pārājikaṃ ekena samuṭṭhānena samuṭṭhāti. Kāyato ca cittato ca samuṭṭhāti, na vācato."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Dutiyaṃ pārājikaṃ katihi samuṭṭhānehi samuṭṭhāti? Dutiyaṃ pārājikaṃ tīhi samuṭṭhānehi samuṭṭhāti – siyā kāyato ca cittato ca samuṭṭhāti, na vācato; siyā vācato ca cittato ca samuṭṭhāti, na kāyato; siyā kāyato ca vācato ca cittato ca samuṭṭhāti."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Tatiyaṃ pārājikaṃ katihi samuṭṭhānehi samuṭṭhāti? Tatiyaṃ pārājikaṃ tīhi samuṭṭhānehi samuṭṭhāti – siyā kāyato ca cittato ca samuṭṭhāti, na vācato; siyā vācato ca cittato ca samuṭṭhāti, na kāyato; siyā kāyato ca vācato ca cittato ca samuṭṭhāti."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Catutthaṃ pārājikaṃ katihi samuṭṭhānehi samuṭṭhāti? Catutthaṃ pārājikaṃ tīhi samuṭṭhānehi samuṭṭhāti – siyā kāyato ca cittato ca samuṭṭhāti, na vācato; siyā vācato ca cittato ca samuṭṭhāti, na kāyato; siyā kāyato ca vācato ca cittato ca samuṭṭhāti."
+       ]
+      ],
+      [
+       [
+        "centre",
+        "Cattāro pārājikā niṭṭhitā."
+       ]
+      ]
+     ],
+     "pts": [
+      "5.0207"
+     ],
+     "title": "1. Pārājikaṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "අත්ථාපත්ති අචිත්තකො ආපජ්ජති සචිත්තකො වුට්ඨාති, අත්ථාපත්ති සචිත්තකො ආපජ්ජති අචිත්තකො වුට්ඨාති, අත්ථාපත්ති අචිත්තකො ආපජ්ජති අචිත්තකො වුට්ඨාති, අත්ථාපත්ති සචිත්තකො ආපජ්ජති සචිත්තකො වුට්ඨාති, අත්ථාපත්ති කුසලචිත්තො ආපජ්ජති කුසලචිත්තො වුට්ඨාති, අත්ථාපත්ති කුසලචිත්තො ආපජ්ජති අකුසලචිත්තො වුට්ඨාති, අත්ථාපත්ති කුසලචිත්තො ආපජ්ජති අබ්යාකතචිත්තො වුට්ඨාති, අත්ථාපත්ති අකුසලචිත්තො ආපජ්ජති අකුසලචිත්තො වුට්ඨාති, අත්ථාපත්ති අකුසලචිත්තො ආපජ්ජති කුසලචිත්තො වුට්ඨාති, අත්ථාපත්ති අකුසලචිත්තො ආපජ්ජති අබ්යාකතචිත්තො වුට්ඨාති, අත්ථාපත්ති අබ්යාකතචිත්තො ආපජ්ජති කුසලචිත්තො වුට්ඨාති, අත්ථාපත්ති අබ්යාකතචිත්තො ආපජ්ජති අකුසලචිත්තො වුට්ඨාති, අත්ථාපත්ති අබ්යාකතචිත්තො ආපජ්ජති අබ්යාකතචිත්තො වුට්ඨාති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. ඇවැතෙක් ඇත, අචිත්තක වැ අවදී, සචිත්තක වැ නැගෙයි, ඇවැතෙක් ඇත සචිත්තක වැ අවදී, අචිත්තක වැ නැගෙයි, ඇවැතෙක් ඇත, අචිත්තක වැ අවදී, අචිත්තක වැ නැගෙයි, ඇවැතෙක් ඇත, සචිත්තක වැ අවදී, සචිත්තක වැ නැගෙයි, ඇවැතෙක් ඇත, කුසල්සිත් ඇති වැ අවදී, කුසල්සිත් ඇතිවැ නැඟෙයි, ඇවැතෙක් ඇත, කුසල්සිත් ඇති වැ අවදී, අකුසල් සිත් ඇති වැ නැඟෙයි, ඇවැතෙක් ඇත, කුසල් සිත් ඇති වැ අවදී, අව්‍යාකෘත සිත් ඇති වැ නැඟෙයි, ඇවැතෙක් ඇත, අකුසල්සිත් ඇති වැ අවදී, කුසල් සිත් ඇති වැ නැගෙයි, ඇවතෙක් ඇත, කුසල් සිත් ඇති වැ අවදී, අකුසල් සිත් ඇති වැ නැගෙයි, ඇවැතෙක් ඇත, අකුසල් සිත් ඇති වැ අවදී, අව්‍යාකෘත සිත් ඇති වැ නැඟෙයි, ඇවැතෙක් ඇත, අව්‍යාකෘත සිත් ඇති වැ අවදී, කුසල් සිත් ඇති වැ නැඟෙයි, ඇවැතෙක් ඇත, අව්‍යාකෘත සිත් ඇති වැ අවදී, අකුසල් සිත් ඇති වැ නැගෙයි, ඇවැතෙක් ඇත, අව්‍යාකෘතසිත් ඇතිවැ අවදී, අව්‍යාකෘත සිත් ඇති වැ නැඟෙයි."
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "චත්තාරො පාරාජිකා",
+     "si_title": "සතර පරිජි",
+     "si_title_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "පඨමං පාරාජිකං කතීහි සමුට්ඨානෙහි සමුට්ඨාති : පඨමං පාරාජිකං එකෙන සමුට්ඨානෙන සමුට්ඨාති කායතො ච චිත්තතො ච සමුට්ඨාති න වාචතො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. පළමු පරිජිය කෙතෙක් සමුට්ඨානයෙන් නඟී ද යත්: පළමු පරිජිය එක් සමුට්ඨානයෙකින් නඟියි: කයින් ද සිතින් ද නඟියි, වචනයෙන් නො නඟී."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "දුතියං පාරාජිකං කතීහි සමුට්ඨානෙහි සමුට්ඨාති : දුතියං පාරාජිකං තීහි සමුට්ඨානෙහි සමුට්ඨාති සියා කායතො ච චිත්තතො ච සමුට්ඨාති, න වාචතො. සියා වාචතො ච චිත්තතො ච සමුට්ඨාති, න කායතො. සියා කායතො ච වාචතො ච චිත්තතො ච සමුට්ඨාති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "3. දෙවන පරිජිය කෙතෙක් සමුට්ඨානයෙන් නඟී ද යත්: දෙවන පරිජිය තුන් සමුට්ඨානයෙකින් නඟියි: කිසිවිටෙක කයින් ද සිතින් ද නඟියි, වචනයෙන් නො නඟී, කිසිවිටෙක වචනයෙන් ද සිතින් ද නඟියි, කයින් නො නඟී, කිසිවිටෙක කයින් ද වචනයෙන් ද සිතින් ද නඟී."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "තතියං පාරාජිකං කතීහි සමුට්ඨානෙහි සමුට්ඨාති : තතියං පාරාජිකං තීහි සමුට්ඨානෙහි සමුට්ඨාති : සියා කායතො ච චිත්තතො ච සමුට්ඨාති න වාචතො. සියා වාචතො ච චිත්තතො ච සමුට්ඨාති න කායතො. සියා කායතො ච වාචතො ච චිත්තතො ච සමුට්ඨාති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "4. තෙවන පරිජිය කෙතෙක් සමුට්ඨානයෙන් නඟී ද යත්: තෙවන පරිජිය තුන් සමුට්ඨානයෙකින් නඟියි: කිසිවිටෙක කයින් ද සිතින් ද නඟියි, වචනයෙන් නො නඟී, කිසිවිටෙක වචනයෙන් ද සිතින් ද නඟියි, කයින් නො නඟී, කිසිවිටෙක කයින් ද වචනයෙන් ද සිතින් ද නඟී."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "චතුත්ථං පාරාජිකං කතීහි සමුට්ඨානෙහි සමුට්ඨාති : චතුත්ථං පාරාජිකං තීහි සමුට්ඨානෙහි සමුට්ඨාති : සියා කායතො ච චිත්තතො ච සමුට්ඨාති න වාචතො. සියා වාචතො ච චිත්තතො ච සමුට්ඨාති න කායතො. සියා කායතො ච වාචතො ච චිත්තතො ච සමුට්ඨාති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "5. සිවුවන පරිජිය කෙතෙක් සමුට්ඨානයෙන් නඟී ද යත්: සිවුවන පරිජිය තුන් සමුට්ඨානයෙකින් නඟියි: කිසිවිටෙක කයින් ද සිතින් ද නඟියි, වචනයෙන් නො නඟි. කිසිවිටෙක වචනයෙන් ද සිතින් ද නඟියි, කයින් නො නඟි, කිසිවිටෙක කයින් ද වචනයෙන් ද සිතින් ද නඟී."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "චත්තාරො පාරාජිකා නිට්ඨිතා."
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "සතර පරිජි නිමි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "471"
+   ],
+   "likeness": [
+    0.99
+   ],
+   "edges": [
+    0.97,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "471",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Upakkamitvā asuciṃ mocentassa saṅghādiseso katihi samuṭṭhānehi samuṭṭhāti? Upakkamitvā asuciṃ mocentassa saṅghādiseso ekena samuṭṭhānena samuṭṭhāti – kāyato ca cittato ca samuṭṭhāti, na vācato."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Mātugāmena saddhiṃ kāyasaṃsaggaṃ samāpajjantassa saṅghādiseso katihi samuṭṭhānehi samuṭṭhāti? Mātugāmena saddhiṃ kāyasaṃsaggaṃ samāpajjantassa saṅghādiseso ekena samuṭṭhānena samuṭṭhāti – kāyato ca cittato ca samuṭṭhāti, na vācato."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Mātugāmaṃ duṭṭhullāhi vācāhi obhāsentassa saṅghādiseso katihi samuṭṭhānehi samuṭṭhāti? Mātugāmaṃ duṭṭhullāhi vācāhi obhāsentassa saṅghādiseso tīhi samuṭṭhānehi samuṭṭhāti – siyā kāyato ca cittato ca samuṭṭhāti na vācato; siyā vācato ca cittato ca samuṭṭhāti, na kāyato; siyā kāyato ca vācato ca cittato ca samuṭṭhāti."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Mātugāmassa santike attakāmapāricariyāya vaṇṇaṃ bhāsantassa saṅghādiseso katihi samuṭṭhānehi samuṭṭhāti? Mātugāmassa santike attakāmapāricariyāya vaṇṇaṃ bhāsantassa saṅghādiseso tīhi samuṭṭhānehi samuṭṭhāti…pe…."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Sañcarittaṃ samāpajjantassa saṅghādiseso katihi samuṭṭhānehi samuṭṭhāti? Sañcarittaṃ samāpajjantassa saṅghādiseso chahi samuṭṭhānehi samuṭṭhāti – siyā kāyato samuṭṭhāti, na vācato na cittato; siyā vācato samuṭṭhāti, na kāyato na cittato; siyā kāyato ca vācato ca samuṭṭhāti, na cittato; siyā kāyato ca cittato ca samuṭṭhāti, na vācato; siyā vācato ca cittato ca samuṭṭhāti, na kāyato; siyā kāyato ca vācato ca cittato ca samuṭṭhāti."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Saññācikāya kuṭiṃ kārāpentassa saṅghādiseso katihi samuṭṭhānehi samuṭṭhāti? Saññācikāya kuṭiṃ kārāpentassa saṅghādiseso chahi samuṭṭhānehi samuṭṭhāti…pe…."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Mahallakaṃ vihāraṃ kārāpentassa saṅghādiseso katihi samuṭṭhānehi samuṭṭhāti? Mahallakaṃ vihāraṃ kārāpentassa saṅghādiseso chahi samuṭṭhānehi samuṭṭhāti…pe…."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Bhikkhuṃ amūlakena pārājikena dhammena anuddhaṃsentassa saṅghādiseso katihi samuṭṭhānehi samuṭṭhāti? Bhikkhuṃ amūlakena pārājikena dhammena anuddhaṃsentassa saṅghādiseso tīhi samuṭṭhānehi samuṭṭhāti…pe…."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Bhikkhuṃ aññabhāgiyassa adhikaraṇassa kiñci desaṃ lesamattaṃ upādāya pārājikena dhammena anuddhaṃsentassa saṅghādiseso katihi samuṭṭhānehi samuṭṭhāti? Bhikkhuṃ aññabhāgiyassa adhikaraṇassa kiñci desaṃ lesamattaṃ upādāya pārājikena dhammena anuddhaṃsentassa saṅghādiseso tīhi samuṭṭhānehi samuṭṭhāti…pe…."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Saṅghabhedakassa bhikkhuno yāvatatiyaṃ samanubhāsanāya na paṭinissajjantassa saṅghādiseso katihi samuṭṭhānehi samuṭṭhāti? Saṅghabhedakassa bhikkhuno yāvatatiyaṃ samanubhāsanāya na paṭinissajjantassa saṅghādiseso ekena samuṭṭhānena samuṭṭhāti – kāyato ca vācato ca cittato ca samuṭṭhāti."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Bhedakānuvattakānaṃ bhikkhūnaṃ yāvatatiyaṃ samanubhāsanāya na paṭinissajjantānaṃ saṅghādiseso katihi samuṭṭhānehi samuṭṭhāti? Bhedakānuvattakānaṃ bhikkhūnaṃ yāvatatiyaṃ samanubhāsanāya na paṭinissajjantānaṃ saṅghādiseso ekena samuṭṭhānena samuṭṭhāti – kāyato ca vācato ca cittato ca samuṭṭhāti."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Dubbacassa bhikkhuno yāvatatiyaṃ samanubhāsanāya na paṭinissajjantassa saṅghādiseso katihi samuṭṭhānehi samuṭṭhāti? Dubbacassa bhikkhuno yāvatatiyaṃ samanubhāsanāya na paṭinissajjantassa saṅghādiseso ekena samuṭṭhānena samuṭṭhāti – kāyato ca vācato ca cittato ca samuṭṭhāti."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Kuladūsakassa bhikkhuno yāvatatiyaṃ samanubhāsanāya na paṭinissajjantassa saṅghādiseso katihi samuṭṭhānehi samuṭṭhāti? Kuladūsakassa bhikkhuno yāvatatiyaṃ samanubhāsanāya na paṭinissajjantassa saṅghādiseso ekena samuṭṭhānena samuṭṭhāti – kāyato ca vācato ca cittato ca samuṭṭhāti."
+       ]
+      ],
+      [
+       [
+        "centre",
+        "Terasa saṅghādisesā niṭṭhitā."
+       ]
+      ]
+     ],
+     "pts": [
+      "5.0208"
+     ],
+     "title": "2. Saṅghādisesaṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "1. උපක්කමිත්වා අසුචිං මොචෙන්තස්ස සඞ්ඝාදිසෙසො කතීහි සමුට්ඨානෙහි සමුට්ඨාති : උපක්කමිත්වා අසුචිං මොචෙන්තස්ස සඞ්ඝාදිසෙසො එකෙන සමුට්ඨානෙන සමුට්ඨාති : කායතො ච චිත්තතො ච සමුට්ඨාති න වාචතො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. උපක්‍රම කොට සුකුරු මුදන්නහු පිළිබඳ සඟවෙසෙස කෙතෙක් සමුට්ඨානයෙන් නඟී ද යත්: උපක්‍රම කොට සුකුරු මුදන්නහු පිළිබඳ සඟවෙසෙස එක් සමුට්ඨානයෙකින් නඟියි: කයින් නඟියි, වචනයෙන් නො නඟී."
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "තෙරසසඞ්ඝාදිසෙසා",
+     "si_title": "තෙළෙස් සඟවෙසෙස්",
+     "si_title_notes": []
+    },
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "2. මාතුගාමෙන සද්ධිං කායසංසග්ගං සමාපජ්ජන්තස්ස සඞ්ඝාදිසෙසො කතීහි සමුට්ඨානෙහි සමුට්ඨාති : මාතුගාමෙන සද්ධිං කායසංසග්ගං සමාපජ්ජන්තස්ස සඞ්ඝාදිසෙසො එකෙන සමුට්ඨානෙන සමුට්ඨාති : කායතො ච චිත්තතො ච සමුට්ඨාති න වාචතො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. මාගමක හා කාසසඟයට පැමිණෙන්නහු පිළිබඳ සඟවෙසෙස කෙතෙක් සමුට්ඨානයෙන් නගී ද යත්: මාගමක හා කාසසඟයට පැමිණෙන්නහු පිළිබඳ සඟ වෙසෙස එක් සමුට්ඨානයෙකින් නඟියි: කයින් ද සිතින් ද නඟියි, වචනයෙන් නො නඟී."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "3",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "3. මාතුගාමං දුට්ඨුල්ලාහි වාචාහි ඔභාසන්තස්ස සඞ්ඝාදිසෙසො කතීහි සමුට්ඨානෙහි සමුට්ඨාති : මාතුගාමං දුට්ඨුල්ලාහි වාචාහි ඔභාසෙන්තස්ස සඞ්ඝාදිසෙසො තීහි සමුට්ඨානෙහි සමුට්ඨාති : සියා කායතො ච චිත්තතො ච සමුට්ඨාති න වාචතො, සියා වාචතො ච චිත්තතො ච සමුට්ඨාති. න කායතො, සියා කායතො ච වාචතො ච චිත්තතො ච සමුට්ඨාති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "3. මාගමකට තුළුල් තෙපුල් කියන්නහු පිළිබඳ සඟවෙසෙස කෙතෙක් සමුට්ඨානයෙන් නඟී ද යත්: මාගමකට තුළුල් තෙපුල් කියන්නහු පිළිබඳ සඟවෙසෙස තුන් සමුට්ඨානයෙකින් නඟියි: කිසිවිටෙක කයින් ද සිතින් ද නඟියි, වචනයෙන් නො නඟී. කිසිවිටෙක වචනයෙන් ද සිතින් ද නඟියි, කයින් නො නඟී. කිසිවිටෙක කයින් ද වචනයෙන් ද සිතින් ද නඟී."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "4",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "4. මාතුගාමස්ස සන්තිකෙ අත්තකාමපාරිචරියාය වණ්ණං භාසන්තස්ස සඞ්ඝාදිසෙසො කතීහි සමුට්ඨානෙහි සමුට්ඨාති : මාතුගාමස්ස සන්තිකෙ අත්තකාමපාරිචරියාය වණ්ණං භාසන්තස්ස සඞ්ඝාදිසෙසො තීහි සමුට්ඨානෙහි සමුට්ඨාති -පෙ-"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "4. මාගමක හමුවෙහි තමහට මෙවුන්දමින් මෙහෙ කිරීමෙහි ගුණ කියන්නහු පිළිබඳ සඟවෙසෙස කෙතෙක් සමුට්ඨානයෙන් නඟී ද යත්: මාගමක හමුවෙහි තමහට මෙවුන්දමින් මෙහෙ කිරීමෙහි ගුණ කියන්නහු පිළිබඳ සඟවෙසෙස තුන් සමුට්ඨානයෙකින් නඟී. ..."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "5",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "5. සඤ්චරිත්තං සමාපජ්ජන්තස්ස සඞ්ඝාදිසෙසො කතීහි සමුට්ඨානෙහි සමුට්ඨාති : සඤ්චරිත්තං සමාපජ්ජන්තස්ස සඞ්ඝාදිසෙසො ඡහි සමුට්ඨානෙහි සමුට්ඨාති : සියා කායතො සමුට්ඨාති න වාචතො න චිත්තතො, සියා වාචතො සමුට්ඨාති න කායතො න චිත්තතො, සියා කායතො ච වාචතො ච සමුට්ඨාති න චිත්තතො, සියා කායතො ච චිත්තතො ච සමුට්ඨාති න වාචතො, සියා වාචතො ච චිත්තතො ච සමුට්ඨාති න කායතො, සියා කායතො ච වාචතො ච චිත්තතො ච සමුට්ඨාති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "5. මාගමුන් හා පිරිමින් අත හසුන් ගෙණ යනු එනු විසින් හැසිරීම් බවට පැමිණෙන්නහු පිළිබඳ සඟවෙසෙස කෙතෙක් සමුට්ඨානයෙන් නඟී ද යත්: මාගමුන් හා පිරිමින් අතරැ හසුන් ගෙණ යනු එනු විසින් සංචරිත්තයට පැමිණෙන්නහු පිළිබඳ සඟවෙසෙස සමුට්ඨාන සයෙන් නඟියි: කිසිවිටෙක කයින් නඟියි, වචනයෙන් නො නඟියි, සිතින් නො නඟී. කිසිවිටෙක වචනයෙන් නඟියි, කයින් නො නඟියි, සිතින් නො නඟී. කිසිවිටෙක කයින් ද වචනයෙන් ද නඟියි, සිතින් නො නඟී. කිසිවිටෙක කයින් ද සිතින් ද නඟියි, වචනයෙන් නො නඟී, කිසිවිටෙක වචනයෙන් ද සිතින් ද නඟියි, කයින් නො නඟී, කිසිවිටෙක කයින් ද වචනයෙන් ද සිතින් ද නඟී."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "6",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "6. සඤ්ඤාචිකාය කුටිං කාරාපෙන්තස්ස සඞ්ඝාදිසෙසො කතීහි සමුට්ඨානෙහි සමුට්ඨාති : සඤ්ඤාචිකාය කුටිං කාරාපෙන්තස්ස සඞ්ඝාදිසෙසො ඡහි සමුට්ඨානෙහි සමුට්ඨාති -පෙ-"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "6. තමා ඉල්වාගත් උපකරණයෙන් කුටියක් කරවන්නහු පිළිබඳ සඟවෙසෙස කෙතෙක් සමුට්ඨානයෙන් නඟී ද යත්: තමා ඉල්වාගත් උපකරණයෙන් කුටියක් කරවන්නහු පිළිබඳ සඟවෙසෙස සමුට්ඨාන සයෙන් නඟියි: ..."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "7",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "7. මහල්ලකං විහාරං කාරාපෙන්තස්ස සඞ්ඝාදිසෙසො කතීහි සමුට්ඨානෙහි සමුට්ඨාති : මහල්ලකං විහාරං කාරාපෙන්තස්ස සඞ්ඝාදිසෙසො ඡහි සමුට්ඨානෙහි සමුට්ඨාති -පෙ-"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "7. මහත් විහාරයක් කරවන්නහු පිළිබඳ සඟවෙසෙස කෙතෙක් සමුට්ඨානයෙන් නඟී ද යත්: මහත් විහාරයක් කරවන්නහු පිළිබඳ සඟවෙසෙස සමුට්ඨාන සයෙන් නඟියි: ..."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "8",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "8. භික්ඛුං අමූලකෙන පාරාජිකෙන ධම්මෙන අනුද්ධංසෙන්තස්ස සඞ්ඝාදිසෙසො කතීහි සමුට්ඨානෙහි සමුට්ඨාති : භික්ඛුං අමූලකෙන පාරාජිකෙන ධම්මෙන අනුද්ධංසෙන්තස්ස සඞ්ඝාදිසෙසො තීහි සමුට්ඨානෙහි සමුට්ඨාති -පෙ-"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "8. මහණක්හට අමූලක වූ පරිජි ඇවැතින් චෝදනා කරන්නහු පිළිබඳ සඟවෙසෙස කෙතෙක් සමුට්ඨානයෙන් නඟී ද යත්: මහණක්හට අමූලක වූ පරිජි ඇවැතින් චෝදනා කරන්නහු පිළිබඳ සඟවෙසෙස තුන් සමුට්ඨානයකින් නඟියි: ..."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "9",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "9. භික්ඛුං අඤ්ඤභාගියස්ස අධිකරණස්ස කිඤ්චි දෙසං ලෙසමත්තං උපාදාය පාරාජිකෙන ධම්මෙන අනුද්ධංසෙන්තස්ස සඞ්ඝාදිසෙසො කතීහි සමුට්ඨානෙහි සමුට්ඨාති : භික්ඛුං අඤ්ඤභාගියස්ස අධිකරණස්ස කිඤ්චි දෙසං ලෙසමත්තං උපාදාය පාරාජිකෙන ධම්මෙන අනුද්ධංසෙන්තස්ස සඞ්ඝාදිසෙසො තීහි සමුට්ඨානෙහි සමුට්ඨාති -පෙ-"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "9. අන්‍යභාගීය අධිකරණයහුගේ කිසි දේශලේශමාත්‍රයක් ගෙණ මහණක්හට පරිජි ඇවැතින් චෝදනා කරන්නහු පිළිබඳ සඟවෙසෙස කෙතෙක් සමුට්ඨානයෙන් නඟී ද යත්: අන්‍යභාගීය අධිකරණයක්හුගේ කිසි දේශලේශමාත්‍රයක් ගෙණ මහණක්හට පරිජි ඇවැතින් චෝදනා කරන්නහු පිළිබඳ සඟවෙසෙස තුන් සමුට්ඨානයකින් නඟියි: ..."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "10",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "10. සඞ්ඝභෙදකස්ස භික්ඛුනො යාවතතියං සමනුභාසනාය නප්පටිනිස්සජ්ජන්තස්ස සඞ්ඝාදිසෙසො කතීහි සමුට්ඨානෙහි සමුට්ඨාති : සඞ්ඝභෙදකස්ස භික්ඛුනො යාවතතියං සමනුභාසනාය නප්පටිනිස්සජ්ජන්තස්ස සඞ්ඝාදිසෙසො එකෙන සමුට්ඨානෙන සමුට්ඨාති : කායතො ච වාචතො ච චිත්තතො ච සමුට්ඨාති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "10. තුන්යළ තෙක් සමනුභාසනකම් කරණ කල්හි යත්නය නො හරින සඞ්ඝභේදක මහණහු පිළිබඳ සඟවෙසෙස කෙතෙක් සමුට්ඨානයෙන් නඟී ද යත්: තුන්යළතෙක් සමනුභාසනකම් කරණ කල්හි යත්නය නො හරින සඞ්ඝභේදක මහණහු පිළිබඳ සඟවෙසෙස එක් සමුට්ඨානයෙකින් නඟියි: කයින් ද වචනයෙන් ද සිතින් ද නඟී."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "11",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "11. භෙදකානුවත්තකානං භික්ඛූනං යාවතතියං සමනුභාසනාය නප්පටිනිස්සජ්ජන්තානං සඞ්ඝාදිසෙසො කතීහි සමුට්ඨානෙහි සමුට්ඨාති : භෙදකානුවත්තකානං භික්ඛූනං යාවතතියං සමනුභාසනාය නප්පටිනිස්සජ්ජන්තානං සඞ්ඝාදිසෙසො එකෙන සමුට්ඨානෙන සමුට්ඨාති : කායතො ච වාචතො ච චිත්තතො ච සමුට්ඨාති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "11. තුන්යළ තෙක් සමනුභාසනකම් කරණ කල්හි යත්නය නො හරින්නා වූ භේදානුවත්තක භික්‍ෂූන් පිළිබඳ සඟවෙසෙස කෙතෙක් සමුට්ඨානයෙන් නඟී ද යත්: තුන්යළ තෙක් සමනුභාසනකම් කරණ කල්හි යත්නය නො හරින්නා වූ භේදානුවත්තක භික්‍ෂූන් පිළිබඳ සඟවෙසෙස එක් සමුට්ඨානයෙකින් නඟියි: කයින් ද වචනයෙන් ද සිතින් ද නඟී."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "12",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "12. දුබ්බචස්ස භික්ඛුනො යාවතතියං සමනුභාසනාය නප්පටිනිස්සජ්ජන්තස්ස සඞ්ඝාදිසෙසො කතීහි සමුට්ඨානෙහි සමුට්ඨාති : දුබ්බචස්ස භික්ඛුනො යාවතතියං සමනුභාසනාය නප්පටිනිස්සජ්ජන්තස්ස සඞ්ඝාදිසෙසො එකෙන සමුට්ඨානෙන සමුට්ඨාති : කායතො ච වාචතො ච චිත්තතො ච සමුට්ඨාති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "12. තුන්යළ තෙක් සමනුභාසනකම් කරණ කල්හි යත්නය නො හරින්නා වූ දුර්වච භික්‍ෂුහු පිළිබඳ සඟවෙසෙස කෙතෙක් සමුට්ඨානයෙන් නඟී ද යත්: තුන්යළ තෙක් සමනුභාසනකම් කරණ කල්හි යත්නය නො හරින්නා වූ දුර්වච භික්‍ෂුහු පිළිබඳ සඟවෙසෙස එක් සමුට්ඨානයෙකින් නගියි: කයින් ද වචනයෙන් ද සිතින් ද නඟී."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "13",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "13. කුලදූසකස්ස භික්ඛුනො යාවතතියං සමනුභාසනාය නප්පටිනිස්සජ්ජන්තස්ස සඞ්ඝාදිසෙසො කතීහි සමුට්ඨානෙහි සමුට්ඨාති : කුලදූසකස්ස භික්ඛුනො යාවතතියං සමනුභාසනාය නප්පටිනිස්සජ්ජන්තස්ස සඞ්ඝාදිසෙසො එකෙන සමුට්ඨානෙන සමුට්ඨාති : කායතො ච වාචතො ච චිත්තතො ච සමුට්ඨාති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "13. තුන්යළ තෙක් සමනුභාසනකම් කරණ කල්හි යත්නය නො හරින්නා වූ කුලදූෂක භික්‍ෂුහු පිළිබඳ සඟවෙසෙස කෙතෙක් සමුට්ඨානයෙන් නඟී ද යත්: තුන්යළ තෙක් සමනුභාසනකම් කරණ කල්හි යත්නය නො හරින්නා වූ කුලදූෂක භික්‍ෂුහු පිළිබඳ සඟවෙසෙස එක් සමුට්ඨානයෙකින් නඟියි: කයින් ද වචනයෙන් ද සිතින් ද නඟී."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "තෙරසසඞ්ඝාදිසෙසා නිට්ඨිතා."
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "තෙළෙස් සඟවෙසෙස් නිමි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "472"
+   ],
+   "likeness": [
+    0.96
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "472",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "…Pe… anādariyaṃ paṭicca udake uccāraṃ vā passāvaṃ vā kheḷaṃ vā karontassa dukkaṭaṃ katihi samuṭṭhānehi samuṭṭhāti? Anādariyaṃ paṭicca udake uccāraṃ vā passāvaṃ vā kheḷaṃ vā karontassa dukkaṭaṃ ekena samuṭṭhānena samuṭṭhāti – kāyato ca cittato ca samuṭṭhāti, na vācato."
+       ]
+      ],
+      [
+       [
+        "centre",
+        "Sekhiyā niṭṭhitā."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "-පෙ- අනාදරියං පටිච්ච උදකෙ උච්චාරං වා පස්සාවං වා ඛෙළං වා කරොන්තස්ස දුක්කටං කතීහි සමුට්ඨානෙහි සමුට්ඨාති : අනාදරියං පටිච්ච උදකෙ උච්චාරං වා පස්සාවං වා ඛෙළං වා කරොන්තස්ස දුක්කටං එකෙන සමුට්ඨානෙන සමුට්ඨාති : කායතො ච චිත්තතො ච සමුට්ඨාති, න වාචතො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. ... අනදර පිණිස පරිභෝග ජලයෙහි මල හෝ මූ හෝ කෙළ හෝ හෙළන්නහු පිළිබඳ දුකුළා ඇවැත කෙතෙක් සමුට්ඨානයෙන් නඟී ද යත්: අනදර පිණිස පිරිබෝ දියෙහි මල හෝ මූ හෝ කෙළ හෝ හෙළන්නහු පිළිබඳ දුකුළා ඇවැත එක් සමුට්ඨානයෙකින් නඟියි: කයින් ද සිතින් ද නඟියි, වචනයෙන් නො නඟි."
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "$$සෙඛියා$$",
+     "si_title": "සේඛියා",
+     "si_title_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "සෙඛියා නිට්ඨිතා."
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "සේඛියා නිමි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "473"
+   ],
+   "likeness": [
+    0.7
+   ],
+   "edges": [
+    0.95,
+    0.93
+   ],
+   "cst": [
+    {
+     "label": "473",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Cattāro pārājikā katihi samuṭṭhānehi samuṭṭhanti? Cattāro pārājikā tīhi samuṭṭhānehi samuṭṭhanti – siyā kāyato ca cittato ca samuṭṭhanti, na vācato; siyā vācato ca cittato ca samuṭṭhanti, na kāyato; siyā kāyato ca vācato ca cittato ca samuṭṭhanti."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Terasa saṅghādisesā katihi samuṭṭhānehi samuṭṭhanti? Terasa saṅghādisesā chahi samuṭṭhānehi samuṭṭhanti – siyā kāyato samuṭṭhanti, na vācato na cittato; siyā vācato samuṭṭhanti, na kāyato na cittato; siyā kāyato ca vācato na samuṭṭhanti, na cittato; siyā kāyato ca cittato ca samuṭṭhanti, na vācato; siyā vācato ca cittato ca samuṭṭhanti, na kāyato; siyā kāyato ca vācato ca cittato ca samuṭṭhanti."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Dve aniyatā katihi samuṭṭhānehi samuṭṭhanti? Dve aniyatā tīhi samuṭṭhānehi samuṭṭhanti – siyā kāyato ca cittato ca samuṭṭhanti, na vācato; siyā vācato ca cittato ca samuṭṭhanti, na kāyato; siyā kāyato ca vācato ca cittato ca samuṭṭhanti."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Tiṃsa nissaggiyā pācittiyā katihi samuṭṭhānehi samuṭṭhanti? Tiṃsa nissaggiyā pācittiyā chahi samuṭṭhānehi samuṭṭhanti – siyā kāyato samuṭṭhanti, na vācato na cittato; siyā vācato samuṭṭhanti, na kāyato na cittato; siyā kāyato ca vācato ca samuṭṭhanti, na cittato; siyā kāyato ca cittato ca samuṭṭhanti, na vācato; siyā vācato ca cittato ca samuṭṭhanti, na kāyato; siyā kāyato ca vācato ca cittato ca samuṭṭhanti."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Dvenavuti pācittiyā katihi samuṭṭhānehi samuṭṭhanti? Dvenavuti pācittiyā chahi samuṭṭhānehi samuṭṭhanti – siyā kāyato samuṭṭhanti, na vācato na cittato; siyā vācato samuṭṭhanti, na kāyato na cittato; siyā kāyato ca vācato ca samuṭṭhanti, na cittato; siyā kāyato ca cittato ca samuṭṭhanti na vācato; siyā vācato ca cittato ca samuṭṭhanti, na kāyato; siyā kāyato ca vācato ca cittato ca samuṭṭhanti."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Cattāro pāṭidesanīyā katihi samuṭṭhānehi samuṭṭhanti? Cattāro pāṭidesanīyā catūhi samuṭṭhānehi samuṭṭhanti – siyā kāyato samuṭṭhanti, na vācato na cittato; siyā kāyato ca vācato ca samuṭṭhanti, na cittato; siyā kāyato ca cittato ca samuṭṭhanti, na vācato; siyā kāyato ca vācato ca cittato ca samuṭṭhanti."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Pañcasattati sekhiyā katihi samuṭṭhānehi samuṭṭhanti? Pañcasattati sekhiyā tīhi samuṭṭhānehi samuṭṭhanti – siyā kāyato ca cittato ca samuṭṭhanti, na vācato; siyā vācato ca cittato ca samuṭṭhanti, na kāyato; siyā kāyato ca vācato ca cittato ca samuṭṭhanti."
+       ]
+      ]
+     ],
+     "pts": [
+      "5.0209"
+     ],
+     "title": "3. Pārājikādi"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "1. චත්තාරො පාරාජිකා කති සමුට්ඨානෙහි සමුට්ඨන්ති : චත්තාරො පාරාජිකා තීහි සමුට්ඨානෙහි සමුට්ඨන්ති : සියා කායතො ච චිත්තතො ච සමුට්ඨන්ති න වාචතො, සියා වාචතො ච චිත්තතො ච සමුට්ඨහන්ති. න කායතො, සියා කායතො ච වාචතො ච චිත්තතො ච සමුට්ඨන්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. සතර පරිජි කෙතෙක් සමුට්ඨානයෙන් නඟී ද යත්: සතර පරිජි තුන් සමුට්ඨානයෙකින් නඟියි: කයින් ද සිතින් ද නැඟිය හෙයි, වචනයෙන් නො නැඟිය හේ. වචනයෙන් ද සිතින් ද නැඟිය හෙයි, කයින් නො නැඟිය හේ. කයින් ද වචනයෙන් ද සිතින් ද නැගිය හේ."
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "$$සමුට්ඨානං$$",
+     "si_title": "$$සමුට්ඨානය$$",
+     "si_title_notes": []
+    },
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "2. තෙරස සඞ්ඝාදිසෙසා කතීහි සමුට්ඨානෙහි සමුට්ඨන්ති : තෙරස සඞ්ඝාදිසෙසා ඡහි සමුට්ඨානෙහි සමුට්ඨන්ති : සියා කායතො සමුට්ඨන්ති න වාචතො න චිත්තතො, සියා වාචතො සමුට්ඨන්ති න කායතො න චිත්තතො, සියා කායතො ච වාචතො ච සමුට්ඨන්ති න චිත්තතො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. තෙළෙස් සඟවෙසෙස් කෙතෙක් සමුට්ඨානයෙන් නඟී ද යත්: තෙළෙස් සඟවෙසෙස් සමුට්ඨාන සයෙන් නඟියි: කිසිවිටෙක කයින් නැඟිය හෙයි: වචනයෙන් නොනැඟිය හෙයි, සිතින් නොනැඟිය හේ. කිසිවිටෙක වචනයෙන් නැඟිය හෙයි, කයින් නොනැඟිය හෙයි, සිතින් නොනැඟිය හේ. කිසි විටෙක කයින් ද වචනයෙන් ද නැඟිය හෙයි, සිතින් නොනැඟිය හේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "unindented",
+       "text": "සියා කායතො ච චිත්තතො ච සමුට්ඨන්ති න වාචතො. සියා වාචතො ච චිත්තතො ච සමුට්ඨන්ති න කායතො. සියා කායතො ච වාචතො ච චිත්තතො ච සමුට්ඨන්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "unindented",
+       "text": "[missing trans] කිසිවිටෙක වචනයෙන් ද සිතින් ද නැඟිය හෙයි, කයින් නො නඟී. කිසිවිටෙක කයින් ද වචනයෙන් ද සිතින් ද නැඟිය හේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "3",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "3. ද්වෙ අනියතා කතීහි සමුට්ඨානෙහි සමුට්ඨහන්ති : ද්වෙ අනියතා තීහි සමුට්ඨානෙහි සමුට්ඨන්ති : සියා කායතො ච චිත්තතො ච සමුට්ඨන්ති න වාචතො. සියා වාචතො ච චිත්තතො ච සමුට්ඨන්ති, න කායතො. සියා කායතො ච වාචතො ච චිත්තතො ච සමුට්ඨන්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "3. දෙ අනියතයෝ කෙතෙක් සමුට්ඨානයෙන් නඟිත් ද යත්: දෙ අනියතයෝ තුන් සමුට්ඨානයෙකින් නඟිති: කිසිවිටෙක කයින් ද සිතින් ද නැඟිය හෙති, වචනයෙන් නො නැඟිය හෙත්. කිසිවිටෙක වචනයෙන් ද සිතින් ද නැඟිය හෙති, කයින් නො නැඟිය හෙත්. කිසිවිටෙක කයින් ද වචනයෙන් ද සිතින් ද නැඟිය හෙත්."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "4",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "4. තිංස නිස්සග්ගියා පාචිත්තියා කතීහි සමුට්ඨානෙහි සමුට්ඨන්ති : තිංස නිස්සග්ගියා පාචිත්තියා ඡහි සමුට්ඨානෙහි සමුට්ඨන්ති : සියා කායතො සමුට්ඨන්ති න වාචතො න චිත්තතො. සියා වාචතො සමුට්ඨහන්ති න කායතො න චිත්තතො. සියා කායතො ච වාචතො ච සමුට්ඨන්ති න චිත්තතො. සියා කායතො ච චිත්තතො ච සමුට්ඨන්ති න වාචතො. සියා වාචතො ච චිත්තතො ච සමුට්ඨන්ති න කායතො. සියා කායතො ච වාචතො ච චිත්තතො ච සමුට්ඨන්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "4. තිස් නිසඟිපචිතීහු කෙතෙක් සමුට්ඨානයෙන් නඟිත් ද යත්: තිස් නිසඟිපචිතීහු සමුට්ඨාන සයෙන් නඟිති: කිසිවිටෙක කයින් නැඟිය හෙති, වචනයෙන් නො නැඟිය හෙති, සිතින් නො නැඟිය හෙත්. කිසිවිටෙක වචනයෙන් නැඟිය හෙති, කයින් නො නැඟිය හෙති, සිතින් නොනැඟිය හෙත්. කිසිවිටෙක කයින් ද වචනයෙන් ද නැඟිය හෙති, සිතින් නොනැඟිය හෙති, කිසිවිටෙක කයින් ද සිතින් ද නැඟිය හෙති, වචනයෙන් නො නැඟිය හෙත්. කිසිවිටෙක වචනයෙන් ද සිතින් ද නැගිය හෙති, කයින් නො නැඟිය හෙත්. කිසිවිටෙක කයින් ද වචනයෙන් ද සිතින් ද නැඟිය හෙත්."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "5",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "5. ද්වෙ නවුති පාචිත්තියා කතීහි සමුට්ඨානෙහි සමුට්ඨහන්ති : ද්වෙ නවුති පාචිත්තියා ඡහි සමුට්ඨානෙහි සමුට්ඨන්ති : සියා කායතො සමුට්ඨන්ති න වාචතො න චිත්තතො. සියා වාචතො සමුට්ඨන්ති න කායතො න චිත්තතො. සියා කායතො ච වාචතො ච සමුට්ඨන්ති න චිත්තතො. සියා කායතො ච චිත්තතො ච සමුට්ඨන්ති න වාචතො. සියා වාචතො ච චිත්තතො ච සමුට්ඨන්ති න කායතො. සියාකායතො ච වාචතො ච චිත්තතො ච සමුට්ඨන්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "5. දෙයානු පචිතීහු කෙතෙක් සමුට්ඨානයෙන් නඟිත් ද යත්: දෙයානු පචිතීහූ සමුට්ඨාන සයෙන් නඟිති: කිසිවිටෙක කයින් නැඟිය හෙති, වචනයෙන් නො නැඟිය හෙති සිතින් නො නැගිය හෙත්, කිසිවිටෙක වචනයෙන් නැඟිය හෙති, කයින් නො නැඟිය හෙති, සිතින් නො නැඟිය හෙත්. කිසිවිටෙක කයින් ද වචනයෙන් ද නැඟිය හෙති, සිතින් නො නැඟිය හෙත්. කිසිවිටෙක කයින් ද සිතින් ද නැඟිය හෙති, වචනයෙන් නො නැඟිය හෙත්. කිසිවිටෙක වචනයෙන් ද සිතින් ද නැඟිය හෙති. කයින් නො නැඟිය හෙත්. කිසිවිටෙක කයින් ද වචනයෙන් ද සිතින් ද නැඟිය හෙත්."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "6",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "6. චත්තාරො පාටිදෙසනීයා කතීහි සමුට්ඨානෙහි සමුට්ඨන්ති : චත්තාරො පාටිදෙසනීයා චතූහි සමුට්ඨානෙහි සමුට්ඨන්ති : සියා කායතො සමුට්ඨන්ති න වාචතො න චිත්තතො. සියා කායතො ච වාචතො ච සමුට්ඨන්ති න චිත්තතො. සියා කායතො ච චිත්තතො ච සමුට්ඨන්ති. න වාචතො. සියා කායතො ච වාචතො ච චිත්තතො ච සමුට්ඨන්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "6. සිවු පිළිදෙස්නීහු කෙතෙක් සමුට්ඨානයෙන් නඟිත් ද යත්: සිවු පිළිදෙස්නීහු සිවු සමුට්ඨානයෙකින් නඟිති: කිසිවිටෙක කයින් නැඟිය හෙති, වචනයෙන් නො නැඟිය හෙති, සිතින් නො නැඟිය හෙත්. කිසිවිටෙක කයින් ද වචනයෙන් ද නැඟිය හෙති, සිතින් නො නැඟිය හෙත්. කිසිවිටෙක කයින් ද සිතින් ද නැඟිය හෙති, වචනයෙන් නො නැඟිය හෙත්. කිසිවිටෙක කයින් ද වචනයෙන් ද සිතින් ද නැඟිය හෙත්."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "7",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "7. පඤ්චසත්තති සෙඛියා කතීහි සමුට්ඨානෙහි සමුට්ඨන්ති : පඤ්චසත්තති සෙඛියා තීහි සමුට්ඨානෙහි සමුට්ඨන්ති : සියා කායතො ච චිත්තතො ච සමුට්ඨන්ති න වාචතො. සියා වාචතො ච චිත්තතො ච සමුට්ඨන්ති න කායතො. සියා කායතො ච වාචතො ච චිත්තතො ච සමුට්ඨහන්තීති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "7. පන් සැත්තෑ සෙබියාවෝ කෙතෙක් සමුට්ඨානයෙන් නඟිත් ද යත්: පන් සැත්තෑ සේඛියාවෝ තුන් සමුට්ඨානයෙකින් නඟිති, කිසිවිටෙක කයින් ද සිතින් ද නැඟිය හෙති, වචනයෙන් නො නැඟිය හෙත්. කිසිවිටෙක වචනයෙන් ද සිතින් ද නැඟිය හෙති, කයින් නො නැඟිය හෙත්, කිසිවිටෙක කයින් ද වචනයෙන් ද සිතින් ද නැඟිය හෙත්."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  }
+ ],
+ "end": {
+  "pali": [
+   "Samuṭṭhānaṃ niṭṭhitaṃ.",
+   "Tassuddānaṃ –",
+   "Acittakusalā ceva, samuṭṭhānañca sabbathā;",
+   "Yathādhammena ñāyena, samuṭṭhānaṃ vijānathāti."
+  ],
+  "apz": [],
+  "bjt": [
+   {
+    "type": "centered",
+    "text": "සමුට්ඨානය නිමි."
+   },
+   {
+    "type": "unindented",
+    "text": "**එහි නාමාවලිය:**"
+   },
+   {
+    "type": "paragraph",
+    "text": "අචිත්තක යැ කුසල යැ සමුට්ඨාන යැ සර්‍වප්‍රකාරයෙන් ධර්‍මය වූ පරිද්දෙන් න්‍යාය වූ පරිද්දෙන් සමුට්ඨානය දැන ගණිවු."
+   }
+  ],
+  "bjt_notes": []
+ },
+ "report": {
+  "joined": [],
+  "low": [
+   [
+    [
+     "473"
+    ],
+    [
+     0.7
+    ],
+    [
+     0.95,
+     0.93
+    ]
+   ]
+  ]
+ }
+}

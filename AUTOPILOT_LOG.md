@@ -3924,3 +3924,36 @@ BAD 0 (113 pages). `plant_test --pages=pv:11,pv:12,pv:14,pv:15`: **39 of 39** pl
 **For the owner.** Nothing to decide.
 
 **Next.** `pv`, text part 4: pages 16–20 (page 16, the Upālipañcaka, 8,392 words, counts as two).
+
+## 2026-12-14 — Parivāra (`pv`): text, part 4 (pages 16–20): the text of the book done
+
+**Sources.** `bash tools/setup.sh --dpd`: tipitaka-xml 0e45bf8, tipitaka.lk aa811db, pitaka.lk-archive 59271ad (as the
+last run); the text data of bhi, pct, prj, cv, mv and pv 1–15 regenerated: `git status` clean, nothing changed upstream.
+
+**Built.** Pages 16–20: the Upālipañcaka (§417–469, 8,392 words, counted as two pages), the Atthāpattisamuṭṭhāna
+(§470–473), the Dutiyagāthāsaṅgaṇika (§474–478), the Sedamocanagāthā (§479–481) and the Pañcavagga (§482–501, with the
+book's closing lines), so **all 20 pages of the Parivāra are built**. Every CST paragraph a row of its own (no
+`bjt_join`, no `bjt_shift`).
+
+**Line-up read by hand** (`tools/tr_spec.py` ('pv', 16)–('pv', 20)):
+- **Page 17 §473** (likeness 0.70, flagged; edges 0.95, 0.93): the seven classes of rules and how each originates, the
+  same text in the same order in both; Buddha Jayanthi numbers the classes, spells “samuṭṭhahanti” in places and divides
+  the saṅghādisesas' six ways into two entries; the text repeats itself, hence the score. Right as lined up (`read`).
+  CST's “siyā kāyato ca vācato **na** samuṭṭhanti, na cittato” there: CST-240.
+- Every row of pages 16–20 printed by script with CST's opening and ending beside its first and last Buddha Jayanthi
+  unit, and read: one to one. Every row opens with a numbered Buddha Jayanthi entry, so no vagga closing line or
+  summary verse stands out of place (the trouble of pages 1–3). Rows below 0.9 or with an edge below 0.85, read and
+  right: page 16 §469's ending (0.80: CST “Kathinatthāravaggo niṭṭhito cuddasamo.”, Buddha Jayanthi without
+  “niṭṭhito”); page 20 §497–500's endings (0.82, the same: the vaggas' closing lines; at §497 CST also writes out the
+  five-member act that Buddha Jayanthi gives in short).
+
+**Checked.** `gen_text` pv 16–20: every CST paragraph and every Buddha Jayanthi unit used once, in order. `check_site`
+BAD 0 (118 pages). `plant_test --pages=pv:16,pv:17,pv:18,pv:20`: **40 of 40** planted errors caught (skipped: the footnote plant on every page, the Parivāra’s Sinhala having no footnote; the bold plant on pages 16–18, which have no bold; the dropped-Pāli-paragraph plant on one page with no place for it). Playwright, pages 16, 17 and 20 at 1280 and 390 px: no horizontal overflow.
+
+**New source errors.** CST-240 (`vin02m4` §473, “kāyato ca vācato na samuṭṭhanti, na cittato” for “… ca samuṭṭhanti
+…”, a reading against the same paragraph's other classes and Buddha Jayanthi).
+
+**For the owner.** Nothing to decide.
+
+**Next.** `pv`, hand-written parts, part 1: pages 1–6 (page 3 has no commentary part: its band quotes the commentary's
+§188, which says the bhikkhunīs' vāras follow the same method).

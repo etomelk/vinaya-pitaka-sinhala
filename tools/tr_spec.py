@@ -1152,4 +1152,33 @@ SPEC = {
         # read 2026-12-14 (autopilot, pv text part 3): the Kathinabheda, 14 rows, nothing flagged (likeness 0.93 or
         # more, edges 0.90 or more); every row's first and last unit read all the same: one to one
     },
+    ('pv', 16): {
+        # read 2026-12-14 (autopilot, pv text part 4): the Upālipañcaka, 53 rows, nothing flagged (likeness 0.93 or
+        # more, edges 0.90 or more but §469's ending 0.80: the same text, CST's closing line “Kathinatthāravaggo niṭṭhito
+        # cuddasamo.”, Buddha Jayanthi's without “niṭṭhito”); every row's first and last Buddha Jayanthi unit printed by script beside CST's
+        # opening and ending and read in both Pāli texts: one to one. Every row opens with a numbered Buddha Jayanthi
+        # entry (no vagga closing line or summary verse out of place); each vagga's summary verse (“… paṭhamo
+        # vaggasaṅgahoti” …) closes its last row in both editions
+    },
+    ('pv', 17): {
+        # read 2026-12-14 (autopilot, pv text part 4) with tools/align_view.py, in both Pāli texts
+        'read': {
+            '473': "The seven classes of rules (four pārājikas, thirteen saṅghādisesas, two aniyatas, thirty nissaggiyas, ninety-two pācittiyas, four pāṭidesanīyas, seventy-five sekhiyas) with the ways each originates, the same text in the same order in both, from “Cattāro pārājikā katihi samuṭṭhānehi samuṭṭhanti?” to “… kāyato ca vācato ca cittato ca samuṭṭhanti.”; Buddha Jayanthi numbers the classes 1–7, spells “samuṭṭhahanti” in places and divides the saṅghādisesas' six ways into two entries. The likeness is low because the text repeats itself and differs in punctuation and spelling. CST's “siyā kāyato ca vācato na samuṭṭhanti, na cittato” among the saṅghādisesas is Buddha Jayanthi's “… ca samuṭṭhanti …” (CST-240). Right as lined up. Read 2026-12-14.",
+        },
+    },
+    ('pv', 18): {
+        # read 2026-12-14 (autopilot, pv text part 4): the Dutiyagāthāsaṅgaṇika, 5 rows of verses, nothing flagged
+        # (likeness 0.98 or more, edges 0.95 or more); each row's first and last verse read in both Pāli texts: one to
+        # one, Buddha Jayanthi numbering the verses 1–109 through the chapter
+    },
+    ('pv', 19): {
+        # read 2026-12-14 (autopilot, pv text part 4): the Sedamocanagāthā, 3 rows of verses, nothing flagged (likeness
+        # 0.99 or more, edges 0.97 or more); each row's first and last verse read in both Pāli texts: one to one
+    },
+    ('pv', 20): {
+        # read 2026-12-14 (autopilot, pv text part 4): the Pañcavagga, 20 rows, nothing flagged; §497–500 (ending 0.82,
+        # not flagged) read: each vagga's last paragraph with its closing line, the same text in both, CST's “… vaggo
+        # niṭṭhito paṭhamo.” against Buddha Jayanthi's “… වග්ගො පඨමො.” (no niṭṭhito); at §497 CST also writes out the
+        # five-member act that Buddha Jayanthi gives in short (“-පෙ-”). Every row's first unit a numbered entry
+    },
 }
