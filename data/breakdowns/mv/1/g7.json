@@ -1,0 +1,89 @@
+{
+ "id": "1-g7",
+ "book": "mv",
+ "page": 1,
+ "section": "g7",
+ "paras": ["29", "31"],
+ "title": "7. Pabbajjākathā",
+ "titleEnglish": "Yasa's mother and former wife, and his friends go forth",
+ "reviewed": true,
+ "mainIdea": "The Blessed One goes to the wealthy householder's house for the meal with the venerable Yasa as his attendant. Yasa's mother and former wife are taught the progressive talk and the four truths; the Dhamma-eye arises in them and they become the first women lay followers in the world by the three-word formula. Then four lay friends of Yasa, sons of leading families of Bārāṇasī, and some fifty lay friends from the country, hearing that Yasa has gone forth, come to him; he brings them to the Blessed One, who teaches them; they ask for the going forth and receive upasampadā with “Come, bhikkhus”, and after further teaching their minds are freed from the āsavas: eleven, then sixty-one arahants in the world (§29–31).",
+ "items": [
+  {
+   "text": "In the morning the Blessed One dresses, takes bowl and robe and goes to the wealthy householder's house with the venerable Yasa as his attendant monk, and sits on the seat made ready.",
+   "pali": "āyasmatā yasena pacchāsamaṇena yena seṭṭhissa gahapatissa nivesanaṃ tenupasaṅkami",
+   "paras": "29"
+  },
+  {
+   "text": "Yasa's mother and former wife come, bow and sit. The Blessed One gives them the progressive talk and, when their minds are ready, the four truths; the Dhamma-eye arises in them in that very seat.",
+   "pali": "āyasmato yasassa mātā ca purāṇadutiyikā ca yena bhagavā tenupasaṅkamiṃsu",
+   "paras": "29"
+  },
+  {
+   "text": "Gone beyond doubt, they praise the teaching (given in short, …pe…) and go for refuge to the Blessed One, the Dhamma and the Saṅgha of bhikkhus as women lay followers for life. They were the first women lay followers in the world by the three-word formula.",
+   "pali": "Tā ca loke paṭhamaṃ upāsikā ahesuṃ tevācikā",
+   "paras": "29"
+  },
+  {
+   "text": "Yasa's mother, father and former wife serve the Blessed One and the venerable Yasa with fine food by their own hand. When the Blessed One has eaten, he instructs, encourages, rouses and gladdens them with a talk on Dhamma, rises and leaves.",
+   "pali": "paṇītena khādanīyena bhojanīyena sahatthā santappetvā sampavāretvā",
+   "paras": "29"
+  },
+  {
+   "text": "Four lay friends of Yasa, sons of leading families of Bārāṇasī, Vimala, Subāhu, Puṇṇaji and Gavampati, hear that Yasa has shaved hair and beard, put on ochre robes and gone forth from home into homelessness. They think: this can be no low Dhamma and discipline, no low going forth, in which Yasa has gone forth.",
+   "pali": "na hi nūna so orako dhammavinayo, na sā orakā pabbajjā",
+   "paras": "30"
+  },
+  {
+   "text": "They come to Yasa; he brings them to the Blessed One and asks him to advise and instruct them. The Blessed One gives them the progressive talk and the four truths, and the Dhamma-eye arises in them.",
+   "pali": "Ime bhagavā ovadatu anusāsatū",
+   "paras": "30"
+  },
+  {
+   "text": "They ask for the going forth and upasampadā; the Blessed One says: “Come, bhikkhus; the Dhamma is well proclaimed; live the holy life for the complete ending of suffering.” That was their upasampadā. Further advised and instructed by him with a talk on Dhamma, their minds are freed from the āsavas without clinging. At that time there are eleven arahants in the world. (The text closes: the going forth of the four lay friends is finished.)",
+   "pali": "Tena kho pana samayena ekādasa loke arahanto honti",
+   "paras": "30"
+  },
+  {
+   "text": "Some fifty lay friends of Yasa from the country, sons of families of long lineage, hear the same and think the same. The same follows: Yasa brings them, the Blessed One teaches them, the Dhamma-eye arises, they receive upasampadā with “Come, bhikkhus”, and after further teaching their minds are freed. At that time there are sixty-one arahants in the world.",
+   "pali": "Tena kho pana samayena ekasaṭṭhi loke arahanto honti",
+   "paras": "31"
+  },
+  {
+   "text": "The text closes the going forth of the fifty lay friends, and with it the account of the going forth (pabbajjākathā).",
+   "pali": "Niṭṭhitā ca pabbajjākathā",
+   "paras": "31"
+  }
+ ],
+ "compare": {
+  "columns": ["What they become", "Arahants in the world"],
+  "rows": [
+   {"label": "Yasa's mother and former wife (§29)", "cells": [{"text": "first women lay followers by the three-word formula", "pali": "upāsikā ahesuṃ tevācikā"}, {"text": "—"}]},
+   {"label": "Four lay friends from Bārāṇasī (§30)", "cells": [{"text": "bhikkhus by “Come, bhikkhus”; minds freed", "pali": "Etha bhikkhavo"}, {"text": "eleven", "pali": "ekādasa loke arahanto honti"}]},
+   {"label": "Fifty lay friends from the country (§31)", "cells": [{"text": "bhikkhus by “Come, bhikkhus”; minds freed", "pali": "Etha bhikkhavo"}, {"text": "sixty-one", "pali": "ekasaṭṭhi loke arahanto honti"}]}
+  ]
+ },
+ "flow": [
+  {"step": "The meal", "text": "The Blessed One goes to the householder's house with Yasa as his attendant (§29).", "pali": "āyasmatā yasena pacchāsamaṇena"},
+  {"step": "The women", "text": "Yasa's mother and former wife see the Dhamma and become the first women lay followers (§29).", "pali": "paṭhamaṃ upāsikā ahesuṃ"},
+  {"step": "Four friends", "text": "Four friends from Bārāṇasī follow Yasa, are taught, go forth and are freed: eleven arahants (§30).", "pali": "ekādasa loke arahanto honti"},
+  {"step": "Fifty friends", "text": "Some fifty friends from the country do the same: sixty-one arahants (§31).", "pali": "ekasaṭṭhi loke arahanto honti"}
+ ],
+ "glossary": [
+  {"pali": "purāṇadutiyikā", "meaning": "former wife"},
+  {"pali": "upāsikā", "meaning": "woman lay follower"},
+  {"pali": "tevācika", "meaning": "(going for refuge) by three words, to the Blessed One, the Dhamma and the Saṅgha of bhikkhus"},
+  {"pali": "paṇīta", "meaning": "(of food) fine; excellent"},
+  {"pali": "gihisahāyaka", "meaning": "lay friend; friend from lay life"},
+  {"pali": "seṭṭhānuseṭṭhī", "meaning": "leading and next-leading (families)"},
+  {"pali": "kesamassu", "meaning": "hair and beard"},
+  {"pali": "kāsāya", "meaning": "ochre robes"},
+  {"pali": "oraka", "meaning": "low; inferior"},
+  {"pali": "jānapada", "meaning": "from the country"},
+  {"pali": "pubbānupubbaka", "meaning": "of long lineage; ancestral"},
+  {"pali": "ovadati", "meaning": "advises; instructs"},
+  {"pali": "anusāsati", "meaning": "instructs; teaches"},
+  {"pali": "arahant", "meaning": "arahant; worthy one"}
+ ],
+ "inShort": "At the house of Yasa's father, Yasa's mother and former wife see the Dhamma and become the first women lay followers. Yasa's four friends from Bārāṇasī and some fifty from the country, judging that a going forth Yasa chose cannot be low, come to the Blessed One, see the Dhamma, receive upasampadā with “Come, bhikkhus” and are freed: there are then sixty-one arahants in the world."
+}

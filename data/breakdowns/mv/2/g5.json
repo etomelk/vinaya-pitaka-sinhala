@@ -1,0 +1,106 @@
+{
+ "id": "2-g5",
+ "book": "mv",
+ "page": 2,
+ "section": "g5",
+ "paras": ["71", "73"],
+ "title": "17. Paṇāmitakathā",
+ "titleEnglish": "Upasampadā only on request, and the four supports",
+ "reviewed": true,
+ "mainIdea": "A bhikkhu who misbehaves right after his upasampadā says he never asked for it: the Blessed One forbids giving upasampadā to one who has not asked, with an offence of dukkaṭa, and sets out the request to the Saṅgha and the motion and announcements that name it (§71–72). A brahmin who went forth for the sake of good meals threatens to disrobe when the meals run out; the Blessed One allows the four supports (nissaya), each with its extra gains, to be told to the one being given upasampadā (§73).",
+ "items": [
+  {
+   "text": "A certain bhikkhu, right after his upasampadā, behaves badly. The bhikkhus tell him not to act like that: it is not allowable. He answers that he did not ask them to give him upasampadā: why did they give it to him unasked?",
+   "pali": "Kissa maṃ tumhe ayācitā upasampāditthā",
+   "paras": "71"
+  },
+  {
+   "text": "A prohibition: one who has not asked is not to be given upasampadā; whoever gives it, an offence of dukkaṭa. “I allow, bhikkhus, upasampadā to be given to one who has asked.”",
+   "pali": "Na, bhikkhave, ayācitena upasampādetabbo",
+   "paras": "71"
+  },
+  {
+   "text": "The asking: the one seeking upasampadā goes to the Saṅgha, arranges the upper robe over one shoulder, bows at the bhikkhus' feet, sits squatting, raises the joined hands and says: “I ask the Saṅgha for upasampadā, bhante; may the Saṅgha raise me up, bhante, out of compassion.” He is to ask a second and a third time. A competent and able bhikkhu is to inform the Saṅgha.",
+   "pali": "saṅghaṃ, bhante, upasampadaṃ yācāmi, ullumpatu maṃ, bhante, saṅgho anukampaṃ",
+   "paras": "71"
+  },
+  {
+   "text": "The motion says that the candidate asks the Saṅgha for upasampadā: “This one, so-and-so, seeks upasampadā from the venerable so-and-so. So-and-so asks the Saṅgha for upasampadā with so-and-so as preceptor. If it is the right time for the Saṅgha, the Saṅgha should give so-and-so upasampadā with so-and-so as preceptor. This is the motion.”",
+   "pali": "Itthannāmo saṅghaṃ upasampadaṃ yācati itthannāmena upajjhāyena",
+   "paras": "72"
+  },
+  {
+   "text": "The announcement, with the same words; the second and third are given in short; then the conclusion: so-and-so has been given upasampadā by the Saṅgha with so-and-so as preceptor; the Saṅgha approves, therefore it is silent; thus I hold it.",
+   "pali": "Khamati saṅghassa, tasmā tuṇhī, evametaṃ dhārayāmī",
+   "paras": "72"
+  },
+  {
+   "text": "At Rājagaha there is a succession of fine meals. A certain brahmin thinks: these ascetics who are sons of the Sakyan are of pleasant habits and pleasant conduct; having eaten good meals, they sleep in beds sheltered from the wind; what if I were to go forth among them? He asks the bhikkhus for the going forth, and they give him the going forth and upasampadā.",
+   "pali": "subhojanāni bhuñjitvā nivātesu sayanesu sayanti",
+   "paras": "73"
+  },
+  {
+   "text": "When he has gone forth, the succession of meals comes to an end. Asked to come and walk for alms, he says he did not go forth for that reason, to walk for alms: if they give him food he will eat; if not, he will disrobe. Asked whether he went forth for the sake of his belly, he says yes.",
+   "pali": "Sace me dassatha bhuñjissāmi, no ce me dassatha vibbhamissāmī",
+   "paras": "73"
+  },
+  {
+   "text": "The bhikkhus of few wishes complain and tell the Blessed One; he questions the bhikkhu and rebukes him: how can he, a foolish man, go forth for the sake of his belly in a Dhamma and Vinaya so well proclaimed?",
+   "pali": "evaṃ svākkhāte dhammavinaye udarassa kāraṇā pabbajissasi",
+   "paras": "73"
+  },
+  {
+   "text": "“I allow, bhikkhus, one who gives upasampadā to tell the four supports (nissaya).” First: the going forth depends on a diet of scraps of almsfood; in that you are to make an effort for as long as life lasts. Extra gain: a meal for the Saṅgha, a designated meal, an invitation, a meal by ticket, a fortnightly meal, an uposatha meal, a meal on the first day of the fortnight.",
+   "pali": "piṇḍiyālopabhojanaṃ nissāya pabbajjā, tattha te yāvajīvaṃ ussāho karaṇīyo",
+   "paras": "73"
+  },
+  {
+   "text": "Second: the going forth depends on a rag-robe; extra gain: linen, cotton, silk, wool, hemp, bhaṅga.",
+   "pali": "Paṃsukūlacīvaraṃ nissāya pabbajjā",
+   "paras": "73"
+  },
+  {
+   "text": "Third: the going forth depends on the root of a tree as lodging; extra gain: a dwelling (vihāra), an aḍḍhayoga, a mansion (pāsāda), a hammiya, a cave.",
+   "pali": "Rukkhamūlasenāsanaṃ nissāya pabbajjā",
+   "paras": "73"
+  },
+  {
+   "text": "Fourth: the going forth depends on fermented urine as medicine; extra gain: ghee, fresh butter, oil, honey, molasses. With this the account of dismissal ends, and the fifth recitation section, on the duties towards a preceptor.",
+   "pali": "Pūtimuttabhesajjaṃ nissāya pabbajjā",
+   "paras": "73"
+  }
+ ],
+ "compare": {
+  "columns": ["The going forth depends on", "Extra gain"],
+  "rows": [
+   {"label": "food", "cells": [{"text": "scraps of almsfood", "pali": "piṇḍiyālopabhojanaṃ"}, {"text": "meal for the Saṅgha, designated meal, invitation, meal by ticket, fortnightly, uposatha and first-day meals"}]},
+   {"label": "robe", "cells": [{"text": "a rag-robe", "pali": "Paṃsukūlacīvaraṃ"}, {"text": "linen, cotton, silk, wool, hemp, bhaṅga"}]},
+   {"label": "lodging", "cells": [{"text": "the root of a tree", "pali": "Rukkhamūlasenāsanaṃ"}, {"text": "dwelling, aḍḍhayoga, mansion, hammiya, cave"}]},
+   {"label": "medicine", "cells": [{"text": "fermented urine", "pali": "Pūtimuttabhesajjaṃ"}, {"text": "ghee, fresh butter, oil, honey, molasses"}]}
+  ]
+ },
+ "flow": [
+  {"step": "Unasked", "text": "A newly ordained bhikkhu says he never asked for upasampadā (§71).", "pali": "nevāhaṃ āyasmante yāciṃ upasampādetha manti"},
+  {"step": "The request", "text": "Upasampadā only for one who asks, three times, before the Saṅgha (§71).", "pali": "Anujānāmi, bhikkhave, yācitena upasampādetuṃ"},
+  {"step": "The act", "text": "The motion and announcements name his request (§72).", "pali": "Itthannāmo saṅghaṃ upasampadaṃ yācati"},
+  {"step": "For the belly", "text": "A brahmin who went forth for good meals will not walk for alms (§73).", "pali": "udarassa kāraṇā pabbajito"},
+  {"step": "Four supports", "text": "Almsfood, rag-robe, root of a tree, fermented urine: to be told at upasampadā (§73).", "pali": "upasampādentena cattāro nissaye ācikkhituṃ"}
+ ],
+ "glossary": [
+  {"pali": "anācāra", "meaning": "misconduct; bad behaviour"},
+  {"pali": "ayācita", "meaning": "unasked"},
+  {"pali": "ullumpati", "meaning": "raises up; helps up"},
+  {"pali": "anukampā", "meaning": "compassion"},
+  {"pali": "bhattapaṭipāṭi", "meaning": "succession of meals"},
+  {"pali": "nivāta", "meaning": "sheltered from the wind"},
+  {"pali": "udara", "meaning": "belly; stomach"},
+  {"pali": "nissaya", "meaning": "support; something one depends on"},
+  {"pali": "atirekalābha", "meaning": "extra gain; additional allowance"},
+  {"pali": "salākabhatta", "meaning": "meal given by ticket (by lots)"},
+  {"pali": "aḍḍhayoga", "meaning": "a type of dwelling"},
+  {"pali": "hammiya", "meaning": "a type of building; room on the roof"},
+  {"pali": "phāṇita", "meaning": "molasses; jaggery"},
+  {"pali": "ussāha", "meaning": "effort"}
+ ],
+ "inShort": "Upasampadā is to be given only to one who asks the Saṅgha for it three times, and the motion and announcements name his request; giving it unasked is a dukkaṭa. After a brahmin went forth only for good meals, the Blessed One had the four supports told at upasampadā: scraps of almsfood, a rag-robe, the root of a tree and fermented urine as medicine, each with its extra gains."
+}

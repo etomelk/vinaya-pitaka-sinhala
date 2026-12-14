@@ -3756,6 +3756,57 @@
    "status": "waiting",
    "found": "2026-12-13",
    "reported": null
+  },
+  {
+   "id": "CST-222",
+   "book": "mv",
+   "cst": "7",
+   "file": "vin02m2.mul.xml",
+   "where": "Mahāvagga, Mahākhandhaka §7 (page 1)",
+   "given": "idappaccayatāpaaccasamuppādo",
+   "expected": "idappaccayatāpaṭiccasamuppādo (as twice in §8)",
+   "note": "Shown as given; noticed while drafting the page’s study guide.",
+   "check": {
+    "count": 1,
+    "text": "idappaccayatāpaaccasamuppādo"
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-223",
+   "book": "mv",
+   "cst": "44",
+   "file": "vin02m2.mul.xml",
+   "where": "Mahāvagga, Mahākhandhaka §44 (page 1)",
+   "given": "kakudhe adhivatthā devatā ja mama cetasā",
+   "expected": "devatā mama cetasā (as earlier in §44); “ja” stray",
+   "note": "Shown as given; noticed while drafting the page’s study guide.",
+   "check": {
+    "count": 1,
+    "text": "devatā ja mama"
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-224",
+   "book": "mv",
+   "cst": "68",
+   "file": "vin02m2.mul.xml",
+   "where": "Mahāvagga, Mahākhandhaka §68 (page 2)",
+   "given": "nādhimattā hirī hoti, nādhimattā gāravo hoti",
+   "expected": "nādhimatto gāravo hoti (as five times in §68)",
+   "note": "Shown as given; noticed while drafting the page’s study guide.",
+   "check": {
+    "count": 1,
+    "text": "nādhimattā gāravo"
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
   }
  ]
 }

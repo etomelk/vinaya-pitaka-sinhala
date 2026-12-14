@@ -551,6 +551,15 @@ below).
   `tools/q/mv7.py` … `mv12.py`, 51 quotes, 114 in the book; four blocks a page, all **close**), so all 12 pages have
   their title, lede, summary and band; drafted by six agents, reviewed by three fresh ones (21 changes). CST-214–221
   logged. Next: the guides.
+- **Mahāvagga (`mv`): guides, pages 1–2 done 2026-12-14** (autopilot): `data/divisions/mv.json` drawn for all 12 pages
+  (144 parts of about 250–1,050 words at CST's own numbered section headings, and at a story's own turns where one
+  heading covers a long run; the duty lists §66, 67, 78, 79 and the sets of fifteen a part each),
+  `BOOKS['mv']['guides_in_progress']` until all are done. 25 guides (the Mahākhandhaka's first two pages), drafted by
+  five agents and reviewed by four fresh ones (about 60 changes); five part names fitted to their units. In the guides
+  “the dust-free, stainless Dhamma-eye”, āsavas, “the great ascetic”, tevācika “by the three-word formula”; adhimatta
+  pema, pasāda, hirī, gārava, bhāvanā “affection, confidence, shame, respect and esteem (bhāvanā)”; §66 uddisitabbo and
+  §78 uddisāpetabbo rendered apart; “if he is ill” opens only the morning duties (§67, §79). CST-222–224 logged. Next:
+  pages 3–4.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -723,5 +732,5 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
    the Pārājikapāḷi: 22 pages, 109 guides, three maps, and the Cūḷavagga: 14 pages, 150 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
    all 12 pages with guides and maps (finished 2026-12-08); the Pārājikapāḷi (`prj`) is finished (2026-12-09); the Cūḷavagga (`cv`) is finished (2026-12-09); the
-   Mahāvagga (`mv`) has all 12 pages built with their hand-written parts (2026-12-14) and is in its guides, then the Parivāra (`pv`).
-3. Source errors waiting: CST-001–221, TLK-001–009.
+   Mahāvagga (`mv`) has all 12 pages built with their hand-written parts (2026-12-14) and is in its guides (pages 1–2 done), then the Parivāra (`pv`).
+3. Source errors waiting: CST-001–224, TLK-001–009.

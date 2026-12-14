@@ -3361,3 +3361,51 @@ commentary's lemma “ubbhārāti” on §363.
 **For the owner.** Nothing to decide.
 
 **Next.** `mv`, guides, part 1: draw `data/divisions/mv.json` for all 12 pages, then up to 30 guides from page 1.
+
+## 2026-12-14 — Mahāvagga (`mv`): guides, part 1 (divisions for all 12 pages; pages 1–2)
+
+**Sources.** tipitaka-xml 0e45bf8, tipitaka.lk aa811db, pitaka.lk-archive 59271ad (as the last run); the data of bhi
+1–15, pct 1–12, prj 1–22, cv 1–14 and mv 1–12 regenerated at the start: **no change**.
+
+**Divisions.** `data/divisions/mv.json` drawn for all 12 pages: **144 parts** of about 250–1,050 words at CST's own
+numbered section headings (several to a part where they are short), and at a story's own turns where one heading covers
+a long run (the first discourse, Yasa, the Kassapas, Soṇa, Pilindavaccha, Sīha, Jīvaka, the Kosambī quarrel and
+Dīghāvu); the duty lists §66, 67, 78, 79 (about 1,000 words each) a part each; the sets of fifteen of the Uposatha and
+Pavāraṇā (§172, 176, 222, 226) a part each. Per page: 14, 11, 10, 14, 8, 15, 7, 18, 7, 15, 15, 10. Words per part
+read from the Pāli's openings (word counts and openings printed by script). `BOOKS['mv']['guides_in_progress']` set.
+
+**Built.** 25 guides: page 1 g1–g14 (the Mahākhandhaka from the awakening to Sāriputta and Moggallāna), page 2 g1–g11
+(preceptors and teachers, their duties, who may give upasampadā), drafted by five agents and reviewed by four fresh ones
+(`docs/REVIEW_BRIEF.md`; about 60 changes). Part names changed to what the units hold: page 1 g11 “The rag-robe, the
+fruits and the flower, and the wonders with wood, fire and water”, g12 “… and the discourse on burning at Gayāsīsa”;
+page 2 g4 “Dismissing a pupil, and upasampadā by a motion and three announcements” (the brahmin who went forth for food
+is §73), g5 “Upasampadā only on request, and the four supports”, g6 “Who may give upasampadā, and the teacher allowed”.
+Reviewers' changes in short: speakers the verses do not name left unnamed (§33, §55, §62); “his two former teachers” →
+Āḷāra Kālāma and Udaka Rāmaputta (§10, the text does not call them teachers); §19 the Blessed One, nīhārabhatto,
+exhorts “the remaining bhikkhus”; “alms round” removed where the text says only gāmaṃ pavisitukāmo (§78); “arranged”
+removed (§73, CST aṭṭhitā); §74 “a young man (māṇavaka)”, not a brahmin; “jealous”, “successive” removed (§40–43).
+Read by the lead and settled:
+- §66 has uddisitabbo, §78 uddisāpetabbo (read in the Pāli): g2 neutral (“the recitation or the questioning is to take
+  place”), g7 “he is to be made to recite (uddisāpetabbo)”.
+- §67/§79 “Sace … gilāno hoti” opens only the morning paragraph; the village paragraph has its own “Sace … gāmaṃ
+  pavisitukāmo hoti” (read): g8 reworded as g3 (a reviewer had left it running over the village, meal and bath).
+- adhimatta pemaṃ, pasādo, hirī, gāravo, bhāvanā (§68, §81): one wording in g4 and g9, “affection, confidence, shame,
+  respect and esteem (bhāvanā)” (DPD bhāvanā 2).
+- One wording across the page-1 guides: Bārāṇasī, āsavas, “the dust-free, stainless Dhamma-eye”, “the Dhamma is well
+  proclaimed”, “the great ascetic”, tevācika/dvevācika “by the three-/two-word formula”.
+- §8's thrice-made request stands inside CST's square brackets: CST's text, kept.
+Left doubtful: §38 makkha “the affront”; §44 “kakudha (arjuna tree)” (DPD's gloss); §56 the nahuta (DPD's value in
+the glossary only); §60–61's verse “Eseva dhammo yadi tāvadeva …” construed plainly; §77 “dasavassaṃ nissāya vatthuṃ”
+“living in dependence for ten years”.
+
+**Checks.** Every file `bd_vin.py checkfile` ok. `check_site` BAD 0 (94 pages). `plant_test --pages=mv:1,mv:2`:
+**20 of 20** caught. Playwright, page 2 with a guide open at 1280 and 390 px: no horizontal overflow.
+
+**New source errors** (each counted in the XML): CST-222 (vin02m2 §7 “idappaccayatāpaaccasamuppādo”, twice right in
+§8), CST-223 (§44 “devatā ja mama”), CST-224 (§68 “nādhimattā gāravo”, five times “nādhimatto”). Not logged (unsure):
+§79 “otāretabbaṃ” beside §66 and §78 “ohāretabbaṃ” (both verbs exist); §58 “Siṅgīnikkhasuvaṇṇo” once beside
+“-savaṇṇo” three times (DPD has both); “natveva”/“na tveva”; §83's “Nissapaṭippassaddhikathā” is CST-201.
+
+**For the owner.** Nothing to decide.
+
+**Next.** `mv`, guides, part 2: pages 3–4 (24 guides).

@@ -1,0 +1,87 @@
+{
+ "id": "1-g10",
+ "book": "mv",
+ "page": 1,
+ "section": "g10",
+ "paras": ["40", "43"],
+ "title": "12. Uruvelapāṭihāriyakathā",
+ "titleEnglish": "The four great kings, Sakka and Brahmā in the grove, and the great sacrifice",
+ "reviewed": true,
+ "mainIdea": "The Blessed One stays in a grove near Uruvelakassapa's hermitage. On three nights visitors of surpassing beauty light up the whole grove and stand before him like great masses of fire: the four great kings, then Sakka lord of the devas, then Brahmā Sahampati, each more splendid than the ones before; each morning Kassapa asks who they were and is told they came to hear the Dhamma. When Kassapa's great sacrifice is ready and he wishes the great ascetic would not come, lest his gains and honour decline, the Blessed One, knowing his thought, goes to Uttarakuru for alms, eats at Lake Anotatta and spends the day there, and next day tells Kassapa his thought. Each time Kassapa thinks: the great ascetic has great power, yet he is not an arahant as I am. These are the second to the fifth wonders (§40–43).",
+ "items": [
+  {
+   "text": "The Blessed One stays in a grove not far from Uruvelakassapa's hermitage. In the deep of the night the four great kings, of surpassing beauty, lighting up the whole grove, come, bow and stand in the four directions like great masses of fire.",
+   "pali": "catuddisā aṭṭhaṃsu seyyathāpi mahantā aggikkhandhā",
+   "paras": "40"
+  },
+  {
+   "text": "Next morning Kassapa announces the meal and asks who they were. “They were the four great kings, Kassapa, who came to me to hear the Dhamma.” Kassapa thinks: the great ascetic has great power and might, since even the four great kings come to hear the Dhamma; yet he is not an arahant as I am. The Blessed One eats Kassapa's meal and stays in the grove. The text calls this the second wonder.",
+   "pali": "Ete kho, kassapa, cattāro mahārājāno yenāhaṃ tenupasaṅkamiṃsu dhammassavanāyā",
+   "paras": "40"
+  },
+  {
+   "text": "On another night Sakka lord of the devas comes in the same way and stands to one side like a great mass of fire, surpassing and finer than the earlier splendour. To Kassapa's question the Blessed One says it was Sakka, come to hear the Dhamma; Kassapa thinks the same. The third wonder.",
+   "pali": "purimāhi vaṇṇanibhāhi abhikkantataro ca paṇītataro ca",
+   "paras": "41"
+  },
+  {
+   "text": "Then Brahmā Sahampati comes in the same way, more splendid again. The Blessed One says it was Brahmā Sahampati, come to hear the Dhamma; Kassapa thinks the same. The fourth wonder.",
+   "pali": "Eso kho, kassapa, brahmā sahampati yenāhaṃ tenupasaṅkami dhammassavanāyā",
+   "paras": "42"
+  },
+  {
+   "text": "Kassapa's great sacrifice is at hand, and the people of all Aṅga and Magadha are to come with plenty of food. He thinks: if the great ascetic performs a wonder of power before the crowd, his gain and honour will grow and mine will decline; if only he would not come tomorrow.",
+   "pali": "mahāsamaṇassa lābhasakkāro abhivaḍḍhissati, mama lābhasakkāro parihāyissati",
+   "paras": "43"
+  },
+  {
+   "text": "Knowing Kassapa's thought with his mind, the Blessed One goes to Uttarakuru, brings alms food from there, eats it at Lake Anotatta and spends the day there.",
+   "pali": "uttarakuruṃ gantvā tato piṇḍapātaṃ āharitvā anotattadahe paribhuñjitvā tattheva divāvihāraṃ akāsi",
+   "paras": "43"
+  },
+  {
+   "text": "Next morning Kassapa asks why he did not come yesterday: they remembered him, and a share of the food was set aside for him. The Blessed One tells him the thought he had, and where he went.",
+   "pali": "Khādanīyassa ca bhojanīyassa ca te paṭivīso",
+   "paras": "43"
+  },
+  {
+   "text": "Kassapa thinks: the great ascetic has great power and might, since he knows even another's mind with his mind; yet he is not an arahant as I am. The Blessed One eats his meal and stays in the grove. The fifth wonder.",
+   "pali": "yatra hi nāma cetasāpi cittaṃ pajānissati",
+   "paras": "43"
+  }
+ ],
+ "compare": {
+  "columns": ["Who comes", "Kassapa's thought"],
+  "rows": [
+   {"label": "Second wonder (§40)", "cells": [{"text": "the four great kings, standing in the four directions", "pali": "cattāro mahārājāno"}, {"text": "even they come to hear the Dhamma", "pali": "cattāropi mahārājāno upasaṅkamissanti dhammassavanāya"}]},
+   {"label": "Third wonder (§41)", "cells": [{"text": "Sakka lord of the devas, more splendid", "pali": "sakko devānamindo"}, {"text": "even Sakka comes to hear the Dhamma", "pali": "sakkopi devānamindo upasaṅkamissati dhammassavanāya"}]},
+   {"label": "Fourth wonder (§42)", "cells": [{"text": "Brahmā Sahampati, more splendid", "pali": "brahmā sahampati"}, {"text": "even Brahmā comes to hear the Dhamma", "pali": "brahmāpi sahampati upasaṅkamissati dhammassavanāya"}]},
+   {"label": "Fifth wonder (§43)", "cells": [{"text": "none: the Blessed One knows Kassapa's thought and stays away", "pali": "cetoparivitakkamaññāya"}, {"text": "he knows even another's mind", "pali": "cetasāpi cittaṃ pajānissati"}]}
+  ]
+ },
+ "flow": [
+  {"step": "The four kings", "text": "The four great kings light up the grove and come to hear the Dhamma (§40).", "pali": "Dutiyaṃ pāṭihāriyaṃ"},
+  {"step": "Sakka", "text": "Sakka comes, more splendid (§41).", "pali": "Tatiyaṃ pāṭihāriyaṃ"},
+  {"step": "Brahmā", "text": "Brahmā Sahampati comes, more splendid still (§42).", "pali": "Catutthaṃ pāṭihāriyaṃ"},
+  {"step": "The sacrifice", "text": "Kassapa fears for his gains; the Blessed One reads his mind and spends the day at Anotatta (§43).", "pali": "Pañcamaṃ pāṭihāriyaṃ"},
+  {"step": "The refrain", "text": "Each time Kassapa grants his power but thinks him no arahant as he is (§40–43).", "pali": "na tveva ca kho arahā yathā"}
+ ],
+ "glossary": [
+  {"pali": "mahārāja", "meaning": "great king"},
+  {"pali": "abhikkantavaṇṇa", "meaning": "of surpassing beauty"},
+  {"pali": "kevalakappa", "meaning": "whole; entire"},
+  {"pali": "aggikkhandha", "meaning": "great mass of fire"},
+  {"pali": "dhammassavana", "meaning": "hearing the Dhamma"},
+  {"pali": "mahiddhika", "meaning": "of great supernormal power"},
+  {"pali": "mahānubhāva", "meaning": "of great might"},
+  {"pali": "devānaminda", "meaning": "lord of the devas (of Sakka)"},
+  {"pali": "vaṇṇanibhā", "meaning": "splendour; radiance"},
+  {"pali": "mahāyañña", "meaning": "great sacrifice"},
+  {"pali": "lābhasakkāra", "meaning": "gain and honour"},
+  {"pali": "cetoparivitakka", "meaning": "thought in the mind"},
+  {"pali": "piṇḍapāta", "meaning": "alms food"},
+  {"pali": "divāvihāra", "meaning": "the day's abiding"},
+  {"pali": "paṭivīsa", "meaning": "share; portion"}
+ ],
+ "inShort": "On three nights the four great kings, Sakka and Brahmā Sahampati come to hear the Blessed One in the grove, and before Kassapa's great sacrifice he reads Kassapa's wish and spends the day at Anotatta instead. Each time Kassapa grants his great power but still thinks him no arahant as he is: the second to fifth wonders."
+}
