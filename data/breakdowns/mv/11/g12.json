@@ -1,0 +1,188 @@
+{
+ "id": "11-g12",
+ "book": "mv",
+ "page": 11,
+ "section": "g12",
+ "paras": [
+  "429",
+  "433"
+ ],
+ "title": "256. Tajjanīyakammavivādakathā",
+ "titleEnglish": "Disputes over the act of censure",
+ "reviewed": true,
+ "mainIdea": "Against a bhikkhu who makes quarrels and legal issues in the Saṅgha, bhikkhus do an act of censure in one of the five ways (§429–433). The Saṅgha there disputes, some naming one of the five ways, some calling it an act not done, badly done, to be done again. The text names as speaking according to the Dhamma those who call it an act not done, badly done, to be done again, and those who name the way it was done; in §432, where it was done with a semblance of the Dhamma by an incomplete group, the text as printed names those who said “by a complete group”.",
+ "items": [
+  {
+   "text": "Here, bhikkhus, a bhikkhu makes quarrels, strife, disputes and arguments, and brings legal issues into the Saṅgha. The bhikkhus there think: let us do an act of censure (tajjanīya) against him; and they do it not in accordance with the Dhamma, by an incomplete group.",
+   "pali": "bhikkhu bhaṇḍanakārako hoti kalahakārako vivādakārako bhassakārako saṅghe adhikaraṇakārako",
+   "paras": "429"
+  },
+  {
+   "text": "The Saṅgha there disputes, some saying: “an act not in accordance with the Dhamma by an incomplete group, an act not in accordance with the Dhamma by a complete group, an act in accordance with the Dhamma by an incomplete group, an act with a semblance of the Dhamma by an incomplete group, an act with a semblance of the Dhamma by a complete group; an act not done, an act badly done, an act to be done again”.",
+   "pali": "Tatraṭṭho saṅgho vivadati",
+   "paras": "429"
+  },
+  {
+   "text": "Of these, the bhikkhus who said “an act not in accordance with the Dhamma by an incomplete group”, and those who said “an act not done, an act badly done, an act to be done again”: these bhikkhus there speak according to the Dhamma (dhammavādino).",
+   "pali": "ime tattha bhikkhū dhammavādino",
+   "paras": "429"
+  },
+  {
+   "text": "The same when the act of censure is done not in accordance with the Dhamma, by a complete group: those who said “an act not in accordance with the Dhamma by a complete group”, and those who said “an act not done, an act badly done, an act to be done again”, speak according to the Dhamma.",
+   "pali": "Te tassa tajjanīyakammaṃ karonti – adhammena samaggā",
+   "paras": "430"
+  },
+  {
+   "text": "When it is done in accordance with the Dhamma, by an incomplete group: those who said “an act in accordance with the Dhamma by an incomplete group”, and those who said “an act not done …”, speak according to the Dhamma.",
+   "pali": "Te tassa tajjanīyakammaṃ karonti – dhammena vaggā",
+   "paras": "431"
+  },
+  {
+   "text": "When it is done with a semblance of the Dhamma, by an incomplete group, the text, as printed, names as speaking according to the Dhamma those who said “an act with a semblance of the Dhamma by a complete group”, and those who said “an act not done …”.",
+   "pali": "Te tassa tajjanīyakammaṃ karonti – dhammapatirūpakena vaggā",
+   "paras": "432"
+  },
+  {
+   "text": "When it is done with a semblance of the Dhamma, by a complete group: those who said “an act with a semblance of the Dhamma by a complete group”, and those who said “an act not done …”, speak according to the Dhamma. The closing line: “The account of disputes over the act of censure is finished.”",
+   "pali": "Te tassa tajjanīyakammaṃ karonti – dhammapatirūpakena samaggā",
+   "paras": "433"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "How the act was done",
+   "Those who speak according to the Dhamma said"
+  ],
+  "rows": [
+   {
+    "label": "§429",
+    "cells": [
+     {
+      "pali": "adhammena vaggā"
+     },
+     {
+      "pali": "adhammena vaggakammaṃ"
+     }
+    ]
+   },
+   {
+    "label": "§430",
+    "cells": [
+     {
+      "pali": "adhammena samaggā"
+     },
+     {
+      "pali": "adhammena samaggakammaṃ"
+     }
+    ]
+   },
+   {
+    "label": "§431",
+    "cells": [
+     {
+      "pali": "dhammena vaggā"
+     },
+     {
+      "pali": "dhammena vaggakammaṃ"
+     }
+    ]
+   },
+   {
+    "label": "§432",
+    "cells": [
+     {
+      "pali": "dhammapatirūpakena vaggā"
+     },
+     {
+      "pali": "dhammapatirūpakena samaggakammaṃ",
+      "text": "as printed"
+     }
+    ]
+   },
+   {
+    "label": "§433",
+    "cells": [
+     {
+      "pali": "dhammapatirūpakena samaggā"
+     },
+     {
+      "pali": "dhammapatirūpakena samaggakammaṃ"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "The bhikkhu",
+   "text": "A bhikkhu makes quarrels, strife, disputes and arguments, and brings legal issues into the Saṅgha (§429).",
+   "pali": "bhaṇḍanakārako hoti kalahakārako"
+  },
+  {
+   "step": "The act",
+   "text": "Bhikkhus do an act of censure against him, in one of the five ways (§429–433).",
+   "pali": "Handassa mayaṃ tajjanīyakammaṃ"
+  },
+  {
+   "step": "The dispute",
+   "text": "The Saṅgha there disputes, some naming one of the five ways, some calling it an act not done, badly done, to be done again.",
+   "pali": "Tatraṭṭho saṅgho vivadati"
+  },
+  {
+   "step": "Who is right",
+   "text": "Those who name the way it was done (§432 as printed: “by a complete group”), and those who say it is not done, badly done, to be done again, speak according to the Dhamma.",
+   "pali": "akataṃ kammaṃ dukkaṭaṃ kammaṃ puna kātabbaṃ"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "bhaṇḍanakāraka",
+   "meaning": "quarrelsome; maker of quarrels"
+  },
+  {
+   "pali": "adhikaraṇakāraka",
+   "meaning": "who creates legal issues"
+  },
+  {
+   "pali": "tajjanīyakamma",
+   "meaning": "(vinaya) act of censure"
+  },
+  {
+   "pali": "tatraṭṭha",
+   "meaning": "being there; (the Saṅgha) of that place"
+  },
+  {
+   "pali": "vivadati",
+   "meaning": "disputes; disagrees"
+  },
+  {
+   "pali": "vaggakamma",
+   "meaning": "act by an incomplete group"
+  },
+  {
+   "pali": "samaggakamma",
+   "meaning": "act by a complete group"
+  },
+  {
+   "pali": "dhammapatirūpaka",
+   "meaning": "a semblance of the Dhamma; counterfeit rule"
+  },
+  {
+   "pali": "akata",
+   "meaning": "not done"
+  },
+  {
+   "pali": "dukkaṭa",
+   "meaning": "badly done; wrongly done"
+  },
+  {
+   "pali": "kātabba",
+   "meaning": "to be done"
+  },
+  {
+   "pali": "dhammavādī",
+   "meaning": "who speaks according to the Dhamma"
+  }
+ ],
+ "inShort": "When an act of censure is done against a quarrelsome bhikkhu in any of the five ways and the Saṅgha there disputes it, those who call it an act not done, badly done, to be done again, and those who name the way it was done (in §432, as printed, “by a complete group”), speak according to the Dhamma."
+}

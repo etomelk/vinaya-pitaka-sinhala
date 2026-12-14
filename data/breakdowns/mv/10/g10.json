@@ -1,0 +1,102 @@
+{
+ "id": "10-g10",
+ "book": "mv",
+ "page": 10,
+ "section": "g10",
+ "paras": ["353", "357"],
+ "title": "220. Nisīdanādianujānanā",
+ "titleEnglish": "Sitting cloths, itch cloths and other cloths",
+ "reviewed": true,
+ "mainIdea": "Lodgings soiled by bhikkhus who fall asleep unmindful lead the Blessed One to name five dangers and five benefits, and to allow a sitting cloth, then a covering as large as one wishes (§353). An itch cloth is allowed for Belaṭṭhasīsa's illness (§354), a cloth for wiping the face at Visākhā's gift (§355), taking things on trust from one with five qualities, for Ānanda and Roja the Malla's linen (§356), and a cloth for requisites (§357).",
+ "items": [
+  {
+   "text": "Bhikkhus who have eaten fine food fall asleep unmindful and not clearly aware; in a dream impurity is released, and the lodging is soiled. The Blessed One, going round the lodgings with Ānanda as his attendant, sees it and asks; Ānanda tells him.",
+   "pali": "supinantena asuci muccati, senāsanaṃ asucinā makkhiyati",
+   "paras": "353"
+  },
+  {
+   "text": "The Blessed One: it is so; in those who fall asleep unmindful and not clearly aware it is released, in those who fall asleep mindful and clearly aware it is not; nor in ordinary people (puthujjanā) free of lust for sense pleasures; it is impossible that impurity should be released in an arahant. He tells the bhikkhus all this.",
+   "pali": "Aṭṭhānametaṃ, ānanda, anavakāso yaṃ arahato asuci mucceyyā",
+   "paras": "353"
+  },
+  {
+   "text": "Five dangers for one who falls asleep unmindful and not clearly aware: he sleeps badly, wakes badly, sees a bad dream, deities do not guard him, impurity is released. Five benefits for one who falls asleep mindful and clearly aware: the reverse of each.",
+   "pali": "dukkhaṃ supati, dukkhaṃ paṭibujjhati, pāpakaṃ supinaṃ passati, devatā na rakkhanti, asuci muccati",
+   "paras": "353"
+  },
+  {
+   "text": "He allows a sitting cloth, for the protection of the body, of the robe and of the lodging. A sitting cloth too small does not protect the whole lodging: a covering as large as one wishes may be made.",
+   "pali": "Anujānāmi, bhikkhave, kāyaguttiyā cīvaraguttiyā senāsanaguttiyā",
+   "paras": "353"
+  },
+  {
+   "text": "Venerable Belaṭṭhasīsa, Ānanda's preceptor, has a thullakacchu illness; his robes stick to his body with lymph, and the bhikkhus pull them off, wetting them again and again. The Blessed One, going round the lodgings, sees it and asks. He allows, for one who has an itch, boils, a discharge or a thullakacchu illness, an itch cloth (kaṇḍuppaṭicchādi).",
+   "pali": "yassa kaṇḍu vā piḷakā vā assāvo vā thullakacchu vā ābādho",
+   "paras": "354"
+  },
+  {
+   "text": "Visākhā Migāramātā brings the Blessed One a cloth for wiping the face and asks him to accept it, for her long-lasting welfare and happiness. He accepts it, instructs her with a talk on Dhamma, and allows a cloth for wiping the face.",
+   "pali": "paṭiggaṇhātu me, bhante, bhagavā mukhapuñchanacoḷaṃ",
+   "paras": "355"
+  },
+  {
+   "text": "Roja the Malla is a friend of Ānanda's, and has left a piece of linen in Ānanda's hands; Ānanda has need of it. The Blessed One allows taking on trust (vissāsa) from one with five qualities: he is an acquaintance, an intimate, has spoken of it, is alive, and one knows that he will be pleased if it is taken.",
+   "pali": "sandiṭṭho ca hoti, sambhatto ca, ālapito ca, jīvati ca, jānāti ca",
+   "paras": "356"
+  },
+  {
+   "text": "Bhikkhus have their full three robes but need water strainers and bags. The Blessed One allows a cloth for requisites (parikkhāracoḷaka). The section closes: the allowing of the sitting cloth and so on is finished.",
+   "pali": "Attho ca hoti parissāvanehipi thavikāhipi",
+   "paras": "357"
+  }
+ ],
+ "flow": [
+  {
+   "step": "Soiled lodgings",
+   "text": "Impurity released in sleep soils the lodgings; not so in the mindful or in an arahant (§353).",
+   "pali": "senāsanaṃ asucinā makkhitaṃ"
+  },
+  {
+   "step": "Dangers and benefits",
+   "text": "Five of each in falling asleep unmindful or mindful (§353).",
+   "pali": "Pañcime, bhikkhave, ādīnavā"
+  },
+  {
+   "step": "Sitting cloth",
+   "text": "A sitting cloth, then a covering as large as wished (§353).",
+   "pali": "paccattharaṇaṃ"
+  },
+  {
+   "step": "Itch cloth",
+   "text": "For Belaṭṭhasīsa's illness (§354).",
+   "pali": "thullakacchābādho"
+  },
+  {
+   "step": "Face cloth",
+   "text": "Visākhā's gift (§355).",
+   "pali": "mukhapuñchanacoḷaṃ"
+  },
+  {
+   "step": "Trust and requisites",
+   "text": "Taking on trust from one with five qualities; a cloth for requisites (§356–357).",
+   "pali": "vissāsaṃ gahetuṃ"
+  }
+ ],
+ "glossary": [
+  {"pali": "asampajāna", "meaning": "not clearly aware"},
+  {"pali": "supinanta", "meaning": "dream; dreaming"},
+  {"pali": "asuci", "meaning": "impurity; semen"},
+  {"pali": "pacchāsamaṇa", "meaning": "accompanying monk (who walks behind)"},
+  {"pali": "ādīnava", "meaning": "danger; drawback"},
+  {"pali": "ānisaṃsa", "meaning": "benefit; advantage"},
+  {"pali": "nisīdana", "meaning": "sitting cloth"},
+  {"pali": "paccattharaṇa", "meaning": "cover; spread"},
+  {"pali": "lasikā", "meaning": "lymph; joint fluid"},
+  {"pali": "apakaḍḍhati", "meaning": "pulls off; draws away"},
+  {"pali": "kaṇḍu", "meaning": "itch"},
+  {"pali": "vissāsa", "meaning": "trust; intimacy"},
+  {"pali": "parissāvana", "meaning": "water strainer"},
+  {"pali": "thavikā", "meaning": "bag; pouch"}
+ ],
+ "inShort": "Lodgings soiled in sleep lead the Blessed One to the five dangers of falling asleep unmindful and the five benefits of falling asleep mindful, and to the sitting cloth; he also allows an itch cloth, a face cloth, taking on trust from one with five qualities, and a cloth for requisites."
+}

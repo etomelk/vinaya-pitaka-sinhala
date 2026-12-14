@@ -1,0 +1,237 @@
+{
+ "id": "11-g3",
+ "book": "mv",
+ "page": 11,
+ "section": "g3",
+ "paras": [
+  "385",
+  "387"
+ ],
+ "title": "236. Ñattivipannakammādikathā",
+ "titleEnglish": "Acts failing in the motion, and the six kinds of act",
+ "reviewed": true,
+ "mainIdea": "The group-of-six bhikkhus do acts not in accordance with the Dhamma, by incomplete groups, failing in the motion or the announcement, apart from the Dhamma, the Vinaya or the Teacher's instruction, and acts that have been rejected (§385). The Blessed One declares each of these no act and not to be done (§386). He then names six acts and defines each by how the motion and announcements are made and by who is present, whose consent is brought and whether those present protest (§387).",
+ "items": [
+  {
+   "text": "The group-of-six bhikkhus do the same five kinds of act as the Campā bhikkhus (§382) (by an incomplete group or by a complete group, not in accordance with the Dhamma; by an incomplete group in accordance with the Dhamma; by an incomplete group or by a complete group with a semblance of the Dhamma).",
+   "pali": "Tena kho pana samayena chabbaggiyā bhikkhū evarūpāni kammāni karonti",
+   "paras": "385"
+  },
+  {
+   "text": "They also do an act failing in the motion but complete in the announcement, one failing in the announcement but complete in the motion, and one failing in both.",
+   "pali": "ñattivipannampi kammaṃ karonti anussāvanasampannaṃ, anussāvanavipannampi kammaṃ karonti ñattisampannaṃ",
+   "paras": "385"
+  },
+  {
+   "text": "They do acts apart from the Dhamma, apart from the Vinaya, apart from the Teacher's instruction, and an act that has been rejected (paṭikuṭṭhakata), invalid, to be overturned, not fit to stand. The bhikkhus of few wishes complain (in short) and tell the Blessed One; he rebukes them (in short).",
+   "pali": "aññatrāpi dhammā kammaṃ karonti, aññatrāpi vinayā kammaṃ karonti, aññatrāpi satthusāsanā kammaṃ karonti",
+   "paras": "385"
+  },
+  {
+   "text": "Each of these is declared no act and not to be done, the rejected act being named again as invalid, to be overturned, not fit to stand.",
+   "pali": "Ñattivipannañce, bhikkhave, kammaṃ anussāvanasampannaṃ akammaṃ na ca karaṇīyaṃ",
+   "paras": "386"
+  },
+  {
+   "text": "Six acts: an invalid act (adhammakamma); an act by an incomplete group; an act by a complete group; an act by an incomplete group with a semblance of the Dhamma; an act by a complete group with a semblance of the Dhamma; an act in accordance with the Dhamma by a complete group.",
+   "pali": "Chayimāni, bhikkhave, kammāni",
+   "paras": "387"
+  },
+  {
+   "text": "The invalid act: in an act of a motion and one announcement (ñattidutiya), doing the act by one motion or by two motions without reciting the announcement, or by one or two announcements without setting the motion; in an act of a motion and three announcements (ñatticatuttha), doing it by one, two, three or four motions without reciting the announcement, or by one, two, three or four announcements without setting the motion.",
+   "pali": "Ñattidutiye ce, bhikkhave, kamme ekāya ñattiyā kammaṃ karoti, na ca kammavācaṃ anussāveti",
+   "paras": "387"
+  },
+  {
+   "text": "The act by an incomplete group, in either kind of act: those bhikkhus entitled to the act (kammappatta) have not come, the consent of those entitled to give consent has not been brought, and those present protest; or they have come, the consent has not been brought, and those present protest; or they have come, the consent has been brought, and those present protest.",
+   "pali": "yāvatikā bhikkhū kammappattā te anāgatā honti, chandārahānaṃ chando anāhaṭo hoti, sammukhībhūtā paṭikkosanti",
+   "paras": "387"
+  },
+  {
+   "text": "The act by a complete group, in either kind of act: those entitled to the act have come, the consent of those entitled to give consent has been brought, and those present do not protest.",
+   "pali": "sammukhībhūtā na paṭikkosanti – samaggakammaṃ",
+   "paras": "387"
+  },
+  {
+   "text": "The act by an incomplete group with a semblance of the Dhamma: in either kind of act, the announcement is recited first and the motion set afterwards, in each of the three cases of the act by an incomplete group. The act by a complete group with a semblance of the Dhamma: the announcement first, the motion afterwards, with those entitled come, the consent brought and no protest.",
+   "pali": "paṭhamaṃ kammavācaṃ anussāveti, pacchā ñattiṃ ṭhapeti",
+   "paras": "387"
+  },
+  {
+   "text": "The act in accordance with the Dhamma by a complete group: in an act of a motion and one announcement, the motion is set first and the act then done by one announcement; in an act of a motion and three announcements, the motion first and then three announcements; those entitled have come, the consent has been brought, those present do not protest. The section closes: “The talk on acts failing in the motion and so on is finished.”",
+   "pali": "paṭhamaṃ ñattiṃ ṭhapeti, pacchā tīhi kammavācāhi kammaṃ karoti",
+   "paras": "387"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Motion and announcements",
+   "Presence, consent, protest"
+  ],
+  "rows": [
+   {
+    "label": "invalid act",
+    "cells": [
+     {
+      "text": "motions without the announcement, or announcements without the motion"
+     },
+     {
+      "text": "(not stated)"
+     }
+    ]
+   },
+   {
+    "label": "by an incomplete group",
+    "cells": [
+     {
+      "text": "(not stated)"
+     },
+     {
+      "text": "those present protest; in two of the three cases also the consent not brought, and in one of these those entitled not come either"
+     }
+    ]
+   },
+   {
+    "label": "by a complete group",
+    "cells": [
+     {
+      "text": "(not stated)"
+     },
+     {
+      "text": "come, consent brought, no protest"
+     }
+    ]
+   },
+   {
+    "label": "incomplete group, semblance of the Dhamma",
+    "cells": [
+     {
+      "text": "announcement first, motion afterwards",
+      "pali": "paṭhamaṃ kammavācaṃ anussāveti, pacchā ñattiṃ ṭhapeti"
+     },
+     {
+      "text": "as for the act by an incomplete group"
+     }
+    ]
+   },
+   {
+    "label": "by a complete group, semblance of the Dhamma",
+    "cells": [
+     {
+      "text": "announcement first, motion afterwards"
+     },
+     {
+      "text": "come, consent brought, no protest"
+     }
+    ]
+   },
+   {
+    "label": "in accordance with the Dhamma, by a complete group",
+    "cells": [
+     {
+      "text": "motion first, then one or three announcements",
+      "pali": "paṭhamaṃ ñattiṃ ṭhapeti, pacchā ekāya kammavācāya kammaṃ karoti"
+     },
+     {
+      "text": "come, consent brought, no protest"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "The group of six",
+   "text": "Acts failing in motion or announcement, apart from the Dhamma, Vinaya or Teacher's instruction, or rejected (§385).",
+   "pali": "ñattivipannampi anussāvanavipannampi kammaṃ karonti"
+  },
+  {
+   "step": "No act",
+   "text": "Each is declared no act and not to be done (§386).",
+   "pali": "akammaṃ na ca karaṇīyaṃ"
+  },
+  {
+   "step": "Six acts",
+   "text": "Six acts named (§387).",
+   "pali": "Chayimāni, bhikkhave, kammāni"
+  },
+  {
+   "step": "Motion and announcement",
+   "text": "The invalid act lacks one of the two; the semblance reverses their order (§387).",
+   "pali": "na ca ñattiṃ ṭhapeti"
+  },
+  {
+   "step": "Who is present",
+   "text": "Absence, consent not brought or protest makes the group incomplete (§387).",
+   "pali": "sammukhībhūtā paṭikkosanti – vaggakammaṃ"
+  },
+  {
+   "step": "The valid act",
+   "text": "Motion first, then the announcements; those entitled come, consent brought, no protest (§387).",
+   "pali": "dhammena samaggakammaṃ"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "chabbaggiya",
+   "meaning": "belonging to the group of six"
+  },
+  {
+   "pali": "ñattivipanna",
+   "meaning": "failing in the motion"
+  },
+  {
+   "pali": "anussāvanavipanna",
+   "meaning": "failing in the announcement"
+  },
+  {
+   "pali": "satthusāsana",
+   "meaning": "the Teacher's instruction"
+  },
+  {
+   "pali": "paṭikuṭṭhakata",
+   "meaning": "objected to; rejected"
+  },
+  {
+   "pali": "adhammakamma",
+   "meaning": "invalid act; not a legitimate vinaya procedure"
+  },
+  {
+   "pali": "ñatti",
+   "meaning": "(vinaya) motion"
+  },
+  {
+   "pali": "kammavācā",
+   "meaning": "(vinaya) announcement of the act"
+  },
+  {
+   "pali": "anussāveti",
+   "meaning": "recites; announces"
+  },
+  {
+   "pali": "ñattidutiya",
+   "meaning": "(vinaya) with a motion and one announcement"
+  },
+  {
+   "pali": "ñatticatuttha",
+   "meaning": "(vinaya) with a motion and three announcements"
+  },
+  {
+   "pali": "kammappatta",
+   "meaning": "(vinaya) entitled to take part in the act"
+  },
+  {
+   "pali": "chandāraha",
+   "meaning": "entitled to give consent (by proxy)"
+  },
+  {
+   "pali": "chanda",
+   "meaning": "(vinaya) consent"
+  },
+  {
+   "pali": "paṭikkosati",
+   "meaning": "protests; rejects"
+  }
+ ],
+ "inShort": "Acts failing in the motion or the announcement, apart from the Dhamma, Vinaya or Teacher's instruction, or rejected are no acts. Of six acts, only the act in accordance with the Dhamma by a complete group has the motion first, then the announcements, with those entitled to the act come, the consent of those entitled to give it brought, and no protest; reversing the order is only a semblance of the Dhamma."
+}

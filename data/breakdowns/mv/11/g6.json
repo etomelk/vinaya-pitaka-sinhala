@@ -1,0 +1,195 @@
+{
+ "id": "11-g6",
+ "book": "mv",
+ "page": 11,
+ "section": "g6",
+ "paras": [
+  "397",
+  "399"
+ ],
+ "title": "240. Adhammakammādikathā",
+ "titleEnglish": "Acts against a bhikkhu with or without an offence to be seen",
+ "reviewed": true,
+ "mainIdea": "The Blessed One sets out when suspending a bhikkhu (ukkhipati) is an invalid act and when a valid one, by three grounds: an offence to be seen, an offence to be made amends for, a bad view to be given up. Where the bhikkhu has no such offence or view and says so, suspending him is an invalid act (§397); where he has it and admits it, promising to see, make amends or give up, suspending him is also an invalid act (§398); where he has it and denies it, suspending him is a valid act (§399). Each is given for the three grounds singly, in pairs and all three together.",
+ "items": [
+  {
+   "text": "A bhikkhu has no offence to be seen. The Saṅgha, several bhikkhus or one person accuses him: “You have fallen into an offence, friend; do you see that offence?” He says: “I have no offence, friend, that I should see.” The Saṅgha suspends him for not seeing the offence: an invalid act (adhammakamma).",
+   "pali": "Taṃ saṅgho āpattiyā adassane ukkhipati – adhammakammaṃ",
+   "paras": "397"
+  },
+  {
+   "text": "In the same way with no offence to be made amends for (“make amends for that offence”; “I have no offence that I should make amends for”), suspended for not making amends; and with no bad view to be given up (“you have a bad view; give up that bad view”; “I have no bad view that I should give up”), suspended for not giving up the bad view: each an invalid act.",
+   "pali": "Taṃ saṅgho pāpikāya diṭṭhiyā appaṭinissagge ukkhipati – adhammakammaṃ",
+   "paras": "397"
+  },
+  {
+   "text": "Then the grounds in pairs (no offence to be seen and none to be made amends for; no offence to be seen and no bad view; no offence to be made amends for and no bad view) and all three together, each written out: he is accused on each, denies each, and the Saṅgha suspends him for not seeing, not making amends or not giving up: an invalid act.",
+   "pali": "Taṃ saṅgho adassane vā appaṭikamme vā appaṭinissagge vā ukkhipati – adhammakammaṃ",
+   "paras": "397"
+  },
+  {
+   "text": "A bhikkhu has an offence to be seen. Accused in the same way, he says: “Yes, friend, I see it.” The Saṅgha suspends him for not seeing the offence: an invalid act.",
+   "pali": "So evaṃ vadeti – ‘‘āmāvuso, passāmī’’ti",
+   "paras": "398"
+  },
+  {
+   "text": "So with an offence to be made amends for (“Yes, friend, I will make amends”) and a bad view to be given up (“Yes, friend, I will give it up”): suspended for not making amends, for not giving up, each an invalid act. The pairs are given in short (…pe…); all three together are written out: he says “Yes, friend, I see it; yes, I will make amends; yes, I will give it up”, and suspending him is an invalid act.",
+   "pali": "āmāvuso, passāmi, āma paṭikarissāmi, āma paṭinissajjissāmī",
+   "paras": "398"
+  },
+  {
+   "text": "A bhikkhu has an offence to be seen. Accused, he says: “I have no offence, friend, that I should see.” The Saṅgha suspends him for not seeing the offence: a valid act (dhammakamma).",
+   "pali": "Taṃ saṅgho āpattiyā adassane ukkhipati – dhammakammaṃ",
+   "paras": "399"
+  },
+  {
+   "text": "So with an offence to be made amends for and a bad view to be given up, each denied: suspending him is a valid act. The pairs are given in short (…pe…); all three together are written out, each denied, and suspending him for not seeing, not making amends or not giving up is a valid act. The section closes: “The talk on the invalid act and so on is finished.”",
+   "pali": "Taṃ saṅgho adassane vā appaṭikamme vā appaṭinissagge vā ukkhipati – dhammakammanti",
+   "paras": "399"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "The bhikkhu",
+   "What he says",
+   "Suspending him"
+  ],
+  "rows": [
+   {
+    "label": "§397",
+    "cells": [
+     {
+      "text": "has no offence to be seen (or made amends for, or bad view)",
+      "pali": "na hoti āpatti daṭṭhabbā"
+     },
+     {
+      "text": "“I have none”",
+      "pali": "natthi me, āvuso, āpatti, yamahaṃ passeyyaṃ"
+     },
+     {
+      "text": "an invalid act",
+      "pali": "adhammakammaṃ"
+     }
+    ]
+   },
+   {
+    "label": "§398",
+    "cells": [
+     {
+      "text": "has an offence to be seen (or made amends for, or bad view)",
+      "pali": "hoti āpatti daṭṭhabbā"
+     },
+     {
+      "text": "“Yes, I see it”",
+      "pali": "āmāvuso, passāmī"
+     },
+     {
+      "text": "an invalid act",
+      "pali": "adhammakammaṃ"
+     }
+    ]
+   },
+   {
+    "label": "§399",
+    "cells": [
+     {
+      "text": "has an offence to be seen (or made amends for, or bad view)",
+      "pali": "hoti āpatti daṭṭhabbā"
+     },
+     {
+      "text": "“I have none”",
+      "pali": "natthi me, āvuso, āpatti, yamahaṃ passeyyaṃ"
+     },
+     {
+      "text": "a valid act",
+      "pali": "dhammakammaṃ"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "The accusation",
+   "text": "The Saṅgha, several bhikkhus or one person accuses a bhikkhu of an offence or a bad view (§397).",
+   "pali": "Tamenaṃ codeti saṅgho vā sambahulā vā ekapuggalo vā"
+  },
+  {
+   "step": "Nothing there",
+   "text": "He has none and says so: suspending him is an invalid act (§397).",
+   "pali": "natthi me, āvuso, pāpikā diṭṭhi"
+  },
+  {
+   "step": "Admitted",
+   "text": "He has it and agrees to see, make amends or give up: suspending him is an invalid act (§398).",
+   "pali": "āmāvuso, paṭikarissāmī"
+  },
+  {
+   "step": "Denied",
+   "text": "He has it and denies it: suspending him is a valid act (§399).",
+   "pali": "dhammakammaṃ"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "codeti",
+   "meaning": "accuses; charges"
+  },
+  {
+   "pali": "sambahula",
+   "meaning": "many; several"
+  },
+  {
+   "pali": "ekapuggala",
+   "meaning": "a single person"
+  },
+  {
+   "pali": "daṭṭhabba",
+   "meaning": "to be seen"
+  },
+  {
+   "pali": "paṭikātabba",
+   "meaning": "to be made amends for"
+  },
+  {
+   "pali": "paṭinissajjetar",
+   "meaning": "who gives up; relinquisher (here read with the parallel phrases: to be given up)"
+  },
+  {
+   "pali": "adassana",
+   "meaning": "not seeing"
+  },
+  {
+   "pali": "appaṭikamma",
+   "meaning": "not making amends"
+  },
+  {
+   "pali": "appaṭinissagga",
+   "meaning": "not giving up"
+  },
+  {
+   "pali": "ukkhipati",
+   "meaning": "(vinaya) suspends"
+  },
+  {
+   "pali": "diṭṭhi",
+   "meaning": "view; (here, with pāpikā) a bad view"
+  },
+  {
+   "pali": "āmāvuso",
+   "meaning": "yes, friend"
+  },
+  {
+   "pali": "adhammakamma",
+   "meaning": "invalid act"
+  },
+  {
+   "pali": "dhammakamma",
+   "meaning": "valid act"
+  }
+ ],
+ "inShort": "Suspending a bhikkhu for not seeing an offence, not making amends for it, or not giving up a bad view is an invalid act when he has no such offence or view, and also when he has it and agrees to see, make amends or give up; it is a valid act only when he has it and denies it. The text gives each case for the three grounds singly, in pairs and together.",
+ "readings": [
+  "“Na hoti pāpikā diṭṭhi paṭinissajjetā” (§397) is taken in the sense of the parallel phrases: he has no bad view to be given up."
+ ]
+}

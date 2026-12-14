@@ -1,0 +1,170 @@
+{
+ "id": "11-g5",
+ "book": "mv",
+ "page": 11,
+ "section": "g5",
+ "paras": [
+  "395",
+  "396"
+ ],
+ "title": "239. Dvenissāraṇādikathā",
+ "titleEnglish": "Two expulsions and two restorations",
+ "reviewed": true,
+ "mainIdea": "Of a person who has not reached expulsion, if the Saṅgha expels him, one is badly expelled, another well expelled: the pure bhikkhu without offence badly, the foolish bhikkhu full of offences who mixes with householders well (§395). Of a person who has not reached restoration, if the Saṅgha restores him, one is badly restored, another well restored: the paṇḍaka and the others listed badly, those with a hand cut off and the others listed well (§396). The first recitation section, on Vāsabha village, closes here.",
+ "items": [
+  {
+   "text": "There are two expulsions (nissāraṇā). There is a person who has not reached expulsion; if the Saṅgha expels him, one is well expelled, another badly expelled.",
+   "pali": "Dvemā, bhikkhave, nissāraṇā. Atthi, bhikkhave, puggalo appatto nissāraṇaṃ",
+   "paras": "395"
+  },
+  {
+   "text": "Badly expelled: a bhikkhu who is pure, without offence; if the Saṅgha expels him, he is badly expelled.",
+   "pali": "Idha pana, bhikkhave, bhikkhu suddho hoti anāpattiko. Tañce saṅgho nissāreti – dunnissārito",
+   "paras": "395"
+  },
+  {
+   "text": "Well expelled: a bhikkhu who is foolish, incompetent, full of offences, anapadāna, living mixed up with householders through improper associations with householders; if the Saṅgha expels him, he is well expelled.",
+   "pali": "bhikkhu bālo hoti abyatto āpattibahulo anapadāno, gihisaṃsaṭṭho viharati ananulomikehi gihisaṃsaggehi",
+   "paras": "395"
+  },
+  {
+   "text": "There are two restorations (osāraṇā). There is a person who has not reached restoration; if the Saṅgha restores him, one is well restored, another badly restored.",
+   "pali": "Dvemā, bhikkhave, osāraṇā",
+   "paras": "396"
+  },
+  {
+   "text": "Badly restored: a paṇḍaka, one living in affiliation by theft, one gone over to another sect (the rest partly in short), an animal, one who has killed his mother, his father or an arahant, a violator of bhikkhunīs, a schismatic, one who has drawn blood, one with the characteristics of both sexes. If the Saṅgha restores such a person, he is badly restored.",
+   "pali": "Paṇḍako, bhikkhave, appatto osāraṇaṃ, tañce saṅgho osāreti – dosārito",
+   "paras": "396"
+  },
+  {
+   "text": "Well restored: one whose hand, foot, hand and foot, ear, nose, ear and nose, finger, thumb or great toe (aḷa), or tendon is cut off; one with webbed hands, a hunchback, a dwarf, one with a goitre, one branded, one flogged, one wanted (likhitaka), one with elephantiasis, one with a grave disease, one who disgraces an assembly (parisadūsaka), one blind in an eye, one with a crooked limb (kuṇī), the lame, one paralysed on one side, one unable to move about, one weak with age, the blind, the mute, the deaf, the blind and mute, the blind and deaf, the mute and deaf, the blind, mute and deaf (partly in short). If the Saṅgha restores such a person, he is well restored.",
+   "pali": "Hatthacchinno, bhikkhave, appatto osāraṇaṃ, tañce saṅgho osāreti, sosārito",
+   "paras": "396"
+  },
+  {
+   "text": "The sections close: “The talk on the two expulsions and so on is finished. The recitation section on Vāsabha village, the first, is finished.”",
+   "pali": "Vāsabhagāmabhāṇavāro niṭṭhito paṭhamo",
+   "paras": "396"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Badly",
+   "Well"
+  ],
+  "rows": [
+   {
+    "label": "expelled (not having reached expulsion)",
+    "cells": [
+     {
+      "text": "a pure bhikkhu without offence",
+      "pali": "suddho hoti anāpattiko"
+     },
+     {
+      "text": "a foolish, incompetent bhikkhu, full of offences, mixed up with householders",
+      "pali": "bālo hoti abyatto āpattibahulo"
+     }
+    ]
+   },
+   {
+    "label": "restored (not having reached restoration)",
+    "cells": [
+     {
+      "text": "a paṇḍaka, one living in affiliation by theft and the others listed",
+      "pali": "Theyyasaṃvāsako, bhikkhave, appatto osāraṇaṃ"
+     },
+     {
+      "text": "one with a hand cut off and the others listed",
+      "pali": "Pādacchinno"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Two expulsions",
+   "text": "One not having reached expulsion, if expelled, is badly or well expelled (§395).",
+   "pali": "ekacco sunissārito, ekacco dunnissārito"
+  },
+  {
+   "step": "Badly and well expelled",
+   "text": "The pure bhikkhu badly; the foolish one full of offences well (§395).",
+   "pali": "gihisaṃsaṭṭho viharati"
+  },
+  {
+   "step": "Two restorations",
+   "text": "One not having reached restoration, if restored, is badly or well restored (§396).",
+   "pali": "ekacco sosārito, ekacco dosārito"
+  },
+  {
+   "step": "Badly and well restored",
+   "text": "The paṇḍaka and the others listed badly; those with a hand cut off and the others listed well (§396).",
+   "pali": "andhamūgabadhiro, bhikkhave, appatto osāraṇaṃ"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "nissāreti",
+   "meaning": "expels; sends away"
+  },
+  {
+   "pali": "sunissārita",
+   "meaning": "well expelled; properly sent away"
+  },
+  {
+   "pali": "dunnissārita",
+   "meaning": "badly expelled; wrongly sent away"
+  },
+  {
+   "pali": "osāraṇā",
+   "meaning": "(vinaya) restoration; readmission"
+  },
+  {
+   "pali": "sosārita",
+   "meaning": "well restored; properly readmitted"
+  },
+  {
+   "pali": "dosārita",
+   "meaning": "badly restored; improperly readmitted"
+  },
+  {
+   "pali": "appatta",
+   "meaning": "not having reached; not attained"
+  },
+  {
+   "pali": "abyatta",
+   "meaning": "incompetent; inexperienced"
+  },
+  {
+   "pali": "āpattibahula",
+   "meaning": "full of offences; frequently committing offences"
+  },
+  {
+   "pali": "gihisaṃsaṭṭha",
+   "meaning": "mixed up with householders"
+  },
+  {
+   "pali": "gihisaṃsagga",
+   "meaning": "association with householders"
+  },
+  {
+   "pali": "ananulomika",
+   "meaning": "improper; not fitting"
+  },
+  {
+   "pali": "phaṇahatthaka",
+   "meaning": "with webbed hands"
+  },
+  {
+   "pali": "likhitaka",
+   "meaning": "wanted (a criminal for whom a warrant is issued)"
+  },
+  {
+   "pali": "anapadāna",
+   "meaning": "lacking in moral boundaries; without limits in conduct"
+  }
+ ],
+ "inShort": "Expelling a pure bhikkhu without offence is a bad expulsion; expelling a foolish bhikkhu full of offences who mixes with householders is a good one. Restoring a paṇḍaka and the others listed is a bad restoration; restoring one with a hand cut off and the others listed is a good one. So ends the first recitation section, on Vāsabha village."
+}

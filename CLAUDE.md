@@ -577,6 +577,12 @@ below).
   “monastery attendant”, the eight grounds of lifting the kathina have one English name each (“ending with departure”
   … “lifting together”), sambhuṇāti kathinuddhāraṃ “reaches the lifting of the kathina”. CST-236, CST-237 logged.
   Next: pages 10–11, then 12.
+- **Mahāvagga (`mv`): guides, pages 10–11 done 2026-12-14** (autopilot): 30 guides (the Cīvara- and Campeyyakkhandhaka;
+  134 of 144), drafted by six agents and reviewed by four fresh ones (about 60 changes); part names fitted to their
+  units (page 10 g7 now holds the cut-up robes, §345; page 11 g10, g11, g14, g15 “Revoking …”). In the guides
+  paṭippassambheti is “revokes”, samaggā “by a complete group”, dhammapatirūpakena “with a semblance of the Dhamma”,
+  paṭikuṭṭhakata “rejected”, and the disputes of §429–450 are given without a verdict where the text gives none (§432
+  as printed). No new source errors. Next: page 12, then the maps.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -749,5 +755,5 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
    the Pārājikapāḷi: 22 pages, 109 guides, three maps, and the Cūḷavagga: 14 pages, 150 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
    all 12 pages with guides and maps (finished 2026-12-08); the Pārājikapāḷi (`prj`) is finished (2026-12-09); the Cūḷavagga (`cv`) is finished (2026-12-09); the
-   Mahāvagga (`mv`) has all 12 pages built with their hand-written parts (2026-12-14) and is in its guides (pages 1–9 done), then the Parivāra (`pv`).
+   Mahāvagga (`mv`) has all 12 pages built with their hand-written parts (2026-12-14) and is in its guides (pages 1–11 done), then the Parivāra (`pv`).
 3. Source errors waiting: CST-001–237, TLK-001–009.

@@ -1,0 +1,221 @@
+{
+ "id": "11-g9",
+ "book": "mv",
+ "page": 11,
+ "section": "g9",
+ "paras": [
+  "412",
+  "417"
+ ],
+ "title": "243. Niyassakammakathā",
+ "titleEnglish": "The act of dependence, banishment, reconciliation and suspension",
+ "reviewed": true,
+ "mainIdea": "The pattern of the act of censure is applied, in short, to six more acts: the act of dependence (niyassakamma) on a foolish bhikkhu who lives in association with householders (§412), the act of banishment (pabbājanīyakamma) on a corrupter of families (§413), the act of reconciliation (paṭisāraṇīyakamma) on one who abuses householders (§414), and the act of suspension (ukkhepanīyakamma) on one who will not see an offence, will not make amends for it, or will not give up a bad view (§415–417). In each the first two residences are written out and the rest given in short, with the instruction that the wheel (cakka) is to be made as before.",
+ "items": [
+  {
+   "text": "A bhikkhu is foolish, incompetent, full of offences, without bounds in conduct (anapadāna), and lives in association with householders in unsuitable ways. The bhikkhus do the act of dependence against him not in accordance with the Dhamma, by an incomplete group; at the next residence the bhikkhus do it not in accordance with the Dhamma, by a complete group; then, in short, in accordance with the Dhamma by an incomplete group, with a semblance of the Dhamma by an incomplete group, with a semblance of the Dhamma by a complete group. “As below, so the wheel is to be made.”",
+   "pali": "Yathā heṭṭhā, tathā cakkaṃ kātabbaṃ",
+   "paras": "412"
+  },
+  {
+   "text": "A bhikkhu is a corrupter of families (kuladūsaka), of bad conduct: the act of banishment is done against him in the same way, the first two residences written out and the rest in short. “The wheel is to be made.”",
+   "pali": "bhikkhu kuladūsako hoti pāpasamācāro",
+   "paras": "413"
+  },
+  {
+   "text": "A bhikkhu abuses and reviles householders: the act of reconciliation is done against him in the same way.",
+   "pali": "bhikkhu gihī akkosati paribhāsati",
+   "paras": "414"
+  },
+  {
+   "text": "A bhikkhu, having fallen into an offence, does not want to see the offence: the act of suspension for not seeing an offence is done against him in the same way.",
+   "pali": "bhikkhu āpattiṃ āpajjitvā na icchati āpattiṃ passituṃ",
+   "paras": "415"
+  },
+  {
+   "text": "A bhikkhu, having fallen into an offence, does not want to make amends for it: the act of suspension for not making amends for an offence, in the same way.",
+   "pali": "bhikkhu āpattiṃ āpajjitvā na icchati āpattiṃ paṭikātuṃ",
+   "paras": "416"
+  },
+  {
+   "text": "A bhikkhu does not want to give up a bad view: the act of suspension for not giving up a bad view, in the same way. Each section closes with its own closing line.",
+   "pali": "bhikkhu na icchati pāpikaṃ diṭṭhiṃ paṭinissajjituṃ",
+   "paras": "417"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "The bhikkhu",
+   "The act"
+  ],
+  "rows": [
+   {
+    "label": "§412",
+    "cells": [
+     {
+      "text": "foolish, incompetent, full of offences, without bounds in conduct",
+      "pali": "bālo hoti abyatto āpattibahulo anapadāno"
+     },
+     {
+      "text": "act of dependence",
+      "pali": "niyassakammaṃ"
+     }
+    ]
+   },
+   {
+    "label": "§413",
+    "cells": [
+     {
+      "text": "corrupter of families, of bad conduct",
+      "pali": "kuladūsako hoti pāpasamācāro"
+     },
+     {
+      "text": "act of banishment",
+      "pali": "pabbājanīyakammaṃ"
+     }
+    ]
+   },
+   {
+    "label": "§414",
+    "cells": [
+     {
+      "text": "abuses and reviles householders",
+      "pali": "gihī akkosati paribhāsati"
+     },
+     {
+      "text": "act of reconciliation",
+      "pali": "paṭisāraṇīyakammaṃ"
+     }
+    ]
+   },
+   {
+    "label": "§415",
+    "cells": [
+     {
+      "text": "does not want to see an offence",
+      "pali": "na icchati āpattiṃ passituṃ"
+     },
+     {
+      "text": "act of suspension for not seeing",
+      "pali": "āpattiyā adassane ukkhepanīyakammaṃ"
+     }
+    ]
+   },
+   {
+    "label": "§416",
+    "cells": [
+     {
+      "text": "does not want to make amends for an offence",
+      "pali": "na icchati āpattiṃ paṭikātuṃ"
+     },
+     {
+      "text": "act of suspension for not making amends",
+      "pali": "āpattiyā appaṭikamme ukkhepanīyakammaṃ"
+     }
+    ]
+   },
+   {
+    "label": "§417",
+    "cells": [
+     {
+      "text": "does not want to give up a bad view",
+      "pali": "na icchati pāpikaṃ diṭṭhiṃ paṭinissajjituṃ"
+     },
+     {
+      "text": "act of suspension for not giving up a bad view",
+      "pali": "pāpikāya diṭṭhiyā appaṭinissagge ukkhepanīyakammaṃ"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Dependence",
+   "text": "The foolish bhikkhu in association with householders (§412).",
+   "pali": "gihisaṃsaṭṭho viharati ananulomikehi gihisaṃsaggehi"
+  },
+  {
+   "step": "Banishment",
+   "text": "The corrupter of families (§413).",
+   "pali": "pabbājanīyakammaṃ karomā"
+  },
+  {
+   "step": "Reconciliation",
+   "text": "The one who abuses householders (§414).",
+   "pali": "paṭisāraṇīyakammaṃ karomā"
+  },
+  {
+   "step": "Suspension",
+   "text": "Three grounds: not seeing, not making amends, not giving up a bad view (§415–417).",
+   "pali": "ukkhepanīyakammaṃ karomā"
+  },
+  {
+   "step": "The wheel",
+   "text": "Each runs through the five ways from residence to residence, in short (§412–417).",
+   "pali": "Cakkaṃ kātabbaṃ"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "abyatta",
+   "meaning": "incompetent; inexperienced"
+  },
+  {
+   "pali": "āpattibahula",
+   "meaning": "full of offences; often committing offences"
+  },
+  {
+   "pali": "anapadāna",
+   "meaning": "without bounds in conduct"
+  },
+  {
+   "pali": "gihisaṃsaṭṭha",
+   "meaning": "in association with householders"
+  },
+  {
+   "pali": "ananulomika",
+   "meaning": "unsuitable; improper"
+  },
+  {
+   "pali": "niyassakamma",
+   "meaning": "(vinaya) act of dependence"
+  },
+  {
+   "pali": "kuladūsaka",
+   "meaning": "who corrupts families"
+  },
+  {
+   "pali": "pāpasamācāra",
+   "meaning": "of bad conduct"
+  },
+  {
+   "pali": "pabbājanīyakamma",
+   "meaning": "(vinaya) act of banishment"
+  },
+  {
+   "pali": "akkosati",
+   "meaning": "abuses; insults"
+  },
+  {
+   "pali": "paribhāsati",
+   "meaning": "reviles"
+  },
+  {
+   "pali": "paṭisāraṇīyakamma",
+   "meaning": "(vinaya) act of reconciliation"
+  },
+  {
+   "pali": "ukkhepanīyakamma",
+   "meaning": "(vinaya) act of suspension"
+  },
+  {
+   "pali": "cakka",
+   "meaning": "wheel; (here) the cycle of cases"
+  }
+ ],
+ "inShort": "The five-way cycle given for the act of censure is applied, in short, to the act of dependence, the act of banishment, the act of reconciliation and the three acts of suspension, each with the ground on which the bhikkhu receives it; for each, the wheel is to be made as before.",
+ "readings": [
+  "“Yathā heṭṭhā, tathā cakkaṃ kātabbaṃ” (§412) is taken to point back to the act of censure's cycle of §407–411."
+ ]
+}

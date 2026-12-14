@@ -1,0 +1,198 @@
+{
+ "id": "11-g2",
+ "book": "mv",
+ "page": 11,
+ "section": "g2",
+ "paras": [
+  "382",
+  "384"
+ ],
+ "title": "235. Adhammena vaggādikammakathā",
+ "titleEnglish": "Unlawful acts, and acts by an incomplete group",
+ "reviewed": true,
+ "mainIdea": "The bhikkhus at Campā do acts not in accordance with the Dhamma, by incomplete groups and with a semblance of the Dhamma, and suspend one another one, two, many or a whole Saṅgha at a time (§382). The Blessed One declares each of these no act and not to be done (§383). He names four acts and allows only one: the act in accordance with the Dhamma and by a complete group, which is not to be overturned and is fit to stand (§384).",
+ "items": [
+  {
+   "text": "At Campā the bhikkhus do such acts as these: by an incomplete group not in accordance with the Dhamma; by a complete group not in accordance with the Dhamma; by an incomplete group in accordance with the Dhamma; by an incomplete group with a semblance of the Dhamma (dhammapatirūpaka); by a complete group with a semblance of the Dhamma.",
+   "pali": "adhammena vaggakammaṃ karonti, adhammena samaggakammaṃ karonti; dhammena vaggakammaṃ karonti",
+   "paras": "382"
+  },
+  {
+   "text": "And they suspend: one suspends one, one suspends two, one suspends many, one suspends the Saṅgha; two suspend one, two, many, the Saṅgha; many suspend one, two, many, the Saṅgha; a Saṅgha suspends a Saṅgha.",
+   "pali": "ekopi ekaṃ ukkhipati, ekopi dve ukkhipati, ekopi sambahule ukkhipati, ekopi saṅghaṃ ukkhipati",
+   "paras": "382"
+  },
+  {
+   "text": "The bhikkhus of few wishes (in short) complain, criticize and spread it about, and tell the Blessed One (in short). He asks whether it is true, rebukes them (in short), and after a talk on the Dhamma addresses the bhikkhus.",
+   "pali": "saṅghopi saṅghaṃ ukkhipissatī",
+   "paras": "382"
+  },
+  {
+   "text": "Each of these, in the same order, is declared no act and not to be done: the five kinds of act, and every suspension by one, two or many of one, two, many or the Saṅgha, and of a Saṅgha by a Saṅgha.",
+   "pali": "Adhammena ce, bhikkhave, vaggakammaṃ akammaṃ na ca karaṇīyaṃ",
+   "paras": "383"
+  },
+  {
+   "text": "There are four acts: not in accordance with the Dhamma by an incomplete group; not in accordance with the Dhamma by a complete group; in accordance with the Dhamma by an incomplete group; in accordance with the Dhamma by a complete group.",
+   "pali": "Cattārimāni, bhikkhave, kammāni",
+   "paras": "384"
+  },
+  {
+   "text": "The first is to be overturned and not fit to stand because it is not in accordance with the Dhamma and because the group is incomplete; the second because it is not in accordance with the Dhamma; the third because the group is incomplete. None of these is to be done, and none is allowed by the Blessed One.",
+   "pali": "idaṃ, bhikkhave, kammaṃ adhammattā vaggattā kuppaṃ aṭṭhānārahaṃ",
+   "paras": "384"
+  },
+  {
+   "text": "The fourth, in accordance with the Dhamma and by a complete group, is not to be overturned and is fit to stand because it is in accordance with the Dhamma and by a complete group; such an act is to be done and is allowed.",
+   "pali": "idaṃ, bhikkhave, kammaṃ dhammattā samaggattā akuppaṃ ṭhānārahaṃ",
+   "paras": "384"
+  },
+  {
+   "text": "So the bhikkhus are to train: we will do such an act, that is, in accordance with the Dhamma and by a complete group. The section closes: “The talk on acts not in accordance with the Dhamma by an incomplete group and so on is finished.”",
+   "pali": "Tasmātiha, bhikkhave, evarūpaṃ kammaṃ karissāma yadidaṃ dhammena samagganti",
+   "paras": "384"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Why",
+   "Standing"
+  ],
+  "rows": [
+   {
+    "label": "not in accordance with the Dhamma, incomplete group",
+    "cells": [
+     {
+      "text": "not in accordance with the Dhamma, and incomplete",
+      "pali": "adhammattā vaggattā"
+     },
+     {
+      "text": "to be overturned, not fit to stand; not to be done, not allowed"
+     }
+    ]
+   },
+   {
+    "label": "not in accordance with the Dhamma, by a complete group",
+    "cells": [
+     {
+      "text": "not in accordance with the Dhamma",
+      "pali": "adhammattā kuppaṃ"
+     },
+     {
+      "text": "to be overturned, not fit to stand; not to be done, not allowed"
+     }
+    ]
+   },
+   {
+    "label": "in accordance with the Dhamma, incomplete group",
+    "cells": [
+     {
+      "text": "incomplete",
+      "pali": "vaggattā kuppaṃ"
+     },
+     {
+      "text": "to be overturned, not fit to stand; not to be done, not allowed"
+     }
+    ]
+   },
+   {
+    "label": "in accordance with the Dhamma, by a complete group",
+    "cells": [
+     {
+      "text": "in accordance with the Dhamma, and by a complete group",
+      "pali": "dhammattā samaggattā"
+     },
+     {
+      "text": "not to be overturned, fit to stand; to be done, allowed",
+      "pali": "akuppaṃ ṭhānārahaṃ"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "At Campā",
+   "text": "Acts by incomplete groups, not in accordance with the Dhamma or with a semblance of it; suspensions by one, two, many or a Saṅgha (§382).",
+   "pali": "evarūpāni kammāni karonti"
+  },
+  {
+   "step": "No act",
+   "text": "Each is declared no act and not to be done (§383).",
+   "pali": "akammaṃ na ca karaṇīyaṃ"
+  },
+  {
+   "step": "Four acts",
+   "text": "Three are to be overturned and not fit to stand; only the act in accordance with the Dhamma and by a complete group stands (§384).",
+   "pali": "dhammena samaggakammaṃ"
+  },
+  {
+   "step": "The training",
+   "text": "We will do the act in accordance with the Dhamma and by a complete group (§384).",
+   "pali": "evarūpaṃ kammaṃ karissāma yadidaṃ dhammena"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "vaggakamma",
+   "meaning": "act by an incomplete group; act done by a faction"
+  },
+  {
+   "pali": "samaggakamma",
+   "meaning": "act by a complete group"
+  },
+  {
+   "pali": "dhammapatirūpaka",
+   "meaning": "semblance of the Dhamma; counterfeit of the rule"
+  },
+  {
+   "pali": "akamma",
+   "meaning": "no act; not (a valid) act"
+  },
+  {
+   "pali": "karaṇīya",
+   "meaning": "to be done; ought to be done"
+  },
+  {
+   "pali": "ukkhipati",
+   "meaning": "(vinaya) suspends; debars"
+  },
+  {
+   "pali": "sambahula",
+   "meaning": "many; several"
+  },
+  {
+   "pali": "adhammatta",
+   "meaning": "being not in accordance with the Dhamma"
+  },
+  {
+   "pali": "vaggatta",
+   "meaning": "being done by an incomplete group"
+  },
+  {
+   "pali": "dhammatta",
+   "meaning": "being in accordance with the Dhamma; being valid"
+  },
+  {
+   "pali": "samaggatta",
+   "meaning": "being done by a complete group"
+  },
+  {
+   "pali": "kuppa",
+   "meaning": "(vinaya) to be overturned; invalid"
+  },
+  {
+   "pali": "ṭhānāraha",
+   "meaning": "fit to stand"
+  },
+  {
+   "pali": "aṭṭhānāraha",
+   "meaning": "not fit to stand"
+  },
+  {
+   "pali": "anuññāta",
+   "meaning": "allowed; permitted"
+  }
+ ],
+ "inShort": "Acts not in accordance with the Dhamma, by incomplete groups or with a semblance of the Dhamma, and suspensions by individuals or groups are no acts and not to be done. Of the four acts, only the one in accordance with the Dhamma and by a complete group is not to be overturned and is fit to stand; that is the act to be done."
+}

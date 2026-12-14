@@ -1,0 +1,201 @@
+{
+ "id": "11-g8",
+ "book": "mv",
+ "page": 11,
+ "section": "g8",
+ "paras": [
+  "407",
+  "411"
+ ],
+ "title": "242. Tajjanīyakammakathā",
+ "titleEnglish": "The act of censure: unlawful and lawful",
+ "reviewed": true,
+ "mainIdea": "A bhikkhu who makes quarrels, strife, disputes and arguments and brings legal issues into the Saṅgha has the act of censure (tajjanīyakamma) done against him in one of five ways: not in accordance with the Dhamma by an incomplete group, not in accordance with the Dhamma by a complete group, in accordance with the Dhamma by an incomplete group, with a semblance of the Dhamma by an incomplete group, with a semblance of the Dhamma by a complete group. He goes from residence to residence, and at each the bhikkhus, knowing how the act was done before, do it again in the next of the five ways. Each of the five paragraphs (§407–411) begins at a different one of the five and runs through all of them in turn. The text gives no verdict on these acts here.",
+ "items": [
+  {
+   "text": "A bhikkhu makes quarrels (bhaṇḍana), strife (kalaha), disputes (vivāda) and arguments (bhassa), and brings legal issues (adhikaraṇa) into the Saṅgha. The bhikkhus there think: “Come, let us do the act of censure against him.” They do it not in accordance with the Dhamma, by an incomplete group.",
+   "pali": "Te tassa tajjanīyakammaṃ karonti – adhammena vaggā",
+   "paras": "407"
+  },
+  {
+   "text": "He goes from that residence to another. The bhikkhus there think: “This bhikkhu has had the act of censure done against him by the Saṅgha not in accordance with the Dhamma, by an incomplete group. Come, let us do the act of censure against him.” They do it not in accordance with the Dhamma, by a complete group.",
+   "pali": "ayaṃ kho, āvuso, bhikkhu saṅghena tajjanīyakammakato adhammena vaggehi",
+   "paras": "407"
+  },
+  {
+   "text": "So on from residence to residence: next in accordance with the Dhamma by an incomplete group, then with a semblance of the Dhamma (dhammapatirūpakena) by an incomplete group, and last with a semblance of the Dhamma by a complete group.",
+   "pali": "Te tassa tajjanīyakammaṃ karonti – dhammapatirūpakena samaggā",
+   "paras": "407"
+  },
+  {
+   "text": "The same story begins with the act done not in accordance with the Dhamma by a complete group, and runs through the other four, ending with the act done not in accordance with the Dhamma by an incomplete group.",
+   "pali": "Te tassa tajjanīyakammaṃ karonti – adhammena samaggā",
+   "paras": "408"
+  },
+  {
+   "text": "It begins with the act done in accordance with the Dhamma by an incomplete group, and ends with the act done not in accordance with the Dhamma by a complete group.",
+   "pali": "Te tassa tajjanīyakammaṃ karonti – dhammena vaggā",
+   "paras": "409"
+  },
+  {
+   "text": "It begins with the act done with a semblance of the Dhamma by an incomplete group, and ends with the act done in accordance with the Dhamma by an incomplete group.",
+   "pali": "Te tassa tajjanīyakammaṃ karonti – dhammapatirūpakena vaggā",
+   "paras": "410"
+  },
+  {
+   "text": "It begins with the act done with a semblance of the Dhamma by a complete group, and ends with the act done with a semblance of the Dhamma by an incomplete group. The section closes: “The talk on the act of censure is finished.”",
+   "pali": "Tajjanīyakammakathā niṭṭhitā",
+   "paras": "411"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "The first residence",
+   "The last residence"
+  ],
+  "rows": [
+   {
+    "label": "§407",
+    "cells": [
+     {
+      "text": "not in accordance with the Dhamma, incomplete group",
+      "pali": "adhammena vaggā"
+     },
+     {
+      "text": "semblance of the Dhamma, complete group",
+      "pali": "dhammapatirūpakena samaggā"
+     }
+    ]
+   },
+   {
+    "label": "§408",
+    "cells": [
+     {
+      "text": "not in accordance with the Dhamma, complete group",
+      "pali": "adhammena samaggā"
+     },
+     {
+      "text": "not in accordance with the Dhamma, incomplete group",
+      "pali": "adhammena vaggā"
+     }
+    ]
+   },
+   {
+    "label": "§409",
+    "cells": [
+     {
+      "text": "in accordance with the Dhamma, incomplete group",
+      "pali": "dhammena vaggā"
+     },
+     {
+      "text": "not in accordance with the Dhamma, complete group",
+      "pali": "adhammena samaggā"
+     }
+    ]
+   },
+   {
+    "label": "§410",
+    "cells": [
+     {
+      "text": "semblance of the Dhamma, incomplete group",
+      "pali": "dhammapatirūpakena vaggā"
+     },
+     {
+      "text": "in accordance with the Dhamma, incomplete group",
+      "pali": "dhammena vaggā"
+     }
+    ]
+   },
+   {
+    "label": "§411",
+    "cells": [
+     {
+      "text": "semblance of the Dhamma, complete group",
+      "pali": "dhammapatirūpakena samaggā"
+     },
+     {
+      "text": "semblance of the Dhamma, incomplete group",
+      "pali": "dhammapatirūpakena vaggā"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "The quarrelsome bhikkhu",
+   "text": "He makes quarrels and brings legal issues into the Saṅgha (§407).",
+   "pali": "bhaṇḍanakārako hoti kalahakārako vivādakārako bhassakārako saṅghe adhikaraṇakārako"
+  },
+  {
+   "step": "The act done",
+   "text": "The bhikkhus do the act of censure against him in one of the five ways (§407).",
+   "pali": "Handassa mayaṃ tajjanīyakammaṃ karomā"
+  },
+  {
+   "step": "Another residence",
+   "text": "He goes elsewhere; the bhikkhus there do it again in the next way (§407).",
+   "pali": "So tamhā āvāsā aññaṃ āvāsaṃ gacchati"
+  },
+  {
+   "step": "Five starting points",
+   "text": "Each paragraph begins at a different one of the five ways and runs through all five (§407–411).",
+   "pali": "Tajjanīyakammakathā niṭṭhitā"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "bhaṇḍanakāraka",
+   "meaning": "who makes quarrels"
+  },
+  {
+   "pali": "kalahakāraka",
+   "meaning": "who makes strife"
+  },
+  {
+   "pali": "vivādakāraka",
+   "meaning": "who makes disputes"
+  },
+  {
+   "pali": "bhassakāraka",
+   "meaning": "who makes arguments"
+  },
+  {
+   "pali": "adhikaraṇakāraka",
+   "meaning": "who brings legal issues"
+  },
+  {
+   "pali": "tajjanīyakamma",
+   "meaning": "(vinaya) act of censure"
+  },
+  {
+   "pali": "tajjanīyakammakata",
+   "meaning": "who has had the act of censure done against him"
+  },
+  {
+   "pali": "āvāsa",
+   "meaning": "residence; dwelling place"
+  },
+  {
+   "pali": "adhammena",
+   "meaning": "not in accordance with the Dhamma; unlawfully"
+  },
+  {
+   "pali": "dhammena",
+   "meaning": "in accordance with the Dhamma; lawfully"
+  },
+  {
+   "pali": "dhammapatirūpaka",
+   "meaning": "a semblance of the Dhamma (lit. counterfeit rule)"
+  },
+  {
+   "pali": "vagga",
+   "meaning": "incomplete (of a group)"
+  },
+  {
+   "pali": "samagga",
+   "meaning": "(of the Saṅgha) complete; all present"
+  }
+ ],
+ "inShort": "A quarrelsome bhikkhu has the act of censure done against him, and as he moves from residence to residence the bhikkhus at each do it again in the next of five ways (not in accordance with the Dhamma or in accordance with it or with a semblance of it, by an incomplete or a complete group); the five paragraphs each start at a different way and run through all five."
+}

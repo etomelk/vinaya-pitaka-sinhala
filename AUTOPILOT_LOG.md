@@ -3550,3 +3550,47 @@ uddissakataṃ” for jānaṃ).
 **For the owner.** Nothing to decide.
 
 **Next.** `mv`, guides, part 5: pages 10–11 (30 guides), then page 12 (10).
+
+## 2026-12-14 — Mahāvagga (`mv`): guides, part 5 (pages 10–11)
+
+**Sources.** tipitaka-xml 0e45bf8, tipitaka.lk aa811db, pitaka.lk-archive 59271ad (as the last run); the data of bhi
+1–15, pct 1–12, prj 1–22, cv 1–14 and mv 1–12 regenerated at the start: **no change**.
+
+**Built.** 30 guides: page 10 g1–g15 (the Cīvarakkhandhaka, §326–379), page 11 g1–g15 (the Campeyyakkhandhaka,
+§380–450); 134 of the book's 144. Drafted by six agents (10 g1–g5, g6–g10, g11–g15; 11 g1–g5, g6–g10, g11–g15; private
+scratch directories), every file passing `bd_vin.py checkfile`; reviewed by four fresh agents (about 60 changes, all
+narrowings, corrections or harmonisations). **Part names changed** (`data/divisions/mv.json`): page 10 g7 “A storeroom,
+its keeper, dyeing, and cut-up robes” and g8 “The three robes, and an extra robe” (the cut-up robes, §345, stand in g7);
+page 11 g10, g11, g14, g15 “Revoking …” for “Lifting …” (paṭippassambheti “revokes”, as the Cūḷavagga's guides).
+Reviewers' changes in short: page 10 g1 one merchant (negama) with the king's leave sets up Sālavatī, khaṇitti “digging
+tool”; g2 Jīvaka tells his thought before she answers; g4 Jīvaka resolves to take leave beforehand; g5 “alaṃ
+yūsapiṇḍapātena” left open; g6–g7, g13 kammavācā “announcement”; g6 the Blessed One allows the appointments; g7 the dye
+pot (no stove); g9 disāsu “in various regions”; g11 paccattharaṇa “covering”, §360 “not to be worn all uncut”; g12
+“cirassāpi therā āgatā”; g14 one bhikkhu (aññataro), the other garments in short, phaṇadasa “snake-hood fringes”; g15
+§376 the second “ekasmiṃ pakkhe” as the other faction (set against “tasmiṃyeva pakkhe”), §379 “by bhikkhāpaññatti”, the
+inShort's cases as listed. Page 11 g1 the ruling before the confession (§381); g2–g4 samaggā “by a complete group”,
+“in accordance with the Dhamma”, dhammapatirūpakena “with a semblance of the Dhamma”; g3 paṭikuṭṭhakata “rejected” (apart
+from paṭikkosati “protest”), §387's table cell as printed; g4 “bad view”; g6 paṭinissajjetar glossed as DPD with the
+reading; g7 §400's direction (to one deserving a procedure, the next one), §406's first case as printed (the act of
+censure); closing lines “The talk on …”; g9 six more acts (not five), anapadāna; g10 “revoke” throughout; g11–g15 “the
+other six acts”, no count of “eight ways” (five ways and “an act not done, badly done, to be done again”), no verdict
+“invalid” where the text gives none.
+Read by the lead in the Pāli and settled: §345–348 (the part split), §366 (five factors each: the reviewer's “six items”
+is the nurse's second factor in two clauses), §376, §406, §418, §432, §443.
+Left doubtful, not logged: §418, CST's second residence “paṭippassaddhaṃ adhammena samaggehi” and third “… adhammena
+vaggehi”, the reverse of the liftings before them (Buddha Jayanthi's Pāli reads “වග්ගෙහි” at the second; but CST's wheel
+in §419–422 starts each round elsewhere, so it is not certain; the guide stays neutral); §432 CST names those saying
+“dhammapatirūpakena samaggakamma” as right where the act was “dhammapatirūpakena vaggā” (§443 has vaggakamma; Buddha
+Jayanthi reads as CST, with a footnote; the guide gives it as printed); §444 the closing line repeats
+“Tajjanīyakammapaṭippassaddhikathā”; §338 “upaḍḍhakāsinaṃ khamamānaṃ”; §343 vikalaka, uttaritukāmo; §350 ussūre “late in
+the day”; §356 ālapito; §363 “nākāmā”; §394 ruhati “counts”; §400 avinayakamma “against the discipline”.
+
+**Checks.** Every file `bd_vin.py checkfile` ok; `bd_vin.py check mv` 0 problems. `check_site` BAD 0 (94 pages).
+`plant_test --pages=mv:10,mv:11`: **22 of 22** caught. Playwright, pages 10 and 11 with every panel opened, at 1280 and
+390 px: no horizontal overflow.
+
+**New source errors.** None.
+
+**For the owner.** Nothing to decide.
+
+**Next.** `mv`, guides, part 6: page 12 (10 guides), then the maps.
