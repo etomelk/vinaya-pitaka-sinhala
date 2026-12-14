@@ -4045,6 +4045,23 @@
    "status": "waiting",
    "found": "2026-12-14",
    "reported": null
+  },
+  {
+   "id": "CST-239",
+   "book": "pv",
+   "cst": "21",
+   "file": "vin02m4.mul.xml",
+   "where": "Parivāra, Soḷasamahāvāra, Katthapaññattivāra, Aniyatakaṇḍa, §21 (page 1), the question on the first aniyata",
+   "given": "paṭhamo aniṃyato kattha paññatto?",
+   "expected": "“paṭhamo aniyato”, as in §22 and in the same paragraph's last question (“paṭhamo aniyato paññatto”). A reading: the printed edition was not seen.",
+   "note": "Shown as given.",
+   "check": {
+    "text": "aniṃyato",
+    "count": 1
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
   }
  ]
 }

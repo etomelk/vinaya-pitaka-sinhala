@@ -629,6 +629,13 @@ below).
   'nigamana' (the Nigamanakathā); every label carries its citation (“Samantapāsādikā, Parivāra-aṭṭhakathā,
   Soḷasamahāvāro, Paññattivāravaṇṇanā §1”); `pv_cover()` every line in one page's part;
   `add_sources_vin.COMM_BOOK['pv']`. No new source errors. Next: the text of pages 1–4.
+- **Parivāra (`pv`): text, pages 1–4 done 2026-12-14** (autopilot): the Soḷasamahāvāra's three parts and the
+  Samuṭṭhānasīsasaṅkhepa (§1–270), every CST paragraph a row of its own, every flagged row read in both Pāli texts
+  (`tools/tr_spec.py`). Buddha Jayanthi gives each Soḷasamahāvāra vagga's closing line as a unit of its own after the
+  vagga, which the aligner often put at the head of the next row: found by script (every row opening with one), each
+  moved back (`bjt_shift` +1, 40 rows on pages 1–3); page 1 §22 (−11, the first aniyata's answers) and the Sekhiya's
+  seven vaggas §151–156, read rule by rule. `check_site` BAD 0 (102 pages), `plant_test` 30 of 30 on pages 1, 3, 4;
+  no overflow. CST-239 logged. Next: the text of pages 5–10.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -802,5 +809,5 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
    Mahāvagga: 12 pages, 144 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
    all 12 pages with guides and maps (finished 2026-12-08); the Pārājikapāḷi (`prj`) is finished (2026-12-09); the Cūḷavagga (`cv`) is finished (2026-12-09); the
-   Mahāvagga (`mv`) is finished (2026-12-14); the Parivāra (`pv`): text setup done (2026-12-14), next the text of pages 1–4.
-3. Source errors waiting: CST-001–238, TLK-001–009.
+   Mahāvagga (`mv`) is finished (2026-12-14); the Parivāra (`pv`): text of pages 1–4 done (2026-12-14), next the text of pages 5–10.
+3. Source errors waiting: CST-001–239, TLK-001–009.

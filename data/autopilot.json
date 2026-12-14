@@ -10,16 +10,16 @@
  ],
  "book": "pv",
  "step": "text",
- "part": 1,
+ "part": 2,
  "next_pages": [
-  1,
-  2,
-  3,
-  4
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
  ],
  "status": "running",
- "note": "2026-12-14: pv text setup done (part 2: the commentary, vin_text.pv_part for vin02a4; page 3 has no part). Next: pv text part 1, pages 1–4 (pages 1 and 3 count as two).",
- "lock": {
-  "since": "2026-12-14T05:42:21Z"
- }
+ "note": "2026-12-14: pv text part 1 done (pages 1–4; vagga closing lines moved back to the rows they close, page 1 §22 and the Sekhiya vaggas read rule by rule). Next: pv text part 2, pages 5–10.",
+ "lock": null
 }

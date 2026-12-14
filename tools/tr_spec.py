@@ -1030,4 +1030,73 @@ SPEC = {
             '475': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Saṅghasāmaggīkathā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
             '477': 'Ending only: the section the same in both from opening to its last sentence; CST closes it with its centred line “Upālisaṅghasāmaggīpucchā niṭṭhitā.”, which Buddha Jayanthi does not have there. Read 2026-12-13.',
         }},
+    ('pv', 1): {
+        # read 2026-12-14 (autopilot, pv text part 1) with tools/align_view.py, in both Pāli texts
+        'bjt_shift': {
+            # §21–22: Buddha Jayanthi gives the first aniyata's questions in short as one entry ("… kattha paññatto -pe-
+            #   kenābhatanti.", CST's §21); its next eleven units ("1. … kattha paññattoti : sāvatthiyaṃ paññatto." to
+            #   the āpattikkhandha answer) are the answers, CST's §22; the aligner had left them in §21's row
+            '22': -11,
+            # §150–156, the Sekhiya's seven vaggas: Buddha Jayanthi gives the same 75 rules in the same order, each vagga
+            #   closed by its line ("පරිමණ්ඩලවග්ගො පඨමො." … "පාදුකවග්ගො සත්තමො."), as CST does; the aligner had put each
+            #   edge some rules early. Read rule by rule: each row now runs from the vagga's first rule ("1. Anādariyaṃ
+            #   paṭicca …") to its closing line
+            '151': 11, '152': 10, '153': 14, '154': 7, '155': 7, '156': 4,
+            # the Nissaggiya's and Pācittiya's vagga closing lines ("කඨිනවග්ගො පඨමො." … "සහධම්මිකවග්ගො අට්ඨමො."), a unit
+            #   of their own in Buddha Jayanthi after the vagga's last rule, where CST gives its centred line at the end
+            #   of the vagga's last rule's row: the aligner had put each at the head of the next rule's row; read unit by
+            #   unit, each goes back to the rule it follows (the Musāvāda-, Bhūtagāma- and Rājavagga's were in place)
+            '34': 1, '44': 1, '84': 1, '94': 1, '104': 1, '114': 1, '124': 1, '136': 1,
+        },
+        'read': {
+            '8': 'Ending only: the first saṅghādisesa’s questions and answers, the same in both from “Yaṃ tena bhagavatā … upakkamitvā asuciṃ mocentassa saṅghādiseso kattha paññattoti?” to “Kenābhatanti? Paramparābhataṃ.”; CST then writes out the lineage verses (“Upāli dāsako ceva … piṭakaṃ tambapaṇṇiyāti.”), Buddha Jayanthi gives them in short (“උපාලි දාසකො චෙව -පෙ- තම්බපණ්ණියාති.”). Read 2026-12-14.',
+            '21': 'After bjt_shift: the questions on the first aniyata, CST’s list written out (“… kattha paññatto? Kaṃ ārabbha? … kassa vacanaṃ kenābhatanti.”), Buddha Jayanthi’s in short (“… paṭhamo aniyato kattha paññatto -පෙ- කෙනාභතන්ති.”), one entry. Hence the likeness; opening alike. CST-239 (“aniṃyato”). Read 2026-12-14.',
+            '22': 'After bjt_shift: the answers on the first aniyata, the same in both from “Yaṃ tena … paṭhamo aniyato kattha paññattoti? Sāvatthiyaṃ paññatto.” to “Kenābhatanti? Paramparābhataṃ”; CST then writes out the lineage verses, Buddha Jayanthi gives them in short (“උපාලි දාසකො -පෙ- තම්බපණ්ණියාති.”). Read 2026-12-14.',
+            '53': 'Ending only: the tenth nissaggiya and the summary verse of the thirty, the same in both; Buddha Jayanthi adds the closing line “තිංසනිස්සග්ගියා පාචිත්තියා නිට්ඨිතා.”, which CST does not have here. Read 2026-12-14.',
+            '151': 'After bjt_shift: the Sekhiya’s second vagga, from its first rule to its closing line “උජ්ජග්ඝිකවග්ගො දුතියො.”, the same ten rules in both in the same order (Buddha Jayanthi numbers them 1–10); each edition writes out the questions and answers of some rules and gives the others in short (“…pe…” / “-පෙ-”), not always the same ones. Hence the likeness. Read rule by rule 2026-12-14.',
+            '152': 'After bjt_shift: the Sekhiya’s third vagga, from its first rule to its closing line “ඛම්භකතවග්ගො තතියො.”, the same ten rules in both in the same order (Buddha Jayanthi numbers them 1–10); each edition writes out the questions and answers of some rules and gives the others in short (“…pe…” / “-පෙ-”), not always the same ones. Hence the likeness. Read rule by rule 2026-12-14.',
+            '153': 'After bjt_shift: the Sekhiya’s fourth vagga, from its first rule to its closing line “පිණ්ඩපාතවග්ගො චතුත්ථො.”, the same ten rules in both in the same order (Buddha Jayanthi numbers them 1–10); each edition writes out the questions and answers of some rules and gives the others in short (“…pe…” / “-පෙ-”), not always the same ones. Hence the likeness. Read rule by rule 2026-12-14.',
+            '154': 'After bjt_shift: the Sekhiya’s fifth vagga, from its first rule to its closing line “කබළවග්ගො පඤ්චමො.”, the same ten rules in both in the same order (Buddha Jayanthi numbers them 1–10); each edition writes out the questions and answers of some rules and gives the others in short (“…pe…” / “-පෙ-”), not always the same ones; Buddha Jayanthi’s closing line spells it “කබලවග්ගො”. Hence the likeness. Read rule by rule 2026-12-14.',
+            '155': 'After bjt_shift: the Sekhiya’s sixth vagga, from its first rule to its closing line “සුරුසුරුවග්ගො ඡට්ඨො.”, the same ten rules in both in the same order (Buddha Jayanthi numbers them 1–10); each edition writes out the questions and answers of some rules and gives the others in short (“…pe…” / “-පෙ-”), not always the same ones. Hence the likeness. Read rule by rule 2026-12-14.',
+            '156': 'After bjt_shift: the Sekhiya’s seventh vagga, from its first rule to its closing line “පාදුකවග්ගො සත්තමො.”, the same fifteen rules in both in the same order (Buddha Jayanthi numbers them 1–15); each edition writes out the questions and answers of some rules and gives the others in short (“…pe…” / “-පෙ-”), not always the same ones. Hence the likeness. Read rule by rule 2026-12-14.',
+        },
+    },
+    ('pv', 2): {
+        # read 2026-12-14 (autopilot, pv text part 1) with tools/align_view.py, in both Pāli texts
+        'bjt_shift': {
+            # Buddha Jayanthi gives each vagga's closing line ("කඨිනවග්ගො පඨමො." … "සුරුසුරුවග්ගො ඡට්ඨො.") as a unit of
+            #   its own after the vagga's last rule, as CST gives its centred line at the end of the vagga's row; the
+            #   aligner had put that unit at the head of the next vagga's row. Each goes back to the vagga it closes
+            #   (read unit by unit: the Nissaggiya's Kathina and Kosiya, the Pācittiya's Musāvāda … Sahadhammika, the
+            #   Sekhiya's Parimaṇḍala … Surusuru vaggas)
+            '163': 1, '164': 1, '166': 1, '167': 1, '168': 1, '169': 1, '170': 1, '171': 1, '172': 1, '173': 1,
+            '176': 1, '177': 1, '178': 1, '179': 1, '180': 1, '181': 1,
+        },
+        'read': {
+            '189': 'Opening only: the second pārājika’s questions and answers, the same in both from “… adinnaṃ ādiyanapaccayā pārājikaṃ kattha paññattanti?” to “… samuṭṭhāti…pe….”; Buddha Jayanthi opens in short (“2. යං තෙන භගවතා -පෙ- අදින්නං …”) where CST writes the frame out. Read 2026-12-14.',
+            '190': 'Ending only: the third pārājika’s questions and answers, the same in both from “Sañcicca manussaviggahaṃ …” to “… tīhi samuṭṭhānehi samuṭṭhāti”; CST then writes out the three origins (“siyā kāyato ca cittato ca …”) before its “…pe…”, Buddha Jayanthi gives them in short (“-පෙ-”). Read 2026-12-14.',
+        },
+    },
+    ('pv', 3): {
+        # read 2026-12-14 (autopilot, pv text part 1) with tools/align_view.py, in both Pāli texts
+        'bjt_shift': {
+            # the bhikkhunīs' Pācittiya vaggas' closing lines ("ලසුණවග්ගො පඨමො." … "කුමාරීභූතවග්ගො අට්ඨමො."), a unit of
+            #   their own in Buddha Jayanthi after the vagga's last rule, where CST gives its centred line at the end of
+            #   the vagga's row: the aligner had put each at the head of the next vagga's row, in the Katthapaññattivāra
+            #   (§219–226) and the Katāpattivāra (§232–239); read unit by unit, each goes back to the vagga it closes
+            '219': 1, '220': 1, '221': 1, '222': 1, '223': 1, '224': 1, '225': 1, '226': 1,
+            '232': 1, '233': 1, '234': 1, '235': 1, '236': 1, '237': 1, '238': 1, '239': 1,
+        },
+        'read': {
+            '206': 'Ending only: the questions on the bhikkhunīs’ first saṅghādisesa, given in short in both: CST “… kattha paññatto? Kaṃ ārabbha? Kismiṃ vatthusmiṃ…pe… kenābhatanti?”, Buddha Jayanthi “… kattha paññatto -පෙ- කෙනාභතන්ති.”, one entry. Read 2026-12-14.',
+            '207': 'Ending only: the answers on the first saṅghādisesa, the same in both from “Yaṃ tena … ussayavādikāya bhikkhuniyā aḍḍaṃ karontiyā saṅghādiseso kattha paññattoti?” to “Kenābhatanti? Paramparābhataṃ”; CST then writes out the lineage verses, Buddha Jayanthi gives them in short (“උපාලි දාසකො චෙව -පෙ- පිටකං තම්බපණ්ණියාති.”). Read 2026-12-14.',
+            '227': 'The eight pāṭidesanīyas, the same eight in the same order in both, with the closing line, summary verse, the note on the rules given in short and the vāra’s closing line; CST writes out each rule’s questions and answers, Buddha Jayanthi writes out the first and gives the other seven in short (“-පෙ-”). Hence the likeness; opening and ending alike. Read 2026-12-14.',
+            '248': 'Opening only: the bhikkhunīs’ saṅghādisesas to the pāṭidesanīyas asked “kattha paññatto” in the paccaya form (“… aḍḍaṃ karaṇapaccayā saṅghādiseso …”), the same in both to “Katthapaññattivāro niṭṭhito paṭhamo.”; Buddha Jayanthi opens in short (“1. යං තෙන භගවතා -පෙ- උස්සයවාදිකාය …”) where CST writes the frame out. Read 2026-12-14.',
+        },
+    },
+    ('pv', 4): {
+        # read 2026-12-14 (autopilot, pv text part 1): the Samuṭṭhānasīsasaṅkhepa, 14 rows, nothing flagged (lowest
+        # likeness 0.86, lowest edge 0.93); every row's first and last Buddha Jayanthi unit read against CST's in both
+        # Pāli texts all the same: one to one, no vagga closing line out of place
+    },
 }

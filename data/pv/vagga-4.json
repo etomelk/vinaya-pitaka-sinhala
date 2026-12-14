@@ -1,0 +1,2368 @@
+{
+ "book": "pv",
+ "n": 4,
+ "cst": "vin02m4",
+ "cst_head": "Samuṭṭhānasīsasaṅkhepo",
+ "name": "Samuṭṭhānasīsasaṅkhepo",
+ "labels": [
+  "257",
+  "258",
+  "259",
+  "260",
+  "261",
+  "262",
+  "263",
+  "264",
+  "265",
+  "266",
+  "267",
+  "268",
+  "269",
+  "270"
+ ],
+ "plk_file": null,
+ "bjt_file": [
+  "vp-pv-2.json"
+ ],
+ "bjt_pali_title": "සමුට්ඨානසීසසඞ්ඛෙපො",
+ "bjt_si_title": "සමුත්‍ථාන ශීර්‍ෂසඞ්ක්‍ෂේපය",
+ "bjt_page": 304,
+ "khandhaka": true,
+ "rows": [
+  {
+   "labels": [
+    "257"
+   ],
+   "likeness": [
+    0.98
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "257",
+     "stanzas": [
+      [
+       [
+        "gatha1",
+        "Aniccā sabbe saṅkhārā, dukkhānattā ca saṅkhatā;"
+       ],
+       [
+        "gathalast",
+        "Nibbānañceva paññatti, anattā iti nicchayā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Buddhacande anuppanne, buddhādicce anuggate;"
+       ],
+       [
+        "gathalast",
+        "Tesaṃ sabhāgadhammānaṃ, nāmamattaṃ na nāyati."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Dukkaraṃ vividhaṃ katvā, pūrayitvāna pāramī;"
+       ],
+       [
+        "gathalast",
+        "Uppajjanti mahāvīrā, cakkhubhūtā sabrahmake."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Te desayanti saddhammaṃ, dukkhahāniṃ sukhāvahaṃ;"
+       ],
+       [
+        "gathalast",
+        "Aṅgīraso sakyamuni, sabbabhūtānukampako."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Sabbasattuttamo sīho, piṭake tīṇi desayi;"
+       ],
+       [
+        "gathalast",
+        "Suttantamabhidhammañca, vinayañca mahāguṇaṃ."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Evaṃ nīyati saddhammo, vinayo yadi tiṭṭhati;"
+       ],
+       [
+        "gathalast",
+        "Ubhato ca vibhaṅgāni, khandhakā yā ca mātikā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Mālā suttaguṇeneva, parivārena ganthitā;"
+       ],
+       [
+        "gathalast",
+        "Tasseva parivārassa, samuṭṭhānaṃ niyato kataṃ."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Sambhedaṃ nidānaṃ caññaṃ, sutte dissanti upari;"
+       ],
+       [
+        "gathalast",
+        "Tasmā sikkhe parivāraṃ, dhammakāmo supesaloti."
+       ]
+      ],
+      [
+       [
+        "subhead",
+        "Terasasamuṭṭhānaṃ"
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Vibhaṅge dvīsu paññattaṃ, uddisanti uposathe;"
+       ],
+       [
+        "gathalast",
+        "Pavakkhāmi samuṭṭhānaṃ, yathāñāyaṃ suṇātha me."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Pārājikaṃ yaṃ paṭhamaṃ, dutiyañca tato paraṃ;"
+       ],
+       [
+        "gathalast",
+        "Sañcarittānubhāsanañca, atirekañca cīvaraṃ."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Lomāni padasodhammo, bhūtaṃ saṃvidhānena ca;"
+       ],
+       [
+        "gathalast",
+        "Theyyadesanacorī ca, ananuññātāya terasa."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Terasete samuṭṭhāna nayā, viññūhi cintitā."
+       ],
+       [
+        "gathalast",
+        "Ekekasmiṃ samuṭṭhāne, sadisā idha dissare."
+       ]
+      ]
+     ],
+     "pts": [
+      "5.0086"
+     ],
+     "title": "Samuṭṭhānassuddānaṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "1. අනිච්චා සබ්බෙ සඞ්ඛාරා දුක්ඛා‘නත්තා ච සඞ්ඛතා,\nනිබ්බානඤ්චෙව පඤ්ඤත්ති අනත්තා ඉති නිච්ඡයා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. සියලු සංස්කාර ධර්‍මයෝ අනිත්‍යයහ, දුඃඛයහ, අනාත්මයහ, සංස්කෘතයහ යි ද නිර්‍වාණය හා ප්‍රඥප්තිය අනාත්මයයි ද නිශ්චිතය හ."
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "සමුට්ඨානස්සුද්දානං:",
+     "si_title": "සමුට්ඨානය පිළිබඳ නාමාවලිය",
+     "si_title_notes": []
+    },
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "2. බුද්ධචන්දෙ අනුප්පන්නෙ බුද්ධාදිච්චෙ අනුග්ගතෙ,\nතෙසං සභාගධම්මානං නාමමත්තං න ඤායති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. බුද්ධ නමැති චන්‍ද්‍රයා නූපන් කල්හි බුද්ධ නමැති සූර්‍ය්‍යයා නො නැඟි කල්හි අනිත්‍යාදියෙන් සභාග වූ ඒ සඞ්ඛත ධර්‍මයන් ගේ නාමමාත්‍ර යෙකුදු නොදන්නා ලැබේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "3",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "3. දුක්කරං විවිධං කත්වා පූරයිත්වාන පාරමී,\nඋප්පජ්ජන්ති මහාවීරා චක්ඛුභූතා සබ්රහ්මකෙ."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "3. නානාවිධ දුෂ්කර ක්‍රියා කොට පැරුම් පුරා (දෙවි) බඹුන් සහිත ලෙව්හි චක්‍ෂුර් භූත වූ මහාවීරයෝ උපදිත්."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "4",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "4. තෙ දෙසයන්ති සද්ධම්මං දුක්ඛහානිං සුඛාවහං,\nඅඞ්ගිරසො සක්යමුනි සබ්බභූතානුකම්පකො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "4. ඒ මහාවීරවූ බුදුවරු දුක් නසන සුව එළවන සද්ධර්‍මය දෙසත්. (එහෙයින්) සියලඟින් නික්මෙන කාන්ති ඇති ශාක්‍යමුනීන්‍ද්‍ර වූ හැමසතන් වෙත පතළ කුලුණැති,"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "5",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "5. සබ්බසත්තුත්තමො සීහො පිටකෙ තීණි දෙසයී,\nසුත්තන්තං අභිධම්මඤ්ච විනයඤ්ච මහාගුණං"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "5. සර්‍වසත්‍ථොත්තම මුනිශ්‍රේෂ්ඨයන් වහන්සේ මහඅනුසස් ඇති සූත්‍රපිටකය ද අභිධර්‍මය ද විනය දැයි ත්‍රිපිටකය දෙසූහ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "6",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "6. එවං නීයති සද්ධම්මො, විනයො යදි තිට්ඨති,\nඋභතො ච විභඞ්ගානි ඛන්ධකා යා ච මාතිකා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "6. ඉදින් විනය පාලිය පවතී නම් මෙසේ ඇති කල්හි ප්‍රතිපත්ති ප්‍රතිවේධ සද්ධර්‍මය එළවනු ලැබෙයි, උභය විහඞ්ගයෝ ද ඛන්‍ධකයෝ ද යම් උභය ප්‍රාතිමෝක්‍ෂයෙක් වේ නම් හෙද,"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "7",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "7. මාලා සුත්තගුණෙනෙව පරිවාරෙන ගන්ථිතා,\nතස්සෙව පරිවාරස්ස සමුට්ඨානං නයතො{1} කතං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "7. හුයෙකින් ගෙතූ මල්දමක් සෙයින් පරිවාරයෙන් ගොතන ලදහ. ඒ පරිවාරයා ගේ ම සමුට්ඨානය ද නය විසින් කරන ලදි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "8",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "8. සම්භෙදං නිදානඤ්චඤ්ඤං සුත්තෙ දිස්සන්ති උපරි,\nතස්මා සික්ඛෙ පරිවාරං, ධම්මකාමො සුපෙසලොති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "8. එයින් අන්‍ය වූ සමුට්ඨාන සම්භේදය ද නිදානය ද මතු සූත්‍රයෙහි ම පෙණෙයි, එබැවින් විනයධර්‍මාභිලාෂි ප්‍රියශීල භික්‍ෂුතෙම පරිවාරය පුහුණු කරන්නේ යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "9",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "9. විභඞ්ගෙ ද්වීසු පඤ්ඤත්තං උද්දිසන්ති උපොසථෙ,\nපවක්ඛාමි සමුට්ඨානං යථාඤායං සුණාථ මෙ."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "9. උභය විභඞ්ගයෙහි පණවනලද යම් සිකපද සමූහයක් පෙහෙවස් දිනයෙහි උදෙසත් ද, ඒ සිකපද සමූහයා ගේ ආපත්ති සමුට්ඨාන යුක්ති පරිද්දෙන් කියන්නෙමි. ඒ මා කියන වදන් අසවු."
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "තෙරසසමුට්ඨානානි",
+     "si_title": "ත්‍රයොදශ සමුත්‍ථානයෝ",
+     "si_title_notes": []
+    },
+    {
+     "n": "10",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "10. පාරාජිකං යං පඨමං දුතියඤ්ච තතො පරං,\nසඤ්චරිත්තානුභාසඤ්ච{2} අතිරෙකඤ්ච චීවරං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "10. යම් ප්‍රථම පාරාජික සමුට්ඨානයෙක් වේ නම් එය ද ඉන් මත්තෙහි ද්විතීය පාරාජිකසමුට්ඨානය ද සඤ්චරිත්තය ද සමානුභාසනය ද කඨිනය ද,"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "11",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "11. ලොමානි පදසො ධම්මො භූතං සංවිධානෙන ච,\nථෙය්යදෙසනචොරිං ච අනනුඤ්ඤාතාය තෙරස"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "11. එළක ලෝමය ද පදසෝධම්මය ද භූතාරෝචනය ද අද්ධානගමනය ද ථෙය්‍ය සත්‍ථය ද ධම්මදේසනා ද වොරිවුට්ඨාපනය ද අනනුඤ්ඤාතය දැයි තෙළෙසෙකි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "12",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "12. තෙරසෙතෙ සමුට්ඨානනයා විඤ්ඤූහි චින්තිතා,\nඑකෙකස්මිං සමුට්ඨානෙ සදිසා ඉධ දිස්සරෙ."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "12. මේ තෙළෙස් සමුට්ඨාන ක්‍රමයෝ නුවණැත්තන් විසින් සිතන ලද්දාහ, එක් එක් සමුට්ඨානයෙහි (ඇතුළත්වන අන්‍යවූ) සමසමුට්ඨානයෝ ද මේ උභයවිභඞ්ගයේ පෙණෙත්."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "258"
+   ],
+   "likeness": [
+    0.93
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "258",
+     "stanzas": [
+      [
+       [
+        "gatha1",
+        "Methunaṃ sukkasaṃsaggo, aniyatā paṭhamikā;"
+       ],
+       [
+        "gathalast",
+        "Pubbūpaparipācitā, raho bhikkhuniyā saha."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Sabhojane raho dve ca, aṅguli udake hasaṃ;"
+       ],
+       [
+        "gathalast",
+        "Pahāre uggire ceva, tepaññāsā ca sekhiyā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Adhakkhagāmāvassutā, talamaṭṭhañca suddhikā;"
+       ],
+       [
+        "gathalast",
+        "Vassaṃvuṭṭhā ca ovādaṃ, nānubandhe pavattiniṃ."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Chasattati ime sikkhā, kāyamānasikā katā;"
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Sabbe ekasamuṭṭhānā, paṭhamaṃ pārājikaṃ yathā."
+       ]
+      ],
+      [
+       [
+        "centre",
+        "Paṭhamapārājikasamuṭṭhānaṃ niṭṭhitaṃ."
+       ]
+      ]
+     ],
+     "pts": [
+      "5.0087"
+     ],
+     "title": "1. Paṭhamapārājikasamuṭṭhānaṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "13",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "13. මෙථුනං සුක්කසංසග්ගො අනියතා පඨමිකා,\nපුබ්බූපපරිපාචිතා රහො භික්ඛුනියා සහ."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "13. මෛථුනය ද සුක්කවිස්සට්ඨිය ද කායසංසර්‍ගය ද පළමුවන අනියතය ද පුබ්බුපහතය ද (භික්‍ෂුණී) පරිපාචිතය ද භික්‍ෂුණියක සමග රහෝනිසජ්ජනය ද,"
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "පඨමපාරාජික සමුට්ඨානං",
+     "si_title": "ප්‍රථම පාරාජික සමුට්ඨානය",
+     "si_title_notes": []
+    },
+    {
+     "n": "14",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "14. සභොජනෙ{1} රහො ද්වෙ ච අඞ්ගුලි උදකෙ හසං,\nපහාරෙ උග්ගිරෙ ද්වෙ ව තෙපඤ්ඤාසා ච සෙඛියා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "14. සභොජනය ද රහෝනිසජ්ජා දෙක ද අඞ්ගුලිපතෝදය ද උදකහස්සධම්මය ද පහාරදානය ද තලසත්තිඋග්ගිරණය ද තෙපණස් සේඛියාවෝ ද,"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "15",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "15. අධක්ඛකගාමාවස්සුතා තලමට්ඨඤ්ච සුද්ධිකා,\nවස්සං වුත්ථා ච ඔවාදං නානුබන්ධෙ පවත්තිනිං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "15. අධක්ඛකය ද ගාමන්තරගමනය ද අවස්සුතය ද තලඝාතය ද ඡතුමට්ටය ද උදකසුද්ධිය ද වස්සංවුත්‍ථය ද ඕවාද අගමනය ද නානුබන්‍ධපවත්තිනිය දැයි,"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "16",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "16. ඡසත්තති ඉමෙ සික්ඛා කායමානසිකා කතා,\nසබ්බෙ එකසමුට්ඨානා පඨමං පාරාජිකං යථා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "16. මේ සසැත්තෑ සිඛයෝ කායචිත්තසමුට්ඨානිකයෝ කරණලදහ. (මේ) සියලු සිකපදයෝ ප්‍රථම පාරාජිකය මෙන් එක් සමුට්ඨානයක් ඇත්තෝ වෙත්."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "පඨමපාරාජිකසමුට්ඨානං නිට්ඨිතං."
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "පඨම පාරාජික සමුට්ඨානය නිමි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "259"
+   ],
+   "likeness": [
+    0.96
+   ],
+   "edges": [
+    0.95,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "259",
+     "stanzas": [
+      [
+       [
+        "gatha1",
+        "Adinnaṃ viggahuttari, duṭṭhullā attakāminaṃ;"
+       ],
+       [
+        "gathalast",
+        "Amūlā aññabhāgiyā, aniyatā dutiyikā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Acchinde pariṇāmane, musā omasapesuṇā;"
+       ],
+       [
+        "gathalast",
+        "Duṭṭhullā pathavīkhaṇe, bhūtaṃ aññāya ujjhāpe."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Nikkaḍḍhanaṃ siñcanañca, āmisahetu bhuttāvī;"
+       ],
+       [
+        "gathalast",
+        "Ehi anādari bhiṃsā, apanidhe ca jīvitaṃ."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Jānaṃ sappāṇakaṃ kammaṃ, ūnasaṃvāsanāsanā;"
+       ],
+       [
+        "gathalast",
+        "Sahadhammikavilekhā, moho amūlakena ca."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Kukkuccaṃ dhammikaṃ cīvaraṃ, datvā (kukkuccaṃ dhammikaṃ cīvaraṃ (sī.), kukkuccaṃ dhammikaṃ datvā (syā.)) pariṇāmeyya puggale;"
+       ],
+       [
+        "gathalast",
+        "Kiṃ te akālaṃ acchinde, duggahī nirayena ca."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Gaṇaṃ vibhaṅgaṃ dubbalaṃ, kathināphāsupassayaṃ;"
+       ],
+       [
+        "gathalast",
+        "Akkosacaṇḍī maccharī, gabbhinī ca pāyantiyā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Dvevassaṃ sikkhā saṅghena, tayo ceva gihīgatā;"
+       ],
+       [
+        "gathalast",
+        "Kumāribhūtā tisso ca, ūnadvādasasammatā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Alaṃ tāva sokāvāsaṃ, chandā anuvassā ca dve;"
+       ],
+       [
+        "gathalast",
+        "Sikkhāpadā sattatime, samuṭṭhānā tikā katā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Kāyacittena na vācā, vācācittaṃ na kāyikaṃ;"
+       ],
+       [
+        "gathalast",
+        "Tīhi dvārehi jāyanti, pārājikaṃ dutiyaṃ yathā."
+       ]
+      ],
+      [
+       [
+        "centre",
+        "Dutiyapārājikasamuṭṭhānaṃ niṭṭhitaṃ."
+       ]
+      ]
+     ],
+     "pts": [],
+     "title": "2. Dutiyapārājikasamuṭṭhānaṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "17",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "17. අදින්නං විග්ගහුත්තරිං දුට්ඨුල්ලං අත්තකාමිනං,{2}\nඅමූලා අඤ්ඤභාගියා අනියතා දුතියිකා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "17. අදත්තාදානය ද මනුස්සවිග්ගහය ද උත්තරීමනුස්සධම්මය ද දුට්ඨුල්ලය ද අත්තකාමපාරිචරියාව ද අමූලය ද අඤ්ඤභාගිය ද දෙවන අනියතය ද,"
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "දුතියපාරාජික සමුට්ඨානං",
+     "si_title": "ද්විතීය පාරාජික සමුට්ඨානය",
+     "si_title_notes": []
+    },
+    {
+     "n": "18",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "18. අච්ඡින්දෙ පරිණාමනෙ මුසා ඔමස පෙසුණා,\nදුට්ඨුල්ලා පඨවිං ඛණෙ භූතං අඤ්ඤාය උජ්ඣාපෙ."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "18. අච්ජින්‍දනය ද පරිණාමනය ද මුසාවාදය ද ඔමසවාදය ද (භික්ඛු) පෙසුඤ්ඤය ද උදුට්ඨුල්ලාපත්තිආරෝචනය ද පඨවිඛණනය ද භූතගාමය ද අඤ්ඤවාදකය ද උජ්ඣාපනය ද,"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "19",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "19. නික්කඩ්ඪනං සිඤ්චනඤ්ච ආමිසහෙතු භුත්තාවී,\nඑහි අනාදරි භිංසා අපනිධෙ ච ජීවිතං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "19. නික්කඩ්ඪනය ද සිඤ්චනය ද ආමිසහේතුව ද භූත්තාවි (පවාරණ) ය ද ඒහාවුසො ගාමං වා යනු ද අනාදරිය ද හිංසාපනකය ද අපනිධානය ද ජීවිතවෝරෝපනය ද,"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "20",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "20. ජානං සප්පාණකං කම්මං ඌනෙන සංවාසනාසනා,\nසහධම්මිකං විලෙඛා ව මොහො අමූලකෙන ච."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "20. ජානං සප්පාණකං යනු ද (උක්කෝටන) කම්මය ද ඌනවිසතිවස්සය ද සංවාසය ද නාසනය ද සහධම්මිකය ද විලේඛය ද මොහනකය ද අමූලකය ද,"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "21",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "21. කුක්කුච්චං ධම්මිකං චීවරං{3} දත්වා පරිණාමෙය්ය පුග්ගලෙ,\nකිං තෙ අකාලං අච්ඡින්දෙ දුග්ගහිත නිරයෙන ච."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "21. කුක්කුච්චය ද ධම්මිකය ද චීවරය ද පුග්ගලපරිණාමනය ද ‘කිංතො’ යනු ද අකාලචීවරය ද චීවර අච්ජින්‍දනය ද දුග්ගහීතය ද (නිරයාදීන්) අභිසපනය ද,"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "22",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "22. ගණං විභඞ්ගං දුබ්බලං කඨිනාඵාසු පස්සයං,\nඅක්කොසචණ්ඩී මච්ඡරී ගබ්භිනී ච පායන්තියා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "22. ගණචීවරන්තරාය ද චීවරවිහඞ්ගය ද දුබ්බලචීවරය ද කඨිනුද්ධාරය ද අඵාසුකරණය ද උපස්සය ද අක්කෝසනය ද චණ්ඩීකෘත්‍යය ද මච්ඡරිය ද ගබ්භිනී වුට්ඨාපනය ද පායන්තී වුට්ඨාපනය ද,"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "23",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "23. ද්වෙ වස්සං සික්ඛා සඞ්ඝෙන තයො චෙව ගිහීගතා,\nකුමාරීභූතා තිස්සො ච ඌනද්වාදස සම්මතා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "23. “ද්වෙ වස්සා“ යනු ද “සඞ්ඝේන අසම්මතං” යනු ද ගිහීගත තෙසිඛය ද කුමාරීභූත තෙසිඛය ද ඌන ද්වාදසවුට්ඨාපනය ද (පරිපුණ්ණද්වාදස) අසම්මත වුට්ඨාපනය ද,"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "24",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "24. අලං තාව සොකාවාසං ඡන්දා අනුවස්සා ච ද්වෙ,\nසික්ඛාපදා සත්තතිමෙ සමුට්ඨානා තිකා කතා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "24. ‘අලං තාව’ යනු ද “සොකාවස්සං” යනු ද ඡන්‍දදානය ද අනුවස්සවුට්ඨාපනය ද ද්වේවුට්ඨාපනය දැයි, මේ සැත්තෑ සිකපදයෝ තිකසමුට්ඨානහ යි කරණ ලද හ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "25",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "25. කායචිත්තෙන න වාචා වාචා චිත්තං න කායිකං,\nතීහි ද්වාරෙහි ජායන්ති පාරාජිකං දුතියං යථා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "25. කයින් ද සිතින් ද නැගෙති, වචනයෙන් නො නැගෙත්, වචනයෙන් ද සිතින් ද නැගෙති, කයින් නො නැගෙත්, මෙසේ දෙවන පරිජිය මෙන් තිදොරින් උපදිත්."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "දුතිය පාරාජිකසමුට්ඨානං නිට්ඨිතං."
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "දුතිය පාරාජික සමුට්ඨානය නිමි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "260"
+   ],
+   "likeness": [
+    0.95
+   ],
+   "edges": [
+    1.0,
+    0.97
+   ],
+   "cst": [
+    {
+     "label": "260",
+     "stanzas": [
+      [
+       [
+        "gatha1",
+        "Sañcarī kuṭi vihāro, dhovanañca paṭiggaho;"
+       ],
+       [
+        "gathalast",
+        "Viññattuttari abhihaṭṭhuṃ, ubhinnaṃ dūtakena ca."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Kosiyā suddhadvebhāgā, chabbassāni nisīdanaṃ;"
+       ],
+       [
+        "gathalast",
+        "Riñcanti rūpikā ceva, ubho nānappakārakā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Ūnabandhanavassikā, suttaṃ vikappanena ca;"
+       ],
+       [
+        "gathalast",
+        "Dvāradānasibbāni (dvāradānasibbinī (sī. syā.)) ca, pūvapaccayajoti ca."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Ratanaṃ sūci mañco ca, tūlaṃ nisīdanakaṇḍu ca;"
+       ],
+       [
+        "gathalast",
+        "Vassikā ca sugatena, viññatti aññaṃ cetāpanā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Dve saṅghikā mahājanikā, dve puggalalahukā garu;"
+       ],
+       [
+        "gathalast",
+        "Dve vighāsā sāṭikā ca, samaṇacīvarena ca."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Samapaññāsime dhammā, chahi ṭhānehi jāyare;"
+       ],
+       [
+        "gathalast",
+        "Kāyato na vācācittā, vācato na kāyamanā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Kāyavācā na ca cittā (na cittato (sī. syā.)), kāyacittā na vācikā (na vācato (sī. syā.));"
+       ],
+       [
+        "gathalast",
+        "Vācācittā na kāyena, tīhi dvārehi (tīhi ṭhānehi (syā.)) jāyare."
+       ]
+      ],
+      [
+       [
+        "gathalast",
+        "Chasamuṭṭhānikā ete, sañcarittena sādisā."
+       ]
+      ],
+      [
+       [
+        "centre",
+        "Sañcarittasamuṭṭhānaṃ niṭṭhitaṃ."
+       ]
+      ]
+     ],
+     "pts": [
+      "5.0088"
+     ],
+     "title": "3. Sañcarittasamuṭṭhānaṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "26",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "26. සඤ්චරී කුටි විහාරො ධොවනඤ්ච පටිග්ගහො,\nවිඤ්ඤත්තුත්තරි අභිහට්ඨුං උභින්නං දූතකෙන ච."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "26. සඤ්චරිත්තය ද කුටිකාරය ද විහාරකාරය ද (චීවර) ධොවනය ද (චීවර) පටිග්ගහනය ද අඤ්ඤාතකවිඤ්ඤත්තිය ද තතුත්තරිසාදියනය ද උපක්ඛට දෙසිඛය ද රාජසිඛය ද,"
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "සඤ්චරිත්ත සමුට්ඨානං",
+     "si_title": "සඤ්චරිත්ත සමුට්ඨානය",
+     "si_title_notes": []
+    },
+    {
+     "n": "27",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "27. කොසිය සුද්ධ ද්වෙභාගා ඡබ්බස්සානි නිසීදනං,\nරිඤ්චන්ති රූපිකා චෙව උභො නානප්පකාරකා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "27. කෝසිය මිස්සකය ද සුද්ධකාලකය ද ද්වේභාගය ද ජබ්බස්සය ද නිසීදන (සත්‍ථත) යද එළකලෝම ධොවාපනය ද රූපිය පටිග්ගහණය ද (රූපියවෝහාර කයවික්කය) නානාප්‍රකාර දෙසිඛය ද,"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "28",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "28. ඌන බන්ධන වස්සිකා සුත්තං විකප්පනෙන ච,\nද්වාර දාන සිබ්බනී ච පූවපච්චය ජොති ච."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "28. ඌනපඤ්චබන්‍ධනය ද වස්සිකසාටිකය ද සුත්තවිඤ්ඤාපනය ද විකප්පා පජ්ජනිය ද ද්වාරකෝස-චීවරදාන-චීවර සිබ්බන තෙසිඛය ද පූවපවාරණ පච්චය පවාරණ-ජෝතිසමාදහන තෙසිඛය ද,"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "29",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "29. රතනං සූචි මඤ්චො ච තූලං නිසීදනං කණ්ඩු ච,\nවස්සිකා ච සුගතෙන විඤ්ඤත්ති අඤ්ඤං චෙතාපනා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "29. රතනය ද සූචිඝරය ද මඤ්චකාරාපනය ද තූල නිසීදන කණ්ඩු පටිච්ඡාදන තෙසිඛය ද වස්සිකසාටික සුගතචීවර දෙ සිඛය ද විඤ්ඤත්තිය ද අඤ්ඤචේතාපනය ද,"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "30",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "30. ද්වෙ සඞ්ඝිකා මහාජනී ද්වෙ පුග්ගලා ලහුකා ගරු,\nද්වෙ විඝාසා සාටිකා ච සමණචීවරෙන ච."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "30. සඞ්ඝික දෙ සිඛය ද මහාජනික දෙසිඛය ද පුග්ගල ලහුක ගරුක තෙ සිඛය ද විඝාස දෙසිඛය ද උදකසාටිකා සමණචීවර දෙසිඛය ද,"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "31",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "31. සමපඤ්ඤාසිමෙ ධම්මා ඡහි ඨානෙහි ජායරෙ,\nකායතො න චිත්තා වාචතො න කායමනා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "31. මේ සමපණස් සිකපදයෝ සතැනකින් උපදිති: කයින් උපදිති, වචනයෙන් සිතින් නූපදිත්, වචනයෙන් උපදිති, කයින් සිතින් නූපදිත්."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "32",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "32. කායවාචා න චිත්තතො{1} කායචිත්තා න වාචතො,\nවාචා චිත්තා න කායෙන තීහි ද්වාරෙහි{2} ජායරෙ,\nඡ සමුට්ඨානිකා චෙතෙ, සඤ්චරිත්තෙන සාදිසා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "32. කයින් ද වචනයෙන් ද උපදිති, සිතින් නූපදිත්, කයින් ද සිතින් ද උපදිති වචනයෙන් නූපදිත්, වචනයෙන් ද සිතින් ද උපදිති, කයින් නූපදිත්, (කාවිසිමුනි) තිදොරින් උපදිත්. මොහු සඤ්චරිත්ත සිකපදය හා සමවූවෝ සමුට්ඨාන සයක් ඇත්තෝ වෙත්."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "සඤ්චරිත්තසමුට්ඨානං නිට්ඨිතං."
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "සඤ්චරිත්ත සමුට්ඨානය නිමි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "261"
+   ],
+   "likeness": [
+    0.95
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "261",
+     "stanzas": [
+      [
+       [
+        "gatha1",
+        "Bhedānuvattadubbaca, dūsaduṭṭhulladiṭṭhi ca;"
+       ],
+       [
+        "gathalast",
+        "Chandaṃ ujjagghikā dve ca, dve ca saddā na byāhare."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Chamā nīcāsane ṭhānaṃ, pacchato uppathena ca;"
+       ],
+       [
+        "gathalast",
+        "Vajjānuvattigahaṇā, osāre paccācikkhanā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Kismiṃ saṃsaṭṭhā dve vadhi, visibbe dukkhitāya ca;"
+       ],
+       [
+        "gathalast",
+        "Puna saṃsaṭṭhā na vūpasame, ārāmañca pavāraṇā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Anvaddhaṃ (anvaddhamāsaṃ (sī. syā.)) saha jīviniṃ, dve cīvaraṃ anubandhanā;"
+       ],
+       [
+        "gathalast",
+        "Sattatiṃsa ime dhammā, kāyavācāya cittato."
+       ]
+      ],
+      [
+       [
+        "gathalast",
+        "Sabbe ekasamuṭṭhānā, samanubhāsanā yathā."
+       ]
+      ],
+      [
+       [
+        "centre",
+        "Samanubhāsanāsamuṭṭhānaṃ niṭṭhitaṃ."
+       ]
+      ]
+     ],
+     "pts": [],
+     "title": "4. Samanubhāsanāsamuṭṭhānaṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "33",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "33. භෙදානුවත්තදුබ්බච දූස දුට්ඨුල්ල දිට්ඨි ච,\nඡන්දං උජ්ජග්ඝිකා ද්වෙ ච ද්වෙ ච සද්දා න බ්යාහරෙ."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "33. භේදානුවත්තක දුබ්බච කුලදූසක දුට්ඨුල්ලපටිච්ඡාදන දිට්ඨිඅප්පටි නිස්සජ්ජන පස් සිඛ ද ඡන්‍දය ද උජ්ජග්සික දෙ සිඛය ද අප්පසද්ද දෙ සිඛය ද නබ්‍යාහරණය ද,"
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "සමනුභාසන සමුට්ඨානං",
+     "si_title": "සමානුභාසන සමුට්ඨානය",
+     "si_title_notes": []
+    },
+    {
+     "n": "34",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "34. ඡමා නීචාසනෙ ඨානං පච්ඡතො උප්පථෙන ච,\nවජ්ජානුවත්තිගහණා ඔසාරෙ පච්චාචික්ඛනා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "34. ඡමා නීවාසන ඨාන තෙසිඛය ද, පච්ඡතො ගමන උප්පථගමන දෙසිඛය ද වජ්ජපටිච්ඡාදන උක්ඛිත්තානුවත්තන හත්‍ථගහන තෙසිඛය ද ඔසාරණය ද ප්‍රත්‍යාඛ්‍යානය ද,"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "35",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "35. කිස්මිං සංසට්ඨා ද්වෙ වධි විසිබ්බෙ දුක්ඛිතාය ච,\nපුන සංසට්ඨා න වූපසමෙ ආරාමඤ්ච පවාරණා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "35. කිස්මිඤ්චිදේව සිඛය ද සංසට්ඨ දෙ සිඛය ද ‘රොදනය ද විසිබ්බන දුක්ඛිත දෙ සිඛය ද (පුන) සංසට්ඨ නවුපසම දෙසිඛය ද ආරාම පවාරණ දෙ සිඛය ද,"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "36",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "36. අන්වද්ධමාසං සහජීවි ද්වෙ චීවරං අනුබන්ධනා;\nසත්තතිංස ඉමෙ ධම්මා කායවාචාය චිත්තතො\nසබ්බෙ එකසමුට්ඨානා සමනුභාසනා යථා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "36. අන්‍වද්ධ මාසය ද සහජීවී දෙසිඛය ද චීවරය ද ද්වේවස්සානුබන්‍ධනය දැයි මේ සත්තිස් සිකපදයෝ කය වචන සිතින් උපදිත් නුයි සියල්ලෝ සමානුභාසනය මෙන් එක සමුට්ඨානයක් ඇත්තෝ වෙත්."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "සමනුභාසනාසමුට්ඨානං නිට්ඨිතං."
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "සමානුභාසන සමුට්ඨානය නිමි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "262"
+   ],
+   "likeness": [
+    0.94
+   ],
+   "edges": [
+    0.97,
+    0.95
+   ],
+   "cst": [
+    {
+     "label": "262",
+     "stanzas": [
+      [
+       [
+        "gatha1",
+        "Ubbhataṃ kathinaṃ tīṇi, paṭhamaṃ pattabhesajjaṃ;"
+       ],
+       [
+        "gathalast",
+        "Accekaṃ cāpi sāsaṅkaṃ, pakkamantena vā duve."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Upassayaṃ paramparā, anatirittaṃ nimantanā;"
+       ],
+       [
+        "gathalast",
+        "Vikappaṃ rañño vikāle, vosāsāraññakena ca."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Ussayāsannicayañca, pure pacchā vikāle ca;"
+       ],
+       [
+        "gathalast",
+        "Pañcāhikā saṅkamanī, dvepi āvasathena ca."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Pasākhe āsane ceva, tiṃsa ekūnakā ime;"
+       ],
+       [
+        "gathalast",
+        "Kāyavācā na ca cittā (na cittato (syā.)), tīhi dvārehi jāyare."
+       ]
+      ],
+      [
+       [
+        "gathalast",
+        "Dvisamuṭṭhānikā sabbe, kathinena sahāsamā."
+       ]
+      ],
+      [
+       [
+        "centre",
+        "Kathinasamuṭṭhānaṃ niṭṭhitaṃ."
+       ]
+      ]
+     ],
+     "pts": [],
+     "title": "5. Kathinasamuṭṭhānaṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "37",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "37. උබ්භතං කඨිනං තීණි පඨමං පත්තභෙසජ්ජං,\nඅච්චෙකං චාපි සාසඞ්කං පක්කමන්තෙන වා දුවෙ."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "37. උබභතකඨින තෙසිඛය ද පඨමපත්ත භේසජ්ජ දෙසිඛය ද අච්චෙකචීවරය ද සාසඞ්කය ද (සේනාසන) නපක්කම දෙ සිඛය ද,"
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "කඨින සමුට්ඨානං",
+     "si_title": "කඨින සමුට්ඨානය",
+     "si_title_notes": []
+    },
+    {
+     "n": "38",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "38. උපස්සයං පරම්පරං අනතිරිත්තං නිමන්තනා,\nවිකප්පං රඤ්ඤො විකාලෙ වොසාසාරඤ්ඤකෙන ච."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "38. භික්බුනුපස්සය ද පරම්පරභෝජනය ද අනතිරිත්තය ද නිමන්තණය ද වික්කප්පනය ද අන්තෙපුර සිඛය ද විකාලෙ ගාමප්පවේසනය ද වොසාසමාන සිඛය ද ආරඤ්ඤක සිඛය ද,"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "39",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "39. උස්සයා සන්නිචයඤ්ච, පුරෙ පච්ඡා විකාලෙ ච,\nපඤ්චාහිකා සඞ්කමනී දුවෙ ආවසථෙන ච."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "39. උස්සයවාදිකා පත්තසන්නිචය දෙ සිඛය ද පුරේභත්ත පච්ඡාභත්ත විකාල (කුලුපසඩ්කමන) තෙ සිඛය ද පඤ්චාහික සඞ්සාටිචාර චීවරසඞ්කමනීය දෙ සිඛය ද ආවස්ථ දෙ සිඛය ද,"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "40",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "40. පසාඛෙ ආසනෙ චෙව තිංස එකූනකා ඉමෙ,\nකායවාචා න චිත්තා තීහි ද්වාරෙහි ජායරෙ,\nද්වෙ සමුට්ඨානිකා සබ්බෙ කඨිනෙන සහා සමා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "40. පසාඛ සිඛය ද (නො පිළිවිස අස්නෙහි හිඳීම) ආසනසිඛය දැයි මේ එකුන්තිස් සිකපදයෝ කය වචන දෙකින් උපදිත්. සිතින් නූපදිති, තිදොරින් උපදිත්."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "කඨිනසමුට්ඨානං නිට්ඨිතං."
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "කඨින සමුට්ඨානය නිමි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "263"
+   ],
+   "likeness": [
+    0.94
+   ],
+   "edges": [
+    0.97,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "263",
+     "stanzas": [
+      [
+       [
+        "gatha1",
+        "Eḷakalomā dve seyyā, āhacca piṇḍabhojanaṃ;"
+       ],
+       [
+        "gathalast",
+        "Gaṇavikālasannidhi, dantaponena celakā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Uyyuttaṃ senaṃ (uyyuttaṃ vase (syā.)) uyyodhi, surā orena nhāyanā;"
+       ],
+       [
+        "gathalast",
+        "Dubbaṇṇe dve desanikā, lasuṇupatiṭṭhe naccanā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Nhānamattharaṇaṃ seyyā, antoraṭṭhe tathā bahi;"
+       ],
+       [
+        "gathalast",
+        "Antovassaṃ cittāgāraṃ, āsandi suttakantanā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Veyyāvaccaṃ sahatthā ca, abhikkhukāvāsena ca;"
+       ],
+       [
+        "gathalast",
+        "Chattaṃ yānañca saṅghāṇiṃ, alaṅkāraṃ gandhavāsitaṃ."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Bhikkhunī sikkhamānā ca, sāmaṇerī gihiniyā;"
+       ],
+       [
+        "gathalast",
+        "Asaṃkaccikā āpatti, cattārīsā catuttari."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Kāyena na vācācittena, kāyacittena na vācato;"
+       ],
+       [
+        "gathalast",
+        "Dvisamuṭṭhānikā sabbe, samā eḷakalomikāti."
+       ]
+      ],
+      [
+       [
+        "centre",
+        "Eḷakalomasamuṭṭhānaṃ niṭṭhitaṃ."
+       ]
+      ]
+     ],
+     "pts": [],
+     "title": "6. Eḷakalomasamuṭṭhānaṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "41",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "41. එළකලොමා ද්වෙ සෙය්යං ආහච්ච පිණ්ඩභොජනං,\nගණ විකාල සන්නිධි දන්තපොණෙන චෙලකා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "41. එළකලෝමය ද සහසෙය්‍ය දෙ සිඛය ද ආහච්චපාද ආවස්ථ පිණ්ඩ භෝජන දෙ සිඛය ද ගණභෝජන විකාලභොජන සන්නිධිකාර තෙ සිඛය ද දත්තපෝණ සිඛය ද අචේලක සිඛය ද,"
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "එළකලොම සමුට්ඨානං",
+     "si_title": "එළකලෝම සමුට්ඨානය",
+     "si_title_notes": []
+    },
+    {
+     "n": "42",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "42. උය්යුත්තං සෙනං උය්යොධී සුරා ඔරෙන නහායනා,\nදුබ්බණ්ණෙ ද්වෙ දෙසනීයා{1} ලසුණුපතිට්ඨෙ නච්චනා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "42. උය්‍යුත්ත සේනා දෙ සිඛය ද උය්‍යොධිකය ද සුරාපාන නහාන දෙ සිඛයා, දුබ්බණ්ණ කරණය ද පාටිදේසනික දෙසිඛය ද ලසුණ උපතිට්ඨන නච්චන තෙසිඛය ද,"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "43",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "43. නහානං අත්ථරණං සෙය්යා අන්තො රට්ඨෙ තථා බහී,\nඅන්තොවස්සං චිත්තාගාරං ආසන්දිං සුත්තකන්තනා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "43. නහාන අත්‍ථරණ තුවට්ටසයන තෙ සිඛය ද එසේ ම අන්තොරට්ඨ තිරෙ රට්ඨ දෙ සිඛයද අන්තොවස්ස චිත්තාගාර දෙසිඛය ද ආසන්‍දි සුක්තකන්තන දෙ සිඛය ද"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "44",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "44. වෙය්යාවච්චං සහත්ථා ච අභික්ඛුකාවාසෙන ච,\nඡත්තං යානඤ්ච සඞ්ඝාණිං අලඞ්කාරං ගන්ධවාසිතං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "44. වෙය්‍යාවච්ච සහත්‍ථ දෙ සිඛය ද අභික්ඛුකාවාසය ද ඡත්තුපාහන යාන සඞ්ඝාණී තෙ සිඛය ද ඉත්‍ථාලඞ්කාර ගන්‍ධචුණ්ණ වාසිත යන තෙසිඛය ද,"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "45",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "45. භික්ඛුනී සික්ඛමානා ච සාමණෙරී ගිහීනියා,\nඅසංකච්චිකා ආපත්ති චත්තාරීසා චතුත්තරී."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "45. භික්ඛුනී සික්ඛමානා සාමණෙරී ගිහිනි (උම්මද්දන) සිවුසිඛය ද අසංකච්චික සිඛය දැයි සිවුසාළිස් සිකපදයෝ"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "46",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "46. කායෙන න වාචා චිත්තෙන කායචිත්තෙන න වාචතො,\nද්වෙ සමුට්ඨානිකා සබ්බෙ සමා එළකලොමිකාති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "46. කයින් නගිති, වචනයෙන් සිතින් නො නගිත්, කයින් ද සිතින් ද නගිති, වචනයෙන් නො නගිත්, සියල්ලෝ එළකලෝමකසිඛය සමාන වූවෝ ද්විසමුට්ඨානික වෙත්."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "එළකලොමසමුට්ඨානං නිට්ඨිතං."
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "එළකලෝම සමුට්ඨානය නිමි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "264"
+   ],
+   "likeness": [
+    0.92
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "264",
+     "stanzas": [
+      [
+       [
+        "gatha1",
+        "Padaññatra asammatā, tathā atthaṅgatena ca;"
+       ],
+       [
+        "gathalast",
+        "Tiracchānavijjā dve vuttā, anokāso (anokāse (sī. syā.)) ca pucchanā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Satta sikkhāpadā ete, vācā na kāyacittato (kāyacittakā (ka.));"
+       ],
+       [
+        "gathalast",
+        "Vācācittena jāyanti, na tu kāyena jāyare."
+       ]
+      ],
+      [
+       [
+        "gathalast",
+        "Dvisamuṭṭhānikā sabbe, padasodhammasadisā."
+       ]
+      ],
+      [
+       [
+        "centre",
+        "Padasodhammasamuṭṭhānaṃ niṭṭhitaṃ."
+       ]
+      ]
+     ],
+     "pts": [
+      "5.0089"
+     ],
+     "title": "7. Padasodhammasamuṭṭhānaṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "47",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "47. පදඤ්ඤත්ර අසම්මතා තථා අත්ථඞ්ගතෙන ච,\nතිරච්ඡානවිජ්ජා ද්වෙ වුත්තා අනොකාසො ච පුච්ඡනා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "47. පදසෝධම්ම අඤ්ඤත්‍ර විඤ්ඤුපුරිස අසම්මත යන තෙසිඛය ද එසේ ම අත්‍ථඞ්ගතසුරිය සිඛය ද තිරච්ඡාන විජ්ජා දෙසිඛය ද අනෝකාස පඤ්හපුච්ඡන සිඛය ද,"
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "පදසොධම්ම සමුට්ඨානං",
+     "si_title": "පදසෝධම්ම සමුට්ඨානය",
+     "si_title_notes": []
+    },
+    {
+     "n": "48",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "48. සත්ත සික්ඛාපදා එතෙ වාචා න කායචිත්තතො,\nවාචා චිත්තෙන ජායන්ති න තු කායෙන ජායරෙ,\nද්වෙ සමුට්ඨානිකා සබ්බෙ පදසොධම්මසදිසා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "48. මේ සත් සිකපදයෝ වචනයෙන් උපදිති, කයින් සිතින් නූපදිත්. වචනයෙන් හා සිතින් උපදිති, කයින් නො ම උපදිත්. (මේ) සියල්ලෝ පදසෝධම්මසිඛය හා සමාන වූවෝ ද්විසමුට්ඨානික වෙත්."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "පදසොධම්මසමුට්ඨානං නිට්ඨිතං."
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "පදසෝධම්ම සමුට්ඨානය නිමි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "265"
+   ],
+   "likeness": [
+    0.94
+   ],
+   "edges": [
+    0.97,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "265",
+     "stanzas": [
+      [
+       [
+        "gatha1",
+        "Addhānanāvaṃ paṇītaṃ, mātugāmena saṃhare;"
+       ],
+       [
+        "gathalast",
+        "Dhaññaṃ nimantitā ceva, aṭṭha ca pāṭidesanī."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Sikkhā pannarasa ete, kāyā na vācā na manā;"
+       ],
+       [
+        "gathalast",
+        "Kāyavācāhi jāyanti, na te cittena jāyare."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Kāyacittena jāyanti, na te jāyanti vācato;"
+       ],
+       [
+        "gathalast",
+        "Kāyavācāhi cittena, samuṭṭhānā catubbidhā."
+       ]
+      ],
+      [
+       [
+        "gathalast",
+        "Paññattā buddhañāṇena, addhānena sahā samā (samānayā (syā.))."
+       ]
+      ],
+      [
+       [
+        "centre",
+        "Addhānasamuṭṭhānaṃ niṭṭhitaṃ."
+       ]
+      ]
+     ],
+     "pts": [],
+     "title": "8. Addhānasamuṭṭhānaṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "49",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "49. අද්ධානං නාවං පණීතං, මාතුගාමෙන සංහරෙ,\nධඤ්ඤං නිමන්තිතා චෙව අට්ඨ ච පාටිදෙසනී."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "49. අද්ධාන නාවාභිරූහන පණීතභෝජන තෙසිඛය ද මාතුගාමසංවිධානය ද ලෝමසංහරණය ද ධඤ්ඤ විඤ්ඤාපන නිමන්තන දෙ සිඛය ද මෙහෙණන්හට (පැණවූ) පාටිදේසනීය සිඛ අටදැයි,"
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "අද්ධාන සමුට්ඨානං",
+     "si_title": "අද්ධාන සමුට්ඨානය",
+     "si_title_notes": []
+    },
+    {
+     "n": "50",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "50. සික්ඛා පණ්ණරසා එතෙ කායා න වාචා න මනා,\nකායවාචාහි ජායන්ති න තෙ චිත්තෙන ජායරෙ"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "50. මේ පසළොස් සිකපදයෝ කයින් උපදිති, වචනයෙන් ද සිතින් ද නූපදිත්, කයින් හා වචනයෙන් උපදිති, ඔහු සිතින් නූපදිත්."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "51",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "51. කායචිත්තෙන ජායන්ති න තෙ ජායන්ති වාචතො,\nකායවාචාහි චිත්තෙන සමුට්ඨානා චතුබ්බිධා.\nපඤ්ඤත්තා බුද්ධඤාණෙන අද්ධානෙන සහා සමා.{1}"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "51. කයින් හා සිතින් උපදිති, ඔහු වචනයෙන් නූපදිති, කය වචන සිත යන තිදොරින් උපදිත්. මේ සිවුවැදෑරුම් සමුට්ඨානයෝ අද්ධාන සිකපදය හා සමකොට බුදුනුවණින් පණවන ලදහ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "අද්ධානසමුට්ඨානං නිට්ඨිතං."
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "අද්ධාන සමුට්ඨානය නිමි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "266"
+   ],
+   "likeness": [
+    0.92
+   ],
+   "edges": [
+    0.97,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "266",
+     "stanzas": [
+      [
+       [
+        "gatha1",
+        "Theyyasatthaṃ upassuti, sūpaviññāpanena ca;"
+       ],
+       [
+        "gathalast",
+        "Rattichannañca okāsaṃ, ete byūhena sattamā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Kāyacittena jāyanti, na te jāyanti vācato;"
+       ],
+       [
+        "gathalast",
+        "Tīhi dvārehi jāyanti, dvisamuṭṭhānikā ime."
+       ]
+      ],
+      [
+       [
+        "gathalast",
+        "Theyyasatthasamuṭṭhānā, desitādiccabandhunā."
+       ]
+      ],
+      [
+       [
+        "centre",
+        "Theyyasatthasamuṭṭhānaṃ niṭṭhitaṃ."
+       ]
+      ]
+     ],
+     "pts": [],
+     "title": "9. Theyyasatthasamuṭṭhānaṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "52",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "52. ථෙය්යසත්ථං උපස්සුති සූපං විඤ්ඤාපනෙන ච,\nරත්ති ඡන්නඤ්ච ඔකාසං එතෙ බ්යූහෙන සත්තමා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "52. ථෙය්‍යසත්‍ථය ද උපස්සුති විඤ්ඤාපන දෙසිඛය ද රත්තන්‍ධකාරය ද පටිච්ඡන්නය ද අබ්භෝකාසය ද ඛ්‍යුහසිඛය සමග මේ සිකපදයෙන් සත්දෙන,"
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "ථෙය්යසත්ථ සමුට්ඨානං",
+     "si_title": "ථෙය්‍යසත්‍ථ සමුට්ඨානය",
+     "si_title_notes": []
+    },
+    {
+     "n": "53",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "53. කාය චිත්තෙන ජායන්ති න තෙ ජායන්ති වාචතො,\nතීහි ද්වාරෙහි ජායන්ති ද්වෙ සමුට්ඨානිකා ඉමෙ,\nථෙය්යසත්ථසමුට්ඨානා දෙසිතාදිච්චබන්ධුනා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "53. කයින් හා සිතින් උපදිති, ඔහු වචනයෙන් නූපදිත්, කය වචන සිත යන තිදොරින් උපදිත්, ථෙය්‍යසත්‍ථසමුට්ඨානය ඇති මේ සිකපදයෝ හිරුගොත් ඇති මුනිඳුන් විසින් ද්විසමුට්ඨානිකහයි වදාරණ ලදහ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "ථෙය්යසත්ථසමුට්ඨානං නිට්ඨිතං."
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "ථෙය්‍ය සත්‍ථසමුට්ඨානය නිමි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "267"
+   ],
+   "likeness": [
+    0.91
+   ],
+   "edges": [
+    0.93,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "267",
+     "stanzas": [
+      [
+       [
+        "gatha1",
+        "Chattapāṇissa saddhammaṃ, na desenti tathāgatā;"
+       ],
+       [
+        "gathalast",
+        "Evameva (tatheva (sī. syā.)) daṇḍapāṇissa, satthaāvudhapāṇinaṃ."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Pādukupāhanā yānaṃ, seyyapallatthikāya ca;"
+       ],
+       [
+        "gathalast",
+        "Veṭhitoguṇṭhito ceva, ekādasamanūnakā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Vācācittena jāyanti, na te jāyanti kāyato;"
+       ],
+       [
+        "gathalast",
+        "Sabbe ekasamuṭṭhānā, samakā dhammadesane."
+       ]
+      ],
+      [
+       [
+        "centre",
+        "Dhammadesanāsamuṭṭhānaṃ niṭṭhitaṃ."
+       ]
+      ]
+     ],
+     "pts": [],
+     "title": "10. Dhammadesanāsamuṭṭhānaṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "54",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "54. ඡත්තපාණිස්ස සද්ධම්මං න දෙසෙන්ති තථාගතා,\nතථෙව{2} දණ්ඩපාණිස්ස, සත්ථආයුධපාණිනං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "54. තථාගතවරයෝ කුඩගත් අත් ඇත්තහුට දහම් නො දෙසත්. එසේ ම දඬුගත් අත් ඇත්තහුට ද සැත්ගත් අත් ඇත්තහුට ද අවිගත් අත් ඇත්තහුට ද,"
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "ධම්මදෙසන සමුට්ඨානං",
+     "si_title": "ධම්මදේසන සමුට්ඨානය",
+     "si_title_notes": []
+    },
+    {
+     "n": "55",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "55. පාදුකූපාහනා යානං සෙය්යපල්ලත්ථිකාය ච,\nවෙඨිතො ගුණ්ඨිතො චෙව එකාදස මනූනකා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "55. මිරිවැඩි වහන් යාන යහන් නැගිටියහුට ද අකවටු අවුළුවා හුන්නහුට ද හිස්වෙළුම් ඇත්තහුට ද හිස්වැසුවහුට ද (දහම් නො දෙසත්) මේ නො අඩු එකොළොස් සිකපදයෝ,"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "56",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "56. වාචා චිත්තෙන ජායන්ති න තෙ ජායන්ති කායතො,\nසබ්බෙ එකසමුට්ඨානා සමකා ධම්මදෙසනෙ."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "56. වචනයෙන් හා සිතින් උපදිති, ඔහු කයින් නූපදිත්, (මේ) සියල්ලෝ ධම්ම දෙසන සමුට්ඨානය හා සමවූවාහු ඒකසමුට්ඨධානිකයෝ වෙත්."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "ධම්මදෙසනාසමුට්ඨානං නිට්ඨිතං."
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "ධම්මදේසන සමුට්ඨානය නිමි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "268"
+   ],
+   "likeness": [
+    0.88
+   ],
+   "edges": [
+    0.97,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "268",
+     "stanzas": [
+      [
+       [
+        "gatha1",
+        "Bhūtaṃ kāyena jāyati, na vācā na ca cittato;"
+       ],
+       [
+        "gathalast",
+        "Vācato ca samuṭṭhāti, na kāyā na ca cittato."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Kāyavācāya jāyati, na tu jāyati cittato;"
+       ],
+       [
+        "gathalast",
+        "Bhūtārocanakā nāma, tīhi ṭhānehi jāyati."
+       ]
+      ],
+      [
+       [
+        "centre",
+        "Bhūtārocanasamuṭṭhānaṃ niṭṭhitaṃ."
+       ]
+      ]
+     ],
+     "pts": [],
+     "title": "11. Bhūtārocanasamuṭṭhānaṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "57",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "57. භූතං කායෙන ජායති න වාචාය{1} න චිත්තතො,\nවාචතො ච සමුට්ඨාති න කායා න ච චිත්තතො"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "57. භූතාරෝචනය කයින් උපදියි, වචනයෙන් ද සිතින් ද නූපදී, වචනයෙන් ද නඟියි, කයින් හා සිතින් නො නගී."
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "භූතාරොචන සමුට්ඨානං",
+     "si_title": "භූතාරෝචන සමුට්ඨානය",
+     "si_title_notes": []
+    },
+    {
+     "n": "58",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "58. කායවාචාය ජායති න ච ජායති චිත්තතො,\nභූතාරොචනකා නාම තීහි ඨානෙහි ජායති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "58. කයින් හා වචනයෙන් උපදියි, සිතින් නූපදී. භූතාරෝචනක නම් සිඛය තුන් තැනෙකින් උපදී."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "භූතාරොචනසමුට්ඨානං නිට්ඨිතං."
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "භූතෙරොචන සමුට්ඨානය නිමි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "269"
+   ],
+   "likeness": [
+    0.86
+   ],
+   "edges": [
+    0.95,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "269",
+     "stanzas": [
+      [
+       [
+        "gatha1",
+        "Corī vācāya cittena, na taṃ jāyati kāyato;"
+       ],
+       [
+        "gatha2",
+        "Jāyati tīhi dvārehi, corivuṭṭhāpanaṃ idaṃ;"
+       ],
+       [
+        "gathalast",
+        "Akataṃ dvisamuṭṭhānaṃ, dhammarājena bhāsitaṃ (ṭhapitaṃ (syā.))."
+       ]
+      ],
+      [
+       [
+        "centre",
+        "Corivuṭṭhāpanasamuṭṭhānaṃ niṭṭhitaṃ."
+       ]
+      ]
+     ],
+     "pts": [],
+     "title": "12. Corivuṭṭhāpanasamuṭṭhānaṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "59",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "59. චොරිං{2} වාචාය චිත්තෙන, න තං ජායති කායතො;\nජායති තීහි ද්වාරෙහි චොරිවුට්ඨාපනං ඉදං,\nඅකතං ද්විසමුට්ඨානං ධම්මරාජෙන භාසිතං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "59. චෝරිවුටාඨාපනය වචනයෙන් හා සිතින් උපදියි, කයින් නූපදී. තිදොරින් උපදී. මේ චෝරිවුට්ඨාපන සිඛය අමිශ්‍ර වූ ද්විසමුට්ඨානිකයැයි ධර්‍මරාජයන් විසින් වදාරණ ලදී."
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "චොරිවුට්ඨාපන සමුට්ඨානං",
+     "si_title": "චෝරිවුට්ඨාපන සමුට්ඨානය",
+     "si_title_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "චොරිවුට්ඨාපනසමුට්ඨානං නිට්ඨිතං."
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "චෝරිවුට්ඨාපන සමුට්ඨානය නිමි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "270"
+   ],
+   "likeness": [
+    0.91
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "270",
+     "stanzas": [
+      [
+       [
+        "gatha1",
+        "Ananuññātaṃ vācāya, na kāyā na ca cittato;"
+       ],
+       [
+        "gathalast",
+        "Jāyati kāyavācāya, na taṃ jāyati cittato."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Jāyati vācācittena, na taṃ jāyati kāyato;"
+       ],
+       [
+        "gathalast",
+        "Jāyati tīhi dvārehi, akataṃ catuṭhānikaṃ."
+       ]
+      ],
+      [
+       [
+        "centre",
+        "Ananuññātasamuṭṭhānaṃ niṭṭhitaṃ."
+       ]
+      ]
+     ],
+     "pts": [
+      "5.0090"
+     ],
+     "title": "13. Ananuññātasamuṭṭhānaṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "60",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "60. අනනුඤ්ඤාතං වාචාය න කායා න ච චිත්තතො,\nජායති කායවාචාය න තං ජායති චිත්තතො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "60. අනනුඤ්ඤාතය වචනයෙන් නූපදියි, කයින් හා සිතින් නූපදී, කයින් හා වචනයෙන් උපදියි, එය සිතින් නූපදී."
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "අනනුඤ්ඤාත සමුට්ඨානං",
+     "si_title": "අනනුඤ්ඤාත සමුට්ඨානය",
+     "si_title_notes": []
+    },
+    {
+     "n": "61",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "61. ජායති වාචා චිත්තෙන න තං ජායති කායතො,\nජායති තීහි ද්වාරෙහි අකතං චතුඨානිකං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "61. වචනයෙන් හා සිතින් උපදියි, එය කයින් නූපදී. තිදොරින් උපදී. (එහෙයින් මෙය) අමිශ්‍ර වූ චතුසමුට්ඨානයෙකි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "අනනුඤ්ඤාතසමුට්ඨානං නිට්ඨිතං."
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "අනනුඤ්ඤාත සමුට්ඨානය නිමි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  }
+ ],
+ "end": {
+  "pali": [
+   "Samuṭṭhānañhi saṅkhepaṃ, dasa tīṇi sudesitaṃ;",
+   "Asammohakaraṃ ṭhānaṃ, nettidhammānulomikaṃ;",
+   "Dhārayanto imaṃ viññū, samuṭṭhāne na muyhatīti.",
+   "Samuṭṭhānasīsasaṅkhepo niṭṭhito."
+  ],
+  "apz": [],
+  "bjt": [
+   {
+    "type": "paragraph",
+    "text": "62. සමුට්ඨානසංක්‍ෂේපය තෙළෙසකැයි මැනැවින් වදාරණ ලදි. විනයපාලියට අනුලොම් වූ නුමුළා බව කරණ මේ කාරණය දරන නුවණැත්තේ සමුට්ඨානයයෙහි මුළා නො වන්නේ යි."
+   },
+   {
+    "type": "centered",
+    "text": "සමුට්ඨාන ශීර්‍ෂ සංක්‍ෂේපය නිමියේ යි."
+   }
+  ],
+  "bjt_notes": []
+ },
+ "report": {
+  "joined": [],
+  "low": []
+ }
+}

@@ -3826,3 +3826,42 @@ Parivāra's numbers have no comment (the commentary says "uttānatthā eva" of w
 **New source errors.** None.
 
 **Next.** `pv`, text part 1: pages 1–4 (pages 1 and 3 count as two).
+
+## 2026-12-14 — Parivāra (`pv`): text, part 1 (pages 1–4)
+
+**Sources.** `bash tools/setup.sh --dpd`: tipitaka-xml 0e45bf8, tipitaka.lk aa811db, pitaka.lk-archive 59271ad (as the
+last run); the text data of bhi, pct, prj, cv and mv regenerated: `git diff data/` empty, nothing changed upstream.
+
+**Built.** Pages 1–4: the Soḷasamahāvāra's three parts (§1–156, §157–200, §201–256) and the Samuṭṭhānasīsasaṅkhepa
+(§257–270); pages 1 and 3 count as two (9,128 and 9,750 words). Every CST paragraph a row of its own (no `bjt_join`);
+every flagged row read in both Pāli texts with `tools/align_view.py` and written in `tools/tr_spec.py`.
+
+**Line-up read by hand** (`tools/tr_spec.py` ('pv', 1–4)):
+- **Vagga closing lines.** In the Soḷasamahāvāra Buddha Jayanthi gives each vagga's closing line ("කඨිනවග්ගො පඨමො.", …)
+  as a unit of its own after the vagga's last rule, as CST gives its centred line at the end of that row; the aligner
+  had put many of them at the head of the next row. Found by a script listing every row that opens with such a unit
+  (also on rows the aligner did not flag), each read: `bjt_shift` +1 on page 1 §34, 44, 84, 94, 104, 114, 124, 136;
+  page 2 §163, 164, 166–173, 176–181; page 3 §219–226, 232–239. After the shifts no row on pages 1–4 opens with a
+  closing line.
+- **Page 1 §21–22**: Buddha Jayanthi gives the first aniyata's questions in short as one entry (CST's §21) and its
+  answers in the next eleven units (CST's §22), which the aligner had left in §21's row: `bjt_shift` §22 −11.
+- **Page 1 §150–156, the Sekhiya's seven vaggas**: Buddha Jayanthi has the same 75 rules in the same order, each vagga
+  closed by its line; the aligner had put each edge some rules early. Read rule by rule against CST's: `bjt_shift`
+  §151 +11, §152 +10, §153 +14, §154 +7, §155 +7, §156 +4 (each row now from the vagga's first rule to its closing
+  line). Their likeness stays 0.42–0.75: each edition writes out some rules' questions and answers and gives others in
+  short, not the same ones.
+- Read and right as lined up: page 1 §8, §22 (CST writes out the lineage verses, Buddha Jayanthi "-පෙ-"), §21 (both
+  give the questions in short), §53 (Buddha Jayanthi adds "තිංසනිස්සග්ගියා පාචිත්තියා නිට්ඨිතා."); page 2 §189
+  (Buddha Jayanthi opens in short), §190 (it gives the three origins in short); page 3 §206, §207 (as §21–22), §227
+  (CST writes out all eight pāṭidesanīyas, Buddha Jayanthi the first), §248 (opening in short). Page 4: nothing
+  flagged; every row's first and last unit read all the same, one to one.
+
+**Checked.** `gen_text` pv 1–4: every CST paragraph and every Buddha Jayanthi unit used once, in order. `check_site`
+BAD 0 (102 pages). `plant_test --pages=pv:1,pv:3,pv:4`: 30 of 30. Playwright, pages 1 and 3 at 1280 and 390 px:
+no horizontal overflow.
+
+**New source errors.** CST-239 (page 1 §21 "aniṃyato" for "aniyato").
+
+**For the owner.** Nothing to decide.
+
+**Next.** `pv`, text part 2: pages 5–10.
