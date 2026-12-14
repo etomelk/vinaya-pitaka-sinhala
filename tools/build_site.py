@@ -87,9 +87,10 @@ def names(book, n):
     kn = cst_vin.clean_name(head)
     if p[0] == 'chapter':
         return translit(kn), kn, None
-    if p[0] == 'heads':
-        # a long khandhaka's part (the Samuccayakkhandhaka's three, 2026-12-09): its name with the part's number
-        i = [q for q in cfg['plan'] if q[0] == 'heads' and q[1] == p[1]].index(p) + 1
+    if p[0] in ('heads', 'titles'):
+        # a long khandhaka's part (the Samuccayakkhandhaka's three, 2026-12-09), or the Parivāra's Soḷasamahāvāra's
+        # (cut at its own titles, 2026-12-14): its name with the part's number
+        i = [q for q in cfg['plan'] if q[0] == p[0] and q[1] == p[1]].index(p) + 1
         return translit(kn) + f' ({i})', f'{kn} ({i})', None
     if p[0] in ('title', 'rule'):
         # a vagga page, or a rule page (the Pārājikapāḷi's pārājikas and saṅghādisesas, 2026-12-08); in the
@@ -137,9 +138,13 @@ def computed_lede(cfg, data):
         s += f'’s {cst_vin.clean_name(data["cst_group"])}'
     if data.get('part'):
         # a long khandhaka's part, cut at CST's own numbered headings (the Samuccayakkhandhaka, 2026-12-09)
-        a, b = data['heads']
-        s += (f', part {word(data["part"][0])} of {word(data["part"][1])}: CST’s numbered heading'
-              + (f' {a}' if a == b else f's {a}–{b}'))
+        if 'titles' in data:
+            # the Parivāra's Soḷasamahāvāra (2026-12-14), cut at CST's own titles
+            s += f', part {word(data["part"][0])} of {word(data["part"][1])}, cut at CST’s own titles'
+        else:
+            a, b = data['heads']
+            s += (f', part {word(data["part"][0])} of {word(data["part"][1])}: CST’s numbered heading'
+                  + (f' {a}' if a == b else f's {a}–{b}'))
     if rs:
         s += (f': {word(len(rs))} heading{"s" if len(rs) != 1 else ""} of CST’s '
               f'({cst_vin.clean_name(rs[0])}' + (f' … {cst_vin.clean_name(rs[-1])}' if len(rs) > 1 else '') + ')')

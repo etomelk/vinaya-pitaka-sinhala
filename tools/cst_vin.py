@@ -103,14 +103,19 @@ def book_lines(book):
 
 def chapters(book):
     """[(heading, lines)] for each chapter heading of the book."""
-    out = []
+    out, pre = [], []
     for x in book_lines(book):
         if x[1] == 'chapter':
             out.append((x[3], []))
         elif out:
             out[-1][1].append(x)
+        elif x[1] == 'title' and x[0] == 'head' and BOOKS[book].get('parivara'):
+            pre.append(x)       # the Parivāra (read 2026-12-14): "1. Bhikkhuvibhaṅgo", a title before the first chapter
+                                # heading, opens the first chapter's lines
         elif not (x[1] == 'centre' and x[3].startswith('Namo tassa')):
             sys.exit(f'CST {book}: text before the first chapter: {x[3][:60]}')
+    if pre:
+        out[0][1][:0] = pre
     return out
 
 def clean_name(head):
@@ -213,6 +218,23 @@ def numbered_heads(L):
     """The indexes of a khandhaka's numbered headings ("1. Tajjanīyakammaṃ", subheads that open with a number)."""
     return [i for i, x in enumerate(L) if x[1] == 'subhead' and NUM_HEAD.match(x[3])]
 
+def pv_close(book, n, L):
+    """Where a Parivāra page's closing lines begin (read 2026-12-14): after the page's last numbered paragraph, at its
+    first trailer (the chapter's own closing line, "Khandhakapucchāvāro niṭṭhito paṭhamo.") or at the line after its
+    first centred line, whichever comes first. That first centred line is the last section's own closing line
+    ("Pādukavaggo sattamo.", "Samuccayavāro niṭṭhito aṭṭhamo.", "Bhajativāro niṭṭhito ekavīsatimo."), which stays in
+    its unit as a rule's does; what follows it (the kaṇḍa's or chapter's closing lines and summary verses) is the
+    page's closing block, as on the Vibhaṅgas' pages."""
+    ln = max(i for i, x in enumerate(L) if x[2] is not None)
+    for i in range(ln + 1, len(L)):
+        if L[i][0] == 'trailer':
+            return i
+        if L[i][1] == 'centre':
+            if i + 1 == len(L):
+                sys.exit(f'CST {book} {n}: nothing after the last section\'s closing line')
+            return i + 1
+    sys.exit(f'CST {book} {n}: no closing line after the last numbered paragraph')
+
 def _kh_units(book, n, L, last):
     """A khandhaka page (the Cūḷavagga, read 2026-12-09). Every unit is one CST numbered paragraph with the unnumbered
     paragraphs after it; CST's headings are subheads, numbered ("1. Tajjanīyakammaṃ") or not ("Adhammakammadvādasakaṃ"),
@@ -223,7 +245,9 @@ def _kh_units(book, n, L, last):
     names it ("Kammakkhandhako paṭhamo.", the Samatha's "Samathakkhandhakaṃ niṭṭhitaṃ catutthaṃ."), and hold its count
     of subjects, its summary verse and its last lines; a page that is not the khandhaka's last part (the
     Samuccayakkhandhaka's first two pages) has none."""
-    ks = [i for i, x in enumerate(L) if x[1] == 'centre' and (KH_END in plain(x[3]) or KH_END1.match(plain(x[3])))]
+    pv = BOOKS[book].get('parivara')
+    ks = [pv_close(book, n, L)] if pv else \
+        [i for i, x in enumerate(L) if x[1] == 'centre' and (KH_END in plain(x[3]) or KH_END1.match(plain(x[3])))]
     if last and not ks:
         sys.exit(f'CST {book} {n}: no closing line of the khandhaka')
     if not last and ks:
@@ -243,13 +267,18 @@ def _kh_units(book, n, L, last):
         body, close = body + close[:e], close[e:]
     units, title, over, lead = [], None, [], []
     for tag, rend, label, text, pts in body:
-        if tag != 'p':
+        if tag == 'trailer' and pv and rend == 'centre':
+            tag = 'p'           # the Parivāra's Uposathādipucchāvissajjanā (2026-12-14): its trailer stands before §334
+        if tag != 'p' and not (tag == 'head' and pv and rend == 'title'):
             sys.exit(f'CST {book} {n}: a <{tag}> inside the text: "{text[:60]}"')
-        if rend == 'subhead':
+        if rend == 'subhead' or (pv and rend == 'title'):
+            # the Parivāra (2026-12-14): its titles ("1. Katthapaññattivāro", "Samathabhedo") are headings as its
+            # subheads are, and up to three stand in a row ("1. Bhikkhuvibhaṅgo", "1. Katthapaññattivāro",
+            # "1. Pārājikakaṇḍaṃ"): the first two the unit's 'over'
             if title is not None:
-                if over:
-                    sys.exit(f'CST {book} {n}: three headings in a row ("{over[0]}", "{title}", "{text}"): not read yet')
-                over = [title]
+                if len(over) == (2 if pv else 1):
+                    sys.exit(f'CST {book} {n}: {len(over) + 2} headings in a row ("{over[0]}", "{title}", "{text}"): not read yet')
+                over = over + [title]
             title = text
             continue
         if rend == 'hangnum':
@@ -291,7 +320,7 @@ def _kh_units(book, n, L, last):
     labs = [u['label'] for u in units]
     if len(set(labs)) != len(labs):
         sys.exit(f'CST {book} {n}: a paragraph number twice: {[l for l in labs if labs.count(l) > 1]}')
-    if close and not (close[-1][1] == 'centre' and close[-1][0] == 'trailer'):
+    if close and not pv and not (close[-1][1] == 'centre' and close[-1][0] == 'trailer'):
         sys.exit(f'CST {book} {n}: the khandhaka does not end with a trailer: "{close[-1][3][:60]}"')
     return units, [(r, t) for _, r, _, t, _ in close]
 
@@ -302,6 +331,27 @@ def page(book, n):
     p = cfg['plan'][n - 1]
     C = chapters(book)
     head, L = C[p[1] - 1]
+    if cfg.get('parivara'):
+        # the Parivāra (read 2026-12-14): a chapter a page, read as a khandhaka page is (its headings, titles and
+        # subheads, each straight before a numbered paragraph; the closing lines by pv_close); the Soḷasamahāvāra
+        # divided at its own titles (books.py plan ('titles', k, a, b): its titles a–b, counting "1. Bhikkhuvibhaṅgo",
+        # which stands before the chapter heading, as the first)
+        if p[0] == 'chapter':
+            units, close = _kh_units(book, n, L, True)
+            return {'n': n, 'head': head, 'name': clean_name(head), 'units': units, 'close': close, 'khandhaka': True}
+        if p[0] != 'titles':
+            sys.exit(f'{book} {n}: a Parivāra page of kind {p[0]!r}')
+        ts = [i for i, x in enumerate(L) if x[1] == 'title']
+        a, b = p[2], p[3]
+        if a == 1 and ts[0] != 0:
+            sys.exit(f'CST {book} {n}: lines before the chapter\'s first title')
+        if b > len(ts):
+            sys.exit(f'CST {book} {n}: the chapter "{head}" has {len(ts)} titles, not {b}')
+        parts = [q for q in cfg['plan'] if q[0] == 'titles' and q[1] == p[1]]
+        i = parts.index(p) + 1
+        units, close = _kh_units(book, n, L[ts[a - 1]:ts[b] if b < len(ts) else len(L)], True)
+        return {'n': n, 'head': head, 'name': f'{clean_name(head)} ({i})', 'units': units, 'close': close,
+                'khandhaka': True, 'part': [i, len(parts)], 'titles': [a, b]}
     if cfg.get('khandhaka') and p[0] == 'chapter':
         units, close = _kh_units(book, n, L, True)
         return {'n': n, 'head': head, 'name': clean_name(head), 'units': units, 'close': close, 'khandhaka': True}

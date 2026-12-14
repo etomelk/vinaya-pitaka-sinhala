@@ -145,9 +145,30 @@ def cst_chapter(book, n):
             if len(jj) != 1: return None, f'the heading "{tn[:40]}" stands {len(jj)} times in the chapter in cstall'
             j = jj[0]
             b = raw.index(f'<p rend="subhead">{b_ + 1}. ', a)
+    elif plan[0] == 'titles':
+        # the Parivāra's Soḷasamahāvāra (2026-12-14), divided at its own titles a–b: each title a line of its own in
+        # cstall (<p rend="title"> in the XML), found in order from the chapter heading (several stand more than once:
+        # "1. Katthapaññattivāro" over the bhikkhus' vāras and again over the paccayavāras); the first, "1.
+        # Bhikkhuvibhaṅgo", stands before the chapter heading (<head rend="title">) and opens page 1
+        ts = [x[3] for x in C[k - 1][1] if x[1] == 'title']
+        pre = ts[0] if L[i0 - 1] == ts[0] else None
+        if pre is None: return None, f'no title "{ts[0]}" before the heading "{head}" in cstall'
+        pos, at, ra = [i0 - 1], i0, [raw.rindex('>' + H.escape(pre, quote=False) + '</head>', 0, a)]
+        rp = a
+        for t in ts[1:]:
+            at = next((i for i in range(at + 1, j) if L[i] == t), None)
+            if at is None: return None, f'the title "{t}" not found in order in the chapter in cstall'
+            pos.append(at)
+            rp = raw.index('<p rend="title">' + H.escape(t, quote=False) + '</p>', rp + 1); ra.append(rp)
+        a_, b_ = plan[2], plan[3]
+        lead = [pre] if a_ == 1 else []
+        i0 = i0 if a_ == 1 else pos[a_ - 1] - 1
+        a = a if a_ == 1 else ra[a_ - 1]
+        if b_ < len(ts):
+            j, b = pos[b_], ra[b_]
     elif plan[0] != 'chapter':
         return None, f'a page of kind {plan[0]} is not checked yet'
-    out = []
+    out = [(None, x) for x in (lead if plan[0] == 'titles' else [])]
     if j == len(L) and L and L[-1] == '':
         j -= 1                                      # the file's last line break
     pend = None
@@ -178,6 +199,8 @@ def bjt_expected(bjt_dir, book, n):
     inner, cutat, passed = opts.get('inner', False), opts.get('upto') or opts.get('after'), False
     if opts.get('kh'):
         return bjt_expected_kh(bjt_dir, book, n, opts)
+    if opts.get('pv'):
+        return bjt_expected_pv(bjt_dir, book, n)
     seq = []
     for fn in cfg['bjt']:
         d = json.load(open(os.path.join(bjt_dir, fn), encoding='utf-8'))
@@ -255,6 +278,45 @@ def bjt_expected_kh(bjt_dir, book, n, opts):
         notes = [f['text'] for lab in re.findall(r'\{([^}]+)\}', bt) for f in fns
                  if f.get('text', '').startswith(lab + '.') or f.get('text', '').startswith(lab + ' ')]
         out.append(('h4' if a['type'] == 'heading' else 'p', bt.replace('\r\n', '\n').replace('$$', ''), notes))
+    return out
+
+PV_FRONT = ('විනයපිටකෙ', 'දුතියො භාගො')
+def bjt_expected_pv(bjt_dir, book, n):
+    """A Parivāra page (2026-12-14), read afresh: the entries from the page's first heading (bjt_plan 'from', of its
+    'level', the 'nth' of those with that text) to the next page's; its headings are headings of the page (h4) but the
+    page's own (opts 'title', not in a row) and a level-1 heading after a text entry that is a vagga's closing line
+    ("කඨිනවග්ගො පඨමො."), shown as a line of the text; BJT's ids, the Namo line, the book's name and the second
+    volume's title page are not shown."""
+    cfg = BOOKS[book]
+    seq = []
+    for fn in cfg['bjt']:
+        d = json.load(open(os.path.join(bjt_dir, fn), encoding='utf-8'))
+        for pg in d['pages']:
+            for a, b in zip(pg['pali']['entries'], pg['sinh']['entries']):
+                seq.append((a, b, pg['sinh'].get('footnotes', [])))
+    lv, idx = cfg['bjt_start']
+    bookname = [a for a, _, _ in seq if a['type'] == 'heading' and a.get('level') == lv][idx]['text'].strip()
+    def start(m):
+        o = cfg['bjt_plan'][m - 1][2]
+        ks = [i for i, (a, _, _) in enumerate(seq) if a['type'] == 'heading' and a.get('level') == o['level']
+              and a.get('text', '').strip().replace('$$', '') == o['from']]
+        return ks[o.get('nth', 1) - 1]
+    i, e = start(n), (start(n + 1) if n < len(cfg['bjt_plan']) else len(seq))
+    opts = cfg['bjt_plan'][n - 1][2]
+    if opts.get('title'): i += 1
+    out, prev = [], None
+    for a, b, fns in seq[i:e]:
+        at, bt = a.get('text', '').strip(), b.get('text', '')
+        if a['type'] == 'centered' and ((ID.match(at) and at == bt.strip()) or at.startswith('නමො තස්ස')
+                                        or at == bookname or at in PV_FRONT):
+            continue
+        h = a['type'] == 'heading' and not (a.get('level') == 1 and re.search(r'වග්ගො \S+\.$', at)
+                                            and prev is not None and prev['type'] != 'heading')
+        prev = a
+        if not bt.strip(): continue
+        notes = [f['text'] for lab in re.findall(r'\{([^}]+)\}', bt) for f in fns
+                 if f.get('text', '').startswith(lab + '.') or f.get('text', '').startswith(lab + ' ')]
+        out.append(('h4' if h else 'p', bt.replace('\r\n', '\n').replace('$$', ''), notes))
     return out
 
 def check_text_page(book, n, site, bjt_dir, bad):

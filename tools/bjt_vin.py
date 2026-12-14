@@ -199,8 +199,113 @@ def kh_page(bjt_dir, book, n, ha, hb, pr, opts):
             'file': sorted({a['file'] for a, _ in pr}, key=cfg['bjt'].index), 'units': units,
             'end': {'pali': strip([a for a, _ in end]), 'si': strip([b for _, b in end])}}
 
+PV_FRONT = ('විනයපිටකෙ', 'දුතියො භාගො')   # the Parivāra's second volume's title page, after the Antarapeyyāla: not shown
+PV_CLOSER = re.compile(r'වග්ගො \S+\.$')    # a vagga's closing line given as a heading of level 1 ("කඨිනවග්ගො පඨමො.")
+BARE = lambda t: re.sub(r'\{[^}]*\}|[*:\s]|\$\$', '', t)
+
+def pv_start(book, pr, n):
+    """The index in pr of page n's first heading (bjt_plan 'from', of level 'level', compared without tipitaka.lk's
+    "$$" mark; 'nth' of 'of' where it stands more than once)."""
+    o = BOOKS[book]['bjt_plan'][n - 1][2]
+    t, lv = o['from'], o['level']
+    ks = [i for i, (a, _) in enumerate(pr) if a['type'] == 'heading' and a.get('level') == lv
+          and a['text'].strip().replace('$$', '') == t]
+    if len(ks) != o.get('of', 1):
+        sys.exit(f'BJT {book} {n}: the heading "{t}" of level {lv} stands {len(ks)} times')
+    return ks[o.get('nth', 1) - 1]
+
+def pv_entries(bjt_dir, book, n):
+    """The pairs of a Parivāra page (read 2026-12-14): from its first heading (bjt_plan 'from') to the next page's."""
+    cfg = BOOKS[book]
+    pr = pairs(bjt_dir, cfg['bjt'])
+    lv, idx = cfg['bjt_start']
+    hs = [i for i, (a, _) in enumerate(pr) if a['type'] == 'heading' and a.get('level') == lv]
+    BOOK_HEAD[book] = pr[hs[idx]][0]['text'].strip()
+    a = pv_start(book, pr, n)
+    b = pv_start(book, pr, n + 1) if n < len(cfg['bjt_plan']) else len(pr)
+    if n == 1 and any(not kh_skip(book, x, y) for x, y in pr[hs[idx] + 1:a]):
+        sys.exit(f'BJT {book} 1: entries between the book heading and the first page')
+    return pr[a:b]
+
+def pv_skip(book, a, b):
+    return kh_skip(book, a, b) or (a['type'] == 'centered' and a['text'].strip() in PV_FRONT)
+
+def pv_closer(a, prev):
+    """A heading of level 1 that is a vagga's closing line (the Soḷasamahāvāra: "කඨිනවග්ගො පඨමො." after its text)."""
+    return a['type'] == 'heading' and a.get('level') == 1 and PV_CLOSER.search(a['text'].strip()) \
+        and prev is not None and prev['type'] != 'heading'
+
+def pv_page(bjt_dir, book, n, opts):
+    """A Parivāra page (read 2026-12-14). Buddha Jayanthi's headings are of levels 1–4 (the vibhaṅgas and two chapters
+    level 4, the vāras and the other chapters level 3, kaṇḍas and sections level 2 and 1), not one to one with CST's.
+    Where the page's first heading is its chapter's ('title': True) it is the page's heading; every other heading is
+    the heading of the unit it stands before (up to three in a row, the first two its 'over'), as on a khandhaka page;
+    a heading of level 1 that is a vagga's closing line (in the Soḷasamahāvāra) is a centred line of the text, as
+    CST's "Kathinavaggo paṭhamo." is. BJT's ids, the Namo line, the book's name and the second volume's title page are
+    not shown. The closing entries begin at the one entry 'end_from' names (or after the one 'end_after' names),
+    compared without spaces, bold and footnote marks, so that they are cut where CST's are (tools/cst_vin.pv_close)."""
+    cfg = BOOKS[book]
+    pr = pv_entries(bjt_dir, book, n)
+    ha = hb = None
+    if opts.get('title'):
+        (ha, hb), pr = pr[0], pr[1:]
+    body, heads, prev = [], [], None
+    for a, b in pr:
+        at = a['text'].strip()
+        if pv_skip(book, a, b):
+            continue
+        if pv_closer(a, prev):
+            a, b = dict(a, type='centered', closer=True), dict(b, type='centered')
+        elif a['type'] == 'heading':
+            if a['level'] not in (1, 2, 3, 4):
+                sys.exit(f'BJT {book} {n}: a heading of level {a["level"]} inside the page ("{at}")')
+            if len(heads) == 3:
+                sys.exit(f'BJT {book} {n}: four headings in a row: not read yet ("{at}")')
+            heads.append((a, b)); prev = a; continue
+        if heads:
+            a = dict(a, title=heads[-1][0], over=[h[0] for h in heads[:-1]])
+            b = dict(b, title=heads[-1][1], over=[h[1] for h in heads[:-1]]); heads = []
+        body.append((a, b)); prev = a
+    if heads:
+        sys.exit(f'BJT {book} {n}: a heading with no text after it')
+    key = 'end_from' if 'end_from' in opts else 'end_after'
+    t = BARE(opts[key])
+    ks = [i for i, (a, _) in enumerate(body) if BARE(a['text']) == t]
+    if len(ks) != 1:
+        sys.exit(f'BJT {book} {n}: the entry "{opts[key]}" stands {len(ks)} times on the page')
+    kc = ks[0] + (1 if key == 'end_after' else 0)
+    body, end = body[:kc], body[kc:]
+    if not end or end[-1][0]['type'] not in ('centered', 'gatha'):
+        sys.exit(f'BJT {book} {n}: the page does not end with a centred entry or a summary verse')
+    if any('title' in a for a, _ in end):
+        sys.exit(f'BJT {book} {n}: a heading among the closing entries')
+    units = []
+    for a, b in body:
+        if units and not a['text'].strip() and 'title' not in a:
+            units[-1]['pali'].append(a); units[-1]['si'].append(b); continue
+        m = NUM.match(a['text']) if a['type'] in BODY else None
+        u = {'n': re.sub(r'\s+', '', m.group(1)) if m else '', 'pali': [a], 'si': [b]}
+        if 'title' in a:
+            u.update({'pali_title': a['title']['text'].strip(), 'si_title': b['title']['text'].strip(),
+                      'si_title_notes': [f for h in b['over'] + [b['title']] for f in h['notes']]})
+            if a['over']:
+                u.update({'pali_over': [h['text'].strip() for h in a['over']],
+                          'si_over': [h['text'].strip() for h in b['over']]})
+        units.append(u)
+    for u in units:
+        for lang in ('pali', 'si'):
+            u[lang] = [{'type': e['type'], 'text': e['text'], 'notes': e['notes']} for e in u[lang]]
+        u['si_notes'] = _notes_of(u['si'])
+    strip = lambda es: [{'type': e['type'], 'text': e['text'], 'notes': e['notes']} for e in es]
+    return {'pali_title': ha['text'].strip().replace('$$', '') if ha else '',
+            'si_title': hb['text'].strip().replace('$$', '') if hb else '', 'page': pr[0][0]['pg'],
+            'file': sorted({a['file'] for a, _ in pr}, key=cfg['bjt'].index), 'units': units,
+            'end': {'pali': strip([a for a, _ in end]), 'si': strip([b for _, b in end])}}
+
 def page(bjt_dir, book, n):
     cfg = BOOKS[book]
+    if cfg.get('parivara'):
+        return pv_page(bjt_dir, book, n, cfg['bjt_plan'][n - 1][2])
     k, j = cfg['bjt_plan'][n - 1][:2]
     opts = cfg['bjt_plan'][n - 1][2] if len(cfg['bjt_plan'][n - 1]) > 2 else {}
     inner = opts.get('inner', False)

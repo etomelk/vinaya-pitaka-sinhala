@@ -3689,3 +3689,90 @@ horizontal overflow; the mind map's full-screen view.
 The Cūḷavagga's master map had too low offence counts (above); corrected here.
 
 **Next.** The Parivāra (`pv`), text setup.
+
+## 2026-12-14 — Parivāra (`pv`): text setup, part 1
+
+**Sources.** tipitaka-xml 0e45bf8, tipitaka.lk aa811db, pitaka.lk-archive 59271ad (as the last run); the data of bhi
+1–15, pct 1–12, prj 1–22, cv 1–14 and mv 1–12 regenerated at the start: **no change**.
+
+**The file.** `vin02m4` confirmed: book heading "Parivārapāḷi" (§1–501), eighteen chapter headings: Soḷasamahāvāro,
+Samuṭṭhānasīsasaṅkhepo, Antarapeyyālaṃ, Khandhakapucchāvāro, Ekuttarikanayo, Uposathādipucchāvissajjanā,
+Gāthāsaṅgaṇikaṃ, Adhikaraṇabhedo, Aparagāthāsaṅgaṇikaṃ, Codanākaṇḍaṃ, Cūḷasaṅgāmo, Mahāsaṅgāmo, Kathinabhedo,
+Upālipañcakaṃ, Atthāpattisamuṭṭhānaṃ, Dutiyagāthāsaṅgaṇikaṃ, Sedamocanagāthā, Pañcavaggo. The markup: a title
+"1. Bhikkhuvibhaṅgo" (`<head rend="title">`) stands **before** the first chapter heading; inside the Soḷasamahāvāra
+twenty titles in all ("1. Bhikkhuvibhaṅgo", the bhikkhus' eight vāras 1–8, their eight paccayavāras again numbered
+1–8, "Bhikkhunīvibhaṅgo", its "1. Katthapaññattivāro" and "2. Katāpattivāro", under which its vāras 3–8 and its
+paccayavāras are subheads); "Samathabhedo" a title inside the Antarapeyyāla; elsewhere subheads straight before
+numbered paragraphs, a few over unnumbered verses ("3. Codakassaattajhāpanaṃ"); 34 `hangnum` paragraphs (a number
+alone, verse lines after it); bold only on pages 14, 15 and 20; each chapter but the Antarapeyyāla ends with a
+`<trailer>`, and the Uposathādipucchāvissajjanā's trailer stands before its §334 (the Atthavasapakaraṇa).
+
+**20 pages** (`books.py` `plan`, `bjt_plan`; AUTOPILOT.md: a chapter a page, the Soḷasamahāvāra divided at its own
+titles into pages of about 5,000–13,000 words). The Soḷasamahāvāra's words under its titles: the bhikkhus' Katthapaññattivāra
+9,252, their other seven vāras 3,345 + 653, their eight paccayavāras 2,085, the Bhikkhunīvibhaṅga's two titles 5,370 +
+4,433. **The cut** (`('titles', 1, a, b)`, titles counted from "1. Bhikkhuvibhaṅgo"): page 1 titles 1–2 (§1–156, the
+bhikkhus' Katthapaññattivāra), page 2 titles 3–17 (§157–200, the bhikkhus' Katāpatti- to Samuccayavāra and the eight
+paccayavāras), page 3 titles 18–20 (§201–256, the Bhikkhunīvibhaṅga's sixteen vāras). Every other cut leaves a page
+below 5,000 words (the paccayavāras alone 2,085; the bhikkhunīs' Katāpattivāra 4,433) or above 13,000 (titles 2–9,
+13,150). The Antarapeyyāla keeps its Samathabheda (a title inside the chapter, 3,531 words). Words of Pāli per page
+(numbered paragraphs, closing lines left out): 1 Soḷasamahāvāra (1) 9,128; 2 (2) 5,947; 3 (3) 9,750;
+4 Samuṭṭhānasīsasaṅkhepa 685; 5 Antarapeyyāla 6,638; 6 Khandhakapucchāvāra 311; 7 Ekuttarikanaya 6,923;
+8 Uposathādipucchāvissajjanā 591; 9 Gāthāsaṅgaṇika 1,022; 10 Adhikaraṇabheda 2,240; 11 Aparagāthāsaṅgaṇika 256;
+12 Codanākaṇḍa 794; 13 Cūḷasaṅgāma 434; 14 Mahāsaṅgāma 2,134; 15 Kathinabheda 1,753; 16 Upālipañcaka 8,392;
+17 Atthāpattisamuṭṭhāna 883; 18 Dutiyagāthāsaṅgaṇika 1,061; 19 Sedamocanagāthā 719; 20 Pañcavagga 1,632 (62,158 in
+the file's paragraphs). **Pages 1, 3 and 16 count as two in the text runs.**
+
+**Readers** (`BOOKS['pv']['parivara']`; every change checked against the built books' data: regenerated, unchanged).
+- `cst_vin.chapters`: the Parivāra's title before the first chapter heading opens the first chapter's lines.
+- `cst_vin.page`: a Parivāra page is read as a khandhaka page (`_kh_units`; data `khandhaka`), ('titles', k, a, b) a
+  part of the Soḷasamahāvāra (data `part`, `titles`, named "Soḷasamahāvāro (1)" …). In `_kh_units` for the Parivāra:
+  titles are headings as subheads are, up to three in a row (page 1's §1: "1. Bhikkhuvibhaṅgo", "1.
+  Katthapaññattivāro" its `over`, "1. Pārājikakaṇḍaṃ" its title); a trailer inside the page is a centred line
+  (page 8, before §334); **the closing lines** (`pv_close`): after the page's last numbered paragraph, from its first
+  trailer, or from the line after its first centred line, whichever comes first — that centred line is the last
+  section's own closing line ("Pādukavaggo sattamo.", "Samuccayavāro niṭṭhito aṭṭhamo.", "Bhajativāro niṭṭhito
+  ekavīsatimo.", "Kathinatthāravaggo niṭṭhito cuddasamo.") and stays in its unit, as a rule's does on the Vibhaṅgas'
+  pages. Read page by page: 1 from "Pañcasattati sekhiyā niṭṭhitā." (the Sekhiya's summary verses and "Mahāvibhaṅge
+  katthapaññattivāro niṭṭhito."); 2 "Aṭṭhapaccayavārā niṭṭhitā." …; 3 "Aṭṭha paccayavārā niṭṭhitā." and the trailer;
+  4 the concluding verse "Samuṭṭhānañhi saṅkhepaṃ …" and the trailer; 5 "Samathabhedo niṭṭhito." and the summary
+  verse (the Antarapeyyāla has no trailer); 7 the Ekādasaka's summary verse, "Ekuttarikanayo.", its verse, the
+  trailer; 8 "Mahāvaggo niṭṭhito." …; 9 the summary verse after "Gāthāsaṅgaṇikaṃ." and the trailer; 16 the
+  fourteenth vagga's summary verse, the trailer, "Tesaṃ vaggānaṃ uddānaṃ" and its verse; 20 from the trailer
+  "Navasaṅgahavaggo niṭṭhito pañcamo." to "Parivārapāḷi niṭṭhitā."; the others from the chapter's trailer.
+- `bjt_vin.pv_page` (new): Buddha Jayanthi's book heading "පරිවාරපාළි" is of level 5; the two vibhaṅgas'
+  sixteen vāras ("මහාවිභඞ්ගො", "භික්ඛුනීවිභඞ්ගො"), the Samuṭṭhānasīsasaṅkhepa and the Antarapeyyāla stand under
+  headings of level 4, the vāras (numbered 1–16 in each vibhaṅga) and the other chapters of level 3 (the
+  Atthavasappakaraṇa one of its own, inside page 8), kaṇḍas and sections of level 2 and 1. A page runs from the
+  heading `bjt_plan` names ('from', 'level'; "2. කතාපත්තිවාරො" of level 3 stands twice, the first taken) to the next
+  page's; on pages 4–20 that heading is the page's own ('title'), on pages 1–3 it heads the first unit, as CST's
+  titles do. **In the Soḷasamahāvāra Buddha Jayanthi gives each vagga's closing line as a heading of level 1**
+  ("කඨිනවග්ගො පඨමො.", after the vagga's text): read as a centred line of the text (`pv_closer`), as CST's
+  "Kathinavaggo paṭhamo." is. The second volume's title page (after the Antarapeyyāla: "විනයපිටකෙ", "පරිවාරපාළි",
+  "දුතියො භාගො", the Namo line) is not shown. The closing entries begin where CST's do (`end_from` / `end_after`,
+  read page by page against `pv_close`). The headings of the two editions are not one to one (BJT has none for most
+  of the Soḷasamahāvāra's vaggas, CST none for BJT's "සමුට්ඨානස්සුද්දානං:"): `align_vin.match_heads` anchors where
+  they meet, as on the khandhaka pages. **The Parivāra's Sinhala has no footnote.**
+- `check_site`: `cst_chapter` for ('titles', …) pages (each title found in order in cstall from the chapter heading,
+  the first before it); `bjt_expected_pv` (a fresh reading of the page's entries from tipitaka.lk's files, the same
+  cuts and the closer rule written again).
+- `build_site.names`, `computed_lede` ("part one of three, cut at CST’s own titles"), `gen_text` (`titles` in the data).
+
+**Trial build of all 20 pages** (not committed: generated with every flagged row taken as read, then deleted). Every
+CST paragraph and every Buddha Jayanthi unit used once, in order, no row joined. `check_site` BAD 0 (118 pages);
+Playwright, pages 1, 2, 5, 8, 20 and the contents page at 1280 and 390 px: no horizontal overflow.
+`plant_test --pages=pv:1,pv:3,pv:5,pv:8,pv:20`: **50 of 50** planted errors caught (the bold plant exercised on page
+20; the footnote plant skipped on every page, the Parivāra's Sinhala having none; "two rows in the other order"
+skipped on page 8, which has three rows). After the trial files were removed: `check_site` BAD 0 (97 pages; the home
+page lists the Parivāra's 20 planned pages, unlinked), `plant_test` on bhi 1 (the default page): **11 of 11**.
+
+**The aligner's flags, to be read in the text runs** (* likeness below 0.8; the others an edge below 0.6): 1 §8*,
+21*, 22*, 53, 151*–156* (the Sekhiya's seven vaggas, where Buddha Jayanthi's vagga closing lines and numbering differ);
+2 §170, 176, 178, 189, 190; 3 §206, 207, 219, 222, 225, 227*, 232, 235, 238, 248; 8 §332*; 10 §349*, 350*; 17 §473*.
+Pages 4–7, 9, 11–16, 18–20 flag nothing (lowest likeness 0.81, lowest edge 0.65).
+
+**New source errors.** None.
+
+**For the owner.** The Parivāra has **20 pages**, not about 21: the Soḷasamahāvāra in three (above), the other
+seventeen chapters one each. Nothing to decide.
+
+**Next.** `pv`, text setup part 2: the commentary (`vin02a4`, `vin_text` for the Parivāra's pages).

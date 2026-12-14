@@ -102,9 +102,48 @@ BOOKS = {
              bjt_plan=[(1, None, {'kh': True}), (2, None, {'kh': True}), (3, None, {'kh': True, 'heads': (1, 1)}),
                        (3, None, {'kh': True, 'heads': (2, 2)}), (3, None, {'kh': True, 'heads': (3, 11)})]
                       + [(k, None, {'kh': True}) for k in range(4, 13)]),
-    # about 21 pages: a CST chapter each, the Soḷasamahāvāra divided at its own titles (settled at its text setup)
+    # 20 pages (text setup, 2026-12-14): the Soḷasamahāvāra in three at its own titles (1–2: "1. Bhikkhuvibhaṅgo" and
+    # the Katthapaññattivāra, §1–156, 9,252 words; 3–18: the bhikkhus' other seven vāras and the eight paccayavāras,
+    # §157–200, 6,083; 18–20: the Bhikkhunīvibhaṅga's, §201–256, 9,803), the other seventeen chapters a page each
+    # (the Antarapeyyāla with the Samathabheda, a title inside it)
     'pv': _b(6, 6, 'Parivāra', 'Parivārapāḷi', 'vin02m4',
-             ['vp-pv.json', 'vp-pv-2.json', 'vp-pv-5.json', 'vp-pv-14.json'], 21, cst_a='vin02a4'),
+             ['vp-pv.json', 'vp-pv-2.json', 'vp-pv-5.json', 'vp-pv-14.json'], 20, cst_a='vin02a4', parivara=True,
+             plan=[('titles', 1, 1, 2), ('titles', 1, 3, 17), ('titles', 1, 18, 20)]
+                  + [('chapter', k) for k in range(2, 19)],
+             # Buddha Jayanthi (read 2026-12-14): the book's heading "පරිවාරපාළි" of level 5; the two vibhaṅgas'
+             # sixteen vāras, the Samuṭṭhānasīsasaṅkhepa and the Antarapeyyāla under headings of level 4, the vāras
+             # and the other chapters of level 3 (the Atthavasappakaraṇa one of its own); a page is cut from the
+             # heading 'from' to the next page's (tools/bjt_vin.pv_page); 'title': that heading is the page's own
+             # (the chapter's), else it heads the first unit (the Soḷasamahāvāra's parts, as CST's titles do);
+             # 'end_from' / 'end_after': where the closing entries begin, as CST's do (tools/cst_vin.pv_close)
+             bjt_start=(5, 0),
+             bjt_plan=[(None, None, {'pv': True, 'from': 'මහාවිභඞ්ගො', 'level': 4, 'end_from': 'පඤ්චසත්තති සෙඛියා නිට්ඨිතා.'}),
+                       (None, None, {'pv': True, 'from': '2. කතාපත්තිවාරො', 'level': 3, 'nth': 1, 'of': 2, 'end_from': 'අට්ඨපච්චයවාරා නිට්ඨිතා.'}),
+                       (None, None, {'pv': True, 'from': 'භික්ඛුනීවිභඞ්ගො', 'level': 4, 'end_from': 'අට්ඨ පච්චයවාරා නිට්ඨිතා.'}),
+                       (None, None, {'pv': True, 'title': True, 'from': 'සමුට්ඨානසීසසඞ්ඛෙපො', 'level': 4,
+                                     'end_after': 'අනනුඤ්ඤාතසමුට්ඨානං නිට්ඨිතං.'}),
+                       (None, None, {'pv': True, 'title': True, 'from': 'අන්තරපෙය්යාලෙ', 'level': 4, 'end_from': 'සමථභෙදො නිට්ඨිතො.'}),
+                       (None, None, {'pv': True, 'title': True, 'from': 'ඛන්ධකපුච්ඡා', 'level': 3,
+                                     'end_from': 'ඛන්ධකපුච්ඡා නිට්ඨිතා පඨමා.'}),
+                       (None, None, {'pv': True, 'title': True, 'from': 'එකුත්තරිකං', 'level': 3, 'end_after': 'එකාදසකං නිට්ඨිතං.'}),
+                       (None, None, {'pv': True, 'title': True, 'from': 'උපොසථාදි පුච්ඡා විස්සජ්ජනා', 'level': 3,
+                                     'end_from': 'මහාවග්ගො නිට්ඨිතො.'}),
+                       (None, None, {'pv': True, 'title': True, 'from': 'ගාථාසඞ්ගණිකං', 'level': 3,
+                                     'end_from': 'ගාථාසඞ්ගණිකං නිට්ඨිතං.'}),
+                       (None, None, {'pv': True, 'title': True, 'from': 'අධිකරණභෙදො', 'level': 3, 'end_from': 'අධිකරණභෙදො නිට්ඨිතො.'}),
+                       (None, None, {'pv': True, 'title': True, 'from': 'අපරගාථාසඞ්ගණිකං', 'level': 3,
+                                     'end_from': 'අපරගාථාසඞ්ගණිකං නිට්ඨිතං.'}),
+                       (None, None, {'pv': True, 'title': True, 'from': 'චොදනාකණ්ඩො', 'level': 3, 'end_from': 'චොදනාකණ්ඩො නිට්ඨිතො.'}),
+                       (None, None, {'pv': True, 'title': True, 'from': 'චූළසඞ්ගාමො', 'level': 3, 'end_from': 'චූළසඞ්ගාමො නිට්ඨිතො.'}),
+                       (None, None, {'pv': True, 'title': True, 'from': 'මහාසඞ්ගාමො', 'level': 3, 'end_from': 'මහාසඞ්ගාමො නිට්ඨිතො.'}),
+                       (None, None, {'pv': True, 'title': True, 'from': 'කඨිනභෙදො', 'level': 3, 'end_from': 'කඨිනභෙදො නිට්ඨිතො.'}),
+                       (None, None, {'pv': True, 'title': True, 'from': 'උපාලි පඤ්චකං', 'level': 3,
+                                     'end_after': 'කඨිනත්ථාරවග්ගො චුද්දසමො.'}),
+                       (None, None, {'pv': True, 'title': True, 'from': 'සමුට්ඨානං', 'level': 3, 'end_from': 'සමුට්ඨානං නිට්ඨිතං.'}),
+                       (None, None, {'pv': True, 'title': True, 'from': 'දුතියගාථාසඞ්ගණිකං', 'level': 3,
+                                     'end_from': 'දුතියගාථාසඞ්ගණිකං නිට්ඨිතං.'}),
+                       (None, None, {'pv': True, 'title': True, 'from': 'සෙදමොචනගාථා', 'level': 3, 'end_from': 'සෙදමොචනගාථා නිට්ඨිතා.'}),
+                       (None, None, {'pv': True, 'title': True, 'from': 'පඤ්චවග්ගො', 'level': 3, 'end_from': 'නවසඞ්ගහවග්ගො පඤ්චමො.'})]),
 }
 ORDER = ['prj', 'pct', 'bhi', 'mv', 'cv', 'pv']                 # the canon's order, for the contents and home pages
 BUILD_ORDER = sorted(BOOKS, key=lambda k: BOOKS[k]['set'])      # bhi, pct, prj, cv, mv, pv

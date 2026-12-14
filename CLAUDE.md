@@ -603,6 +603,22 @@ below).
   15), the Pārājikapāḷi's one more row with dukkaṭa (44), the Bhikkhunīvibhaṅga's and
   Pācittiyapāḷi's unchanged. Independent review: one count wrong (Moggallāna inside “sāriputtamoggallānā”), wordings
   narrowed. Next: the Parivāra (`pv`), text setup.
+- **Parivāra (`pv`): text setup, part 1 done 2026-12-14** (autopilot): the book heading "Parivārapāḷi" confirmed in
+  `vin02m4` (eighteen chapters, §1–501). **20 pages** (`books.py` `plan`, `parivara=True`): the Soḷasamahāvāra in three
+  at its own titles (`('titles', 1, a, b)`, counting "1. Bhikkhuvibhaṅgo", which stands before the chapter heading, as
+  the first): titles 1–2 (the bhikkhus' Katthapaññattivāra, §1–156, 9,128 words), 3–17 (their other seven vāras and
+  eight paccayavāras, §157–200, 5,947), 18–20 (the Bhikkhunīvibhaṅga's, §201–256, 9,750); the other seventeen chapters a
+  page each (the Antarapeyyāla with its title "Samathabhedo"); pages 1, 3, 16 above 8,000 words. Read as khandhaka
+  pages (`cst_vin._kh_units`: titles are headings, up to three in a row; a trailer inside the page a centred line; the
+  closing lines by `pv_close`: after the last numbered paragraph, from its first trailer or the line after its first
+  centred line, the last section's own closing line staying in its unit). Buddha Jayanthi (`bjt_vin.pv_page`): book
+  heading level 5, the vibhaṅgas and two chapters level 4, vāras and chapters level 3; a page from the heading
+  `bjt_plan` names to the next page's ('title' where it is the page's own); the Soḷasamahāvāra's vagga closing lines are
+  headings of level 1, read as centred lines (`pv_closer`); the second volume's title page not shown; closing entries
+  from `end_from` / `end_after`; **no footnote in the book's Sinhala**. `check_site` (`cst_chapter` 'titles',
+  `bjt_expected_pv`). A trial build of all 20 pages (not committed) gave `check_site` BAD 0, `plant_test` 50 of 50 on
+  pages 1, 3, 5, 8, 20, no overflow; the built books' data unchanged. The aligner's flags (pages 1, 2, 3, 8, 10, 17) are
+  listed in `AUTOPILOT_LOG.md`, to be read in the text runs. Next: text setup part 2, the commentary (`vin02a4`).
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -776,5 +792,5 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
    Mahāvagga: 12 pages, 144 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
    all 12 pages with guides and maps (finished 2026-12-08); the Pārājikapāḷi (`prj`) is finished (2026-12-09); the Cūḷavagga (`cv`) is finished (2026-12-09); the
-   Mahāvagga (`mv`) is finished (2026-12-14); next the Parivāra (`pv`), text setup.
+   Mahāvagga (`mv`) is finished (2026-12-14); the Parivāra (`pv`): text setup part 1 done (2026-12-14), next its part 2 (the commentary).
 3. Source errors waiting: CST-001–238, TLK-001–009.

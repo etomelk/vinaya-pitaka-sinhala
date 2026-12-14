@@ -77,7 +77,7 @@ def generate(book, n, bjt_dir):
             'plk_file': None, 'bjt_file': bt['file'], 'bjt_pali_title': bt['pali_title'], 'bjt_si_title': bt['si_title'],
             'bjt_page': bt['page'],
             **({'cst_group': ch['group'], 'bjt_group_si': bt['group_si']} if 'group' in ch else {}),
-            **({k: ch[k] for k in ('khandhaka', 'part', 'heads') if k in ch}), 'rows': out_rows,
+            **({k: ch[k] for k in ('khandhaka', 'part', 'heads', 'titles') if k in ch}), 'rows': out_rows,
             'end': {'pali': [t for _, t in ch['close']], 'apz': [],
                     'bjt': [{'type': e['type'], 'text': e['text']} for e in bt['end']['si']],
                     'bjt_notes': [f for e in bt['end']['si'] for f in e['notes']]},
