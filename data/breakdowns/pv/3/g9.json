@@ -1,0 +1,292 @@
+{
+ "id": "3-g9",
+ "book": "pv",
+ "page": 3,
+ "section": "g9",
+ "paras": [
+  "227",
+  "227"
+ ],
+ "title": "5. Pāṭidesanīyakaṇḍaṃ",
+ "titleEnglish": "The eight pāṭidesanīyas",
+ "reviewed": true,
+ "mainIdea": "The questions are put to the bhikkhunīs’ eight pāṭidesanīyas (§227), each on eating, having asked for it, one of eight foods: ghee, oil, honey, molasses, fish, meat, milk and curd. All eight answers are the same but for the food: laid down at Sāvatthī, concerning the chabbaggiyā bhikkhunīs, who asked for that food and ate it; one laying down and one supplementary laying down; four origins. The four origins are written out only for the last, curd; the rest is in short (…pe…). The text closes the eight pāṭidesanīyas with their summary verse, says that the training rules given in full in the Bhikkhuvibhaṅga are given in short in the Bhikkhunīvibhaṅga, and closes the first section, the Katthapaññattivāra.",
+ "items": [
+  {
+   "text": "Eating ghee, having asked for it: Sāvatthī, the chabbaggiyā bhikkhunīs, who asked for ghee and ate it. One laying down and one supplementary laying down; four origins.",
+   "pali": "Chabbaggiyā bhikkhuniyo sappiṃ viññāpetvā bhuñjiṃsu",
+   "paras": "227"
+  },
+  {
+   "text": "The same answer for oil, honey, molasses, fish, meat and milk, each asked for and eaten by the chabbaggiyā bhikkhunīs: Sāvatthī; one laying down and one supplementary laying down; four origins.",
+   "pali": "Khīraṃ viññāpetvā bhuñjantiyā pāṭidesanīyaṃ",
+   "paras": "227"
+  },
+  {
+   "text": "Eating curd, having asked for it: the same answer, with the four origins written out: from body, not speech or mind; from body and speech, not mind; from body and mind, not speech; from body, speech and mind.",
+   "pali": "siyā kāyato ca vācato ca cittato ca samuṭṭhāti",
+   "paras": "227"
+  },
+  {
+   "text": "The close: “The eight pāṭidesanīyas are finished,” and the summary verse naming the eight foods, which ends “the eight pāṭidesanīyas, taught by the Buddha himself.”",
+   "pali": "Pāṭidesanīyā aṭṭha, sayaṃ buddhena",
+   "paras": "227"
+  },
+  {
+   "text": "Then: “The training rules that were given in full in the Bhikkhuvibhaṅga are given in short in the Bhikkhunīvibhaṅga,” and “The Katthapaññattivāra, the first, is finished.”",
+   "pali": "Ye sikkhāpadā bhikkhuvibhaṅge vitthāritā te saṃkhittā bhikkhunivibhaṅge",
+   "paras": "227"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Where laid down",
+   "Concerning whom",
+   "Laying down",
+   "Origins"
+  ],
+  "rows": [
+   {
+    "label": "ghee",
+    "cells": [
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "the chabbaggiyā bhikkhunīs",
+      "pali": "Chabbaggiyā bhikkhuniyo ārabbha"
+     },
+     {
+      "text": "one, one supplementary",
+      "pali": "Ekā paññatti, ekā anupaññatti"
+     },
+     {
+      "text": "four",
+      "pali": "catūhi samuṭṭhānehi samuṭṭhāti"
+     }
+    ]
+   },
+   {
+    "label": "oil",
+    "cells": [
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "the chabbaggiyā bhikkhunīs",
+      "pali": "Chabbaggiyā bhikkhuniyo ārabbha"
+     },
+     {
+      "text": "one, one supplementary",
+      "pali": "Ekā paññatti, ekā anupaññatti"
+     },
+     {
+      "text": "four",
+      "pali": "catūhi samuṭṭhānehi samuṭṭhāti"
+     }
+    ]
+   },
+   {
+    "label": "honey",
+    "cells": [
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "the chabbaggiyā bhikkhunīs",
+      "pali": "Chabbaggiyā bhikkhuniyo ārabbha"
+     },
+     {
+      "text": "one, one supplementary",
+      "pali": "Ekā paññatti, ekā anupaññatti"
+     },
+     {
+      "text": "four",
+      "pali": "catūhi samuṭṭhānehi samuṭṭhāti"
+     }
+    ]
+   },
+   {
+    "label": "molasses",
+    "cells": [
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "the chabbaggiyā bhikkhunīs",
+      "pali": "Chabbaggiyā bhikkhuniyo ārabbha"
+     },
+     {
+      "text": "one, one supplementary",
+      "pali": "Ekā paññatti, ekā anupaññatti"
+     },
+     {
+      "text": "four",
+      "pali": "catūhi samuṭṭhānehi samuṭṭhāti"
+     }
+    ]
+   },
+   {
+    "label": "fish",
+    "cells": [
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "the chabbaggiyā bhikkhunīs",
+      "pali": "Chabbaggiyā bhikkhuniyo ārabbha"
+     },
+     {
+      "text": "one, one supplementary",
+      "pali": "Ekā paññatti, ekā anupaññatti"
+     },
+     {
+      "text": "four",
+      "pali": "catūhi samuṭṭhānehi samuṭṭhāti"
+     }
+    ]
+   },
+   {
+    "label": "meat",
+    "cells": [
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "the chabbaggiyā bhikkhunīs",
+      "pali": "Chabbaggiyā bhikkhuniyo ārabbha"
+     },
+     {
+      "text": "one, one supplementary",
+      "pali": "Ekā paññatti, ekā anupaññatti"
+     },
+     {
+      "text": "four",
+      "pali": "catūhi samuṭṭhānehi samuṭṭhāti"
+     }
+    ]
+   },
+   {
+    "label": "milk",
+    "cells": [
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "the chabbaggiyā bhikkhunīs",
+      "pali": "Chabbaggiyā bhikkhuniyo ārabbha"
+     },
+     {
+      "text": "one, one supplementary",
+      "pali": "Ekā paññatti, ekā anupaññatti"
+     },
+     {
+      "text": "four",
+      "pali": "catūhi samuṭṭhānehi samuṭṭhāti"
+     }
+    ]
+   },
+   {
+    "label": "curd",
+    "cells": [
+     {
+      "text": "Sāvatthī",
+      "pali": "Sāvatthiyaṃ paññattaṃ"
+     },
+     {
+      "text": "the chabbaggiyā bhikkhunīs",
+      "pali": "Chabbaggiyā bhikkhuniyo ārabbha"
+     },
+     {
+      "text": "one, one supplementary",
+      "pali": "Ekā paññatti, ekā anupaññatti"
+     },
+     {
+      "text": "four, written out",
+      "pali": "catūhi samuṭṭhānehi samuṭṭhāti"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Eight foods",
+   "text": "Ghee, oil, honey, molasses, fish, meat, milk, curd, each asked for and eaten (§227).",
+   "pali": "viññāpetvāna bhikkhunī"
+  },
+  {
+   "step": "One answer",
+   "text": "Sāvatthī; the chabbaggiyā bhikkhunīs; one laying down and one supplementary.",
+   "pali": "Ekā paññatti, ekā anupaññatti"
+  },
+  {
+   "step": "Four origins",
+   "text": "Given in short, then written out for the last rule (§227).",
+   "pali": "catūhi samuṭṭhānehi samuṭṭhāti"
+  },
+  {
+   "step": "The close",
+   "text": "The eight pāṭidesanīyas finished, with their summary verse; the rules given in full for bhikkhus are in short here; the first section ends (§227).",
+   "pali": "Katthapaññattivāro niṭṭhito paṭhamo"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "pāṭidesanīya",
+   "meaning": "(an offence) to be acknowledged"
+  },
+  {
+   "pali": "viññāpetvā",
+   "meaning": "having asked for"
+  },
+  {
+   "pali": "sappi",
+   "meaning": "ghee"
+  },
+  {
+   "pali": "tela",
+   "meaning": "oil"
+  },
+  {
+   "pali": "madhu",
+   "meaning": "honey"
+  },
+  {
+   "pali": "phāṇita",
+   "meaning": "molasses; sugar treacle"
+  },
+  {
+   "pali": "dadhi",
+   "meaning": "curd"
+  },
+  {
+   "pali": "anupaññatti",
+   "meaning": "supplementary laying down (of a rule)"
+  },
+  {
+   "pali": "sikkhāpada",
+   "meaning": "training rule"
+  },
+  {
+   "pali": "vitthārita",
+   "meaning": "given in full; expanded"
+  },
+  {
+   "pali": "saṃkhitta",
+   "meaning": "given in short; abridged"
+  },
+  {
+   "pali": "bhikkhunivibhaṅga",
+   "meaning": "the analysis of the bhikkhunīs’ training rules"
+  }
+ ],
+ "inShort": "The eight pāṭidesanīyas, all on eating a food one has asked for: each laid down at Sāvatthī concerning the chabbaggiyā bhikkhunīs, with one supplementary laying down and four origins; then the close of the first section."
+}

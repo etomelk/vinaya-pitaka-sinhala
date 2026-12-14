@@ -4195,3 +4195,46 @@ found in the XML: not logged.
 **For the owner.** Nothing to decide.
 
 **Next.** `pv`, guides, part 2: pages 3–4 (18 guides); then page 5–6 (14), 7–10 (15), and so on.
+
+## 2026-12-14 — Parivāra (`pv`): guides, part 2 (pages 3–4)
+
+**Sources.** `bash tools/setup.sh --dpd`: tipitaka-xml 5cca802 (a new upstream commit), tipitaka.lk aa811db,
+pitaka.lk-archive 59271ad; the text data of bhi, pct, prj, cv, mv and pv regenerated: **no change**.
+
+**Built.** 18 guides: page 3 g1–g17 (the bhikkhunīs' sixteen vāras, §201–256: the Katthapaññattivāra rule by rule,
+the Katāpattivāra, the Vipatti- to Samuccayavāra and the paccayavāras), page 4 g (the Samuṭṭhānasīsasaṅkhepa,
+§257–270: the opening verses and the thirteen mnemonic lists, each with the count and origins its verse states).
+Drafted by six agents from a Parivāra brief (scratchpad: the bhikkhus' guides on pages 1–2 as the models, the
+Bhikkhunīvibhaṅga's guides for the bhikkhunī rules' terms, nothing filled in where the text is in short, stated counts
+as stated) and reviewed by four fresh ones (`docs/REVIEW_BRIEF.md`; every count recounted and found right; about 25
+changes). Page 4's guide is titled by CST's first heading on the page, “Samuṭṭhānassuddānaṃ” (as `checkfile` requires),
+its English “The thirteen heads of origination”.
+Reviewers' changes in short: kāyapaṭibaddhaṃ gahaṇaṃ sādiyati “consents to a hold on something connected to the body”
+(3 g10, g14); the bodily-contact offences of §249 marked as a bhikkhu's where the Pāli says so (g16); g17 no longer says
+what the text “counts”; “concealing while in doubt” without an object (g10); abhinisīdati “sitting down”, not lying
+(g11); pavāritā left in Pāli as in the Bhikkhunīvibhaṅga's guide (g12); “the fifth pārājika”, not “their first own”
+(g1); a rule with supplementary layings down still has its one laying down (g6); khādanīya/bhojanīya “non-staple or
+staple food” (g6); g7's mainIdea covers who may ordain and when, “no supplementary laying down is named”; page 4 the
+verse words given “among others”, “maidens” for kumāribhūtā, the last three heads “the only rule the verse names”
+(no number stated). The `readings` that say what “kathinake”, “eḷakalomake”, “padasodhamme”, “paṭhamapārājike” point
+to (3 g3–g8) were checked against page 1 (the extra robe beyond ten days, carrying rams' wool beyond three yojanas,
+teaching word by word, the first pārājika: the rules whose origins page 1 writes out) and narrowed; “padasodhamma”
+dropped where the unit does not use it.
+Read by the lead and settled: g10's `readings` (the eighth pārājika act as a meeting by arrangement) removed, as it
+comes from the Bhikkhunīvibhaṅga, not this text; the drafters' and reviewers' flagged spellings read in the XML (below).
+Left doubtful: page 4 §266 “Rattichannañca okāsaṃ” as three items (the verse's “byūha the seventh” works out so; said
+as given), §264 “Padaññatra” not rendered, §269–270 “akataṃ” not construed; 3 g15 “four recitations” as printed in
+§247 (the bhikkhus' parallel has five; given as printed, nothing said).
+
+**Checks.** Every file `bd_vin.py checkfile` ok; `bd_vin.py check` 0 problems. `check_site` BAD 0 (118 pages).
+`plant_test --pages=pv:3,pv:4`: **20 of 20** caught. Playwright, page 3 with every guide open at 1280 and 390 px: no
+horizontal overflow.
+
+**New source errors** (each counted in the XML, `vin02m4`; words cut short at a page-break mark, as CST-249ff.):
+CST-260 (§203 “nevattanā paṭicodesi <pb/> gaṇassa”, the “na” lost; printed “na gaṇassa” later in the book), CST-261
+(§226 “Sikkhamānā <pb/> ummaddāpentiyā” for “Sikkhamānāya”), CST-262 (§241–255 “Avassutā <pb/> bhikkhuniyā” four times
+in the questions, “Avassutāya” in the answers). Not logged: §227 “Chabbaggiyā bhikkhuniyo. Maṃsaṃ” (punctuation only).
+
+**For the owner.** Nothing to decide.
+
+**Next.** `pv`, guides, part 3: pages 5–6 (14 guides); then 7–10 (15), and so on.

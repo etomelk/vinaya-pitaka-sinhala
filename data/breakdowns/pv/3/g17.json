@@ -1,0 +1,85 @@
+{
+ "id": "3-g17",
+ "book": "pv",
+ "page": 3,
+ "section": "g17",
+ "paras": ["251", "256"],
+ "title": "3. Vipattivāro",
+ "titleEnglish": "Because of: failures, classes, origins, legal issues and settlements, and all together",
+ "reviewed": true,
+ "mainIdea": "The third to eighth sections “because of” the act, for the bhikkhunīs: of the offences one falls into because of each act, which failures (§251), which classes of offence (§252), which origins (§253), which legal issue (§254), which settlements (§255), and then all together with the offences counted (§256). As in §241–246, each is printed in full only for consenting to bodily contact and for asking for curd and eating it, the rules between in short (…pe…). Because of bodily contact the offences fall into five classes (§252), not three as in §242, matching the five offences listed in §249 and again in §256.",
+ "items": [
+  {
+   "text": "Failures: because of consenting to bodily contact, two of the four, either failure in virtue or failure in conduct; because of the curd rule, one, failure in conduct.",
+   "pali": "siyā sīlavipattiṃ, siyā ācāravipattiṃ",
+   "paras": "251"
+  },
+  {
+   "text": "Classes: because of bodily contact, five of the seven classes of offence: pārājika, saṅghādisesa, thullaccaya, pācittiya or dukkaṭa; because of the curd rule, two, the class of pāṭidesanīya or of dukkaṭa.",
+   "pali": "siyā pārājikāpattikkhandhena, siyā saṅghādisesāpattikkhandhena, siyā thullaccayāpattikkhandhena, siyā pācittiyāpattikkhandhena, siyā dukkaṭāpattikkhandhena",
+   "paras": "252"
+  },
+  {
+   "text": "Origins: because of bodily contact, one of the six, from body and from mind, not from speech; because of the curd rule, four: from body, not from speech or mind; from body and speech, not from mind; from body and mind, not from speech; from body, speech and mind.",
+   "pali": "catūhi samuṭṭhānehi samuṭṭhanti",
+   "paras": "253"
+  },
+  {
+   "text": "Legal issues: for both, of the four legal issues, the legal issue of offences.",
+   "pali": "catunnaṃ adhikaraṇānaṃ – āpattādhikaraṇaṃ",
+   "paras": "254"
+  },
+  {
+   "text": "Settlements: for both, three of the seven: either settlement in the presence and acting on acknowledgment, or settlement in the presence and covering over with grass.",
+   "pali": "siyā sammukhāvinayena ca paṭiññātakaraṇena ca, siyā sammukhāvinayena ca tiṇavatthārakena ca",
+   "paras": "255"
+  },
+  {
+   "text": "All together: because of consenting to bodily contact one falls into five offences: a lustful bhikkhunī consents to a lustful man's taking hold below the collarbone and above the knees, a pārājika; a bhikkhu touches a body with his body, a saṅghādisesa; with his body something connected to a body, a thullaccaya; with something connected to the body something connected to a body, a dukkaṭa; in tickling with the fingers, a pācittiya. The five questions are then answered at once: two failures, five classes, one origin (body and mind), the legal issue of offences, three settlements.",
+   "pali": "Kāyasaṃsaggaṃ sādiyanapaccayā pañca āpattiyo āpajjati",
+   "paras": "256"
+  },
+  {
+   "text": "Because of the curd rule one falls into two offences: she accepts it thinking “I will eat”, a dukkaṭa; at each swallowing, a pāṭidesanīya. Then all at once: failure in conduct, two classes, four origins, the legal issue of offences, three settlements. “The Samuccayavāra, the eighth, is finished.”",
+   "pali": "Samuccayavāro niṭṭhito aṭṭhamo",
+   "paras": "256"
+  }
+ ],
+ "compare": {
+  "columns": ["Question", "Because of bodily contact", "Because of the curd rule"],
+  "rows": [
+   {"label": "failures (§251)", "cells": [{"text": "of the four"}, {"text": "two: virtue or conduct", "pali": "dve vipattiyo bhajanti"}, {"text": "one: conduct", "pali": "ekaṃ vipattiṃ bhajanti – ācāravipattiṃ"}]},
+   {"label": "classes (§252)", "cells": [{"text": "of the seven"}, {"text": "five: pārājika, saṅghādisesa, thullaccaya, pācittiya, dukkaṭa", "pali": "pañcahi āpattikkhandhehi saṅgahitā"}, {"text": "two: pāṭidesanīya, dukkaṭa", "pali": "dvīhi āpattikkhandhehi saṅgahitā"}]},
+   {"label": "origins (§253)", "cells": [{"text": "of the six"}, {"text": "one: body and mind", "pali": "ekena samuṭṭhānena samuṭṭhanti"}, {"text": "four", "pali": "catūhi samuṭṭhānehi samuṭṭhanti"}]},
+   {"label": "legal issue (§254)", "cells": [{"text": "of the four"}, {"text": "legal issue of offences", "pali": "āpattādhikaraṇaṃ"}, {"text": "legal issue of offences", "pali": "āpattādhikaraṇaṃ"}]},
+   {"label": "settlements (§255)", "cells": [{"text": "of the seven"}, {"text": "three", "pali": "tīhi samathehi sammanti"}, {"text": "three", "pali": "tīhi samathehi sammanti"}]},
+   {"label": "offences (§256)", "cells": [{"text": "how many?"}, {"text": "five", "pali": "pañca āpattiyo āpajjati"}, {"text": "two: dukkaṭa, pāṭidesanīya", "pali": "dve āpattiyo āpajjati"}]}
+  ]
+ },
+ "flow": [
+  {"step": "Failure", "text": "Which of the four failures? (§251)", "pali": "Vipattivāro niṭṭhito tatiyo"},
+  {"step": "Class", "text": "Which of the seven classes? Five for bodily contact (§252).", "pali": "pañcahi āpattikkhandhehi saṅgahitā"},
+  {"step": "Origin", "text": "Which of the six origins? Four for the curd rule (§253).", "pali": "Samuṭṭhānavāro niṭṭhito pañcamo"},
+  {"step": "Legal issue", "text": "Which of the four legal issues? (§254)", "pali": "Adhikaraṇavāro niṭṭhito chaṭṭho"},
+  {"step": "Settlement", "text": "Which of the seven settlements? (§255)", "pali": "Samathavāro niṭṭhito sattamo"},
+  {"step": "All together", "text": "The offences counted and all five questions at once (§256).", "pali": "Samuccayavāro niṭṭhito aṭṭhamo"}
+ ],
+ "glossary": [
+  {"pali": "vipatti", "meaning": "failure"},
+  {"pali": "sīlavipatti", "meaning": "failure in virtue"},
+  {"pali": "ācāravipatti", "meaning": "failure in conduct"},
+  {"pali": "āpattikkhandha", "meaning": "class of offence"},
+  {"pali": "saṅghādisesāpattikkhandha", "meaning": "class of saṅghādisesa offences"},
+  {"pali": "pācittiyāpattikkhandha", "meaning": "class of pācittiya offences"},
+  {"pali": "pāṭidesanīyāpattikkhandha", "meaning": "class of pāṭidesanīya offences"},
+  {"pali": "āpattisamuṭṭhāna", "meaning": "origin of an offence"},
+  {"pali": "āpattādhikaraṇa", "meaning": "legal issue of offences"},
+  {"pali": "sammukhāvinaya", "meaning": "settlement in the presence"},
+  {"pali": "paṭiññātakaraṇa", "meaning": "acting on acknowledgment"},
+  {"pali": "tiṇavatthāraka", "meaning": "covering over with grass"},
+  {"pali": "aṅgulipatodaka", "meaning": "tickling with the fingers"},
+  {"pali": "dadhi", "meaning": "curd; sour milk"},
+  {"pali": "samuccayavāra", "meaning": "section on all together"}
+ ],
+ "inShort": "The offences one falls into “because of” each act are classed by failure, class, origin, legal issue and settlement, and then all at once. Because of bodily contact there are five offences in five classes, two failures, one origin and three settlements; because of the curd rule two offences (dukkaṭa, pāṭidesanīya), failure in conduct, four origins and three settlements."
+}

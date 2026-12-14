@@ -4402,6 +4402,57 @@
    "status": "waiting",
    "found": "2026-12-14",
    "reported": null
+  },
+  {
+   "id": "CST-260",
+   "book": "pv",
+   "cst": "203",
+   "file": "vin02m4.mul.xml",
+   "where": "Parivāra, Soḷasamahāvāra §203, the sixth bhikkhunī pārājika's case (page 3)",
+   "given": "nevattanā paṭicodesi <pb ed=\"M\" n=\"0.0099\" /> gaṇassa ārocesi",
+   "expected": "“nevattanā paṭicodesi na gaṇassa ārocesi”, as in the same case later in the book; the “na” is lost where a page-break mark stands.",
+   "note": "Shown as given; the guides do not remark on it.",
+   "check": {
+    "text": "nevattanā paṭicodesi <pb ed=\"M\" n=\"0.0099\" /> gaṇassa",
+    "count": 1
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-261",
+   "book": "pv",
+   "cst": "226",
+   "file": "vin02m4.mul.xml",
+   "where": "Parivāra, Soḷasamahāvāra §226, the Chattupāhanavagga's rubbing rules (page 3)",
+   "given": "Sikkhamānā <pb ed=\"P\" n=\"5.0070\" /> ummaddāpentiyā",
+   "expected": "“Sikkhamānāya ummaddāpentiyā”, as the case and the neighbouring rules (“Gihiniyā ummaddāpentiyā”); the ending is cut short at a page-break mark.",
+   "note": "Shown as given; the guides do not remark on it.",
+   "check": {
+    "text": "Sikkhamānā <pb ed=\"P\" n=\"5.0070\" /> ummaddāpentiyā",
+    "count": 1
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-262",
+   "book": "pv",
+   "cst": "241",
+   "file": "vin02m4.mul.xml",
+   "where": "Parivāra, Soḷasamahāvāra §241–255, the questions on bodily contact (page 3)",
+   "given": "Avassutā <pb …/> bhikkhuniyā (in the questions)",
+   "expected": "“Avassutāya bhikkhuniyā”, as the answers print it; the ending is cut short at a page-break mark four times (the check text counts five places with a page-break mark after “Avassutā”: the fifth is the nominative “Avassutā … bhikkhunī”, right).",
+   "note": "Shown as given; the guides do not remark on it.",
+   "check": {
+    "text": "Avassutā <pb ed=",
+    "count": 5
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
   }
  ]
 }

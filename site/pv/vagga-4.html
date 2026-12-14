@@ -245,6 +245,59 @@ body.bd-off .bdd{display:none}
 
 .pane.bjt{display:block}.joinnote.bjt{display:block}
 h1,.sub{overflow-wrap:anywhere}
+
+h2.sec .bd-chip{font-size:11px;padding:4px 10px;min-height:26px;font-weight:400}
+.bd-chip{margin-left:auto;align-self:center;font-family:var(--f-latin);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);background:var(--surface);border:1px solid var(--accent);border-radius:999px;padding:5px 12px;min-height:30px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.bd-chip:hover{background:var(--accent-soft)}
+.bd-chip span{font:inherit;color:inherit;letter-spacing:inherit}
+.bd-chip .bd-arr::before{content:"▾"}
+.bd-chip[aria-expanded="true"] .bd-arr::before{content:"▴"}
+.bd{width:100%;box-sizing:border-box;margin:16px 0 4px;padding:22px 26px 14px;background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:0 4px 4px 0;font-family:var(--f-latin);color:var(--ink);font-size:16px;line-height:1.6}
+.bd[hidden]{display:none}
+.bd-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin-bottom:6px}
+.bd-kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.bd-title{font-size:20px;font-weight:600}
+.bd-draft{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8A5E08;background:var(--gold-soft);border:1px solid var(--gold);border-radius:999px;padding:0 9px}
+.bd h4{margin:18px 0 6px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:500}
+.bd h5{margin:0 0 6px;font-size:15px;font-weight:600;color:var(--accent)}
+.bd .bd-p,.bd-short p{margin:0}
+.bd-pali{font-family:var(--f-si);color:var(--muted);overflow-wrap:anywhere;display:inline-block;max-width:100%}
+.bd-items,.bd-readings{list-style:none;margin:0;padding:0}
+.bd-items li{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:0 10px;align-items:baseline;padding:4px 0;border-bottom:1px dotted var(--rule)}
+.bd-items li:last-child{border-bottom:0}
+.bd-n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.bd-n a{color:var(--accent);text-decoration:none;font-weight:600}
+.bd-n a:hover{text-decoration:underline}
+.bd-body{min-width:0}
+.bd-items .bd-t{margin-right:4px}
+.bd-flow{margin:0;padding-left:1.4em}
+.bd-flow li{padding:3px 0}
+.bd-flow li b{font-weight:600;margin-right:8px}
+.bd-flow .bd-t{margin-right:6px}
+.bd-gloss{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 32px}
+/* a meaning always starts in the meanings column: beside its key word when the word fits the word column, otherwise
+   on the next line (hanging indent). The script marks a row "wrap" when its word is wider than the column, measured on
+   the reader's screen (owner, 2026-10-25); a word breaks only if wider than the panel */
+.bd-gloss div{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;padding:3px 0 3px calc(7em + 10px);border-bottom:1px dotted var(--rule)}
+.bd-gloss dt{flex:0 0 auto;min-width:7em;max-width:calc(100% + 7em + 10px);margin-left:calc(-7em - 10px);overflow-wrap:anywhere;font-weight:600}
+.bd-gloss dd{flex:1 1 9em;margin:0;color:var(--muted)}
+.bd-gloss div.wrap dd{flex-basis:100%}
+.bd-short{background:var(--bg);border:1px solid var(--rule);border-radius:4px;padding:12px 16px}
+.bd-readings li{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;padding:3px 0}
+.bd .xb-type{font-family:var(--f-latin);font-size:12px;letter-spacing:.1em;text-transform:uppercase;border:1px solid currentColor;border-radius:999px;padding:0 8px}
+.bd .xb-reading{color:var(--accent)}
+.bd-cmp{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:0 20px}
+.bd-col{display:grid;grid-template-rows:subgrid;grid-row:span var(--r)}
+.bd-cell{padding:6px 0;border-top:1px dotted var(--rule)}
+.bd-cell .bd-lab{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+.bd-cell.bd-hl{color:var(--good)}
+.bd-cell.bd-hl .bd-t{font-weight:600}
+.bd-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;margin:18px 0 0;padding-top:10px;border-top:1px solid var(--rule);font-size:13px;font-style:italic;color:var(--faint)}
+.bd-close{font-family:var(--f-latin);font-style:normal;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);background:none;border:1px solid var(--rule);border-radius:999px;padding:4px 12px;min-height:30px;cursor:pointer}
+.bd-close:hover{border-color:var(--accent)}
+.row .bdwrap{grid-column:1 / -1}
+body.bd-off .bd-chip,body.bd-off .bd{display:none}
+@media (max-width:480px){.bd-en{display:none}.bd{padding:16px 14px 10px}.bd-items li{grid-template-columns:4.4em minmax(0,1fr)}.bd-gloss{grid-template-columns:1fr}.bd-cmp{display:block}.bd-col{display:block;margin-top:14px;padding:10px 14px;background:var(--bg);border:1px solid var(--rule);border-radius:4px}}
 </style>
 <style id="ux-nav">
 .site-bar .srch{gap:6px}
@@ -308,13 +361,99 @@ h1,.sub{overflow-wrap:anywhere}
     <p class="lede">Opening verses say that all formations are impermanent, the conditioned suffering and not-self, and Nibbāna and designation not-self; that Buddhas arise and teach, the Sakyan sage the three Piṭakas; that the true Dhamma goes on if the Vinaya stands, so one who loves the Dhamma should train in the Parivāra (§257). For the rules laid down in the two Vibhaṅgas and recited at the uposatha they name thirteen heads of origination (§257). Under each head a verse lists the rules that originate like the head rule and says from which of body, speech and mind: the first pārājika, seventy-six by the verse’s count, the sekhiyas among them (§258); the second pārājika, seventy (§259); sañcaritta, fifty (§260); samanubhāsanā, thirty-seven (§261); kathina, twenty-nine (§262); eḷakaloma, forty-four (§263); padasodhamma, seven (§264); addhāna, fifteen (§265); theyyasattha, seven (§266); dhammadesanā, eleven (§267); and bhūtārocana, corivuṭṭhāpana and ananuññāta, each one rule (§268–270).</p>
   </div>
   <nav class="tools" aria-label="Page">
-    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button>
+    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button><button type="button" id="bd-toggle" data-on="true">Hide English guides</button>
   </nav>
   <nav aria-label="Sections on this page"><ol class="rules"><li><a href="#p257"><i>§257</i><span lang="pi">සමුට්ඨානස්සුද්දානං</span></a></li><li><a href="#p257"><i>§257</i><span lang="pi">තෙරසසමුට්ඨානං</span></a></li><li><a href="#p258"><i>§258</i><span lang="pi">1. පඨමපාරාජිකසමුට්ඨානං</span></a></li><li><a href="#p259"><i>§259</i><span lang="pi">2. දුතියපාරාජිකසමුට්ඨානං</span></a></li><li><a href="#p260"><i>§260</i><span lang="pi">3. සඤ්චරිත්තසමුට්ඨානං</span></a></li><li><a href="#p261"><i>§261</i><span lang="pi">4. සමනුභාසනාසමුට්ඨානං</span></a></li><li><a href="#p262"><i>§262</i><span lang="pi">5. කථිනසමුට්ඨානං</span></a></li><li><a href="#p263"><i>§263</i><span lang="pi">6. එළකලොමසමුට්ඨානං</span></a></li><li><a href="#p264"><i>§264</i><span lang="pi">7. පදසොධම්මසමුට්ඨානං</span></a></li><li><a href="#p265"><i>§265</i><span lang="pi">8. අද්ධානසමුට්ඨානං</span></a></li><li><a href="#p266"><i>§266</i><span lang="pi">9. ථෙය්‍යසත්ථසමුට්ඨානං</span></a></li><li><a href="#p267"><i>§267</i><span lang="pi">10. ධම්මදෙසනාසමුට්ඨානං</span></a></li><li><a href="#p268"><i>§268</i><span lang="pi">11. භූතාරොචනසමුට්ඨානං</span></a></li><li><a href="#p269"><i>§269</i><span lang="pi">12. චොරිවුට්ඨාපනසමුට්ඨානං</span></a></li><li><a href="#p270"><i>§270</i><span lang="pi">13. අනනුඤ්ඤාතසමුට්ඨානං</span></a></li></ol></nav>
 </header>
 
 <div class="textlist" id="text">
 <!-- BEGIN TEXT -->
+<p class="bd0"><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">The thirteen heads of origination</strong></div>
+<h4>The main idea</h4><p class="bd-p">The page is in verse. Opening verses (§257) say that all formations are impermanent, the conditioned suffering and not-self, and Nibbāna and designation not-self; that Buddhas arise after fulfilling the perfections and teach the true Dhamma, the Sakyan sage the three Piṭakas; that the true Dhamma goes on if the Vinaya stands; and that one who loves the Dhamma should train in the Parivāra. Then, for what is laid down in the two Vibhaṅgas and recited at the uposatha, they name thirteen methods of origination, in each of which the rules that are alike are seen. Each of the thirteen sections that follow (§258–270) names, in short words, the training rules that originate like one head rule, states from which of body, speech and mind they arise, often states how many they are, and closes “… samuṭṭhānaṃ niṭṭhitaṃ”.</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p257">§257</a></span><span class="bd-body"><span class="bd-t">The opening teaching: all formations are impermanent, the conditioned are suffering and not-self; Nibbāna and designation too are not-self: this is the decision.</span> <span class="bd-pali" lang="pi">අනිච්චා සබ්බෙ සඞ්ඛාරා, දුක්ඛානත්තා ච සඞ්ඛතා</span></span></li>
+<li><span class="bd-n"><a href="#p257">§257</a></span><span class="bd-body"><span class="bd-t">While the moon of a Buddha has not arisen, the sun of a Buddha not risen, not even the name of such things is known. Having done hard things and fulfilled the perfections, great heroes arise and teach the true Dhamma; the Sakyan sage taught the three Piṭakas: Suttanta, Abhidhamma and the Vinaya.</span> <span class="bd-pali" lang="pi">සුත්තන්තමභිධම්මඤ්ච, විනයඤ්ච මහාගුණං</span></span></li>
+<li><span class="bd-n"><a href="#p257">§257</a></span><span class="bd-body"><span class="bd-t">Thus the true Dhamma is carried on if the Vinaya stands, with both Vibhaṅgas, the Khandhakas and the mātikā; the Parivāra strings them together like a garland on a thread. So one who loves the Dhamma, well-behaved, should train in the Parivāra.</span> <span class="bd-pali" lang="pi">එවං නීයති සද්ධම්මො, විනයො යදි තිට්ඨති</span></span></li>
+<li><span class="bd-n"><a href="#p257">§257</a></span><span class="bd-body"><span class="bd-t">Under the heading “Terasasamuṭṭhānaṃ”: what is laid down in the two Vibhaṅgas and recited at the uposatha; “I shall tell the origination; listen to me.” The verse names thirteen in its own words: the first pārājika and the second after it; sañcaritta and anubhāsana; the extra robe; wool (lomāni); padasodhamma; bhūtaṃ; saṃvidhāna; theyya, desana and corī; and ananuññāta, the thirteenth. These thirteen methods of origination were thought out by the wise; in each, the rules that are alike are seen here.</span> <span class="bd-pali" lang="pi">තෙරසෙතෙ සමුට්ඨාන නයා, විඤ්ඤූහි චින්තිතා</span></span></li>
+<li><span class="bd-n"><a href="#p258">§258</a></span><span class="bd-body"><span class="bd-t">As the first pārājika: the verse names, among others, sexual intercourse (methunaṃ), the first aniyata, the fifty-three sekhiyas, one who has spent the rains (vassaṃvuṭṭhā), the exhortation, and not following the pavattinī. The text says seventy-six training rules, made by body and mind, all of one origin, as the first pārājika.</span> <span class="bd-pali" lang="pi">ඡසත්තති ඉමෙ සික්ඛා, කායමානසිකා කතා</span></span></li>
+<li><span class="bd-n"><a href="#p259">§259</a></span><span class="bd-body"><span class="bd-t">As the second pārājika: among others, what is not given (adinnaṃ), the second aniyata, lying, insult and slander (musā omasapesuṇā), digging the earth, a pregnant woman and one giving suck, three on gihigatā and three on maidens. The text says seventy training rules with threefold origin: by body and mind, not speech; by speech and mind, not body; by the three doors.</span> <span class="bd-pali" lang="pi">සික්ඛාපදා සත්තතිමෙ, සමුට්ඨානා තිකා කතා</span></span></li>
+<li><span class="bd-n"><a href="#p260">§260</a></span><span class="bd-body"><span class="bd-t">As sañcaritta: among others, the hut (kuṭi), the dwelling (vihāro), washing and receiving, the needle, the bed, cotton. The text says fifty (“samapaññāsa”) arising in six places: by body, not speech and mind; by speech, not body and mind; by body and speech, not mind; by body and mind, not speech; by speech and mind, not body; by the three doors.</span> <span class="bd-pali" lang="pi">සමපඤ්ඤාසිමෙ ධම්මා, ඡහි ඨානෙහි ජායරෙ</span></span></li>
+<li><span class="bd-n"><a href="#p261">§261</a></span><span class="bd-body"><span class="bd-t">As samanubhāsanā: the verse begins “bhedānuvattadubbaca, dūsaduṭṭhulladiṭṭhi”, and names two on loud laughter and two on noise. The text says thirty-seven, from body, speech and mind, all of one origin, as samanubhāsanā.</span> <span class="bd-pali" lang="pi">සත්තතිංස ඉමෙ ධම්මා, කායවාචාය චිත්තතො</span></span></li>
+<li><span class="bd-n"><a href="#p262">§262</a></span><span class="bd-body"><span class="bd-t">As the kathina: among others, three on the kathina lifted (ubbhataṃ kathinaṃ tīṇi), the bowl and medicine (pattabhesajjaṃ), what is not left over, invitation, the king’s, the wrong time, five days. The text says thirty less one (“tiṃsa ekūnakā”): by body and speech, not mind, and by the three doors; all of two origins, alike with the kathina.</span> <span class="bd-pali" lang="pi">පසාඛෙ ආසනෙ චෙව, තිංස එකූනකා ඉමෙ</span></span></li>
+<li><span class="bd-n"><a href="#p263">§263</a></span><span class="bd-body"><span class="bd-t">As eḷakaloma: among others, wool (eḷakalomā), two on lying down, liquor (surā), dancing, the sunshade and the vehicle, ornament and what is scented. The text says forty and four more (“cattārīsā catuttari”): by body, not speech and mind; by body and mind, not speech; all of two origins, alike with the eḷakalomaka.</span> <span class="bd-pali" lang="pi">අසංකච්චිකා ආපත්ති, චත්තාරීසා චතුත්තරි</span></span></li>
+<li><span class="bd-n"><a href="#p264">§264</a></span><span class="bd-body"><span class="bd-t">As padasodhamma: not appointed (asammatā), after sunset, two on animal knowledge, and asking without leave. The text says seven training rules: by speech, not body and mind; by speech and mind, not by body; all of two origins, like padasodhamma.</span> <span class="bd-pali" lang="pi">සත්ත සික්ඛාපදා එතෙ, වාචා න කායචිත්තතො</span></span></li>
+<li><span class="bd-n"><a href="#p265">§265</a></span><span class="bd-body"><span class="bd-t">As addhāna: the road and the boat (addhānanāvaṃ), fine food, with a woman, grain, and the eight pāṭidesanīyas. The text says fifteen, with origins of four kinds: by body, not speech nor mind; by body and speech, not mind; by body and mind, not speech; by body and speech with mind.</span> <span class="bd-pali" lang="pi">කායවාචාහි චිත්තෙන, සමුට්ඨානා චතුබ්බිධා</span></span></li>
+<li><span class="bd-n"><a href="#p266">§266</a></span><span class="bd-body"><span class="bd-t">As theyyasattha: theyyasattha, listening in (upassuti), asking for curry (sūpaviññāpanena), night, concealment, an open place, and the seventh, byūha. By body and mind, not speech, and by the three doors: these are of two origins.</span> <span class="bd-pali" lang="pi">එතෙ බ්‍යූහෙන සත්තමා</span></span></li>
+<li><span class="bd-n"><a href="#p267">§267</a></span><span class="bd-body"><span class="bd-t">As dhammadesanā: the Tathāgatas do not teach the true Dhamma to one with a sunshade in hand, a staff in hand, a knife or a weapon in hand, in sandals or shoes, in a vehicle, lying down, sitting in pallatthikā, with head wrapped or covered: eleven, no less. By speech and mind, not body; all of one origin, alike in teaching the Dhamma.</span> <span class="bd-pali" lang="pi">ඡත්තපාණිස්ස සද්ධම්මං, න දෙසෙන්ති තථාගතා</span></span></li>
+<li><span class="bd-n"><a href="#p268">§268</a></span><span class="bd-body"><span class="bd-t">Bhūtārocana, the only rule the verse names: it arises by body, not speech nor mind; by speech, not body nor mind; by body and speech, not mind; it arises in three ways.</span> <span class="bd-pali" lang="pi">භූතාරොචනකා නාම, තීහි ඨානෙහි ජායති</span></span></li>
+<li><span class="bd-n"><a href="#p269">§269</a></span><span class="bd-body"><span class="bd-t">Corivuṭṭhāpana, the only rule the verse names: by speech and mind, not body, and by the three doors; of two origins, spoken by the king of the Dhamma.</span> <span class="bd-pali" lang="pi">ජායති තීහි ද්වාරෙහි, චොරිවුට්ඨාපනං ඉදං</span></span></li>
+<li><span class="bd-n"><a href="#p270">§270</a></span><span class="bd-body"><span class="bd-t">Ananuññāta, the only rule the verse names: by speech, not body nor mind; by body and speech, not mind; by speech and mind, not body; by the three doors: of four ways.</span> <span class="bd-pali" lang="pi">ජායති තීහි ද්වාරෙහි, අකතං චතුඨානිකං</span></span></li>
+</ul>
+<h4>Side by side</h4><div class="bd-cmp" style="--n:2">
+<div class="bd-col" style="--r:14"><h5>How many, as the verse says</h5>
+<div class="bd-cell"><span class="bd-lab">first pārājika (§258)</span><span class="bd-t">seventy-six</span> <span class="bd-pali" lang="pi">ඡසත්තති ඉමෙ සික්ඛා</span></div>
+<div class="bd-cell"><span class="bd-lab">second pārājika (§259)</span><span class="bd-t">seventy</span> <span class="bd-pali" lang="pi">සික්ඛාපදා සත්තතිමෙ</span></div>
+<div class="bd-cell"><span class="bd-lab">sañcaritta (§260)</span><span class="bd-t">fifty</span> <span class="bd-pali" lang="pi">සමපඤ්ඤාසිමෙ ධම්මා</span></div>
+<div class="bd-cell"><span class="bd-lab">samanubhāsanā (§261)</span><span class="bd-t">thirty-seven</span> <span class="bd-pali" lang="pi">සත්තතිංස ඉමෙ ධම්මා</span></div>
+<div class="bd-cell"><span class="bd-lab">kathina (§262)</span><span class="bd-t">thirty less one</span> <span class="bd-pali" lang="pi">තිංස එකූනකා ඉමෙ</span></div>
+<div class="bd-cell"><span class="bd-lab">eḷakaloma (§263)</span><span class="bd-t">forty and four</span> <span class="bd-pali" lang="pi">චත්තාරීසා චතුත්තරි</span></div>
+<div class="bd-cell"><span class="bd-lab">padasodhamma (§264)</span><span class="bd-t">seven</span> <span class="bd-pali" lang="pi">සත්ත සික්ඛාපදා එතෙ</span></div>
+<div class="bd-cell"><span class="bd-lab">addhāna (§265)</span><span class="bd-t">fifteen</span> <span class="bd-pali" lang="pi">සික්ඛා පන්නරස එතෙ</span></div>
+<div class="bd-cell"><span class="bd-lab">theyyasattha (§266)</span><span class="bd-t">seven, byūha the seventh</span> <span class="bd-pali" lang="pi">එතෙ බ්‍යූහෙන සත්තමා</span></div>
+<div class="bd-cell"><span class="bd-lab">dhammadesanā (§267)</span><span class="bd-t">eleven, no less</span> <span class="bd-pali" lang="pi">එකාදසමනූනකා</span></div>
+<div class="bd-cell"><span class="bd-lab">bhūtārocana (§268)</span><span class="bd-t">no number; one rule named</span> <span class="bd-pali" lang="pi">භූතාරොචනකා නාම</span></div>
+<div class="bd-cell"><span class="bd-lab">corivuṭṭhāpana (§269)</span><span class="bd-t">no number; one rule named</span> <span class="bd-pali" lang="pi">චොරිවුට්ඨාපනං ඉදං</span></div>
+<div class="bd-cell"><span class="bd-lab">ananuññāta (§270)</span><span class="bd-t">no number; one rule named</span> <span class="bd-pali" lang="pi">අනනුඤ්ඤාතං වාචාය</span></div>
+</div>
+<div class="bd-col" style="--r:14"><h5>Origins, as the verse states</h5>
+<div class="bd-cell"><span class="bd-lab">first pārājika (§258)</span><span class="bd-t">one: body and mind</span> <span class="bd-pali" lang="pi">සබ්බෙ එකසමුට්ඨානා, පඨමං පාරාජිකං යථා</span></div>
+<div class="bd-cell"><span class="bd-lab">second pārājika (§259)</span><span class="bd-t">three: body and mind; speech and mind; three doors</span> <span class="bd-pali" lang="pi">සමුට්ඨානා තිකා කතා</span></div>
+<div class="bd-cell"><span class="bd-lab">sañcaritta (§260)</span><span class="bd-t">six</span> <span class="bd-pali" lang="pi">ඡසමුට්ඨානිකා එතෙ, සඤ්චරිත්තෙන සාදිසා</span></div>
+<div class="bd-cell"><span class="bd-lab">samanubhāsanā (§261)</span><span class="bd-t">one: body, speech and mind</span> <span class="bd-pali" lang="pi">සබ්බෙ එකසමුට්ඨානා, සමනුභාසනා යථා</span></div>
+<div class="bd-cell"><span class="bd-lab">kathina (§262)</span><span class="bd-t">two: body and speech; three doors</span> <span class="bd-pali" lang="pi">ද්විසමුට්ඨානිකා සබ්බෙ, කථිනෙන සහාසමා</span></div>
+<div class="bd-cell"><span class="bd-lab">eḷakaloma (§263)</span><span class="bd-t">two: body; body and mind</span> <span class="bd-pali" lang="pi">ද්විසමුට්ඨානිකා සබ්බෙ, සමා එළකලොමිකාති</span></div>
+<div class="bd-cell"><span class="bd-lab">padasodhamma (§264)</span><span class="bd-t">two: speech; speech and mind</span> <span class="bd-pali" lang="pi">ද්විසමුට්ඨානිකා සබ්බෙ, පදසොධම්මසදිසා</span></div>
+<div class="bd-cell"><span class="bd-lab">addhāna (§265)</span><span class="bd-t">four kinds</span> <span class="bd-pali" lang="pi">සමුට්ඨානා චතුබ්බිධා</span></div>
+<div class="bd-cell"><span class="bd-lab">theyyasattha (§266)</span><span class="bd-t">two: body and mind; three doors</span> <span class="bd-pali" lang="pi">ද්විසමුට්ඨානිකා ඉමෙ</span></div>
+<div class="bd-cell"><span class="bd-lab">dhammadesanā (§267)</span><span class="bd-t">one: speech and mind</span> <span class="bd-pali" lang="pi">සබ්බෙ එකසමුට්ඨානා, සමකා ධම්මදෙසනෙ</span></div>
+<div class="bd-cell"><span class="bd-lab">bhūtārocana (§268)</span><span class="bd-t">three: body; speech; body and speech</span> <span class="bd-pali" lang="pi">තීහි ඨානෙහි ජායති</span></div>
+<div class="bd-cell"><span class="bd-lab">corivuṭṭhāpana (§269)</span><span class="bd-t">two: speech and mind; three doors</span> <span class="bd-pali" lang="pi">අකතං ද්විසමුට්ඨානං</span></div>
+<div class="bd-cell"><span class="bd-lab">ananuññāta (§270)</span><span class="bd-t">four: speech; body and speech; speech and mind; three doors</span> <span class="bd-pali" lang="pi">අකතං චතුඨානිකං</span></div>
+</div>
+</div>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>The Dhamma and the Vinaya</b><span class="bd-t">Impermanence and not-self; Buddhas arise and teach the three Piṭakas; the Dhamma lasts while the Vinaya stands (§257).</span> <span class="bd-pali" lang="pi">එවං නීයති සද්ධම්මො, විනයො යදි තිට්ඨති</span></li>
+<li><b>Train in the Parivāra</b><span class="bd-t">It strings the Vibhaṅgas, Khandhakas and mātikā like a garland (§257).</span> <span class="bd-pali" lang="pi">තස්මා සික්ඛෙ පරිවාරං</span></li>
+<li><b>Thirteen methods</b><span class="bd-t">The thirteen heads named in one verse (§257).</span> <span class="bd-pali" lang="pi">තෙරසෙතෙ සමුට්ඨාන නයා</span></li>
+<li><b>The pārājika heads</b><span class="bd-t">Seventy-six as the first pārājika, seventy as the second (§258–259).</span> <span class="bd-pali" lang="pi">දුතියපාරාජිකසමුට්ඨානං නිට්ඨිතං</span></li>
+<li><b>Four heads</b><span class="bd-t">Sañcaritta, samanubhāsanā, kathina, eḷakaloma (§260–263).</span> <span class="bd-pali" lang="pi">එළකලොමසමුට්ඨානං නිට්ඨිතං</span></li>
+<li><b>Four more heads</b><span class="bd-t">Padasodhamma, addhāna, theyyasattha, dhammadesanā (§264–267).</span> <span class="bd-pali" lang="pi">ධම්මදෙසනාසමුට්ඨානං නිට්ඨිතං</span></li>
+<li><b>Three single rules</b><span class="bd-t">Bhūtārocana, corivuṭṭhāpana, ananuññāta (§268–270).</span> <span class="bd-pali" lang="pi">අනනුඤ්ඤාතසමුට්ඨානං නිට්ඨිතං</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">සමුට්ඨාන</span></dt><dd>origin; origination (of an offence)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">තෙරසසමුට්ඨාන</span></dt><dd>the thirteen (heads of) origination</dd></div>
+<div><dt><span class="bd-pali" lang="pi">එකසමුට්ඨාන</span></dt><dd>having one origin</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ද්විසමුට්ඨානික</span></dt><dd>having two origins</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඡසමුට්ඨානික</span></dt><dd>having six origins</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ද්වාර</span></dt><dd>door of action: body, speech or mind</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කායික</span></dt><dd>bodily</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සෙඛිය</span></dt><dd>training rule (of conduct)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සඤ්චරිත්ත</span></dt><dd>acting as go-between</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සමනුභාසනා</span></dt><dd>admonition (by the Saṅgha)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">එළකලොම</span></dt><dd>sheep's wool</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පදසොධම්ම</span></dt><dd>making (one) recite the Dhamma word by word</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ථෙය්‍යසත්ථ</span></dt><dd>caravan of thieves</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ධම්මදෙසනා</span></dt><dd>teaching the Dhamma</dd></div>
+<div><dt><span class="bd-pali" lang="pi">චොරිවුට්ඨාපන</span></dt><dd>giving full ordination to a female thief</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>After verses on the Dhamma, the Vinaya and the Parivāra, the page names thirteen heads of origination and gives each a verse listing, in short words, the training rules that originate like it, with the doors (body, speech, mind) they arise from and, for most, how many they are: seventy-six, seventy, fifty, thirty-seven, thirty less one, forty and four, seven, fifteen, seven (byūha the seventh), eleven; the verses of the last three heads name one rule each.</p></div>
+<h4>Reading</h4><ul class="bd-readings">
+<li><span class="xb-type xb-reading" title="our interpretation">reading</span><span class="bd-t">In the list of thirteen in §257 the heads stand in another order and partly in other words than the sections that follow: bhūtaṃ is named eighth, its section (§268) is the eleventh.</span></li>
+</ul>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row rule" id="p257">
   <div class="gut"><a class="pn" href="#p257" aria-label="Paragraph 257">257</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">සමුට්ඨානස්සුද්දානං</h4><p class="g">අනිච්චා සබ්බෙ සඞ්ඛාරා, දුක්ඛානත්තා ච සඞ්ඛතා;</p><p class="g">නිබ්බානඤ්චෙව පඤ්ඤත්ති, අනත්තා ඉති නිච්ඡයා.</p><p class="g gs">බුද්ධචන්දෙ අනුප්පන්නෙ, බුද්ධාදිච්චෙ අනුග්ගතෙ;</p><p class="g">තෙසං සභාගධම්මානං, නාමමත්තං න නායති.</p><p class="g gs">දුක්කරං විවිධං කත්වා, පූරයිත්වාන පාරමී;</p><p class="g">උප්පජ්ජන්ති මහාවීරා, චක්ඛුභූතා සබ්‍රහ්මකෙ.</p><p class="g gs">තෙ දෙසයන්ති සද්ධම්මං, දුක්ඛහානිං සුඛාවහං;</p><p class="g">අඞ්ගීරසො සක්‍යමුනි, සබ්බභූතානුකම්පකො.</p><p class="g gs">සබ්බසත්තුත්තමො සීහො, පිටකෙ තීණි දෙසයි;</p><p class="g">සුත්තන්තමභිධම්මඤ්ච, විනයඤ්ච මහාගුණං.</p><p class="g gs">එවං නීයති සද්ධම්මො, විනයො යදි තිට්ඨති;</p><p class="g">උභතො ච විභඞ්ගානි, ඛන්ධකා යා ච මාතිකා.</p><p class="g gs">මාලා සුත්තගුණෙනෙව, පරිවාරෙන ගන්ථිතා;</p><p class="g">තස්සෙව පරිවාරස්ස, සමුට්ඨානං නියතො කතං.</p><p class="g gs">සම්භෙදං නිදානං චඤ්ඤං, සුත්තෙ දිස්සන්ති උපරි;</p><p class="g">තස්මා සික්ඛෙ පරිවාරං, ධම්මකාමො සුපෙසලොති.</p><p class="ctr">තෙරසසමුට්ඨානං</p><p class="g gs">විභඞ්ගෙ ද්වීසු පඤ්ඤත්තං, උද්දිසන්ති උපොසථෙ;</p><p class="g">පවක්ඛාමි සමුට්ඨානං, යථාඤායං සුණාථ මෙ.</p><p class="g gs">පාරාජිකං යං පඨමං, දුතියඤ්ච තතො පරං;</p><p class="g">සඤ්චරිත්තානුභාසනඤ්ච, අතිරෙකඤ්ච චීවරං.</p><p class="g gs">ලොමානි පදසොධම්මො, භූතං සංවිධානෙන ච;</p><p class="g">ථෙය්‍යදෙසනචොරී ච, අනනුඤ්ඤාතාය තෙරස.</p><p class="g gs">තෙරසෙතෙ සමුට්ඨාන නයා, විඤ්ඤූහි චින්තිතා.</p><p class="g">එකෙකස්මිං සමුට්ඨානෙ, සදිසා ඉධ දිස්සරෙ.</p></div>
@@ -444,6 +583,30 @@ h1,.sub{overflow-wrap:anywhere}
     var id=location.hash.slice(1);if(!id)return;var el=document.getElementById(id);
     if(el&&el.classList.contains("anc")){var r=el.closest(".row");if(r)r.classList.add("hit");}}
   window.addEventListener("hashchange",hit);hit();
+})();
+</script>
+<script>
+(function(){
+  var K="kn-bd-shown",chips=document.querySelectorAll(".bd-chip"),tog=document.getElementById("bd-toggle");
+  function panel(b){return document.getElementById(b.getAttribute("aria-controls"));}
+  function open(b,on){var s=panel(b);if(!s)return;b.setAttribute("aria-expanded",String(on));s.hidden=!on;}
+  chips.forEach(function(b){open(b,false);b.addEventListener("click",function(){open(b,b.getAttribute("aria-expanded")!=="true");});});
+  document.querySelectorAll(".bd-close").forEach(function(c){c.addEventListener("click",function(){
+    var id=c.getAttribute("aria-controls");chips.forEach(function(b){if(b.getAttribute("aria-controls")===id){open(b,false);b.focus();}});});});
+  if(tog){
+    function set(on){document.body.classList.toggle("bd-off",!on);tog.setAttribute("data-on",String(on));
+      tog.textContent=on?"Hide English guides":"Show English guides";if(!on)chips.forEach(function(b){open(b,false);});}
+    var v=true;try{v=localStorage.getItem(K)!=="0";}catch(e){}
+    set(v);
+    tog.addEventListener("click",function(){var on=tog.getAttribute("data-on")!=="true";set(on);try{localStorage.setItem(K,on?"1":"0");}catch(e){}});
+  }
+  /* key words wider than the word column put their meaning on the next line, in the meanings column; measured when a
+     panel opens, when the fonts arrive and when the window changes size */
+  var gl=document.querySelectorAll(".bd-gloss dt");
+  function fit(dt){var m=parseFloat(getComputedStyle(dt).minWidth)||0,w=dt.getBoundingClientRect().width;
+    if(w>0)dt.parentNode.classList.toggle("wrap",w>m+1);}
+  if(window.ResizeObserver){var ro=new ResizeObserver(function(es){es.forEach(function(e){fit(e.target);});});
+    gl.forEach(function(d){ro.observe(d);});}else gl.forEach(fit);
 })();
 </script>
 <script id="ux-nav-js">
