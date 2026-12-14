@@ -19,7 +19,9 @@ chapter heading of the same number as the mūla's to its next chapter heading. I
 The two books of khandhakas (Cūḷavagga, Mahāvagga) are read by kh_part: chapter headings the mūla's, the commentary's
 own section headings ("…kathā") kept in the text, a label's 'rule' the section open at its number. In the
 Mahāvagga-aṭṭhakathā (read 2026-12-13) 85 of its 129 section headings have no closing line, so a section is open until
-the next heading or its own closing line; the Mahākhandhaka's three pages are cut at the first number of each.
+the next heading or its own closing line; the Mahākhandhaka's three pages are cut at the first number of each. The Parivāra-aṭṭhakathā is read by pv_part (see
+there): the mūla's numbers, the Soḷasamahāvāra's three pages cut at the first number of each, **no part on page 3**,
+'nigamana' on page 20.
 and 'rule' gives, for each label, the rule heading it stands under ("1. Paṭhamapārājikasikkhāpadavaṇṇanā").
 """
 import os, re, sys
@@ -51,6 +53,11 @@ def comm_head(book, head):
         # read 2026-12-13 (kh_part): the Mahāvagga-aṭṭhakathā's ten chapter headings are the mūla's ("1. Mahākhandhakaṃ"
         # for the mūla's "1. Mahākhandhako")
         return re.sub(r'o$', 'aṃ', head)
+    if book == 'pv':
+        # read 2026-12-14 (pv_part): the Parivāra-aṭṭhakathā's eighteen chapter headings, one to one with the mūla's in
+        # order, named otherwise in seven (its "Dutiyagāthāsaṅgaṇikaṃ" is the mūla's Aparagāthāsaṅgaṇikaṃ, its
+        # "Aparadutiyagāthāsaṅgaṇikaṃ" the mūla's Dutiyagāthāsaṅgaṇikaṃ)
+        return PV_CH.get(head, head)
     sys.exit(f'{book}: the commentary\'s chapter headings have not been read yet (tools/vin_text.py comm_head)')
 
 # The Bhikkhunīvibhaṅgavaṇṇanā (read 2026-12-08) has chapter headings for kaṇḍas 1–5 only. After the Pāṭidesanīya's
@@ -348,8 +355,136 @@ def kh_part(book, n):
             P['cite'][x] = f"{K['name']}, " f'{cname}, {rule[x]} §{lab}' + (' (the second comment so numbered)' if '#2' in x else '')
     return P
 
+# The Parivāra-aṭṭhakathā (vin02a4, read 2026-12-14): after its front matter (the Namo line, "Vinayapiṭake",
+# "Parivāra-aṭṭhakathā") eighteen chapter headings (rend "chapter"), the mūla's chapters in order (PV_CH); inside them
+# section headings (rend "subhead": "Paññattivāravaṇṇanā", "(1) Kāyikādiāpattivaṇṇanā" …) and centred closing lines,
+# kept in the text of the label they fall in; its numbers are the mūla's (1 … 501; '360-361', '406-7', '495-496'), every
+# one on one page of its chapter, in order. The Soḷasamahāvāra's three pages are cut at the first number of each (a
+# section heading standing straight before a number goes with it): the commentary has only §1–3 and §157, 188 there, so
+# **page 3 (the Bhikkhunīvibhaṅga's sixteen vāras, §201–256) has no part**: §188 (page 2) says that the bhikkhunīs'
+# sixteen vāras come "teneva nayena" and are to be understood by the pāḷi's own method; the chapter's closing lines
+# ("Mahāvibhaṅge ca bhikkhunivibhaṅge ca / Soḷasamahāvāravaṇṇanā niṭṭhitā.") stand in page 2's 'end'. A page's 'intro'
+# is what stands before its first number, its 'end' the centred lines after its last number's text; page 20 also has
+# 'nigamana', the Samantapāsādikā's Nigamanakathā (from its title to the file's end). A label's 'rule' is the section
+# heading open at its number (the last subhead of the chapter before it), or none where the chapter has none there.
+PV_NAME = 'Samantapāsādikā, Parivāra-aṭṭhakathā'
+PV_CH = {'Samuṭṭhānasīsasaṅkhepo': 'Samuṭṭhānasīsavaṇṇanā', 'Gāthāsaṅgaṇikaṃ': 'Paṭhamagāthāsaṅgaṇikaṃ',
+         'Adhikaraṇabhedo': 'Adhikaraṇabhedaṃ', 'Aparagāthāsaṅgaṇikaṃ': 'Dutiyagāthāsaṅgaṇikaṃ',
+         'Kathinabhedo': 'Kathinabhedaṃ', 'Atthāpattisamuṭṭhānaṃ': 'Āpattisamuṭṭhānavaṇṇanā',
+         'Dutiyagāthāsaṅgaṇikaṃ': 'Aparadutiyagāthāsaṅgaṇikaṃ'}
+PV_FRONT = ['Namo tassa bhagavato arahato sammāsambuddhassa', 'Vinayapiṭake', 'Parivāra-aṭṭhakathā']
+PV_NIG = 'Nigamanakathā'
+_pv = {}
+
+def _pv_read():
+    """The commentary's lines with their rends, its chapter heading indices and its numbers (checked once)."""
+    if _pv: return _pv
+    cfg = BOOKS['pv']
+    X = cst_vin.lines_of(cfg['cst_a']); L = cstq_lines.lines(cfg['cst_a'])
+    if L and L[-1] == '': L = L[:-1]
+    if len(X) != len(L): sys.exit('vin02a4: the XML and cstall/ do not hold the same lines')
+    for x, l in zip(X, L):
+        t = cst_vin.plain(x[3])
+        if (f'{x[2]} . {t}' if x[2] else t) != l: sys.exit(f'vin02a4: the XML and cstall/ differ: {l[:60]}')
+    if [x[3] for x in X[:3]] != PV_FRONT: sys.exit('vin02a4: the front matter is not as read')
+    C = cst_vin.chapters('pv')
+    heads = [i for i, x in enumerate(X) if x[1] == 'chapter']
+    if [X[i][3] for i in heads] != [comm_head('pv', h) for h, _ in C]:
+        sys.exit('vin02a4: the chapter headings are not the mūla\'s, in order (PV_CH)')
+    nig = [i for i, x in enumerate(X) if x[1] == 'title']
+    if [X[i][3] for i in nig] != [PV_NIG] or nig[0] < heads[-1]: sys.exit('vin02a4: the Nigamanakathā is not as read')
+    nums = [i for i, x in enumerate(X) if x[2]]
+    firsts = [_num_first(X[i][2]) for i in nums]
+    if firsts != sorted(set(firsts)): sys.exit('vin02a4: the numbers are not in order, each once')
+    _pv.update(X=X, L=L, heads=heads + [nig[0]], nums=nums)
+    return _pv
+
+def pv_part(n):
+    cfg = BOOKS['pv']
+    R = _pv_read(); X, L, heads, nums = R['X'], R['L'], R['heads'], R['nums']
+    plan = cfg['plan']
+    k = plan[n - 1][1]
+    a, b = heads[k - 1], heads[k]
+    ch = X[a][3]
+    pages = [m for m in range(1, len(plan) + 1) if plan[m - 1][1] == k]
+    rng = {}
+    for m in pages:
+        U = cst_vin.page('pv', m)['units']
+        rng[m] = (_num_first(U[0]['label']), _num_first(U[-1]['label']), int(U[-1]['label'].split('-')[-1]))
+    def page_of(i):
+        lab = X[i][2]; f = _num_first(lab); last = int(lab.split('-')[-1])
+        if '-' in lab and last < f:                     # "406-7"
+            last = int(str(f)[:-len(lab.split('-')[-1])] + lab.split('-')[-1])
+        hit = [m for m in pages if rng[m][0] <= f and last <= rng[m][2]]
+        if len(hit) != 1: sys.exit(f'vin02a4: the number {lab} is on no page of its chapter ({ch})')
+        return hit[0]
+    mine = [i for i in nums if a < i < b]
+    for i in mine: page_of(i)
+    on = {m: [i for i in mine if page_of(i) == m] for m in pages}
+    def start_of(i):                # a number, with the section headings standing straight before it
+        while i - 1 > a and X[i - 1][1] == 'subhead': i -= 1
+        return i
+    cite0 = f'{PV_NAME}, {ch}'
+    if not on[n]:
+        if n != 3: sys.exit(f'vin02a4: no number on page {n} (only page 3 was read to have none)')
+        return {'parts': {}, 'rule': {}, 'order': [], 'head': ch, 'cite': {}, 'span': None, 'none':
+                'The Parivāra-aṭṭhakathā has no comment on this page: its comment on §188 (page 2) says the '
+                'Bhikkhunīvibhaṅga\'s sixteen vāras follow the same method.'}
+    later = [i for m in pages if m > n for i in on[m]]
+    s = a + 1 if not any(on[m] for m in pages if m < n) else start_of(on[n][0])
+    e = start_of(later[0]) if later else b
+    last = on[n][-1]
+    tail = e                        # the centred lines that close the page, after its last number's text
+    while tail - 1 > last and X[tail - 1][1] == 'centre': tail -= 1
+    parts, rule, order, cur, sec, pend = {'intro': []}, {}, ['intro'], 'intro', None, []
+    for i in range(a + 1, s):
+        if X[i][1] == 'subhead': sec = X[i][3]
+    for i in range(s, e):
+        if i >= tail:
+            if cur != 'end': cur = 'end'; parts['end'] = []; order.append('end')
+            parts['end'].append(L[i]); continue
+        if i in on[n]:
+            cur = X[i][2]; parts[cur] = pend + [NUM.match(L[i]).group(2)]; pend = []; rule[cur] = sec; order.append(cur)
+        elif X[i][1] == 'subhead':
+            sec = X[i][3]
+            if start_of(next((j for j in range(i, e) if X[j][1] != 'subhead'), e)) <= i and \
+                    next((j for j in range(i, e) if X[j][1] != 'subhead'), e) in on[n]:
+                pend.append(L[i])   # a section heading standing straight before a number goes with it
+            else:
+                parts[cur].append(L[i])
+        else:
+            parts[cur].append(L[i])
+    if pend: sys.exit(f'vin02a4 {n}: a heading left over')
+    if 'end' not in parts: parts['end'] = []; order.append('end')
+    if n == len(plan):
+        parts['nigamana'] = [L[i] for i in range(b, len(L))]; order.append('nigamana')
+    P = {'parts': {x: '\n'.join(v) for x, v in parts.items()}, 'rule': rule, 'order': order, 'head': ch, 'cite': {},
+         'span': (s, e)}
+    P['cite']['intro'] = f'{cite0}, the opening' if s == a + 1 else f'{cite0}, before §{X[on[n][0]][2]}'
+    P['cite']['end'] = f'{cite0}, the close'
+    P['cite']['nigamana'] = 'Samantapāsādikā, Nigamanakathā'
+    for x in order:
+        if x not in ('intro', 'end', 'nigamana'):
+            P['cite'][x] = f'{cite0}, ' + (f'{rule[x]} ' if rule[x] else '') + f'§{x.replace("-", "–")}'
+    return P
+
+def pv_cover():
+    """[problems]: every line of vin02a4 but its front matter and chapter headings in exactly one page's part."""
+    R = _pv_read(); X, heads = R['X'], R['heads']
+    seen = [0] * len(X)
+    for i in list(range(len(PV_FRONT))) + heads[:-1]: seen[i] += 1
+    seen_n = len(BOOKS['pv']['plan'])
+    for m in range(1, seen_n + 1):
+        P = pv_part(m)
+        if P['span']:
+            for i in range(*P['span']): seen[i] += 1
+    for i in range(heads[-1], len(X)): seen[i] += 1      # page 20's 'nigamana'
+    return [f'line {i + 1} in {c} parts: {X[i][3][:50]}' for i, c in enumerate(seen) if c != 1]
+
 def comm_part(book, n):
     cfg = BOOKS[book]
+    if book == 'pv':
+        return pv_part(n)
     if book == 'prj':
         return prj_part(n)
     if book in KH:

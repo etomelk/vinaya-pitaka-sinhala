@@ -9,12 +9,15 @@
   "pv"
  ],
  "book": "pv",
- "step": "text-setup",
- "part": 2,
- "next_pages": [],
+ "step": "text",
+ "part": 1,
+ "next_pages": [
+  1,
+  2,
+  3,
+  4
+ ],
  "status": "running",
- "note": "2026-12-14: pv text setup part 1 done (20 pages, readers, trial build). Next: text setup part 2, the commentary (vin02a4, vin_text).",
- "lock": {
-  "since": "2026-12-14T05:12:35Z"
- }
+ "note": "2026-12-14: pv text setup done (part 2: the commentary, vin_text.pv_part for vin02a4; page 3 has no part). Next: pv text part 1, pages 1–4 (pages 1 and 3 count as two).",
+ "lock": null
 }

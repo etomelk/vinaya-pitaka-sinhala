@@ -3776,3 +3776,53 @@ Pages 4–7, 9, 11–16, 18–20 flag nothing (lowest likeness 0.81, lowest edge
 seventeen chapters one each. Nothing to decide.
 
 **Next.** `pv`, text setup part 2: the commentary (`vin02a4`, `vin_text` for the Parivāra's pages).
+
+## 2026-12-14 — Parivāra (`pv`): text setup, part 2 (the commentary)
+
+**Sources.** `bash tools/setup.sh --dpd` (tipitaka-xml, tipitaka.lk and pitaka.lk-archive as before); the text data of
+every built book (bhi, pct, prj, cv, mv) regenerated: `git diff data/` empty, so nothing changed upstream.
+
+**The commentary read.** The Parivāra-aṭṭhakathā (`vin02a4`, its own heading "Parivāra-aṭṭhakathā", 661 lines,
+21,705 words), read from its XML and from cstall/ (the two checked line for line to be the same text):
+- front matter: the Namo line, "Vinayapiṭake", "Parivāra-aṭṭhakathā"; then **eighteen chapter headings** (rend
+  "chapter"), one to one with the mūla's in order. Seven are named otherwise (`vin_text.PV_CH`, read by hand):
+  Samuṭṭhānasīsasaṅkhepo → "Samuṭṭhānasīsavaṇṇanā", Gāthāsaṅgaṇikaṃ → "Paṭhamagāthāsaṅgaṇikaṃ", Adhikaraṇabhedo →
+  "Adhikaraṇabhedaṃ", **Aparagāthāsaṅgaṇikaṃ → "Dutiyagāthāsaṅgaṇikaṃ"**, Kathinabhedo → "Kathinabhedaṃ",
+  Atthāpattisamuṭṭhānaṃ → "Āpattisamuṭṭhānavaṇṇanā", **Dutiyagāthāsaṅgaṇikaṃ → "Aparadutiyagāthāsaṅgaṇikaṃ"** (the
+  commentary's "second" gāthāsaṅgaṇika is the mūla's chapter 9, its "other second" the mūla's chapter 16).
+- inside the chapters 66 section headings (rend "subhead": "Paññattivāravaṇṇanā", "Katāpattivārādivaṇṇanā", "(1)
+  Kāyikādiāpattivaṇṇanā" …) and 51 centred lines (their closing lines, "Ekādasakavāravaṇṇanā pariyosānā", the
+  trailers "Samantapāsādikāya vinayasaṃvaṇṇanāya / Kathinabhedavaṇṇanā niṭṭhitā." …); after the last chapter the
+  book's closing line "Niṭṭhitā ca parivārassa anuttānatthapadavaṇṇanāti.", then the title "Nigamanakathā" and the
+  Samantapāsādikā's closing verses to "Vinaya-aṭṭhakathā niṭṭhitā.".
+- **its numbers are the mūla's** (95 numbered paragraphs, 1 … 501, in order, each once; ranges '360-361', '362-363',
+  '368-374', '406-7', '487-488', '495-496'); every one falls on exactly one page of its chapter (checked by script against
+  each page's CST units).
+
+**`vin_text.pv_part`** (new; `comm_part` and `comm_head` dispatch to it): a page's part from its chapter heading to the
+next (pages 4–20), the Soḷasamahāvāra's three pages cut at the first number of each (a section heading standing straight
+before a number goes with that number). Labels: 'intro' (before the page's first number: page 1's subhead and four
+opening verses), the numbers, 'end' (the centred lines after the last number's text), and on page 20 'nigamana' (the
+Nigamanakathā). A label's `rule` is the section heading open at its number; every label carries its citation
+(“Samantapāsādikā, Parivāra-aṭṭhakathā, Soḷasamahāvāro, Paññattivāravaṇṇanā §1”; “…, Uposathādipucchāvissajjanā,
+§332” where no section heading stands; “Samantapāsādikā, Nigamanakathā”). `vin_text.pv_cover()`: every line of the
+file but its front matter and chapter headings in exactly one page's part (checked: none missing, none twice).
+`add_sources_vin.COMM_BOOK['pv']` = "Parivāra-aṭṭhakathā". A trial `--dry` of three commentary quotes (pages 2, 15,
+20) copied them with those citations.
+
+**Page 3 has no commentary part.** The commentary on the Soḷasamahāvāra comments only on §1–3 (page 1) and §157 and
+§188 (page 2); its §188 says that "teneva nayena bhikkhunivibhaṅgepi soḷasa vārā āgatā" and are to be understood by the
+pāḷi's own method, and the chapter's closing lines ("Mahāvibhaṅge ca bhikkhunivibhaṅge ca / Soḷasamahāvāravaṇṇanā
+niṭṭhitā.") stand after it, in page 2's 'end'. So `pv_part(3)` gives no labels and a `none` note; page 3's band will
+quote page 2's §188 (as the Bhikkhunīvibhaṅga's pages 14–15 quote another book's comment). Words per page's part:
+1: 531; 2: 137; 3: 0; 4: 1,503; 5: 706; 6: 211; 7: 5,183; 8: 255; 9: 1,220; 10: 1,075; 11: 354; 12: 360; 13: 861;
+14: 187; 15: 414; 16: 1,686; 17: 110; 18: 1,947; 19: 888; 20: 3,690 (with the Nigamanakathā's 227). Many of the
+Parivāra's numbers have no comment (the commentary says "uttānatthā eva" of whole runs).
+
+**Checked.** The other books' commentary parts unchanged (the code paths for bhi, pct, prj, cv and mv untouched but
+`comm_head`'s new branch; spot-read: bhi 1, 14, 15; pct 1, 11, 12; prj 1, 3; cv 3, 4; mv 1, 2 give the same labels).
+`check_site` BAD 0 (97 pages; it re-copies every quote), `plant_test` (default page) 11 of 11 planted errors caught. No page built or changed.
+
+**New source errors.** None.
+
+**Next.** `pv`, text part 1: pages 1–4 (pages 1 and 3 count as two).

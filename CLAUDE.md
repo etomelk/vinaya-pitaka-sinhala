@@ -619,6 +619,16 @@ below).
   `bjt_expected_pv`). A trial build of all 20 pages (not committed) gave `check_site` BAD 0, `plant_test` 50 of 50 on
   pages 1, 3, 5, 8, 20, no overflow; the built books' data unchanged. The aligner's flags (pages 1, 2, 3, 8, 10, 17) are
   listed in `AUTOPILOT_LOG.md`, to be read in the text runs. Next: text setup part 2, the commentary (`vin02a4`).
+- **Parivāra (`pv`): text setup done 2026-12-14** (autopilot, part 2): the commentary, the Parivāra-aṭṭhakathā
+  (`vin02a4`), read by `vin_text.pv_part` for all 20 pages: eighteen chapter headings, the mūla's in order, seven named
+  otherwise (`PV_CH`; its "Dutiyagāthāsaṅgaṇikaṃ" is the mūla's Aparagāthāsaṅgaṇikaṃ, its "Aparadutiyagāthāsaṅgaṇikaṃ"
+  the mūla's Dutiyagāthāsaṅgaṇikaṃ); its section headings and closing lines kept in the text, a label's `rule` the
+  section open at its number; its numbers the mūla's (1 … 501, ranges '406-7' …), each on one page; the Soḷasamahāvāra's
+  three pages cut at the first number of each; **page 3 has no part** (the commentary comments on §1–3, 157, 188 only;
+  §188 says the bhikkhunīs' sixteen vāras follow the same method: page 3's band will quote it); page 20 also
+  'nigamana' (the Nigamanakathā); every label carries its citation (“Samantapāsādikā, Parivāra-aṭṭhakathā,
+  Soḷasamahāvāro, Paññattivāravaṇṇanā §1”); `pv_cover()` every line in one page's part;
+  `add_sources_vin.COMM_BOOK['pv']`. No new source errors. Next: the text of pages 1–4.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -792,5 +802,5 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
    Mahāvagga: 12 pages, 144 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
    all 12 pages with guides and maps (finished 2026-12-08); the Pārājikapāḷi (`prj`) is finished (2026-12-09); the Cūḷavagga (`cv`) is finished (2026-12-09); the
-   Mahāvagga (`mv`) is finished (2026-12-14); the Parivāra (`pv`): text setup part 1 done (2026-12-14), next its part 2 (the commentary).
+   Mahāvagga (`mv`) is finished (2026-12-14); the Parivāra (`pv`): text setup done (2026-12-14), next the text of pages 1–4.
 3. Source errors waiting: CST-001–238, TLK-001–009.
