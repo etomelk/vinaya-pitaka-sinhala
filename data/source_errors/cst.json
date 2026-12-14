@@ -3620,6 +3620,142 @@
    "status": "waiting",
    "found": "2026-12-13",
    "reported": null
+  },
+  {
+   "id": "CST-214",
+   "book": "mv",
+   "cst": "248",
+   "file": "vin02a2.att.xml",
+   "where": "Samantapāsādikā, Mahāvagga-aṭṭhakathā, on §248 (page 7)",
+   "given": "nissayācāriyo",
+   "expected": "nissayācariyo (as pabbajjācariyo, upasampadācariyo, uddesācariyo beside it)",
+   "note": "Shown as given; noticed while drafting the page’s English.",
+   "check": {
+    "count": 1,
+    "text": "nissayācāriyo"
+   },
+   "status": "waiting",
+   "found": "2026-12-13",
+   "reported": null
+  },
+  {
+   "id": "CST-215",
+   "book": "mv",
+   "cst": "245",
+   "file": "vin02a2.att.xml",
+   "where": "Samantapāsādikā, Mahāvagga-aṭṭhakathā, the lemma on §245 (page 7)",
+   "given": "Gaṇaṅguṇūpāhanā",
+   "expected": "Guṇaṅguṇūpāhanā (the text’s guṇaṅguṇūpāhanaṃ)",
+   "note": "Shown as given; noticed while drafting the page’s English.",
+   "check": {
+    "count": 1,
+    "text": "Gaṇaṅguṇūpāhanā"
+   },
+   "status": "waiting",
+   "found": "2026-12-13",
+   "reported": null
+  },
+  {
+   "id": "CST-216",
+   "book": "mv",
+   "cst": "313",
+   "file": "vin02m2.mul.xml",
+   "where": "Mahāvagga, Kathinakkhandhaka §313 (page 9)",
+   "given": "Tassaṃ taṃ cīvaraṃ kayiramānaṃ nassati",
+   "expected": "Tassa taṃ cīvaraṃ kayiramānaṃ nassati (as in the 23 parallel cases)",
+   "note": "Shown as given; noticed while drafting the page’s English.",
+   "check": {
+    "count": 1,
+    "text": "Tassaṃ taṃ cīvaraṃ"
+   },
+   "status": "waiting",
+   "found": "2026-12-13",
+   "reported": null
+  },
+  {
+   "id": "CST-217",
+   "book": "mv",
+   "cst": "308",
+   "file": "vin02a2.att.xml",
+   "where": "Samantapāsādikā, Mahāvagga-aṭṭhakathā, on §308 (page 9)",
+   "given": "kucchianauvātāropanamattena",
+   "expected": "kucchianuvātāropanamattena",
+   "note": "Shown as given; noticed while drafting the page’s English.",
+   "check": {
+    "count": 1,
+    "text": "kucchianauvātāropanamattena"
+   },
+   "status": "waiting",
+   "found": "2026-12-13",
+   "reported": null
+  },
+  {
+   "id": "CST-218",
+   "book": "mv",
+   "cst": "294",
+   "file": "vin02m2.mul.xml",
+   "where": "Mahāvagga, Bhesajjakkhandhaka §294 (page 8)",
+   "given": "na, bhikkhave, jā naṃ uddissakataṃ maṃsaṃ",
+   "expected": "jānaṃ (one word)",
+   "note": "Shown as given; noticed while drafting the page’s English.",
+   "check": {
+    "count": 1,
+    "text": "jā naṃ uddissakataṃ"
+   },
+   "status": "waiting",
+   "found": "2026-12-13",
+   "reported": null
+  },
+  {
+   "id": "CST-219",
+   "book": "mv",
+   "cst": "451",
+   "file": "vin02m2.mul.xml",
+   "where": "Mahāvagga, Kosambakakkhandhaka §451 (page 12)",
+   "given": "anā pattidiṭṭhi",
+   "expected": "anāpattidiṭṭhi (one word)",
+   "note": "Shown as given; noticed while drafting the page’s English.",
+   "check": {
+    "count": 1,
+    "text": "anā pattidiṭṭhi"
+   },
+   "status": "waiting",
+   "found": "2026-12-13",
+   "reported": null
+  },
+  {
+   "id": "CST-220",
+   "book": "mv",
+   "cst": "462",
+   "file": "vin02m2.mul.xml",
+   "where": "Mahāvagga, Kosambakakkhandhaka §462 (page 12)",
+   "given": "imino amhākaṃ balañca",
+   "expected": "iminā amhākaṃ balañca (as earlier in the story)",
+   "note": "Shown as given; noticed while drafting the page’s English.",
+   "check": {
+    "count": 1,
+    "text": "imino amhākaṃ"
+   },
+   "status": "waiting",
+   "found": "2026-12-13",
+   "reported": null
+  },
+  {
+   "id": "CST-221",
+   "book": "mv",
+   "cst": "397",
+   "file": "vin02m2.mul.xml",
+   "where": "Mahāvagga, Campeyyakkhandhaka §397 (page 11)",
+   "given": "natthi me, āvuso, āpatti, yamayaṃ paṭikareyya",
+   "expected": "yamahaṃ paṭikareyya (as the 11 parallel sentences)",
+   "note": "Shown as given; noticed while drafting the page’s English.",
+   "check": {
+    "count": 1,
+    "text": "yamayaṃ paṭikareyya"
+   },
+   "status": "waiting",
+   "found": "2026-12-13",
+   "reported": null
   }
  ]
 }

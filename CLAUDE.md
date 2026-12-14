@@ -545,6 +545,12 @@ below).
   and reviewed by three fresh ones (18 changes). **This book's keys:** the commentary `SMV<page>_<k>`, the text
   `MV<page>_<§>_MV<page>`; a text quote cites “Mahāvagga, Mahākhandhaka §N” (`add_sources_vin`: “-khandhako” →
   “-khandhaka”). CST-208–213 logged. Next: pages 7–12.
+- **Mahāvagga (`mv`): hand-written parts done 2026-12-14** (autopilot): pages 7–12 (“The Chapter on Hides
+  (Cammakkhandhaka)”, “… on Medicines (Bhesajjakkhandhaka)”, “… on the Kathina (Kathinakkhandhaka)”, “… on Robes
+  (Cīvarakkhandhaka)”, “… on Campā (Campeyyakkhandhaka)”, “… on the Kosambī Bhikkhus (Kosambakakkhandhaka)”; quotes
+  `tools/q/mv7.py` … `mv12.py`, 51 quotes, 114 in the book; four blocks a page, all **close**), so all 12 pages have
+  their title, lede, summary and band; drafted by six agents, reviewed by three fresh ones (21 changes). CST-214–221
+  logged. Next: the guides.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -717,5 +723,5 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
    the Pārājikapāḷi: 22 pages, 109 guides, three maps, and the Cūḷavagga: 14 pages, 150 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
    all 12 pages with guides and maps (finished 2026-12-08); the Pārājikapāḷi (`prj`) is finished (2026-12-09); the Cūḷavagga (`cv`) is finished (2026-12-09); the
-   Mahāvagga (`mv`) has all 12 pages built (2026-12-13) and is in its hand-written parts, then the Parivāra (`pv`).
-3. Source errors waiting: CST-001–213, TLK-001–009.
+   Mahāvagga (`mv`) has all 12 pages built with their hand-written parts (2026-12-14) and is in its guides, then the Parivāra (`pv`).
+3. Source errors waiting: CST-001–221, TLK-001–009.

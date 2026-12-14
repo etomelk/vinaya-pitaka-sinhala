@@ -9,19 +9,12 @@
   "pv"
  ],
  "book": "mv",
- "step": "parts",
- "part": 2,
+ "step": "guides",
+ "part": 1,
  "next_pages": [
-  7,
-  8,
-  9,
-  10,
-  11,
-  12
+  1
  ],
  "status": "running",
- "note": "2026-12-13: mv hand-written parts, pages 1–6 done. Next: mv hand-written parts, part 2, pages 7–12.",
- "lock": {
-  "since": "2026-12-13T23:41:58Z"
- }
+ "note": "2026-12-13: mv hand-written parts done: pages 7-12 have title, lede, summary and notes band (51 quotes, 114 in the book; independent review; check_site BAD 0), so all 12 pages have theirs. Next: guides, part 1: draw data/divisions/mv.json for all 12 pages (parts of about 250-800 words at CST's section headings, as the Cūḷavagga's), set BOOKS['mv']['guides_in_progress'], then up to 30 guides from page 1 on (bd_vin.py dpd mv first).",
+ "lock": null
 }

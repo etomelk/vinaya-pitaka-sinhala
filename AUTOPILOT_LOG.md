@@ -3318,3 +3318,46 @@ commentary on §184; §78 “ācamanakumbhiyaṃ”; §192's “Sā ce … ayyā
 **For the owner.** Nothing to decide.
 
 **Next.** `mv`, hand-written parts, part 2: pages 7–12.
+
+## 2026-12-14 — Mahāvagga (`mv`): hand-written parts, part 2 (pages 7–12; the parts done)
+
+**Sources.** tipitaka-xml 0e45bf8, tipitaka.lk aa811db, pitaka.lk-archive 59271ad (as the last run); the data of bhi
+1–15, pct 1–12, prj 1–22, cv 1–14 and mv 1–12 regenerated at the start: **no change**.
+
+**Built.** Titles, ledes, summaries and notes bands of pages 7–12 (`src/mv/vagga-7…12.json`, `band-7…12.html`; quotes
+`tools/q/mv7.py` … `mv12.py`, 51 quotes, 114 in the book, copied by `add_sources_vin.py --only`): “The Chapter on Hides
+(Cammakkhandhaka)”, “… on Medicines (Bhesajjakkhandhaka)”, “… on the Kathina (Kathinakkhandhaka)”, “… on Robes
+(Cīvarakkhandhaka)”, “… on Campā (Campeyyakkhandhaka)”, “… on the Kosambī Bhikkhus (Kosambakakkhandhaka)”. Four blocks a
+page, all **close**; ledes 148–150 words. **All 12 pages of the Mahāvagga have their title, lede, summary and band.**
+
+**Drafting and review.** Drafted by six agents (a page each, four then two at a time); reviewed by three fresh agents
+(`docs/REVIEW_BRIEF.md`, two pages each; 21 changes), every changed point read by the lead in the Pāli or the quote:
+- page 7: lede §242 the king has gathered the village heads (Soṇa does not come with them); §259 only four of the five
+  allowances are for the border countries, the robe given to one outside the boundary is not (lede and summary); band
+  §248 corrected: the one “like a teacher” is six rains senior (avassikassa chabbasso … catuvassassa dasavasso,
+  SMV7_03); cuts for length.
+- page 8: lede §282 gruel and honey balls, §295 the famine allowances withdrawn, §304 seeds; band §279 “pressing an
+  enema”, §295 the words “kappiyakuṭiṃ karoma” are the bhikkhus’, not the people’s (SMV8_04), §305 the days counted
+  as the quote counts them (dvīhapaṭiggahitena chāhaṃ …).
+- page 9: lede §320–324 (leaving for other reasons) included; band §311 “a finished robe” (katacīvaraṃ).
+- page 10: band §367/§369 the Blessed One allows the saṅgha to give the sick-nurses the robes and bowl.
+- page 11: lede the six kinds of act at §387 only; band “remain not fully admitted” (anupasampannova).
+- page 12: lede “a senior bhikkhu” (vuḍḍhatarassa, §473), not an elder.
+Left doubtful by the reviewers, read and kept: page 9's SMV9_02 under the commentary's label 306 (it has none for
+307); page 10's summary “robes for the saṅgha, the sick and the dead”; page 12 “Upāli's questions and verses” (§477;
+only the first stanza is his), “enters their midst” (SMV12_03, as ambiguous as the Pāli).
+
+**Checks.** `add_sources_vin.py --check` exact (706 quotes). `check_site` BAD 0 (94 pages). `plant_test
+--pages=mv:7,mv:10,mv:12`: **32 of 32** caught. Playwright, page 8 at 1280 and 390 px: no horizontal overflow; its band
+at 390 px looked at.
+
+**New source errors** (each counted in the XML): CST-214 (vin02a2 on §248 “nissayācāriyo”), CST-215 (vin02a2 on §245
+“Gaṇaṅguṇūpāhanā”, the text’s guṇaṅguṇūpāhanā), CST-216 (vin02m2 §313 “Tassaṃ taṃ cīvaraṃ”, 23 parallels “Tassa”),
+CST-217 (vin02a2 on §308 “kucchianauvātāropanamattena”), CST-218 (vin02m2 §294 “jā naṃ”), CST-219 (§451 “anā
+pattidiṭṭhi”), CST-220 (§462 “imino”), CST-221 (§397 “yamayaṃ”, 11 parallels “yamahaṃ”). Not logged (unsure): §418's
+“adhammena samaggehi” / “vaggehi” in the second and third residences; §458 “vārāṇasī” against “bārāṇasī”; the
+commentary's lemma “ubbhārāti” on §363.
+
+**For the owner.** Nothing to decide.
+
+**Next.** `mv`, guides, part 1: draw `data/divisions/mv.json` for all 12 pages, then up to 30 guides from page 1.
