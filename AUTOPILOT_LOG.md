@@ -3890,7 +3890,7 @@ Adhikaraṇabheda (§340–358); none above 8,000 words. Every CST paragraph a r
   before: only these.
 
 **Checked.** `gen_text` pv 5–10: every CST paragraph and every Buddha Jayanthi unit used once, in order. `check_site`
-BAD 0 (108 pages). `plant_test --pages=pv:5,pv:7,pv:8,pv:10`: **39 of 39** planted errors caught (the footnote and bold plants skipped on every page: the Parivāra’s Sinhala has no footnote and these pages no bold). Playwright, pages 5, 7, 10 and the contents
+BAD 0 (108 pages). `plant_test --pages=pv:5,pv:7,pv:8,pv:10`: **39 of 39** planted errors caught (the footnote and bold plants skipped on every page: the Parivāra’s Sinhala has no footnote and these pages no bold; “two rows in the other order” skipped on page 8, whose rows are too few for it). Playwright, pages 5, 7, 10 and the contents
 page at 1280 and 390 px: no horizontal overflow. (The commit of the pages says “§271–369”: the range is §271–358.)
 
 **New source errors.** None.
