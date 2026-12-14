@@ -245,6 +245,59 @@ body.bd-off .bdd{display:none}
 
 .pane.bjt{display:block}.joinnote.bjt{display:block}
 h1,.sub{overflow-wrap:anywhere}
+
+h2.sec .bd-chip{font-size:11px;padding:4px 10px;min-height:26px;font-weight:400}
+.bd-chip{margin-left:auto;align-self:center;font-family:var(--f-latin);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);background:var(--surface);border:1px solid var(--accent);border-radius:999px;padding:5px 12px;min-height:30px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.bd-chip:hover{background:var(--accent-soft)}
+.bd-chip span{font:inherit;color:inherit;letter-spacing:inherit}
+.bd-chip .bd-arr::before{content:"▾"}
+.bd-chip[aria-expanded="true"] .bd-arr::before{content:"▴"}
+.bd{width:100%;box-sizing:border-box;margin:16px 0 4px;padding:22px 26px 14px;background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:0 4px 4px 0;font-family:var(--f-latin);color:var(--ink);font-size:16px;line-height:1.6}
+.bd[hidden]{display:none}
+.bd-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin-bottom:6px}
+.bd-kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.bd-title{font-size:20px;font-weight:600}
+.bd-draft{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8A5E08;background:var(--gold-soft);border:1px solid var(--gold);border-radius:999px;padding:0 9px}
+.bd h4{margin:18px 0 6px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:500}
+.bd h5{margin:0 0 6px;font-size:15px;font-weight:600;color:var(--accent)}
+.bd .bd-p,.bd-short p{margin:0}
+.bd-pali{font-family:var(--f-si);color:var(--muted);overflow-wrap:anywhere;display:inline-block;max-width:100%}
+.bd-items,.bd-readings{list-style:none;margin:0;padding:0}
+.bd-items li{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:0 10px;align-items:baseline;padding:4px 0;border-bottom:1px dotted var(--rule)}
+.bd-items li:last-child{border-bottom:0}
+.bd-n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.bd-n a{color:var(--accent);text-decoration:none;font-weight:600}
+.bd-n a:hover{text-decoration:underline}
+.bd-body{min-width:0}
+.bd-items .bd-t{margin-right:4px}
+.bd-flow{margin:0;padding-left:1.4em}
+.bd-flow li{padding:3px 0}
+.bd-flow li b{font-weight:600;margin-right:8px}
+.bd-flow .bd-t{margin-right:6px}
+.bd-gloss{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 32px}
+/* a meaning always starts in the meanings column: beside its key word when the word fits the word column, otherwise
+   on the next line (hanging indent). The script marks a row "wrap" when its word is wider than the column, measured on
+   the reader's screen (owner, 2026-10-25); a word breaks only if wider than the panel */
+.bd-gloss div{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;padding:3px 0 3px calc(7em + 10px);border-bottom:1px dotted var(--rule)}
+.bd-gloss dt{flex:0 0 auto;min-width:7em;max-width:calc(100% + 7em + 10px);margin-left:calc(-7em - 10px);overflow-wrap:anywhere;font-weight:600}
+.bd-gloss dd{flex:1 1 9em;margin:0;color:var(--muted)}
+.bd-gloss div.wrap dd{flex-basis:100%}
+.bd-short{background:var(--bg);border:1px solid var(--rule);border-radius:4px;padding:12px 16px}
+.bd-readings li{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;padding:3px 0}
+.bd .xb-type{font-family:var(--f-latin);font-size:12px;letter-spacing:.1em;text-transform:uppercase;border:1px solid currentColor;border-radius:999px;padding:0 8px}
+.bd .xb-reading{color:var(--accent)}
+.bd-cmp{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:0 20px}
+.bd-col{display:grid;grid-template-rows:subgrid;grid-row:span var(--r)}
+.bd-cell{padding:6px 0;border-top:1px dotted var(--rule)}
+.bd-cell .bd-lab{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+.bd-cell.bd-hl{color:var(--good)}
+.bd-cell.bd-hl .bd-t{font-weight:600}
+.bd-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;margin:18px 0 0;padding-top:10px;border-top:1px solid var(--rule);font-size:13px;font-style:italic;color:var(--faint)}
+.bd-close{font-family:var(--f-latin);font-style:normal;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);background:none;border:1px solid var(--rule);border-radius:999px;padding:4px 12px;min-height:30px;cursor:pointer}
+.bd-close:hover{border-color:var(--accent)}
+.row .bdwrap{grid-column:1 / -1}
+body.bd-off .bd-chip,body.bd-off .bd{display:none}
+@media (max-width:480px){.bd-en{display:none}.bd{padding:16px 14px 10px}.bd-items li{grid-template-columns:4.4em minmax(0,1fr)}.bd-gloss{grid-template-columns:1fr}.bd-cmp{display:block}.bd-col{display:block;margin-top:14px;padding:10px 14px;background:var(--bg);border:1px solid var(--rule);border-radius:4px}}
 </style>
 <style id="ux-nav">
 .site-bar .srch{gap:6px}
@@ -308,13 +361,61 @@ h1,.sub{overflow-wrap:anywhere}
     <p class="lede">Riddles in verse, each closing “this question was thought out by the skilled”. §479 asks of non-communion with bhikkhus and bhikkhunīs where not being apart is no offence; of one for whom bowing to an elder is an offence; of one neither suspended nor on probation who yet does not share the training; of one neither living, nor dead, nor quenched; of four saṅghādisesas fallen into by one effort; of four who take a heavy article, three pārājika and one not. §480 asks of pārājika for sexual intercourse where the house has no opening; of sixty-four offences fallen into at once by a step and a word; of a valid upasampadā without motion, announcement or going for refuge; of truth heavy and falsehood light. §481 asks of eating meat after sunset without offence, and of two with one preceptor, one teacher and one announcement, one ordained and one not.</p>
   </div>
   <nav class="tools" aria-label="Page">
-    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button>
+    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button><button type="button" id="bd-toggle" data-on="true">Hide English guides</button>
   </nav>
   <nav aria-label="Sections on this page"><ol class="rules"><li><a href="#p479"><i>§479</i><span lang="pi">1. අවිප්පවාසපඤ්හා</span></a></li><li><a href="#p480"><i>§480</i><span lang="pi">2. පාරාජිකාදිපඤ්හා</span></a></li><li><a href="#p481"><i>§481</i><span lang="pi">3. පාචිත්තියාදිපඤ්හා</span></a></li></ol></nav>
 </header>
 
 <div class="textlist" id="text">
 <!-- BEGIN TEXT -->
+<p class="bd0"><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">Riddle verses on the Vinaya</strong></div>
+<h4>The main idea</h4><p class="bd-p">The page is in verse (§479–481): a long run of riddles on Vinaya points, each closing with the same line, “this question was thought out by the skilled”. Most riddles state a case that seems at odds with the rules (an offence where none seems due, no offence where one seems due, a heavy offence with no act of body or speech, many offences at once); some ask outright how it can be. The text gives the riddles only; it does not give their answers.</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p479">§479</a></span><span class="bd-body"><span class="bd-t">The refrain that closes every riddle: “this question was thought out by the skilled”.</span> <span class="bd-pali" lang="pi">පඤ්හා මෙසා කුසලෙහි චින්තිතා</span></span></li>
+<li><span class="bd-n"><a href="#p479">§479</a></span><span class="bd-body"><span class="bd-t">Riddles on living together and on things: not in communion with bhikkhus and bhikkhunīs, a certain sharing not obtained there, and no offence through not being apart; five things not to be given away and not to be divided, spoken of by the great sage, yet no offence for one who gives them away and uses them; “ten persons I do not speak of, eleven avoided”: an offence for one who salutes an elder.</span> <span class="bd-pali" lang="pi">අවිස්සජ්ජියං අවෙභඞ්ගියං; පඤ්ච වුත්තා මහෙසිනා</span></span></li>
+<li><span class="bd-n"><a href="#p479">§479</a></span><span class="bd-body"><span class="bd-t">Riddles on persons: one not suspended, not on probation, no schismatic, not gone over to another side, standing on the ground of common communion: how could he not share the training? One who approaches the Dhamma asking, neither living nor dead nor quenched: which person do the Buddhas speak of?</span> <span class="bd-pali" lang="pi">කථං නු සික්ඛාය අසාධාරණො සියා</span></span></li>
+<li><span class="bd-n"><a href="#p479">§479</a></span><span class="bd-body"><span class="bd-t">A riddle on pārājika for sexual intercourse: “above the collarbone I do not speak of, below the navel avoided”: how is one pārājika?</span> <span class="bd-pali" lang="pi">උබ්භක්ඛකෙ න වදාමි, අධො නාභිං විවජ්ජිය</span></span></li>
+<li><span class="bd-n"><a href="#p479">§479</a></span><span class="bd-body"><span class="bd-t">The hut by one's own begging: built on a site not appointed, over the measure, with harm (sārambha) and with no space around, no offence; built on an appointed site, of the right measure, without harm and with space around, an offence.</span> <span class="bd-pali" lang="pi">සාරම්භං අපරික්කමනං අනාපත්ති</span></span></li>
+<li><span class="bd-n"><a href="#p479">§479</a></span><span class="bd-body"><span class="bd-t">Riddles on body, speech and mind: one does no bodily act and says nothing to others, yet falls into a heavy offence, a ground for cutting off; one does no evil by body, speech or even mind, and is expelled: how would he be well expelled? One speaks to no human and says no words to others, yet falls into a verbal offence, not a bodily one.</span> <span class="bd-pali" lang="pi">ආපජ්ජෙය්‍ය ගරුකං ඡෙජ්ජවත්ථුං</span></span></li>
+<li><span class="bd-n"><a href="#p479">§479</a></span><span class="bd-body"><span class="bd-t">Riddles on several offences or persons at once: training rules described by the excellent Buddha, four saṅghādisesas, all committed by one effort; two who are both “ekato upasampannā” (ordained on one side), receiving a robe from the hand of both, with different offences; four people plan together and take away a heavy item (garubhaṇḍa): three pārājika, one not.</span> <span class="bd-pali" lang="pi">තයො පාරාජිකා එකො න පාරාජිකො</span></span></li>
+<li><span class="bd-n"><a href="#p480">§480</a></span><span class="bd-body"><span class="bd-t">§480 opens: a woman inside, the bhikkhu outside, no hole in that house: how is one pārājika on account of sexual intercourse? Then oil, honey, molasses and ghee taken and stored by oneself, the seven days not passed, an offence for one who uses them with a reason; an offence with the nissaggiya and a pācittiya with the plain one, for one committing them at once.</span> <span class="bd-pali" lang="pi">ඡිද්දං තස්මිං ඝරෙ නත්ථි</span></span></li>
+<li><span class="bd-n"><a href="#p480">§480</a></span><span class="bd-body"><span class="bd-t">Twenty bhikkhus assembled do an act, perceiving a complete group, a bhikkhu stands twelve yojanas away, and the act is invalid because of an incomplete group; sixty-four offences, all heavy and all with remedy, committed at once by a mere step and a word spoken; wearing the inner robe with the double saṅghāṭi over it, all are nissaggiya; no motion, no proclamation, no “come, bhikkhu” from the Victor, no going for refuge, yet his upasampadā is irreversible.</span> <span class="bd-pali" lang="pi">චතුසට්ඨි ආපත්තියො ආපජ්ජෙය්‍ය එකතො</span></span></li>
+<li><span class="bd-n"><a href="#p480">§480</a></span><span class="bd-body"><span class="bd-t">One who kills a woman not his mother and a man not his father, the fool killing an anariya, touches ānantara by it; one who kills his mother and father does not. An act done without accusing or reminding, against one not present, is well done and the Saṅgha has no offence; done after accusing and reminding, face to face, it is not done and the Saṅgha has an offence. Cutting: an offence and no offence; covering: an offence and no offence. Speaking truth, a heavy offence, and lying, a light one; lying, heavy, and truth, light.</span> <span class="bd-pali" lang="pi">හනෙය්‍ය අනරියං මන්දො, තෙන චානන්තරං ඵුසෙ</span></span></li>
+<li><span class="bd-n"><a href="#p481">§481</a></span><span class="bd-body"><span class="bd-t">Riddles of §481: a robe determined, dyed with dye and also marked (kappakata), an offence for one who uses it; a bhikkhu not mad, not deranged and not afflicted by pain eats meat after sunset, with no offence, and that rule was taught by the Sugata.</span> <span class="bd-pali" lang="pi">අත්ථඞ්ගතෙ සූරියෙ භික්ඛු මංසානි ඛාදති</span></span></li>
+<li><span class="bd-n"><a href="#p481">§481</a></span><span class="bd-body"><span class="bd-t">Riddles on intention and absence: with no lustful mind, no thieving mind and no intent to kill, giving a ticket (salākā) is chejja and receiving it a thullaccaya; with no dangerous forest dwelling, no authorization from the Saṅgha and no kathina spread, one leaves a robe and goes half a yojana, and at dawn there is no offence.</span> <span class="bd-pali" lang="pi">සලාකං දෙන්තස්ස හොති ඡෙජ්ජං</span></span></li>
+<li><span class="bd-n"><a href="#p481">§481</a></span><span class="bd-body"><span class="bd-t">Bodily offences, not verbal, all on different grounds, committed at once, neither first nor last; the same for verbal, not bodily; with three women, three men and three anariyapaṇḍakas one has no intercourse, yet it is chejja on account of intercourse; one asks his mother for a robe, not diverted to the Saṅgha: by what is there an offence for him, and no offence with a relative?</span> <span class="bd-pali" lang="pi">අපුබ්බං අචරිමං ආපජ්ජෙය්‍ය එකතො</span></span></li>
+<li><span class="bd-n"><a href="#p481">§481</a></span><span class="bd-body"><span class="bd-t">The angry one succeeds (ārādhaka) and is blameworthy: what is the thing by which the angry one is praised? The pleased one likewise: by what is the pleased one blameworthy? Saṅghādisesa, thullaccaya, pācittiya, pāṭidesanīya and dukkaṭa committed at once. Two both full twenty years old, one preceptor, one teacher, one proclamation: one ordained, one not.</span> <span class="bd-pali" lang="pi">එකො උපසම්පන්නො එකො අනුපසම්පන්නො</span></span></li>
+<li><span class="bd-n"><a href="#p481">§481</a></span><span class="bd-body"><span class="bd-t">Last riddles: a robe neither marked nor dyed, worn wherever one likes, no offence, and that rule was taught by the Sugata; neither giving nor receiving, with no receiving there, one commits a heavy offence and not a light one, or a light and not a heavy one, through use; one commits a heavy offence with remainder and conceals it out of disrespect, is not a bhikkhunī, and incurs no fault.</span> <span class="bd-pali" lang="pi">ඡාදෙති අනාදරියං පටිච්ච</span></span></li>
+</ul>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>Refrain</b><span class="bd-t">Every riddle closes with the same line (§479–481).</span> <span class="bd-pali" lang="pi">පඤ්හා මෙසා කුසලෙහි චින්තිතා</span></li>
+<li><b>Communion and persons</b><span class="bd-t">Who shares and does not share in communion and training (§479).</span> <span class="bd-pali" lang="pi">සමානසංවාසකභූමියා ඨිතො</span></li>
+<li><b>Seeming non-offences</b><span class="bd-t">Cases with no offence where one seems due (§479–481).</span> <span class="bd-pali" lang="pi">න චස්ස හොති ආපත්ති</span></li>
+<li><b>Seeming offences</b><span class="bd-t">Offences with no act of body or speech (§479).</span> <span class="bd-pali" lang="pi">න කායිකං කිඤ්චි පයොගමාචරෙ</span></li>
+<li><b>Many at once</b><span class="bd-t">Many offences committed together (§479–481).</span> <span class="bd-pali" lang="pi">දුක්කටං ආපජ්ජෙය්‍ය එකතො</span></li>
+<li><b>Acts</b><span class="bd-t">Acts valid or invalid against expectation (§480).</span> <span class="bd-pali" lang="pi">කම්මඤ්ච තං කුප්පෙය්‍ය වග්ගපච්චයා</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">පඤ්හ</span></dt><dd>question; enquiry</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කුසල</span></dt><dd>skilled; expert</dd></div>
+<div><dt><span class="bd-pali" lang="pi">චින්තිත</span></dt><dd>thought; devised</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අවිස්සජ්ජිය</span></dt><dd>not to be given away</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අවෙභඞ්ගිය</span></dt><dd>not to be divided</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උබ්භක්ඛක</span></dt><dd>what is above the collarbone</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සඤ්ඤාචිකා</span></dt><dd>one's own begging</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඡෙජ්ජවත්ථු</span></dt><dd>ground for cutting off (from the Saṅgha)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ගරුභණ්ඩ</span></dt><dd>substantial item; indivisible item</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ගරුක</span></dt><dd>(of an offence) serious; heavy</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අබ්භන්තර</span></dt><dd>inside; interior</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කප්පකත</span></dt><dd>marked (as allowable)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සලාකා</span></dt><dd>ticket; voting stick</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සාවසෙස</span></dt><dd>with remainder</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අනාදරිය</span></dt><dd>disrespect</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>A run of riddles in verse on Vinaya points, each closing “this question was thought out by the skilled”: cases where an offence or no offence, a valid or invalid act, or many offences at once seem impossible. The text gives the riddles only, not their answers.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row rule" id="p479">
   <div class="gut"><a class="pn" href="#p479" aria-label="Paragraph 479">479</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">1. අවිප්පවාසපඤ්හා</h4><p class="g">අසංවාසො භික්ඛූහි ච භික්ඛුනීහි ච;</p><p class="g">සම්භොගො එකච්චො තහිං න ලබ්භති;</p><p class="g">අවිප්පවාසෙන අනාපත්ති;</p><p class="g">පඤ්හා මෙසා කුසලෙහි චින්තිතා.</p><p class="g gs">අවිස්සජ්ජියං අවෙභඞ්ගියං;</p><p class="g">පඤ්ච වුත්තා මහෙසිනා;</p><p class="g">විස්සජ්ජන්තස්ස පරිභුඤ්ජන්තස්ස අනාපත්ති;</p><p class="g">පඤ්හා මෙසා කුසලෙහි චින්තිතා.</p><p class="g gs">දස පුග්ගලෙ න වදාමි, එකාදස විවජ්ජිය;</p><p class="g">වුඩ්ඪං වන්දන්තස්ස ආපත්ති, පඤ්හා මෙසා කුසලෙහි චින්තිතා.</p><p class="g gs">න උක්ඛිත්තකො න ච පන පාරිවාසිකො;</p><p class="g">න සඞ්ඝභින්නො න ච පන පක්ඛසඞ්කන්තො;</p><p class="g">සමානසංවාසකභූමියා ඨිතො;</p><p class="g">කථං නු සික්ඛාය අසාධාරණො සියා;</p><p class="g">පඤ්හා මෙසා කුසලෙහි චින්තිතා.</p><p class="g gs">උපෙති ධම්මං පරිපුච්ඡමානො, කුසලං අත්ථූපසඤ්හිතං;</p><p class="g">න ජීවති න මතො න නිබ්බුතො, තං පුග්ගලං කතමං වදන්ති බුද්ධා;</p><p class="g">පඤ්හා මෙසා කුසලෙහි චින්තිතා.</p><p class="g gs">උබ්භක්ඛකෙ න වදාමි, අධො නාභිං විවජ්ජිය;</p><p class="g">මෙථුනධම්මපච්චයා, කථං පාරාජිකො සියා;</p><p class="g">පඤ්හා මෙසා කුසලෙහි චින්තිතා.</p><p class="g gs">භික්ඛු සඤ්ඤාචිකාය කුටිං කරොති;</p><p class="g">අදෙසිතවත්ථුකං පමාණාතික්කන්තං;</p><p class="g">සාරම්භං අපරික්කමනං අනාපත්ති;</p><p class="g">පඤ්හා මෙසා කුසලෙහි චින්තිතා.</p><p class="g gs">භික්ඛු සඤ්ඤාචිකාය කුටිං කරොති;</p><p class="g">දෙසිතවත්ථුකං පමාණිකං;</p><p class="g">අනාරම්භං සපරික්කමනං ආපත්ති;</p><p class="g">පඤ්හා මෙසා කුසලෙහි චින්තිතා.</p><p class="g gs">න කායිකං කිඤ්චි පයොගමාචරෙ;</p><p class="g">න චාපි වාචාය පරෙ භණෙය්‍ය;</p><p class="g">ආපජ්ජෙය්‍ය ගරුකං ඡෙජ්ජවත්ථුං;</p><p class="g">පඤ්හා මෙසා කුසලෙහි චින්තිතා.</p><p class="g gs">න කායිකං වාචසිකඤ්ච කිඤ්චි;</p><p class="g">මනසාපි සන්තො න කරෙය්‍ය පාපං;</p><p class="g">සො නාසිතො කින්ති සුනාසිතො භවෙ;</p><p class="g">පඤ්හා මෙසා කුසලෙහි චින්තිතා.</p><p class="g gs">අනාලපන්තො මනුජෙන කෙනචි;</p><p class="g">වාචාගිරං නො ච පරෙ භණෙය්‍ය;</p><p class="g">ආපජ්ජෙය්‍ය වාචසිකං න කායිකං;</p><p class="g">පඤ්හා මෙසා කුසලෙහි චින්තිතා.</p><p class="g gs">සික්ඛාපදා බුද්ධවරෙන වණ්ණිතා;</p><p class="g">සඞ්ඝාදිසෙසා චතුරො භවෙය්‍යුං;</p><p class="g">ආපජ්ජෙය්‍ය එකපයොගෙන සබ්බෙ;</p><p class="g">පඤ්හා මෙසා කුසලෙහි චින්තිතා.</p><p class="g gs">උභො එකතො උපසම්පන්නා;</p><p class="g">උභින්නං හත්ථතො චීවරං පටිග්ගණ්හෙය්‍ය;</p><p class="g">සියා ආපත්තියො නානා;</p><p class="g">පඤ්හා මෙසා කුසලෙහි චින්තිතා.</p><p class="g gs">චතුරො ජනා සංවිධාය;</p><p class="g">ගරුභණ්ඩං අවාහරුං;</p><p class="g">තයො පාරාජිකා එකො න පාරාජිකො;</p><p class="g">පඤ්හා මෙසා කුසලෙහි චින්තිතා.</p></div>
@@ -389,6 +490,30 @@ h1,.sub{overflow-wrap:anywhere}
     var id=location.hash.slice(1);if(!id)return;var el=document.getElementById(id);
     if(el&&el.classList.contains("anc")){var r=el.closest(".row");if(r)r.classList.add("hit");}}
   window.addEventListener("hashchange",hit);hit();
+})();
+</script>
+<script>
+(function(){
+  var K="kn-bd-shown",chips=document.querySelectorAll(".bd-chip"),tog=document.getElementById("bd-toggle");
+  function panel(b){return document.getElementById(b.getAttribute("aria-controls"));}
+  function open(b,on){var s=panel(b);if(!s)return;b.setAttribute("aria-expanded",String(on));s.hidden=!on;}
+  chips.forEach(function(b){open(b,false);b.addEventListener("click",function(){open(b,b.getAttribute("aria-expanded")!=="true");});});
+  document.querySelectorAll(".bd-close").forEach(function(c){c.addEventListener("click",function(){
+    var id=c.getAttribute("aria-controls");chips.forEach(function(b){if(b.getAttribute("aria-controls")===id){open(b,false);b.focus();}});});});
+  if(tog){
+    function set(on){document.body.classList.toggle("bd-off",!on);tog.setAttribute("data-on",String(on));
+      tog.textContent=on?"Hide English guides":"Show English guides";if(!on)chips.forEach(function(b){open(b,false);});}
+    var v=true;try{v=localStorage.getItem(K)!=="0";}catch(e){}
+    set(v);
+    tog.addEventListener("click",function(){var on=tog.getAttribute("data-on")!=="true";set(on);try{localStorage.setItem(K,on?"1":"0");}catch(e){}});
+  }
+  /* key words wider than the word column put their meaning on the next line, in the meanings column; measured when a
+     panel opens, when the fonts arrive and when the window changes size */
+  var gl=document.querySelectorAll(".bd-gloss dt");
+  function fit(dt){var m=parseFloat(getComputedStyle(dt).minWidth)||0,w=dt.getBoundingClientRect().width;
+    if(w>0)dt.parentNode.classList.toggle("wrap",w>m+1);}
+  if(window.ResizeObserver){var ro=new ResizeObserver(function(es){es.forEach(function(e){fit(e.target);});});
+    gl.forEach(function(d){ro.observe(d);});}else gl.forEach(fit);
 })();
 </script>
 <script id="ux-nav-js">

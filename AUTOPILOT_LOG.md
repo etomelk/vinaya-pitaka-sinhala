@@ -4286,3 +4286,53 @@ like a dropped “na”; to be read against another edition before logging), §3
 **For the owner.** Nothing to decide.
 
 **Next.** `pv`, guides, part 4: pages 11–20 (30 guides); then the maps.
+
+## 2026-12-14 — Parivāra (`pv`): guides, part 4 (pages 11–20): the guides done
+
+**Sources.** `bash tools/setup.sh --dpd`: tipitaka-xml 5cca802, tipitaka.lk aa811db, pitaka.lk-archive 59271ad (as the
+last run); the text data of bhi, pct, prj, cv, mv and pv regenerated: **no change**.
+
+**Built.** 30 guides: page 11 `g` (the Aparagāthāsaṅgaṇika, §359), page 12 `g` (the Codanākaṇḍa, §360–364), page 13 `g`
+(the Cūḷasaṅgāma, §365–367), page 14 g1–g4 (the Mahāsaṅgāma, §368–402), page 15 g1–g3 (the Kathinabheda, §403–416),
+page 16 g1–g12 (the Upālipañcaka, §417–469), page 17 g1–g2 (the Atthāpattisamuṭṭhāna, §470–473), page 18 g1–g2 (the
+Dutiyagāthāsaṅgaṇika, §474–478), page 19 `g` (the Sedamocanagāthā, §479–481), page 20 g1–g3 (the Pañcavagga,
+§482–501). **103 guides in the book**; `BOOKS['pv']['guides_in_progress']` removed. Drafted by seven agents from a
+Parivāra brief (scratchpad: the general rules of `docs/GUIDE_BRIEF.md`, pages 2, 4, 8 and 10's guides as models, counts
+only where stated, nothing in short filled in, the settled English terms) and reviewed by five fresh ones
+(`docs/REVIEW_BRIEF.md`; about 95 changes).
+Reviewers' changes in short: counts the text does not state taken out (page 14 g1 “the first ten”, g3 “eighteen
+grounds”, g4 “three verses”, “four questions”; page 15 g1 “seven kinds of condition”, g3 “ten things”, “eight liftings”
+(§416 also names antarubbhāra); page 16 “three pairs”, “four wrong courses”, “eight sets”; page 20 g3 “the seven
+settlements”, “the four kinds of act”); page 14 g1 §373 the accuser is the one established in five things; page 15 g1
+the conditioning runs both ways, not “each for the next”; page 16 ajjhācāra “misconduct”, kammassa vatta “the duty of
+the act”, cāvanādhippāya “intending a fall” without an added object, tathāsaññī “acting on his perception” (DPD),
+gamika “setting out on a journey”, the ascetic practices the text gives in short no longer filled in, §458 “laid down
+(‘by me’, the answer says)” for the drafted “the Blessed One has laid down” (the answers name no speaker; “Upāli asks”
+kept); page 18 g1 navaka and “sante” (§477) left in Pāli; page 19 the riddles put back in the text's order, “kinti
+sunāsito bhave” a question, ārādhaka “succeeds”; page 20 g2 lohituppādaka “one who has caused blood to flow”.
+Read by the lead and settled: page 14's part names were the wrong way round (§379–382 tell how one goes by each wrong
+course, §383–386 how one does not): g2 “How one goes by a wrong course”, g3 “How one does not go by a wrong course, and
+what can be made clear”, in `data/divisions/pv.json` and the guides, before the review; the reviewer then checked
+both guides read the right way round. Checked in the Pāli: §458's “Paññattetaṃ, upāli, mayā …”; page 18 g1 “For
+striking oneself, two” (dve attānaṃ vadhitvāna). The Sedamocanagāthā has no answers in the text (read: the closing
+block has only its closing line and summary verse): the guide gives the riddles alone.
+Left doubtful: §428 and §450, §462 state “five” and list four or six (given as stated, no comment); §446 “anuyogo na
+dātabbo”, §455 “Pasāretā hoti no sāretā”, padapaccābhaṭṭha, kammākamma, ekāvatta, matikamma, saṅgāmāvacara, vippakāra
+kept in Pāli; §452 ṭhapetabbo “set aside”; §465 asamādānacāra glossed with “(the robes)” as DPD does; page 16 g9–g10
+number their sets “first … eighth” by place in the text (as page 7's guides do).
+
+**Checks.** Every file `bd_vin.py checkfile` ok; `bd_vin.py check pv` 0 problems. `check_site` BAD 0 (118 pages).
+`plant_test --pages=pv:16,pv:19`: **19 of 19** caught. Playwright, page 16 with all twelve guides open at 1280 and 390 px: no
+horizontal overflow.
+
+**New source errors** (each counted in the XML, `vin02m4`): CST-270 (§455 “yathādhammaṃ yathāvinaye”), CST-271 (§456
+“dhammānulomaṃ <pb/> jānāti” on the fool's side, the “na” lost), CST-272 (§459 “vinidhāya diṭṭhi voharanto”), CST-273
+(§473 “kāyato ca vācato na samuṭṭhanti”, for “vācato ca”), CST-274 (§476 “Na <pb/> pācittiyāni” for “Nava”), CST-275
+(§498 “tathāgate <pb/> sāvakānaṃ” for “tathāgatena”). Not logged (punctuation, or not certain): §393, §436, §440, §451,
+§454 quote marks; §443 a stray dash; §364 “Codakassaattajhāpanaṃ”; §394 “byāharitabbanti” beside §368 “byāhātabbaṃ”
+(a variant form); §477 “Katinaṃ bhante dātabbaṃ” beside the answer's “sante” (perhaps for “sante”; not certain);
+§422 “bahujanaarucito” (the negative, right).
+
+**For the owner.** Nothing to decide. When the maps (next run) are done, the whole Vinaya Piṭaka is built.
+
+**Next.** `pv`, maps: `tools/maps_pv.py` (master map) and the mind map (103 leaves), then the plan's `status` `done`.

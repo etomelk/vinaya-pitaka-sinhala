@@ -1,0 +1,224 @@
+{
+ "id": "16-g5",
+ "book": "pv",
+ "page": 16,
+ "section": "g5",
+ "paras": [
+  "436",
+  "439"
+ ],
+ "title": "5. Attādānavaggo",
+ "titleEnglish": "Taking up a case oneself (Attādānavagga) (1)",
+ "reviewed": true,
+ "mainIdea": "Upāli asks about the accuser (codaka) who wishes to accuse another, and each answer is a set of five. §436: five things he should review in himself first, each with what others will tell him if he lacks it; §437: five things to set up in himself (how he will speak); §438: five things to bear in mind. §439 asks to which bhikkhu asking for leave (okāsakamma) it is not to be granted, and to which it is: five factors each way.",
+ "items": [
+  {
+   "text": "The question: having reviewed how many things in himself should an accuser who wishes to accuse another accuse him? The answer: five.",
+   "pali": "Codakena, bhante, bhikkhunā paraṃ codetukāmena kati dhamme ajjhattaṃ paccavekkhitvā paro codetabbo",
+   "paras": "436"
+  },
+  {
+   "text": "First: “Am I pure in bodily conduct, flawless and irreproachable? Is this in me or not?” If he is not, there are those who will tell him: “Let the venerable first train in bodily conduct.”",
+   "pali": "parisuddhakāyasamācāro nu khomhi",
+   "paras": "436"
+  },
+  {
+   "text": "Second, the same for verbal conduct: if he is not pure in it, they will tell him to train in speech first.",
+   "pali": "parisuddhavacīsamācāro nu khomhi",
+   "paras": "436"
+  },
+  {
+   "text": "Third: “Is a mind of goodwill set up in me towards my fellows in the holy life, without resentment?” If not, they will tell him to set up a mind of goodwill towards them.",
+   "pali": "mettaṃ nu kho me cittaṃ paccupaṭṭhitaṃ sabrahmacārīsu anāghātaṃ",
+   "paras": "436"
+  },
+  {
+   "text": "Fourth: “Am I learned, one who holds and stores what he has learnt”, the teachings good in the beginning, middle and end? If not, they will tell him to learn the tradition (āgama).",
+   "pali": "bahussuto nu khomhi sutadharo sutasannicayo",
+   "paras": "436"
+  },
+  {
+   "text": "Fifth: “Have both Pātimokkhas come down to me well in detail, well analysed, well recited, well decided, by rule and by detail?” If not, and asked “Where was this said by the Blessed One?” he cannot answer, they will tell him to learn the Vinaya.",
+   "pali": "ubhayāni kho me pātimokkhāni vitthārena svāgatāni honti",
+   "paras": "436"
+  },
+  {
+   "text": "Five things to set up in himself: “I will speak at the right time, not at the wrong time; with what is true, not with what is untrue; gently, not harshly; with what is connected with good, not with what is not; with a mind of goodwill, not with hatred inside.”",
+   "pali": "Kālena vakkhāmi no akālena, bhūtena vakkhāmi no abhūtena",
+   "paras": "437"
+  },
+  {
+   "text": "Five things to bear in mind: compassion, seeking welfare, sympathy, rising out of the offence, and putting the Vinaya first.",
+   "pali": "Kāruññatā, hitesitā, anukampatā, āpattivuṭṭhānatā, vinayapurekkhāratā",
+   "paras": "438"
+  },
+  {
+   "text": "Leave is not to be granted to a bhikkhu who asks for it and has five factors: he is impure in bodily conduct, impure in verbal conduct, impure in livelihood, foolish and inexperienced, and not able to give an account when he is questioned.",
+   "pali": "nālaṃ okāsakammaṃ kātuṃ",
+   "paras": "439"
+  },
+  {
+   "text": "Leave may be granted to one with the five opposite factors: pure in bodily and verbal conduct and in livelihood, wise and experienced, able to give an account when questioned.",
+   "pali": "paṇḍito hoti byatto paṭibalo anuyuñjiyamāno anuyogaṃ dātuṃ",
+   "paras": "439"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Not to be granted leave",
+   "To be granted leave"
+  ],
+  "rows": [
+   {
+    "label": "bodily conduct (§439)",
+    "cells": [
+     {
+      "text": "impure",
+      "pali": "Aparisuddhakāyasamācāro hoti"
+     },
+     {
+      "text": "pure",
+      "pali": "Parisuddhakāyasamācāro hoti"
+     }
+    ]
+   },
+   {
+    "label": "verbal conduct",
+    "cells": [
+     {
+      "text": "impure",
+      "pali": "aparisuddhavacīsamācāro hoti"
+     },
+     {
+      "text": "pure",
+      "pali": "parisuddhavacīsamācāro hoti"
+     }
+    ]
+   },
+   {
+    "label": "livelihood",
+    "cells": [
+     {
+      "text": "impure",
+      "pali": "aparisuddhājīvo hoti"
+     },
+     {
+      "text": "pure",
+      "pali": "parisuddhājīvo hoti"
+     }
+    ]
+   },
+   {
+    "label": "understanding",
+    "cells": [
+     {
+      "text": "foolish, inexperienced",
+      "pali": "bālo hoti abyatto"
+     },
+     {
+      "text": "wise, experienced",
+      "pali": "paṇḍito hoti byatto"
+     }
+    ]
+   },
+   {
+    "label": "when questioned",
+    "cells": [
+     {
+      "text": "not able to give an account",
+      "pali": "na paṭibalo anuyuñjiyamāno"
+     },
+     {
+      "text": "able to give an account",
+      "pali": "byatto paṭibalo anuyuñjiyamāno"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Review",
+   "text": "Five things the accuser reviews in himself, and what others will say if he lacks them (§436).",
+   "pali": "pañca dhamme ajjhattaṃ paccavekkhitvā"
+  },
+  {
+   "step": "Set up",
+   "text": "Five ways he will speak (§437).",
+   "pali": "pañca dhamme ajjhattaṃ upaṭṭhāpetvā"
+  },
+  {
+   "step": "Bear in mind",
+   "text": "Five things he keeps in mind (§438).",
+   "pali": "pañca dhamme ajjhattaṃ manasi karitvā"
+  },
+  {
+   "step": "Leave",
+   "text": "Five factors for which leave is not granted, five for which it is (§439).",
+   "pali": "okāsakammaṃ kārāpentassa"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "codaka",
+   "meaning": "accuser; complainant"
+  },
+  {
+   "pali": "codetukāma",
+   "meaning": "wanting to accuse"
+  },
+  {
+   "pali": "paccavekkhitabba",
+   "meaning": "should be reviewed; should be reflected on"
+  },
+  {
+   "pali": "acchidda",
+   "meaning": "unbroken; flawless"
+  },
+  {
+   "pali": "appaṭimaṃsa",
+   "meaning": "irreproachable; unimpeachable"
+  },
+  {
+   "pali": "anāghāta",
+   "meaning": "without annoyance; without resentment"
+  },
+  {
+   "pali": "sutasannicaya",
+   "meaning": "storing up learning"
+  },
+  {
+   "pali": "svāgata",
+   "meaning": "learned by heart; mastered"
+  },
+  {
+   "pali": "suppavattī",
+   "meaning": "well recited; flowing smoothly"
+  },
+  {
+   "pali": "dosantara",
+   "meaning": "with anger inside; with aversion"
+  },
+  {
+   "pali": "hitesitā",
+   "meaning": "seeking benefit; benevolence"
+  },
+  {
+   "pali": "āpattivuṭṭhānatā",
+   "meaning": "rising out of an offence"
+  },
+  {
+   "pali": "vinayapurekkhāratā",
+   "meaning": "honouring the Vinaya; putting the Vinaya first"
+  },
+  {
+   "pali": "okāsakamma",
+   "meaning": "permission; leave"
+  },
+  {
+   "pali": "abyatta",
+   "meaning": "inexperienced; incompetent"
+  }
+ ],
+ "inShort": "Before accusing another, a bhikkhu reviews five things in himself, sets up five ways of speaking and bears five things in mind; leave is refused to one who asks with five factors and granted to one with the five opposite ones."
+}

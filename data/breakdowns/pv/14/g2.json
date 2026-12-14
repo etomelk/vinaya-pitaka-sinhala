@@ -1,0 +1,197 @@
+{
+ "id": "14-g2",
+ "book": "pv",
+ "page": 14,
+ "section": "g2",
+ "paras": [
+  "379",
+  "382"
+ ],
+ "title": "2. Agatiagantabbo",
+ "titleEnglish": "How one goes by a wrong course",
+ "reviewed": true,
+ "mainIdea": "§379–382 explain “one should not go the wrong way through desire, hatred, delusion, fear”: for each wrong course the text asks how one going by it goes, names what moves him, and then gives the eighteen grounds on which he explains things the wrong way round (in full for desire and fear, in short for hatred and delusion), and what follows for him. A verse closes: whoever transgresses the Dhamma through desire, hatred, fear or delusion, his fame wanes like the moon in the dark fortnight.",
+ "items": [
+  {
+   "text": "Through desire: thinking “this is my preceptor, teacher, co-resident pupil, apprentice, one with the same preceptor, one with the same teacher, an acquaintance, a companion, or a relative”, out of sympathy for him and to protect him, one explains what is not the Dhamma as the Dhamma.",
+   "pali": "tassānukampāya tassānurakkhāya adhammaṃ dhammoti dīpeti",
+   "paras": "379"
+  },
+  {
+   "text": "The eighteen grounds, in pairs: not the Dhamma as the Dhamma and the Dhamma as not; not the Vinaya as the Vinaya and the reverse; what was not said, not spoken by the Tathāgata as said, and the reverse; what was not practised by the Tathāgata as practised, and the reverse; what was not laid down by the Tathāgata as laid down, and the reverse.",
+   "pali": "abhāsitaṃ alapitaṃ tathāgatena bhāsitaṃ lapitaṃ tathāgatenāti dīpeti",
+   "paras": "379"
+  },
+  {
+   "text": "And: no offence as an offence, and the reverse; a light offence as heavy, and the reverse; an offence with a remainder as one without, and the reverse; a serious (duṭṭhulla) offence as not serious, and the reverse.",
+   "pali": "sāvasesaṃ āpattiṃ anavasesā āpattīti dīpeti",
+   "paras": "379"
+  },
+  {
+   "text": "Going the wrong way through desire on these eighteen grounds, one is acting for the harm and unhappiness of many, for the harm, the hurt and the suffering of gods and humans; one carries oneself about wounded and damaged, is blameworthy and censured by the wise, and makes much demerit.",
+   "pali": "khataṃ upahataṃ attānaṃ pariharati",
+   "paras": "379"
+  },
+  {
+   "text": "Through hatred: one bears resentment, thinking he did me harm, does me harm, will do me harm; did, does, will do harm to one dear and pleasing to me (in short); did, does, will do good to one not dear (in short). By these nine grounds of resentment, resentful, angry and overcome by anger, one explains the eighteen grounds the wrong way round (in short), with the same outcome.",
+   "pali": "Imehi navahi āghātavatthūhi",
+   "paras": "380"
+  },
+  {
+   "text": "Through delusion: one who is lustful goes by lust, one who hates by hatred, one who is deluded by delusion, one who has grasped (a view) by view; deluded, confused, overcome by delusion, one explains the eighteen grounds the wrong way round (in short), with the same outcome.",
+   "pali": "parāmaṭṭho diṭṭhivasena gacchati",
+   "paras": "381"
+  },
+  {
+   "text": "Through fear: thinking “this one relies on rough ground, or on thickets, or on the powerful; he is harsh and rough and will make a danger to my life or to my spiritual life”, afraid out of fear of him, one explains the eighteen grounds the wrong way round (given in full), with the same outcome.",
+   "pali": "jīvitantarāyaṃ vā brahmacariyantarāyaṃ vā karissatī",
+   "paras": "382"
+  },
+  {
+   "text": "The verse: whoever transgresses the Dhamma through desire, hatred, fear or delusion, his fame wanes like the moon in the dark fortnight.",
+   "pali": "Nihīyati tassa yaso, kāḷapakkheva",
+   "paras": "382"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "what moves him",
+   "the eighteen grounds"
+  ],
+  "rows": [
+   {
+    "label": "desire (§379)",
+    "cells": [
+     {
+      "text": "sympathy for his preceptor, teacher, pupil, friend or relative",
+      "pali": "tassānukampāya"
+     },
+     {
+      "text": "in full"
+     }
+    ]
+   },
+   {
+    "label": "hatred (§380)",
+    "cells": [
+     {
+      "text": "the nine grounds of resentment",
+      "pali": "navahi āghātavatthūhi"
+     },
+     {
+      "text": "in short"
+     }
+    ]
+   },
+   {
+    "label": "delusion (§381)",
+    "cells": [
+     {
+      "text": "lust, hatred, delusion, view",
+      "pali": "Ratto rāgavasena gacchati"
+     },
+     {
+      "text": "in short"
+     }
+    ]
+   },
+   {
+    "label": "fear (§382)",
+    "cells": [
+     {
+      "text": "fear of one who may endanger his life or spiritual life",
+      "pali": "tassa bhayā bhīto"
+     },
+     {
+      "text": "in full"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "The question",
+   "text": "How does one going the wrong way go? Asked for each of the four (§379–382).",
+   "pali": "kathaṃ chandāgatiṃ gacchati"
+  },
+  {
+   "step": "The motive",
+   "text": "Sympathy, resentment, delusion, fear.",
+   "pali": "āghātaṃ bandhati"
+  },
+  {
+   "step": "Eighteen grounds",
+   "text": "He explains Dhamma, Vinaya, the Tathāgata's word, practice and rules, and offences the wrong way round.",
+   "pali": "Imehi aṭṭhārasahi vatthūhi"
+  },
+  {
+   "step": "The outcome",
+   "text": "Harm to many; himself wounded, blamed, making demerit; the waning moon of the verse (§382).",
+   "pali": "bahuñca apuññaṃ pasavati"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "idhekacca",
+   "meaning": "here a certain (person)"
+  },
+  {
+   "pali": "samānupajjhāyaka",
+   "meaning": "someone with the same preceptor"
+  },
+  {
+   "pali": "ñātisālohita",
+   "meaning": "family and blood relative"
+  },
+  {
+   "pali": "dīpeti",
+   "meaning": "explains; makes out"
+  },
+  {
+   "pali": "āciṇṇa",
+   "meaning": "practised; done (by)"
+  },
+  {
+   "pali": "sāvasesa",
+   "meaning": "(of an offence) with a remainder; curable"
+  },
+  {
+   "pali": "anavasesa",
+   "meaning": "(of an offence) without remainder; incurable"
+  },
+  {
+   "pali": "duṭṭhulla",
+   "meaning": "(of an offence) serious; heavy"
+  },
+  {
+   "pali": "āghātavatthu",
+   "meaning": "ground for resentment"
+  },
+  {
+   "pali": "parāmaṭṭha",
+   "meaning": "grasped tightly; clung to"
+  },
+  {
+   "pali": "gahananissita",
+   "meaning": "relying on thickets"
+  },
+  {
+   "pali": "brahmacariyantarāya",
+   "meaning": "danger to one's spiritual life"
+  },
+  {
+   "pali": "sānuvajja",
+   "meaning": "blameworthy (to)"
+  },
+  {
+   "pali": "nihīyati",
+   "meaning": "declines; wanes"
+  },
+  {
+   "pali": "kāḷapakkha",
+   "meaning": "dark fortnight; waning moon"
+  }
+ ],
+ "inShort": "Going the wrong way through desire, hatred, delusion or fear, one explains eighteen things the wrong way round, to the harm of many and of oneself; whoever transgresses the Dhamma so, his fame wanes like the moon in the dark fortnight."
+}

@@ -1,0 +1,216 @@
+{
+ "id": "20-g2",
+ "book": "pv",
+ "page": 20,
+ "section": "g2",
+ "paras": [
+  "489",
+  "497"
+ ],
+ "title": "1. Kammavaggo",
+ "titleEnglish": "Acts (Kammavagga) (2)",
+ "reviewed": true,
+ "mainIdea": "The four acts and their five ways of failing are given again (§489). Failure by the ground is now set out as giving full ordination to persons who may not receive it (§490); the motion, the announcement, the boundary and the assembly are given in the same words as before (§491–494). Then the text asks to how many occasions (ṭhāna) each of the four acts goes and names them (§495–496), sets out again who takes part in acts by groups of four, five, ten and twenty (§497), and closes the first vagga, the Kammavagga.",
+ "items": [
+  {
+   "text": "The four acts (by informing, with a motion only, with a motion and one announcement, with a motion and three announcements) fail in five ways: by the ground, the motion, the announcement, the boundary or the assembly.",
+   "pali": "Imāni cattāri kammāni katihākārehi vipajjanti",
+   "paras": "489"
+  },
+  {
+   "text": "By the ground: one gives full ordination to a paṇḍaka, to one living in communion by theft (theyyasaṃvāsaka), to one who went over to another religion, to an animal, to a matricide, a patricide, a killer of an arahant, one who has violated a bhikkhunī, a schismatic, one who has caused blood to flow (lohituppādaka), a hermaphrodite, or a person under twenty years; each is “an act failed by the ground, not in accordance with the Dhamma”.",
+   "pali": "Paṇḍakaṃ upasampādeti, vatthuvipannaṃ adhammakammaṃ",
+   "paras": "490"
+  },
+  {
+   "text": "By the motion and by the announcement, five ways each, as before: not mentioning the ground, the Saṅgha, the person or the motion, or placing the motion afterwards; not mentioning the ground, the Saṅgha or the person, leaving out the announcement, or announcing at the wrong time.",
+   "pali": "sāvanaṃ hāpeti, akāle vā sāveti",
+   "paras": "491–492"
+  },
+  {
+   "text": "By the boundary, eleven ways, as before (a boundary too small or too large, with a broken line of markers, with a shadow as a marker, with no marker; agreed on standing outside it, on a river, on the sea, on a natural lake; joining or overlapping another boundary); by the assembly, twelve ways, as before.",
+   "pali": "Ekādasahi ākārehi sīmato kammāni vipajjanti",
+   "paras": "493–494"
+  },
+  {
+   "text": "To how many occasions does each act go? The act by informing goes to five, the act with a motion only to nine, the act with a motion and one announcement to seven, the act with a motion and three announcements to seven.",
+   "pali": "Apalokanakammaṃ pañca ṭhānāni gacchati",
+   "paras": "495"
+  },
+  {
+   "text": "The act by informing: osāraṇa (readmission), nissāraṇa, bhaṇḍukamma, brahmadaṇḍa, and kammalakkhaṇa as the fifth.",
+   "pali": "Osāraṇaṃ, nissāraṇaṃ, bhaṇḍukammaṃ, brahmadaṇḍaṃ, kammalakkhaṇaññeva pañcamaṃ",
+   "paras": "496"
+  },
+  {
+   "text": "The act with a motion only: osāraṇa, nissāraṇa, uposatha, pavāraṇā, appointment (sammuti), giving, receiving, postponement (paccukkaḍḍhana), and kammalakkhaṇa as the ninth.",
+   "pali": "uposathaṃ, pavāraṇaṃ, sammutiṃ, dānaṃ, paṭiggahaṃ, paccukkaḍḍhanaṃ",
+   "paras": "496"
+  },
+  {
+   "text": "The act with a motion and one announcement: osāraṇa, nissāraṇa, appointment, giving, lifting (uddharaṇa), confession (desanā), and kammalakkhaṇa as the seventh.",
+   "pali": "sammutiṃ, dānaṃ, uddharaṇaṃ, desanaṃ, kammalakkhaṇaññeva sattamaṃ",
+   "paras": "496"
+  },
+  {
+   "text": "The act with a motion and three announcements: osāraṇa, nissāraṇa, appointment, giving, restraint (niggaha), admonition (samanubhāsanā), and kammalakkhaṇa as the seventh.",
+   "pali": "niggahaṃ, samanubhāsanaṃ, kammalakkhaṇaññeva sattamaṃ",
+   "paras": "496"
+  },
+  {
+   "text": "In acts by groups of four, five, ten and twenty, that many regular bhikkhus are qualified for the act and the other regular bhikkhus give consent; the one on whom the Saṅgha does the act is neither, but deserves the act. The first vagga closes.",
+   "pali": "Kammavaggo niṭṭhito paṭhamo",
+   "paras": "497"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Occasions stated",
+   "The last named"
+  ],
+  "rows": [
+   {
+    "label": "act by informing (§495–496)",
+    "cells": [
+     {
+      "text": "five",
+      "pali": "Apalokanakammaṃ pañca ṭhānāni gacchati"
+     },
+     {
+      "text": "kammalakkhaṇa, the fifth",
+      "pali": "kammalakkhaṇaññeva pañcamaṃ"
+     }
+    ]
+   },
+   {
+    "label": "motion only (§495–496)",
+    "cells": [
+     {
+      "text": "nine",
+      "pali": "Ñattikammaṃ nava ṭhānāni gacchati"
+     },
+     {
+      "text": "kammalakkhaṇa, the ninth",
+      "pali": "kammalakkhaṇaññeva navamaṃ"
+     }
+    ]
+   },
+   {
+    "label": "motion and one announcement (§495–496)",
+    "cells": [
+     {
+      "text": "seven",
+      "pali": "Ñattidutiyakammaṃ satta ṭhānāni gacchati"
+     },
+     {
+      "text": "kammalakkhaṇa, the seventh",
+      "pali": "kammalakkhaṇaññeva sattamaṃ"
+     }
+    ]
+   },
+   {
+    "label": "motion and three announcements (§495–496)",
+    "cells": [
+     {
+      "text": "seven",
+      "pali": "Ñatticatutthakammaṃ satta ṭhānāni gacchati"
+     },
+     {
+      "text": "kammalakkhaṇa, the seventh",
+      "pali": "kammalakkhaṇaññeva sattamaṃ"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Five ways",
+   "text": "The four acts and how they fail (§489).",
+   "pali": "pañcahākārehi vipajjanti"
+  },
+  {
+   "step": "Ground",
+   "text": "Full ordination given to those who may not receive it (§490).",
+   "pali": "Ūnavīsativassaṃ puggalaṃ upasampādeti"
+  },
+  {
+   "step": "As before",
+   "text": "Motion, announcement, boundary, assembly (§491–494).",
+   "pali": "vatthuṃ na parāmasati"
+  },
+  {
+   "step": "Occasions",
+   "text": "Five, nine, seven and seven, each named (§495–496).",
+   "pali": "kati ṭhānāni gacchati"
+  },
+  {
+   "step": "Who takes part",
+   "text": "Qualified, giving consent, deserving the act; the vagga closes (§497).",
+   "pali": "so neva kammapatto nāpi chandāraho, api ca kammāraho"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "vipajjati",
+   "meaning": "goes wrong; fails"
+  },
+  {
+   "pali": "vatthuvipanna",
+   "meaning": "failed by its ground; with flawed grounds"
+  },
+  {
+   "pali": "upasampādeti",
+   "meaning": "gives full ordination (to)"
+  },
+  {
+   "pali": "theyyasaṃvāsaka",
+   "meaning": "who lives in the community by theft; by false pretences"
+  },
+  {
+   "pali": "titthiyapakkantaka",
+   "meaning": "who has gone over to another religion"
+  },
+  {
+   "pali": "bhikkhunidūsaka",
+   "meaning": "who has violated a bhikkhunī"
+  },
+  {
+   "pali": "ubhatobyañjana",
+   "meaning": "hermaphrodite"
+  },
+  {
+   "pali": "ūnavīsativassa",
+   "meaning": "under twenty years of age"
+  },
+  {
+   "pali": "osāraṇa",
+   "meaning": "(of a suspended monk) reinstatement; readmission"
+  },
+  {
+   "pali": "nissāraṇa",
+   "meaning": "driving out"
+  },
+  {
+   "pali": "brahmadaṇḍa",
+   "meaning": "(vinaya) punishment by not admonishing, instructing or communicating with the offender"
+  },
+  {
+   "pali": "paccukkaḍḍhanā",
+   "meaning": "postponing; deferring"
+  },
+  {
+   "pali": "uddharaṇa",
+   "meaning": "lifting; removing"
+  },
+  {
+   "pali": "samanubhāsanā",
+   "meaning": "admonishing; sternly advising"
+  },
+  {
+   "pali": "chandāraha",
+   "meaning": "one who should give consent (by proxy)"
+  }
+ ],
+ "inShort": "The four acts fail in five ways; failure by the ground is giving full ordination to those who may not receive it, the other four ways as before. The act by informing goes to five occasions, the act with a motion only to nine, the other two to seven each; the vagga closes with who takes part in an act."
+}

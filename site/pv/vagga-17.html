@@ -245,6 +245,59 @@ body.bd-off .bdd{display:none}
 
 .pane.bjt{display:block}.joinnote.bjt{display:block}
 h1,.sub{overflow-wrap:anywhere}
+
+h2.sec .bd-chip{font-size:11px;padding:4px 10px;min-height:26px;font-weight:400}
+.bd-chip{margin-left:auto;align-self:center;font-family:var(--f-latin);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);background:var(--surface);border:1px solid var(--accent);border-radius:999px;padding:5px 12px;min-height:30px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.bd-chip:hover{background:var(--accent-soft)}
+.bd-chip span{font:inherit;color:inherit;letter-spacing:inherit}
+.bd-chip .bd-arr::before{content:"▾"}
+.bd-chip[aria-expanded="true"] .bd-arr::before{content:"▴"}
+.bd{width:100%;box-sizing:border-box;margin:16px 0 4px;padding:22px 26px 14px;background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:0 4px 4px 0;font-family:var(--f-latin);color:var(--ink);font-size:16px;line-height:1.6}
+.bd[hidden]{display:none}
+.bd-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin-bottom:6px}
+.bd-kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.bd-title{font-size:20px;font-weight:600}
+.bd-draft{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8A5E08;background:var(--gold-soft);border:1px solid var(--gold);border-radius:999px;padding:0 9px}
+.bd h4{margin:18px 0 6px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:500}
+.bd h5{margin:0 0 6px;font-size:15px;font-weight:600;color:var(--accent)}
+.bd .bd-p,.bd-short p{margin:0}
+.bd-pali{font-family:var(--f-si);color:var(--muted);overflow-wrap:anywhere;display:inline-block;max-width:100%}
+.bd-items,.bd-readings{list-style:none;margin:0;padding:0}
+.bd-items li{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:0 10px;align-items:baseline;padding:4px 0;border-bottom:1px dotted var(--rule)}
+.bd-items li:last-child{border-bottom:0}
+.bd-n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.bd-n a{color:var(--accent);text-decoration:none;font-weight:600}
+.bd-n a:hover{text-decoration:underline}
+.bd-body{min-width:0}
+.bd-items .bd-t{margin-right:4px}
+.bd-flow{margin:0;padding-left:1.4em}
+.bd-flow li{padding:3px 0}
+.bd-flow li b{font-weight:600;margin-right:8px}
+.bd-flow .bd-t{margin-right:6px}
+.bd-gloss{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 32px}
+/* a meaning always starts in the meanings column: beside its key word when the word fits the word column, otherwise
+   on the next line (hanging indent). The script marks a row "wrap" when its word is wider than the column, measured on
+   the reader's screen (owner, 2026-10-25); a word breaks only if wider than the panel */
+.bd-gloss div{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;padding:3px 0 3px calc(7em + 10px);border-bottom:1px dotted var(--rule)}
+.bd-gloss dt{flex:0 0 auto;min-width:7em;max-width:calc(100% + 7em + 10px);margin-left:calc(-7em - 10px);overflow-wrap:anywhere;font-weight:600}
+.bd-gloss dd{flex:1 1 9em;margin:0;color:var(--muted)}
+.bd-gloss div.wrap dd{flex-basis:100%}
+.bd-short{background:var(--bg);border:1px solid var(--rule);border-radius:4px;padding:12px 16px}
+.bd-readings li{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;padding:3px 0}
+.bd .xb-type{font-family:var(--f-latin);font-size:12px;letter-spacing:.1em;text-transform:uppercase;border:1px solid currentColor;border-radius:999px;padding:0 8px}
+.bd .xb-reading{color:var(--accent)}
+.bd-cmp{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:0 20px}
+.bd-col{display:grid;grid-template-rows:subgrid;grid-row:span var(--r)}
+.bd-cell{padding:6px 0;border-top:1px dotted var(--rule)}
+.bd-cell .bd-lab{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+.bd-cell.bd-hl{color:var(--good)}
+.bd-cell.bd-hl .bd-t{font-weight:600}
+.bd-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;margin:18px 0 0;padding-top:10px;border-top:1px solid var(--rule);font-size:13px;font-style:italic;color:var(--faint)}
+.bd-close{font-family:var(--f-latin);font-style:normal;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);background:none;border:1px solid var(--rule);border-radius:999px;padding:4px 12px;min-height:30px;cursor:pointer}
+.bd-close:hover{border-color:var(--accent)}
+.row .bdwrap{grid-column:1 / -1}
+body.bd-off .bd-chip,body.bd-off .bd{display:none}
+@media (max-width:480px){.bd-en{display:none}.bd{padding:16px 14px 10px}.bd-items li{grid-template-columns:4.4em minmax(0,1fr)}.bd-gloss{grid-template-columns:1fr}.bd-cmp{display:block}.bd-col{display:block;margin-top:14px;padding:10px 14px;background:var(--bg);border:1px solid var(--rule);border-radius:4px}}
 </style>
 <style id="ux-nav">
 .site-bar .srch{gap:6px}
@@ -308,13 +361,76 @@ h1,.sub{overflow-wrap:anywhere}
     <p class="lede">Thirteen statements “there is an offence” (atthāpatti): one falls into it without or with intent and emerges from it without or with intent (four), or with a wholesome, unwholesome or indeterminate mind and emerges with any of the three (nine) (§470). Then from how many originations each rule originates: the first pārājika from one (body and mind, not speech), the other three from three (§470); of the thirteen saṅghādisesas, emission and bodily contact from one, lewd words and praising sensual service to oneself from three, the go-between, the hut and the large dwelling from six, the two pārājika charges from three, the four not given up after the third admonition from one (body, speech and mind) (§471); the sekhiyas in short, the last from one (§472). By class (§473): four pārājikas three, thirteen saṅghādisesas six, two aniyatas three, thirty nissaggiyas and ninety-two pācittiyas six, four pāṭidesanīyas four, seventy-five sekhiyas three.</p>
   </div>
   <nav class="tools" aria-label="Page">
-    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button>
+    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button><button type="button" id="bd-toggle" data-on="true">Hide English guides</button>
   </nav>
   <nav aria-label="Sections on this page"><ol class="rules"><li><a href="#p470"><i>§470</i><span lang="pi">1. පාරාජිකං</span></a></li><li><a href="#p471"><i>§471</i><span lang="pi">2. සඞ්ඝාදිසෙසං</span></a></li><li><a href="#p473"><i>§473</i><span lang="pi">3. පාරාජිකාදි</span></a></li></ol></nav>
 </header>
 
 <div class="textlist" id="text">
 <!-- BEGIN TEXT -->
+<p class="bd0"><span class="bd0-h">There is an offence: the pārājikas, saṅghādisesas and the rest · §470–472</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g1">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g1" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">There is an offence: the pārājikas, saṅghādisesas and the rest</strong></div>
+<h4>The main idea</h4><p class="bd-p">§470 opens with the pairs “there is an offence one falls into … and emerges from …”: without or with intention, and with a wholesome, unwholesome or indeterminate mind. It then asks, rule by rule, by how many origins each offence originates: the four pārājikas (§470), the thirteen saṅghādisesas (§471), and, after the rest in short, the last sekhiya rule (§472).</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p470">§470</a></span><span class="bd-body"><span class="bd-t">There is an offence one falls into without intention (acittaka) and emerges from with intention (sacittaka); with intention and without; without and without; with and with.</span> <span class="bd-pali" lang="pi">අත්ථාපත්ති අචිත්තකො ආපජ්ජති, සචිත්තකො වුට්ඨාති</span></span></li>
+<li><span class="bd-n"><a href="#p470">§470</a></span><span class="bd-body"><span class="bd-t">There is an offence one falls into with a wholesome, unwholesome or indeterminate mind, and emerges from with a wholesome, unwholesome or indeterminate mind: every pairing is given.</span> <span class="bd-pali" lang="pi">අත්ථාපත්ති කුසලචිත්තො ආපජ්ජති, අකුසලචිත්තො වුට්ඨාති</span></span></li>
+<li><span class="bd-n"><a href="#p470">§470</a></span><span class="bd-body"><span class="bd-t">The first pārājika originates by one origin: from body and mind, not from speech.</span> <span class="bd-pali" lang="pi">පඨමං පාරාජිකං එකෙන සමුට්ඨානෙන සමුට්ඨාති</span></span></li>
+<li><span class="bd-n"><a href="#p470">§470</a></span><span class="bd-body"><span class="bd-t">The second, third and fourth pārājika each by three origins: from body and mind, not speech; from speech and mind, not body; from body, speech and mind. “The four pārājikas are finished.”</span> <span class="bd-pali" lang="pi">දුතියං පාරාජිකං තීහි සමුට්ඨානෙහි සමුට්ඨාති</span></span></li>
+<li><span class="bd-n"><a href="#p471">§471</a></span><span class="bd-body"><span class="bd-t">The saṅghādisesa of one who emits semen by making an effort, and of one who engages in bodily contact with a woman: one origin, from body and mind, not speech.</span> <span class="bd-pali" lang="pi">උපක්කමිත්වා අසුචිං මොචෙන්තස්ස සඞ්ඝාදිසෙසො</span></span></li>
+<li><span class="bd-n"><a href="#p471">§471</a></span><span class="bd-body"><span class="bd-t">The saṅghādisesa of one who addresses a woman with lewd words: three origins (the three with mind); of one who speaks in praise of ministering to one’s own sensuality in a woman’s presence: three, in short.</span> <span class="bd-pali" lang="pi">මාතුගාමං දුට්ඨුල්ලාහි වාචාහි ඔභාසෙන්තස්ස සඞ්ඝාදිසෙසො තීහි සමුට්ඨානෙහි</span></span></li>
+<li><span class="bd-n"><a href="#p471">§471</a></span><span class="bd-body"><span class="bd-t">The saṅghādisesa of one who engages in matchmaking: six origins: from body; from speech; from body and speech; from body and mind; from speech and mind; from body, speech and mind. Having a hut built by one’s own begging, and having a large dwelling built: six, in short.</span> <span class="bd-pali" lang="pi">සඤ්චරිත්තං සමාපජ්ජන්තස්ස සඞ්ඝාදිසෙසො ඡහි සමුට්ඨානෙහි සමුට්ඨාති</span></span></li>
+<li><span class="bd-n"><a href="#p471">§471</a></span><span class="bd-body"><span class="bd-t">The saṅghādisesa of one who charges a bhikkhu with a groundless pārājika, and of one who does so taking some aspect of a legal issue belonging to another class as a pretext: three origins, in short.</span> <span class="bd-pali" lang="pi">භික්ඛුං අමූලකෙන පාරාජිකෙන ධම්මෙන අනුද්ධංසෙන්තස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p471">§471</a></span><span class="bd-body"><span class="bd-t">The saṅghādisesa of the schismatic bhikkhu, of the bhikkhus who follow a schismatic, of the bhikkhu difficult to admonish, and of the corrupter of families, each not giving up after the third admonition: one origin, from body, speech and mind. “The thirteen saṅghādisesas are finished.”</span> <span class="bd-pali" lang="pi">යාවතතියං සමනුභාසනාය න පටිනිස්සජ්ජන්තස්ස</span></span></li>
+<li><span class="bd-n"><a href="#p472">§472</a></span><span class="bd-body"><span class="bd-t">The rest is in short up to the last sekhiya: the dukkaṭa of one who defecates, urinates or spits into water out of disrespect originates by one origin, from body and mind, not speech. “The sekhiyas are finished.”</span> <span class="bd-pali" lang="pi">උදකෙ උච්චාරං වා පස්සාවං වා ඛෙළං වා කරොන්තස්ස දුක්කටං</span></span></li>
+</ul>
+<h4>Side by side</h4><div class="bd-cmp" style="--n:2">
+<div class="bd-col" style="--r:9"><h5>origins</h5>
+<div class="bd-cell"><span class="bd-lab">first pārājika (§470)</span><span class="bd-t">one</span> <span class="bd-pali" lang="pi">එකෙන සමුට්ඨානෙන</span></div>
+<div class="bd-cell"><span class="bd-lab">second to fourth pārājika (§470)</span><span class="bd-t">three</span> <span class="bd-pali" lang="pi">තීහි සමුට්ඨානෙහි</span></div>
+<div class="bd-cell"><span class="bd-lab">emission, bodily contact (§471)</span><span class="bd-t">one</span></div>
+<div class="bd-cell"><span class="bd-lab">lewd words, praise of ministering (§471)</span><span class="bd-t">three</span></div>
+<div class="bd-cell"><span class="bd-lab">matchmaking, hut, large dwelling (§471)</span><span class="bd-t">six</span> <span class="bd-pali" lang="pi">ඡහි සමුට්ඨානෙහි</span></div>
+<div class="bd-cell"><span class="bd-lab">the groundless charges (§471)</span><span class="bd-t">three</span></div>
+<div class="bd-cell"><span class="bd-lab">the four not giving up (§471)</span><span class="bd-t">one</span></div>
+<div class="bd-cell"><span class="bd-lab">last sekhiya (§472)</span><span class="bd-t">one</span></div>
+</div>
+<div class="bd-col" style="--r:9"><h5>from</h5>
+<div class="bd-cell"><span class="bd-lab">first pārājika (§470)</span><span class="bd-t">body and mind</span></div>
+<div class="bd-cell"><span class="bd-lab">second to fourth pārājika (§470)</span><span class="bd-t">the three that include mind</span></div>
+<div class="bd-cell"><span class="bd-lab">emission, bodily contact (§471)</span><span class="bd-t">body and mind</span></div>
+<div class="bd-cell"><span class="bd-lab">lewd words, praise of ministering (§471)</span><span class="bd-t">the three that include mind</span></div>
+<div class="bd-cell"><span class="bd-lab">matchmaking, hut, large dwelling (§471)</span><span class="bd-t">every one of the six</span></div>
+<div class="bd-cell"><span class="bd-lab">the groundless charges (§471)</span><span class="bd-t">in short</span></div>
+<div class="bd-cell"><span class="bd-lab">the four not giving up (§471)</span><span class="bd-t">body, speech and mind</span> <span class="bd-pali" lang="pi">කායතො ච වාචතො ච චිත්තතො ච සමුට්ඨාති</span></div>
+<div class="bd-cell"><span class="bd-lab">last sekhiya (§472)</span><span class="bd-t">body and mind</span></div>
+</div>
+</div>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>There is an offence</b><span class="bd-t">Falling into it and emerging, by intention and kind of mind (§470).</span> <span class="bd-pali" lang="pi">අත්ථාපත්ති</span></li>
+<li><b>Pārājikas</b><span class="bd-t">One origin, then three (§470).</span> <span class="bd-pali" lang="pi">චත්තාරො පාරාජිකා නිට්ඨිතා</span></li>
+<li><b>Saṅghādisesas</b><span class="bd-t">One, three or six origins, rule by rule (§471).</span> <span class="bd-pali" lang="pi">තෙරස සඞ්ඝාදිසෙසා නිට්ඨිතා</span></li>
+<li><b>Sekhiyas</b><span class="bd-t">In short, the last rule: one origin (§472).</span> <span class="bd-pali" lang="pi">සෙඛියා නිට්ඨිතා</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">අචිත්තක</span></dt><dd>without thought; unintentional</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සචිත්තක</span></dt><dd>intentional; deliberate</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ආපජ්ජති</span></dt><dd>(of an offence) falls into</dd></div>
+<div><dt><span class="bd-pali" lang="pi">වුට්ඨාති</span></dt><dd>(of an offence) emerges from</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අබ්‍යාකතචිත්ත</span></dt><dd>with an indeterminate mind</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සමුට්ඨාන</span></dt><dd>origination; origin</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අසුචි</span></dt><dd>semen</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කායසංසග්ග</span></dt><dd>physical contact</dd></div>
+<div><dt><span class="bd-pali" lang="pi">දුට්ඨුල්ල</span></dt><dd>(of speech) lewd; obscene</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අත්තකාමපාරිචරියා</span></dt><dd>ministering to one’s own sensuality</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සඤ්චරිත්ත</span></dt><dd>matchmaking</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සඤ්ඤාචිකා</span></dt><dd>one’s own begging</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අමූලක</span></dt><dd>groundless</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අඤ්ඤභාගිය</span></dt><dd>(vinaya) belonging to another class</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ලෙසමත්ත</span></dt><dd>a mere pretext</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>There is an offence one falls into and emerges from with or without intention and with a wholesome, unwholesome or indeterminate mind. The text gives, rule by rule, by how many origins (body, speech, mind and their combinations) each pārājika and saṅghādisesa originates, the rest in short, and the last sekhiya.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g1">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row rule" id="p470">
   <div class="gut"><a class="pn" href="#p470" aria-label="Paragraph 470">470</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">1. පාරාජිකං</h4><p>අත්ථාපත්ති අචිත්තකො ආපජ්ජති, සචිත්තකො වුට්ඨාති. අත්ථාපත්ති සචිත්තකො ආපජ්ජති, අචිත්තකො වුට්ඨාති. අත්ථාපත්ති අචිත්තකො ආපජ්ජති, අචිත්තකො වුට්ඨාති. අත්ථාපත්ති සචිත්තකො ආපජ්ජති, සචිත්තකො වුට්ඨාති. අත්ථාපත්ති කුසලචිත්තො ආපජ්ජති, කුසලචිත්තො වුට්ඨාති. අත්ථාපත්ති කුසලචිත්තො ආපජ්ජති, අකුසලචිත්තො වුට්ඨාති. අත්ථාපත්ති කුසලචිත්තො ආපජ්ජති, අබ්‍යාකතචිත්තො වුට්ඨාති. අත්ථාපත්ති අකුසලචිත්තො ආපජ්ජති, කුසලචිත්තො වුට්ඨාති. අත්ථාපත්ති අකුසලචිත්තො ආපජ්ජති, අකුසලචිත්තො වුට්ඨාති. අත්ථාපත්ති අකුසලචිත්තො ආපජ්ජති, අබ්‍යාකතචිත්තො වුට්ඨාති. අත්ථාපත්ති අබ්‍යාකතචිත්තො ආපජ්ජති, කුසලචිත්තො වුට්ඨාති. අත්ථාපත්ති අබ්‍යාකතචිත්තො ආපජ්ජති, අකුසලචිත්තො වුට්ඨාති. අත්ථාපත්ති අබ්‍යාකතචිත්තො ආපජ්ජති, අබ්‍යාකතචිත්තො වුට්ඨාති.</p><p>පඨමං පාරාජිකං කතිහි සමුට්ඨානෙහි සමුට්ඨාති? පඨමං පාරාජිකං එකෙන සමුට්ඨානෙන සමුට්ඨාති. කායතො ච චිත්තතො ච සමුට්ඨාති, න වාචතො.</p><p>දුතියං පාරාජිකං කතිහි සමුට්ඨානෙහි සමුට්ඨාති? දුතියං පාරාජිකං තීහි සමුට්ඨානෙහි සමුට්ඨාති – සියා කායතො ච චිත්තතො ච සමුට්ඨාති, න වාචතො; සියා වාචතො ච චිත්තතො ච සමුට්ඨාති, න කායතො; සියා කායතො ච වාචතො ච චිත්තතො ච සමුට්ඨාති.</p><p>තතියං පාරාජිකං කතිහි සමුට්ඨානෙහි සමුට්ඨාති? තතියං පාරාජිකං තීහි සමුට්ඨානෙහි සමුට්ඨාති – සියා කායතො ච චිත්තතො ච සමුට්ඨාති, න වාචතො; සියා වාචතො ච චිත්තතො ච සමුට්ඨාති, න කායතො; සියා කායතො ච වාචතො ච චිත්තතො ච සමුට්ඨාති.</p><p>චතුත්ථං පාරාජිකං කතිහි සමුට්ඨානෙහි සමුට්ඨාති? චතුත්ථං පාරාජිකං තීහි සමුට්ඨානෙහි සමුට්ඨාති – සියා කායතො ච චිත්තතො ච සමුට්ඨාති, න වාචතො; සියා වාචතො ච චිත්තතො ච සමුට්ඨාති, න කායතො; සියා කායතො ච වාචතො ච චිත්තතො ච සමුට්ඨාති.</p><p class="ctr">චත්තාරො පාරාජිකා නිට්ඨිතා.</p></div>
@@ -330,6 +446,58 @@ h1,.sub{overflow-wrap:anywhere}
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>…පෙ… අනාදරියං පටිච්ච උදකෙ උච්චාරං වා පස්සාවං වා ඛෙළං වා කරොන්තස්ස දුක්කටං කතිහි සමුට්ඨානෙහි සමුට්ඨාති? අනාදරියං පටිච්ච උදකෙ උච්චාරං වා පස්සාවං වා ඛෙළං වා කරොන්තස්ස දුක්කටං එකෙන සමුට්ඨානෙන සමුට්ඨාති – කායතො ච චිත්තතො ච සමුට්ඨාති, න වාචතො.</p><p class="ctr">සෙඛියා නිට්ඨිතා.</p></div>
   <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><h4 class="sih">සේඛියා</h4><p>1. ... අනදර පිණිස පරිභෝග ජලයෙහි මල හෝ මූ හෝ කෙළ හෝ හෙළන්නහු පිළිබඳ දුකුළා ඇවැත කෙතෙක් සමුට්ඨානයෙන් නඟී ද යත්: අනදර පිණිස පිරිබෝ දියෙහි මල හෝ මූ හෝ කෙළ හෝ හෙළන්නහු පිළිබඳ දුකුළා ඇවැත එක් සමුට්ඨානයෙකින් නඟියි: කයින් ද සිතින් ද නඟියි, වචනයෙන් නො නඟි.</p><p class="ctr">සේඛියා නිමි.</p></div>
 </div>
+<p class="bd0"><span class="bd0-h">Offences of the pārājika class and the rest · §473</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g2">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g2" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">Offences of the pārājika class and the rest</strong></div>
+<h4>The main idea</h4><p class="bd-p">§473 asks, class by class, by how many origins the offences of each class originate, and answers with the number and the combinations of body, speech and mind.</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p473">§473</a></span><span class="bd-body"><span class="bd-t">The four pārājikas: three origins: from body and mind, not speech; from speech and mind, not body; from body, speech and mind.</span> <span class="bd-pali" lang="pi">චත්තාරො පාරාජිකා තීහි සමුට්ඨානෙහි සමුට්ඨන්ති</span></span></li>
+<li><span class="bd-n"><a href="#p473">§473</a></span><span class="bd-body"><span class="bd-t">The thirteen saṅghādisesas: six origins.</span> <span class="bd-pali" lang="pi">තෙරස සඞ්ඝාදිසෙසා ඡහි සමුට්ඨානෙහි සමුට්ඨන්ති</span></span></li>
+<li><span class="bd-n"><a href="#p473">§473</a></span><span class="bd-body"><span class="bd-t">The two aniyatas: three origins, the three that include mind.</span> <span class="bd-pali" lang="pi">ද්වෙ අනියතා තීහි සමුට්ඨානෙහි සමුට්ඨන්ති</span></span></li>
+<li><span class="bd-n"><a href="#p473">§473</a></span><span class="bd-body"><span class="bd-t">The thirty nissaggiya pācittiyas: six origins: from body; from speech; from body and speech; from body and mind; from speech and mind; from body, speech and mind.</span> <span class="bd-pali" lang="pi">තිංස නිස්සග්ගියා පාචිත්තියා ඡහි සමුට්ඨානෙහි සමුට්ඨන්ති</span></span></li>
+<li><span class="bd-n"><a href="#p473">§473</a></span><span class="bd-body"><span class="bd-t">The ninety-two pācittiyas: six origins, the same six.</span> <span class="bd-pali" lang="pi">ද්වෙනවුති පාචිත්තියා ඡහි සමුට්ඨානෙහි සමුට්ඨන්ති</span></span></li>
+<li><span class="bd-n"><a href="#p473">§473</a></span><span class="bd-body"><span class="bd-t">The four pāṭidesanīyas: four origins: from body, not speech or mind; from body and speech, not mind; from body and mind, not speech; from body, speech and mind.</span> <span class="bd-pali" lang="pi">චත්තාරො පාටිදෙසනීයා චතූහි සමුට්ඨානෙහි සමුට්ඨන්ති</span></span></li>
+<li><span class="bd-n"><a href="#p473">§473</a></span><span class="bd-body"><span class="bd-t">The seventy-five sekhiyas: three origins, the three that include mind.</span> <span class="bd-pali" lang="pi">පඤ්චසත්තති සෙඛියා තීහි සමුට්ඨානෙහි සමුට්ඨන්ති</span></span></li>
+</ul>
+<h4>Side by side</h4><div class="bd-cmp" style="--n:2">
+<div class="bd-col" style="--r:8"><h5>origins</h5>
+<div class="bd-cell"><span class="bd-lab">four pārājikas</span><span class="bd-t">three</span> <span class="bd-pali" lang="pi">තීහි සමුට්ඨානෙහි</span></div>
+<div class="bd-cell"><span class="bd-lab">thirteen saṅghādisesas</span><span class="bd-t">six</span> <span class="bd-pali" lang="pi">ඡහි සමුට්ඨානෙහි</span></div>
+<div class="bd-cell"><span class="bd-lab">two aniyatas</span><span class="bd-t">three</span></div>
+<div class="bd-cell"><span class="bd-lab">thirty nissaggiya pācittiyas</span><span class="bd-t">six</span></div>
+<div class="bd-cell"><span class="bd-lab">ninety-two pācittiyas</span><span class="bd-t">six</span></div>
+<div class="bd-cell"><span class="bd-lab">four pāṭidesanīyas</span><span class="bd-t">four</span> <span class="bd-pali" lang="pi">චතූහි සමුට්ඨානෙහි</span></div>
+<div class="bd-cell"><span class="bd-lab">seventy-five sekhiyas</span><span class="bd-t">three</span></div>
+</div>
+<div class="bd-col" style="--r:8"><h5>from</h5>
+<div class="bd-cell"><span class="bd-lab">four pārājikas</span><span class="bd-t">the three that include mind</span></div>
+<div class="bd-cell"><span class="bd-lab">thirteen saṅghādisesas</span><span class="bd-t">six combinations of body, speech and mind</span></div>
+<div class="bd-cell"><span class="bd-lab">two aniyatas</span><span class="bd-t">the three that include mind</span></div>
+<div class="bd-cell"><span class="bd-lab">thirty nissaggiya pācittiyas</span><span class="bd-t">body; speech; body and speech; body and mind; speech and mind; body, speech and mind</span></div>
+<div class="bd-cell"><span class="bd-lab">ninety-two pācittiyas</span><span class="bd-t">the same six</span></div>
+<div class="bd-cell"><span class="bd-lab">four pāṭidesanīyas</span><span class="bd-t">body; body and speech; body and mind; body, speech and mind</span></div>
+<div class="bd-cell"><span class="bd-lab">seventy-five sekhiyas</span><span class="bd-t">the three that include mind</span></div>
+</div>
+</div>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>Question</b><span class="bd-t">By how many origins does each class originate? (§473)</span> <span class="bd-pali" lang="pi">කතිහි සමුට්ඨානෙහි සමුට්ඨන්ති</span></li>
+<li><b>Three</b><span class="bd-t">The pārājikas, aniyatas and sekhiyas: the three that include mind (§473).</span> <span class="bd-pali" lang="pi">සියා වාචතො ච චිත්තතො ච සමුට්ඨන්ති, න කායතො</span></li>
+<li><b>Six</b><span class="bd-t">The saṅghādisesas, nissaggiyas and pācittiyas (§473).</span> <span class="bd-pali" lang="pi">සියා කායතො සමුට්ඨන්ති, න වාචතො න චිත්තතො</span></li>
+<li><b>Four</b><span class="bd-t">The pāṭidesanīyas: all with body (§473).</span> <span class="bd-pali" lang="pi">චතූහි සමුට්ඨානෙහි</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">සමුට්ඨාන</span></dt><dd>origination; origin</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සමුට්ඨාති</span></dt><dd>originates; arises</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අනියත</span></dt><dd>(vinaya) undetermined (offence)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">නිස්සග්ගිය</span></dt><dd>involving relinquishment</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පාචිත්තිය</span></dt><dd>(vinaya) offence requiring confession</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පාටිදෙසනීය</span></dt><dd>to be acknowledged</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සෙඛිය</span></dt><dd>training rule; rule of conduct</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ද්වෙනවුති</span></dt><dd>ninety-two</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පඤ්චසත්තති</span></dt><dd>seventy-five</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>Class by class: the pārājikas, aniyatas and sekhiyas originate by three origins, the saṅghādisesas, nissaggiya pācittiyas and pācittiyas by six, the pāṭidesanīyas by four.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g2">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row rule" id="p473">
   <div class="gut"><a class="pn" href="#p473" aria-label="Paragraph 473">473</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">3. පාරාජිකාදි</h4><p>චත්තාරො පාරාජිකා කතිහි සමුට්ඨානෙහි සමුට්ඨන්ති? චත්තාරො පාරාජිකා තීහි සමුට්ඨානෙහි සමුට්ඨන්ති – සියා කායතො ච චිත්තතො ච සමුට්ඨන්ති, න වාචතො; සියා වාචතො ච චිත්තතො ච සමුට්ඨන්ති, න කායතො; සියා කායතො ච වාචතො ච චිත්තතො ච සමුට්ඨන්ති.</p><p>තෙරස සඞ්ඝාදිසෙසා කතිහි සමුට්ඨානෙහි සමුට්ඨන්ති? තෙරස සඞ්ඝාදිසෙසා ඡහි සමුට්ඨානෙහි සමුට්ඨන්ති – සියා කායතො සමුට්ඨන්ති, න වාචතො න චිත්තතො; සියා වාචතො සමුට්ඨන්ති, න කායතො න චිත්තතො; සියා කායතො ච වාචතො න සමුට්ඨන්ති, න චිත්තතො; සියා කායතො ච චිත්තතො ච සමුට්ඨන්ති, න වාචතො; සියා වාචතො ච චිත්තතො ච සමුට්ඨන්ති, න කායතො; සියා කායතො ච වාචතො ච චිත්තතො ච සමුට්ඨන්ති.</p><p>ද්වෙ අනියතා කතිහි සමුට්ඨානෙහි සමුට්ඨන්ති? ද්වෙ අනියතා තීහි සමුට්ඨානෙහි සමුට්ඨන්ති – සියා කායතො ච චිත්තතො ච සමුට්ඨන්ති, න වාචතො; සියා වාචතො ච චිත්තතො ච සමුට්ඨන්ති, න කායතො; සියා කායතො ච වාචතො ච චිත්තතො ච සමුට්ඨන්ති.</p><p>තිංස නිස්සග්ගියා පාචිත්තියා කතිහි සමුට්ඨානෙහි සමුට්ඨන්ති? තිංස නිස්සග්ගියා පාචිත්තියා ඡහි සමුට්ඨානෙහි සමුට්ඨන්ති – සියා කායතො සමුට්ඨන්ති, න වාචතො න චිත්තතො; සියා වාචතො සමුට්ඨන්ති, න කායතො න චිත්තතො; සියා කායතො ච වාචතො ච සමුට්ඨන්ති, න චිත්තතො; සියා කායතො ච චිත්තතො ච සමුට්ඨන්ති, න වාචතො; සියා වාචතො ච චිත්තතො ච සමුට්ඨන්ති, න කායතො; සියා කායතො ච වාචතො ච චිත්තතො ච සමුට්ඨන්ති.</p><p>ද්වෙනවුති පාචිත්තියා කතිහි සමුට්ඨානෙහි සමුට්ඨන්ති? ද්වෙනවුති පාචිත්තියා ඡහි සමුට්ඨානෙහි සමුට්ඨන්ති – සියා කායතො සමුට්ඨන්ති, න වාචතො න චිත්තතො; සියා වාචතො සමුට්ඨන්ති, න කායතො න චිත්තතො; සියා කායතො ච වාචතො ච සමුට්ඨන්ති, න චිත්තතො; සියා කායතො ච චිත්තතො ච සමුට්ඨන්ති න වාචතො; සියා වාචතො ච චිත්තතො ච සමුට්ඨන්ති, න කායතො; සියා කායතො ච වාචතො ච චිත්තතො ච සමුට්ඨන්ති.</p><p>චත්තාරො පාටිදෙසනීයා කතිහි සමුට්ඨානෙහි සමුට්ඨන්ති? චත්තාරො පාටිදෙසනීයා චතූහි සමුට්ඨානෙහි සමුට්ඨන්ති – සියා කායතො සමුට්ඨන්ති, න වාචතො න චිත්තතො; සියා කායතො ච වාචතො ච සමුට්ඨන්ති, න චිත්තතො; සියා කායතො ච චිත්තතො ච සමුට්ඨන්ති, න වාචතො; සියා කායතො ච වාචතො ච චිත්තතො ච සමුට්ඨන්ති.</p><p>පඤ්චසත්තති සෙඛියා කතිහි සමුට්ඨානෙහි සමුට්ඨන්ති? පඤ්චසත්තති සෙඛියා තීහි සමුට්ඨානෙහි සමුට්ඨන්ති – සියා කායතො ච චිත්තතො ච සමුට්ඨන්ති, න වාචතො; සියා වාචතො ච චිත්තතො ච සමුට්ඨන්ති, න කායතො; සියා කායතො ච වාචතො ච චිත්තතො ච සමුට්ඨන්ති.</p></div>
@@ -394,6 +562,30 @@ h1,.sub{overflow-wrap:anywhere}
     var id=location.hash.slice(1);if(!id)return;var el=document.getElementById(id);
     if(el&&el.classList.contains("anc")){var r=el.closest(".row");if(r)r.classList.add("hit");}}
   window.addEventListener("hashchange",hit);hit();
+})();
+</script>
+<script>
+(function(){
+  var K="kn-bd-shown",chips=document.querySelectorAll(".bd-chip"),tog=document.getElementById("bd-toggle");
+  function panel(b){return document.getElementById(b.getAttribute("aria-controls"));}
+  function open(b,on){var s=panel(b);if(!s)return;b.setAttribute("aria-expanded",String(on));s.hidden=!on;}
+  chips.forEach(function(b){open(b,false);b.addEventListener("click",function(){open(b,b.getAttribute("aria-expanded")!=="true");});});
+  document.querySelectorAll(".bd-close").forEach(function(c){c.addEventListener("click",function(){
+    var id=c.getAttribute("aria-controls");chips.forEach(function(b){if(b.getAttribute("aria-controls")===id){open(b,false);b.focus();}});});});
+  if(tog){
+    function set(on){document.body.classList.toggle("bd-off",!on);tog.setAttribute("data-on",String(on));
+      tog.textContent=on?"Hide English guides":"Show English guides";if(!on)chips.forEach(function(b){open(b,false);});}
+    var v=true;try{v=localStorage.getItem(K)!=="0";}catch(e){}
+    set(v);
+    tog.addEventListener("click",function(){var on=tog.getAttribute("data-on")!=="true";set(on);try{localStorage.setItem(K,on?"1":"0");}catch(e){}});
+  }
+  /* key words wider than the word column put their meaning on the next line, in the meanings column; measured when a
+     panel opens, when the fonts arrive and when the window changes size */
+  var gl=document.querySelectorAll(".bd-gloss dt");
+  function fit(dt){var m=parseFloat(getComputedStyle(dt).minWidth)||0,w=dt.getBoundingClientRect().width;
+    if(w>0)dt.parentNode.classList.toggle("wrap",w>m+1);}
+  if(window.ResizeObserver){var ro=new ResizeObserver(function(es){es.forEach(function(e){fit(e.target);});});
+    gl.forEach(function(d){ro.observe(d);});}else gl.forEach(fit);
 })();
 </script>
 <script id="ux-nav-js">

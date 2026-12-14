@@ -1,0 +1,244 @@
+{
+ "id": "16-g9",
+ "book": "pv",
+ "page": 16,
+ "section": "g9",
+ "paras": [
+  "455",
+  "456"
+ ],
+ "title": "9. Ubbāhikavaggo",
+ "titleEnglish": "Referral (Ubbāhikavagga)",
+ "reviewed": true,
+ "mainIdea": "Upāli asks two questions, and each is answered with sets of five qualities, every set given twice, the dark side and the bright. §455: with which five qualities a bhikkhu should not be appointed to a committee (ubbāhikā), and with which he should; §456: with which five a bhikkhu is reckoned a fool, and with which a wise man. The vagga closes with its summary verse.",
+ "items": [
+  {
+   "text": "The question: endowed with how many qualities should a bhikkhu not be appointed to a committee (ubbāhikā)? The answer: with five, and with the opposite five he should be appointed; each further set is introduced “with five other qualities”.",
+   "pali": "Katihi nu kho, bhante, aṅgehi samannāgato bhikkhu ubbāhikāya na sammannitabbo",
+   "paras": "455"
+  },
+  {
+   "text": "First set: he is not skilled in the meaning, not skilled in the Dhamma, not skilled in the expression, not skilled in the wording, not skilled in what comes before and after. One skilled in all five should be appointed.",
+   "pali": "Na atthakusalo hoti, na dhammakusalo hoti, na niruttikusalo hoti",
+   "paras": "455"
+  },
+  {
+   "text": "Second set: he is angry and overcome by anger, a denigrator overcome by denigration, contentious (paḷāsī) and overcome by it, envious and overcome by envy, and clings to his own view, holds it tightly and gives it up with difficulty. One free of these, who gives up his view easily, should be appointed.",
+   "pali": "Kodhano hoti kodhābhibhūto, makkhī hoti makkhābhibhūto",
+   "paras": "455"
+  },
+  {
+   "text": "Third set: he is angered, is hostile, is stubborn, produces anger, and is impatient, not taking instruction the right way. One who is none of these, patient and taking instruction the right way, should be appointed.",
+   "pali": "Kuppati, byāpajjati, patiṭṭhiyati, kopaṃ janeti",
+   "paras": "455"
+  },
+  {
+   "text": "Fourth set: he is a pasāretā, not a sāretā; he proceeds without having asked leave (okāsakamma); he does not accuse, and does not have the matter dealt with, according to the Dhamma, the Vinaya and the offence; he does not explain according to his view. One who is a sāretā, not a pasāretā, proceeds after asking leave, accuses and deals with it according to the Dhamma, the Vinaya and the offence, and explains according to his view, should be appointed.",
+   "pali": "Pasāretā hoti no sāretā",
+   "paras": "455"
+  },
+  {
+   "text": "Fifth set: he goes the wrong way through desire, hatred, delusion and fear, and is shameless. One who does not, and has a sense of shame, should be appointed.",
+   "pali": "Chandāgatiṃ gacchati, dosāgatiṃ gacchati, mohāgatiṃ gacchati, bhayāgatiṃ gacchati, alajjī ca hoti",
+   "paras": "455"
+  },
+  {
+   "text": "Sixth set: the same wrong courses, and he is unskilled in the Vinaya. One who does not go them and is skilled in the Vinaya should be appointed.",
+   "pali": "akusalo ca hoti vinaye",
+   "paras": "455"
+  },
+  {
+   "text": "The second question: endowed with how many qualities is a bhikkhu reckoned a fool? With five; and with the opposite five he is reckoned wise.",
+   "pali": "bhikkhu bālotveva saṅkhaṃ gacchati",
+   "paras": "456"
+  },
+  {
+   "text": "First set: the fool does not know the sutta, what conforms to the sutta, the Vinaya, what conforms to the Vinaya, and is not skilled in what is possible and impossible; the wise knows these and is skilled in it.",
+   "pali": "Suttaṃ na jānāti, suttānulomaṃ na jānāti, vinayaṃ na jānāti, vinayānulomaṃ na jānāti",
+   "paras": "456"
+  },
+  {
+   "text": "Second set: the Dhamma, what conforms to the Dhamma, the Vinaya, what conforms to the Vinaya, and skill in what comes before and after. The wise knows them and has that skill; the fool does not know the Dhamma or the Vinaya or what conforms to the Vinaya, and is not skilled in what comes before and after.",
+   "pali": "Dhammaṃ jānāti, dhammānulomaṃ jānāti, vinayaṃ jānāti, vinayānulomaṃ jānāti",
+   "paras": "456"
+  },
+  {
+   "text": "Third set: the ground, the occasion (nidāna), the rule as laid down (paññatti), the padapaccābhaṭṭha and the sequence of statements (anusandhivacanapatha): the fool does not know them, the wise knows them.",
+   "pali": "Vatthuṃ na jānāti, nidānaṃ na jānāti, paññattiṃ na jānāti, padapaccābhaṭṭhaṃ na jānāti",
+   "paras": "456"
+  },
+  {
+   "text": "Fourth set: the offence, the origin of the offence, the means (payoga) of the offence, the settling of the offence, and skill in deciding about the offence. Fifth set: the same five for a legal issue. The fool lacks them, the wise has them.",
+   "pali": "Āpattiṃ na jānāti, āpattisamuṭṭhānaṃ na jānāti, āpattiyā payogaṃ na jānāti",
+   "paras": "456"
+  },
+  {
+   "text": "The summary verse names the sets by their first words and says that all were shown in pairs: know the dark and the bright.",
+   "pali": "Dve dve pakāsitā sabbe",
+   "paras": "456"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "not to be appointed / a fool",
+   "to be appointed / wise"
+  ],
+  "rows": [
+   {
+    "label": "committee, skill (§455)",
+    "cells": [
+     {
+      "text": "not skilled in meaning, Dhamma …",
+      "pali": "Na atthakusalo hoti"
+     },
+     {
+      "text": "skilled in meaning, Dhamma …",
+      "pali": "Atthakusalo hoti"
+     }
+    ]
+   },
+   {
+    "label": "committee, anger (§455)",
+    "cells": [
+     {
+      "text": "angry, overcome by anger",
+      "pali": "Kodhano hoti kodhābhibhūto"
+     },
+     {
+      "text": "not angry",
+      "pali": "Na kodhano hoti na kodhābhibhūto"
+     }
+    ]
+   },
+   {
+    "label": "committee, conscience (§455)",
+    "cells": [
+     {
+      "text": "the wrong courses; shameless",
+      "pali": "alajjī ca hoti"
+     },
+     {
+      "text": "none of them; a sense of shame",
+      "pali": "lajjī ca hoti"
+     }
+    ]
+   },
+   {
+    "label": "fool and wise, sutta (§456)",
+    "cells": [
+     {
+      "text": "does not know the sutta",
+      "pali": "Suttaṃ na jānāti"
+     },
+     {
+      "text": "knows the sutta",
+      "pali": "Suttaṃ jānāti"
+     }
+    ]
+   },
+   {
+    "label": "fool and wise, legal issue (§456)",
+    "cells": [
+     {
+      "text": "does not know the legal issue",
+      "pali": "Adhikaraṇaṃ na jānāti"
+     },
+     {
+      "text": "knows the legal issue",
+      "pali": "Adhikaraṇaṃ jānāti"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Committee",
+   "text": "Who should not and who should be appointed to a committee (§455).",
+   "pali": "ubbāhikāya na sammannitabbo"
+  },
+  {
+   "step": "Skill and temper",
+   "text": "Skill in meaning and wording; anger, denigration, clinging to views (§455).",
+   "pali": "sandiṭṭhiparāmāsī hoti ādhānaggāhī duppaṭinissaggī"
+  },
+  {
+   "step": "Conduct",
+   "text": "How he accuses and proceeds; the wrong courses; shame; the Vinaya (§455).",
+   "pali": "okāsakammaṃ kāretvā pavattā hoti"
+  },
+  {
+   "step": "Fool and wise",
+   "text": "Sutta, Dhamma, the ground (vatthu), offences and legal issues known or not (§456).",
+   "pali": "paṇḍitotveva saṅkhaṃ gacchati"
+  },
+  {
+   "step": "Verse",
+   "text": "All in pairs, dark and bright (§456).",
+   "pali": "Dve dve pakāsitā sabbe"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "ubbāhikā",
+   "meaning": "(vinaya) a committee to which a case is referred"
+  },
+  {
+   "pali": "sammannitabba",
+   "meaning": "should be appointed; should be authorized"
+  },
+  {
+   "pali": "pubbāparakusala",
+   "meaning": "skilled in what comes before and after; skilled in the sequence"
+  },
+  {
+   "pali": "makkhī",
+   "meaning": "who denigrates; who belittles"
+  },
+  {
+   "pali": "paḷāsī",
+   "meaning": "contentious; competitive"
+  },
+  {
+   "pali": "sandiṭṭhiparāmāsī",
+   "meaning": "clinging to one's own view"
+  },
+  {
+   "pali": "duppaṭinissaggī",
+   "meaning": "giving up with difficulty"
+  },
+  {
+   "pali": "patiṭṭhiyati",
+   "meaning": "is stubborn; is obstinate"
+  },
+  {
+   "pali": "okāsakamma",
+   "meaning": "asking leave; permission"
+  },
+  {
+   "pali": "alajjī",
+   "meaning": "shameless; without conscience"
+  },
+  {
+   "pali": "suttānuloma",
+   "meaning": "in conformity with the sutta"
+  },
+  {
+   "pali": "ṭhānāṭhānakusala",
+   "meaning": "skilled in what is possible and what is not"
+  },
+  {
+   "pali": "anusandhivacanapatha",
+   "meaning": "sequence of statements"
+  },
+  {
+   "pali": "vinicchayakusala",
+   "meaning": "skilled in deciding (about)"
+  },
+  {
+   "pali": "kaṇhasukka",
+   "meaning": "dark and bright; bad and good"
+  }
+ ],
+ "inShort": "A bhikkhu should not be appointed to a committee (ubbāhikā) if he lacks skill in meaning and wording, is angry or clings to his views, accuses and proceeds wrongly, goes the wrong courses through desire, hatred, delusion and fear, is shameless or unskilled in the Vinaya; one who knows the sutta, the Dhamma, the ground (vatthu), offences and legal issues is reckoned wise, one who does not a fool."
+}

@@ -245,6 +245,59 @@ body.bd-off .bdd{display:none}
 
 .pane.bjt{display:block}.joinnote.bjt{display:block}
 h1,.sub{overflow-wrap:anywhere}
+
+h2.sec .bd-chip{font-size:11px;padding:4px 10px;min-height:26px;font-weight:400}
+.bd-chip{margin-left:auto;align-self:center;font-family:var(--f-latin);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);background:var(--surface);border:1px solid var(--accent);border-radius:999px;padding:5px 12px;min-height:30px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.bd-chip:hover{background:var(--accent-soft)}
+.bd-chip span{font:inherit;color:inherit;letter-spacing:inherit}
+.bd-chip .bd-arr::before{content:"▾"}
+.bd-chip[aria-expanded="true"] .bd-arr::before{content:"▴"}
+.bd{width:100%;box-sizing:border-box;margin:16px 0 4px;padding:22px 26px 14px;background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:0 4px 4px 0;font-family:var(--f-latin);color:var(--ink);font-size:16px;line-height:1.6}
+.bd[hidden]{display:none}
+.bd-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin-bottom:6px}
+.bd-kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.bd-title{font-size:20px;font-weight:600}
+.bd-draft{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8A5E08;background:var(--gold-soft);border:1px solid var(--gold);border-radius:999px;padding:0 9px}
+.bd h4{margin:18px 0 6px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:500}
+.bd h5{margin:0 0 6px;font-size:15px;font-weight:600;color:var(--accent)}
+.bd .bd-p,.bd-short p{margin:0}
+.bd-pali{font-family:var(--f-si);color:var(--muted);overflow-wrap:anywhere;display:inline-block;max-width:100%}
+.bd-items,.bd-readings{list-style:none;margin:0;padding:0}
+.bd-items li{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:0 10px;align-items:baseline;padding:4px 0;border-bottom:1px dotted var(--rule)}
+.bd-items li:last-child{border-bottom:0}
+.bd-n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.bd-n a{color:var(--accent);text-decoration:none;font-weight:600}
+.bd-n a:hover{text-decoration:underline}
+.bd-body{min-width:0}
+.bd-items .bd-t{margin-right:4px}
+.bd-flow{margin:0;padding-left:1.4em}
+.bd-flow li{padding:3px 0}
+.bd-flow li b{font-weight:600;margin-right:8px}
+.bd-flow .bd-t{margin-right:6px}
+.bd-gloss{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 32px}
+/* a meaning always starts in the meanings column: beside its key word when the word fits the word column, otherwise
+   on the next line (hanging indent). The script marks a row "wrap" when its word is wider than the column, measured on
+   the reader's screen (owner, 2026-10-25); a word breaks only if wider than the panel */
+.bd-gloss div{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;padding:3px 0 3px calc(7em + 10px);border-bottom:1px dotted var(--rule)}
+.bd-gloss dt{flex:0 0 auto;min-width:7em;max-width:calc(100% + 7em + 10px);margin-left:calc(-7em - 10px);overflow-wrap:anywhere;font-weight:600}
+.bd-gloss dd{flex:1 1 9em;margin:0;color:var(--muted)}
+.bd-gloss div.wrap dd{flex-basis:100%}
+.bd-short{background:var(--bg);border:1px solid var(--rule);border-radius:4px;padding:12px 16px}
+.bd-readings li{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;padding:3px 0}
+.bd .xb-type{font-family:var(--f-latin);font-size:12px;letter-spacing:.1em;text-transform:uppercase;border:1px solid currentColor;border-radius:999px;padding:0 8px}
+.bd .xb-reading{color:var(--accent)}
+.bd-cmp{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:0 20px}
+.bd-col{display:grid;grid-template-rows:subgrid;grid-row:span var(--r)}
+.bd-cell{padding:6px 0;border-top:1px dotted var(--rule)}
+.bd-cell .bd-lab{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+.bd-cell.bd-hl{color:var(--good)}
+.bd-cell.bd-hl .bd-t{font-weight:600}
+.bd-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;margin:18px 0 0;padding-top:10px;border-top:1px solid var(--rule);font-size:13px;font-style:italic;color:var(--faint)}
+.bd-close{font-family:var(--f-latin);font-style:normal;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);background:none;border:1px solid var(--rule);border-radius:999px;padding:4px 12px;min-height:30px;cursor:pointer}
+.bd-close:hover{border-color:var(--accent)}
+.row .bdwrap{grid-column:1 / -1}
+body.bd-off .bd-chip,body.bd-off .bd{display:none}
+@media (max-width:480px){.bd-en{display:none}.bd{padding:16px 14px 10px}.bd-items li{grid-template-columns:4.4em minmax(0,1fr)}.bd-gloss{grid-template-columns:1fr}.bd-cmp{display:block}.bd-col{display:block;margin-top:14px;padding:10px 14px;background:var(--bg);border:1px solid var(--rule);border-radius:4px}}
 </style>
 <style id="ux-nav">
 .site-bar .srch{gap:6px}
@@ -308,13 +361,71 @@ h1,.sub{overflow-wrap:anywhere}
     <p class="lede">The chapter on acts names four acts, by approval (apalokana), by motion, by motion with one announcement and by motion with three, and five ways they fail: by the ground, the motion, the announcement, the boundary and the assembly (§482). It sets out each: seventeen faults of the ground, five of the motion, five of the announcement, eleven of the boundary, twelve of the assembly (§483–487); who in each group takes part in the act, whose consent may be brought, and who is its subject (§488); again with twelve persons given upasampadā as faulty grounds (§489–494); the places each act goes to: five, nine, seven, seven (§495–496; §497 repeats §488). Ten pairs of reasons for laying down a training rule (§498), and for the Pātimokkha and other things (§499–500); nine collections, how a legal issue is taken up, and each rule's ground and class (gotta), name and offence (§501).</p>
   </div>
   <nav class="tools" aria-label="Page">
-    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button>
+    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button><button type="button" id="bd-toggle" data-on="true">Hide English guides</button>
   </nav>
   <nav aria-label="Sections on this page"><ol class="rules"><li><a href="#p482"><i>§482</i><span lang="pi">1. කම්මවග්ගො</span></a></li><li><a href="#p498"><i>§498</i><span lang="pi">2. අත්ථවසවග්ගො</span></a></li><li><a href="#p499"><i>§499</i><span lang="pi">3. පඤ්ඤත්තවග්ගො</span></a></li><li><a href="#p500"><i>§500</i><span lang="pi">4. අපඤ්ඤත්තෙ පඤ්ඤත්තවග්ගො</span></a></li><li><a href="#p501"><i>§501</i><span lang="pi">5. නවසඞ්ගහවග්ගො</span></a></li></ol></nav>
 </header>
 
 <div class="textlist" id="text">
 <!-- BEGIN TEXT -->
+<p class="bd0"><span class="bd0-h">Acts (Kammavagga) (1) · §482–488</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g1">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g1" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">Acts (Kammavagga) (1)</strong></div>
+<h4>The main idea</h4><p class="bd-p">The four acts of the Saṅgha fail in five ways: by the ground, the motion, the announcement, the boundary and the assembly (§482). Each way is then set out: wrong acts done for the wrong ground (§483), five failures of the motion (§484) and of the announcement (§485), eleven of the boundary (§486), twelve of the assembly (§487); last, for acts done by groups of four, five, ten and twenty, who is qualified to take part, who gives consent, and the one the act is done on (§488).</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p482">§482</a></span><span class="bd-body"><span class="bd-t">The four acts: the act by informing (apalokanakamma), the act with a motion only, the act with a motion and one announcement, and the act with a motion and three announcements. They fail in five ways: by the ground, by the motion, by the announcement, by the boundary or by the assembly.</span> <span class="bd-pali" lang="pi">වත්ථුතො වා ඤත්තිතො වා අනුස්සාවනතො වා සීමතො වා පරිසතො වා</span></span></li>
+<li><span class="bd-n"><a href="#p483">§483</a></span><span class="bd-body"><span class="bd-t">By the ground: an act to be done face to face done not face to face, one to be done with questioning done without questioning, one to be done on admission done without admission; each is “an act failed by the ground, not in accordance with the Dhamma”.</span> <span class="bd-pali" lang="pi">සම්මුඛාකරණීයං කම්මං අසම්මුඛා කරොති, වත්ථුවිපන්නං අධම්මකම්මං</span></span></li>
+<li><span class="bd-n"><a href="#p483">§483</a></span><span class="bd-body"><span class="bd-t">Giving one deserving one act another: amūḷhavinaya to one deserving sativinaya, tassapāpiyasikā to one deserving amūḷhavinaya, and so on through the tajjanīya, niyassa, pabbājanīya, paṭisāraṇīya and ukkhepanīya acts, probation, sending back to the beginning, mānatta, rehabilitation (abbhāna), and full ordination to one deserving rehabilitation.</span> <span class="bd-pali" lang="pi">සතිවිනයාරහස්ස අමූළ්හවිනයං දෙති</span></span></li>
+<li><span class="bd-n"><a href="#p483">§483</a></span><span class="bd-body"><span class="bd-t">Also failed by the ground: holding the uposatha on a day that is not an uposatha day, and holding the pavāraṇā when it is not the pavāraṇā.</span> <span class="bd-pali" lang="pi">අනුපොසථෙ උපොසථං කරොති</span></span></li>
+<li><span class="bd-n"><a href="#p484">§484</a></span><span class="bd-body"><span class="bd-t">By the motion, in five ways: one does not mention the ground, the Saṅgha, the person or the motion, or one places the motion afterwards.</span> <span class="bd-pali" lang="pi">පච්ඡා වා ඤත්තිං ඨපෙති</span></span></li>
+<li><span class="bd-n"><a href="#p485">§485</a></span><span class="bd-body"><span class="bd-t">By the announcement, in five ways: one does not mention the ground, the Saṅgha or the person, one leaves out the announcement, or one announces at the wrong time.</span> <span class="bd-pali" lang="pi">සාවනං හාපෙති, අකාලෙ වා සාවෙති</span></span></li>
+<li><span class="bd-n"><a href="#p486">§486</a></span><span class="bd-body"><span class="bd-t">By the boundary, in eleven ways: one agrees on a boundary too small, too large, with a broken line of markers, with a shadow as a marker, or with no marker; agrees on it standing outside the boundary, on a river, on the sea, on a natural lake; joins one boundary with another, or overlaps one boundary with another.</span> <span class="bd-pali" lang="pi">සීමාය සීමං සම්භින්දති, සීමාය සීමං අජ්ඣොත්ථරති</span></span></li>
+<li><span class="bd-n"><a href="#p487">§487</a></span><span class="bd-body"><span class="bd-t">By the assembly, in twelve ways: in an act to be done by a group of four, the bhikkhus qualified for the act have not come, the consent of those who should give consent has not been brought, and those present protest; or they have come, the consent not brought, and those present protest; or they have come, the consent brought, and those present protest. The same for groups of five and ten (in short) and twenty.</span> <span class="bd-pali" lang="pi">සම්මුඛීභූතා පටික්කොසන්ති</span></span></li>
+<li><span class="bd-n"><a href="#p488">§488</a></span><span class="bd-body"><span class="bd-t">In an act by a group of four, four regular bhikkhus are qualified for the act and the other regular bhikkhus are those who give consent; the one on whom the Saṅgha does the act is neither qualified for the act nor one to give consent, but is the one deserving the act. The same with five, ten and twenty.</span> <span class="bd-pali" lang="pi">සො නෙව කම්මපත්තො නාපි ඡන්දාරහො, අපි ච කම්මාරහො</span></span></li>
+</ul>
+<h4>Side by side</h4><div class="bd-cmp" style="--n:2">
+<div class="bd-col" style="--r:6"><h5>Ways stated</h5>
+<div class="bd-cell"><span class="bd-lab">ground (§483)</span><span class="bd-t">no number stated</span></div>
+<div class="bd-cell"><span class="bd-lab">motion (§484)</span><span class="bd-t">five</span> <span class="bd-pali" lang="pi">පඤ්චහාකාරෙහි ඤත්තිතො කම්මානි විපජ්ජන්ති</span></div>
+<div class="bd-cell"><span class="bd-lab">announcement (§485)</span><span class="bd-t">five</span> <span class="bd-pali" lang="pi">පඤ්චහාකාරෙහි අනුස්සාවනතො කම්මානි විපජ්ජන්ති</span></div>
+<div class="bd-cell"><span class="bd-lab">boundary (§486)</span><span class="bd-t">eleven</span> <span class="bd-pali" lang="pi">එකාදසහි ආකාරෙහි සීමතො කම්මානි විපජ්ජන්ති</span></div>
+<div class="bd-cell"><span class="bd-lab">assembly (§487)</span><span class="bd-t">twelve</span> <span class="bd-pali" lang="pi">ද්වාදසහි ආකාරෙහි පරිසතො කම්මානි විපජ්ජන්ති</span></div>
+</div>
+<div class="bd-col" style="--r:6"><h5>Examples</h5>
+<div class="bd-cell"><span class="bd-lab">ground (§483)</span><span class="bd-t">done not face to face; the wrong act given</span> <span class="bd-pali" lang="pi">වත්ථුවිපන්නං අධම්මකම්මං</span></div>
+<div class="bd-cell"><span class="bd-lab">motion (§484)</span><span class="bd-t">motion placed afterwards</span> <span class="bd-pali" lang="pi">පච්ඡා වා ඤත්තිං ඨපෙති</span></div>
+<div class="bd-cell"><span class="bd-lab">announcement (§485)</span><span class="bd-t">at the wrong time</span> <span class="bd-pali" lang="pi">අකාලෙ වා සාවෙති</span></div>
+<div class="bd-cell"><span class="bd-lab">boundary (§486)</span><span class="bd-t">too small, too large</span> <span class="bd-pali" lang="pi">අතිඛුද්දකං සීමං සම්මන්නති</span></div>
+<div class="bd-cell"><span class="bd-lab">assembly (§487)</span><span class="bd-t">those present protest</span> <span class="bd-pali" lang="pi">සම්මුඛීභූතා පටික්කොසන්ති</span></div>
+</div>
+</div>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>Four acts</b><span class="bd-t">Five ways they fail (§482).</span> <span class="bd-pali" lang="pi">පඤ්චහාකාරෙහි විපජ්ජන්ති</span></li>
+<li><b>Ground</b><span class="bd-t">The wrong act or the wrong procedure (§483).</span> <span class="bd-pali" lang="pi">එවං වත්ථුතො කම්මානි විපජ්ජන්ති</span></li>
+<li><b>Motion and announcement</b><span class="bd-t">Five ways each (§484–485).</span> <span class="bd-pali" lang="pi">වත්ථුං න පරාමසති</span></li>
+<li><b>Boundary</b><span class="bd-t">Eleven ways (§486).</span> <span class="bd-pali" lang="pi">ඉමෙහි එකාදසහි ආකාරෙහි සීමතො කම්මානි විපජ්ජන්ති</span></li>
+<li><b>Assembly</b><span class="bd-t">Twelve ways (§487).</span> <span class="bd-pali" lang="pi">ඉමෙහි ද්වාදසහි ආකාරෙහි පරිසතො කම්මානි විපජ්ජන්ති</span></li>
+<li><b>Who takes part</b><span class="bd-t">Qualified, giving consent, deserving the act (§488).</span> <span class="bd-pali" lang="pi">කම්මපත්තා, අවසෙසා පකතත්තා ඡන්දාරහා</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">අපලොකනකම්ම</span></dt><dd>(vinaya) act by informing; act of giving notice</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඤත්තිදුතියකම්ම</span></dt><dd>(vinaya) act with a motion and one announcement</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඤත්තිචතුත්ථකම්ම</span></dt><dd>(vinaya) act with a motion and three announcements</dd></div>
+<div><dt><span class="bd-pali" lang="pi">විපජ්ජති</span></dt><dd>goes wrong; fails</dd></div>
+<div><dt><span class="bd-pali" lang="pi">වත්ථුවිපන්න</span></dt><dd>failed by its ground; with flawed grounds</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අධම්මකම්ම</span></dt><dd>act not in accordance with the Dhamma</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අනුස්සාවන</span></dt><dd>(vinaya) announcement; proclamation</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පරාමසති</span></dt><dd>refers to; mentions</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සම්මන්නති</span></dt><dd>agrees on; authorizes</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඛණ්ඩනිමිත්ත</span></dt><dd>(of a boundary) with an incomplete line of markers</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ජාතස්සර</span></dt><dd>natural lake</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අජ්ඣොත්ථරති</span></dt><dd>overlaps; covers over</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පකතත්ත</span></dt><dd>(vinaya) (of a monk) regular; who is not suspended</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඡන්දාරහ</span></dt><dd>one who should give consent (by proxy)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කම්මාරහ</span></dt><dd>deserving the legal act</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>The four acts fail by the ground, the motion, the announcement, the boundary or the assembly; each is set out (five, five, eleven and twelve ways stated), and for groups of four, five, ten and twenty the text says who is qualified, who gives consent, and who deserves the act.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g1">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row rule" id="p482">
   <div class="gut"><a class="pn" href="#p482" aria-label="Paragraph 482">482</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">1. කම්මවග්ගො</h4><p>චත්තාරි කම්මානි. අපලොකනකම්මං, ඤත්තිකම්මං, ඤත්තිදුතියකම්මං, ඤත්තිචතුත්ථකම්මං – ඉමානි චත්තාරි කම්මානි. කතිහාකාරෙහි විපජ්ජන්ති? ඉමානි චත්තාරි කම්මානි පඤ්චහාකාරෙහි විපජ්ජන්ති – වත්ථුතො වා ඤත්තිතො වා අනුස්සාවනතො වා සීමතො වා පරිසතො වා.</p></div>
@@ -350,6 +461,62 @@ h1,.sub{overflow-wrap:anywhere}
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>චතුවග්ගකරණෙ කම්මෙ චත්තාරො භික්ඛූ පකතත්තා කම්මපත්තා, අවසෙසා පකතත්තා ඡන්දාරහා. යස්ස සඞ්ඝො කම්මං කරොති සො නෙව කම්මපත්තො නාපි ඡන්දාරහො, අපි ච කම්මාරහො. පඤ්චවග්ගකරණෙ කම්මෙ පඤ්ච භික්ඛූ පකතත්තා කම්මපත්තා, අවසෙසා පකතත්තා ඡන්දාරහා. යස්ස සඞ්ඝො කම්මං කරොති සො නෙව කම්මපත්තො නාපි ඡන්දාරහො, අපි ච කම්මාරහො. දසවග්ගකරණෙ කම්මෙ දස භික්ඛූ පකතත්තා කම්මපත්තා, අවසෙසා පකතත්තා ඡන්දාරහා. යස්ස සඞ්ඝො කම්මං කරොති සො නෙව කම්මපත්තො නාපි ඡන්දාරහො, අපි ච කම්මාරහො. වීසතිවග්ගකරණෙ කම්මෙ වීසති භික්ඛූ පකතත්තා කම්මපත්තා, අවසෙසා පකතත්තා ඡන්දාරහා. යස්ස සඞ්ඝො කම්මං කරොති සො නෙව කම්මපත්තො නාපි ඡන්දාරහො, අපි ච කම්මාරහො.</p></div>
   <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>7. චතුර්වර්‍ගකරණ කර්‍මයෙහි පුවතත් වූ භික්‍ෂුහු සතර නමක් කර්‍මප්‍රාප්තයහ. පුවතත් වූ සෙසු භික්‍ෂුහු ඡන්‍දයට සුදුසු වෙති. යමක්හට සඞ්ඝ තෙමේ කර්‍ම කෙරේ ද, හෙතෙමේ කර්‍මප්‍රාප්ත නො වේ මැ යි. ඡන්‍දයට ද සුදුසු නො වේ. එහෙත් කර්‍මයට සුදුසු වේ. පඤ්චවර්‍ගකරණ කර්‍මයෙහි පුවතත් වූ භික්‍ෂුහු පස්නමක් කර්‍මප්‍රාප්තයහ. පුවතත් වූ සෙසු භික්‍ෂුහු ඡන්‍දයට සුදුසු වෙති. යමක් හට සඞ්ඝ තෙමේ කර්‍මය කෙරේ ද, හෙතෙමේ කර්‍මප්‍රාප්ත නො වේ මැ යි. ඡන්‍දයට ද සුදුසු නො වේ. එහෙත් කර්‍මයට සුදුසු වේ. දශවර්‍ගකරණ කර්‍මයෙහි පුවතත් වූ භික්‍ෂුහු දසනමක් කර්‍මප්‍රාප්තයහ. පුවතත් වූ සෙසු භික්‍ෂුහු ඡන්‍දයට සුදුසු වෙති. යමක්හට සඞ්ඝ තෙමේ කර්‍ම කෙරේ ද, හෙතෙමේ කර්‍මප්‍රාප්ත නො වේ මැයි, ඡන්‍දයට ද සුදුසු නොවේ. එහෙත් කර්‍මයට සුදුසු වේ. විංශතිවර්‍ගකරණ කර්‍මයෙහි පුවතත් වූ භික්‍ෂුහු විසිනමක් කර්‍මප්‍රාප්තයහ. පුවතත් වූ සෙසු භික්‍ෂුහු ඡන්‍දයට සුදුසු වෙති. යමක්හට සඞ්ඝ තෙමේ කර්‍ම කෙරේ ද, හෙතෙමේ කර්‍මප්‍රාප්ත නො වේ මැ යි. ඡන්‍දයට ද සුදුසු නො වේ, එහෙත් කර්‍මයට සුදුසු වේ.</p></div>
 </div>
+<p class="bd0"><span class="bd0-h">Acts (Kammavagga) (2) · §489–497</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g2">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g2" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">Acts (Kammavagga) (2)</strong></div>
+<h4>The main idea</h4><p class="bd-p">The four acts and their five ways of failing are given again (§489). Failure by the ground is now set out as giving full ordination to persons who may not receive it (§490); the motion, the announcement, the boundary and the assembly are given in the same words as before (§491–494). Then the text asks to how many occasions (ṭhāna) each of the four acts goes and names them (§495–496), sets out again who takes part in acts by groups of four, five, ten and twenty (§497), and closes the first vagga, the Kammavagga.</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p489">§489</a></span><span class="bd-body"><span class="bd-t">The four acts (by informing, with a motion only, with a motion and one announcement, with a motion and three announcements) fail in five ways: by the ground, the motion, the announcement, the boundary or the assembly.</span> <span class="bd-pali" lang="pi">ඉමානි චත්තාරි කම්මානි කතිහාකාරෙහි විපජ්ජන්ති</span></span></li>
+<li><span class="bd-n"><a href="#p490">§490</a></span><span class="bd-body"><span class="bd-t">By the ground: one gives full ordination to a paṇḍaka, to one living in communion by theft (theyyasaṃvāsaka), to one who went over to another religion, to an animal, to a matricide, a patricide, a killer of an arahant, one who has violated a bhikkhunī, a schismatic, one who has caused blood to flow (lohituppādaka), a hermaphrodite, or a person under twenty years; each is “an act failed by the ground, not in accordance with the Dhamma”.</span> <span class="bd-pali" lang="pi">පණ්ඩකං උපසම්පාදෙති, වත්ථුවිපන්නං අධම්මකම්මං</span></span></li>
+<li><span class="bd-n"><a href="#p491">§491</a>–492</span><span class="bd-body"><span class="bd-t">By the motion and by the announcement, five ways each, as before: not mentioning the ground, the Saṅgha, the person or the motion, or placing the motion afterwards; not mentioning the ground, the Saṅgha or the person, leaving out the announcement, or announcing at the wrong time.</span> <span class="bd-pali" lang="pi">සාවනං හාපෙති, අකාලෙ වා සාවෙති</span></span></li>
+<li><span class="bd-n"><a href="#p493">§493</a>–494</span><span class="bd-body"><span class="bd-t">By the boundary, eleven ways, as before (a boundary too small or too large, with a broken line of markers, with a shadow as a marker, with no marker; agreed on standing outside it, on a river, on the sea, on a natural lake; joining or overlapping another boundary); by the assembly, twelve ways, as before.</span> <span class="bd-pali" lang="pi">එකාදසහි ආකාරෙහි සීමතො කම්මානි විපජ්ජන්ති</span></span></li>
+<li><span class="bd-n"><a href="#p495">§495</a></span><span class="bd-body"><span class="bd-t">To how many occasions does each act go? The act by informing goes to five, the act with a motion only to nine, the act with a motion and one announcement to seven, the act with a motion and three announcements to seven.</span> <span class="bd-pali" lang="pi">අපලොකනකම්මං පඤ්ච ඨානානි ගච්ඡති</span></span></li>
+<li><span class="bd-n"><a href="#p496">§496</a></span><span class="bd-body"><span class="bd-t">The act by informing: osāraṇa (readmission), nissāraṇa, bhaṇḍukamma, brahmadaṇḍa, and kammalakkhaṇa as the fifth.</span> <span class="bd-pali" lang="pi">ඔසාරණං, නිස්සාරණං, භණ්ඩුකම්මං, බ්‍රහ්මදණ්ඩං, කම්මලක්ඛණඤ්ඤෙව පඤ්චමං</span></span></li>
+<li><span class="bd-n"><a href="#p496">§496</a></span><span class="bd-body"><span class="bd-t">The act with a motion only: osāraṇa, nissāraṇa, uposatha, pavāraṇā, appointment (sammuti), giving, receiving, postponement (paccukkaḍḍhana), and kammalakkhaṇa as the ninth.</span> <span class="bd-pali" lang="pi">උපොසථං, පවාරණං, සම්මුතිං, දානං, පටිග්ගහං, පච්චුක්කඩ්ඪනං</span></span></li>
+<li><span class="bd-n"><a href="#p496">§496</a></span><span class="bd-body"><span class="bd-t">The act with a motion and one announcement: osāraṇa, nissāraṇa, appointment, giving, lifting (uddharaṇa), confession (desanā), and kammalakkhaṇa as the seventh.</span> <span class="bd-pali" lang="pi">සම්මුතිං, දානං, උද්ධරණං, දෙසනං, කම්මලක්ඛණඤ්ඤෙව සත්තමං</span></span></li>
+<li><span class="bd-n"><a href="#p496">§496</a></span><span class="bd-body"><span class="bd-t">The act with a motion and three announcements: osāraṇa, nissāraṇa, appointment, giving, restraint (niggaha), admonition (samanubhāsanā), and kammalakkhaṇa as the seventh.</span> <span class="bd-pali" lang="pi">නිග්ගහං, සමනුභාසනං, කම්මලක්ඛණඤ්ඤෙව සත්තමං</span></span></li>
+<li><span class="bd-n"><a href="#p497">§497</a></span><span class="bd-body"><span class="bd-t">In acts by groups of four, five, ten and twenty, that many regular bhikkhus are qualified for the act and the other regular bhikkhus give consent; the one on whom the Saṅgha does the act is neither, but deserves the act. The first vagga closes.</span> <span class="bd-pali" lang="pi">කම්මවග්ගො නිට්ඨිතො පඨමො</span></span></li>
+</ul>
+<h4>Side by side</h4><div class="bd-cmp" style="--n:2">
+<div class="bd-col" style="--r:5"><h5>Occasions stated</h5>
+<div class="bd-cell"><span class="bd-lab">act by informing (§495–496)</span><span class="bd-t">five</span> <span class="bd-pali" lang="pi">අපලොකනකම්මං පඤ්ච ඨානානි ගච්ඡති</span></div>
+<div class="bd-cell"><span class="bd-lab">motion only (§495–496)</span><span class="bd-t">nine</span> <span class="bd-pali" lang="pi">ඤත්තිකම්මං නව ඨානානි ගච්ඡති</span></div>
+<div class="bd-cell"><span class="bd-lab">motion and one announcement (§495–496)</span><span class="bd-t">seven</span> <span class="bd-pali" lang="pi">ඤත්තිදුතියකම්මං සත්ත ඨානානි ගච්ඡති</span></div>
+<div class="bd-cell"><span class="bd-lab">motion and three announcements (§495–496)</span><span class="bd-t">seven</span> <span class="bd-pali" lang="pi">ඤත්තිචතුත්ථකම්මං සත්ත ඨානානි ගච්ඡති</span></div>
+</div>
+<div class="bd-col" style="--r:5"><h5>The last named</h5>
+<div class="bd-cell"><span class="bd-lab">act by informing (§495–496)</span><span class="bd-t">kammalakkhaṇa, the fifth</span> <span class="bd-pali" lang="pi">කම්මලක්ඛණඤ්ඤෙව පඤ්චමං</span></div>
+<div class="bd-cell"><span class="bd-lab">motion only (§495–496)</span><span class="bd-t">kammalakkhaṇa, the ninth</span> <span class="bd-pali" lang="pi">කම්මලක්ඛණඤ්ඤෙව නවමං</span></div>
+<div class="bd-cell"><span class="bd-lab">motion and one announcement (§495–496)</span><span class="bd-t">kammalakkhaṇa, the seventh</span> <span class="bd-pali" lang="pi">කම්මලක්ඛණඤ්ඤෙව සත්තමං</span></div>
+<div class="bd-cell"><span class="bd-lab">motion and three announcements (§495–496)</span><span class="bd-t">kammalakkhaṇa, the seventh</span> <span class="bd-pali" lang="pi">කම්මලක්ඛණඤ්ඤෙව සත්තමං</span></div>
+</div>
+</div>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>Five ways</b><span class="bd-t">The four acts and how they fail (§489).</span> <span class="bd-pali" lang="pi">පඤ්චහාකාරෙහි විපජ්ජන්ති</span></li>
+<li><b>Ground</b><span class="bd-t">Full ordination given to those who may not receive it (§490).</span> <span class="bd-pali" lang="pi">ඌනවීසතිවස්සං පුග්ගලං උපසම්පාදෙති</span></li>
+<li><b>As before</b><span class="bd-t">Motion, announcement, boundary, assembly (§491–494).</span> <span class="bd-pali" lang="pi">වත්ථුං න පරාමසති</span></li>
+<li><b>Occasions</b><span class="bd-t">Five, nine, seven and seven, each named (§495–496).</span> <span class="bd-pali" lang="pi">කති ඨානානි ගච්ඡති</span></li>
+<li><b>Who takes part</b><span class="bd-t">Qualified, giving consent, deserving the act; the vagga closes (§497).</span> <span class="bd-pali" lang="pi">සො නෙව කම්මපත්තො නාපි ඡන්දාරහො, අපි ච කම්මාරහො</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">විපජ්ජති</span></dt><dd>goes wrong; fails</dd></div>
+<div><dt><span class="bd-pali" lang="pi">වත්ථුවිපන්න</span></dt><dd>failed by its ground; with flawed grounds</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උපසම්පාදෙති</span></dt><dd>gives full ordination (to)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ථෙය්‍යසංවාසක</span></dt><dd>who lives in the community by theft; by false pretences</dd></div>
+<div><dt><span class="bd-pali" lang="pi">තිත්ථියපක්කන්තක</span></dt><dd>who has gone over to another religion</dd></div>
+<div><dt><span class="bd-pali" lang="pi">භික්ඛුනිදූසක</span></dt><dd>who has violated a bhikkhunī</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උභතොබ්‍යඤ්ජන</span></dt><dd>hermaphrodite</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඌනවීසතිවස්ස</span></dt><dd>under twenty years of age</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඔසාරණ</span></dt><dd>(of a suspended monk) reinstatement; readmission</dd></div>
+<div><dt><span class="bd-pali" lang="pi">නිස්සාරණ</span></dt><dd>driving out</dd></div>
+<div><dt><span class="bd-pali" lang="pi">බ්‍රහ්මදණ්ඩ</span></dt><dd>(vinaya) punishment by not admonishing, instructing or communicating with the offender</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පච්චුක්කඩ්ඪනා</span></dt><dd>postponing; deferring</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උද්ධරණ</span></dt><dd>lifting; removing</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සමනුභාසනා</span></dt><dd>admonishing; sternly advising</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඡන්දාරහ</span></dt><dd>one who should give consent (by proxy)</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>The four acts fail in five ways; failure by the ground is giving full ordination to those who may not receive it, the other four ways as before. The act by informing goes to five occasions, the act with a motion only to nine, the other two to seven each; the vagga closes with who takes part in an act.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g2">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row" id="p489">
   <div class="gut"><a class="pn" href="#p489" aria-label="Paragraph 489">489</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>චත්තාරි කම්මානි – අපලොකනකම්මං, ඤත්තිකම්මං, ඤත්තිදුතියකම්මං, ඤත්තිචතුත්ථකම්මං. ඉමානි චත්තාරි කම්මානි කතිහාකාරෙහි විපජ්ජන්ති? ඉමානි චත්තාරි කම්මානි පඤ්චහාකාරෙහි විපජ්ජන්ති – වත්ථුතො වා ඤත්තිතො වා අනුස්සාවනතො වා සීමතො වා පරිසතො වා.</p></div>
@@ -395,6 +562,50 @@ h1,.sub{overflow-wrap:anywhere}
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>චතුවග්ගකරණෙ කම්මෙ චත්තාරො භික්ඛූ පකතත්තා කම්මපත්තා, අවසෙසා පකතත්තා ඡන්දාරහා. යස්ස සඞ්ඝො කම්මං කරොති සො නෙව කම්මපත්තො නාපි ඡන්දාරහො, අපි ච කම්මාරහො. පඤ්චවග්ගකරණෙ කම්මෙ පඤ්ච භික්ඛූ පකතත්තා කම්මපත්තා, අවසෙසා පකතත්තා ඡන්දාරහා. යස්ස සඞ්ඝො කම්මං කරොති සො නෙව කම්මපත්තො නාපි ඡන්දාරහො, අපි ච කම්මාරහො. දසවග්ගකරණෙ කම්මෙ දස භික්ඛූ පකතත්තා කම්මපත්තා, අවසෙසා පකතත්තා ඡන්දාරහා. යස්ස සඞ්ඝො කම්මං කරොති සො නෙව කම්මපත්තො නාපි ඡන්දාරහො, අපි ච කම්මාරහො. වීසතිවග්ගකරණෙ කම්මෙ වීසති භික්ඛූ පකතත්තා කම්මපත්තා, අවසෙසා පකතත්තා ඡන්දාරහා. යස්ස සඞ්ඝො කම්මං කරොති සො නෙව කම්මපත්තො නාපි ඡන්දාරහො, අපි ච කම්මාරහො.</p><p class="ctr">කම්මවග්ගො නිට්ඨිතො පඨමො.</p></div>
   <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>19. චතුවර්‍ගකරණ කර්‍මයෙහි පුවතත් වූ භික්‍ෂූහු සතරනමක් කර්‍ම ප්‍රාප්තයහ. පුවතත් සෙසු භික්‍ෂුහු ඡන්‍දයට සුදුසු වෙති. යමක් හට සඞ්ඝ තෙමේ කර්‍ම කෙරේ ද හෙතෙමේ කර්‍මප්‍රාප්ත නො වේ මැ යි. ඡන්‍දයට සුදුසු නො වේ. එහෙත් කර්‍මයට සුදුසු වේ. පඤ්චවර්‍ගකරණ කර්‍මයෙහි පුවතත් වූ භික්‍ෂුහු පස්නමක් කර්‍මප්‍රාප්තයහ. පුවතත් වූ සෙසු භික්‍ෂුහු ඡන්‍දයට සුදුසු වෙති. යමක්හට සඞ්ඝ තෙමේ කර්‍ම කෙරේ ද හෙතෙමේ කර්‍මප්‍රාප්ත නො වේ මැ යි. ඡන්‍දයට සුදුසු ද නො වේ. එහෙත් කර්‍මයට සුදුසු වේ. දසවර්‍ගකරණ කර්‍මයෙහි පුවතත් වූ භික්‍ෂුහු දසනමක් කර්‍මප්‍රාප්තයහ. පුවතත් වූ සෙසු භික්‍ෂුහු ඡන්‍දයට සුදුසු වෙති. යමක්හට සඞ්ඝ තෙමේ කර්‍ම කෙරේ ද, හෙතෙමේ කර්‍මප්‍රාප්ත නො වේ මැ යි. ඡන්‍දයට සුදුසු ද නො වේ. එහෙත් කර්‍මයට සුදුසු වේ. විංශතිවර්‍ගකරණ කර්‍මයෙහි පුවතත් වූ භික්‍ෂුහු විසිනමක් කර්‍මප්‍රාප්තයහ. පුවතත් වූ සෙසු භික්‍ෂුහු ඡන්‍දයට සුදුසු වෙති. යමක් හට සඞ්ඝ තෙමේ කර්‍ම කෙරේ ද, හෙතෙමේ කර්‍මප්‍රාප්ත නො වේ මැ යි. ඡන්‍දයට සුදුසු ද නො වේ. එහෙත් කර්‍මයට සුදුසු වේ.</p><p class="ctr">පළමුවන කර්‍මවර්‍ග යි.</p></div>
 </div>
+<p class="bd0"><span class="bd0-h">Reasons, what is laid down, and the nine collections · §498–501</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g3">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g3" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">Reasons, what is laid down, and the nine collections</strong></div>
+<h4>The main idea</h4><p class="bd-p">The Pañcavagga's last four vaggas. The Atthavasavagga (§498) gives, pair by pair, the two reasons for which the Tathāgata laid down a training rule for his disciples. The Paññattavagga (§499) says, in short, that for two reasons the Pātimokkha, its recitation and suspension, the pavāraṇā and its suspension, the legal acts, osāraṇīya and nissāraṇīya, upasampadā and the act by informing and the acts with a motion were laid down. The Apaññatte paññattavagga (§500) does the same, in short, for what was laid down where nothing was laid down, for a further rule, and for the settlements from sammukhāvinaya to tiṇavatthāraka, the tiṇavatthāraka written out. §501, the Navasaṅgahavagga, names the nine collections, says how a legal issue is to be taken up and settled, and that the ground, the clan, the name and the offence are to be known, rule by rule.</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p498">§498</a></span><span class="bd-body"><span class="bd-t">For two reasons the Tathāgata laid down a training rule for his disciples: for the well-being of the Saṅgha and the comfort of the Saṅgha. Each further pair is introduced the same way.</span> <span class="bd-pali" lang="pi">සඞ්ඝසුට්ඨුතාය, සඞ්ඝඵාසුතාය</span></span></li>
+<li><span class="bd-n"><a href="#p498">§498</a></span><span class="bd-body"><span class="bd-t">The pairs that follow: the restraint of obstinate persons (dummaṅku) and the comfortable living of well-behaved bhikkhus; the restraint of the āsavas (influxes) of this life and the warding off of those of the next life; the same for enmities, for faults, for fears, and for unwholesome states.</span> <span class="bd-pali" lang="pi">දිට්ඨධම්මිකානං ආසවානං සංවරාය, සම්පරායිකානං ආසවානං පටිඝාතාය</span></span></li>
+<li><span class="bd-n"><a href="#p498">§498</a></span><span class="bd-body"><span class="bd-t">The last pairs: compassion for householders and the cutting off of the faction of those with evil wishes; faith in those without faith and the increase of those with faith; the lasting of the true Dhamma and support for the Vinaya. The Atthavasavagga, the second, closes.</span> <span class="bd-pali" lang="pi">ගිහීනං අනුකම්පාය, පාපිච්ඡානං පක්ඛුපච්ඡෙදාය</span></span></li>
+<li><span class="bd-n"><a href="#p499">§499</a></span><span class="bd-body"><span class="bd-t">For two reasons the Tathāgata laid down the Pātimokkha for his disciples; then, in short, the recitation of the Pātimokkha, its suspension, the pavāraṇā, its suspension, the tajjanīya, niyassa, pabbājanīya, paṭisāraṇīya and ukkhepanīya acts, giving probation, sending back to the beginning, giving mānatta, rehabilitation (abbhāna), osāraṇīya, nissāraṇīya, upasampadā, the act by informing, the act with a motion only, the act with a motion and one announcement, and the act with a motion and three announcements. The Paññattavagga, the third, closes.</span> <span class="bd-pali" lang="pi">ද්වෙ අත්ථවසෙ පටිච්ච තථාගතෙන සාවකානං පාතිමොක්ඛං පඤ්ඤත්තං</span></span></li>
+<li><span class="bd-n"><a href="#p500">§500</a></span><span class="bd-body"><span class="bd-t">In short again: laid down where nothing was laid down, a further rule laid down on what was laid down, and sammukhāvinaya, sativinaya, amūḷhavinaya, paṭiññātakaraṇa, yebhuyyasikā and tassapāpiyasikā laid down.</span> <span class="bd-pali" lang="pi">අපඤ්ඤත්තෙ පඤ්ඤත්තං, පඤ්ඤත්තෙ අනුපඤ්ඤත්තං</span></span></li>
+<li><span class="bd-n"><a href="#p500">§500</a></span><span class="bd-body"><span class="bd-t">The tiṇavatthāraka is written out with all the pairs of reasons, from the well-being and comfort of the Saṅgha to the lasting of the true Dhamma and support for the Vinaya. The Apaññatte paññattavagga, the fourth, closes.</span> <span class="bd-pali" lang="pi">ඉමෙ ද්වෙ අත්ථවසෙ පටිච්ච තථාගතෙන සාවකානං තිණවත්ථාරකො පඤ්ඤත්තො</span></span></li>
+<li><span class="bd-n"><a href="#p501">§501</a></span><span class="bd-body"><span class="bd-t">The nine collections: of grounds, of failures, of offences, of sources, of persons, of classes (khandha), of origins, of legal issues, of settlements.</span> <span class="bd-pali" lang="pi">වත්ථුසඞ්ගහො, විපත්තිසඞ්ගහො ආපත්තිසඞ්ගහො, නිදානසඞ්ගහො</span></span></li>
+<li><span class="bd-n"><a href="#p501">§501</a></span><span class="bd-body"><span class="bd-t">When a legal issue has arisen and both parties come, both are to be made to state the ground, their admissions are to be heard, and both are to be asked, “when we have settled this legal issue, will you both be satisfied?” If they say they will, the Saṅgha is to accept the legal issue.</span> <span class="bd-pali" lang="pi">උභොපි තුට්ඨා භවිස්සථා</span></span></li>
+<li><span class="bd-n"><a href="#p501">§501</a></span><span class="bd-body"><span class="bd-t">If the assembly is full of the shameless, the issue is to be settled by a committee (ubbāhikā); if it is full of fools, an expert in the Vinaya (vinayadhara) is to be sought; by the Dhamma, the Vinaya and the Teacher's instruction by which that issue is settled, so it is to be settled.</span> <span class="bd-pali" lang="pi">සචෙ අලජ්ජුස්සන්නා හොති, පරිසා උබ්බාහිකාය වූපසමෙතබ්බං</span></span></li>
+<li><span class="bd-n"><a href="#p501">§501</a></span><span class="bd-body"><span class="bd-t">The ground, the clan (gotta), the name and the offence are to be known. Sexual intercourse is the ground and the clan, pārājika the name and the offence; the same for taking what is not given, killing a human being and superhuman states.</span> <span class="bd-pali" lang="pi">මෙථුනධම්මොති වත්ථු චෙව ගොත්තඤ්ච</span></span></li>
+<li><span class="bd-n"><a href="#p501">§501</a></span><span class="bd-body"><span class="bd-t">For the saṅghādisesas the same is said rule by rule, from emission of semen to not giving up, after admonition up to the third time, as a corrupter of families; the rest is in short, up to defecating, urinating or spitting in water out of disrespect, whose name and offence is dukkaṭa.</span> <span class="bd-pali" lang="pi">උදකෙ උච්චාරං වා පස්සාවං වා ඛෙළං වා කරණන්ති වත්ථු චෙව ගොත්තඤ්ච</span></span></li>
+</ul>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>Reasons</b><span class="bd-t">Training rules laid down for two reasons, pair by pair (§498).</span> <span class="bd-pali" lang="pi">ද්වෙ අත්ථවසෙ පටිච්ච</span></li>
+<li><b>What is laid down</b><span class="bd-t">The Pātimokkha, the pavāraṇā and the acts, in short (§499).</span> <span class="bd-pali" lang="pi">පඤ්ඤත්තවග්ගො නිට්ඨිතො තතියො</span></li>
+<li><b>Settlements</b><span class="bd-t">What was laid down, a further rule, the settlements (§500).</span> <span class="bd-pali" lang="pi">අපඤ්ඤත්තෙ පඤ්ඤත්තවග්ගො නිට්ඨිතො චතුත්ථො</span></li>
+<li><b>Nine collections</b><span class="bd-t">Grounds to settlements (§501).</span> <span class="bd-pali" lang="pi">නවසඞ්ගහා</span></li>
+<li><b>Taking up an issue</b><span class="bd-t">Ground stated, admissions heard, the Saṅgha accepts; committee or vinayadhara (§501).</span> <span class="bd-pali" lang="pi">සඞ්ඝෙන තං අධිකරණං සම්පටිච්ඡිතබ්බං</span></li>
+<li><b>To be known</b><span class="bd-t">Ground, clan, name, offence, rule by rule (§501).</span> <span class="bd-pali" lang="pi">වත්ථු ජානිතබ්බං, ගොත්තං ජානිතබ්බං, නාමං ජානිතබ්බං, ආපත්ති ජානිතබ්බා</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">අත්ථවස</span></dt><dd>reason; purpose</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සඞ්ඝසුට්ඨුතා</span></dt><dd>well-being of the Saṅgha</dd></div>
+<div><dt><span class="bd-pali" lang="pi">දුම්මඞ්කු</span></dt><dd>obstinate (lit. difficult to embarrass into silence)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සම්පරායික</span></dt><dd>of the next life</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පක්ඛුපච්ඡෙද</span></dt><dd>breaking up a faction</dd></div>
+<div><dt><span class="bd-pali" lang="pi">භිය්‍යොභාව</span></dt><dd>increase; growth</dd></div>
+<div><dt><span class="bd-pali" lang="pi">විනයානුග්ගහ</span></dt><dd>support for the Vinaya</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අනුපඤ්ඤත්ත</span></dt><dd>(of a rule) amended; added to what was laid down</dd></div>
+<div><dt><span class="bd-pali" lang="pi">විපත්තිසඞ්ගහ</span></dt><dd>collection of failures</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අත්ථපච්චත්ථික</span></dt><dd>opposing party in a legal case</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අලජ්ජුස්සන්න</span></dt><dd>full of shameless people</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උබ්බාහිකා</span></dt><dd>(vinaya) committee</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ගොත්ත</span></dt><dd>clan; lineage</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අනාදරිය</span></dt><dd>disrespect</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඛෙළ</span></dt><dd>spit; saliva</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>Training rules, the Pātimokkha and the acts, and the settlements were laid down for two reasons at a time, set out pair by pair. Nine collections are named; a legal issue is taken up when both sides state the ground and will be satisfied, settled by a committee or a vinayadhara where needed; and each rule's ground, clan, name and offence are to be known.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g3">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row rule" id="p498">
   <div class="gut"><a class="pn" href="#p498" aria-label="Paragraph 498">498</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">2. අත්ථවසවග්ගො</h4><p>(අ. නි. 2.201-230) ද්වෙ අත්ථවසෙ පටිච්ච තථාගතෙන සාවකානං සික්ඛාපදං පඤ්ඤත්තං. සඞ්ඝසුට්ඨුතාය, සඞ්ඝඵාසුතාය – ඉමෙ ද්වෙ අත්ථවසෙ පටිච්ච තථාගතෙන සාවකානං සික්ඛාපදං පඤ්ඤත්තං. ද්වෙ අත්ථවසෙ පටිච්ච තථාගතෙන සාවකානං සික්ඛාපදං පඤ්ඤත්තං. දුම්මඞ්කූනං පුග්ගලානං නිග්ගහාය, පෙසලානං භික්ඛූනං ඵාසුවිහාරාය – ඉමෙ ද්වෙ අත්ථවසෙ පටිච්ච තථාගතෙ සාවකානං සික්ඛාපදං පඤ්ඤත්තං. ද්වෙ අත්ථවසෙ පටිච්ච තථාගතෙන සාවකානං සික්ඛාපදං පඤ්ඤත්තං. දිට්ඨධම්මිකානං ආසවානං සංවරාය, සම්පරායිකානං ආසවානං පටිඝාතාය – ඉමෙ ද්වෙ අත්ථවසෙ පටිච්ච තථාගතෙන සාවකානං සික්ඛාපදං පඤ්ඤත්තං. ද්වෙ අත්ථවසෙ පටිච්ච තථාගතෙන සාවකානං සික්ඛාපදං පඤ්ඤත්තං. දිට්ඨධම්මිකානං වෙරානං සංවරාය, සම්පරායිකානං වෙරානං පටිඝාතාය – ඉමෙ ද්වෙ අත්ථවසෙ පටිච්ච තථාගතෙන සාවකානං සික්ඛාපදං පඤ්ඤත්තං. ද්වෙ අත්ථවසෙ පටිච්ච තථාගතෙන සාවකානං සික්ඛාපදං පඤ්ඤත්තං. දිට්ඨධම්මිකානං වජ්ජානං සංවරාය, සම්පරායිකානං වජ්ජානං පටිඝාතාය – ඉමෙ ද්වෙ අත්ථවසෙ පටිච්ච තථාගතෙන සාවකානං සික්ඛාපදං පඤ්ඤත්තං. ද්වෙ අත්ථවසෙ පටිච්ච තථාගතෙන සාවකානං සික්ඛාපදං පඤ්ඤත්තං. දිට්ඨධම්මිකානං භයානං සංවරාය, සම්පරායිකානං භයානං පටිඝාතාය – ඉමෙ ද්වෙ අත්ථවසෙ පටිච්ච තථාගතෙන සාවකානං සික්ඛාපදං පඤ්ඤත්තං. ද්වෙ අත්ථවසෙ පටිච්ච තථාගතෙන සාවකානං සික්ඛාපදං පඤ්ඤත්තං. දිට්ඨධම්මිකානං අකුසලානං ධම්මානං සංවරාය, සම්පරායිකානං අකුසලානං ධම්මානං පටිඝාතාය – ඉමෙ ද්වෙ අත්ථවසෙ පටිච්ච තථාගතෙන සාවකානං සික්ඛාපදං පඤ්ඤත්තං. ද්වෙ අත්ථවසෙ පටිච්ච තථාගතෙන සාවකානං සික්ඛාපදං පඤ්ඤත්තං. ගිහීනං අනුකම්පාය, පාපිච්ඡානං පක්ඛුපච්ඡෙදාය – ඉමෙ ද්වෙ අත්ථවසෙ පටිච්ච තථාගතෙන සාවකානං සික්ඛාපදං පඤ්ඤත්තං. ද්වෙ අත්ථවසෙ පටිච්ච තථාගතෙන සාවකානං සික්ඛාපදං පඤ්ඤත්තං. අප්පසන්නානං පසාදාය, පසන්නානං භිය්‍යොභාවාය – ඉමෙ ද්වෙ අත්ථවසෙ පටිච්ච තථාගතෙන සාවකානං සික්ඛාපදං පඤ්ඤත්තං. ද්වෙ අත්ථවසෙ පටිච්ච තථාගතෙන සාවකානං සික්ඛාපදං පඤ්ඤත්තං. සද්ධම්මට්ඨිතියා, විනයානුග්ගහාය – ඉමෙ ද්වෙ අත්ථවසෙ පටිච්ච තථාගතෙන සාවකානං සික්ඛාපදං පඤ්ඤත්තං.</p><p class="ctr">අත්ථවසවග්ගො නිට්ඨිතො දුතියො.</p></div>
@@ -474,6 +685,30 @@ h1,.sub{overflow-wrap:anywhere}
     var id=location.hash.slice(1);if(!id)return;var el=document.getElementById(id);
     if(el&&el.classList.contains("anc")){var r=el.closest(".row");if(r)r.classList.add("hit");}}
   window.addEventListener("hashchange",hit);hit();
+})();
+</script>
+<script>
+(function(){
+  var K="kn-bd-shown",chips=document.querySelectorAll(".bd-chip"),tog=document.getElementById("bd-toggle");
+  function panel(b){return document.getElementById(b.getAttribute("aria-controls"));}
+  function open(b,on){var s=panel(b);if(!s)return;b.setAttribute("aria-expanded",String(on));s.hidden=!on;}
+  chips.forEach(function(b){open(b,false);b.addEventListener("click",function(){open(b,b.getAttribute("aria-expanded")!=="true");});});
+  document.querySelectorAll(".bd-close").forEach(function(c){c.addEventListener("click",function(){
+    var id=c.getAttribute("aria-controls");chips.forEach(function(b){if(b.getAttribute("aria-controls")===id){open(b,false);b.focus();}});});});
+  if(tog){
+    function set(on){document.body.classList.toggle("bd-off",!on);tog.setAttribute("data-on",String(on));
+      tog.textContent=on?"Hide English guides":"Show English guides";if(!on)chips.forEach(function(b){open(b,false);});}
+    var v=true;try{v=localStorage.getItem(K)!=="0";}catch(e){}
+    set(v);
+    tog.addEventListener("click",function(){var on=tog.getAttribute("data-on")!=="true";set(on);try{localStorage.setItem(K,on?"1":"0");}catch(e){}});
+  }
+  /* key words wider than the word column put their meaning on the next line, in the meanings column; measured when a
+     panel opens, when the fonts arrive and when the window changes size */
+  var gl=document.querySelectorAll(".bd-gloss dt");
+  function fit(dt){var m=parseFloat(getComputedStyle(dt).minWidth)||0,w=dt.getBoundingClientRect().width;
+    if(w>0)dt.parentNode.classList.toggle("wrap",w>m+1);}
+  if(window.ResizeObserver){var ro=new ResizeObserver(function(es){es.forEach(function(e){fit(e.target);});});
+    gl.forEach(function(d){ro.observe(d);});}else gl.forEach(fit);
 })();
 </script>
 <script id="ux-nav-js">

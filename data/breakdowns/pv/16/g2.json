@@ -1,0 +1,208 @@
+{
+ "id": "16-g2",
+ "book": "pv",
+ "page": 16,
+ "section": "g2",
+ "paras": [
+  "420",
+  "423"
+ ],
+ "title": "2. Nappaṭippassambhanavaggo",
+ "titleEnglish": "Not revoking (Nappaṭippassambhanavagga)",
+ "reviewed": true,
+ "mainIdea": "Upāli's questions go on (§420–423): the sets of five factors for which an act done against a bhikkhu should not be revoked; the five things a bhikkhu who is saṅgāmāvacara should set up within himself before he approaches the Saṅgha; the five factors that make a bhikkhu who speaks in the Saṅgha disliked by many, and the five that make him liked, pair after pair; and the five benefits of learning the Vinaya. The chapter closes with its summary verse.",
+ "items": [
+  {
+   "text": "Question: with how many factors should an act against a bhikkhu not be revoked? Five: having fallen into an offence and had an act done against him, he gives full ordination, gives dependence, has a novice attend on him, consents to appointment as exhorter of bhikkhunīs, and even when appointed exhorts bhikkhunīs.",
+   "pali": "kammaṃ nappaṭippassambhetabbaṃ",
+   "paras": "420"
+  },
+  {
+   "text": "Another set: he falls into the offence for which the Saṅgha did the act, or one like it, or one worse; he criticises the act; he criticises those who did it.",
+   "pali": "aññaṃ vā tādisikaṃ, tato vā pāpiṭṭhataraṃ",
+   "paras": "420"
+  },
+  {
+   "text": "Another: he speaks in dispraise of the Buddha, the Dhamma and the Saṅgha; he is of wrong view; he is failed in livelihood.",
+   "pali": "saṅghassa avaṇṇaṃ bhāsati",
+   "paras": "420"
+  },
+  {
+   "text": "Another: he is shameless, foolish, not in good standing, an omaddakāraka, and does not fulfil the training in the duties.",
+   "pali": "vattesu sikkhāya ca na paripūrakārī",
+   "paras": "420"
+  },
+  {
+   "text": "Question: setting up how many things within himself should a bhikkhu who is saṅgāmāvacara approach the Saṅgha? Five. He should approach with a humble mind, a mind like a dusting cloth; be skilled about seats and about sitting, sitting on a fitting seat without crowding the elder bhikkhus or keeping the new bhikkhus from seats; not talk of many things or of low matters, but speak the Dhamma himself or invite another to, and not disregard the noble silence.",
+   "pali": "nīcacittena saṅgho upasaṅkamitabbo, rajoharaṇasamena cittena",
+   "paras": "421"
+  },
+  {
+   "text": "And if the Saṅgha does acts to be done by a complete group and he does not approve, he should still make his view known and show concord. Why? “Let me not be apart from the Saṅgha.”",
+   "pali": "api diṭṭhāvikammaṃ katvā ñāpetabbā sāmaggī",
+   "paras": "421"
+  },
+  {
+   "text": "Question: with how many factors is a bhikkhu who speaks in the Saṅgha disliked, unpleasing and unapproved by many? Five: he is ussitamantī, nissitajappī, not skilled in connecting what is said; he does not accuse in accordance with the Dhamma, the Vinaya and the offence, and does not have (the accused) deal with it in accordance with them. With the five opposites he is liked, pleasing and approved by many.",
+   "pali": "Ussitamantī ca hoti, nissitajappī ca",
+   "paras": "422"
+  },
+  {
+   "text": "Another pair: he exalts and he disparages, takes up what is not the Dhamma, rejects the Dhamma, and talks much idle talk (or the opposites).",
+   "pali": "Ussādetā ca hoti, apasādetā ca, adhammaṃ gaṇhāti",
+   "paras": "422"
+  },
+  {
+   "text": "Another pair: he speaks forcibly; he speaks without having had leave given; he does not accuse or have (the accused) deal with it in accordance with the Dhamma, the Vinaya and the offence; he does not declare according to his view (or the opposites).",
+   "pali": "Pasayhapavattā hoti, anokāsakammaṃ kāretvā pavattā hoti",
+   "paras": "422"
+  },
+  {
+   "text": "Question: how many benefits are there in learning the Vinaya? Five: his own virtue is well guarded and protected; he is a refuge for those overcome by remorse; he speaks confidently in the midst of the Saṅgha; he rightly restrains opponents by legitimate means; he practises for the lasting of the true Dhamma.",
+   "pali": "Pañcime, upāli, ānisaṃsā vinayapariyattiyā",
+   "paras": "423"
+  },
+  {
+   "text": "The closing line of the second chapter and its summary verse, followed by the line “Paṭhamayamakapaññatti”.",
+   "pali": "Nappaṭippassambhanavaggo niṭṭhito dutiyo",
+   "paras": "423"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "disliked by many",
+   "liked by many"
+  ],
+  "rows": [
+   {
+    "label": "first pair (§422)",
+    "cells": [
+     {
+      "text": "not skilled in connecting what is said",
+      "pali": "na ca bhāsānusandhikusalo hoti"
+     },
+     {
+      "text": "skilled in connecting what is said",
+      "pali": "bhāsānusandhikusalo ca hoti"
+     }
+    ]
+   },
+   {
+    "label": "second pair (§422)",
+    "cells": [
+     {
+      "text": "talks much idle talk",
+      "pali": "samphañca bahuṃ bhāsati"
+     },
+     {
+      "text": "does not talk much idle talk",
+      "pali": "samphañca na bahuṃ bhāsati"
+     }
+    ]
+   },
+   {
+    "label": "third pair (§422)",
+    "cells": [
+     {
+      "text": "speaks forcibly",
+      "pali": "Pasayhapavattā hoti"
+     },
+     {
+      "text": "speaks after having had leave given",
+      "pali": "okāsakammaṃ kāretvā pavattā hoti"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Not revoking",
+   "text": "Sets of five for which an act should not be revoked (§420).",
+   "pali": "kammaṃ nappaṭippassambhetabbaṃ"
+  },
+  {
+   "step": "Approaching",
+   "text": "Five things to set up within before approaching the Saṅgha (§421).",
+   "pali": "pañca dhamme ajjhattaṃ upaṭṭhāpetvā"
+  },
+  {
+   "step": "Speaking",
+   "text": "Pairs of sets: disliked or liked by many (§422).",
+   "pali": "saṅghe voharanto"
+  },
+  {
+   "step": "Benefits",
+   "text": "Five benefits of learning the Vinaya (§423).",
+   "pali": "ānisaṃsā vinayapariyattiyā"
+  },
+  {
+   "step": "Close",
+   "text": "The second chapter ends with its summary verse (§423).",
+   "pali": "Paṭhamayamakapaññatti"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "nappaṭippassambhetabba",
+   "meaning": "should not be revoked; should not be rescinded"
+  },
+  {
+   "pali": "paripūrakārī",
+   "meaning": "who fulfils completely"
+  },
+  {
+   "pali": "saṅgāmāvacara",
+   "meaning": "accustomed to the battle-field"
+  },
+  {
+   "pali": "nīcacitta",
+   "meaning": "humility; meekness (lit. low mind)"
+  },
+  {
+   "pali": "rajoharaṇasama",
+   "meaning": "like a dusting cloth"
+  },
+  {
+   "pali": "anupakhajjanta",
+   "meaning": "not encroaching upon"
+  },
+  {
+   "pali": "diṭṭhāvikamma",
+   "meaning": "openly expressing one's opinion; voicing one's dissent"
+  },
+  {
+   "pali": "nissitajappī",
+   "meaning": "speaking only what others say, relying on others' opinions"
+  },
+  {
+   "pali": "ussādetar",
+   "meaning": "who exalts, who praises"
+  },
+  {
+   "pali": "apasādetar",
+   "meaning": "disparager; who belittles"
+  },
+  {
+   "pali": "okāsakamma",
+   "meaning": "permission; leave"
+  },
+  {
+   "pali": "vinayapariyatti",
+   "meaning": "learning of the Vinaya"
+  },
+  {
+   "pali": "kukkuccapakata",
+   "meaning": "overcome by remorse; overwhelmed by worry"
+  },
+  {
+   "pali": "visārada",
+   "meaning": "confident; self-assured"
+  },
+  {
+   "pali": "saddhammaṭṭhiti",
+   "meaning": "lasting of the true Dhamma"
+  }
+ ],
+ "inShort": "Upāli asks, and each answer is given in fives: when an act should not be revoked, how a bhikkhu should approach the Saṅgha, what makes one who speaks in the Saṅgha disliked or liked by many, and the benefits of learning the Vinaya."
+}

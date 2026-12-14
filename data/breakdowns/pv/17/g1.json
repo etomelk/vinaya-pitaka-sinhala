@@ -1,0 +1,251 @@
+{
+ "id": "17-g1",
+ "book": "pv",
+ "page": 17,
+ "section": "g1",
+ "paras": [
+  "470",
+  "472"
+ ],
+ "title": "1. Pārājikaṃ",
+ "titleEnglish": "There is an offence: the pārājikas, saṅghādisesas and the rest",
+ "reviewed": true,
+ "mainIdea": "§470 opens with the pairs “there is an offence one falls into … and emerges from …”: without or with intention, and with a wholesome, unwholesome or indeterminate mind. It then asks, rule by rule, by how many origins each offence originates: the four pārājikas (§470), the thirteen saṅghādisesas (§471), and, after the rest in short, the last sekhiya rule (§472).",
+ "items": [
+  {
+   "text": "There is an offence one falls into without intention (acittaka) and emerges from with intention (sacittaka); with intention and without; without and without; with and with.",
+   "pali": "Atthāpatti acittako āpajjati, sacittako vuṭṭhāti",
+   "paras": "470"
+  },
+  {
+   "text": "There is an offence one falls into with a wholesome, unwholesome or indeterminate mind, and emerges from with a wholesome, unwholesome or indeterminate mind: every pairing is given.",
+   "pali": "Atthāpatti kusalacitto āpajjati, akusalacitto vuṭṭhāti",
+   "paras": "470"
+  },
+  {
+   "text": "The first pārājika originates by one origin: from body and mind, not from speech.",
+   "pali": "Paṭhamaṃ pārājikaṃ ekena samuṭṭhānena samuṭṭhāti",
+   "paras": "470"
+  },
+  {
+   "text": "The second, third and fourth pārājika each by three origins: from body and mind, not speech; from speech and mind, not body; from body, speech and mind. “The four pārājikas are finished.”",
+   "pali": "Dutiyaṃ pārājikaṃ tīhi samuṭṭhānehi samuṭṭhāti",
+   "paras": "470"
+  },
+  {
+   "text": "The saṅghādisesa of one who emits semen by making an effort, and of one who engages in bodily contact with a woman: one origin, from body and mind, not speech.",
+   "pali": "Upakkamitvā asuciṃ mocentassa saṅghādiseso",
+   "paras": "471"
+  },
+  {
+   "text": "The saṅghādisesa of one who addresses a woman with lewd words: three origins (the three with mind); of one who speaks in praise of ministering to one’s own sensuality in a woman’s presence: three, in short.",
+   "pali": "Mātugāmaṃ duṭṭhullāhi vācāhi obhāsentassa saṅghādiseso tīhi samuṭṭhānehi",
+   "paras": "471"
+  },
+  {
+   "text": "The saṅghādisesa of one who engages in matchmaking: six origins: from body; from speech; from body and speech; from body and mind; from speech and mind; from body, speech and mind. Having a hut built by one’s own begging, and having a large dwelling built: six, in short.",
+   "pali": "Sañcarittaṃ samāpajjantassa saṅghādiseso chahi samuṭṭhānehi samuṭṭhāti",
+   "paras": "471"
+  },
+  {
+   "text": "The saṅghādisesa of one who charges a bhikkhu with a groundless pārājika, and of one who does so taking some aspect of a legal issue belonging to another class as a pretext: three origins, in short.",
+   "pali": "Bhikkhuṃ amūlakena pārājikena dhammena anuddhaṃsentassa",
+   "paras": "471"
+  },
+  {
+   "text": "The saṅghādisesa of the schismatic bhikkhu, of the bhikkhus who follow a schismatic, of the bhikkhu difficult to admonish, and of the corrupter of families, each not giving up after the third admonition: one origin, from body, speech and mind. “The thirteen saṅghādisesas are finished.”",
+   "pali": "yāvatatiyaṃ samanubhāsanāya na paṭinissajjantassa",
+   "paras": "471"
+  },
+  {
+   "text": "The rest is in short up to the last sekhiya: the dukkaṭa of one who defecates, urinates or spits into water out of disrespect originates by one origin, from body and mind, not speech. “The sekhiyas are finished.”",
+   "pali": "udake uccāraṃ vā passāvaṃ vā kheḷaṃ vā karontassa dukkaṭaṃ",
+   "paras": "472"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "origins",
+   "from"
+  ],
+  "rows": [
+   {
+    "label": "first pārājika (§470)",
+    "cells": [
+     {
+      "text": "one",
+      "pali": "ekena samuṭṭhānena"
+     },
+     {
+      "text": "body and mind"
+     }
+    ]
+   },
+   {
+    "label": "second to fourth pārājika (§470)",
+    "cells": [
+     {
+      "text": "three",
+      "pali": "tīhi samuṭṭhānehi"
+     },
+     {
+      "text": "the three that include mind"
+     }
+    ]
+   },
+   {
+    "label": "emission, bodily contact (§471)",
+    "cells": [
+     {
+      "text": "one"
+     },
+     {
+      "text": "body and mind"
+     }
+    ]
+   },
+   {
+    "label": "lewd words, praise of ministering (§471)",
+    "cells": [
+     {
+      "text": "three"
+     },
+     {
+      "text": "the three that include mind"
+     }
+    ]
+   },
+   {
+    "label": "matchmaking, hut, large dwelling (§471)",
+    "cells": [
+     {
+      "text": "six",
+      "pali": "chahi samuṭṭhānehi"
+     },
+     {
+      "text": "every one of the six"
+     }
+    ]
+   },
+   {
+    "label": "the groundless charges (§471)",
+    "cells": [
+     {
+      "text": "three"
+     },
+     {
+      "text": "in short"
+     }
+    ]
+   },
+   {
+    "label": "the four not giving up (§471)",
+    "cells": [
+     {
+      "text": "one"
+     },
+     {
+      "text": "body, speech and mind",
+      "pali": "kāyato ca vācato ca cittato ca samuṭṭhāti"
+     }
+    ]
+   },
+   {
+    "label": "last sekhiya (§472)",
+    "cells": [
+     {
+      "text": "one"
+     },
+     {
+      "text": "body and mind"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "There is an offence",
+   "text": "Falling into it and emerging, by intention and kind of mind (§470).",
+   "pali": "Atthāpatti"
+  },
+  {
+   "step": "Pārājikas",
+   "text": "One origin, then three (§470).",
+   "pali": "Cattāro pārājikā niṭṭhitā"
+  },
+  {
+   "step": "Saṅghādisesas",
+   "text": "One, three or six origins, rule by rule (§471).",
+   "pali": "Terasa saṅghādisesā niṭṭhitā"
+  },
+  {
+   "step": "Sekhiyas",
+   "text": "In short, the last rule: one origin (§472).",
+   "pali": "Sekhiyā niṭṭhitā"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "acittaka",
+   "meaning": "without thought; unintentional"
+  },
+  {
+   "pali": "sacittaka",
+   "meaning": "intentional; deliberate"
+  },
+  {
+   "pali": "āpajjati",
+   "meaning": "(of an offence) falls into"
+  },
+  {
+   "pali": "vuṭṭhāti",
+   "meaning": "(of an offence) emerges from"
+  },
+  {
+   "pali": "abyākatacitta",
+   "meaning": "with an indeterminate mind"
+  },
+  {
+   "pali": "samuṭṭhāna",
+   "meaning": "origination; origin"
+  },
+  {
+   "pali": "asuci",
+   "meaning": "semen"
+  },
+  {
+   "pali": "kāyasaṃsagga",
+   "meaning": "physical contact"
+  },
+  {
+   "pali": "duṭṭhulla",
+   "meaning": "(of speech) lewd; obscene"
+  },
+  {
+   "pali": "attakāmapāricariyā",
+   "meaning": "ministering to one’s own sensuality"
+  },
+  {
+   "pali": "sañcaritta",
+   "meaning": "matchmaking"
+  },
+  {
+   "pali": "saññācikā",
+   "meaning": "one’s own begging"
+  },
+  {
+   "pali": "amūlaka",
+   "meaning": "groundless"
+  },
+  {
+   "pali": "aññabhāgiya",
+   "meaning": "(vinaya) belonging to another class"
+  },
+  {
+   "pali": "lesamatta",
+   "meaning": "a mere pretext"
+  }
+ ],
+ "inShort": "There is an offence one falls into and emerges from with or without intention and with a wholesome, unwholesome or indeterminate mind. The text gives, rule by rule, by how many origins (body, speech, mind and their combinations) each pārājika and saṅghādisesa originates, the rest in short, and the last sekhiya."
+}

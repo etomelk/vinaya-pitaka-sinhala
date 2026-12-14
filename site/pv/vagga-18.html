@@ -245,6 +245,59 @@ body.bd-off .bdd{display:none}
 
 .pane.bjt{display:block}.joinnote.bjt{display:block}
 h1,.sub{overflow-wrap:anywhere}
+
+h2.sec .bd-chip{font-size:11px;padding:4px 10px;min-height:26px;font-weight:400}
+.bd-chip{margin-left:auto;align-self:center;font-family:var(--f-latin);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);background:var(--surface);border:1px solid var(--accent);border-radius:999px;padding:5px 12px;min-height:30px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.bd-chip:hover{background:var(--accent-soft)}
+.bd-chip span{font:inherit;color:inherit;letter-spacing:inherit}
+.bd-chip .bd-arr::before{content:"▾"}
+.bd-chip[aria-expanded="true"] .bd-arr::before{content:"▴"}
+.bd{width:100%;box-sizing:border-box;margin:16px 0 4px;padding:22px 26px 14px;background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:0 4px 4px 0;font-family:var(--f-latin);color:var(--ink);font-size:16px;line-height:1.6}
+.bd[hidden]{display:none}
+.bd-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin-bottom:6px}
+.bd-kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.bd-title{font-size:20px;font-weight:600}
+.bd-draft{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8A5E08;background:var(--gold-soft);border:1px solid var(--gold);border-radius:999px;padding:0 9px}
+.bd h4{margin:18px 0 6px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:500}
+.bd h5{margin:0 0 6px;font-size:15px;font-weight:600;color:var(--accent)}
+.bd .bd-p,.bd-short p{margin:0}
+.bd-pali{font-family:var(--f-si);color:var(--muted);overflow-wrap:anywhere;display:inline-block;max-width:100%}
+.bd-items,.bd-readings{list-style:none;margin:0;padding:0}
+.bd-items li{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:0 10px;align-items:baseline;padding:4px 0;border-bottom:1px dotted var(--rule)}
+.bd-items li:last-child{border-bottom:0}
+.bd-n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.bd-n a{color:var(--accent);text-decoration:none;font-weight:600}
+.bd-n a:hover{text-decoration:underline}
+.bd-body{min-width:0}
+.bd-items .bd-t{margin-right:4px}
+.bd-flow{margin:0;padding-left:1.4em}
+.bd-flow li{padding:3px 0}
+.bd-flow li b{font-weight:600;margin-right:8px}
+.bd-flow .bd-t{margin-right:6px}
+.bd-gloss{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 32px}
+/* a meaning always starts in the meanings column: beside its key word when the word fits the word column, otherwise
+   on the next line (hanging indent). The script marks a row "wrap" when its word is wider than the column, measured on
+   the reader's screen (owner, 2026-10-25); a word breaks only if wider than the panel */
+.bd-gloss div{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;padding:3px 0 3px calc(7em + 10px);border-bottom:1px dotted var(--rule)}
+.bd-gloss dt{flex:0 0 auto;min-width:7em;max-width:calc(100% + 7em + 10px);margin-left:calc(-7em - 10px);overflow-wrap:anywhere;font-weight:600}
+.bd-gloss dd{flex:1 1 9em;margin:0;color:var(--muted)}
+.bd-gloss div.wrap dd{flex-basis:100%}
+.bd-short{background:var(--bg);border:1px solid var(--rule);border-radius:4px;padding:12px 16px}
+.bd-readings li{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;padding:3px 0}
+.bd .xb-type{font-family:var(--f-latin);font-size:12px;letter-spacing:.1em;text-transform:uppercase;border:1px solid currentColor;border-radius:999px;padding:0 8px}
+.bd .xb-reading{color:var(--accent)}
+.bd-cmp{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:0 20px}
+.bd-col{display:grid;grid-template-rows:subgrid;grid-row:span var(--r)}
+.bd-cell{padding:6px 0;border-top:1px dotted var(--rule)}
+.bd-cell .bd-lab{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+.bd-cell.bd-hl{color:var(--good)}
+.bd-cell.bd-hl .bd-t{font-weight:600}
+.bd-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;margin:18px 0 0;padding-top:10px;border-top:1px solid var(--rule);font-size:13px;font-style:italic;color:var(--faint)}
+.bd-close{font-family:var(--f-latin);font-style:normal;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);background:none;border:1px solid var(--rule);border-radius:999px;padding:4px 12px;min-height:30px;cursor:pointer}
+.bd-close:hover{border-color:var(--accent)}
+.row .bdwrap{grid-column:1 / -1}
+body.bd-off .bd-chip,body.bd-off .bd{display:none}
+@media (max-width:480px){.bd-en{display:none}.bd{padding:16px 14px 10px}.bd-items li{grid-template-columns:4.4em minmax(0,1fr)}.bd-gloss{grid-template-columns:1fr}.bd-cmp{display:block}.bd-col{display:block;margin-top:14px;padding:10px 14px;background:var(--bg);border:1px solid var(--rule);border-radius:4px}}
 </style>
 <style id="ux-nav">
 .site-bar .srch{gap:6px}
@@ -308,13 +361,61 @@ h1,.sub{overflow-wrap:anywhere}
     <p class="lede">Verses of question and answer. Six offences are bodily and six verbal; three for concealing, five from contact, three at dawn; two are subject to the third admonition (§474). Five are confessable, six remediable, one irremediable; two grave; one appointment by an act with the motion as fourth (§475). Five pācittiyas on different grounds fall at once, none first or last; five, and nine, are confessed in one utterance (§476). Ten persons are not to be bowed to; one who conceals a thousand offences for a hundred nights is freed after ten nights’ probation; twelve faults of acts, four successes; asked how many of the classes of offence are settled without the settlements, it answers one; a hundred and fifty less six are bound for the lower realms, eighteen not (§477). Sixteen acts, eight pārājikas, twenty-three saṅghādisesas, forty-two nissaggiyas, a hundred and eighty-eight pācittiyas, twelve pāṭidesanīyas, seventy-five sekhiyas (§478).</p>
   </div>
   <nav class="tools" aria-label="Page">
-    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button>
+    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button><button type="button" id="bd-toggle" data-on="true">Hide English guides</button>
   </nav>
   <nav aria-label="Sections on this page"><ol class="rules"><li><a href="#p474"><i>§474</i><span lang="pi">1. කායිකාදිආපත්ති</span></a></li><li><a href="#p475"><i>§475</i><span lang="pi">2. දෙසනාගාමිනියාදිආපත්ති</span></a></li><li><a href="#p476"><i>§476</i><span lang="pi">3. පාචිත්තියං</span></a></li><li><a href="#p477"><i>§477</i><span lang="pi">4. අවන්දනීයපුග්ගලාදි</span></a></li><li><a href="#p478"><i>§478</i><span lang="pi">5. සොළසකම්මාදි</span></a></li></ol></nav>
 </header>
 
 <div class="textlist" id="text">
 <!-- BEGIN TEXT -->
+<p class="bd0"><span class="bd0-h">Bodily offences and the rest, offences confessed, and pācittiyas · §474–476</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g1">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g1" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">Bodily offences and the rest, offences confessed, and pācittiyas</strong></div>
+<h4>The main idea</h4><p class="bd-p">Verse questions with their answers: the questions ask “how many?” (kati), and most answers state a number. §474 counts offences by body and speech, by concealing and contact, at dawn, by the third time, between villages and in crossing a river, by night and day, in giving and receiving. §475 counts offences to be confessed, remediable and irremediable, bodily pārājikas, offences in killing, stealing and intercourse, persons not to be ordained, and offences in each posture. §476 counts the pācittiyas of different grounds committed or confessed at once, the places of the yāvatatiyakas, and other sets of two, three, five, eight and nine.</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p474">§474</a></span><span class="bd-body"><span class="bd-t">Six offences are bodily, six verbal; three for one who conceals, five due to contact. At dawn three; by the third time two; one here of eight grounds; by one everything is included.</span> <span class="bd-pali" lang="pi">ඡාපත්තියො කායිකා, ඡ වාචසිකා කතා</span></span></li>
+<li><span class="bd-n"><a href="#p474">§474</a></span><span class="bd-body"><span class="bd-t">The roots of the Vinaya laid down by the Buddha are two; two are called heavy in the Vinaya; two concerned with concealing a grave offence.</span> <span class="bd-pali" lang="pi">විනයස්ස ද්වෙ මූලානි, යානි බුද්ධෙන පඤ්ඤත්තා</span></span></li>
+<li><span class="bd-n"><a href="#p474">§474</a></span><span class="bd-body"><span class="bd-t">Between villages four offences, four due to crossing a river; a thullaccaya for one kind of meat, a dukkaṭa for nine. Verbal (offences) at night two, by day two; three offences for one who gives, four in receiving.</span> <span class="bd-pali" lang="pi">එකමංසෙ ථුල්ලච්චයං, නවමංසෙසු දුක්කටං</span></span></li>
+<li><span class="bd-n"><a href="#p475">§475</a></span><span class="bd-body"><span class="bd-t">Five are to be confessed, six are remediable, one is irremediable, as told by the Buddha, kinsman of the sun.</span> <span class="bd-pali" lang="pi">පඤ්ච දෙසනාගාමිනියො, ඡ සප්පටිකම්මා කතා</span></span></li>
+<li><span class="bd-n"><a href="#p475">§475</a></span><span class="bd-body"><span class="bd-t">Two are called heavy in the Vinaya, bodily and verbal; one grain juice at the wrong time; one agreement by a motion with three proclamations (ñatticatuttha).</span> <span class="bd-pali" lang="pi">එකො විකාලෙ ධඤ්ඤරසො, එකා ඤත්තිචතුත්ථෙන සම්මුති</span></span></li>
+<li><span class="bd-n"><a href="#p475">§475</a></span><span class="bd-body"><span class="bd-t">Bodily pārājikas two; grounds of communion two; the break of nights for two; two laid down of two finger-breadths. For striking oneself, two; by two the Saṅgha is split; two here are offences at once (paṭhamāpattika); two done by motion.</span> <span class="bd-pali" lang="pi">පාරාජිකා කායිකා ද්වෙ, ද්වෙ සංවාසකභූමියො</span></span></li>
+<li><span class="bd-n"><a href="#p475">§475</a></span><span class="bd-body"><span class="bd-t">In killing a living being three offences; verbal pārājikas three; lewd speech three; by acting as a go-between three. Three persons are not to be given upasampadā, three groupings of acts, three called expelled, three with a single proclamation.</span> <span class="bd-pali" lang="pi">තයො පුග්ගලා න උපසම්පාදෙතබ්බා, තයො කම්මානං සඞ්ගහා</span></span></li>
+<li><span class="bd-n"><a href="#p475">§475</a></span><span class="bd-body"><span class="bd-t">In taking what is not given three offences, four due to sexual intercourse; three for one who cuts, five due to throwing away.</span> <span class="bd-pali" lang="pi">අදින්නාදානෙ තිස්සො ආපත්තියො, චතස්සො මෙථුනපච්චයා</span></span></li>
+<li><span class="bd-n"><a href="#p475">§475</a></span><span class="bd-body"><span class="bd-t">In the vagga on the exhorter of bhikkhunīs, dukkaṭas with the pācittiya; four here are called navaka, two with a robe. Eight pāṭidesanīyas are told for bhikkhunīs; for one eating raw grain, dukkaṭas with the pācittiya.</span> <span class="bd-pali" lang="pi">භික්ඛුනීනඤ්ච අක්ඛාතා, අට්ඨ පාටිදෙසනීයා කතා</span></span></li>
+<li><span class="bd-n"><a href="#p475">§475</a></span><span class="bd-body"><span class="bd-t">For one walking four offences, for one standing as many; for one sitting four, for one lying down as many.</span> <span class="bd-pali" lang="pi">ගච්ඡන්තස්ස චතස්සො ආපත්තියො, ඨිතස්ස චාපි තත්තකා</span></span></li>
+<li><span class="bd-n"><a href="#p476">§476</a></span><span class="bd-body"><span class="bd-t">Pācittiyas, all of different grounds, committed together, none before or after: five. The question is asked a second time. Five such pācittiyas confessed with one utterance; nine with one utterance. Five confessed by naming the ground; nine by naming the ground.</span> <span class="bd-pali" lang="pi">පඤ්ච පාචිත්තියානි, සබ්බානි නානාවත්ථුකානි</span></span></li>
+<li><span class="bd-n"><a href="#p476">§476</a></span><span class="bd-body"><span class="bd-t">In the yāvatatiyaka three offences, six due to speech; three for one who chews, five due to food. All the yāvatatiyakas go to five places; for five an offence, for five by a legal issue; for five a decision, for five by settling, for five no offence; it shines by three places.</span> <span class="bd-pali" lang="pi">සබ්බා යාවතතියකා, පඤ්ච ඨානානි ගච්ඡන්ති</span></span></li>
+<li><span class="bd-n"><a href="#p476">§476</a></span><span class="bd-body"><span class="bd-t">Bodily (offences) at night two, by day two; for one who gazes one offence, one due to alms-food. Seeing eight benefits one should confess out of faith in others; three suspended (bhikkhus) are told, forty-three kinds of proper conduct.</span> <span class="bd-pali" lang="pi">අට්ඨානිසංසෙ සම්පස්සං, පරෙසං සද්ධාය දෙසයෙ</span></span></li>
+<li><span class="bd-n"><a href="#p476">§476</a></span><span class="bd-body"><span class="bd-t">Lying in five places; fourteen are called “highest”; twelve pāṭidesanīyas; confession for four. Lying with eight factors, eight uposatha factors, eight factors of an envoy, eight observances of sectarians. Upasampadā with eight proclamations; for eight one is to rise, for eight a seat is to be given; the exhorter of bhikkhunīs by eight. Cutting off for one, a thullaccaya for four, no offence for four, all of one ground. Nine grounds of resentment; by nine the Saṅgha is split; nine offences at once; nine done by motion.</span> <span class="bd-pali" lang="pi">අට්ඨඞ්ගිකො මුසාවාදො, අට්ඨ උපොසථඞ්ගානි</span></span></li>
+</ul>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>Body and speech</b><span class="bd-t">Bodily and verbal offences, concealing, dawn, the third time (§474).</span> <span class="bd-pali" lang="pi">කති ආපත්තියො කායිකා, කති වාචසිකා කතා</span></li>
+<li><b>Places and acts</b><span class="bd-t">Between villages, crossing a river, meat, night and day, giving and receiving (§474).</span> <span class="bd-pali" lang="pi">ගාමන්තරෙ චතස්සො ආපත්තියො</span></li>
+<li><b>Confessed and remedied</b><span class="bd-t">To be confessed, remediable, irremediable (§475).</span> <span class="bd-pali" lang="pi">කති දෙසනාගාමිනියො, කති සප්පටිකම්මා කතා</span></li>
+<li><b>Twos and threes</b><span class="bd-t">Pārājikas, killing, stealing, intercourse, persons not to be ordained (§475).</span> <span class="bd-pali" lang="pi">පාණාතිපාතෙ තිස්සො ආපත්තියො</span></li>
+<li><b>Postures</b><span class="bd-t">Walking, standing, sitting, lying (§475).</span> <span class="bd-pali" lang="pi">නිසින්නස්ස චතස්සො ආපත්තියො</span></li>
+<li><b>Pācittiyas at once</b><span class="bd-t">Committed and confessed together (§476).</span> <span class="bd-pali" lang="pi">අපුබ්බං අචරිමං, ආපජ්ජෙය්‍ය එකතො</span></li>
+<li><b>Further sets</b><span class="bd-t">Fives, eights and nines (§476).</span> <span class="bd-pali" lang="pi">නව ආඝාතවත්ථූනි, නවහි සඞ්ඝො භිජ්ජති</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">කායික</span></dt><dd>bodily; related to the body</dd></div>
+<div><dt><span class="bd-pali" lang="pi">වාචසික</span></dt><dd>verbal; related to speech</dd></div>
+<div><dt><span class="bd-pali" lang="pi">යාවතතියක</span></dt><dd>occurring after the third time</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ගාමන්තර</span></dt><dd>space between villages</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සප්පටිකම්ම</span></dt><dd>(of an offence) amendable; repairable</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අප්පටිකම්ම</span></dt><dd>(of an offence) not amendable; irreparable</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඤත්තිචතුත්ථ</span></dt><dd>(vinaya) having a motion and three proclamations</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ද්වඞ්ගුල</span></dt><dd>measuring two finger-breadths</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඔභාසන</span></dt><dd>speaking coarsely; talking suggestively</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සඤ්චරිත්ත</span></dt><dd>matchmaking; going between</dd></div>
+<div><dt><span class="bd-pali" lang="pi">නාසිතක</span></dt><dd>expelled monastic</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උක්ඛිත්තක</span></dt><dd>(vinaya) suspended monk</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උපොසථඞ්ග</span></dt><dd>one of the eight uposatha factors</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ආඝාතවත්ථු</span></dt><dd>ground for resentment</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පඨමාපත්තික</span></dt><dd>an offence at once (lit. related to the first offence)</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>Question-and-answer verses count offences and Vinaya sets: by body and speech, at dawn and by the third time, between villages and across rivers, in posture, to be confessed or remedied, the pācittiyas committed and confessed together, and sets of five, eight and nine.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g1">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row rule" id="p474">
   <div class="gut"><a class="pn" href="#p474" aria-label="Paragraph 474">474</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">1. කායිකාදිආපත්ති</h4><p>කති ආපත්තියො කායිකා, කති වාචසිකා කතා.</p><p class="g gs">ඡාදෙන්තස්ස කති ආපත්තියො, කති සංසග්ගපච්චයා.</p><p class="g gs">ඡාපත්තියො කායිකා, ඡ වාචසිකා කතා;</p><p class="g">ඡාදෙන්තස්ස තිස්සො ආපත්තියො, පඤ්ච සංසග්ගපච්චයා.</p><p class="g gs">අරුණුග්ගෙ කති ආපත්තියො, කති යාවතතියකා;</p><p class="g">කතෙත්ථ අට්ඨ වත්ථුකා, කතිහි සබ්බසඞ්ගහො.</p><p class="g gs">අරුණුග්ගෙ තිස්සො ආපත්තියො, ද්වෙ යාවතතියකා;</p><p class="g">එකෙත්ථ අට්ඨ වත්ථුකා, එකෙන සබ්බසඞ්ගහො.</p><p class="g gs">විනයස්ස කති මූලානි, යානි බුද්ධෙන පඤ්ඤත්තා;</p><p class="g">විනයගරුකා කති වුත්තා, දුට්ඨුල්ලච්ඡාදනා කති.</p><p class="g gs">විනයස්ස ද්වෙ මූලානි, යානි බුද්ධෙන පඤ්ඤත්තා;</p><p class="g">විනයගරුකා ද්වෙ වුත්තා, ද්වෙ දුට්ඨුල්ලච්ඡාදනා.</p><p class="g gs">ගාමන්තරෙ කති ආපත්තියො, කති නදිපාරපච්චයා;</p><p class="g">කතිමංසෙසු ථුල්ලච්චයං, කතිමංසෙසු දුක්කටං.</p><p class="g gs">ගාමන්තරෙ චතස්සො ආපත්තියො, චතස්සො නදිපාරපච්චයා;</p><p class="g">එකමංසෙ ථුල්ලච්චයං, නවමංසෙසු දුක්කටං.</p><p class="g gs">කති වාචසිකා රත්තිං, කති වාචසිකා දිවා;</p><p class="g">දදමානස්ස කති ආපත්තියො, පටිග්ගණ්හන්තස්ස කිත්තකා.</p><p class="g gs">ද්වෙ වාචසිකා රත්තිං, ද්වෙ වාචසිකා දිවා;</p><p class="g">දදමානස්ස තිස්සො ආපත්තියො, චත්තාරො ච පටිග්ගහෙ.</p></div>
@@ -330,6 +431,70 @@ h1,.sub{overflow-wrap:anywhere}
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">3. පාචිත්තියං</h4><p class="g">කති පාචිත්තියානි, සබ්බානි නානාවත්ථුකානි;</p><p class="g">අපුබ්බං අචරිමං, ආපජ්ජෙය්‍ය එකතො.</p><p class="g gs">පඤ්ච පාචිත්තියානි, සබ්බානි නානාවත්ථුකානි;</p><p class="g">අපුබ්බං අචරිමං, ආපජ්ජෙය්‍ය එකතො.</p><p class="g gs">කති පාචිත්තියානි, සබ්බානි නානාවත්ථුකානි;</p><p class="g">අපුබ්බං අචරිමං, ආපජ්ජෙය්‍ය එකතො.</p><p class="g gs">න පාචිත්තියානි, සබ්බානි නානාවත්ථුකානි;</p><p class="g">අපුබ්බං අචරිමං, ආපජ්ජෙය්‍ය එකතො.</p><p class="g gs">කති පාචිත්තියානි, සබ්බානි නානාවත්ථුකානි;</p><p class="g">කති වාචාය දෙසෙය්‍ය, වුත්තා ආදිච්චබන්ධුනා.</p><p class="g gs">පඤ්ච පාචිත්තියානි, සබ්බානි නානාවත්ථුකානි;</p><p class="g">එකවාචාය දෙසෙය්‍ය, වුත්තා ආදිච්චබන්ධුනා.</p><p class="g gs">කති පාචිත්තියානි, සබ්බානි නානාවත්ථුකානි;</p><p class="g">කති වාචාය දෙසෙය්‍ය, වුත්තා ආදිච්චබන්ධුනා.</p><p class="g gs">නව පාචිත්තියානි, සබ්බානි නානාවත්ථුකානි;</p><p class="g">එකවාචාය දෙසෙය්‍ය, වුත්තා ආදිච්චබන්ධුනා.</p><p class="g gs">කති පාචිත්තියානි, සබ්බානි නානාවත්ථුකානි;</p><p class="g">කිඤ්ච කිත්තෙත්වා දෙසෙය්‍ය, වුත්තා ආදිච්චබන්ධුනා.</p><p class="g gs">පඤ්ච පාචිත්තියානි, සබ්බානි නානාවත්ථුකානි;</p><p class="g">වත්ථුං කිත්තෙත්වා දෙසෙය්‍ය, වුත්තා ආදිච්චබන්ධුනා.</p><p class="g gs">කති පාචිත්තියානි, සබ්බානි නානාවත්ථුකානි;</p><p class="g">කිඤ්ච කිත්තෙත්වා දෙසෙය්‍ය, වුත්තා ආදිච්චබන්ධුනා.</p><p class="g gs">නව පාචිත්තියානි, සබ්බානි නානාවත්ථුකානි;</p><p class="g">වත්ථුං කිත්තෙත්වා දෙසෙය්‍ය, වුත්තා ආදිච්චබන්ධුනා.</p><p class="g gs">යාවතතියකෙ කති ආපත්තියො, කති වොහාරපච්චයා;</p><p class="g">ඛාදන්තස්ස කති ආපත්තියො, කති භොජනපච්චයා.</p><p class="g gs">යාවතතියකෙ තිස්සො ආපත්තියො, ඡ වොහාරපච්චයා;</p><p class="g">ඛාදන්තස්ස තිස්සො ආපත්තියො, පඤ්ච භොජනපච්චයා.</p><p class="g gs">සබ්බා යාවතතියකා, කති ඨානානි ගච්ඡන්ති;</p><p class="g">කතිනඤ්චෙව ආපත්ති, කතිනං අධිකරණෙන ච.</p><p class="g gs">සබ්බා යාවතතියකා, පඤ්ච ඨානානි ගච්ඡන්ති;</p><p class="g">පඤ්චන්නඤ්චෙව ආපත්ති, පඤ්චන්නං අධිකරණෙන ච.</p><p class="g gs">කතිනං විනිච්ඡයො හොති, කතිනං වූපසමෙන ච;</p><p class="g">කතිනඤ්චෙව අනාපත්ති, කතිහි ඨානෙහි සොභති.</p><p class="g gs">පඤ්චන්නං විනිච්ඡයො හොති, පඤ්චන්නං වූපසමෙන ච;</p><p class="g">පඤ්චන්නඤ්චෙව අනාපත්ති, තීහි ඨානෙහි සොභති.</p><p class="g gs">කති කායිකා රත්තිං, කති කායිකා දිවා;</p><p class="g">නිජ්ඣායන්තස්ස කති ආපත්ති, කති පිණ්ඩපාතපච්චයා.</p><p class="g gs">ද්වෙ කායිකා රත්තිං, ද්වෙ කායිකා දිවා;</p><p class="g">නිජ්ඣායන්තස්ස එකා ආපත්ති, එකා පිණ්ඩපාතපච්චයා.</p><p class="g gs">කතානිසංසෙ සම්පස්සං, පරෙසං සද්ධාය දෙසයෙ;</p><p class="g">උක්ඛිත්තකා කති වුත්තා, කති සම්මාවත්තනා.</p><p class="g gs">අට්ඨානිසංසෙ සම්පස්සං, පරෙසං සද්ධාය දෙසයෙ;</p><p class="g">උක්ඛිත්තකා තයො වුත්තා, තෙචත්තාලීස සම්මාවත්තනා.</p><p class="g gs">කති ඨානෙ මුසාවාදො, කති පරමන්ති වුච්චති;</p><p class="g">කති පාටිදෙසනීයා, කතිනං දෙසනාය ච.</p><p class="g gs">පඤ්ච ඨානෙ මුසාවාදො, චුද්දස පරමන්ති වුච්චති;</p><p class="g">ද්වාදස පාටිදෙසනීයා, චතුන්නං දෙසනාය ච.</p><p class="g gs">කතඞ්ගිකො මුසාවාදො, කති උපොසථඞ්ගානි;</p><p class="g">කති දූතෙය්‍යඞ්ගානි, කති තිත්ථියවත්තනා.</p><p class="g gs">අට්ඨඞ්ගිකො මුසාවාදො, අට්ඨ උපොසථඞ්ගානි;</p><p class="g">අට්ඨ දූතෙය්‍යඞ්ගානි, අට්ඨ තිත්ථියවත්තනා.</p><p class="g gs">කතිවාචිකා උපසම්පදා, කතිනං පච්චුට්ඨාතබ්බං;</p><p class="g">කතිනං ආසනං දාතබ්බං, භික්ඛුනොවාදකො කතිහි.</p><p class="g gs">අට්ඨවාචිකා උපසම්පදා, අට්ඨන්නං පච්චුට්ඨාතබ්බං;</p><p class="g">අට්ඨන්නං ආසනං දාතබ්බං, භික්ඛුනොවාදකො අට්ඨහි.</p><p class="g gs">කතිනං ඡෙජ්ජං හොති, කතිනං ථුල්ලච්චයං;</p><p class="g">කතිනඤ්චෙව අනාපත්ති, සබ්බෙසං එකවත්ථුකා.</p><p class="g gs">එකස්ස ඡෙජ්ජං හොති, චතුන්නං ථුල්ලච්චයං;</p><p class="g">චතුන්නඤ්චෙව අනාපත්ති, සබ්බෙසං එකවත්ථුකා.</p><p class="g gs">කති ආඝාතවත්ථූනි, කතිහි සඞ්ඝො භිජ්ජති;</p><p class="g">කතෙත්ථ පඨමාපත්තිකා, ඤත්තියා කරණා කති.</p><p class="g gs">නව ආඝාතවත්ථූනි, නවහි සඞ්ඝො භිජ්ජති;</p><p class="g">නවෙත්ථ පඨමාපත්තිකා, ඤත්තියා කරණා නව.</p></div>
   <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>31. සියල්ල නානාවස්තු ඇති කෙතෙක් පචිති ඇවැතුන්ට පෙරපසු නො ව එකවර අවදනේ ද යත්:</p><p>32. (තෙල්, මී, සකුරු, ගිතෙල්, වෙඬරු යන පස් බෙහෙත් නඟා තබා සත් දින ඉක්මවීමෙන්) සියල්ල නානාවස්තුක වූ පචිති ඇවැත් පස් දෙනකුන්ට පෙර පසු නො වැ එක්වර ම අවදනේ ය.</p><p>33. සියල්ල නානාවස්තු ඇති කෙතෙක් පචිති ඇවැතුන්ට පෙර පෙසු නො ව එකවර අවදනේ ද යත්:</p><p>34. (දී, මී, කිරි, තෙල්, ගිතෙල්, වෙඬරු, සකුරු, දියමස්, ගොඩමස් යන පිනී බොජුන් එකවර වළඳන මහණ) සියල්ල නානාවස්තුක වූ පචිති ඇවැත් නව දෙනකුන්ට පෙර පසු නො වැ එකවර ම අවදනේ යි.</p><p>35. සියල්ල නානාවස්තුක වූ කෙතෙක් පචිති ඇවැතුන් කෙතෙක් බසින් දෙසන්නේ දැ යි බුදුරජුන් විසින් වදාරණ ලද ද යත්:</p><p>36. සියල්ල නානාවස්තුක වූ (පස් බෙහෙත් පිළිබඳ) පචිති පසක් එක් ම වචනයෙන් දෙසන්නේ යැ යි බුදුරජුන් විසින් වදාරණ ලදි.</p><p>37. සියල්ල නානාවස්තුක වූ කෙතෙක් පචිති කෙතෙක් බසින් දෙසන්නේ දැ යි බුදුරජුන් විසින් වදාරණ ලද ද යත්:</p><p>38. සියල්ල නානාවස්තුක වූ පචිති ඇවැත් නවයක් එක් ම වචනයෙන් දෙසන්නේ යැ යි බුදුරජුන් විසින් වදාරණ ලදි.</p><p>39. සියල්ල නානවස්තුක වූ කෙතෙක් පචිති කුමක් කීර්‍තනය කොට දෙසන්නේ දැ යි බුදුරජුන් විසින් වදාරණ ලද ද යත්:</p><p>40. සියල්ල නානාවස්තුක වූ පචිති පසක් වස්තු කීර්‍තනය කොට දෙසන්නේ යැයි බුදුරජුන් විසින් වදාරණ ලදි.</p><p>41. සියල්ල නානාවස්තුක වූ කෙතෙක් පචිති කුමක් කීර්‍තනය කොට දෙසන්නේ දැ යි බුදුරජුන් විසින් වදාරණ ලද ද යත්:</p><p>42. සියල්ල නානාවස්තුක වූ පචිති ඇවැත් නවයක් වස්තු කීර්‍තනය කොට දෙසන්නේ යැ යි බුදුරජුන් විසින් වදාරණ ලදි.</p><p>43. යාවතතියකයෙහි ඇවැත්හු කෙතෙක් ද, වාග්ව්‍යවහාර හේතුවෙන් ඇවැත්හු කෙතෙක් ද, වළඳන්නහුට ඇවැත්හු කෙතෙක් ද, භෝජන හේතුවෙන් ඇවැත්හු කෙතෙක් ද යත්:</p><p>44. යාවතතියකයෙහි (පරිජි, සඟවෙසෙස්, පචිති) ඇවැත්හු තිදෙනෙකි, වාග්ව්‍යවහාර හේතුවෙන් (පරිජි, සඟවෙසෙස්, ථුලැසි, පචිති, පාටිදේසනීය, දුකුළා) ඇවැත්හු සදෙනෙකි. වළඳන්නහුට (ථුලැසි, දුකුළා, පචිති) ඇවැත්හු තිදෙනෙකි. භෝජන හේතුවෙන් (සඟවෙසෙස්, ථුලැසි, පචිති, පාටිදේසනීය, දුකුළා) ඇවැත්හු පස්දෙනෙකි.</p><p>45. සියලු යාවතතියක ආපත්තීහු කෙතෙක් තැනට යෙත් ද, කීදෙනකුන්හට ඇවැත් වේ ද, අධිකරණය කීදෙනකුන් පිළිබඳ ද යත්:</p><p>46. සියලු යාවතතියක ආපත්තීහු (දුකුළා, ථුලැසි, පරිජි, සඟවෙසෙස්, පචිති) පස් තැනකට යෙත්. ඇවැත් නම් පස්සහදැමියනට වෙයි. (යුක්ති විචාරණ සඞ්ඛ්‍යාත) අධිකරණය ද පස් සහදැමියනට ම වේ.</p><p>47. කීදෙනකුන්හට අධිකරණ විනිශ්චය වේ ද, කීදෙනකුන්හට අධිකරණ ශමථය වේ ද, කීදෙනකුන්හට ඇවැත් නො වේ ද, කෙතෙක් කරුණෙන් හොබී ද යත්:</p><p>48. අධිකරණ විනිශ්චය පස් සහදැමියනට වෙයි. පස්සහදැමියනට අධිකරණ ශමථය වෙයි. ඇවැත් නො වීම ද පස් සහදමියනට මැයි. (සඞ්ඝ, ගණ, පුද්ගල) තුන් කරුණෙන් හොබී.</p><p>49. රාත්‍රියෙති කායිකාපත්තීහු කෙතෙක් ද, දහවල්හි කායිකාපත්තීහු කෙතෙක් ද බලන්නහුට ඇවැත්හු කෙතෙක් ද, පිණ්ඩපාත හේතුවෙන් ඇවැත්හු කෙතෙක් ද යත්:</p><p>50. රාත්‍රියෙහි කායිකාපත්තීහු (පචිති, දුකුළා) දෙදෙනෙකැ. දහවල්හි කායිකා පත්තීහු දෙදෙනෙකැ. (අසවල් තැන ඇතැයි) බලන්නහුට එක් දුකුළා ඇවතෙකැ. පිණ්ඩපාත හේතුවෙන් එක් දුකුළා ඇවතෙකි.</p><p>51. කෙතෙක් අනුසස් දක්නේ මෙරමාහට සැදෑයෙන් ඇවැත දෙසන්නේ ද, උක්ඛිත්තකයෝ කෙතෙකැයි වදාරණ ලදහ. ද, ඒ උක්ඛිත්තකයන්ගේ ද මනා පැවැතුම්හු කෙතෙක් ද යත්:</p><p>52. අට අනුසස් දක්නේ මෙරමාහට සැදෑයෙන් ඇවැත දෙසන්නේ ය. උත්ක්‍ෂේපණීය කර්‍මය කරණු ලැබූවෝ තිදෙනෙකැ යි වදාරණ ලදහ. මනා පැවැතුම්හු තෙසාලිසෙකි.</p><p>53. මුසාවාදය කෙතෙක් ආපත්තිස්ථානගත වේ දී කෙතෙක් පරම යැ යි කියනු ලැබේ ද, පාටිදේසනීයයෝ කෙතෙක් ද, කීදෙනකුන්හට වරද දෙසීම් වේ ද යත්:</p><p>54. මුසාවාදය (පරිජි, සඟවෙසෙස්, ථුලැසි, පචිති, දුකුළා) පස් තැනකට යන්නේ වෙයි. පරම තුදුසෙකැ යි කියනු ලැබෙයි. පාටිදේසනීයයෝ (භික්‍ෂුන්ගේ සතරක් හා භික්‍ෂුණීන්ගේ අටෙකැයි) දොළොසෙකි. (දෙව්දත් ආදි) සතර දෙනකුන් ගේ වරද දෙසීම් වේ.</p><p>55. මුසාවාදය කෙතෙක් අඞ්ග ඇත්තේ ද, උපෝසථාඞ්ගයෝ කෙතෙක් ද, දුතාඞ්ගයෝ කෙතෙක් ද, තීර්‍ත්‍ථකයන් විසින් පිරියයුතු වත් කෙතෙක් ද යත්:</p><p>56. මුසාවාදය අටඟක් ඇත්තේ වේ. උපෝසථාඞ්ගයෝ අටදෙනෙකි ධූතාඞ්ගයෝ අටදෙනෙකි. තීර්‍ත්‍ථකයන්ගේ වත් අටෙකි.</p><p>57. (භික්‍ෂුණීන්ගේ) උපසම්පදා කෙතෙක් වාක්‍යයන්ගෙන් යුක්ත වන්නී ද, කීදෙනකුන් දැක හුනස්නෙන් නැඟිටිය යුතු ද, කීදෙනකුන්හට අසුන් දියයුතු ද, භික්ඛුනෝවාදක මහණ අඞ්ග කීයකින් යුක්ත වියයුතු ද, යත්:</p><p>58. (භික්‍ෂුණීන්ගේ) උපසම්පදා ඤත්තිචතුත්‍ථකම්ම වාක්‍යය භික්‍ෂුභික්‍ෂුණී දෙපසෙහි වශයෙන්) අෂ්ට වාක්‍යයකින් යුක්ත වන්නී ය. (භික්‍ෂුණින්) අටදෙනකුන් හට (බත්හලෙහි වැඩිමහලු පිළිවෙළින්) දැක හුනස්නෙන් නැඟිය යුතු යි. (භික්‍ෂුණීන්) අටදෙනකුන්හට (වැඩිමහලු පිළිවෙළින්) අසුන් දියයුතු යි. භික්ඛුනෝවාදක මහණ (සීලවා හොති යනාදි) අටඟින් යුක්ත වියයුතු යි.</p><p>59. සියල්ලන්ට (සඞ්ඝභේද සඞ්ඛ්‍යාත) එක් වස්තුවක් ඇත්තේ කීදෙනකුන් හට පරිජි වේද, කී දෙනකුන්හට ථුලැසි වේ ද, කීදෙනකුන්හට ඇවැත් නො වේ ද යත්:</p><p>60. සියල්ලන්ට (සඞ්ඝභේද සඞ්ඛ්‍යාත) එක් වස්තුවක් ඇත්තේ ඒ එකකුහට (භේදකානුවර්‍තක) සතර දෙනාහට ථුලැසි වෙයි. (ධර්‍මවාදී ඉතිරි) සතරදෙනාහට ඇවැත් නො වේ.</p><p>61. ආඝාත වස්තූහු කෙතෙක් ද, කී දෙනකුන්ගෙන් සඞ්ඝයා බිඳේ ද, මෙහි ප්‍රථමාපත්තිකයෝ කෙතෙක් ද, ඤත්තියෙන් කටයුතු කර්‍මයෝ කෙතෙක් ද යත්:</p><p>62. ආඝාතවස්තූහු නවයෙකි. භික්‍ෂූන් නවදෙනකුන්ගෙන් සඞ්ඝයා බිඳේ. මෙහි ප්‍රථමාපත්තිකයෝ නවදෙනෙකි. ඤත්තියෙන් කටයුතු කර්‍මයෝ නවදෙනෙකි.</p></div>
 </div>
+<p class="bd0"><span class="bd0-h">Persons not to be saluted, sixteen acts and the rest · §477–478</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g2">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g2" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">Persons not to be saluted, sixteen acts and the rest</strong></div>
+<h4>The main idea</h4><p class="bd-p">More verse questions, each answered with a stated number. §477 asks about persons not to be saluted, the giving of robes to those who have spent the rains, the probationer, the faults and successes of acts and the acts told in the Vinaya matter at Campā, the class of offence settled without the settlements, and those destined and not destined for states of loss; from there each answer closes with the refrain “to one who claims the Vinaya … hear from me”. §478 counts the acts, their faults and successes, and the rules of each class, and ends: in the questions and answers there is nothing not in the sutta.</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p477">§477</a></span><span class="bd-body"><span class="bd-t">Ten persons are not to be saluted, nor (shown) the añjali and proper respect; for ten there is a dukkaṭa; ten ways of wearing the robe.</span> <span class="bd-pali" lang="pi">දස පුග්ගලා නාභිවාදෙතබ්බා, අඤ්ජලිසාමිචෙන ච</span></span></li>
+<li><span class="bd-n"><a href="#p477">§477</a></span><span class="bd-body"><span class="bd-t">A robe is to be given here to five who have spent the rains; to seven it is to be given “sante” (when there is …); to sixteen it is not to be given.</span> <span class="bd-pali" lang="pi">පඤ්චන්නං වස්සංවුට්ඨානං, දාතබ්බං ඉධ චීවරං</span></span></li>
+<li><span class="bd-n"><a href="#p477">§477</a></span><span class="bd-body"><span class="bd-t">Having concealed offences for ten hundred, a hundred nights (dasasataṃ rattisataṃ), the probationer would be freed after living ten nights.</span> <span class="bd-pali" lang="pi">දස රත්තියො වසිත්වාන, මුච්චෙය්‍ය පාරිවාසිකො</span></span></li>
+<li><span class="bd-n"><a href="#p477">§477</a></span><span class="bd-body"><span class="bd-t">In the Vinaya matter at Campā the Buddha told twelve faults of acts, all not in accordance with the Dhamma; four successes of acts, all in accordance with it; six acts, one of them in accordance with the Dhamma and five not; and four acts, one in accordance and three not.</span> <span class="bd-pali" lang="pi">ද්වාදස කම්මදොසා වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා</span></span></li>
+<li><span class="bd-n"><a href="#p477">§477</a></span><span class="bd-body"><span class="bd-t">Of the classes of offence taught by the Infinite Conqueror, how many are settled without the settlements? One, the answer says, addressed to one skilled in the analysis.</span> <span class="bd-pali" lang="pi">එකෙත්ථ සම්මති විනා සමථෙහි</span></span></li>
+<li><span class="bd-n"><a href="#p477">§477</a></span><span class="bd-body"><span class="bd-t">Destined for states of loss: a hundred and fifty less six, destined for hell, standing for an aeon, schismatics. Not destined for states of loss: eighteen. Eights: eighteen.</span> <span class="bd-pali" lang="pi">ආපායිකා නෙරයිකා, කප්පට්ඨා සඞ්ඝභෙදකා</span></span></li>
+<li><span class="bd-n"><a href="#p477">§477</a></span><span class="bd-body"><span class="bd-t">The refrain from here on: the questioner says “to one who claims the Vinaya, we hear the Vinayas from you”, and the answerer “hear the Vinayas from me”.</span> <span class="bd-pali" lang="pi">විනයං පටිජානන්තස්ස, විනයානි සුණොහි මෙ</span></span></li>
+<li><span class="bd-n"><a href="#p478">§478</a></span><span class="bd-body"><span class="bd-t">Acts told by the Buddha: sixteen. Faults of acts: twelve. Successes of acts: four. Then six acts, and four acts.</span> <span class="bd-pali" lang="pi">සොළස කම්මානි වුත්තානි, බුද්ධෙනාදිච්චබන්ධුනා</span></span></li>
+<li><span class="bd-n"><a href="#p478">§478</a></span><span class="bd-body"><span class="bd-t">Pārājikas: eight. Saṅghādisesas: twenty-three. Aniyatas: two. Nissaggiyas: forty-two.</span> <span class="bd-pali" lang="pi">තෙවීස සඞ්ඝාදිසෙසා වුත්තා</span></span></li>
+<li><span class="bd-n"><a href="#p478">§478</a></span><span class="bd-body"><span class="bd-t">Pācittiyas: a hundred and eighty-eight. Pāṭidesanīyas: twelve. Sekhiyas: seventy-five.</span> <span class="bd-pali" lang="pi">අට්ඨාසීතිසතං පාචිත්තියා වුත්තා</span></span></li>
+<li><span class="bd-n"><a href="#p478">§478</a></span><span class="bd-body"><span class="bd-t">The close: as far as it was well asked by you and well answered by me, in the question and answer there is nothing that is not in the sutta.</span> <span class="bd-pali" lang="pi">යාව සුපුච්ඡිතං තයා, යාව සුවිස්සජ්ජිතං මයා</span></span></li>
+</ul>
+<h4>Side by side</h4><div class="bd-cmp" style="--n:2">
+<div class="bd-col" style="--r:8"><h5>the answer</h5>
+<div class="bd-cell"><span class="bd-lab">pārājika (§478)</span><span class="bd-t">eight</span></div>
+<div class="bd-cell"><span class="bd-lab">saṅghādisesa (§478)</span><span class="bd-t">twenty-three</span></div>
+<div class="bd-cell"><span class="bd-lab">aniyata (§478)</span><span class="bd-t">two</span></div>
+<div class="bd-cell"><span class="bd-lab">nissaggiya (§478)</span><span class="bd-t">forty-two</span></div>
+<div class="bd-cell"><span class="bd-lab">pācittiya (§478)</span><span class="bd-t">a hundred and eighty-eight</span></div>
+<div class="bd-cell"><span class="bd-lab">pāṭidesanīya (§478)</span><span class="bd-t">twelve</span></div>
+<div class="bd-cell"><span class="bd-lab">sekhiya (§478)</span><span class="bd-t">seventy-five</span></div>
+</div>
+<div class="bd-col" style="--r:8"><h5>Pāli</h5>
+<div class="bd-cell"><span class="bd-lab">pārājika (§478)</span> <span class="bd-pali" lang="pi">අට්ඨ පාරාජිකා වුත්තා</span></div>
+<div class="bd-cell"><span class="bd-lab">saṅghādisesa (§478)</span> <span class="bd-pali" lang="pi">තෙවීස සඞ්ඝාදිසෙසා වුත්තා</span></div>
+<div class="bd-cell"><span class="bd-lab">aniyata (§478)</span> <span class="bd-pali" lang="pi">ද්වෙ අනියතා වුත්තා</span></div>
+<div class="bd-cell"><span class="bd-lab">nissaggiya (§478)</span> <span class="bd-pali" lang="pi">ද්වෙචත්තාලීස නිස්සග්ගියා වුත්තා</span></div>
+<div class="bd-cell"><span class="bd-lab">pācittiya (§478)</span> <span class="bd-pali" lang="pi">අට්ඨාසීතිසතං පාචිත්තියා වුත්තා</span></div>
+<div class="bd-cell"><span class="bd-lab">pāṭidesanīya (§478)</span> <span class="bd-pali" lang="pi">ද්වාදස පාටිදෙසනීයා වුත්තා</span></div>
+<div class="bd-cell"><span class="bd-lab">sekhiya (§478)</span> <span class="bd-pali" lang="pi">පඤ්චසත්තති සෙඛියා වුත්තා</span></div>
+</div>
+</div>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>Persons and robes</b><span class="bd-t">Not to be saluted; robes to those who spent the rains (§477).</span> <span class="bd-pali" lang="pi">කති පුග්ගලා නාභිවාදෙතබ්බා</span></li>
+<li><b>Probation</b><span class="bd-t">Ten nights for the probationer (§477).</span> <span class="bd-pali" lang="pi">මුච්චෙය්‍ය පාරිවාසිකො</span></li>
+<li><b>Acts at Campā</b><span class="bd-t">Faults, successes, acts in and not in accordance with the Dhamma (§477).</span> <span class="bd-pali" lang="pi">චම්පායං විනයවත්ථුස්මිං</span></li>
+<li><b>States of loss</b><span class="bd-t">Destined and not destined; the eights (§477).</span> <span class="bd-pali" lang="pi">අට්ඨාරස නාපායිකා වුත්තා</span></li>
+<li><b>Acts and rules</b><span class="bd-t">Sixteen acts, and the rules of each class counted (§478).</span> <span class="bd-pali" lang="pi">කති පාරාජිකා වුත්තා</span></li>
+<li><b>Close</b><span class="bd-t">Nothing in the questions and answers outside the sutta (§478).</span> <span class="bd-pali" lang="pi">නත්ථි කිඤ්චි අසුත්තකන්ති</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">චීවරධාරණ</span></dt><dd>wearing a robe</dd></div>
+<div><dt><span class="bd-pali" lang="pi">වස්සංවුට්ඨ</span></dt><dd>who had spent the rains retreat</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පාරිවාසික</span></dt><dd>(vinaya) probationer; on probation</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කම්මදොස</span></dt><dd>flaw in a legal act</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කම්මසම්පත්ති</span></dt><dd>success of a legal act</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ධම්මික</span></dt><dd>legal; legitimate; in accordance with the Dhamma</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අධම්මික</span></dt><dd>illegal; not in accordance with the Dhamma</dd></div>
+<div><dt><span class="bd-pali" lang="pi">විභඞ්ගකොවිද</span></dt><dd>skilled in the analysis (of the Vinaya rules)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ආපායික</span></dt><dd>destined for a miserable state</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කප්පට්ඨ</span></dt><dd>remaining for an aeon</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සඞ්ඝභෙදක</span></dt><dd>schismatic; who splits the Saṅgha</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අනියත</span></dt><dd>undetermined; indefinite</dd></div>
+<div><dt><span class="bd-pali" lang="pi">නිස්සග්ගිය</span></dt><dd>involving relinquishment; to be forfeited</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සෙඛිය</span></dt><dd>training rule; rule of conduct</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අට්ඨක</span></dt><dd>group of eight</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>Verse questions count persons not to be saluted, those to whom robes are given, the probationer's nights, the faults and successes of acts at Campā, those destined and not destined for states of loss, the sixteen acts and the rules of each class, closing that nothing asked or answered is outside the sutta.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g2">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row rule" id="p477">
   <div class="gut"><a class="pn" href="#p477" aria-label="Paragraph 477">477</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">4. අවන්දනීයපුග්ගලාදි</h4><p class="g">කති පුග්ගලා නාභිවාදෙතබ්බා, අඤ්ජලිසාමිචෙන ච;</p><p class="g">කතිනං දුක්කටං හොති, කති චීවරධාරණා.</p><p class="g gs">දස පුග්ගලා නාභිවාදෙතබ්බා, අඤ්ජලිසාමිචෙන ච;</p><p class="g">දසන්නං දුක්කටං හොති, දස චීවරධාරණා.</p><p class="g gs">කතිනං වස්සංවුට්ඨානං, දාතබ්බං ඉධ චීවරං;</p><p class="g">කතිනං භන්තෙ දාතබ්බං, කතිනඤ්චෙව න දාතබ්බං.</p><p class="g gs">පඤ්චන්නං වස්සංවුට්ඨානං, දාතබ්බං ඉධ චීවරං;</p><p class="g">සත්තන්නං සන්තෙ දාතබ්බං, සොළසන්නං න දාතබ්බං.</p><p class="g gs">කතිසතං රත්තිසතං, ආපත්තියො ඡාදයිත්වාන;</p><p class="g">කති රත්තියො වසිත්වාන, මුච්චෙය්‍ය පාරිවාසිකො.</p><p class="g gs">දසසතං රත්තිසතං, ආපත්තියො ඡාදයිත්වාන;</p><p class="g">දස රත්තියො වසිත්වාන, මුච්චෙය්‍ය පාරිවාසිකො.</p><p class="g gs">කති කම්මදොසා වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">චම්පායං විනයවත්ථුස්මිං, සබ්බෙව අධම්මිකා (සබ්බෙ අධම්මිකා (සී. ස්‍යා.)) කති.</p><p class="g gs">ද්වාදස කම්මදොසා වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">චම්පායං විනයවත්ථුස්මිං, සබ්බෙව අධම්මිකා (සබ්බෙවාධම්මිකා (සී.), සබ්බෙ අධම්මිකා (ස්‍යා.)) කතා.</p><p class="g gs">කති කම්මසම්පත්තියො වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">චම්පායං විනයවත්ථුස්මිං, සබ්බෙව ධම්මිකා කති.</p><p class="g gs">චතස්සො කම්මසම්පත්තියො වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">චම්පායං විනයවත්ථුස්මිං, සබ්බෙව ධම්මිකා කතා.</p><p class="g gs">කති කම්මානි වුත්තානි, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">චම්පායං විනයවත්ථුස්මිං, ධම්මිකා අධම්මිකා කති.</p><p class="g gs">ඡ කම්මානි වුත්තානි, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">චම්පායං විනයවත්ථුස්මිං, එකෙත්ථ ධම්මිකා කතා;</p><p class="g">පඤ්ච අධම්මිකා වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා.</p><p class="g gs">කති කම්මානි වුත්තානි, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">චම්පායං විනයවත්ථුස්මිං, ධම්මිකා අධම්මිකා කති.</p><p class="g gs">චත්තාරි කම්මානි වුත්තානි, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">චම්පායං විනයවත්ථුස්මිං, එකෙත්ථ ධම්මිකා කතා;</p><p class="g">තයො අධම්මිකා වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා.</p><p class="g gs">යං දෙසිතංනන්තජිනෙන තාදිනා;</p><p class="g">ආපත්තික්ඛන්ධානි විවෙකදස්සිනා;</p><p class="g">කතෙත්ථ සම්මන්ති විනා සමථෙහි;</p><p class="g">පුච්ඡාමි තං බ්‍රූහි විභඞ්ගකොවිද.</p><p class="g gs">යං දෙසිතංනන්තජිනෙන තාදිනා;</p><p class="g">ආපත්තික්ඛන්ධානි විවෙකදස්සිනා;</p><p class="g">එකෙත්ථ සම්මති විනා සමථෙහි;</p><p class="g">එතං තෙ අක්ඛාමි විභඞ්ගකොවිද.</p><p class="g gs">කති ආපායිකා වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">විනයං පටිජානන්තස්ස, විනයානි (විසයානි (සී. ස්‍යා. එවමුපරිපි)) සුණොම තෙ.</p><p class="g gs">ඡඌනදියඩ්ඪසතා වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">ආපායිකා නෙරයිකා, කප්පට්ඨා සඞ්ඝභෙදකා;</p><p class="g">විනයං පටිජානන්තස්ස, විනයානි සුණොහි මෙ.</p><p class="g gs">කති නාපායිකා වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">විනයං පටිජානන්තස්ස, විනයානි සුණොම තෙ.</p><p class="g gs">අට්ඨාරස නාපායිකා වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">විනයං පටිජානන්තස්ස, විනයානි සුණොහි මෙ.</p><p class="g gs">කති අට්ඨකා වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">විනයං පටිජානන්තස්ස, විනයානි සුණොම තෙ.</p><p class="g gs">අට්ඨාරස අට්ඨකා වුත්තා, බුද්ධෙනාදිච්චබන්ධුනා;</p><p class="g">විනයං පටිජානන්තස්ස, විනයානි සුණොහි මෙ.</p></div>
@@ -399,6 +564,30 @@ h1,.sub{overflow-wrap:anywhere}
     var id=location.hash.slice(1);if(!id)return;var el=document.getElementById(id);
     if(el&&el.classList.contains("anc")){var r=el.closest(".row");if(r)r.classList.add("hit");}}
   window.addEventListener("hashchange",hit);hit();
+})();
+</script>
+<script>
+(function(){
+  var K="kn-bd-shown",chips=document.querySelectorAll(".bd-chip"),tog=document.getElementById("bd-toggle");
+  function panel(b){return document.getElementById(b.getAttribute("aria-controls"));}
+  function open(b,on){var s=panel(b);if(!s)return;b.setAttribute("aria-expanded",String(on));s.hidden=!on;}
+  chips.forEach(function(b){open(b,false);b.addEventListener("click",function(){open(b,b.getAttribute("aria-expanded")!=="true");});});
+  document.querySelectorAll(".bd-close").forEach(function(c){c.addEventListener("click",function(){
+    var id=c.getAttribute("aria-controls");chips.forEach(function(b){if(b.getAttribute("aria-controls")===id){open(b,false);b.focus();}});});});
+  if(tog){
+    function set(on){document.body.classList.toggle("bd-off",!on);tog.setAttribute("data-on",String(on));
+      tog.textContent=on?"Hide English guides":"Show English guides";if(!on)chips.forEach(function(b){open(b,false);});}
+    var v=true;try{v=localStorage.getItem(K)!=="0";}catch(e){}
+    set(v);
+    tog.addEventListener("click",function(){var on=tog.getAttribute("data-on")!=="true";set(on);try{localStorage.setItem(K,on?"1":"0");}catch(e){}});
+  }
+  /* key words wider than the word column put their meaning on the next line, in the meanings column; measured when a
+     panel opens, when the fonts arrive and when the window changes size */
+  var gl=document.querySelectorAll(".bd-gloss dt");
+  function fit(dt){var m=parseFloat(getComputedStyle(dt).minWidth)||0,w=dt.getBoundingClientRect().width;
+    if(w>0)dt.parentNode.classList.toggle("wrap",w>m+1);}
+  if(window.ResizeObserver){var ro=new ResizeObserver(function(es){es.forEach(function(e){fit(e.target);});});
+    gl.forEach(function(d){ro.observe(d);});}else gl.forEach(fit);
 })();
 </script>
 <script id="ux-nav-js">

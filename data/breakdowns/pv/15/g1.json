@@ -1,0 +1,267 @@
+{
+ "id": "15-g1",
+ "book": "pv",
+ "page": 15,
+ "section": "g1",
+ "paras": [
+  "403",
+  "404"
+ ],
+ "title": "1. Kathinaatthatādi",
+ "titleEnglish": "Spreading the kathina, and its conditions",
+ "reviewed": true,
+ "mainIdea": "§403 asks for whom the kathina is not spread and for whom it is spread, and how: it is not spread in the twenty-four ways the text lists and is spread in seventeen ways; with its spreading fifteen dhammas arise. §404 asks which dhammas are a condition for the stages of the kathina (undertaking, preliminary work, withdrawal, determination, spreading, the mātikā and obstacles, the basis) by the proximity, contiguity, support, decisive support, prenascence, postnascence and conascence conditions, and answers stage by stage.",
+ "items": [
+  {
+   "text": "The questions: for whom is the kathina not spread, for whom is it spread; how is it not spread, how is it spread?",
+   "pali": "Kassa kathinaṃ atthataṃ? Kinti kathinaṃ anatthataṃ",
+   "paras": "403"
+  },
+  {
+   "text": "It is not spread for two persons, the one who does not spread it and the one who does not approve it; it is spread for two, the one who spreads it and the one who approves it.",
+   "pali": "anatthārakassa ca ananumodakassa ca",
+   "paras": "403"
+  },
+  {
+   "text": "The text says it is not spread in twenty-four ways. First, it is not spread by the mere marking, washing, planning of the robe, cutting, tacking, or by the mere making of the ovaṭṭiya, the kaṇḍusa, the strengthening, the anuvāta, the paribhaṇḍa, the ovaddheyya, or by the mere kambalamaddana.",
+   "pali": "Catuvīsatiyā ākārehi anatthataṃ hoti kathinaṃ",
+   "paras": "403"
+  },
+  {
+   "text": "Nor is it spread with cloth on which a sign was made, or obtained by hinting, or kukkukata, or stored, or nissaggiya, or not made allowable; nor other than with the saṅghāṭi, the upper robe or the inner robe; nor other than with five pieces or more, cut and hemmed that very day; nor other than by a person spreading it; and if it is properly spread but one standing outside the boundary approves, it is not spread either.",
+   "pali": "na nimittakatena atthataṃ hoti kathinaṃ",
+   "paras": "403"
+  },
+  {
+   "text": "Some of these are explained: making a sign is thinking “with this cloth I will spread the kathina”; hinting is thinking “by this hint I will produce kathina cloth”; kukkukata is called anādiyadāna; storing is of two kinds, karaṇasannidhi and nicayasannidhi; nissaggiya is when dawn rises while it is being made.",
+   "pali": "Nimittakammaṃ nāma nimittaṃ karoti",
+   "paras": "403"
+  },
+  {
+   "text": "It is spread in seventeen ways: with new cloth, cloth as good as new, rags, cloth from a rubbish heap, cloth left at a shop; with cloth on which no sign was made, not obtained by hinting, not kukkukata, not stored, not nissaggiya, made allowable; with the saṅghāṭi, the upper robe or the inner robe; with five pieces or more cut and hemmed that very day; by a person spreading it; and if it is properly spread and one standing inside the boundary approves.",
+   "pali": "Sattarasahi ākārehi atthataṃ hoti kathinaṃ",
+   "paras": "403"
+  },
+  {
+   "text": "Together with the spreading of the kathina fifteen dhammas arise: eight mātikā, two obstacles and five benefits.",
+   "pali": "aṭṭha mātikā, dve palibodhā, pañcānisaṃsā",
+   "paras": "403"
+  },
+  {
+   "text": "The question of §404: for the undertaking (payoga), the preliminary work, the withdrawal, the determination, the spreading, the mātikā and obstacles, and the basis (vatthu), which dhammas are a condition by way of the proximity, contiguity, support, decisive support, prenascence, postnascence and conascence conditions? (The middle questions in short.)",
+   "pali": "Payogassa katame dhammā anantarapaccayena paccayo",
+   "paras": "404"
+  },
+  {
+   "text": "The first answer: preliminary work is a condition for the undertaking by proximity, contiguity, support and decisive support; the undertaking is a condition for preliminary work by prenascence; preliminary work is a condition for the undertaking by postnascence; the fifteen dhammas are a condition by conascence.",
+   "pali": "Pubbakaraṇaṃ payogassa anantarapaccayena paccayo",
+   "paras": "404"
+  },
+  {
+   "text": "The same answer is given for each next pair: withdrawal and preliminary work; determination and withdrawal; spreading and determination; the mātikā and obstacles and the spreading; hope and no hope (āsā, anāsā) and the basis; each time “the fifteen dhammas are a condition by conascence”.",
+   "pali": "Āsā ca anāsā ca vatthussa anantarapaccayena paccayo",
+   "paras": "404"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "by proximity, contiguity, support, decisive support",
+   "by prenascence",
+   "by postnascence"
+  ],
+  "rows": [
+   {
+    "label": "undertaking (§404)",
+    "cells": [
+     {
+      "text": "preliminary work for the undertaking",
+      "pali": "Pubbakaraṇaṃ payogassa anantarapaccayena paccayo"
+     },
+     {
+      "text": "the undertaking for preliminary work",
+      "pali": "Payogo pubbakaraṇassa purejātapaccayena paccayo"
+     },
+     {
+      "text": "preliminary work for the undertaking",
+      "pali": "Pubbakaraṇaṃ payogassa pacchājātapaccayena paccayo"
+     }
+    ]
+   },
+   {
+    "label": "preliminary work (§404)",
+    "cells": [
+     {
+      "text": "withdrawal for preliminary work",
+      "pali": "Paccuddhāro pubbakaraṇassa anantarapaccayena paccayo"
+     },
+     {
+      "text": "preliminary work for withdrawal",
+      "pali": "Pubbakaraṇaṃ paccuddhārassa purejātapaccayena paccayo"
+     },
+     {
+      "text": "withdrawal for preliminary work",
+      "pali": "Paccuddhāro pubbakaraṇassa pacchājātapaccayena paccayo"
+     }
+    ]
+   },
+   {
+    "label": "withdrawal (§404)",
+    "cells": [
+     {
+      "text": "determination for withdrawal",
+      "pali": "Adhiṭṭhānaṃ paccuddhārassa anantarapaccayena paccayo"
+     },
+     {
+      "text": "withdrawal for determination",
+      "pali": "Paccuddhāro adhiṭṭhānassa purejātapaccayena paccayo"
+     },
+     {
+      "text": "determination for withdrawal",
+      "pali": "Adhiṭṭhānaṃ paccuddhārassa pacchājātapaccayena paccayo"
+     }
+    ]
+   },
+   {
+    "label": "determination (§404)",
+    "cells": [
+     {
+      "text": "spreading for determination",
+      "pali": "Atthāro adhiṭṭhānassa anantarapaccayena paccayo"
+     },
+     {
+      "text": "determination for spreading",
+      "pali": "Adhiṭṭhānaṃ atthārassa purejātapaccayena paccayo"
+     },
+     {
+      "text": "spreading for determination",
+      "pali": "Atthāro adhiṭṭhānassa pacchājātapaccayena paccayo"
+     }
+    ]
+   },
+   {
+    "label": "spreading (§404)",
+    "cells": [
+     {
+      "text": "mātikā and obstacles for spreading",
+      "pali": "Mātikā ca palibodhā ca atthārassa anantarapaccayena paccayo"
+     },
+     {
+      "text": "spreading for mātikā and obstacles",
+      "pali": "Atthāro mātikānañca palibodhānañca purejātapaccayena paccayo"
+     },
+     {
+      "text": "mātikā and obstacles for spreading",
+      "pali": "Mātikā ca palibodhā ca atthārassa pacchājātapaccayena paccayo"
+     }
+    ]
+   },
+   {
+    "label": "basis (§404)",
+    "cells": [
+     {
+      "text": "hope and no hope for the basis",
+      "pali": "Āsā ca anāsā ca vatthussa anantarapaccayena paccayo"
+     },
+     {
+      "text": "the basis for hope and no hope",
+      "pali": "Vatthu āsānañca anāsānañca purejātapaccayena paccayo"
+     },
+     {
+      "text": "hope and no hope for the basis",
+      "pali": "Āsā ca anāsā ca vatthussa pacchājātapaccayena paccayo"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "For whom",
+   "text": "Not spread for two, spread for two (§403).",
+   "pali": "Dvinnaṃ puggalānaṃ atthataṃ hoti kathinaṃ"
+  },
+  {
+   "step": "Not spread",
+   "text": "Twenty-four ways, some explained (§403).",
+   "pali": "Imehi catuvīsatiyā ākārehi anatthataṃ hoti kathinaṃ"
+  },
+  {
+   "step": "Spread",
+   "text": "Seventeen ways (§403).",
+   "pali": "Imehi sattarasahi ākārehi atthataṃ hoti kathinaṃ"
+  },
+  {
+   "step": "Fifteen dhammas",
+   "text": "Eight mātikā, two obstacles, five benefits (§403).",
+   "pali": "pannarasa dhammā jāyanti"
+  },
+  {
+   "step": "Conditions",
+   "text": "Each stage of the kathina and the conditions for it (§404).",
+   "pali": "Pannarasa dhammā sahajātapaccayena paccayo"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "anatthata",
+   "meaning": "(of kathina) not spread; not performed"
+  },
+  {
+   "pali": "atthata",
+   "meaning": "(of kathina) spread; performed"
+  },
+  {
+   "pali": "atthāraka",
+   "meaning": "who spreads out"
+  },
+  {
+   "pali": "anumodaka",
+   "meaning": "who approves; who gives thanks"
+  },
+  {
+   "pali": "ananumodaka",
+   "meaning": "who does not give thanks; who does not approve"
+  },
+  {
+   "pali": "nimittakata",
+   "meaning": "with an indication made"
+  },
+  {
+   "pali": "parikathākata",
+   "meaning": "made by hinting"
+  },
+  {
+   "pali": "sannidhikata",
+   "meaning": "hoarded; stored"
+  },
+  {
+   "pali": "akappakata",
+   "meaning": "not made allowable (the mark not made)"
+  },
+  {
+   "pali": "samaṇḍalīkata",
+   "meaning": "hemmed; with a border around"
+  },
+  {
+   "pali": "pilotikā",
+   "meaning": "old cloth; rag"
+  },
+  {
+   "pali": "paṃsukūla",
+   "meaning": "(robe) from a rubbish heap"
+  },
+  {
+   "pali": "palibodha",
+   "meaning": "obstacle; impediment"
+  },
+  {
+   "pali": "pubbakaraṇa",
+   "meaning": "preliminary work"
+  },
+  {
+   "pali": "paccuddhāra",
+   "meaning": "withdrawal (of a robe)"
+  }
+ ],
+ "inShort": "The kathina is spread for the one who spreads it and the one who approves it, not for those who do not; the text lists twenty-four ways in which it is not spread and seventeen in which it is, and with its spreading fifteen dhammas arise. Then, stage by stage, the text says which is a condition for which, and by which kinds of condition."
+}

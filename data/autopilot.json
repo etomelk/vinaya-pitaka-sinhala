@@ -9,23 +9,10 @@
   "pv"
  ],
  "book": "pv",
- "step": "guides",
- "part": 4,
- "next_pages": [
-  11,
-  12,
-  13,
-  14,
-  15,
-  16,
-  17,
-  18,
-  19,
-  20
- ],
+ "step": "maps",
+ "part": 1,
+ "next_pages": [],
  "status": "running",
- "note": "2026-12-14: pv guides part 3 done (pages 5–10, 29 guides; 73 of 103). Next: pv guides, part 4 (pages 11–20, 30 guides), then the maps.",
- "lock": {
-  "since": "2026-12-14T15:42:17Z"
- }
+ "note": "2026-12-14: pv guides done (pages 11–20, 30 guides; 103 in the book, guides_in_progress removed). Next: pv maps (master map tools/maps_pv.py, mind map), which finish the Parivāra and the plan.",
+ "lock": null
 }

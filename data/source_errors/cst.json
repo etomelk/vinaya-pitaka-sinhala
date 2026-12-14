@@ -4572,6 +4572,108 @@
    "status": "waiting",
    "found": "2026-12-14",
    "reported": null
+  },
+  {
+   "id": "CST-270",
+   "book": "pv",
+   "cst": "455",
+   "file": "vin02m4.mul.xml",
+   "where": "Parivāra, Upālipañcaka §455 (page 16)",
+   "given": "yathādhammaṃ yathāvinaye yathāpattiyā codetā",
+   "expected": "“yathādhamme yathāvinaye”, as the parallel lines",
+   "note": "Shown as given; the guides do not remark on it.",
+   "check": {
+    "text": "yathādhammaṃ yathāvinaye",
+    "count": 1
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-271",
+   "book": "pv",
+   "cst": "456",
+   "file": "vin02m4.mul.xml",
+   "where": "Parivāra, Upālipañcaka §456 (page 16)",
+   "given": "Dhammaṃ na jānāti, dhammānulomaṃ <pb …/> jānāti (the fool’s side)",
+   "expected": "“dhammānulomaṃ na jānāti”, as the same set elsewhere; the “na” lost at a page-break mark",
+   "note": "Shown as given; the guides do not remark on it.",
+   "check": {
+    "text": "dhammānulomaṃ <pb ed=\"P\" n=\"5.0199\" /> jānāti",
+    "count": 1
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-272",
+   "book": "pv",
+   "cst": "459",
+   "file": "vin02m4.mul.xml",
+   "where": "Parivāra, Upālipañcaka §459 (page 16)",
+   "given": "vinidhāya diṭṭhi voharanto",
+   "expected": "“vinidhāya diṭṭhiṃ”, as the other sets",
+   "note": "Shown as given; the guides do not remark on it.",
+   "check": {
+    "text": "vinidhāya diṭṭhi voharanto",
+    "count": 1
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-273",
+   "book": "pv",
+   "cst": "473",
+   "file": "vin02m4.mul.xml",
+   "where": "Parivāra, Atthāpattisamuṭṭhāna §473 (page 17)",
+   "given": "siyā kāyato ca vācato na samuṭṭhanti, na cittato",
+   "expected": "“kāyato ca vācato ca samuṭṭhanti, na cittato”, as the parallel lists of the six origins",
+   "note": "Shown as given; the guides do not remark on it.",
+   "check": {
+    "text": "kāyato ca vācato na samuṭṭhanti",
+    "count": 1
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-274",
+   "book": "pv",
+   "cst": "476",
+   "file": "vin02m4.mul.xml",
+   "where": "Parivāra, Dutiyagāthāsaṅgaṇika §476 (page 18)",
+   "given": "Na <pb …/> pācittiyāni, sabbāni nānāvatthukāni",
+   "expected": "“Nava pācittiyāni”, as the answer after it; a word cut short at a page-break mark",
+   "note": "Shown as given; the guides do not remark on it.",
+   "check": {
+    "text": "Na <pb ed=\"P\" n=\"5.0212\" /> pācittiyāni",
+    "count": 1
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
+  },
+  {
+   "id": "CST-275",
+   "book": "pv",
+   "cst": "498",
+   "file": "vin02m4.mul.xml",
+   "where": "Parivāra, Pañcavagga, Atthavasavagga §498 (page 20)",
+   "given": "ime dve atthavase paṭicca tathāgate <pb …/> sāvakānaṃ",
+   "expected": "“tathāgatena”, as every other sentence of the list",
+   "note": "Shown as given; the guides do not remark on it.",
+   "check": {
+    "text": "tathāgate <pb ed=\"M\" n=\"0.0385\" /> sāvakānaṃ",
+    "count": 1
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
   }
  ]
 }

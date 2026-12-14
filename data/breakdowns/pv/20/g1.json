@@ -1,0 +1,228 @@
+{
+ "id": "20-g1",
+ "book": "pv",
+ "page": 20,
+ "section": "g1",
+ "paras": [
+  "482",
+  "488"
+ ],
+ "title": "1. Kammavaggo",
+ "titleEnglish": "Acts (Kammavagga) (1)",
+ "reviewed": true,
+ "mainIdea": "The four acts of the Saṅgha fail in five ways: by the ground, the motion, the announcement, the boundary and the assembly (§482). Each way is then set out: wrong acts done for the wrong ground (§483), five failures of the motion (§484) and of the announcement (§485), eleven of the boundary (§486), twelve of the assembly (§487); last, for acts done by groups of four, five, ten and twenty, who is qualified to take part, who gives consent, and the one the act is done on (§488).",
+ "items": [
+  {
+   "text": "The four acts: the act by informing (apalokanakamma), the act with a motion only, the act with a motion and one announcement, and the act with a motion and three announcements. They fail in five ways: by the ground, by the motion, by the announcement, by the boundary or by the assembly.",
+   "pali": "vatthuto vā ñattito vā anussāvanato vā sīmato vā parisato vā",
+   "paras": "482"
+  },
+  {
+   "text": "By the ground: an act to be done face to face done not face to face, one to be done with questioning done without questioning, one to be done on admission done without admission; each is “an act failed by the ground, not in accordance with the Dhamma”.",
+   "pali": "Sammukhākaraṇīyaṃ kammaṃ asammukhā karoti, vatthuvipannaṃ adhammakammaṃ",
+   "paras": "483"
+  },
+  {
+   "text": "Giving one deserving one act another: amūḷhavinaya to one deserving sativinaya, tassapāpiyasikā to one deserving amūḷhavinaya, and so on through the tajjanīya, niyassa, pabbājanīya, paṭisāraṇīya and ukkhepanīya acts, probation, sending back to the beginning, mānatta, rehabilitation (abbhāna), and full ordination to one deserving rehabilitation.",
+   "pali": "sativinayārahassa amūḷhavinayaṃ deti",
+   "paras": "483"
+  },
+  {
+   "text": "Also failed by the ground: holding the uposatha on a day that is not an uposatha day, and holding the pavāraṇā when it is not the pavāraṇā.",
+   "pali": "anuposathe uposathaṃ karoti",
+   "paras": "483"
+  },
+  {
+   "text": "By the motion, in five ways: one does not mention the ground, the Saṅgha, the person or the motion, or one places the motion afterwards.",
+   "pali": "pacchā vā ñattiṃ ṭhapeti",
+   "paras": "484"
+  },
+  {
+   "text": "By the announcement, in five ways: one does not mention the ground, the Saṅgha or the person, one leaves out the announcement, or one announces at the wrong time.",
+   "pali": "sāvanaṃ hāpeti, akāle vā sāveti",
+   "paras": "485"
+  },
+  {
+   "text": "By the boundary, in eleven ways: one agrees on a boundary too small, too large, with a broken line of markers, with a shadow as a marker, or with no marker; agrees on it standing outside the boundary, on a river, on the sea, on a natural lake; joins one boundary with another, or overlaps one boundary with another.",
+   "pali": "sīmāya sīmaṃ sambhindati, sīmāya sīmaṃ ajjhottharati",
+   "paras": "486"
+  },
+  {
+   "text": "By the assembly, in twelve ways: in an act to be done by a group of four, the bhikkhus qualified for the act have not come, the consent of those who should give consent has not been brought, and those present protest; or they have come, the consent not brought, and those present protest; or they have come, the consent brought, and those present protest. The same for groups of five and ten (in short) and twenty.",
+   "pali": "sammukhībhūtā paṭikkosanti",
+   "paras": "487"
+  },
+  {
+   "text": "In an act by a group of four, four regular bhikkhus are qualified for the act and the other regular bhikkhus are those who give consent; the one on whom the Saṅgha does the act is neither qualified for the act nor one to give consent, but is the one deserving the act. The same with five, ten and twenty.",
+   "pali": "so neva kammapatto nāpi chandāraho, api ca kammāraho",
+   "paras": "488"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Ways stated",
+   "Examples"
+  ],
+  "rows": [
+   {
+    "label": "ground (§483)",
+    "cells": [
+     {
+      "text": "no number stated"
+     },
+     {
+      "text": "done not face to face; the wrong act given",
+      "pali": "vatthuvipannaṃ adhammakammaṃ"
+     }
+    ]
+   },
+   {
+    "label": "motion (§484)",
+    "cells": [
+     {
+      "text": "five",
+      "pali": "Pañcahākārehi ñattito kammāni vipajjanti"
+     },
+     {
+      "text": "motion placed afterwards",
+      "pali": "pacchā vā ñattiṃ ṭhapeti"
+     }
+    ]
+   },
+   {
+    "label": "announcement (§485)",
+    "cells": [
+     {
+      "text": "five",
+      "pali": "Pañcahākārehi anussāvanato kammāni vipajjanti"
+     },
+     {
+      "text": "at the wrong time",
+      "pali": "akāle vā sāveti"
+     }
+    ]
+   },
+   {
+    "label": "boundary (§486)",
+    "cells": [
+     {
+      "text": "eleven",
+      "pali": "Ekādasahi ākārehi sīmato kammāni vipajjanti"
+     },
+     {
+      "text": "too small, too large",
+      "pali": "atikhuddakaṃ sīmaṃ sammannati"
+     }
+    ]
+   },
+   {
+    "label": "assembly (§487)",
+    "cells": [
+     {
+      "text": "twelve",
+      "pali": "Dvādasahi ākārehi parisato kammāni vipajjanti"
+     },
+     {
+      "text": "those present protest",
+      "pali": "sammukhībhūtā paṭikkosanti"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Four acts",
+   "text": "Five ways they fail (§482).",
+   "pali": "pañcahākārehi vipajjanti"
+  },
+  {
+   "step": "Ground",
+   "text": "The wrong act or the wrong procedure (§483).",
+   "pali": "Evaṃ vatthuto kammāni vipajjanti"
+  },
+  {
+   "step": "Motion and announcement",
+   "text": "Five ways each (§484–485).",
+   "pali": "vatthuṃ na parāmasati"
+  },
+  {
+   "step": "Boundary",
+   "text": "Eleven ways (§486).",
+   "pali": "imehi ekādasahi ākārehi sīmato kammāni vipajjanti"
+  },
+  {
+   "step": "Assembly",
+   "text": "Twelve ways (§487).",
+   "pali": "imehi dvādasahi ākārehi parisato kammāni vipajjanti"
+  },
+  {
+   "step": "Who takes part",
+   "text": "Qualified, giving consent, deserving the act (§488).",
+   "pali": "kammapattā, avasesā pakatattā chandārahā"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "apalokanakamma",
+   "meaning": "(vinaya) act by informing; act of giving notice"
+  },
+  {
+   "pali": "ñattidutiyakamma",
+   "meaning": "(vinaya) act with a motion and one announcement"
+  },
+  {
+   "pali": "ñatticatutthakamma",
+   "meaning": "(vinaya) act with a motion and three announcements"
+  },
+  {
+   "pali": "vipajjati",
+   "meaning": "goes wrong; fails"
+  },
+  {
+   "pali": "vatthuvipanna",
+   "meaning": "failed by its ground; with flawed grounds"
+  },
+  {
+   "pali": "adhammakamma",
+   "meaning": "act not in accordance with the Dhamma"
+  },
+  {
+   "pali": "anussāvana",
+   "meaning": "(vinaya) announcement; proclamation"
+  },
+  {
+   "pali": "parāmasati",
+   "meaning": "refers to; mentions"
+  },
+  {
+   "pali": "sammannati",
+   "meaning": "agrees on; authorizes"
+  },
+  {
+   "pali": "khaṇḍanimitta",
+   "meaning": "(of a boundary) with an incomplete line of markers"
+  },
+  {
+   "pali": "jātassara",
+   "meaning": "natural lake"
+  },
+  {
+   "pali": "ajjhottharati",
+   "meaning": "overlaps; covers over"
+  },
+  {
+   "pali": "pakatatta",
+   "meaning": "(vinaya) (of a monk) regular; who is not suspended"
+  },
+  {
+   "pali": "chandāraha",
+   "meaning": "one who should give consent (by proxy)"
+  },
+  {
+   "pali": "kammāraha",
+   "meaning": "deserving the legal act"
+  }
+ ],
+ "inShort": "The four acts fail by the ground, the motion, the announcement, the boundary or the assembly; each is set out (five, five, eleven and twelve ways stated), and for groups of four, five, ten and twenty the text says who is qualified, who gives consent, and who deserves the act."
+}

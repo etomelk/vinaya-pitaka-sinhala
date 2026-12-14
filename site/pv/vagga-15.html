@@ -245,6 +245,59 @@ body.bd-off .bdd{display:none}
 
 .pane.bjt{display:block}.joinnote.bjt{display:block}
 h1,.sub{overflow-wrap:anywhere}
+
+h2.sec .bd-chip{font-size:11px;padding:4px 10px;min-height:26px;font-weight:400}
+.bd-chip{margin-left:auto;align-self:center;font-family:var(--f-latin);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);background:var(--surface);border:1px solid var(--accent);border-radius:999px;padding:5px 12px;min-height:30px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.bd-chip:hover{background:var(--accent-soft)}
+.bd-chip span{font:inherit;color:inherit;letter-spacing:inherit}
+.bd-chip .bd-arr::before{content:"▾"}
+.bd-chip[aria-expanded="true"] .bd-arr::before{content:"▴"}
+.bd{width:100%;box-sizing:border-box;margin:16px 0 4px;padding:22px 26px 14px;background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:0 4px 4px 0;font-family:var(--f-latin);color:var(--ink);font-size:16px;line-height:1.6}
+.bd[hidden]{display:none}
+.bd-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin-bottom:6px}
+.bd-kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.bd-title{font-size:20px;font-weight:600}
+.bd-draft{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8A5E08;background:var(--gold-soft);border:1px solid var(--gold);border-radius:999px;padding:0 9px}
+.bd h4{margin:18px 0 6px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:500}
+.bd h5{margin:0 0 6px;font-size:15px;font-weight:600;color:var(--accent)}
+.bd .bd-p,.bd-short p{margin:0}
+.bd-pali{font-family:var(--f-si);color:var(--muted);overflow-wrap:anywhere;display:inline-block;max-width:100%}
+.bd-items,.bd-readings{list-style:none;margin:0;padding:0}
+.bd-items li{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:0 10px;align-items:baseline;padding:4px 0;border-bottom:1px dotted var(--rule)}
+.bd-items li:last-child{border-bottom:0}
+.bd-n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.bd-n a{color:var(--accent);text-decoration:none;font-weight:600}
+.bd-n a:hover{text-decoration:underline}
+.bd-body{min-width:0}
+.bd-items .bd-t{margin-right:4px}
+.bd-flow{margin:0;padding-left:1.4em}
+.bd-flow li{padding:3px 0}
+.bd-flow li b{font-weight:600;margin-right:8px}
+.bd-flow .bd-t{margin-right:6px}
+.bd-gloss{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 32px}
+/* a meaning always starts in the meanings column: beside its key word when the word fits the word column, otherwise
+   on the next line (hanging indent). The script marks a row "wrap" when its word is wider than the column, measured on
+   the reader's screen (owner, 2026-10-25); a word breaks only if wider than the panel */
+.bd-gloss div{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;padding:3px 0 3px calc(7em + 10px);border-bottom:1px dotted var(--rule)}
+.bd-gloss dt{flex:0 0 auto;min-width:7em;max-width:calc(100% + 7em + 10px);margin-left:calc(-7em - 10px);overflow-wrap:anywhere;font-weight:600}
+.bd-gloss dd{flex:1 1 9em;margin:0;color:var(--muted)}
+.bd-gloss div.wrap dd{flex-basis:100%}
+.bd-short{background:var(--bg);border:1px solid var(--rule);border-radius:4px;padding:12px 16px}
+.bd-readings li{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;padding:3px 0}
+.bd .xb-type{font-family:var(--f-latin);font-size:12px;letter-spacing:.1em;text-transform:uppercase;border:1px solid currentColor;border-radius:999px;padding:0 8px}
+.bd .xb-reading{color:var(--accent)}
+.bd-cmp{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:0 20px}
+.bd-col{display:grid;grid-template-rows:subgrid;grid-row:span var(--r)}
+.bd-cell{padding:6px 0;border-top:1px dotted var(--rule)}
+.bd-cell .bd-lab{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+.bd-cell.bd-hl{color:var(--good)}
+.bd-cell.bd-hl .bd-t{font-weight:600}
+.bd-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;margin:18px 0 0;padding-top:10px;border-top:1px solid var(--rule);font-size:13px;font-style:italic;color:var(--faint)}
+.bd-close{font-family:var(--f-latin);font-style:normal;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);background:none;border:1px solid var(--rule);border-radius:999px;padding:4px 12px;min-height:30px;cursor:pointer}
+.bd-close:hover{border-color:var(--accent)}
+.row .bdwrap{grid-column:1 / -1}
+body.bd-off .bd-chip,body.bd-off .bd{display:none}
+@media (max-width:480px){.bd-en{display:none}.bd{padding:16px 14px 10px}.bd-items li{grid-template-columns:4.4em minmax(0,1fr)}.bd-gloss{grid-template-columns:1fr}.bd-cmp{display:block}.bd-col{display:block;margin-top:14px;padding:10px 14px;background:var(--bg);border:1px solid var(--rule);border-radius:4px}}
 </style>
 <style id="ux-nav">
 .site-bar .srch{gap:6px}
@@ -308,13 +361,81 @@ h1,.sub{overflow-wrap:anywhere}
     <p class="lede">The kathina is spread for two, the one who spreads it and the one who approves; it is not spread in twenty-four ways (by the mere marking out, washing or cutting of the cloth; with cloth got by a hint or by talk, or stored; by one outside the boundary approving …), it is spread in seventeen; with its spreading fifteen things arise: eight headings, two impediments, five advantages (§403). How effort, preliminary work and the other stages condition one another and arise (§404–407); what each is included in, the kathina's root, grounds and materials, its beginning, middle and end (§408); who can spread it, and the three spreadings that fail and succeed (§409–411); ten things to be known, and how it is given, spread and approved (§412–413); the individual spreads it, not the Saṅgha or a group (§414); verses on the impediments in eight liftings; nine liftings sorted (§415–416).</p>
   </div>
   <nav class="tools" aria-label="Page">
-    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button>
+    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button><button type="button" id="bd-toggle" data-on="true">Hide English guides</button>
   </nav>
   <nav aria-label="Sections on this page"><ol class="rules"><li><a href="#p403"><i>§403</i><span lang="pi">1. කථිනඅත්ථතාදි</span></a></li><li><a href="#p404"><i>§404</i><span lang="pi">2. කථිනඅනන්තරපච්චයාදි</span></a></li><li><a href="#p405"><i>§405</i><span lang="pi">3. පුබ්බකරණනිදානාදිවිභාගො</span></a></li><li><a href="#p412"><i>§412</i><span lang="pi">4. කථිනාදිජානිතබ්බවිභාගො</span></a></li><li><a href="#p414"><i>§414</i><span lang="pi">5. පුග්ගලස්සෙවකථිනත්ථාරො</span></a></li><li><a href="#p415"><i>§415</i><span lang="pi">6. පලිබොධපඤ්හාබ්‍යාකරණං</span></a></li></ol></nav>
 </header>
 
 <div class="textlist" id="text">
 <!-- BEGIN TEXT -->
+<p class="bd0"><span class="bd0-h">Spreading the kathina, and its conditions · §403–404</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g1">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g1" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">Spreading the kathina, and its conditions</strong></div>
+<h4>The main idea</h4><p class="bd-p">§403 asks for whom the kathina is not spread and for whom it is spread, and how: it is not spread in the twenty-four ways the text lists and is spread in seventeen ways; with its spreading fifteen dhammas arise. §404 asks which dhammas are a condition for the stages of the kathina (undertaking, preliminary work, withdrawal, determination, spreading, the mātikā and obstacles, the basis) by the proximity, contiguity, support, decisive support, prenascence, postnascence and conascence conditions, and answers stage by stage.</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p403">§403</a></span><span class="bd-body"><span class="bd-t">The questions: for whom is the kathina not spread, for whom is it spread; how is it not spread, how is it spread?</span> <span class="bd-pali" lang="pi">කස්ස කථිනං අත්ථතං? කින්ති කථිනං අනත්ථතං</span></span></li>
+<li><span class="bd-n"><a href="#p403">§403</a></span><span class="bd-body"><span class="bd-t">It is not spread for two persons, the one who does not spread it and the one who does not approve it; it is spread for two, the one who spreads it and the one who approves it.</span> <span class="bd-pali" lang="pi">අනත්ථාරකස්ස ච අනනුමොදකස්ස ච</span></span></li>
+<li><span class="bd-n"><a href="#p403">§403</a></span><span class="bd-body"><span class="bd-t">The text says it is not spread in twenty-four ways. First, it is not spread by the mere marking, washing, planning of the robe, cutting, tacking, or by the mere making of the ovaṭṭiya, the kaṇḍusa, the strengthening, the anuvāta, the paribhaṇḍa, the ovaddheyya, or by the mere kambalamaddana.</span> <span class="bd-pali" lang="pi">චතුවීසතියා ආකාරෙහි අනත්ථතං හොති කථිනං</span></span></li>
+<li><span class="bd-n"><a href="#p403">§403</a></span><span class="bd-body"><span class="bd-t">Nor is it spread with cloth on which a sign was made, or obtained by hinting, or kukkukata, or stored, or nissaggiya, or not made allowable; nor other than with the saṅghāṭi, the upper robe or the inner robe; nor other than with five pieces or more, cut and hemmed that very day; nor other than by a person spreading it; and if it is properly spread but one standing outside the boundary approves, it is not spread either.</span> <span class="bd-pali" lang="pi">න නිමිත්තකතෙන අත්ථතං හොති කථිනං</span></span></li>
+<li><span class="bd-n"><a href="#p403">§403</a></span><span class="bd-body"><span class="bd-t">Some of these are explained: making a sign is thinking “with this cloth I will spread the kathina”; hinting is thinking “by this hint I will produce kathina cloth”; kukkukata is called anādiyadāna; storing is of two kinds, karaṇasannidhi and nicayasannidhi; nissaggiya is when dawn rises while it is being made.</span> <span class="bd-pali" lang="pi">නිමිත්තකම්මං නාම නිමිත්තං කරොති</span></span></li>
+<li><span class="bd-n"><a href="#p403">§403</a></span><span class="bd-body"><span class="bd-t">It is spread in seventeen ways: with new cloth, cloth as good as new, rags, cloth from a rubbish heap, cloth left at a shop; with cloth on which no sign was made, not obtained by hinting, not kukkukata, not stored, not nissaggiya, made allowable; with the saṅghāṭi, the upper robe or the inner robe; with five pieces or more cut and hemmed that very day; by a person spreading it; and if it is properly spread and one standing inside the boundary approves.</span> <span class="bd-pali" lang="pi">සත්තරසහි ආකාරෙහි අත්ථතං හොති කථිනං</span></span></li>
+<li><span class="bd-n"><a href="#p403">§403</a></span><span class="bd-body"><span class="bd-t">Together with the spreading of the kathina fifteen dhammas arise: eight mātikā, two obstacles and five benefits.</span> <span class="bd-pali" lang="pi">අට්ඨ මාතිකා, ද්වෙ පලිබොධා, පඤ්චානිසංසා</span></span></li>
+<li><span class="bd-n"><a href="#p404">§404</a></span><span class="bd-body"><span class="bd-t">The question of §404: for the undertaking (payoga), the preliminary work, the withdrawal, the determination, the spreading, the mātikā and obstacles, and the basis (vatthu), which dhammas are a condition by way of the proximity, contiguity, support, decisive support, prenascence, postnascence and conascence conditions? (The middle questions in short.)</span> <span class="bd-pali" lang="pi">පයොගස්ස කතමෙ ධම්මා අනන්තරපච්චයෙන පච්චයො</span></span></li>
+<li><span class="bd-n"><a href="#p404">§404</a></span><span class="bd-body"><span class="bd-t">The first answer: preliminary work is a condition for the undertaking by proximity, contiguity, support and decisive support; the undertaking is a condition for preliminary work by prenascence; preliminary work is a condition for the undertaking by postnascence; the fifteen dhammas are a condition by conascence.</span> <span class="bd-pali" lang="pi">පුබ්බකරණං පයොගස්ස අනන්තරපච්චයෙන පච්චයො</span></span></li>
+<li><span class="bd-n"><a href="#p404">§404</a></span><span class="bd-body"><span class="bd-t">The same answer is given for each next pair: withdrawal and preliminary work; determination and withdrawal; spreading and determination; the mātikā and obstacles and the spreading; hope and no hope (āsā, anāsā) and the basis; each time “the fifteen dhammas are a condition by conascence”.</span> <span class="bd-pali" lang="pi">ආසා ච අනාසා ච වත්ථුස්ස අනන්තරපච්චයෙන පච්චයො</span></span></li>
+</ul>
+<h4>Side by side</h4><div class="bd-cmp" style="--n:3">
+<div class="bd-col" style="--r:7"><h5>by proximity, contiguity, support, decisive support</h5>
+<div class="bd-cell"><span class="bd-lab">undertaking (§404)</span><span class="bd-t">preliminary work for the undertaking</span> <span class="bd-pali" lang="pi">පුබ්බකරණං පයොගස්ස අනන්තරපච්චයෙන පච්චයො</span></div>
+<div class="bd-cell"><span class="bd-lab">preliminary work (§404)</span><span class="bd-t">withdrawal for preliminary work</span> <span class="bd-pali" lang="pi">පච්චුද්ධාරො පුබ්බකරණස්ස අනන්තරපච්චයෙන පච්චයො</span></div>
+<div class="bd-cell"><span class="bd-lab">withdrawal (§404)</span><span class="bd-t">determination for withdrawal</span> <span class="bd-pali" lang="pi">අධිට්ඨානං පච්චුද්ධාරස්ස අනන්තරපච්චයෙන පච්චයො</span></div>
+<div class="bd-cell"><span class="bd-lab">determination (§404)</span><span class="bd-t">spreading for determination</span> <span class="bd-pali" lang="pi">අත්ථාරො අධිට්ඨානස්ස අනන්තරපච්චයෙන පච්චයො</span></div>
+<div class="bd-cell"><span class="bd-lab">spreading (§404)</span><span class="bd-t">mātikā and obstacles for spreading</span> <span class="bd-pali" lang="pi">මාතිකා ච පලිබොධා ච අත්ථාරස්ස අනන්තරපච්චයෙන පච්චයො</span></div>
+<div class="bd-cell"><span class="bd-lab">basis (§404)</span><span class="bd-t">hope and no hope for the basis</span> <span class="bd-pali" lang="pi">ආසා ච අනාසා ච වත්ථුස්ස අනන්තරපච්චයෙන පච්චයො</span></div>
+</div>
+<div class="bd-col" style="--r:7"><h5>by prenascence</h5>
+<div class="bd-cell"><span class="bd-lab">undertaking (§404)</span><span class="bd-t">the undertaking for preliminary work</span> <span class="bd-pali" lang="pi">පයොගො පුබ්බකරණස්ස පුරෙජාතපච්චයෙන පච්චයො</span></div>
+<div class="bd-cell"><span class="bd-lab">preliminary work (§404)</span><span class="bd-t">preliminary work for withdrawal</span> <span class="bd-pali" lang="pi">පුබ්බකරණං පච්චුද්ධාරස්ස පුරෙජාතපච්චයෙන පච්චයො</span></div>
+<div class="bd-cell"><span class="bd-lab">withdrawal (§404)</span><span class="bd-t">withdrawal for determination</span> <span class="bd-pali" lang="pi">පච්චුද්ධාරො අධිට්ඨානස්ස පුරෙජාතපච්චයෙන පච්චයො</span></div>
+<div class="bd-cell"><span class="bd-lab">determination (§404)</span><span class="bd-t">determination for spreading</span> <span class="bd-pali" lang="pi">අධිට්ඨානං අත්ථාරස්ස පුරෙජාතපච්චයෙන පච්චයො</span></div>
+<div class="bd-cell"><span class="bd-lab">spreading (§404)</span><span class="bd-t">spreading for mātikā and obstacles</span> <span class="bd-pali" lang="pi">අත්ථාරො මාතිකානඤ්ච පලිබොධානඤ්ච පුරෙජාතපච්චයෙන පච්චයො</span></div>
+<div class="bd-cell"><span class="bd-lab">basis (§404)</span><span class="bd-t">the basis for hope and no hope</span> <span class="bd-pali" lang="pi">වත්ථු ආසානඤ්ච අනාසානඤ්ච පුරෙජාතපච්චයෙන පච්චයො</span></div>
+</div>
+<div class="bd-col" style="--r:7"><h5>by postnascence</h5>
+<div class="bd-cell"><span class="bd-lab">undertaking (§404)</span><span class="bd-t">preliminary work for the undertaking</span> <span class="bd-pali" lang="pi">පුබ්බකරණං පයොගස්ස පච්ඡාජාතපච්චයෙන පච්චයො</span></div>
+<div class="bd-cell"><span class="bd-lab">preliminary work (§404)</span><span class="bd-t">withdrawal for preliminary work</span> <span class="bd-pali" lang="pi">පච්චුද්ධාරො පුබ්බකරණස්ස පච්ඡාජාතපච්චයෙන පච්චයො</span></div>
+<div class="bd-cell"><span class="bd-lab">withdrawal (§404)</span><span class="bd-t">determination for withdrawal</span> <span class="bd-pali" lang="pi">අධිට්ඨානං පච්චුද්ධාරස්ස පච්ඡාජාතපච්චයෙන පච්චයො</span></div>
+<div class="bd-cell"><span class="bd-lab">determination (§404)</span><span class="bd-t">spreading for determination</span> <span class="bd-pali" lang="pi">අත්ථාරො අධිට්ඨානස්ස පච්ඡාජාතපච්චයෙන පච්චයො</span></div>
+<div class="bd-cell"><span class="bd-lab">spreading (§404)</span><span class="bd-t">mātikā and obstacles for spreading</span> <span class="bd-pali" lang="pi">මාතිකා ච පලිබොධා ච අත්ථාරස්ස පච්ඡාජාතපච්චයෙන පච්චයො</span></div>
+<div class="bd-cell"><span class="bd-lab">basis (§404)</span><span class="bd-t">hope and no hope for the basis</span> <span class="bd-pali" lang="pi">ආසා ච අනාසා ච වත්ථුස්ස පච්ඡාජාතපච්චයෙන පච්චයො</span></div>
+</div>
+</div>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>For whom</b><span class="bd-t">Not spread for two, spread for two (§403).</span> <span class="bd-pali" lang="pi">ද්වින්නං පුග්ගලානං අත්ථතං හොති කථිනං</span></li>
+<li><b>Not spread</b><span class="bd-t">Twenty-four ways, some explained (§403).</span> <span class="bd-pali" lang="pi">ඉමෙහි චතුවීසතියා ආකාරෙහි අනත්ථතං හොති කථිනං</span></li>
+<li><b>Spread</b><span class="bd-t">Seventeen ways (§403).</span> <span class="bd-pali" lang="pi">ඉමෙහි සත්තරසහි ආකාරෙහි අත්ථතං හොති කථිනං</span></li>
+<li><b>Fifteen dhammas</b><span class="bd-t">Eight mātikā, two obstacles, five benefits (§403).</span> <span class="bd-pali" lang="pi">පන්නරස ධම්මා ජායන්ති</span></li>
+<li><b>Conditions</b><span class="bd-t">Each stage of the kathina and the conditions for it (§404).</span> <span class="bd-pali" lang="pi">පන්නරස ධම්මා සහජාතපච්චයෙන පච්චයො</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">අනත්ථත</span></dt><dd>(of kathina) not spread; not performed</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අත්ථත</span></dt><dd>(of kathina) spread; performed</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අත්ථාරක</span></dt><dd>who spreads out</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අනුමොදක</span></dt><dd>who approves; who gives thanks</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අනනුමොදක</span></dt><dd>who does not give thanks; who does not approve</dd></div>
+<div><dt><span class="bd-pali" lang="pi">නිමිත්තකත</span></dt><dd>with an indication made</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පරිකථාකත</span></dt><dd>made by hinting</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සන්නිධිකත</span></dt><dd>hoarded; stored</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අකප්පකත</span></dt><dd>not made allowable (the mark not made)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සමණ්ඩලීකත</span></dt><dd>hemmed; with a border around</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පිලොතිකා</span></dt><dd>old cloth; rag</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පංසුකූල</span></dt><dd>(robe) from a rubbish heap</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පලිබොධ</span></dt><dd>obstacle; impediment</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පුබ්බකරණ</span></dt><dd>preliminary work</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පච්චුද්ධාර</span></dt><dd>withdrawal (of a robe)</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>The kathina is spread for the one who spreads it and the one who approves it, not for those who do not; the text lists twenty-four ways in which it is not spread and seventeen in which it is, and with its spreading fifteen dhammas arise. Then, stage by stage, the text says which is a condition for which, and by which kinds of condition.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g1">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row rule" id="p403">
   <div class="gut"><a class="pn" href="#p403" aria-label="Paragraph 403">403</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">1. කථිනඅත්ථතාදි</h4><p>කස්ස කථිනං (කඨිනං (සී. ස්‍යා.)) අනත්ථතං? කස්ස කථිනං අත්ථතං? කින්ති කථිනං අනත්ථතං? කින්ති කථිනං අත්ථතං?</p><p><b>කස්ස කථිනං අනත්ථත</b>න්ති? ද්වින්නං පුග්ගලානං අනත්ථතං හොති කථිනං – අනත්ථාරකස්ස ච අනනුමොදකස්ස ච. ඉමෙසං ද්වින්නං පුග්ගලානං අනත්ථතං හොති කථිනං.</p><p><b>කස්ස කථිනං අත්ථත</b>න්ති? ද්වින්නං පුග්ගලානං අත්ථතං හොති කථිනං – අත්ථාරකස්ස ච අනුමොදකස්ස ච. ඉමෙසං ද්වින්නං පුග්ගලානං අත්ථතං හොති කථිනං.</p><p><b>කින්ති කථිනං අනත්ථත</b>න්ති? චතුවීසතියා ආකාරෙහි අනත්ථතං හොති කථිනං, න උල්ලිඛිතමත්තෙන අත්ථතං හොති කථිනං, න ධොවනමත්තෙන අත්ථතං හොති කථිනං, න චීවරවිචාරණමත්තෙන අත්ථතං හොති කථිනං, න ඡෙදනමත්තෙන අත්ථතං හොති කථිනං, න බන්ධනමත්තෙන අත්ථතං හොති කථිනං, න ඔවට්ටියකරණමත්තෙන අත්ථතං හොති කථිනං, න කණ්ඩුසකරණමත්තෙන (න ගණ්ඩුසකරණමත්තෙන (ක.)) අත්ථතං හොති කථිනං, න දළ්හීකම්මකරණමත්තෙන අත්ථතං හොති කථිනං, න අනුවාතකරණමත්තෙන අත්ථතං හොති කථිනං, න පරිභණ්ඩකරණමත්තෙන අත්ථතං හොති කථිනං, න ඔවද්ධෙය්‍යකරණමත්තෙන (න ඔවට්ටෙය්‍යකරණමත්තෙන (සී. ස්‍යා.), න ඔවදෙය්‍යකරණමත්තෙන (ක.)) අත්ථතං හොති කථිනං, න කම්බලමද්දනමත්තෙන අත්ථතං හොති කථිනං, න නිමිත්තකතෙන අත්ථතං හොති කථිනං, න පරිකථාකතෙන අත්ථතං හොති කථිනං, න කුක්කුකතෙන අත්ථතං හොති කථිනං, න සන්නිධිකතෙන අත්ථතං හොති කථිනං, න නිස්සග්ගියෙන අත්ථතං හොති කථිනං, න අකප්පකතෙන අත්ථතං හොති කථිනං, න අඤ්ඤත්‍ර සඞ්ඝාටියා අත්ථතං හොති කථිනං, න අඤ්ඤත්‍ර උත්තරාසඞ්ගෙන අත්ථතං හොති කථිනං, න අඤ්ඤත්‍ර අන්තරවාසකෙන අත්ථතං හොති කථිනං, න අඤ්ඤත්‍ර පඤ්චකෙන වා අතිරෙකපඤ්චකෙන වා තදහෙව සඤ්ඡින්නෙන සමණ්ඩලීකතෙන අත්ථතං හොති කථිනං, න අඤ්ඤත්‍ර පුග්ගලස්ස අත්ථාරා අත්ථතං හොති කථිනං, සම්මා චෙ අත්ථතං හොති කථිනං තං චෙ නිස්සීමට්ඨො අනුමොදති. එවම්පි අනත්ථතං හොති කථිනං.</p><p>නිමිත්තකම්මං නාම නිමිත්තං කරොති – ‘‘ඉමිනා දුස්සෙන කථිනං අත්ථරිස්සාමී’’ති. පරිකථා නාම පරිකථං කරොති – ‘‘ඉමාය පරිකථාය කථිනදුස්සං නිබ්බත්තෙස්සාමී’’ති. කුක්කුකතං නාම අනාදියදානං වුච්චති. සන්නිධි නාම ද්වෙ සන්නිධියො – කරණසන්නිධි වා නිචයසන්නිධි වා. නිස්සග්ගියං නාම කයිරමානෙ අරුණං උට්ඨහති (උද්‍රියති (සී. ස්‍යා.)). ඉමෙහි චතුවීසතියා ආකාරෙහි අනත්ථතං හොති කථිනං.</p><p><b>කින්ති කථිනං අත්ථත</b>න්ති? සත්තරසහි ආකාරෙහි අත්ථතං හොති කථිනං. අහතෙන අත්ථතං හොති කථිනං, අහතකප්පෙන අත්ථතං හොති කථිනං, පිලොතිකාය අත්ථතං හොති කථිනං, පංසුකූලෙන අත්ථතං හොති කථිනං, පාපණිකෙන අත්ථතං හොති කථිනං, අනිමිත්තකතෙන අත්ථතං හොති කථිනං, අපරිකථාකතෙන අත්ථතං හොති කථිනං, අකුක්කුකතෙන අත්ථතං හොති කථිනං, අසන්නිධිකතෙන අත්ථතං හොති කථිනං, අනිස්සග්ගියෙන අත්ථතං හොති කථිනං, කප්පකතෙන අත්ථතං හොති කථිනං, සඞ්ඝාටියා අත්ථතං හොති කථිනං, උත්තරාසඞ්ගෙන අත්ථතං හොති කථිනං, අන්තරවාසකෙන අත්ථතං හොති කථිනං, පඤ්චකෙන වා අතිරෙකපඤ්චකෙන වා තදහෙව සඤ්ඡින්නෙන සමණ්ඩලීකතෙන අත්ථතං හොති කථිනං, පුග්ගලස්ස අත්ථාරා අත්ථතං හොති කථිනං, සම්මා චෙ අත්ථතං හොති කථිනං, තං චෙ සීමට්ඨො අනුමොදති, එවම්පි අත්ථතං හොති කථිනං. ඉමෙහි සත්තරසහි ආකාරෙහි අත්ථතං හොති කථිනං.</p><p>සහ කථිනස්ස අත්ථාරා කති ධම්මා ජායන්ති? සහ කථිනස්ස අත්ථාරා පන්නරස ධම්මා ජායන්ති – අට්ඨ මාතිකා, ද්වෙ පලිබොධා, පඤ්චානිසංසා. සහ කථිනස්ස අත්ථාරා ඉමෙ පන්නරස ධම්මා ජායන්ති.</p></div>
@@ -325,6 +446,49 @@ h1,.sub{overflow-wrap:anywhere}
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">2. කථිනඅනන්තරපච්චයාදි</h4><p>පයොගස්ස කතමෙ ධම්මා අනන්තරපච්චයෙන පච්චයො, සමනන්තරපච්චයෙන පච්චයො, නිස්සයපච්චයෙන පච්චයො, උපනිස්සයපච්චයෙන පච්චයො, පුරෙජාතපච්චයෙන පච්චයො, පච්ඡාජාතපච්චයෙන පච්චයො, සහජාතපච්චයෙන පච්චයො? පුබ්බකරණස්ස කතමෙ ධම්මා අනන්තරපච්චයෙන පච්චයො…පෙ… පච්චුද්ධාරස්ස කතමෙ ධම්මා… අධිට්ඨානස්ස කතමෙ ධම්මා… අත්ථාරස්ස කතමෙ ධම්මා… මාතිකානඤ්ච පලිබොධානඤ්ච කතමෙ ධම්මා… වත්ථුස්ස කතමෙ ධම්මා අනන්තරපච්චයෙන පච්චයො, සමනන්තරපච්චයෙන පච්චයො, නිස්සයපච්චයෙන පච්චයො, උපනිස්සයපච්චයෙන පච්චයො, පුරෙජාතපච්චයෙන පච්චයො, පච්ඡාජාතපච්චයෙන පච්චයො, සහජාතපච්චයෙන පච්චයො?</p><p>පුබ්බකරණං පයොගස්ස අනන්තරපච්චයෙන පච්චයො, සමනන්තරපච්චයෙන පච්චයො, නිස්සයපච්චයෙන පච්චයො, උපනිස්සයපච්චයෙන පච්චයො. පයොගො පුබ්බකරණස්ස පුරෙජාතපච්චයෙන පච්චයො. පුබ්බකරණං පයොගස්ස පච්ඡාජාතපච්චයෙන පච්චයො. පන්නරස ධම්මා සහජාතපච්චයෙන පච්චයො. පච්චුද්ධාරො පුබ්බකරණස්ස අනන්තරපච්චයෙන පච්චයො, සමනන්තරපච්චයෙන පච්චයො, නිස්සයපච්චයෙන පච්චයො, උපනිස්සයපච්චයෙන පච්චයො. පුබ්බකරණං පච්චුද්ධාරස්ස පුරෙජාතපච්චයෙන පච්චයො. පච්චුද්ධාරො පුබ්බකරණස්ස පච්ඡාජාතපච්චයෙන පච්චයො. පන්නරස ධම්මා සහජාතපච්චයෙන පච්චයො. අධිට්ඨානං පච්චුද්ධාරස්ස අනන්තරපච්චයෙන පච්චයො, සමනන්තරපච්චයෙන පච්චයො, නිස්සයපච්චයෙන පච්චයො, උපනිස්සයපච්චයෙන පච්චයො. පච්චුද්ධාරො අධිට්ඨානස්ස පුරෙජාතපච්චයෙන පච්චයො. අධිට්ඨානං පච්චුද්ධාරස්ස පච්ඡාජාතපච්චයෙන පච්චයො. පන්නරස ධම්මා සහජාතපච්චයෙන පච්චයො. අත්ථාරො අධිට්ඨානස්ස අනන්තරපච්චයෙන පච්චයො, සමනන්තරපච්චයෙන පච්චයො, නිස්සයපච්චයෙන පච්චයො, උපනිස්සයපච්චයෙන පච්චයො. අධිට්ඨානං අත්ථාරස්ස පුරෙජාතපච්චයෙන පච්චයො. අත්ථාරො අධිට්ඨානස්ස පච්ඡාජාතපච්චයෙන පච්චයො. පන්නරස ධම්මා සහජාතපච්චයෙන පච්චයො. මාතිකා ච පලිබොධා ච අත්ථාරස්ස අනන්තරපච්චයෙන පච්චයො, සමනන්තරපච්චයෙන පච්චයො, නිස්සයපච්චයෙන පච්චයො, උපනිස්සයපච්චයෙන පච්චයො. අත්ථාරො මාතිකානඤ්ච පලිබොධානඤ්ච පුරෙජාතපච්චයෙන පච්චයො. මාතිකා ච පලිබොධා ච අත්ථාරස්ස පච්ඡාජාතපච්චයෙන පච්චයො. පන්නරස ධම්මා සහජාතපච්චයෙන පච්චයො. ආසා ච අනාසා ච වත්ථුස්ස අනන්තරපච්චයෙන පච්චයො, සමනන්තරපච්චයෙන පච්චයො, නිස්සයපච්චයෙන පච්චයො, උපනිස්සයපච්චයෙන පච්චයො. වත්ථු ආසානඤ්ච අනාසානඤ්ච පුරෙජාතපච්චයෙන පච්චයො. ආසා ච අනාසා ච වත්ථුස්ස පච්ඡාජාතපච්චයෙන පච්චයො. පන්නරස ධම්මා සහජාතපච්චයෙන පච්චයො.</p></div>
   <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><h4 class="sih">ප්‍රශ්නවිසර්‍ජනය</h4><p>(සත් වැදෑරුම් පූර්‍ව කරණය පිණිස පැන් එළවීම් ආදි) ප්‍රයෝගයට කවර ධර්‍මයෝ අනන්තර ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙද්ද, සමනන්තර ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙද්ද, නිඃශ්‍රය ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙද්ද, උපනිඃශ්‍රය ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙද්ද, පුරේජාත ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙද්ද, පශ්චාජ්ජාත ප්‍රත්‍යයෙන් ප්‍රත්‍යය වෙද්ද, සහජාත ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙද්ද, පූර්‍ව කරණයට කවර ධර්‍ම කෙනෙක් අනන්තර ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙද්ද ... ප්‍රත්‍යුද්ධාරයට (අධිෂ්ඨානය ඉවත් කිරීමට) කවර ධර්‍ම කෙනෙක් ... අධිෂ්ඨානයට කවර ධර්‍ම කෙනෙක් ... අත්‍ථාරයට (ඇතිරීමට) කවර ධර්‍ම කෙනෙක් ... මාතෘකාවන්ට හා පළිබෝධයන්ට කවර ධර්‍ම කෙනෙක් ... කඨින වස්තුවට කවර ධර්‍ම කෙනෙක් අනන්තර ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙද්ද, සමනන්තර ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙද්ද, නිඃශ්‍රය ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙද්ද, උපනිඃශ්‍රය ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙද්ද, පුරේජාත ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙද්ද, පශ්චාජ්ජාත ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙද්ද, සහජාත ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙද්ද යත්:</p><p>පූර්‍ව කරණය ප්‍රයොගයට අනන්තර ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙයි, සමනන්තර ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙයි, නිඃශ්‍රය ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙයි, උපනිඃශ්‍රය ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වේ. ප්‍රයෝගය පූර්‍ව කරණයට පුරේජාත ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වේ. පූර්‍ව කරණය ප්‍රයොගයට පශ්චාජ්ජාත ප්‍රත්‍යයෙන් ප්‍රත්‍යය වෙයි. පඤ්චදශ ධර්‍මයෝ සහජාත ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙත්.</p><p>ප්‍රත්‍යුද්ධාරය පූර්‍ව කරණයට අනන්තර ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙයි, සමනන්තර ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙයි, නිඃශ්‍රය ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙයි, උපනිඃශ්‍රය ප්‍රත්‍යයෙන් ප්‍රත්‍යය වේ. පූර්‍වකරණය ප්‍රත්‍යුද්ධාරයට පුරේජාත ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වේ. ප්‍රත්‍යුද්ධාරය පූර්‍වකරණයට පශ්චාජ්ජාත ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙයි. පඤ්චදශ ධර්‍මයෝ සහජාත ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙත්.</p><p>අධිෂ්ඨානය ප්‍රත්‍යුද්ධාරයට අනන්තර ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙයි, “සමනන්තර ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙයි, නිඃශ්‍රය ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙයි, උපනිඃශ්‍රය ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වේ. ප්‍රත්‍යුද්ධාරය අධිෂ්ඨානයට පුරේජාත ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙයි, අධිෂ්ඨානය ප්‍රත්‍යුද්ධාරයට පශ්චාජ්ජාත ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙයි, පඤ්චදශ ධර්‍මයෝ සහාජත ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙත්.</p><p>අත්‍ථාරය අධිෂ්ඨානයට අනන්තර ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙයි, සමනන්තර ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙයි, නිඃශ්‍රය ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙයි, උපනිඃශ්‍රය ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වේ. අධිෂ්ඨානය අත්‍ථාරයට පුරේජාත ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙයි, අත්‍ථාරය අධිෂ්ඨානයට පශ්චාජ්ජාත ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙයි, පඤ්චදශ ධර්‍මයෝ සහජාත ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙත්.</p><p>මාතෘකාවෝ ද පළිබෝධයෝ ද අත්‍ථාරයට අනන්තර ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙති, සමනන්තර ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙති, නිඃශ්‍රය ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙති. උපනිඃශ්‍රය ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙති. අත්‍ථාරය මාතෘකාවන්ට ද පළිබෝධයන්ට ද පුරේජාත ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙයි. මාතෘකාවෝ ද පළිබෝධයෝ ද අත්‍ථාරයට පශ්චාජ්ජාත ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙති. පඤ්චදශ ධර්‍මයෝ සහජාත ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙත්.</p><p>ලාභාසාව ද අනාසාව ද වස්තුවට (කඨිනයට) අනන්තර ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙයි, සමනන්තර ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙයි, නිඃශ්‍රය ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙයි, උපනිඃශ්‍රය ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වේ. (කඨින) වස්තුව ආසාවන්ට ද අනාසාවන්ට ද පුරේජාත ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙයි. ආසාව ද අනාසාව ද (කඨින) වස්තුවට පශ්චාජ්ජාත ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වේ නුයි පඤ්චදශ ධර්‍මයෝ සහජාත ප්‍රත්‍යයයෙන් ප්‍රත්‍යය වෙත්.</p></div>
 </div>
+<p class="bd0"><span class="bd0-h">Preliminary work, sources, and the rest · §405–411</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g2">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g2" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">Preliminary work, sources, and the rest</strong></div>
+<h4>The main idea</h4><p class="bd-p">The stages of the kathina are asked about in turn (§405–411): what each has as its source (the stage before it, then a cause, then a condition); what each is included in; the kathina’s root, grounds and bhūmis, its beginning, middle and end; the eight factors that make a person unable or able to spread it; and the three persons and three spreadings that do not or do take effect.</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p405">§405</a></span><span class="bd-body"><span class="bd-t">Asked of preliminary work, withdrawal, determination, spreading, the mātikā and obstacles, and hope and no hope, what each has as its source, origin, birth, production, make-up and origination:</span> <span class="bd-pali" lang="pi">පුබ්බකරණං කිංනිදානං, කිංසමුදයං, කිංජාතිකං</span></span></li>
+<li><span class="bd-n"><a href="#p405">§405</a></span><span class="bd-body"><span class="bd-t">preliminary work has the undertaking (payoga) as its source; withdrawal has preliminary work; determination has withdrawal; spreading has determination; the mātikā and obstacles have the spreading; hope and no hope have the basis (vatthu).</span> <span class="bd-pali" lang="pi">පුබ්බකරණං පයොගනිදානං</span></span></li>
+<li><span class="bd-n"><a href="#p406">§406</a>–407</span><span class="bd-body"><span class="bd-t">Asked again, now with the undertaking and the basis among them, the text answers “cause” (hetu); asked a third time, “condition” (paccaya); the middle stages in short.</span> <span class="bd-pali" lang="pi">පයොගො හෙතුනිදානො</span></span></li>
+<li><span class="bd-n"><a href="#p408">§408</a></span><span class="bd-body"><span class="bd-t">Preliminary work is included in seven dhammas: washing, planning, cutting, tacking, sewing, dyeing, making allowable.</span> <span class="bd-pali" lang="pi">පුබ්බකරණං සත්තහි ධම්මෙහි සඞ්ගහිතං</span></span></li>
+<li><span class="bd-n"><a href="#p408">§408</a></span><span class="bd-body"><span class="bd-t">Withdrawal is included in three dhammas, the saṅghāṭi, the upper robe and the inner robe; so is determination.</span> <span class="bd-pali" lang="pi">පච්චුද්ධාරො තීහි ධම්මෙහි සඞ්ගහිතො</span></span></li>
+<li><span class="bd-n"><a href="#p408">§408</a></span><span class="bd-body"><span class="bd-t">Spreading is included in one dhamma, breaking into speech.</span> <span class="bd-pali" lang="pi">අත්ථාරො එකෙන ධම්මෙන සඞ්ගහිතො – වචීභෙදෙන</span></span></li>
+<li><span class="bd-n"><a href="#p408">§408</a></span><span class="bd-body"><span class="bd-t">The kathina has one root, the Saṅgha; three grounds, the saṅghāṭi, upper robe and inner robe; six bhūmis: linen, cotton, silk, wool, sāṇa and bhaṅga cloth.</span> <span class="bd-pali" lang="pi">කථිනස්ස එකං මූලං – සඞ්ඝො</span></span></li>
+<li><span class="bd-n"><a href="#p408">§408</a></span><span class="bd-body"><span class="bd-t">Its beginning is the preliminary work, its middle the doing, its end the spreading.</span> <span class="bd-pali" lang="pi">කථිනස්ස පුබ්බකරණං ආදි, ක්‍රියා මජ්ඣෙ, අත්ථාරො පරියොසානං</span></span></li>
+<li><span class="bd-n"><a href="#p409">§409</a></span><span class="bd-body"><span class="bd-t">A person with eight factors is unable to spread the kathina: he does not know the preliminary work, the withdrawal, the determination, the spreading, the mātikā, the obstacle, the lifting and the benefit. A person who knows these eight is able to spread it.</span> <span class="bd-pali" lang="pi">අට්ඨහඞ්ගෙහි සමන්නාගතො පුග්ගලො අභබ්බො කථිනං අත්ථරිතුං</span></span></li>
+<li><span class="bd-n"><a href="#p410">§410</a></span><span class="bd-body"><span class="bd-t">For three persons the spreadings of the kathina do not take effect: one standing outside the boundary approves; approving, he does not break into speech; breaking into speech, he does not inform another. For three they take effect: one standing inside the boundary approves, breaks into speech, and informs another.</span> <span class="bd-pali" lang="pi">නිස්සීමට්ඨො අනුමොදති, අනුමොදෙන්තො න වාචං භින්දති</span></span></li>
+<li><span class="bd-n"><a href="#p411">§411</a></span><span class="bd-body"><span class="bd-t">Three spreadings do not take effect: failed in the ground, in the time, in the doing. Three take effect: complete in the ground, in the time, in the doing.</span> <span class="bd-pali" lang="pi">වත්ථුවිපන්නඤ්චෙව හොති, කාලවිපන්නඤ්ච, කරණවිපන්නඤ්ච</span></span></li>
+</ul>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>Sources</b><span class="bd-t">Each stage from the one before; then cause, then condition (§405–407).</span> <span class="bd-pali" lang="pi">හෙතුනිදානා</span></li>
+<li><b>Included in</b><span class="bd-t">Seven, three, three and one dhammas (§408).</span> <span class="bd-pali" lang="pi">කතිහි ධම්මෙහි සඞ්ගහිතං</span></li>
+<li><b>Root and grounds</b><span class="bd-t">The Saṅgha, the three robes, six bhūmis; beginning, middle, end (§408).</span> <span class="bd-pali" lang="pi">ඡ භූමියො</span></li>
+<li><b>Able or unable</b><span class="bd-t">Eight things known or not known (§409).</span> <span class="bd-pali" lang="pi">භබ්බො කථිනං අත්ථරිතුං</span></li>
+<li><b>Take effect</b><span class="bd-t">Three persons and three spreadings (§410–411).</span> <span class="bd-pali" lang="pi">කථිනත්ථාරා රුහන්ති</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">පුබ්බකරණ</span></dt><dd>preliminary work</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පච්චුද්ධාර</span></dt><dd>withdrawal (of a robe)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අධිට්ඨාන</span></dt><dd>determination</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අත්ථාර</span></dt><dd>spreading out</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කිංනිදාන</span></dt><dd>what is the source?</dd></div>
+<div><dt><span class="bd-pali" lang="pi">හෙතුනිදාන</span></dt><dd>originating from a cause</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පච්චයනිදාන</span></dt><dd>originating from a condition</dd></div>
+<div><dt><span class="bd-pali" lang="pi">වචීභෙද</span></dt><dd>breaking into speech; utterance</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඛොම</span></dt><dd>made of linen</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කප්පාසික</span></dt><dd>made of cotton</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කොසෙය්‍ය</span></dt><dd>silken; made of silk</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අභබ්බ</span></dt><dd>unable (to)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උද්ධාර</span></dt><dd>lifting; removal</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ආනිසංස</span></dt><dd>benefit; advantage</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කථිනත්ථාර</span></dt><dd>spreading of the kathina</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>Each stage of the kathina has the one before it as its source, and also a cause and a condition; the text says what each stage is included in, gives the kathina one root (the Saṅgha), three grounds and six bhūmis, names the eight things one must know to be able to spread it, and the three persons and three spreadings that do not or do take effect.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g2">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row rule" id="p405">
   <div class="gut"><a class="pn" href="#p405" aria-label="Paragraph 405">405</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">3. පුබ්බකරණනිදානාදිවිභාගො</h4><p>පුබ්බකරණං කිංනිදානං, කිංසමුදයං, කිංජාතිකං, කිංපභවං, කිංසම්භාරං, කිංසමුට්ඨානං? පච්චුද්ධාරො කිංනිදානො, කිංසමුදයො, කිංජාතිකො, කිංපභවො, කිංසම්භාරො, කිංසමුට්ඨානො? අධිට්ඨානං කිංනිදානං, කිංසමුදයං, කිංජාතිකං, කිංපභවං, කිංසම්භාරං, කිංසමුට්ඨානං? අත්ථාරො කිංනිදානො, කිංසමුදයො, කිංජාතිකො, කිංපභවො, කිංසම්භාරො, කිංසමුට්ඨානො? මාතිකා ච පලිබොධා ච කිංනිදානා, කිංසමුදයා, කිංජාතිකා, කිංපභවා, කිංසම්භාරා කිංසමුට්ඨානා? ආසා ච අනාසා ච කිංනිදානා, කිංසමුදයා, කිංජාතිකා, කිංපභවා, කිංසම්භාරා, කිංසමුට්ඨානා?</p><p>පුබ්බකරණං පයොගනිදානං, පයොගසමුදයං, පයොගජාතිකං, පයොගපභවං, පයොගසම්භාරං, පයොගසමුට්ඨානං. පච්චුද්ධාරො පුබ්බකරණනිදානො, පුබ්බකරණසමුදයො, පුබ්බකරණජාතිකො, පුබ්බකරණපභවො, පුබ්බකරණසම්භාරො, පුබ්බකරණසමුට්ඨානො. අධිට්ඨානං පච්චුද්ධාරනිදානං, පච්චුද්ධාරසමුදයං, පච්චුද්ධාරජාතිකං, පච්චුද්ධාරපභවං, පච්චුද්ධාරසම්භාරං, පච්චුද්ධාරසමුට්ඨානං. අත්ථාරො අධිට්ඨානනිදානො, අධිට්ඨානසමුදයො, අධිට්ඨානජාතිකො, අධිට්ඨානපභවො, අධිට්ඨානසම්භාරො, අධිට්ඨානසමුට්ඨානො. මාතිකා ච පලිබොධා ච අත්ථාරනිදානා, අත්ථාරසමුදයා, අත්ථාරජාතිකා, අත්ථාරපභවා, අත්ථාරසම්භාරා, අත්ථාරසමුට්ඨානා. ආසා ච අනාසා ච වත්ථුනිදානා, වත්ථුසමුදයා, වත්ථුජාතිකා, වත්ථුපභවා, වත්ථුසම්භාරා, වත්ථුසමුට්ඨානා.</p></div>
@@ -360,6 +524,74 @@ h1,.sub{overflow-wrap:anywhere}
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p>කති කථිනත්ථාරා න රුහන්ති? කති කථිනත්ථාරා රුහන්ති? තයො කථිනත්ථාරා න රුහන්ති. තයො කථිනත්ථාරා රුහන්ති. කතමෙ තයො කථිනත්ථාරා න රුහන්ති? වත්ථුවිපන්නඤ්චෙව හොති, කාලවිපන්නඤ්ච, කරණවිපන්නඤ්ච – ඉමෙ තයො කථිනත්ථාරා න රුහන්ති. කතමෙ තයො කථිනත්ථාරා රුහන්ති? වත්ථුසම්පන්නඤ්චෙව හොති, කාලසම්පන්නඤ්ච, කරණසම්පන්නඤ්ච – ඉමෙ තයො කථිනත්ථාරා රුහන්ති.</p></div>
   <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>කෙතෙක් කඨිනත්‍ථාරයෝ නො නැඟෙත් ද, කෙතෙක් කඨිනත්‍ථාරයෝ නැගෙත් ද යත්: කඨිනත්‍ථාරයෝ තිදෙනෙක් නො නැගෙති, කඨිනත්‍ථාරයෝ තිදෙනෙක් නැගෙත්.</p><p>කවර කඨිනත්‍ථාරයෝ තිදෙන නො නැගෙත් ද යත්: වස්තු විපන්නත් වේ ද, කාල විපන්නත් වේ ද, කරණ විපන්නත් වේ දැයි මේ කඨිනත්‍ථාරයෝ තිදෙන නො නැගෙත්.</p><p>කවර කඨිනත්‍ථාරයෝ තිදෙන නැගෙත් ද යත්: වස්තුසම්පන්නත් වේ ද, කාලසම්පන්නත් ද කරණසම්පන්නත් වේ දැ යි මේ කඨිනත්‍ථාරයෝ තිදෙන නැගෙත්.</p></div>
 </div>
+<p class="bd0"><span class="bd0-h">What is to be known, who spreads it, and the obstacles · §412–416</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g3">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g3" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">What is to be known, who spreads it, and the obstacles</strong></div>
+<h4>The main idea</h4><p class="bd-p">§412 lists what is to be known about the kathina and explains each; the spreading, explained last, is set out in §413: the Saṅgha gives the cloth by a ñattidutiya act, the bhikkhu makes and spreads it the same day and asks for approval. §414 says that a person, not the Saṅgha or a group, spreads the kathina, and compares the recitation of the Pātimokkha. §415 asks in verse, for each lifting, which obstacle is cut first; §416 sorts the liftings by what they depend on, where they take place, and how they arise and cease.</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p412">§412</a></span><span class="bd-body"><span class="bd-t">To be known: the kathina, its spreading, the month of spreading, failure of the spreading, success of the spreading, making a sign, hinting, kukkukata, storing, nissaggiya.</span> <span class="bd-pali" lang="pi">කථිනං ජානිතබ්බං, කථිනත්ථාරො ජානිතබ්බො</span></span></li>
+<li><span class="bd-n"><a href="#p412">§412</a></span><span class="bd-body"><span class="bd-t">The kathina is “the collection, the coming together, the name … of those very dhammas”; the month is the last month of the rainy season; the failure is in the twenty-four ways, the success in the seventeen.</span> <span class="bd-pali" lang="pi">වස්සානස්ස පච්ඡිමො මාසො ජානිතබ්බො</span></span></li>
+<li><span class="bd-n"><a href="#p412">§412</a></span><span class="bd-body"><span class="bd-t">Making a sign, hinting, kukkukata (anādiyadāna), the two kinds of storing and nissaggiya are explained as before.</span> <span class="bd-pali" lang="pi">ද්වෙ සන්නිධියො ජානිතබ්බා</span></span></li>
+<li><span class="bd-n"><a href="#p412">§412</a></span><span class="bd-body"><span class="bd-t">The spreading is to be known as how the Saṅgha, the one who spreads and the one who approves should act when kathina cloth has arisen for the Saṅgha.</span> <span class="bd-pali" lang="pi">සඞ්ඝෙන කථං පටිපජ්ජිතබ්බං, අත්ථාරකෙන කථං පටිපජ්ජිතබ්බං</span></span></li>
+<li><span class="bd-n"><a href="#p413">§413</a></span><span class="bd-body"><span class="bd-t">The Saṅgha gives it to the bhikkhu who spreads the kathina by a ñattidutiya act; that same day he is to wash it, smooth it, plan, cut, sew and dye it, make it allowable, and spread the kathina.</span> <span class="bd-pali" lang="pi">සඞ්ඝෙන ඤත්තිදුතියෙන කම්මෙන කථිනත්ථාරකස්ස භික්ඛුනො දාතබ්බං</span></span></li>
+<li><span class="bd-n"><a href="#p413">§413</a></span><span class="bd-body"><span class="bd-t">If he wishes to spread it with the saṅghāṭi, the old saṅghāṭi is to be withdrawn, the new one determined, and he is to say “I spread the kathina with this saṅghāṭi”; the same for the upper robe and the inner robe.</span> <span class="bd-pali" lang="pi">පොරාණිකා සඞ්ඝාටි පච්චුද්ධරිතබ්බා, නවා සඞ්ඝාටි අධිට්ඨාතබ්බා</span></span></li>
+<li><span class="bd-n"><a href="#p413">§413</a></span><span class="bd-body"><span class="bd-t">He goes to the Saṅgha, upper robe on one shoulder, hands joined, and says: “Venerable sirs, the Saṅgha’s kathina is spread, the spreading is in accordance with the Dhamma; approve it.” Those approving reply in the same posture: “Friend, … we approve.” The same is said to several bhikkhus, and to one bhikkhu (“approve it” … “I approve”).</span> <span class="bd-pali" lang="pi">ධම්මිකො කථිනත්ථාරො, අනුමොදථා</span></span></li>
+<li><span class="bd-n"><a href="#p414">§414</a></span><span class="bd-body"><span class="bd-t">Does the Saṅgha, a group or a person spread the kathina? Not the Saṅgha, not a group: a person spreads it. If so, it is not spread for the Saṅgha or the group, only for the person?</span> <span class="bd-pali" lang="pi">න සඞ්ඝො කථිනං අත්ථරති, න ගණො කථිනං අත්ථරති, පුග්ගලො කථිනං අත්ථරතීති</span></span></li>
+<li><span class="bd-n"><a href="#p414">§414</a></span><span class="bd-body"><span class="bd-t">The Pātimokkha is compared: a person recites it, yet by the concord of the Saṅgha and the group and the person’s recitation it is recited for the Saṅgha, the group and the person. Even so, by the approval of the Saṅgha and the group and the person’s spreading, the kathina is spread for the Saṅgha, the group and the person.</span> <span class="bd-pali" lang="pi">සඞ්ඝස්ස අනුමොදනාය ගණස්ස අනුමොදනාය පුග්ගලස්ස අත්ථාරා</span></span></li>
+<li><span class="bd-n"><a href="#p415">§415</a></span><span class="bd-body"><span class="bd-t">In verse, for each lifting of the kathina “declared by the Kinsman of the Sun”, the question is which obstacle is cut first; the answers are in the table.</span> <span class="bd-pali" lang="pi">කතමො පලිබොධො පඨමං ඡිජ්ජති</span></span></li>
+<li><span class="bd-n"><a href="#p416">§416</a></span><span class="bd-body"><span class="bd-t">One lifting depends on the Saṅgha, the lifting in between (antarubbhāra); four depend on the person: ending with departure, completion, decision, crossing the boundary; four on neither: ending with loss, hearing, the cutting off of hope, and lifting together.</span> <span class="bd-pali" lang="pi">එකො කථිනුද්ධාරො සඞ්ඝාධීනො – අන්තරුබ්භාරො</span></span></li>
+<li><span class="bd-n"><a href="#p416">§416</a></span><span class="bd-body"><span class="bd-t">Two are lifted within the boundary (in between, together); three outside it (departure, hearing, crossing the boundary); four may be either (completion, decision, loss, the cutting off of hope).</span> <span class="bd-pali" lang="pi">ද්වෙ කථිනුද්ධාරා අන්තොසීමාය උද්ධරිය්‍යන්ති</span></span></li>
+<li><span class="bd-n"><a href="#p416">§416</a></span><span class="bd-body"><span class="bd-t">Two have one arising and one cessation (in between, together); the rest have one arising and different cessations.</span> <span class="bd-pali" lang="pi">අවසෙසා කථිනුද්ධාරා එකුප්පාදා</span></span></li>
+</ul>
+<h4>Side by side</h4><div class="bd-cmp" style="--n:2">
+<div class="bd-col" style="--r:9"><h5>cut first</h5>
+<div class="bd-cell"><span class="bd-lab">ending with departure (pakkamanantika)</span><span class="bd-t">the robe obstacle</span> <span class="bd-pali" lang="pi">චීවරපලිබොධො පඨමං ඡිජ්ජති</span></div>
+<div class="bd-cell"><span class="bd-lab">ending with completion (niṭṭhānantika)</span><span class="bd-t">the residence obstacle</span> <span class="bd-pali" lang="pi">ආවාසපලිබොධො පඨමං ඡිජ්ජති</span></div>
+<div class="bd-cell"><span class="bd-lab">ending with a decision (sanniṭṭhānantika)</span><span class="bd-t">both, neither before nor after</span> <span class="bd-pali" lang="pi">ද්වෙ පලිබොධා අපුබ්බං අචරිමං ඡිජ්ජන්ති</span></div>
+<div class="bd-cell"><span class="bd-lab">ending with loss (nāsanantika)</span><span class="bd-t">the residence obstacle</span></div>
+<div class="bd-cell"><span class="bd-lab">ending with hearing (savanantika)</span><span class="bd-t">the robe obstacle</span></div>
+<div class="bd-cell"><span class="bd-lab">the cutting off of hope (āsāvacchedika)</span><span class="bd-t">the residence obstacle</span></div>
+<div class="bd-cell"><span class="bd-lab">crossing the boundary (sīmātikkamanantika)</span><span class="bd-t">the robe obstacle</span></div>
+<div class="bd-cell"><span class="bd-lab">lifting together (sahubbhāra)</span><span class="bd-t">both, neither before nor after</span></div>
+</div>
+<div class="bd-col" style="--r:9"><h5>then</h5>
+<div class="bd-cell"><span class="bd-lab">ending with departure (pakkamanantika)</span><span class="bd-t">the residence obstacle, on going outside the boundary</span> <span class="bd-pali" lang="pi">සහ බහිසීමගමනා</span></div>
+<div class="bd-cell"><span class="bd-lab">ending with completion (niṭṭhānantika)</span><span class="bd-t">the robe obstacle, when the robe is finished</span> <span class="bd-pali" lang="pi">චීවරෙ නිට්ඨිතෙ චීවරපලිබොධො ඡිජ්ජති</span></div>
+<div class="bd-cell"><span class="bd-lab">ending with a decision (sanniṭṭhānantika)</span><span class="bd-t">—</span></div>
+<div class="bd-cell"><span class="bd-lab">ending with loss (nāsanantika)</span><span class="bd-t">the robe obstacle, when the robe is lost</span> <span class="bd-pali" lang="pi">චීවරෙ නට්ඨෙ චීවරපලිබොධො ඡිජ්ජති</span></div>
+<div class="bd-cell"><span class="bd-lab">ending with hearing (savanantika)</span><span class="bd-t">the residence obstacle, with the hearing</span> <span class="bd-pali" lang="pi">තස්ස සහ සවනෙන, ආවාසපලිබොධො ඡිජ්ජති</span></div>
+<div class="bd-cell"><span class="bd-lab">the cutting off of hope (āsāvacchedika)</span><span class="bd-t">the robe obstacle, when hope for the robe is cut off</span> <span class="bd-pali" lang="pi">චීවරාසාය උපච්ඡින්නාය චීවරපලිබොධො ඡිජ්ජති</span></div>
+<div class="bd-cell"><span class="bd-lab">crossing the boundary (sīmātikkamanantika)</span><span class="bd-t">the residence obstacle, outside the boundary</span> <span class="bd-pali" lang="pi">ආවාසපලිබොධො ඡිජ්ජති</span></div>
+<div class="bd-cell"><span class="bd-lab">lifting together (sahubbhāra)</span><span class="bd-t">—</span></div>
+</div>
+</div>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>What is to be known</b><span class="bd-t">The kathina, its month, failure, success and the rest (§412).</span> <span class="bd-pali" lang="pi">කථිනං ජානිතබ්බං</span></li>
+<li><b>Giving and making</b><span class="bd-t">A ñattidutiya act; made and spread the same day (§413).</span> <span class="bd-pali" lang="pi">තදහෙව ධොවිත්වා</span></li>
+<li><b>Approval</b><span class="bd-t">Asked of the Saṅgha, several bhikkhus or one (§413).</span> <span class="bd-pali" lang="pi">අනුමොදාමා</span></li>
+<li><b>Who spreads</b><span class="bd-t">A person, as a person recites the Pātimokkha (§414).</span> <span class="bd-pali" lang="pi">පුග්ගලො පාතිමොක්ඛං උද්දිසති</span></li>
+<li><b>Obstacles</b><span class="bd-t">Which is cut first in each lifting (§415).</span> <span class="bd-pali" lang="pi">ද්වෙ පලිබොධා අපුබ්බං අචරිමං ඡිජ්ජන්ති</span></li>
+<li><b>Liftings sorted</b><span class="bd-t">By dependence, place, arising and cessation (§416).</span> <span class="bd-pali" lang="pi">එකුප්පාදා එකනිරොධා</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">ජානිතබ්බ</span></dt><dd>should be known</dd></div>
+<div><dt><span class="bd-pali" lang="pi">වස්සාන</span></dt><dd>rainy season</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඤත්තිදුතිය</span></dt><dd>(vinaya) with a motion and one proclamation</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අත්ථරිතබ්බ</span></dt><dd>(of the kathina) should be spread</dd></div>
+<div><dt><span class="bd-pali" lang="pi">වචනීය</span></dt><dd>should be said</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ගණ</span></dt><dd>group</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පාතිමොක්ඛ</span></dt><dd>(vinaya) the code of monastic rules</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උද්දිට්ඨ</span></dt><dd>recited</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අනුමොදනා</span></dt><dd>approval; appreciation</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කථිනුද්ධාර</span></dt><dd>lifting of the kathina</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ආදිච්චබන්ධු</span></dt><dd>Kinsman of the Sun; epithet of the Buddha</dd></div>
+<div><dt><span class="bd-pali" lang="pi">චීවරපලිබොධ</span></dt><dd>obstacle of the robe</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ආවාසපලිබොධ</span></dt><dd>obstacle of the residence</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අන්තරුබ්භාර</span></dt><dd>lifting (of the kathina) in between</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අන්තොසීමා</span></dt><dd>within the boundary</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>What is to be known about the kathina is listed and explained; the Saṅgha gives the cloth by a ñattidutiya act, a bhikkhu makes and spreads it that day and asks for approval. A person spreads it, yet by approval it is spread for the Saṅgha and the group too. The liftings are set out by which obstacle is cut first, what they depend on, where they occur, and how they arise and cease.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g3">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row rule" id="p412">
   <div class="gut"><a class="pn" href="#p412" aria-label="Paragraph 412">412</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">4. කථිනාදිජානිතබ්බවිභාගො</h4><p>කථිනං ජානිතබ්බං, කථිනත්ථාරො ජානිතබ්බො, කථිනස්ස අත්ථාරමාසො ජානිතබ්බො, කථිනස්ස අත්ථාරවිපත්ති ජානිතබ්බා, කථිනස්ස අත්ථාරසම්පත්ති ජානිතබ්බා, නිමිත්තකම්මං ජානිතබ්බං, පරිකථා ජානිතබ්බා, කුක්කුකතං ජානිතබ්බං, සන්නිධි ජානිතබ්බා, නිස්සග්ගියං ජානිතබ්බං.</p><p><b>කථිනං</b> <b>ජානිතබ්බ</b>න්ති තෙසඤ්ඤෙව ධම්මානං සඞ්ගහො සමවායො නාමං නාමකම්මං නාමධෙය්‍යං නිරුත්ති බ්‍යඤ්ජනං අභිලාපො යදිදං කථිනන්ති.</p><p><b>කථිනස්ස</b> <b>අත්ථාරමාසො ජානිතබ්බො</b>ති වස්සානස්ස පච්ඡිමො මාසො ජානිතබ්බො.</p><p><b>කථිනස්ස අත්ථාරවිපත්ති ජානිතබ්බා</b>ති චතුවීසතියා ආකාරෙහි කථිනස්ස අත්ථාරවිපත්ති ජානිතබ්බා.</p><p><b>කථිනස්ස අත්ථාරසම්පත්ති ජානිතබ්බා</b>ති සත්තරසහි ආකාරෙහි කථිනස්ස අත්ථාරසම්පත්ති ජානිතබ්බා.</p><p><b>නිමිත්තකම්මං ජානිතබ්බ</b>න්ති නිමිත්තං කරොති ඉමිනා දුස්සෙන කථිනං අත්ථරිස්සාමීති.</p><p><b>පරිකථා ජානිතබ්බා</b>ති පරිකථං කරොති ඉමාය පරිකථාය කථිනදුස්සං නිබ්බත්තෙස්සාමීති.</p><p><b>කුක්කුකතං ජානිතබ්බ</b>න්ති අනාදියදානං ජානිතබ්බං.</p><p><b>සන්නිධි ජානිතබ්බා</b>ති ද්වෙ සන්නිධියො ජානිතබ්බා – කරණසන්නිධි වා නිචයසන්නිධි වා.</p><p><b>නිස්සග්ගියං ජානිතබ්බ</b>න්ති කරියමානෙ අරුණං උට්ඨහති.</p><p><b>කථිනත්ථාරො ජානිතබ්බො</b>ති සචෙ සඞ්ඝස්ස කථිනදුස්සං උප්පන්නං හොති, සඞ්ඝෙන කථං පටිපජ්ජිතබ්බං, අත්ථාරකෙන කථං පටිපජ්ජිතබ්බං, අනුමොදකෙන කථං පටිපජ්ජිතබ්බං.</p></div>
@@ -444,6 +676,30 @@ h1,.sub{overflow-wrap:anywhere}
     var id=location.hash.slice(1);if(!id)return;var el=document.getElementById(id);
     if(el&&el.classList.contains("anc")){var r=el.closest(".row");if(r)r.classList.add("hit");}}
   window.addEventListener("hashchange",hit);hit();
+})();
+</script>
+<script>
+(function(){
+  var K="kn-bd-shown",chips=document.querySelectorAll(".bd-chip"),tog=document.getElementById("bd-toggle");
+  function panel(b){return document.getElementById(b.getAttribute("aria-controls"));}
+  function open(b,on){var s=panel(b);if(!s)return;b.setAttribute("aria-expanded",String(on));s.hidden=!on;}
+  chips.forEach(function(b){open(b,false);b.addEventListener("click",function(){open(b,b.getAttribute("aria-expanded")!=="true");});});
+  document.querySelectorAll(".bd-close").forEach(function(c){c.addEventListener("click",function(){
+    var id=c.getAttribute("aria-controls");chips.forEach(function(b){if(b.getAttribute("aria-controls")===id){open(b,false);b.focus();}});});});
+  if(tog){
+    function set(on){document.body.classList.toggle("bd-off",!on);tog.setAttribute("data-on",String(on));
+      tog.textContent=on?"Hide English guides":"Show English guides";if(!on)chips.forEach(function(b){open(b,false);});}
+    var v=true;try{v=localStorage.getItem(K)!=="0";}catch(e){}
+    set(v);
+    tog.addEventListener("click",function(){var on=tog.getAttribute("data-on")!=="true";set(on);try{localStorage.setItem(K,on?"1":"0");}catch(e){}});
+  }
+  /* key words wider than the word column put their meaning on the next line, in the meanings column; measured when a
+     panel opens, when the fonts arrive and when the window changes size */
+  var gl=document.querySelectorAll(".bd-gloss dt");
+  function fit(dt){var m=parseFloat(getComputedStyle(dt).minWidth)||0,w=dt.getBoundingClientRect().width;
+    if(w>0)dt.parentNode.classList.toggle("wrap",w>m+1);}
+  if(window.ResizeObserver){var ro=new ResizeObserver(function(es){es.forEach(function(e){fit(e.target);});});
+    gl.forEach(function(d){ro.observe(d);});}else gl.forEach(fit);
 })();
 </script>
 <script id="ux-nav-js">

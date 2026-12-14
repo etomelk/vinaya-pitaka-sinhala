@@ -1,0 +1,251 @@
+{
+ "id": "18-g2",
+ "book": "pv",
+ "page": 18,
+ "section": "g2",
+ "paras": [
+  "477",
+  "478"
+ ],
+ "title": "4. Avandanīyapuggalādi",
+ "titleEnglish": "Persons not to be saluted, sixteen acts and the rest",
+ "reviewed": true,
+ "mainIdea": "More verse questions, each answered with a stated number. §477 asks about persons not to be saluted, the giving of robes to those who have spent the rains, the probationer, the faults and successes of acts and the acts told in the Vinaya matter at Campā, the class of offence settled without the settlements, and those destined and not destined for states of loss; from there each answer closes with the refrain “to one who claims the Vinaya … hear from me”. §478 counts the acts, their faults and successes, and the rules of each class, and ends: in the questions and answers there is nothing not in the sutta.",
+ "items": [
+  {
+   "text": "Ten persons are not to be saluted, nor (shown) the añjali and proper respect; for ten there is a dukkaṭa; ten ways of wearing the robe.",
+   "pali": "Dasa puggalā nābhivādetabbā, añjalisāmicena ca",
+   "paras": "477"
+  },
+  {
+   "text": "A robe is to be given here to five who have spent the rains; to seven it is to be given “sante” (when there is …); to sixteen it is not to be given.",
+   "pali": "Pañcannaṃ vassaṃvuṭṭhānaṃ, dātabbaṃ idha cīvaraṃ",
+   "paras": "477"
+  },
+  {
+   "text": "Having concealed offences for ten hundred, a hundred nights (dasasataṃ rattisataṃ), the probationer would be freed after living ten nights.",
+   "pali": "Dasa rattiyo vasitvāna, mucceyya pārivāsiko",
+   "paras": "477"
+  },
+  {
+   "text": "In the Vinaya matter at Campā the Buddha told twelve faults of acts, all not in accordance with the Dhamma; four successes of acts, all in accordance with it; six acts, one of them in accordance with the Dhamma and five not; and four acts, one in accordance and three not.",
+   "pali": "Dvādasa kammadosā vuttā, buddhenādiccabandhunā",
+   "paras": "477"
+  },
+  {
+   "text": "Of the classes of offence taught by the Infinite Conqueror, how many are settled without the settlements? One, the answer says, addressed to one skilled in the analysis.",
+   "pali": "Ekettha sammati vinā samathehi",
+   "paras": "477"
+  },
+  {
+   "text": "Destined for states of loss: a hundred and fifty less six, destined for hell, standing for an aeon, schismatics. Not destined for states of loss: eighteen. Eights: eighteen.",
+   "pali": "Āpāyikā nerayikā, kappaṭṭhā saṅghabhedakā",
+   "paras": "477"
+  },
+  {
+   "text": "The refrain from here on: the questioner says “to one who claims the Vinaya, we hear the Vinayas from you”, and the answerer “hear the Vinayas from me”.",
+   "pali": "Vinayaṃ paṭijānantassa, vinayāni suṇohi me",
+   "paras": "477"
+  },
+  {
+   "text": "Acts told by the Buddha: sixteen. Faults of acts: twelve. Successes of acts: four. Then six acts, and four acts.",
+   "pali": "Soḷasa kammāni vuttāni, buddhenādiccabandhunā",
+   "paras": "478"
+  },
+  {
+   "text": "Pārājikas: eight. Saṅghādisesas: twenty-three. Aniyatas: two. Nissaggiyas: forty-two.",
+   "pali": "Tevīsa saṅghādisesā vuttā",
+   "paras": "478"
+  },
+  {
+   "text": "Pācittiyas: a hundred and eighty-eight. Pāṭidesanīyas: twelve. Sekhiyas: seventy-five.",
+   "pali": "Aṭṭhāsītisataṃ pācittiyā vuttā",
+   "paras": "478"
+  },
+  {
+   "text": "The close: as far as it was well asked by you and well answered by me, in the question and answer there is nothing that is not in the sutta.",
+   "pali": "Yāva supucchitaṃ tayā, yāva suvissajjitaṃ mayā",
+   "paras": "478"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "the answer",
+   "Pāli"
+  ],
+  "rows": [
+   {
+    "label": "pārājika (§478)",
+    "cells": [
+     {
+      "text": "eight"
+     },
+     {
+      "pali": "Aṭṭha pārājikā vuttā"
+     }
+    ]
+   },
+   {
+    "label": "saṅghādisesa (§478)",
+    "cells": [
+     {
+      "text": "twenty-three"
+     },
+     {
+      "pali": "Tevīsa saṅghādisesā vuttā"
+     }
+    ]
+   },
+   {
+    "label": "aniyata (§478)",
+    "cells": [
+     {
+      "text": "two"
+     },
+     {
+      "pali": "Dve aniyatā vuttā"
+     }
+    ]
+   },
+   {
+    "label": "nissaggiya (§478)",
+    "cells": [
+     {
+      "text": "forty-two"
+     },
+     {
+      "pali": "Dvecattālīsa nissaggiyā vuttā"
+     }
+    ]
+   },
+   {
+    "label": "pācittiya (§478)",
+    "cells": [
+     {
+      "text": "a hundred and eighty-eight"
+     },
+     {
+      "pali": "Aṭṭhāsītisataṃ pācittiyā vuttā"
+     }
+    ]
+   },
+   {
+    "label": "pāṭidesanīya (§478)",
+    "cells": [
+     {
+      "text": "twelve"
+     },
+     {
+      "pali": "Dvādasa pāṭidesanīyā vuttā"
+     }
+    ]
+   },
+   {
+    "label": "sekhiya (§478)",
+    "cells": [
+     {
+      "text": "seventy-five"
+     },
+     {
+      "pali": "Pañcasattati sekhiyā vuttā"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Persons and robes",
+   "text": "Not to be saluted; robes to those who spent the rains (§477).",
+   "pali": "Kati puggalā nābhivādetabbā"
+  },
+  {
+   "step": "Probation",
+   "text": "Ten nights for the probationer (§477).",
+   "pali": "mucceyya pārivāsiko"
+  },
+  {
+   "step": "Acts at Campā",
+   "text": "Faults, successes, acts in and not in accordance with the Dhamma (§477).",
+   "pali": "Campāyaṃ vinayavatthusmiṃ"
+  },
+  {
+   "step": "States of loss",
+   "text": "Destined and not destined; the eights (§477).",
+   "pali": "Aṭṭhārasa nāpāyikā vuttā"
+  },
+  {
+   "step": "Acts and rules",
+   "text": "Sixteen acts, and the rules of each class counted (§478).",
+   "pali": "Kati pārājikā vuttā"
+  },
+  {
+   "step": "Close",
+   "text": "Nothing in the questions and answers outside the sutta (§478).",
+   "pali": "natthi kiñci asuttakanti"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "cīvaradhāraṇa",
+   "meaning": "wearing a robe"
+  },
+  {
+   "pali": "vassaṃvuṭṭha",
+   "meaning": "who had spent the rains retreat"
+  },
+  {
+   "pali": "pārivāsika",
+   "meaning": "(vinaya) probationer; on probation"
+  },
+  {
+   "pali": "kammadosa",
+   "meaning": "flaw in a legal act"
+  },
+  {
+   "pali": "kammasampatti",
+   "meaning": "success of a legal act"
+  },
+  {
+   "pali": "dhammika",
+   "meaning": "legal; legitimate; in accordance with the Dhamma"
+  },
+  {
+   "pali": "adhammika",
+   "meaning": "illegal; not in accordance with the Dhamma"
+  },
+  {
+   "pali": "vibhaṅgakovida",
+   "meaning": "skilled in the analysis (of the Vinaya rules)"
+  },
+  {
+   "pali": "āpāyika",
+   "meaning": "destined for a miserable state"
+  },
+  {
+   "pali": "kappaṭṭha",
+   "meaning": "remaining for an aeon"
+  },
+  {
+   "pali": "saṅghabhedaka",
+   "meaning": "schismatic; who splits the Saṅgha"
+  },
+  {
+   "pali": "aniyata",
+   "meaning": "undetermined; indefinite"
+  },
+  {
+   "pali": "nissaggiya",
+   "meaning": "involving relinquishment; to be forfeited"
+  },
+  {
+   "pali": "sekhiya",
+   "meaning": "training rule; rule of conduct"
+  },
+  {
+   "pali": "aṭṭhaka",
+   "meaning": "group of eight"
+  }
+ ],
+ "inShort": "Verse questions count persons not to be saluted, those to whom robes are given, the probationer's nights, the faults and successes of acts at Campā, those destined and not destined for states of loss, the sixteen acts and the rules of each class, closing that nothing asked or answered is outside the sutta."
+}

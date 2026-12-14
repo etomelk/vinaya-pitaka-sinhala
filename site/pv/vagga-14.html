@@ -245,6 +245,59 @@ body.bd-off .bdd{display:none}
 
 .pane.bjt{display:block}.joinnote.bjt{display:block}
 h1,.sub{overflow-wrap:anywhere}
+
+h2.sec .bd-chip{font-size:11px;padding:4px 10px;min-height:26px;font-weight:400}
+.bd-chip{margin-left:auto;align-self:center;font-family:var(--f-latin);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);background:var(--surface);border:1px solid var(--accent);border-radius:999px;padding:5px 12px;min-height:30px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.bd-chip:hover{background:var(--accent-soft)}
+.bd-chip span{font:inherit;color:inherit;letter-spacing:inherit}
+.bd-chip .bd-arr::before{content:"▾"}
+.bd-chip[aria-expanded="true"] .bd-arr::before{content:"▴"}
+.bd{width:100%;box-sizing:border-box;margin:16px 0 4px;padding:22px 26px 14px;background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:0 4px 4px 0;font-family:var(--f-latin);color:var(--ink);font-size:16px;line-height:1.6}
+.bd[hidden]{display:none}
+.bd-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin-bottom:6px}
+.bd-kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.bd-title{font-size:20px;font-weight:600}
+.bd-draft{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8A5E08;background:var(--gold-soft);border:1px solid var(--gold);border-radius:999px;padding:0 9px}
+.bd h4{margin:18px 0 6px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:500}
+.bd h5{margin:0 0 6px;font-size:15px;font-weight:600;color:var(--accent)}
+.bd .bd-p,.bd-short p{margin:0}
+.bd-pali{font-family:var(--f-si);color:var(--muted);overflow-wrap:anywhere;display:inline-block;max-width:100%}
+.bd-items,.bd-readings{list-style:none;margin:0;padding:0}
+.bd-items li{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:0 10px;align-items:baseline;padding:4px 0;border-bottom:1px dotted var(--rule)}
+.bd-items li:last-child{border-bottom:0}
+.bd-n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.bd-n a{color:var(--accent);text-decoration:none;font-weight:600}
+.bd-n a:hover{text-decoration:underline}
+.bd-body{min-width:0}
+.bd-items .bd-t{margin-right:4px}
+.bd-flow{margin:0;padding-left:1.4em}
+.bd-flow li{padding:3px 0}
+.bd-flow li b{font-weight:600;margin-right:8px}
+.bd-flow .bd-t{margin-right:6px}
+.bd-gloss{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 32px}
+/* a meaning always starts in the meanings column: beside its key word when the word fits the word column, otherwise
+   on the next line (hanging indent). The script marks a row "wrap" when its word is wider than the column, measured on
+   the reader's screen (owner, 2026-10-25); a word breaks only if wider than the panel */
+.bd-gloss div{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;padding:3px 0 3px calc(7em + 10px);border-bottom:1px dotted var(--rule)}
+.bd-gloss dt{flex:0 0 auto;min-width:7em;max-width:calc(100% + 7em + 10px);margin-left:calc(-7em - 10px);overflow-wrap:anywhere;font-weight:600}
+.bd-gloss dd{flex:1 1 9em;margin:0;color:var(--muted)}
+.bd-gloss div.wrap dd{flex-basis:100%}
+.bd-short{background:var(--bg);border:1px solid var(--rule);border-radius:4px;padding:12px 16px}
+.bd-readings li{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;padding:3px 0}
+.bd .xb-type{font-family:var(--f-latin);font-size:12px;letter-spacing:.1em;text-transform:uppercase;border:1px solid currentColor;border-radius:999px;padding:0 8px}
+.bd .xb-reading{color:var(--accent)}
+.bd-cmp{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:0 20px}
+.bd-col{display:grid;grid-template-rows:subgrid;grid-row:span var(--r)}
+.bd-cell{padding:6px 0;border-top:1px dotted var(--rule)}
+.bd-cell .bd-lab{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+.bd-cell.bd-hl{color:var(--good)}
+.bd-cell.bd-hl .bd-t{font-weight:600}
+.bd-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;margin:18px 0 0;padding-top:10px;border-top:1px solid var(--rule);font-size:13px;font-style:italic;color:var(--faint)}
+.bd-close{font-family:var(--f-latin);font-style:normal;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);background:none;border:1px solid var(--rule);border-radius:999px;padding:4px 12px;min-height:30px;cursor:pointer}
+.bd-close:hover{border-color:var(--accent)}
+.row .bdwrap{grid-column:1 / -1}
+body.bd-off .bd-chip,body.bd-off .bd{display:none}
+@media (max-width:480px){.bd-en{display:none}.bd{padding:16px 14px 10px}.bd-items li{grid-template-columns:4.4em minmax(0,1fr)}.bd-gloss{grid-template-columns:1fr}.bd-cmp{display:block}.bd-col{display:block;margin-top:14px;padding:10px 14px;background:var(--bg);border:1px solid var(--rule);border-radius:4px}}
 </style>
 <style id="ux-nav">
 .site-bar .srch{gap:6px}
@@ -308,13 +361,57 @@ h1,.sub{overflow-wrap:anywhere}
     <p class="lede">What a bhikkhu engaged in the battle should know when he speaks in the Saṅgha (§368): the ground, failure, offence, source, mode, before and after, what was done and not done, the act, the legal issue and the settlement; he should not go by desire, hatred, delusion or fear, should persuade, convince, consider and gladden where each is due, and not despise another’s side, the less learned or the newer. Explained (§369–378): the grounds and sources of eight pārājikas, twenty-three saṅghādisesas, two aniyatas, forty-two nissaggiyas, one hundred and eighty-eight pācittiyas, twelve pāṭidesanīyas, dukkaṭas and dubbhāsitas; sixteen acts; four legal issues; seven settlements. Going by desire, hatred, delusion or fear on eighteen points, and not going by them (§379–386, with two verses); persuading and the rest (§387–390); despising (§391–393). The investigator’s questions to one who suspended an invitation (§396), verses (§397), and the questions what, how, when and where divided (§398–402).</p>
   </div>
   <nav class="tools" aria-label="Page">
-    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button>
+    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button><button type="button" id="bd-toggle" data-on="true">Hide English guides</button>
   </nav>
   <nav aria-label="Sections on this page"><ol class="rules"><li><a href="#p368"><i>§368</i><span lang="pi">1. වොහරන්තෙන ජානිතබ්බාදි</span></a></li><li><a href="#p379"><i>§379</i><span lang="pi">2. අගතිඅගන්තබ්බො</span></a></li><li><a href="#p383"><i>§383</i><span lang="pi">3. අගතිඅගමනං</span></a></li><li><a href="#p387"><i>§387</i><span lang="pi">4. සඤ්ඤාපනීයාදි</span></a></li><li><a href="#p391"><i>§391</i><span lang="pi">5. පරපක්ඛාදිඅවජානනං</span></a></li><li><a href="#p396"><i>§396</i><span lang="pi">6. අනුවිජ්ජකස්ස අනුයොගං</span></a></li><li><a href="#p398"><i>§398</i><span lang="pi">7. පුච්ඡාවිභාගො</span></a></li></ol></nav>
 </header>
 
 <div class="textlist" id="text">
 <!-- BEGIN TEXT -->
+<p class="bd0"><span class="bd0-h">What one who speaks should know · §368–378</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g1">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g1" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">What one who speaks should know</strong></div>
+<h4>The main idea</h4><p class="bd-p">§368 lists what a bhikkhu who enters the battle (saṅgāmāvacara), speaking in the Saṅgha, should know and do: the ground, the failure, the offence, the source, the manner, what comes before and after, what is done and not done, the act, the legal issue, the settlement; not to go by the four wrong courses; to convince, persuade, consider and inspire confidence where each is proper; not to look down on the other side, the less learned or the more junior; not to speak of what has not come up, not to let what has come up fall away from the Dhamma and the Vinaya, and to settle the legal issue by the Dhamma, the Vinaya and the Teacher's instruction. §369–378 then explain the items from the ground to the settlement.</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p368">§368</a></span><span class="bd-body"><span class="bd-t">A bhikkhu who enters the battle, speaking in the Saṅgha, should know the ground, the failure, the offence, the source, the manner, what comes before and after, what is done and not done, the act, the legal issue and the settlement.</span> <span class="bd-pali" lang="pi">සඞ්ගාමාවචරෙ භික්ඛුනා සඞ්ඝෙ වොහරන්තෙන වත්ථු ජානිතබ්බං</span></span></li>
+<li><span class="bd-n"><a href="#p368">§368</a></span><span class="bd-body"><span class="bd-t">He should not go the wrong way through desire, hatred, delusion or fear; he should convince where convincing is proper, persuade where persuading is proper, consider where considering is proper, and inspire confidence where that is proper.</span> <span class="bd-pali" lang="pi">සඤ්ඤාපනීයෙ ඨානෙ සඤ්ඤාපෙතබ්බං</span></span></li>
+<li><span class="bd-n"><a href="#p368">§368</a></span><span class="bd-body"><span class="bd-t">Thinking “I have gained a following”, he should not look down on the other side; thinking “I am learned”, not on one of little learning; thinking “I am the more senior”, not on one more junior. What has not come up is not to be spoken of; what has come up is not to be let fall away from the Dhamma and the Vinaya; the legal issue is to be settled in the way it is settled by the Dhamma, the Vinaya and the Teacher's instruction.</span> <span class="bd-pali" lang="pi">ලද්ධපක්ඛොම්හීති පරපක්ඛො නාවජානිතබ්බො</span></span></li>
+<li><span class="bd-n"><a href="#p369">§369</a></span><span class="bd-body"><span class="bd-t">The ground: the ground of the eight pārājikas, the twenty-three saṅghādisesas, the two aniyatas, the forty-two nissaggiyas, the one hundred and eighty-eight pācittiyas, the twelve pāṭidesanīyas, the dukkaṭas and the dubbhāsitas should be known.</span> <span class="bd-pali" lang="pi">තෙවීසසඞ්ඝාදිසෙසානං වත්ථු ජානිතබ්බං</span></span></li>
+<li><span class="bd-n"><a href="#p370">§370</a></span><span class="bd-body"><span class="bd-t">The failure: failure in virtue, in conduct, in view and in livelihood.</span> <span class="bd-pali" lang="pi">සීලවිපත්ති ජානිතබ්බා, ආචාරවිපත්ති ජානිතබ්බා</span></span></li>
+<li><span class="bd-n"><a href="#p371">§371</a></span><span class="bd-body"><span class="bd-t">The offence: the pārājika, saṅghādisesa, thullaccaya, pācittiya, pāṭidesanīya, dukkaṭa and dubbhāsita offence.</span> <span class="bd-pali" lang="pi">පාරාජිකාපත්ති ජානිතබ්බා</span></span></li>
+<li><span class="bd-n"><a href="#p372">§372</a></span><span class="bd-body"><span class="bd-t">The source: the source of the same classes as the ground, from the eight pārājikas to the dubbhāsitas.</span> <span class="bd-pali" lang="pi">අට්ඨපාරාජිකානං නිදානං ජානිතබ්බං</span></span></li>
+<li><span class="bd-n"><a href="#p373">§373</a></span><span class="bd-body"><span class="bd-t">The manner: the Saṅgha, a group and a person are known by their manner, by asking whether each is able to settle this legal issue by the Dhamma, the Vinaya and the Teacher's instruction; the accuser, by asking whether he accuses another while himself established in five things; the accused, by asking whether he is established in two things, in truth and in the unshakeable.</span> <span class="bd-pali" lang="pi">පටිබලො නු ඛො අයං සඞ්ඝො ඉමං අධිකරණං වූපසමෙතුං</span></span></li>
+<li><span class="bd-n"><a href="#p374">§374</a></span><span class="bd-body"><span class="bd-t">What comes before and after: whether this venerable one shifts from ground to ground, from failure to failure, from offence to offence; denies and then admits, or admits and then denies; or evades one thing with another.</span> <span class="bd-pali" lang="pi">වත්ථුතො වා වත්ථුං සඞ්කමති</span></span></li>
+<li><span class="bd-n"><a href="#p375">§375</a></span><span class="bd-body"><span class="bd-t">What is done and not done: sexual intercourse (the union of a pair); what conforms to it (a bhikkhu takes another's member with his own mouth); and its preliminary part: praise and dispraise, bodily contact, lewd speech, ministering to one's own sensuality, and vacanamanuppadāna.</span> <span class="bd-pali" lang="pi">මෙථුනධම්මස්ස පුබ්බභාගො ජානිතබ්බො</span></span></li>
+<li><span class="bd-n"><a href="#p376">§376</a></span><span class="bd-body"><span class="bd-t">The act: the sixteen acts, four each of the act by permission (apalokana), by motion alone, by motion and one proclamation, and by motion and three proclamations.</span> <span class="bd-pali" lang="pi">සොළසකම්මානි ජානිතබ්බානි</span></span></li>
+<li><span class="bd-n"><a href="#p377">§377</a></span><span class="bd-body"><span class="bd-t">The legal issue: the four, the dispute, accusation, offence and duty issues.</span> <span class="bd-pali" lang="pi">චත්තාරි අධිකරණානි ජානිතබ්බානි</span></span></li>
+<li><span class="bd-n"><a href="#p378">§378</a></span><span class="bd-body"><span class="bd-t">The settlement: the seven, sammukhāvinaya, sativinaya, amūḷhavinaya, paṭiññātakaraṇa, yebhuyyasikā, tassapāpiyasikā and tiṇavatthāraka.</span> <span class="bd-pali" lang="pi">සත්ත සමථා ජානිතබ්බා</span></span></li>
+</ul>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>The list</b><span class="bd-t">What one who speaks in the Saṅgha should know and do (§368).</span> <span class="bd-pali" lang="pi">සඞ්ඝෙ වොහරන්තෙන</span></li>
+<li><b>Ground to source</b><span class="bd-t">The ground, the failure, the offence and the source explained by the classes of rules and offences (§369–372).</span> <span class="bd-pali" lang="pi">වත්ථු ජානිතබ්බන්ති</span></li>
+<li><b>Manner, sequence, deed</b><span class="bd-t">The manner of the Saṅgha, group, person, accuser and accused; shifting and evasion; what is done and not done (§373–375).</span> <span class="bd-pali" lang="pi">ආකාරතො ජානිතබ්බො</span></li>
+<li><b>Act, issue, settlement</b><span class="bd-t">The sixteen acts, the four legal issues, the seven settlements (§376–378).</span> <span class="bd-pali" lang="pi">සත්ත සමථා</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">සඞ්ගාමාවචර</span></dt><dd>used to the battle-field</dd></div>
+<div><dt><span class="bd-pali" lang="pi">වොහරන්ත</span></dt><dd>speaking</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පුබ්බාපර</span></dt><dd>before and after; sequence</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කතාකත</span></dt><dd>what is done and not done</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සඤ්ඤාපනීය</span></dt><dd>able to be convinced</dd></div>
+<div><dt><span class="bd-pali" lang="pi">නිජ්ඣාපනීය</span></dt><dd>should be persuaded</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පසාදනීය</span></dt><dd>inspiring confidence</dd></div>
+<div><dt><span class="bd-pali" lang="pi">නවකතර</span></dt><dd>younger; more junior</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සත්ථුසාසන</span></dt><dd>the Teacher's instruction</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පටිබල</span></dt><dd>competent; able (to)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සඞ්කමති</span></dt><dd>shifts; moves across (to)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පටිචරති</span></dt><dd>evades; dodges</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ද්වයංද්වයසමාපත්ති</span></dt><dd>union of a pair</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අපලොකනකම්ම</span></dt><dd>(vinaya) act by permission; act of giving notice</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඤත්තිචතුත්ථකම්ම</span></dt><dd>(vinaya) act with motion and three proclamations</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>A bhikkhu in the battle (saṅgāmāvacara), speaking in the Saṅgha, should know the ground, failure, offence, source, manner, sequence, what is done and not done, the act, the legal issue and the settlement, avoid the four wrong courses and settle the issue by the Dhamma, the Vinaya and the Teacher's instruction; §369–378 explain the ground to the settlement.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g1">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row rule" id="p368">
   <div class="gut"><a class="pn" href="#p368" aria-label="Paragraph 368">368</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">1. වොහරන්තෙන ජානිතබ්බාදි</h4><p>සඞ්ගාමාවචරෙ භික්ඛුනා සඞ්ඝෙ වොහරන්තෙන වත්ථු ජානිතබ්බං, විපත්ති ජානිතබ්බා, ආපත්ති ජානිතබ්බා, නිදානං ජානිතබ්බං, ආකාරො ජානිතබ්බො, පුබ්බාපරං ජානිතබ්බං, කතාකතං ජානිතබ්බං, කම්මං ජානිතබ්බං, අධිකරණං ජානිතබ්බං, සමථො ජානිතබ්බො, න ඡන්දාගති ගන්තබ්බා, න දොසාගති ගන්තබ්බා, න මොහාගති ගන්තබ්බා, න භයාගති ගන්තබ්බා, සඤ්ඤාපනීයෙ ඨානෙ සඤ්ඤාපෙතබ්බං, නිජ්ඣාපනීයෙ ඨානෙ නිජ්ඣාපෙතබ්බං, පෙක්ඛනීයෙ ඨානෙ පෙක්ඛිතබ්බං, පසාදනීයෙ ඨානෙ පසාදෙතබ්බං, ලද්ධපක්ඛොම්හීති පරපක්ඛො නාවජානිතබ්බො, බහුස්සුතොම්හීති අප්පස්සුතො නාවජානිතබ්බො, ථෙරතරොම්හීති නවකතරො නාවජානිතබ්බො, අසම්පත්තං න බ්‍යාහාතබ්බං, සම්පත්තං ධම්මතො විනයතො න පරිහාපෙතබ්බං, යෙන ධම්මෙන යෙන විනයෙන යෙන සත්ථුසාසනෙන තං අධිකරණං වූපසම්මති, තථා තං අධිකරණං වූපසමෙතබ්බං.</p></div>
@@ -370,6 +467,59 @@ h1,.sub{overflow-wrap:anywhere}
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p><b>සමථො ජානිතබ්බො</b>ති සත්ත සමථා ජානිතබ්බා – සම්මුඛාවිනයො ජානිතබ්බො, සතිවිනයො ජානිතබ්බො, අමූළ්හවිනයො ජානිතබ්බො, පටිඤ්ඤාතකරණං ජානිතබ්බං, යෙභුය්‍යසිකා ජානිතබ්බා, තස්සපාපියසිකා ජානිතබ්බා, තිණවත්ථාරකො ජානිතබ්බො.</p></div>
   <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>11. සමථො ජානිතබ්බො යනු: සප්තශමථයෝ දතයුතු වෙති: සම්මුඛාවිනය දතයුතු යැ. සතිවිනය දතයුතු යැ. අමූළ්හවිනය දතයුතුය. පටිඤ්ඤාතකරණ දතයුතු යැ. යෙභූය්‍යසිකා දතයුතු යැ. තස්සපාපිය්‍යසිකා දතයුතු යැ. තිණවත්‍ථාරකය දතයුතු යි.</p></div>
 </div>
+<p class="bd0"><span class="bd0-h">How one goes by a wrong course · §379–382</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g2">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g2" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">How one goes by a wrong course</strong></div>
+<h4>The main idea</h4><p class="bd-p">§379–382 explain “one should not go the wrong way through desire, hatred, delusion, fear”: for each wrong course the text asks how one going by it goes, names what moves him, and then gives the eighteen grounds on which he explains things the wrong way round (in full for desire and fear, in short for hatred and delusion), and what follows for him. A verse closes: whoever transgresses the Dhamma through desire, hatred, fear or delusion, his fame wanes like the moon in the dark fortnight.</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p379">§379</a></span><span class="bd-body"><span class="bd-t">Through desire: thinking “this is my preceptor, teacher, co-resident pupil, apprentice, one with the same preceptor, one with the same teacher, an acquaintance, a companion, or a relative”, out of sympathy for him and to protect him, one explains what is not the Dhamma as the Dhamma.</span> <span class="bd-pali" lang="pi">තස්සානුකම්පාය තස්සානුරක්ඛාය අධම්මං ධම්මොති දීපෙති</span></span></li>
+<li><span class="bd-n"><a href="#p379">§379</a></span><span class="bd-body"><span class="bd-t">The eighteen grounds, in pairs: not the Dhamma as the Dhamma and the Dhamma as not; not the Vinaya as the Vinaya and the reverse; what was not said, not spoken by the Tathāgata as said, and the reverse; what was not practised by the Tathāgata as practised, and the reverse; what was not laid down by the Tathāgata as laid down, and the reverse.</span> <span class="bd-pali" lang="pi">අභාසිතං අලපිතං තථාගතෙන භාසිතං ලපිතං තථාගතෙනාති දීපෙති</span></span></li>
+<li><span class="bd-n"><a href="#p379">§379</a></span><span class="bd-body"><span class="bd-t">And: no offence as an offence, and the reverse; a light offence as heavy, and the reverse; an offence with a remainder as one without, and the reverse; a serious (duṭṭhulla) offence as not serious, and the reverse.</span> <span class="bd-pali" lang="pi">සාවසෙසං ආපත්තිං අනවසෙසා ආපත්තීති දීපෙති</span></span></li>
+<li><span class="bd-n"><a href="#p379">§379</a></span><span class="bd-body"><span class="bd-t">Going the wrong way through desire on these eighteen grounds, one is acting for the harm and unhappiness of many, for the harm, the hurt and the suffering of gods and humans; one carries oneself about wounded and damaged, is blameworthy and censured by the wise, and makes much demerit.</span> <span class="bd-pali" lang="pi">ඛතං උපහතං අත්තානං පරිහරති</span></span></li>
+<li><span class="bd-n"><a href="#p380">§380</a></span><span class="bd-body"><span class="bd-t">Through hatred: one bears resentment, thinking he did me harm, does me harm, will do me harm; did, does, will do harm to one dear and pleasing to me (in short); did, does, will do good to one not dear (in short). By these nine grounds of resentment, resentful, angry and overcome by anger, one explains the eighteen grounds the wrong way round (in short), with the same outcome.</span> <span class="bd-pali" lang="pi">ඉමෙහි නවහි ආඝාතවත්ථූහි</span></span></li>
+<li><span class="bd-n"><a href="#p381">§381</a></span><span class="bd-body"><span class="bd-t">Through delusion: one who is lustful goes by lust, one who hates by hatred, one who is deluded by delusion, one who has grasped (a view) by view; deluded, confused, overcome by delusion, one explains the eighteen grounds the wrong way round (in short), with the same outcome.</span> <span class="bd-pali" lang="pi">පරාමට්ඨො දිට්ඨිවසෙන ගච්ඡති</span></span></li>
+<li><span class="bd-n"><a href="#p382">§382</a></span><span class="bd-body"><span class="bd-t">Through fear: thinking “this one relies on rough ground, or on thickets, or on the powerful; he is harsh and rough and will make a danger to my life or to my spiritual life”, afraid out of fear of him, one explains the eighteen grounds the wrong way round (given in full), with the same outcome.</span> <span class="bd-pali" lang="pi">ජීවිතන්තරායං වා බ්‍රහ්මචරියන්තරායං වා කරිස්සතී</span></span></li>
+<li><span class="bd-n"><a href="#p382">§382</a></span><span class="bd-body"><span class="bd-t">The verse: whoever transgresses the Dhamma through desire, hatred, fear or delusion, his fame wanes like the moon in the dark fortnight.</span> <span class="bd-pali" lang="pi">නිහීයති තස්ස යසො, කාළපක්ඛෙව</span></span></li>
+</ul>
+<h4>Side by side</h4><div class="bd-cmp" style="--n:2">
+<div class="bd-col" style="--r:5"><h5>what moves him</h5>
+<div class="bd-cell"><span class="bd-lab">desire (§379)</span><span class="bd-t">sympathy for his preceptor, teacher, pupil, friend or relative</span> <span class="bd-pali" lang="pi">තස්සානුකම්පාය</span></div>
+<div class="bd-cell"><span class="bd-lab">hatred (§380)</span><span class="bd-t">the nine grounds of resentment</span> <span class="bd-pali" lang="pi">නවහි ආඝාතවත්ථූහි</span></div>
+<div class="bd-cell"><span class="bd-lab">delusion (§381)</span><span class="bd-t">lust, hatred, delusion, view</span> <span class="bd-pali" lang="pi">රත්තො රාගවසෙන ගච්ඡති</span></div>
+<div class="bd-cell"><span class="bd-lab">fear (§382)</span><span class="bd-t">fear of one who may endanger his life or spiritual life</span> <span class="bd-pali" lang="pi">තස්ස භයා භීතො</span></div>
+</div>
+<div class="bd-col" style="--r:5"><h5>the eighteen grounds</h5>
+<div class="bd-cell"><span class="bd-lab">desire (§379)</span><span class="bd-t">in full</span></div>
+<div class="bd-cell"><span class="bd-lab">hatred (§380)</span><span class="bd-t">in short</span></div>
+<div class="bd-cell"><span class="bd-lab">delusion (§381)</span><span class="bd-t">in short</span></div>
+<div class="bd-cell"><span class="bd-lab">fear (§382)</span><span class="bd-t">in full</span></div>
+</div>
+</div>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>The question</b><span class="bd-t">How does one going the wrong way go? Asked for each of the four (§379–382).</span> <span class="bd-pali" lang="pi">කථං ඡන්දාගතිං ගච්ඡති</span></li>
+<li><b>The motive</b><span class="bd-t">Sympathy, resentment, delusion, fear.</span> <span class="bd-pali" lang="pi">ආඝාතං බන්ධති</span></li>
+<li><b>Eighteen grounds</b><span class="bd-t">He explains Dhamma, Vinaya, the Tathāgata's word, practice and rules, and offences the wrong way round.</span> <span class="bd-pali" lang="pi">ඉමෙහි අට්ඨාරසහි වත්ථූහි</span></li>
+<li><b>The outcome</b><span class="bd-t">Harm to many; himself wounded, blamed, making demerit; the waning moon of the verse (§382).</span> <span class="bd-pali" lang="pi">බහුඤ්ච අපුඤ්ඤං පසවති</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">ඉධෙකච්ච</span></dt><dd>here a certain (person)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සමානුපජ්ඣායක</span></dt><dd>someone with the same preceptor</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඤාතිසාලොහිත</span></dt><dd>family and blood relative</dd></div>
+<div><dt><span class="bd-pali" lang="pi">දීපෙති</span></dt><dd>explains; makes out</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ආචිණ්ණ</span></dt><dd>practised; done (by)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සාවසෙස</span></dt><dd>(of an offence) with a remainder; curable</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අනවසෙස</span></dt><dd>(of an offence) without remainder; incurable</dd></div>
+<div><dt><span class="bd-pali" lang="pi">දුට්ඨුල්ල</span></dt><dd>(of an offence) serious; heavy</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ආඝාතවත්ථු</span></dt><dd>ground for resentment</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පරාමට්ඨ</span></dt><dd>grasped tightly; clung to</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ගහනනිස්සිත</span></dt><dd>relying on thickets</dd></div>
+<div><dt><span class="bd-pali" lang="pi">බ්‍රහ්මචරියන්තරාය</span></dt><dd>danger to one's spiritual life</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සානුවජ්ජ</span></dt><dd>blameworthy (to)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">නිහීයති</span></dt><dd>declines; wanes</dd></div>
+<div><dt><span class="bd-pali" lang="pi">කාළපක්ඛ</span></dt><dd>dark fortnight; waning moon</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>Going the wrong way through desire, hatred, delusion or fear, one explains eighteen things the wrong way round, to the harm of many and of oneself; whoever transgresses the Dhamma so, his fame wanes like the moon in the dark fortnight.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g2">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row rule" id="p379">
   <div class="gut"><a class="pn" href="#p379" aria-label="Paragraph 379">379</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">2. අගතිඅගන්තබ්බො</h4><p><b>න ඡන්දාගති ගන්තබ්බා</b>ති ඡන්දාගතිං ගච්ඡන්තො කථං ඡන්දාගතිං ගච්ඡති? ඉධෙකච්චො – ‘‘අයං මෙ උපජ්ඣායො වා ආචරියො වා සද්ධිවිහාරිකො වා අන්තෙවාසිකො වා සමානුපජ්ඣායකො වා සමානාචරියකො වා සන්දිට්ඨො වා සම්භත්තො වා ඤාතිසාලොහිතො වා’’ති, තස්සානුකම්පාය තස්සානුරක්ඛාය අධම්මං ධම්මොති දීපෙති, ධම්මං අධම්මොති දීපෙති, අවිනයං විනයොති දීපෙති, විනයං අවිනයොති දීපෙති, අභාසිතං අලපිතං තථාගතෙන භාසිතං ලපිතං තථාගතෙනාති දීපෙති, භාසිතං ලපිතං තථාගතෙන අභාසිතං අලපිතං තථාගතෙනාති දීපෙති, අනාචිණ්ණං තථාගතෙන ආචිණ්ණං තථාගතෙනාති දීපෙති, ආචිණ්ණං තථාගතෙන අනාචිණ්ණං තථාගතෙනාති දීපෙති, අපඤ්ඤත්තං තථාගතෙන පඤ්ඤත්තං තථාගතෙනාති දීපෙති, පඤ්ඤත්තං තථාගතෙන අපඤ්ඤත්තං තථාගතෙනාති දීපෙති, අනාපත්තිං ආපත්තීති දීපෙති, ආපත්තිං අනාපත්තීති දීපෙති, ලහුකං ආපත්තිං ගරුකා ආපත්තීති දීපෙති, ගරුකං ආපත්තිං ලහුකා ආපත්තීති දීපෙති, සාවසෙසං ආපත්තිං අනවසෙසා ආපත්තීති දීපෙති, අනවසෙසං ආපත්තිං සාවසෙසා ආපත්තීති දීපෙති, දුට්ඨුල්ලං ආපත්තිං අදුට්ඨුල්ලා ආපත්තීති දීපෙති, අදුට්ඨුල්ලං ආපත්තිං දුට්ඨුල්ලා ආපත්තීති දීපෙති. ඉමෙහි අට්ඨාරසහි වත්ථූහි ඡන්දාගතිං ගච්ඡන්තො බහුජනාහිතාය පටිපන්නො හොති බහුජනාසුඛාය බහුනො ජනස්ස අනත්ථාය අහිතාය දුක්ඛාය දෙවමනුස්සානං. ඉමෙහි අට්ඨාරසහි වත්ථූහි ඡන්දාගතිං ගච්ඡන්තො ඛතං උපහතං අත්තානං පරිහරති, සාවජ්ජො ච හොති සානුවජ්ජො ච විඤ්ඤූනං, බහුඤ්ච අපුඤ්ඤං පසවති. ඡන්දාගතිං ගච්ඡන්තො එවං ඡන්දාගතිං ගච්ඡති.</p></div>
@@ -390,6 +540,44 @@ h1,.sub{overflow-wrap:anywhere}
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p><b>න භයාගති ගන්තබ්බා</b>ති භයාගතිං ගච්ඡන්තො කථං භයාගතිං ගච්ඡති? ඉධෙකච්චො – ‘‘අයං විසමනිස්සිතො වා ගහනනිස්සිතො වා බලවනිස්සිතො වා කක්ඛළො ඵරුසො ජීවිතන්තරායං වා බ්‍රහ්මචරියන්තරායං වා කරිස්සතී’’ති, තස්ස භයා භීතො අධම්මං ධම්මොති දීපෙති, ධම්මං අධම්මොති දීපෙති, අවිනයං විනයොති දීපෙති, විනයං අවිනයොති දීපෙති, අභාසිතං අලපිතං තථාගතෙන භාසිතං ලපිතං තථාගතෙනාති දීපෙති, භාසිතං ලපිතං තථාගතෙන අභාසිතං අලපිතං තථාගතෙනාති දීපෙති, අනාචිණ්ණං තථාගතෙන ආචිණ්ණං තථාගතෙනාති දීපෙති, ආචිණ්ණං තථාගතෙන අනාචිණ්ණං තථාගතෙනාති දීපෙති, අපඤ්ඤත්තං තථාගතෙන පඤ්ඤත්තං තථාගතෙනාති දීපෙති, පඤ්ඤත්තං තථාගතෙන අපඤ්ඤත්තං තථාගතෙනාති දීපෙති, අනාපත්තිං ආපත්තීති දීපෙති, ආපත්තිං අනාපත්තීති දීපෙති, ලහුකං ආපත්තිං ගරුකා ආපත්තීති දීපෙති, ගරුකං ආපත්තිං ලහුකා ආපත්තීති දීපෙති, සාවසෙසං ආපත්තිං අනවසෙසා ආපත්තීති දීපෙති, අනවසෙසං ආපත්තිං සාවසෙසා ආපත්තීති දීපෙති, දුට්ඨුල්ලං ආපත්තිං අදුට්ඨුල්ලා ආපත්තීති දීපෙති, අදුට්ඨුල්ලං ආපත්තිං දුට්ඨුල්ලා ආපත්තීති දීපෙති. ඉමෙහි අට්ඨාරසහි වත්ථූහි භයාගතිං ගච්ඡන්තො බහුජනාහිතාය පටිපන්නො හොති බහුජනාසුඛාය බහුනො ජනස්ස අනත්ථාය අහිතාය දුක්ඛාය දෙවමනුස්සානං. ඉමෙහි අට්ඨාරසහි වත්ථූහි භයාගතිං ගච්ඡන්තො ඛතං උපහතං අත්තානං පරිහරති, සාවජ්ජො ච හොති සානුවජ්ජො ච විඤ්ඤූනං, බහුඤ්ච අපුඤ්ඤං පසවති. භයාගතිං ගච්ඡන්තො එවං භයාගතිං ගච්ඡති.</p><p class="g gs">ඡන්දා දොසා භයා මොහා, යො ධම්මං අතිවත්තති;</p><p class="g">නිහීයති තස්ස යසො, කාළපක්ඛෙව චන්දිමාති.</p></div>
   <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>15. “න භයාගති ගත්තබ්බා” යනු: බියෙන් අගතියට යන්නේ කෙසේ බියෙන් අගතියට යේ ද යත්: මෙ සස්නෙහි ඇතැම් මහණෙක් මේ තෙමේ විෂම වූ කාය කර්‍මාදියෙන් යුක්ත යැ යි හෝ (අන්තග්‍රාහික මිථ්‍යා දෘෂ්ටි සඞ්ඛ්‍යාත) ගහණයන් ඇසුරු කරණ ලදැ යි හෝ බලවතුන් ඇසුරුකරණ ලදැ යි හෝ කර්‍කශ රළු වූයේ ජීවිතයට උවදුරක් හෝ බඹසරට උවදුරක් හෝ කරන්නේ යැ යි හෝ ඔහු කෙරෙන් බියපත් වූයේ අධර්‍මය ධර්‍ම යැ යි දක්වා ද, ධර්‍මය අධර්‍ම යැ යි දක්වා ද, අවිනය විනයැ යි දක්වා ද, විනය අවිනයැ යි දක්වා ද, තථාගතයන් විසින් නො වදාරණ ලද්ද ප්‍රකාශ නො කරණ ලද්ද තථාගතයන් විසින් වදාරණ ලදැ යි ප්‍රකාශ කරණ ලදැ යි දක්වා ද, තථාගතයන් විසින් වදාරණ ලද්ද ප්‍රකාශ කරණ ලද්ද තථාගතයන් විසින් නො වදාරණ ලදැ යි ප්‍රකාශ නො කරණ ලදැ යි දක්වා ද, තථාගතයන් විසින් පුරුදු නො කරණ ලද්ද තථාගතයන් විසින් පුරුදු කරණ ලදැ යි දක්වාද, තථාගතයන් විසින් පුරුදු කරණ ලද්ද තථාගතයන් විසින් පුරුදු නො කරණ ලදැ යි දක්වා ද, තථාගතයන් විසින් නො පණවන ලද්ද තථාගතයන් විසින් පණවන ලදැ යි දක්වා ද, තථාගතයන් විසින් පණවන ලද්ද තථාගතයන් විසින් නො පණවන ලදැ යි දක්වා ද, නො ඇවැත ඇවැතැයි දක්වා ද, ඇවැත නොඇවැතැ යි දක්වා ද, ලුහු ඇවැත ගරු ඇවැතැ යි දක්වා ද, ගරු ඇවැත ලුහු ඇවැතැයි දක්වා ද, සාවසේස ඇවැත අනවසේස ඇවැතැ යි දක්වා ද, අනවසේස ඇවැත සාවසේස ඇවැතැ යි දක්වා ද, තුළුල් ඇවැත නො තුළුල් ඇවැතැ යි දක්වා ද, නො තුළුල් ඇවැත තුළුල් ඇවැතැ යි දක්වා ද, මේ අටළොස් කරුණෙන් බියෙන් අගතියට යන්නේ බොහෝ දෙනාට අහිත පිණිස බොහෝ දෙනාට නො සුව පිණිස බොහෝ දෙනාට අනර්‍ත්‍ථ පිණිස දෙවිමිනිසුන්ට අහිත පිණිස දුක් පිණිස පිළිපන්නේ වෙයි. මේ අටළොස් කරුණෙන් බියෙන් අගතියට යන්නේ සාරා දැමූ කුසල්මුල් ඇති වැ නසන ලදැ තමා පරිහරණය කෙරෙයි. වරද සහිත වූයේ ද වෙයි. නුවණැත්තන් විසින් චෝදනා කටයුතු ද වෙයි. බොහෝ අකුසල් ද රැස් කෙරෙයි. බියෙන් අගතියට යන්නේ මෙසේ බියෙන් අගතියට යේ.</p><p>16. යමෙක් ඡන්‍දයෙන් හෝ ද්වේෂයෙන් හෝ බියෙන් හෝ මෝහයෙන් හෝ ධර්‍මය ඉක්මවා ද, ඔහුගේ කීර්තිය කෘෂ්ණපක්‍ෂයෙහි චන්‍ද්‍රයා මෙන් වෙසෙසින් පිරිහේ.</p></div>
 </div>
+<p class="bd0"><span class="bd0-h">How one does not go by a wrong course, and what can be made clear · §383–390</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g3">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g3" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">How one does not go by a wrong course, and what can be made clear</strong></div>
+<h4>The main idea</h4><p class="bd-p">§383–386 ask how one does not go the wrong way through desire, hatred, delusion and fear, and answer with the same grounds explained the right way round: not the Dhamma as not the Dhamma, the Dhamma as the Dhamma, and so on (in full for desire and fear, in short for hatred and delusion). A verse closes: whoever does not transgress the Dhamma through desire, hatred, fear or delusion, his fame grows like the moon in the bright fortnight. §387–390 then ask how one convinces, persuades, considers and inspires confidence where each is proper, and answer, in short, with the same grounds explained the right way round.</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p383">§383</a></span><span class="bd-body"><span class="bd-t">How does one not go the wrong way through desire? Explaining what is not the Dhamma as not the Dhamma, the Dhamma as the Dhamma, not the Vinaya as not the Vinaya, the Vinaya as the Vinaya, one does not go the wrong way through desire.</span> <span class="bd-pali" lang="pi">අධම්මං අධම්මොති දීපෙන්තො න ඡන්දාගතිං ගච්ඡති</span></span></li>
+<li><span class="bd-n"><a href="#p383">§383</a></span><span class="bd-body"><span class="bd-t">Likewise for what the Tathāgata said and did not say, practised and did not practise, laid down and did not lay down, each explained as it is.</span> <span class="bd-pali" lang="pi">භාසිතං ලපිතං තථාගතෙන භාසිතං ලපිතං තථාගතෙනාති දීපෙන්තො</span></span></li>
+<li><span class="bd-n"><a href="#p383">§383</a></span><span class="bd-body"><span class="bd-t">And for offences: no offence as no offence, an offence as an offence, light as light, heavy as heavy, with a remainder as with a remainder, without as without, serious (duṭṭhulla) as serious, not serious as not serious.</span> <span class="bd-pali" lang="pi">ගරුකං ආපත්තිං ගරුකා ආපත්තීති දීපෙන්තො</span></span></li>
+<li><span class="bd-n"><a href="#p384">§384</a>–385</span><span class="bd-body"><span class="bd-t">Not going the wrong way through hatred and through delusion is answered the same way, the middle in short.</span> <span class="bd-pali" lang="pi">එවං න දොසාගතිං ගච්ඡති</span></span></li>
+<li><span class="bd-n"><a href="#p386">§386</a></span><span class="bd-body"><span class="bd-t">Not going the wrong way through fear is answered with the grounds in full.</span> <span class="bd-pali" lang="pi">එවං න භයාගතිං ගච්ඡති</span></span></li>
+<li><span class="bd-n"><a href="#p386">§386</a></span><span class="bd-body"><span class="bd-t">The verse: whoever does not transgress the Dhamma through desire, hatred, fear or delusion, his fame grows like the moon in the bright fortnight.</span> <span class="bd-pali" lang="pi">ආපූරති තස්ස යසො, සුක්කපක්ඛෙව</span></span></li>
+<li><span class="bd-n"><a href="#p387">§387</a></span><span class="bd-body"><span class="bd-t">How does one convince where convincing is proper? By explaining what is not the Dhamma as not the Dhamma, the Dhamma as the Dhamma, and so on (in short), up to the not serious offence as not serious.</span> <span class="bd-pali" lang="pi">දීපෙන්තො සඤ්ඤාපනීයෙ ඨානෙ සඤ්ඤාපෙති</span></span></li>
+<li><span class="bd-n"><a href="#p388">§388</a></span><span class="bd-body"><span class="bd-t">Persuading where persuading is proper is answered the same way, in short.</span> <span class="bd-pali" lang="pi">එවං නිජ්ඣාපනීයෙ ඨානෙ නිජ්ඣාපෙති</span></span></li>
+<li><span class="bd-n"><a href="#p389">§389</a></span><span class="bd-body"><span class="bd-t">Considering where considering is proper, the same, in short.</span> <span class="bd-pali" lang="pi">එවං පෙක්ඛනීයෙ ඨානෙ පෙක්ඛති</span></span></li>
+<li><span class="bd-n"><a href="#p390">§390</a></span><span class="bd-body"><span class="bd-t">Inspiring confidence where that is proper, the same, in short.</span> <span class="bd-pali" lang="pi">එවං පසාදනීයෙ ඨානෙ පසාදෙති</span></span></li>
+</ul>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>Not desire</b><span class="bd-t">The grounds explained as they are (§383).</span> <span class="bd-pali" lang="pi">කථං න ඡන්දාගතිං ගච්ඡති</span></li>
+<li><b>Not hatred, delusion, fear</b><span class="bd-t">The same answer (§384–386).</span> <span class="bd-pali" lang="pi">එවං න මොහාගතිං ගච්ඡති</span></li>
+<li><b>The verse</b><span class="bd-t">His fame grows like the waxing moon (§386).</span> <span class="bd-pali" lang="pi">යො ධම්මං නාතිවත්තති</span></li>
+<li><b>Four proper places</b><span class="bd-t">Convincing, persuading, considering, inspiring confidence, each by the same right explanation (§387–390).</span> <span class="bd-pali" lang="pi">කථං සඤ්ඤාපනීයෙ ඨානෙ සඤ්ඤාපෙති</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">දීපෙන්ත</span></dt><dd>explaining; making clear</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අභාසිත</span></dt><dd>not said; not spoken (by)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ලපිත</span></dt><dd>spoken; uttered (by)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අනාචිණ්ණ</span></dt><dd>not practised; not done (by)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අපඤ්ඤත්ත</span></dt><dd>not laid down</dd></div>
+<div><dt><span class="bd-pali" lang="pi">නාතිවත්තති</span></dt><dd>does not overstep; does not go beyond</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ආපූරති</span></dt><dd>increases; fills up</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සුක්කපක්ඛ</span></dt><dd>bright fortnight; waxing moon</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සඤ්ඤාපෙති</span></dt><dd>convinces; persuades</dd></div>
+<div><dt><span class="bd-pali" lang="pi">නිජ්ඣාපෙති</span></dt><dd>persuades; convinces</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පෙක්ඛති</span></dt><dd>considers; looks (at)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පසාදෙති</span></dt><dd>inspires confidence; wins over</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>One does not go the wrong way through desire, hatred, delusion or fear by explaining the grounds as they are, and so one's fame grows like the waxing moon; by the same right explanation one convinces, persuades, considers and inspires confidence where each is proper.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g3">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row rule" id="p383">
   <div class="gut"><a class="pn" href="#p383" aria-label="Paragraph 383">383</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">3. අගතිඅගමනං</h4><p><b>කථං</b> <b>න ඡන්දාගතිං ගච්ඡති</b>? අධම්මං අධම්මොති දීපෙන්තො න ඡන්දාගතිං ගච්ඡති, ධම්මං ධම්මොති දීපෙන්තො න ඡන්දාගතිං ගච්ඡති, අවිනයං අවිනයොති දීපෙන්තො න ඡන්දාගතිං ගච්ඡති, විනයං විනයොති දීපෙන්තො න ඡන්දාගතිං ගච්ඡති, අභාසිතං අලපිතං තථාගතෙන අභාසිතං අලපිතං තථාගතෙනාති දීපෙන්තො න ඡන්දාගතිං ගච්ඡති, භාසිතං ලපිතං තථාගතෙන භාසිතං ලපිතං තථාගතෙනාති දීපෙන්තො න ඡන්දාගතිං ගච්ඡති, අනාචිණ්ණං තථාගතෙන අනාචිණ්ණං තථාගතෙනාති දීපෙන්තො න ඡන්දාගතිං ගච්ඡති, ආචිණ්ණං තථාගතෙන ආචිණ්ණං තථාගතෙනාති දීපෙන්තො න ඡන්දාගතිං ගච්ඡති, අපඤ්ඤත්තං තථාගතෙන අපඤ්ඤත්තං තථාගතෙනාති දීපෙන්තො න ඡන්දාගතිං ගච්ඡති, පඤ්ඤත්තං තථාගතෙන පඤ්ඤත්තං තථාගතෙනාති දීපෙන්තො න ඡන්දාගතිං ගච්ඡති, අනාපත්තිං අනාපත්තීති දීපෙන්තො න ඡන්දාගතිං ගච්ඡති, ආපත්තිං ආපත්තීති දීපෙන්තො න ඡන්දාගතිං ගච්ඡති, ලහුකං ආපත්තිං ලහුකා ආපත්තීති දීපෙන්තො න ඡන්දාගතිං ගච්ඡති, ගරුකං ආපත්තිං ගරුකා ආපත්තීති දීපෙන්තො න ඡන්දාගතිං ගච්ඡති, සාවසෙසං ආපත්තිං සාවසෙසා ආපත්තීති දීපෙන්තො න ඡන්දාගතිං ගච්ඡති, අනවසෙසං ආපත්තිං අනවසෙසා ආපත්තීති දීපෙන්තො න ඡන්දාගතිං ගච්ඡති, දුට්ඨුල්ලං ආපත්තිං දුට්ඨුල්ලා ආපත්තීති දීපෙන්තො න ඡන්දාගතිං ගච්ඡති, අදුට්ඨුල්ලං ආපත්තිං අදුට්ඨුල්ලා ආපත්තීති දීපෙන්තො න ඡන්දාගතිං ගච්ඡති. එවං න ඡන්දාගතිං ගච්ඡති.</p></div>
@@ -430,6 +618,66 @@ h1,.sub{overflow-wrap:anywhere}
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><p><b>කථං පසාදනීයෙ ඨානෙ පසාදෙති</b>? අධම්මං අධම්මොති දීපෙන්තො පසාදනීයෙ ඨානෙ පසාදෙති, ධම්මං ධම්මොති දීපෙන්තො පසාදනීයෙ ඨානෙ පසාදෙති…පෙ… දුට්ඨුල්ලං ආපත්තිං දුට්ඨුල්ලා ආපත්තීති දීපෙන්තො පසාදනීයෙ ඨානෙ පසාදෙති, අදුට්ඨුල්ලං ආපත්තිං අදුට්ඨුල්ලා ආපත්තීති දීපෙන්තො පසාදනීයෙ ඨානෙ පසාදෙති. එවං පසාදනීයෙ ඨානෙ පසාදෙති.</p></div>
   <div class="pane bjt"><span class="lang">සිංහල · බුද්ධ ජයන්ති</span><p>25. කිසෙයින් පැහැදවිය යුතු තන්හි පහදවා ද යත්; අධර්‍මය අධර්‍ම යැ යි දක්වන්නේ පැහැදවිය යුතු තන්හි පහදවයි. ධර්‍මය ධර්‍ම යැ යි ... තුළුල් ඇවැත තුළුල් ඇවැතැ යි දක්වන්නේ පැහැදවිය යුතු තන්හි පහදවයි. නො තුළුල් ඇවැත නො තුළුල් ඇවැතැ යි දක්වන්නේ පැහැදවිය යුතු තන්හි පහදවයි. මෙසෙයින් පැහැදවිය යුතු තන්හි පහදවයි.</p></div>
 </div>
+<p class="bd0"><span class="bd0-h">Disregarding the other side, the questioning, and the kinds of question · §391–402</span> <span class="ourdiv" title="Our division of the text, each part with its study guide.">our division</span><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g4">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g4" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">Disregarding the other side, the questioning, and the kinds of question</strong></div>
+<h4>The main idea</h4><p class="bd-p">§391–393 ask how one looks down on the other side, on one of little learning and on one more junior, and §394–395 explain the rest of §368's list. §396 gives the investigator's questioning of the accuser who has suspended a bhikkhu's pavāraṇā: on which failure, then by what was seen, heard or suspected, each pressed with what, how, when and where. §397 holds verses on what is seen, heard and sensed; §398–402 explain the questions “what did you see, how, when, where?”, each by the kinds of question it holds.</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p391">§391</a></span><span class="bd-body"><span class="bd-t">Looking down on the other side: one has gained a side, a following, is backed and has relatives; thinking the other has none of these, looking down on him, he explains what is not the Dhamma as the Dhamma and so on (in short).</span> <span class="bd-pali" lang="pi">ලද්ධපක්ඛො හොති ලද්ධපරිවාරො පක්ඛවා ඤාතිමා</span></span></li>
+<li><span class="bd-n"><a href="#p392">§392</a></span><span class="bd-body"><span class="bd-t">Looking down on one of little learning: one is learned, remembers and has stored up what he has learned; thinking the other has little learning, little tradition and retains little, he explains the grounds the wrong way round (in short).</span> <span class="bd-pali" lang="pi">බහුස්සුතො හොති සුතධරො සුතසන්නිචයො</span></span></li>
+<li><span class="bd-n"><a href="#p393">§393</a></span><span class="bd-body"><span class="bd-t">Looking down on one more junior: one is an elder, of long standing, long gone forth; thinking the other is junior, little known, not well versed, and “what he says will not be done”, he explains the grounds the wrong way round (in short).</span> <span class="bd-pali" lang="pi">ථෙරො හොති රත්තඤ්ඤූ චිරපබ්බජිතො</span></span></li>
+<li><span class="bd-n"><a href="#p394">§394</a></span><span class="bd-body"><span class="bd-t">What has not come up is not to be spoken of: a burden (bhāra) not brought in is not to be brought in. What has come up is not to be let fall away: the matter for which the Saṅgha has gathered is not to be let fall away from the Dhamma and the Vinaya.</span> <span class="bd-pali" lang="pi">අනොතිණ්ණං භාරං</span></span></li>
+<li><span class="bd-n"><a href="#p395">§395</a></span><span class="bd-body"><span class="bd-t">By the Dhamma: by the true ground; by the Vinaya: having accused and reminded; by the Teacher's instruction: by completeness of the motion and completeness of the proclamation.</span> <span class="bd-pali" lang="pi">ඤත්තිසම්පදාය අනුස්සාවනසම්පදාය</span></span></li>
+<li><span class="bd-n"><a href="#p396">§396</a></span><span class="bd-body"><span class="bd-t">The investigator asks the accuser on what he has suspended this bhikkhu's pavāraṇā: failure in virtue, in conduct or in view; whether he knows these, and what they are. The answer: four pārājikas and thirteen saṅghādisesas, failure in virtue; thullaccaya, pācittiya, pāṭidesanīya, dukkaṭa, dubbhāsita, failure in conduct; wrong view and extreme view, failure in view.</span> <span class="bd-pali" lang="pi">චත්තාරි පාරාජිකානි තෙරස සඞ්ඝාදිසෙසා – අයං සීලවිපත්ති</span></span></li>
+<li><span class="bd-n"><a href="#p396">§396</a></span><span class="bd-body"><span class="bd-t">Then: did he suspend it by what was seen, heard or by suspicion? If seen: what, how, when, where did you see; was he seen committing a pārājika, a saṅghādisesa, and so on to a dubbhāsita; where were you, where was he, what were you doing, what was he doing?</span> <span class="bd-pali" lang="pi">කිං තෙ දිට්ඨං, කින්ති තෙ දිට්ඨං, කදා තෙ දිට්ඨං, කත්ථ තෙ දිට්ඨං</span></span></li>
+<li><span class="bd-n"><a href="#p396">§396</a></span><span class="bd-body"><span class="bd-t">If not seen but heard: what, how, when, where; that he committed which offence; heard from a bhikkhu, bhikkhunī, sikkhamānā, sāmaṇera, sāmaṇerī, male or female lay follower, kings, kings' ministers, sectarians or sectarians' disciples? If by suspicion: the same questions, and suspected having heard from whom.</span> <span class="bd-pali" lang="pi">අපි ච පරිසඞ්කාය පවාරණං ඨපෙමී</span></span></li>
+<li><span class="bd-n"><a href="#p397">§397</a></span><span class="bd-body"><span class="bd-t">Verses on what is seen, heard and sensed (muta): what is seen agrees and tallies with what is seen, and so for the heard and the sensed; “diṭṭhaṃ paṭicca na upeti, asuddhaparisaṅkito”; with that person, on his acknowledgment, the pavāraṇā is to be done.</span> <span class="bd-pali" lang="pi">සො පුග්ගලො පටිඤ්ඤාය, කාතබ්බා තෙන පවාරණා</span></span></li>
+<li><span class="bd-n"><a href="#p398">§398</a></span><span class="bd-body"><span class="bd-t">Which questions are “what, how, when, where did you see?”</span> <span class="bd-pali" lang="pi">කිං තෙ දිට්ඨන්ති කතමා පුච්ඡා</span></span></li>
+<li><span class="bd-n"><a href="#p399">§399</a></span><span class="bd-body"><span class="bd-t">“What did you see”: the question on the ground (of the eight pārājikas and the other classes), on the failure (in virtue, conduct, view, livelihood), on the offence (pārājika to dubbhāsita) and on misconduct (the union of a pair).</span> <span class="bd-pali" lang="pi">වත්ථුපුච්ඡා, විපත්තිපුච්ඡා, ආපත්තිපුච්ඡා, අජ්ඣාචාරපුච්ඡා</span></span></li>
+<li><span class="bd-n"><a href="#p400">§400</a></span><span class="bd-body"><span class="bd-t">“How did you see”: the question on the mark (tall or short, dark or fair), on the posture (walking, standing, sitting, lying down), on the manner (in a householder's, a sectarian's or a renunciant's guise) and on the vippakāra, which the text answers as the posture: walking, standing, sitting, lying down.</span> <span class="bd-pali" lang="pi">ලිඞ්ගපුච්ඡා, ඉරියාපථපුච්ඡා, ආකාරපුච්ඡා, විප්පකාරපුච්ඡා</span></span></li>
+<li><span class="bd-n"><a href="#p401">§401</a></span><span class="bd-body"><span class="bd-t">“When did you see”: the question on the time and on the occasion (morning, midday, evening), on the day (before or after the meal, at night or by day, in the dark or bright fortnight) and on the season (winter, summer, rains).</span> <span class="bd-pali" lang="pi">කාලපුච්ඡා, සමයපුච්ඡා, දිවසපුච්ඡා, උතුපුච්ඡා</span></span></li>
+<li><span class="bd-n"><a href="#p402">§402</a></span><span class="bd-body"><span class="bd-t">“Where did you see”: the question on the spot (bhūmi, pathavī, dharaṇī, jagatī: words for the ground or earth), on the ground (ground, earth, mountain, rock, palace), on the space and on the region (east, west, north or south).</span> <span class="bd-pali" lang="pi">ඨානපුච්ඡා, භූමිපුච්ඡා, ඔකාසපුච්ඡා, පදෙසපුච්ඡා</span></span></li>
+</ul>
+<h4>Side by side</h4><div class="bd-cmp" style="--n:2">
+<div class="bd-col" style="--r:5"><h5>the kinds of question</h5>
+<div class="bd-cell"><span class="bd-lab">what? (§399)</span><span class="bd-t">ground, failure, offence, misconduct</span> <span class="bd-pali" lang="pi">වත්ථුපුච්ඡා, විපත්තිපුච්ඡා</span></div>
+<div class="bd-cell"><span class="bd-lab">how? (§400)</span><span class="bd-t">mark, posture, manner, vippakāra</span> <span class="bd-pali" lang="pi">ලිඞ්ගපුච්ඡා, ඉරියාපථපුච්ඡා</span></div>
+<div class="bd-cell"><span class="bd-lab">when? (§401)</span><span class="bd-t">time, occasion, day, season</span> <span class="bd-pali" lang="pi">කාලපුච්ඡා, සමයපුච්ඡා</span></div>
+<div class="bd-cell"><span class="bd-lab">where? (§402)</span><span class="bd-t">spot, ground, space, region</span> <span class="bd-pali" lang="pi">ඨානපුච්ඡා, භූමිපුච්ඡා</span></div>
+</div>
+<div class="bd-col" style="--r:5"><h5>first kind answered by</h5>
+<div class="bd-cell"><span class="bd-lab">what? (§399)</span><span class="bd-t">the ground of the eight pārājikas and the other classes</span> <span class="bd-pali" lang="pi">අට්ඨපාරාජිකානං වත්ථුපුච්ඡා</span></div>
+<div class="bd-cell"><span class="bd-lab">how? (§400)</span><span class="bd-t">tall or short, dark or fair</span> <span class="bd-pali" lang="pi">දීඝං වා රස්සං වා</span></div>
+<div class="bd-cell"><span class="bd-lab">when? (§401)</span><span class="bd-t">morning, midday or evening</span> <span class="bd-pali" lang="pi">පුබ්බණ්හකාලෙ වා මජ්ඣන්හිකකාලෙ වා</span></div>
+<div class="bd-cell"><span class="bd-lab">where? (§402)</span><span class="bd-t">on the ground or the earth</span> <span class="bd-pali" lang="pi">භූමියා වා පථවියා වා</span></div>
+</div>
+</div>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>Looking down</b><span class="bd-t">On the other side, the less learned, the more junior (§391–393).</span> <span class="bd-pali" lang="pi">පරපක්ඛං අවජානාති</span></li>
+<li><b>The rest of the list</b><span class="bd-t">What has and has not come up; Dhamma, Vinaya, Teacher's instruction explained (§394–395).</span> <span class="bd-pali" lang="pi">භූතෙන වත්ථුනා</span></li>
+<li><b>The investigator</b><span class="bd-t">Questions to the accuser: failure, then seen, heard, suspected (§396).</span> <span class="bd-pali" lang="pi">අනුවිජ්ජකෙන චොදකො පුච්ඡිතබ්බො</span></li>
+<li><b>Verses</b><span class="bd-t">Seen, heard, sensed; the pavāraṇā on acknowledgment (§397).</span> <span class="bd-pali" lang="pi">කාතබ්බා තෙන පවාරණා</span></li>
+<li><b>Kinds of question</b><span class="bd-t">What, how, when, where: the kinds of each (§398–402).</span> <span class="bd-pali" lang="pi">කත්ථ තෙ දිට්ඨන්ති</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">අවජානාති</span></dt><dd>looks down (on); despises</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සුතධර</span></dt><dd>who remembers what he has learned</dd></div>
+<div><dt><span class="bd-pali" lang="pi">රත්තඤ්ඤූ</span></dt><dd>of long standing; experienced</dd></div>
+<div><dt><span class="bd-pali" lang="pi">චිරපබ්බජිත</span></dt><dd>gone forth long ago</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අප්පකතඤ්ඤූ</span></dt><dd>not well versed</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අනොතිණ්ණ</span></dt><dd>not entered; not under consideration</dd></div>
+<div><dt><span class="bd-pali" lang="pi">ඔතාරෙතබ්බ</span></dt><dd>should be gone into</dd></div>
+<div><dt><span class="bd-pali" lang="pi">යංඅත්ථාය</span></dt><dd>for which purpose</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අනුවිජ්ජක</span></dt><dd>examiner; investigator</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අන්තග්ගාහිකාදිට්ඨි</span></dt><dd>extreme view</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පරිසඞ්කා</span></dt><dd>suspicion</dd></div>
+<div><dt><span class="bd-pali" lang="pi">තිත්ථියසාවක</span></dt><dd>disciple of another religious teacher</dd></div>
+<div><dt><span class="bd-pali" lang="pi">මුත</span></dt><dd>what is sensed</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පුච්ඡා</span></dt><dd>question</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පදෙස</span></dt><dd>place; region</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>One must not look down on the other side, the less learned or the junior; the investigator questions the accuser on the failure and on what was seen, heard or suspected, by the questions what, how, when and where, each with its kinds.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g4">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row rule" id="p391">
   <div class="gut"><a class="pn" href="#p391" aria-label="Paragraph 391">391</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">5. පරපක්ඛාදිඅවජානනං</h4><p><b>කථං ලද්ධපක්ඛොම්හීති පරපක්ඛං අවජානාති</b>? ඉධෙකච්චො ලද්ධපක්ඛො හොති ලද්ධපරිවාරො පක්ඛවා ඤාතිමා. ‘‘අයං අලද්ධපක්ඛො අලද්ධපරිවාරො න පක්ඛවා න ඤාතිමා’’ති තස්ස අවජානන්තො අධම්මං ධම්මොති දීපෙති, ධම්මං අධම්මොති දීපෙති…පෙ… දුට්ඨුල්ලං ආපත්තිං අදුට්ඨුල්ලා ආපත්තීති දීපෙති, අදුට්ඨුල්ලං ආපත්තිං දුට්ඨුල්ලා ආපත්තීති දීපෙති. එවං ලද්ධපක්ඛොම්හීති පරපක්ඛං අවජානාති.</p></div>
@@ -549,6 +797,30 @@ h1,.sub{overflow-wrap:anywhere}
     var id=location.hash.slice(1);if(!id)return;var el=document.getElementById(id);
     if(el&&el.classList.contains("anc")){var r=el.closest(".row");if(r)r.classList.add("hit");}}
   window.addEventListener("hashchange",hit);hit();
+})();
+</script>
+<script>
+(function(){
+  var K="kn-bd-shown",chips=document.querySelectorAll(".bd-chip"),tog=document.getElementById("bd-toggle");
+  function panel(b){return document.getElementById(b.getAttribute("aria-controls"));}
+  function open(b,on){var s=panel(b);if(!s)return;b.setAttribute("aria-expanded",String(on));s.hidden=!on;}
+  chips.forEach(function(b){open(b,false);b.addEventListener("click",function(){open(b,b.getAttribute("aria-expanded")!=="true");});});
+  document.querySelectorAll(".bd-close").forEach(function(c){c.addEventListener("click",function(){
+    var id=c.getAttribute("aria-controls");chips.forEach(function(b){if(b.getAttribute("aria-controls")===id){open(b,false);b.focus();}});});});
+  if(tog){
+    function set(on){document.body.classList.toggle("bd-off",!on);tog.setAttribute("data-on",String(on));
+      tog.textContent=on?"Hide English guides":"Show English guides";if(!on)chips.forEach(function(b){open(b,false);});}
+    var v=true;try{v=localStorage.getItem(K)!=="0";}catch(e){}
+    set(v);
+    tog.addEventListener("click",function(){var on=tog.getAttribute("data-on")!=="true";set(on);try{localStorage.setItem(K,on?"1":"0");}catch(e){}});
+  }
+  /* key words wider than the word column put their meaning on the next line, in the meanings column; measured when a
+     panel opens, when the fonts arrive and when the window changes size */
+  var gl=document.querySelectorAll(".bd-gloss dt");
+  function fit(dt){var m=parseFloat(getComputedStyle(dt).minWidth)||0,w=dt.getBoundingClientRect().width;
+    if(w>0)dt.parentNode.classList.toggle("wrap",w>m+1);}
+  if(window.ResizeObserver){var ro=new ResizeObserver(function(es){es.forEach(function(e){fit(e.target);});});
+    gl.forEach(function(d){ro.observe(d);});}else gl.forEach(fit);
 })();
 </script>
 <script id="ux-nav-js">

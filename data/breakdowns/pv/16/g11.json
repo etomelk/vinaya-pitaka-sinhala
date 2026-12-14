@@ -1,0 +1,175 @@
+{
+ "id": "16-g11",
+ "book": "pv",
+ "page": 16,
+ "section": "g11",
+ "paras": [
+  "459",
+  "460"
+ ],
+ "title": "11. Saṅghabhedakavaggo",
+ "titleEnglish": "Schism in the Saṅgha (Saṅghabhedaka- and Dutiyasaṅghabhedakavagga)",
+ "reviewed": true,
+ "mainIdea": "Two vaggas on the one who splits the Saṅgha (saṅghabhedaka). §459: with which five qualities he is bound for the state of loss, for hell, remains for an aeon and is incurable; §460: with which five he is not. In every set he explains what is not the Dhamma as the Dhamma, the Dhamma as not the Dhamma, what is not the Vinaya as the Vinaya, the Vinaya as not the Vinaya; the fifth quality is whether he misrepresents (vinidhāya) or does not misrepresent (avinidhāya) his view, acceptance, preference or perception, by an act, a recitation, speaking, a proclamation or taking votes. Each vagga closes with its summary verse.",
+ "items": [
+  {
+   "text": "The question: endowed with how many qualities is one who splits the Saṅgha bound for the state of loss, bound for hell, remaining for an aeon, incurable? With five.",
+   "pali": "saṅghabhedako āpāyiko nerayiko kappaṭṭho atekiccho",
+   "paras": "459"
+  },
+  {
+   "text": "The qualities shared by every set: a bhikkhu explains what is not the Dhamma as the Dhamma, the Dhamma as not the Dhamma, what is not the Vinaya as the Vinaya, the Vinaya as not the Vinaya.",
+   "pali": "adhammaṃ dhammoti dīpeti, dhammaṃ adhammoti dīpeti",
+   "paras": "459"
+  },
+  {
+   "text": "The last quality, one set for each way: misrepresenting his view, by an act; by a recitation; by speaking; by a proclamation; by taking votes.",
+   "pali": "vinidhāya diṭṭhiṃ kammena",
+   "paras": "459"
+  },
+  {
+   "text": "Then three further sets, each giving its five ways in short (…pe…): misrepresenting his acceptance (khanti), his preference (ruci), his perception (saññā), by an act … by taking votes.",
+   "pali": "vinidhāya khantiṃ kammena",
+   "paras": "459"
+  },
+  {
+   "text": "The summary verse of the Saṅghabhedakavagga: these five (act, recitation, speaking, proclamation, votes) rest on view; acceptance, preference and perception, these three, in the same five ways.",
+   "pali": "Anussāvane salākena, pañcete diṭṭhinissitā",
+   "paras": "459"
+  },
+  {
+   "text": "The second question: endowed with how many qualities is one who splits the Saṅgha not bound for the state of loss, not bound for hell, not remaining for an aeon, not incurable? With five.",
+   "pali": "saṅghabhedako na āpāyiko na nerayiko na kappaṭṭho na atekiccho",
+   "paras": "460"
+  },
+  {
+   "text": "The same qualities, and as the last: not misrepresenting his view, by an act, a recitation, speaking, a proclamation or taking votes; then, in short, not misrepresenting his acceptance, preference or perception in the same five ways.",
+   "pali": "avinidhāya diṭṭhiṃ kammena",
+   "paras": "460"
+  },
+  {
+   "text": "The summary verse of the Dutiyasaṅghabhedakavagga repeats the first one's lines with “not misrepresenting”, and adds that as there are exactly twenty methods on the dark side, so one should know twenty on the bright side.",
+   "pali": "Heṭṭhime kaṇhapakkhamhi, samavīsati vidhī yathā",
+   "paras": "460"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "§459",
+   "§460"
+  ],
+  "rows": [
+   {
+    "label": "fifth quality",
+    "cells": [
+     {
+      "text": "misrepresenting his view",
+      "pali": "vinidhāya diṭṭhiṃ"
+     },
+     {
+      "text": "not misrepresenting his view",
+      "pali": "avinidhāya diṭṭhiṃ"
+     }
+    ]
+   },
+   {
+    "label": "where he is bound",
+    "cells": [
+     {
+      "text": "for the state of loss, for hell, for an aeon, incurable",
+      "pali": "āpāyiko nerayiko kappaṭṭho atekiccho"
+     },
+     {
+      "text": "not bound for any of these",
+      "pali": "na āpāyiko na nerayiko na kappaṭṭho na atekiccho"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Opposites",
+   "text": "Dhamma and Vinaya explained as their opposites (§459).",
+   "pali": "avinayaṃ vinayoti dīpeti, vinayaṃ avinayoti dīpeti"
+  },
+  {
+   "step": "Misrepresenting",
+   "text": "View, then acceptance, preference, perception, each by act, recitation, speaking, proclamation, votes: bound for hell (§459).",
+   "pali": "vinidhāya saññaṃ salākaggāhena"
+  },
+  {
+   "step": "Not misrepresenting",
+   "text": "The same sets: not bound for hell (§460).",
+   "pali": "avinidhāya saññaṃ salākaggāhena"
+  },
+  {
+   "step": "Verses",
+   "text": "Twenty methods on the dark side, twenty on the bright (§460).",
+   "pali": "Tatheva sukkapakkhamhi, samavīsati"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "saṅghabhedaka",
+   "meaning": "one who splits the Saṅgha; schismatic"
+  },
+  {
+   "pali": "āpāyika",
+   "meaning": "bound for the state of loss"
+  },
+  {
+   "pali": "nerayika",
+   "meaning": "bound for hell; denizen of hell"
+  },
+  {
+   "pali": "kappaṭṭha",
+   "meaning": "remaining for an aeon"
+  },
+  {
+   "pali": "atekiccha",
+   "meaning": "incurable; beyond remedy"
+  },
+  {
+   "pali": "dīpeti",
+   "meaning": "explains; makes out"
+  },
+  {
+   "pali": "vinidhāya",
+   "meaning": "misrepresenting; concealing; distorting"
+  },
+  {
+   "pali": "avinidhāya",
+   "meaning": "not misrepresenting"
+  },
+  {
+   "pali": "salākaggāha",
+   "meaning": "taking votes (lit. taking sticks)"
+  },
+  {
+   "pali": "anussāvana",
+   "meaning": "(vinaya) proclamation; announcement"
+  },
+  {
+   "pali": "khanti",
+   "meaning": "acceptance; approval"
+  },
+  {
+   "pali": "ruci",
+   "meaning": "preference; liking"
+  },
+  {
+   "pali": "saññā",
+   "meaning": "perception"
+  },
+  {
+   "pali": "kaṇhapakkha",
+   "meaning": "the dark side (lit. the dark half of the month)"
+  },
+  {
+   "pali": "sukkapakkha",
+   "meaning": "the bright side (lit. the bright half of the month)"
+  }
+ ],
+ "inShort": "One who splits the Saṅgha, explaining Dhamma and Vinaya as their opposites, is bound for hell and incurable if he misrepresents his view, acceptance, preference or perception by an act, recitation, speaking, proclamation or votes; if he does not misrepresent them, he is not."
+}

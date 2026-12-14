@@ -1,0 +1,200 @@
+{
+ "id": "16-g10",
+ "book": "pv",
+ "page": 16,
+ "section": "g10",
+ "paras": [
+  "457",
+  "458"
+ ],
+ "title": "10. Adhikaraṇavūpasamavaggo",
+ "titleEnglish": "Settling legal issues (Adhikaraṇavūpasamavagga)",
+ "reviewed": true,
+ "mainIdea": "§457: Upāli asks with which five qualities a bhikkhu is not able to settle a legal issue; each set of five is given with its opposite, the five with which he is able. §458: in how many ways the Saṅgha is split (five), and when there is a rift in the Saṅgha (saṅgharāji) but no schism, and when there is both a rift and a schism. The vagga closes with its summary verse.",
+ "items": [
+  {
+   "text": "The question: endowed with how many qualities is a bhikkhu not able to settle a legal issue? With five; with the opposite five he is able.",
+   "pali": "bhikkhu nālaṃ adhikaraṇaṃ vūpasametuṃ",
+   "paras": "457"
+  },
+  {
+   "text": "First set: he does not know the offence, the origin of the offence, the means (payoga) of the offence, the settling of the offence, and is not skilled in deciding about the offence. Second set: the same five for a legal issue. One who knows them and is skilled in deciding is able.",
+   "pali": "Adhikaraṇaṃ na jānāti, adhikaraṇasamuṭṭhānaṃ na jānāti",
+   "paras": "457"
+  },
+  {
+   "text": "Third set: he goes the wrong way through desire, hatred, delusion and fear, and is shameless; the one who is able goes none of these ways and has a sense of shame.",
+   "pali": "Chandāgatiṃ gacchati, dosāgatiṃ gacchati, mohāgatiṃ gacchati, bhayāgatiṃ gacchati, alajjī ca hoti",
+   "paras": "457"
+  },
+  {
+   "text": "Fourth set: the same wrong courses, and he is of little learning; the one who is able is learned.",
+   "pali": "appassuto ca hoti",
+   "paras": "457"
+  },
+  {
+   "text": "Fifth set: he does not know the ground, the occasion (nidāna), the rule as laid down (paññatti), the padapaccābhaṭṭha and the sequence of statements (anusandhivacanapatha); the one who is able knows them.",
+   "pali": "Vatthuṃ na jānāti, nidānaṃ na jānāti, paññattiṃ na jānāti",
+   "paras": "457"
+  },
+  {
+   "text": "Sixth set: the same wrong courses, and he is unskilled in the Vinaya; the one who is able is skilled in the Vinaya.",
+   "pali": "akusalo ca hoti vinaye",
+   "paras": "457"
+  },
+  {
+   "text": "Seventh set: the same wrong courses, and he gives weight to a person, not to the Saṅgha; the one who is able gives weight to the Saṅgha, not to a person.",
+   "pali": "puggalagaru hoti no saṅghagaru",
+   "paras": "457"
+  },
+  {
+   "text": "Eighth set: the same wrong courses, and he gives weight to material things, not to the true Dhamma; the one who is able gives weight to the true Dhamma, not to material things.",
+   "pali": "āmisagaru hoti no saddhammagaru",
+   "paras": "457"
+  },
+  {
+   "text": "In how many ways is the Saṅgha split? In five: by an act (kamma), by a recitation (uddesa), by speaking (voharanto), by a proclamation (anussāvana), by taking votes (salākaggāha).",
+   "pali": "Kammena, uddesena, voharanto, anussāvanena, salākaggāhena",
+   "paras": "458"
+  },
+  {
+   "text": "Upāli asks: how far is there a rift in the Saṅgha but no schism, and how far is there both a rift and a schism?",
+   "pali": "Kittāvatā nu kho, bhante, saṅgharāji hoti no ca saṅghabhedo",
+   "paras": "458"
+  },
+  {
+   "text": "A rift but no schism: the duties of visiting bhikkhus have been laid down (“by me”, the answer says), and visiting bhikkhus do not keep them; likewise resident bhikkhus and the residents' duties; the duty in the refectory, the best seat, the best water and the best food by seniority, and new bhikkhus keep the elders from their seats; the duty for lodgings by seniority, and new bhikkhus keep the elders from their lodgings.",
+   "pali": "Evampi kho, upāli, saṅgharāji hoti no ca saṅghabhedo",
+   "paras": "458"
+  },
+  {
+   "text": "A rift and a schism: there has been laid down (“by me”) for bhikkhus within a boundary one uposatha, one pavāraṇā, one act of the Saṅgha, one kammākamma; and right there within the boundary they make a separation, form a group, and carry out a separate uposatha, pavāraṇā, act of the Saṅgha and kammākammas.",
+   "pali": "gaṇaṃ bandhitvā",
+   "paras": "458"
+  },
+  {
+   "text": "The summary verse names the vagga's sets by their key words, ending with the splitting, the rift and the schism.",
+   "pali": "Bhijjati saṅgharāji ca",
+   "paras": "458"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "a rift, no schism",
+   "a rift and a schism"
+  ],
+  "rows": [
+   {
+    "label": "what was laid down (§458)",
+    "cells": [
+     {
+      "text": "the duties of visitors and residents; seats and lodgings by seniority",
+      "pali": "yathāvuḍḍhaṃ yathārattaṃ yathāpatirūpaṃ"
+     },
+     {
+      "text": "within a boundary one uposatha, one pavāraṇā, one act of the Saṅgha",
+      "pali": "antosīmāya ekaṃ uposathaṃ ekaṃ pavāraṇaṃ ekaṃ saṅghakammaṃ"
+     }
+    ]
+   },
+   {
+    "label": "what is done (§458)",
+    "cells": [
+     {
+      "text": "the duties not kept; elders kept from seats and lodgings",
+      "pali": "therānaṃ bhikkhūnaṃ āsanaṃ paṭibāhanti"
+     },
+     {
+      "text": "a group formed and a separate uposatha held within the boundary",
+      "pali": "gaṇaṃ bandhitvā"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Not able",
+   "text": "Sets of five with which a bhikkhu cannot settle a legal issue, each with its opposite (§457).",
+   "pali": "nālaṃ adhikaraṇaṃ vūpasametuṃ"
+  },
+  {
+   "step": "Five ways",
+   "text": "Act, recitation, speaking, proclamation, votes (§458).",
+   "pali": "ākārehi saṅgho bhijjati"
+  },
+  {
+   "step": "Rift",
+   "text": "Duties not kept, elders kept from seats and lodgings (§458).",
+   "pali": "saṅgharāji hoti no ca saṅghabhedo"
+  },
+  {
+   "step": "Schism",
+   "text": "A separate uposatha and acts within one boundary (§458).",
+   "pali": "saṅgharāji ceva hoti saṅghabhedo"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "nālaṃ",
+   "meaning": "not able (to)"
+  },
+  {
+   "pali": "vūpasametuṃ",
+   "meaning": "(vinaya) to settle"
+  },
+  {
+   "pali": "appassuta",
+   "meaning": "of little learning; unlearned"
+  },
+  {
+   "pali": "bahussuta",
+   "meaning": "learned"
+  },
+  {
+   "pali": "āmisagaru",
+   "meaning": "giving weight to material things"
+  },
+  {
+   "pali": "saddhammagaru",
+   "meaning": "giving weight to the true Dhamma"
+  },
+  {
+   "pali": "salākaggāha",
+   "meaning": "taking votes (lit. taking sticks)"
+  },
+  {
+   "pali": "anussāvana",
+   "meaning": "(vinaya) proclamation; announcement"
+  },
+  {
+   "pali": "saṅgharāji",
+   "meaning": "a rift in the Saṅgha"
+  },
+  {
+   "pali": "saṅghabheda",
+   "meaning": "schism; splitting of the Saṅgha"
+  },
+  {
+   "pali": "āgantukavatta",
+   "meaning": "duties of visitors"
+  },
+  {
+   "pali": "bhattagga",
+   "meaning": "refectory; dining hall"
+  },
+  {
+   "pali": "aggāsana",
+   "meaning": "the best seat"
+  },
+  {
+   "pali": "paṭibāhati",
+   "meaning": "keeps away; refuses"
+  },
+  {
+   "pali": "antosīmā",
+   "meaning": "within a boundary"
+  }
+ ],
+ "inShort": "A bhikkhu who does not know offences, legal issues, the ground (vatthu) and the rest, goes the wrong courses through desire, hatred, delusion and fear, is shameless, unlearned, unskilled in the Vinaya, or gives weight to a person or to material things cannot settle a legal issue. The Saṅgha is split in five ways; neglected duties make a rift, separate uposatha and acts within one boundary make a rift and a schism."
+}

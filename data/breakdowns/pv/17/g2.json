@@ -1,0 +1,200 @@
+{
+ "id": "17-g2",
+ "book": "pv",
+ "page": 17,
+ "section": "g2",
+ "paras": [
+  "473",
+  "473"
+ ],
+ "title": "3. Pārājikādi",
+ "titleEnglish": "Offences of the pārājika class and the rest",
+ "reviewed": true,
+ "mainIdea": "§473 asks, class by class, by how many origins the offences of each class originate, and answers with the number and the combinations of body, speech and mind.",
+ "items": [
+  {
+   "text": "The four pārājikas: three origins: from body and mind, not speech; from speech and mind, not body; from body, speech and mind.",
+   "pali": "Cattāro pārājikā tīhi samuṭṭhānehi samuṭṭhanti",
+   "paras": "473"
+  },
+  {
+   "text": "The thirteen saṅghādisesas: six origins.",
+   "pali": "Terasa saṅghādisesā chahi samuṭṭhānehi samuṭṭhanti",
+   "paras": "473"
+  },
+  {
+   "text": "The two aniyatas: three origins, the three that include mind.",
+   "pali": "Dve aniyatā tīhi samuṭṭhānehi samuṭṭhanti",
+   "paras": "473"
+  },
+  {
+   "text": "The thirty nissaggiya pācittiyas: six origins: from body; from speech; from body and speech; from body and mind; from speech and mind; from body, speech and mind.",
+   "pali": "Tiṃsa nissaggiyā pācittiyā chahi samuṭṭhānehi samuṭṭhanti",
+   "paras": "473"
+  },
+  {
+   "text": "The ninety-two pācittiyas: six origins, the same six.",
+   "pali": "Dvenavuti pācittiyā chahi samuṭṭhānehi samuṭṭhanti",
+   "paras": "473"
+  },
+  {
+   "text": "The four pāṭidesanīyas: four origins: from body, not speech or mind; from body and speech, not mind; from body and mind, not speech; from body, speech and mind.",
+   "pali": "Cattāro pāṭidesanīyā catūhi samuṭṭhānehi samuṭṭhanti",
+   "paras": "473"
+  },
+  {
+   "text": "The seventy-five sekhiyas: three origins, the three that include mind.",
+   "pali": "Pañcasattati sekhiyā tīhi samuṭṭhānehi samuṭṭhanti",
+   "paras": "473"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "origins",
+   "from"
+  ],
+  "rows": [
+   {
+    "label": "four pārājikas",
+    "cells": [
+     {
+      "text": "three",
+      "pali": "tīhi samuṭṭhānehi"
+     },
+     {
+      "text": "the three that include mind"
+     }
+    ]
+   },
+   {
+    "label": "thirteen saṅghādisesas",
+    "cells": [
+     {
+      "text": "six",
+      "pali": "chahi samuṭṭhānehi"
+     },
+     {
+      "text": "six combinations of body, speech and mind"
+     }
+    ]
+   },
+   {
+    "label": "two aniyatas",
+    "cells": [
+     {
+      "text": "three"
+     },
+     {
+      "text": "the three that include mind"
+     }
+    ]
+   },
+   {
+    "label": "thirty nissaggiya pācittiyas",
+    "cells": [
+     {
+      "text": "six"
+     },
+     {
+      "text": "body; speech; body and speech; body and mind; speech and mind; body, speech and mind"
+     }
+    ]
+   },
+   {
+    "label": "ninety-two pācittiyas",
+    "cells": [
+     {
+      "text": "six"
+     },
+     {
+      "text": "the same six"
+     }
+    ]
+   },
+   {
+    "label": "four pāṭidesanīyas",
+    "cells": [
+     {
+      "text": "four",
+      "pali": "catūhi samuṭṭhānehi"
+     },
+     {
+      "text": "body; body and speech; body and mind; body, speech and mind"
+     }
+    ]
+   },
+   {
+    "label": "seventy-five sekhiyas",
+    "cells": [
+     {
+      "text": "three"
+     },
+     {
+      "text": "the three that include mind"
+     }
+    ]
+   }
+  ]
+ },
+ "flow": [
+  {
+   "step": "Question",
+   "text": "By how many origins does each class originate? (§473)",
+   "pali": "katihi samuṭṭhānehi samuṭṭhanti"
+  },
+  {
+   "step": "Three",
+   "text": "The pārājikas, aniyatas and sekhiyas: the three that include mind (§473).",
+   "pali": "siyā vācato ca cittato ca samuṭṭhanti, na kāyato"
+  },
+  {
+   "step": "Six",
+   "text": "The saṅghādisesas, nissaggiyas and pācittiyas (§473).",
+   "pali": "siyā kāyato samuṭṭhanti, na vācato na cittato"
+  },
+  {
+   "step": "Four",
+   "text": "The pāṭidesanīyas: all with body (§473).",
+   "pali": "catūhi samuṭṭhānehi"
+  }
+ ],
+ "glossary": [
+  {
+   "pali": "samuṭṭhāna",
+   "meaning": "origination; origin"
+  },
+  {
+   "pali": "samuṭṭhāti",
+   "meaning": "originates; arises"
+  },
+  {
+   "pali": "aniyata",
+   "meaning": "(vinaya) undetermined (offence)"
+  },
+  {
+   "pali": "nissaggiya",
+   "meaning": "involving relinquishment"
+  },
+  {
+   "pali": "pācittiya",
+   "meaning": "(vinaya) offence requiring confession"
+  },
+  {
+   "pali": "pāṭidesanīya",
+   "meaning": "to be acknowledged"
+  },
+  {
+   "pali": "sekhiya",
+   "meaning": "training rule; rule of conduct"
+  },
+  {
+   "pali": "dvenavuti",
+   "meaning": "ninety-two"
+  },
+  {
+   "pali": "pañcasattati",
+   "meaning": "seventy-five"
+  }
+ ],
+ "inShort": "Class by class: the pārājikas, aniyatas and sekhiyas originate by three origins, the saṅghādisesas, nissaggiya pācittiyas and pācittiyas by six, the pāṭidesanīyas by four."
+}

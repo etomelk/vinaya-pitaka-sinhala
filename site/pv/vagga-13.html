@@ -245,6 +245,59 @@ body.bd-off .bdd{display:none}
 
 .pane.bjt{display:block}.joinnote.bjt{display:block}
 h1,.sub{overflow-wrap:anywhere}
+
+h2.sec .bd-chip{font-size:11px;padding:4px 10px;min-height:26px;font-weight:400}
+.bd-chip{margin-left:auto;align-self:center;font-family:var(--f-latin);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);background:var(--surface);border:1px solid var(--accent);border-radius:999px;padding:5px 12px;min-height:30px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.bd-chip:hover{background:var(--accent-soft)}
+.bd-chip span{font:inherit;color:inherit;letter-spacing:inherit}
+.bd-chip .bd-arr::before{content:"▾"}
+.bd-chip[aria-expanded="true"] .bd-arr::before{content:"▴"}
+.bd{width:100%;box-sizing:border-box;margin:16px 0 4px;padding:22px 26px 14px;background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:0 4px 4px 0;font-family:var(--f-latin);color:var(--ink);font-size:16px;line-height:1.6}
+.bd[hidden]{display:none}
+.bd-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin-bottom:6px}
+.bd-kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.bd-title{font-size:20px;font-weight:600}
+.bd-draft{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8A5E08;background:var(--gold-soft);border:1px solid var(--gold);border-radius:999px;padding:0 9px}
+.bd h4{margin:18px 0 6px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:500}
+.bd h5{margin:0 0 6px;font-size:15px;font-weight:600;color:var(--accent)}
+.bd .bd-p,.bd-short p{margin:0}
+.bd-pali{font-family:var(--f-si);color:var(--muted);overflow-wrap:anywhere;display:inline-block;max-width:100%}
+.bd-items,.bd-readings{list-style:none;margin:0;padding:0}
+.bd-items li{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:0 10px;align-items:baseline;padding:4px 0;border-bottom:1px dotted var(--rule)}
+.bd-items li:last-child{border-bottom:0}
+.bd-n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.bd-n a{color:var(--accent);text-decoration:none;font-weight:600}
+.bd-n a:hover{text-decoration:underline}
+.bd-body{min-width:0}
+.bd-items .bd-t{margin-right:4px}
+.bd-flow{margin:0;padding-left:1.4em}
+.bd-flow li{padding:3px 0}
+.bd-flow li b{font-weight:600;margin-right:8px}
+.bd-flow .bd-t{margin-right:6px}
+.bd-gloss{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 32px}
+/* a meaning always starts in the meanings column: beside its key word when the word fits the word column, otherwise
+   on the next line (hanging indent). The script marks a row "wrap" when its word is wider than the column, measured on
+   the reader's screen (owner, 2026-10-25); a word breaks only if wider than the panel */
+.bd-gloss div{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;padding:3px 0 3px calc(7em + 10px);border-bottom:1px dotted var(--rule)}
+.bd-gloss dt{flex:0 0 auto;min-width:7em;max-width:calc(100% + 7em + 10px);margin-left:calc(-7em - 10px);overflow-wrap:anywhere;font-weight:600}
+.bd-gloss dd{flex:1 1 9em;margin:0;color:var(--muted)}
+.bd-gloss div.wrap dd{flex-basis:100%}
+.bd-short{background:var(--bg);border:1px solid var(--rule);border-radius:4px;padding:12px 16px}
+.bd-readings li{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;padding:3px 0}
+.bd .xb-type{font-family:var(--f-latin);font-size:12px;letter-spacing:.1em;text-transform:uppercase;border:1px solid currentColor;border-radius:999px;padding:0 8px}
+.bd .xb-reading{color:var(--accent)}
+.bd-cmp{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:0 20px}
+.bd-col{display:grid;grid-template-rows:subgrid;grid-row:span var(--r)}
+.bd-cell{padding:6px 0;border-top:1px dotted var(--rule)}
+.bd-cell .bd-lab{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+.bd-cell.bd-hl{color:var(--good)}
+.bd-cell.bd-hl .bd-t{font-weight:600}
+.bd-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;margin:18px 0 0;padding-top:10px;border-top:1px solid var(--rule);font-size:13px;font-style:italic;color:var(--faint)}
+.bd-close{font-family:var(--f-latin);font-style:normal;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);background:none;border:1px solid var(--rule);border-radius:999px;padding:4px 12px;min-height:30px;cursor:pointer}
+.bd-close:hover{border-color:var(--accent)}
+.row .bdwrap{grid-column:1 / -1}
+body.bd-off .bd-chip,body.bd-off .bd{display:none}
+@media (max-width:480px){.bd-en{display:none}.bd{padding:16px 14px 10px}.bd-items li{grid-template-columns:4.4em minmax(0,1fr)}.bd-gloss{grid-template-columns:1fr}.bd-cmp{display:block}.bd-col{display:block;margin-top:14px;padding:10px 14px;background:var(--bg);border:1px solid var(--rule);border-radius:4px}}
 </style>
 <style id="ux-nav">
 .site-bar .srch{gap:6px}
@@ -308,13 +361,58 @@ h1,.sub{overflow-wrap:anywhere}
     <p class="lede">How a bhikkhu engaged in the battle (saṅgāmāvacara) should approach the Saṅgha: with a humble mind, like a duster; sitting in a fitting seat; not talking of various or worldly things; speaking the Dhamma himself, inviting another, or not despising noble silence (§365). The investigator agreed on by the Saṅgha should not ask about preceptor, teacher, co-resident, pupil, fellow pupils, birth, name, clan, learning, family or birthplace, for there may be affection or hatred, and he might go by desire, hatred, delusion or fear; he should respect the Saṅgha, not a person, the true Dhamma, not material things, and investigate at the right time, by what is true, gently and with loving-kindness (§365). What a sutta, a simile, questioning, accusation and the Vinaya are for, up to release of mind without clinging (§366). Verses (§367): the bhikkhu not to be looked to, and the one to be looked to.</p>
   </div>
   <nav class="tools" aria-label="Page">
-    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button>
+    <button type="button" id="pali-toggle" data-on="true">Hide Pāli</button><button type="button" id="bd-toggle" data-on="true">Hide English guides</button>
   </nav>
   
 </header>
 
 <div class="textlist" id="text">
 <!-- BEGIN TEXT -->
+<p class="bd0"><button type="button" class="bd-chip" aria-expanded="true" aria-controls="bd-g">Study guide<span class="bd-en"> · English</span> <span class="bd-arr" aria-hidden="true"></span></button></p><section class="bd" id="bd-g" aria-label="Study guide in English">
+<div class="bd-head"><span class="bd-kicker">Study guide · English</span><strong class="bd-title">How the investigator conducts himself, and what each step of a case is for</strong></div>
+<h4>The main idea</h4><p class="bd-p">§365 tells how a bhikkhu accustomed to the battle (saṅgāmāvacara) is to approach the Saṅgha and sit, what the investigator agreed on by the Saṅgha must not ask and why, and how he is to conduct the inquiry, so that he carries out the Teacher's teaching. §366 gives what each step of a case is for, from a sutta to the restraint of the obstinate, and what the Vinaya is for, step by step, up to final Nibbāna without clinging. §367's verses set the bhikkhu not worthy of regard against the one worthy of regard.</p>
+<h4>Paragraph by paragraph</h4><ul class="bd-items">
+<li><span class="bd-n"><a href="#p365">§365</a></span><span class="bd-body"><span class="bd-t">A bhikkhu accustomed to the battle (saṅgāmāvacara), approaching the Saṅgha, is to approach with a humble mind, a mind like a duster; skilled in seats and in sitting, not crowding the elders, not keeping new bhikkhus from a seat, he is to sit on a suitable seat; he is not to talk of this and that, nor to talk pointless talk; he speaks Dhamma himself, or invites another, or does not disdain the noble silence.</span> <span class="bd-pali" lang="pi">නීචචිත්තෙන සඞ්ඝො උපසඞ්කමිතබ්බො රජොහරණසමෙන චිත්තෙන</span></span></li>
+<li><span class="bd-n"><a href="#p365">§365</a></span><span class="bd-body"><span class="bd-t">The investigator agreed on by the Saṅgha is not to ask about the preceptor, the teacher, the co-resident or the pupil, one with the same preceptor or the same teacher, nor birth, name, clan, where he has come from (āgama), family standing (kulapadesa) or birthplace. The reason: there may be affection or hatred, and with these he might go by desire, hatred, delusion or fear.</span> <span class="bd-pali" lang="pi">අත්‍රස්ස පෙමං වා දොසො වා</span></span></li>
+<li><span class="bd-n"><a href="#p365">§365</a></span><span class="bd-body"><span class="bd-t">He is to give weight to the Saṅgha, not a person; to the true Dhamma, not material things; to be guided by the purpose, not by going along with the assembly; to investigate at the right time, with fact, gently, with what is connected with the good, with a mind of loving-kindness, not with hatred within.</span> <span class="bd-pali" lang="pi">සඞ්ඝගරුකෙන භවිතබ්බං නො පුග්ගලගරුකෙන</span></span></li>
+<li><span class="bd-n"><a href="#p365">§365</a></span><span class="bd-body"><span class="bd-t">He is not to whisper in the ear, look askance, wink, raise his eyebrows or his head, make a movement of the hand or show signs with the hand.</span> <span class="bd-pali" lang="pi">න උපකණ්ණකජප්පිනා භවිතබ්බං, න ජිම්හං පෙක්ඛිතබ්බං</span></span></li>
+<li><span class="bd-n"><a href="#p365">§365</a></span><span class="bd-body"><span class="bd-t">Looking a yoke's length ahead and following the meaning, he is to sit on his own seat and not rise from it; not to take a wrong path, not to speak waving his arms; to be unhurried, not rash, not angered, able to bear speech, kind and compassionate, wishing welfare, not prattling but measured in speech, not ruled by enmity.</span> <span class="bd-pali" lang="pi">යුගමත්තං පෙක්ඛන්තෙන අත්ථං අනුවිධියන්තෙන සකෙ ආසනෙ නිසීදිතබ්බං</span></span></li>
+<li><span class="bd-n"><a href="#p365">§365</a></span><span class="bd-body"><span class="bd-t">He is to take careful account of himself and the other, the accuser and the accused, the accuser and the accused not in accordance with the Dhamma and those in accordance with it; neither dropping what was said nor bringing up what was not said, grasping well the words and phrases that came up, he questions the other back and has him dealt with by his admission.</span> <span class="bd-pali" lang="pi">පරො පටිපුච්ඡිත්වා යථා පටිඤ්ඤාය කාරෙතබ්බො</span></span></li>
+<li><span class="bd-n"><a href="#p365">§365</a></span><span class="bd-body"><span class="bd-t">He is to cheer the slow, reassure the timid, restrain the fierce and expose the impure; with straightness and gentleness he is not to go by desire, hatred, delusion or fear, and is to be impartial toward things and persons. So investigating, he carries out the Teacher's teaching and is dear, agreeable, respected and esteemed by wise companions in the holy life.</span> <span class="bd-pali" lang="pi">මජ්ඣත්තෙන භවිතබ්බං ධම්මෙසු ච පුග්ගලෙසු ච</span></span></li>
+<li><span class="bd-n"><a href="#p366">§366</a></span><span class="bd-body"><span class="bd-t">What each step is for: a sutta for comparing, a simile for illustrating, the meaning for making known, a counter-question for establishing, asking leave for accusing, accusing for reminding, reminding for savacanīya, savacanīya for the obstacle, the obstacle for the decision, the decision for scrutiny, scrutiny for going to what is possible and impossible, and that for the restraint of obstinate persons (dummaṅku) and the support of well-behaved bhikkhus. The Saṅgha is for taking up and accepting; the persons agreed on by the Saṅgha each stand in their own place (paccekaṭṭhāyino) and stand without breaking their word (avisaṃvādakaṭṭhāyino).</span> <span class="bd-pali" lang="pi">සුත්තං සංසන්දනත්ථාය, ඔපම්මං නිදස්සනත්ථාය</span></span></li>
+<li><span class="bd-n"><a href="#p366">§366</a></span><span class="bd-body"><span class="bd-t">The Vinaya is for restraint, restraint for non-remorse, non-remorse for gladness, gladness for rapture, rapture for tranquillity, tranquillity for happiness, happiness for concentration, concentration for knowledge and vision of things as they are, that for disenchantment, disenchantment for dispassion, dispassion for liberation, liberation for knowledge and vision of liberation, that for final Nibbāna without clinging. That is the purpose of talk, of consultation, of the supporting conditions, of lending an ear: the liberation of the mind without clinging.</span> <span class="bd-pali" lang="pi">විනයො සංවරත්ථාය, සංවරො අවිප්පටිසාරත්ථාය</span></span></li>
+<li><span class="bd-n"><a href="#p367">§367</a></span><span class="bd-body"><span class="bd-t">The verses: one unskilled in the ground, the failure, the offence, the source and the mode, who does not know before and after, nor what was done and not done; unskilled in the act, the legal issue and the settlements; passionate, hating and deluded, going by fear and delusion; not skilled in persuading and convincing; having won a faction, shameless, of dark deeds, without respect: such a bhikkhu is called not worthy of regard (appaṭikkha).</span> <span class="bd-pali" lang="pi">තාදිසකො භික්ඛු, අප්පටික්ඛොති වුච්චති</span></span></li>
+<li><span class="bd-n"><a href="#p367">§367</a></span><span class="bd-body"><span class="bd-t">The one skilled in all these, who knows before and after and what was done and not done, without passion, hatred or delusion, not going by fear or delusion, skilled in persuading and convincing, having won a faction, with conscience, of bright deeds, with respect: such a bhikkhu is called worthy of regard (sappaṭikkha).</span> <span class="bd-pali" lang="pi">අරත්තො අදුට්ඨො අමූළ්හො, භයා මොහා න ගච්ඡති</span></span></li>
+</ul>
+<h4>How the text runs</h4><ol class="bd-flow">
+<li><b>Approaching</b><span class="bd-t">Humble, skilled in seats, speaking Dhamma or keeping noble silence (§365).</span> <span class="bd-pali" lang="pi">ආසනකුසලෙන භවිතබ්බං නිසජ්ජකුසලෙන</span></li>
+<li><b>Not asked</b><span class="bd-t">Teachers, pupils, birth, name, clan, place: lest he go a wrong course (§365).</span> <span class="bd-pali" lang="pi">න උපජ්ඣායො පුච්ඡිතබ්බො</span></li>
+<li><b>Conduct</b><span class="bd-t">In weight given, speech, gestures and sitting (§365).</span> <span class="bd-pali" lang="pi">නො පුග්ගලගරුකෙන</span></li>
+<li><b>The inquiry</b><span class="bd-t">Taking account of all parties, by admission, impartial (§365).</span> <span class="bd-pali" lang="pi">චොදකො පරිග්ගහෙතබ්බො, චුදිතකො පරිග්ගහෙතබ්බො</span></li>
+<li><b>What each is for</b><span class="bd-t">From a sutta to the restraint of the obstinate (§366).</span> <span class="bd-pali" lang="pi">දුම්මඞ්කූනං පුග්ගලානං නිග්ගහත්ථාය</span></li>
+<li><b>The Vinaya's aim</b><span class="bd-t">From restraint to final Nibbāna without clinging (§366).</span> <span class="bd-pali" lang="pi">අනුපාදාපරිනිබ්බානත්ථාය</span></li>
+<li><b>Two bhikkhus</b><span class="bd-t">Not worthy of regard and worthy of regard (§367).</span> <span class="bd-pali" lang="pi">හිරිමනො, සුක්කකම්මො සගාරවො</span></li>
+</ol>
+<h4>Key words</h4><dl class="bd-gloss">
+<div><dt><span class="bd-pali" lang="pi">සඞ්ගාමාවචර</span></dt><dd>accustomed to the battle-field</dd></div>
+<div><dt><span class="bd-pali" lang="pi">නීචචිත්ත</span></dt><dd>humility; meekness (lit. low mind)</dd></div>
+<div><dt><span class="bd-pali" lang="pi">උපජ්ඣාය</span></dt><dd>preceptor</dd></div>
+<div><dt><span class="bd-pali" lang="pi">අන්තෙවාසික</span></dt><dd>apprentice; student</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පෙම</span></dt><dd>love; affection; fondness</dd></div>
+<div><dt><span class="bd-pali" lang="pi">යුගමත්ත</span></dt><dd>length of a yoke; short distance</dd></div>
+<div><dt><span class="bd-pali" lang="pi">වචනක්ඛම</span></dt><dd>able to accept advice; who tolerates admonition</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පදබ්‍යඤ්ජන</span></dt><dd>words and phrases</dd></div>
+<div><dt><span class="bd-pali" lang="pi">මජ්ඣත්ත</span></dt><dd>neutral; impartial</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සවචනීය</span></dt><dd>following instructions; bound to follow one's words</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පලිබොධ</span></dt><dd>obstacle; impediment</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සන්තීරණ</span></dt><dd>scrutinizing; inspection</dd></div>
+<div><dt><span class="bd-pali" lang="pi">පාමුජ්ජ</span></dt><dd>joy; gladness</dd></div>
+<div><dt><span class="bd-pali" lang="pi">නිජ්ඣත්ති</span></dt><dd>persuasion; convincing</dd></div>
+<div><dt><span class="bd-pali" lang="pi">සගාරව</span></dt><dd>respectful; reverential</dd></div>
+</dl>
+<h4>In short</h4><div class="bd-short"><p>The investigator approaches humbly, asks nothing about a party's teachers, family or origin lest he go a wrong course, and conducts the inquiry impartially, by admission, without gestures or haste. Each step of a case serves the next, up to restraining the obstinate; the Vinaya serves restraint and, step by step, final Nibbāna without clinging.</p></div>
+<p class="bd-foot"><span>A study aid in English, not part of the text.</span><button type="button" class="bd-close" aria-controls="bd-g">Close <span aria-hidden="true">▴</span></button></p>
+</section>
 <div class="row rule" id="p365">
   <div class="gut"><a class="pn" href="#p365" aria-label="Paragraph 365">365</a></div>
   <div class="pane pali" lang="pi"><span class="lang">Pāli</span><h4 class="sih">1. අනුවිජ්ජකස්සපටිපත්ති</h4><p>(පරි. 421) සඞ්ගාමාවචරෙ භික්ඛුනා සඞ්ඝං උපසඞ්කමන්තෙන නීචචිත්තෙන සඞ්ඝො උපසඞ්කමිතබ්බො රජොහරණසමෙන චිත්තෙන; ආසනකුසලෙන භවිතබ්බං නිසජ්ජකුසලෙන; ථෙරෙ භික්ඛූ අනුපඛජ්ජන්තෙන, නවෙ භික්ඛූ ආසනෙන අප්පටිබාහන්තෙන, යථාපතිරූපෙ ආසනෙ නිසීදිතබ්බං; අනානාකථිකෙන භවිතබ්බං අතිරච්ඡානකථිකෙන; සාමං වා ධම්මො භාසිතබ්බො පරො වා අජ්ඣෙසිතබ්බො අරියො වා තුණ්හීභාවො නාතිමඤ්ඤිතබ්බො.</p><p>සඞ්ඝෙන අනුමතෙන පුග්ගලෙන අනුවිජ්ජකෙන අනුවිජ්ජිතුකාමෙන න උපජ්ඣායො පුච්ඡිතබ්බො, න ආචරියො පුච්ඡිතබ්බො, න සද්ධිවිහාරිකො පුච්ඡිතබ්බො, න අන්තෙවාසිකො පුච්ඡිතබ්බො, න සමානුපජ්ඣායකො පුච්ඡිතබ්බො, න සමානාචරියකො පුච්ඡිතබ්බො, න ජාති පුච්ඡිතබ්බා, න නාමං පුච්ඡිතබ්බං, න ගොත්තං පුච්ඡිතබ්බං, න ආගමො පුච්ඡිතබ්බො, න කුලපදෙසො පුච්ඡිතබ්බො, න ජාතිභූමි පුච්ඡිතබ්බා. තං කිං කාරණා? අත්‍රස්ස පෙමං වා දොසො වා. පෙමෙ වා සති දොසෙ වා, ඡන්දාපි ගච්ඡෙය්‍ය දොසාපි ගච්ඡෙය්‍ය මොහාපි ගච්ඡෙය්‍ය භයාපි ගච්ඡෙය්‍ය.</p><p>සඞ්ඝෙන අනුමතෙන පුග්ගලෙන අනුවිජ්ජකෙන අනුවිජ්ජිතුකාමෙන සඞ්ඝගරුකෙන භවිතබ්බං නො පුග්ගලගරුකෙන, සද්ධම්මගරුකෙන භවිතබ්බං නො ආමිසගරුකෙන, අත්ථවසිකෙන භවිතබ්බං නො පරිසකප්පිකෙන, කාලෙන අනුවිජ්ජිතබ්බං නො අකාලෙන, භූතෙන අනුවිජ්ජිතබ්බං නො අභූතෙන, සණ්හෙන අනුවිජ්ජිතබ්බං නො ඵරුසෙන, අත්ථසංහිතෙන අනුවිජ්ජිතබ්බං නො අනත්ථසංහිතෙන, මෙත්තාචිත්තෙන අනුවිජ්ජිතබ්බං නො දොසන්තරෙන, න උපකණ්ණකජප්පිනා භවිතබ්බං, න ජිම්හං පෙක්ඛිතබ්බං, න අක්ඛි නිඛණිතබ්බං, න භමුකං උක්ඛිපිතබ්බං, න සීසං උක්ඛිපිතබ්බං, න හත්ථවිකාරො කාතබ්බො, න හත්ථමුද්දා දස්සෙතබ්බා.</p><p>ආසනකුසලෙන භවිතබ්බං නිසජ්ජකුසලෙන, යුගමත්තං පෙක්ඛන්තෙන අත්ථං අනුවිධියන්තෙන සකෙ ආසනෙ නිසීදිතබ්බං, න ච ආසනා වුට්ඨාතබ්බං, න වීතිහාතබ්බං, න කුම්මග්ගො සෙවිතබ්බො, න බාහාවික්ඛෙපකං (න වාචා වික්ඛෙපකං (ස්‍යා.)) භණිතබ්බං, අතුරිතෙන භවිතබ්බං අසාහසිකෙන, අචණ්ඩිකතෙන භවිතබ්බං වචනක්ඛමෙ, මෙත්තාචිත්තෙන භවිතබ්බං හිතානුකම්පිනා, කාරුණිකෙන භවිතබ්බං හිතපරිසක්කිනා, අසම්ඵප්පලාපිනා භවිතබ්බං පරියන්තභාණිනා, අවෙරවසිකෙන භවිතබ්බං අනසුරුත්තෙන, අත්තා පරිග්ගහෙතබ්බො, පරො පරිග්ගහෙතබ්බො, චොදකො පරිග්ගහෙතබ්බො, චුදිතකො පරිග්ගහෙතබ්බො, අධම්මචොදකො පරිග්ගහෙතබ්බො, අධම්මචුදිතකො පරිග්ගහෙතබ්බො, ධම්මචොදකො පරිග්ගහෙතබ්බො, ධම්මචුදිතකො පරිග්ගහෙතබ්බො, වුත්තං අහාපෙන්තෙන අවුත්තං අපකාසෙන්තෙන ඔතිණ්ණානි පදබ්‍යඤ්ජනානි සාධුකං පරිග්ගහෙත්වා පරො පටිපුච්ඡිත්වා යථා පටිඤ්ඤාය කාරෙතබ්බො, මන්දො හාසෙතබ්බො (වෙපො පහාසෙතබ්බො (ස්‍යා.)), භීරූ අස්සාසෙතබ්බො, චණ්ඩො නිසෙධෙතබ්බො, අසුචි විභාවෙතබ්බො, උජුමද්දවෙන න ඡන්දාගතිං ගන්තබ්බං, න දොසාගතිං ගන්තබ්බං, න මොහාගතිං ගන්තබ්බං, න භයාගතිං ගන්තබ්බං, මජ්ඣත්තෙන භවිතබ්බං ධම්මෙසු ච පුග්ගලෙසු ච. එවඤ්ච පන අනුවිජ්ජකො අනුවිජ්ජමානො සත්ථු චෙව සාසනකරො හොති, විඤ්ඤූනඤ්ච සබ්‍රහ්මචාරීනං පියො ච හොති මනාපො ච ගරු ච භාවනීයො ච.</p></div>
@@ -389,6 +487,30 @@ h1,.sub{overflow-wrap:anywhere}
     var id=location.hash.slice(1);if(!id)return;var el=document.getElementById(id);
     if(el&&el.classList.contains("anc")){var r=el.closest(".row");if(r)r.classList.add("hit");}}
   window.addEventListener("hashchange",hit);hit();
+})();
+</script>
+<script>
+(function(){
+  var K="kn-bd-shown",chips=document.querySelectorAll(".bd-chip"),tog=document.getElementById("bd-toggle");
+  function panel(b){return document.getElementById(b.getAttribute("aria-controls"));}
+  function open(b,on){var s=panel(b);if(!s)return;b.setAttribute("aria-expanded",String(on));s.hidden=!on;}
+  chips.forEach(function(b){open(b,false);b.addEventListener("click",function(){open(b,b.getAttribute("aria-expanded")!=="true");});});
+  document.querySelectorAll(".bd-close").forEach(function(c){c.addEventListener("click",function(){
+    var id=c.getAttribute("aria-controls");chips.forEach(function(b){if(b.getAttribute("aria-controls")===id){open(b,false);b.focus();}});});});
+  if(tog){
+    function set(on){document.body.classList.toggle("bd-off",!on);tog.setAttribute("data-on",String(on));
+      tog.textContent=on?"Hide English guides":"Show English guides";if(!on)chips.forEach(function(b){open(b,false);});}
+    var v=true;try{v=localStorage.getItem(K)!=="0";}catch(e){}
+    set(v);
+    tog.addEventListener("click",function(){var on=tog.getAttribute("data-on")!=="true";set(on);try{localStorage.setItem(K,on?"1":"0");}catch(e){}});
+  }
+  /* key words wider than the word column put their meaning on the next line, in the meanings column; measured when a
+     panel opens, when the fonts arrive and when the window changes size */
+  var gl=document.querySelectorAll(".bd-gloss dt");
+  function fit(dt){var m=parseFloat(getComputedStyle(dt).minWidth)||0,w=dt.getBoundingClientRect().width;
+    if(w>0)dt.parentNode.classList.toggle("wrap",w>m+1);}
+  if(window.ResizeObserver){var ro=new ResizeObserver(function(es){es.forEach(function(e){fit(e.target);});});
+    gl.forEach(function(d){ro.observe(d);});}else gl.forEach(fit);
 })();
 </script>
 <script id="ux-nav-js">
