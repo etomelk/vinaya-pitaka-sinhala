@@ -4426,3 +4426,37 @@ the Parivāra's Sinhala has no footnote). No page changed in this run.
 
 **Next.** Extras part 2: search (`tools/gen_search.py`, `site/search.html`, the Khuddaka site's, with this site's one
 translation), then `status` `done`.
+
+## 2026-12-14, Extras, part 2: search; the plan is done
+
+**Sources.** `bash tools/setup.sh --dpd`: tipitaka-xml 3c1f432, tipitaka.lk aa811db, pitaka.lk-archive 59271ad (as the
+last run); the text data of bhi, pct, prj, cv, mv and pv regenerated: **no change**.
+
+**Built.**
+- `tools/gen_search.py` (ported from the Khuddaka site, without de Zoysa and Hīnaṭikumburē): the records read back from
+  the built pages: per page its title, Pāli name, English title (t) and lede (e); per row the Pāli as shown (p, with
+  CST's Roman Pāli of the row from the page's data as a sixth field, CST's bold marks ⟦ ⟧ left out) and the Buddha
+  Jayanthi Sinhala (j); the closing blocks; the guides (g, 740 = 125 + 109 + 109 + 150 + 144 + 103) and the band blocks
+  (a, 465). 6 books, 95 pages, 8,155 records, 30 MB (`site/search/<book>.json`, the Mahāvagga's the largest, 7.2 MB;
+  `site/search-index.json`). `site/search.html`: the Khuddaka site's page, its kinds “All, Pāli, බුද්ධ ජයන්ති,
+  English”, this site's examples. New in the port: `files(site)`, `write(site)`, `check(site)` take a site folder, so
+  `check_site` checks the copy `plant_test` plants in.
+- `build_site.py` runs `gen_search` after every build; the home page has a search box (`.hsearch`); `ux_nav` now puts the
+  search button in every page's bar (18 map pages updated by `ux_nav.py`; `gen_maps.py bhi` rerun gives the same files).
+- `check_site`: each index file what the pages give, no file of an unbuilt book, every built page listed once, every
+  record's page and anchor there, `search.html` present. `plant_test`: after each plant the index is rebuilt from the
+  planted page (as `build_site` would), so the page's own checks must catch it; a new plant changes one letter of the
+  book's index file.
+
+**Checks.** `check_site` BAD 0 (122 pages); `plant_test --pages=prj:2` **12 of 12** caught (the closing-line plant
+skipped: page 2's closing block has no Buddha Jayanthi line to drop; the footnote plant exercised). Playwright at 1280
+and 390 px: “Mahāvagga 5”, “mv 5”, “මහාවග්ගපාළි 5” go to page 5; “Pārājika 2 §39” to §39; “Cūḷavagga §120” to page 3;
+“§656” to Pārājika 22 and Bhikkhunīvibhaṅga 1; “parajika” (no diacritics) 490 places, “"methunaṃ dhammaṃ"” 45,
+“සඞ්ඝාදිසෙස” 450, “pārājika offence” 154; no horizontal overflow on the search page, the home page or a text page; the
+search button in the bar. A first try had a quote mark wrong in the page's script (no result shown): found by the
+Playwright run, fixed before the commit.
+
+**No new source errors. English parts:** none written in this run (the search page's help line only), so no review.
+
+**The plan is done** (`data/autopilot.json` status `done`). The owner may switch off the two scheduled tasks and merge
+`autopilot` into `main`; the monthly sync prompt is in the entry of extras part 1.

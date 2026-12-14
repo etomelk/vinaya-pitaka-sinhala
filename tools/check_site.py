@@ -12,6 +12,7 @@ Every built text page, read back from its HTML:
   - the Buddha Jayanthi Sinhala: every non-empty entry of the page's part of tipitaka.lk's files, read here afresh,
     in order and nothing else, with the footnotes its marks call for, row by row; and a plain count of the entries;
   - the page's data file: every row the aligner flagged is recorded as read (tools/tr_spec.py).
+The search index (tools/gen_search.py): exactly what the built pages give, every record's page and anchor there.
 tools/plant_test.py plants errors of each kind in a copy of the site and expects this checker to find them.
 """
 import html as H, json, os, re, sys
@@ -20,7 +21,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from books import BOOKS, ORDER
 from tr_spec import SPEC
 from translit import translit
-import cst_vin, cstq_lines, bd_vin, add_sources_vin
+import cst_vin, cstq_lines, bd_vin, add_sources_vin, gen_search
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SISTER = re.compile(r'Khuddaka(?!vatth)|Dīgha|Digha|Majjhima|Saṃyutta|Samyutta|Aṅguttara|Anguttara|Nikāya|(?<![\u0D80-\u0DFF])නිකාය|Zoysa|සොයිසා')
@@ -443,6 +444,8 @@ def check_all(site, bjt_dir):
     for x in add_sources_vin.check(): bad(f'quotes: {x}')
     # --- the study guides
     for x in bd_vin.check_all(): bad(f'guides: {x}')
+    # --- the search index (2026-12-14): exactly what the built pages give, every record's link resolving
+    for x in gen_search.check(site): bad(f'search: {x}')
     for book in ORDER:
         for n in BOOKS[book]['built']:
             t = pages.get(os.path.join(book, f'{BOOKS[book]["page"]}-{n}.html'), '')

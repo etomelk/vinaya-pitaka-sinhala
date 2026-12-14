@@ -7,7 +7,7 @@ text run plants in one page of each new kind). Run it after any change to check_
 import os, re, shutil, sys, tempfile
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from books import BOOKS, BUILD_ORDER
-import check_site
+import check_site, gen_search
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -36,6 +36,7 @@ PLANTS = [
     ('a closing line dropped', lambda t: sub1(r'(<section class="vend".*?<div class="pane bjt">(?:(?!</div>).)*)<p[^>]*>(?:(?!</p>).)*</p>(</div>)', r'\1\2', t)),
     ('a link to a page that is not there', lambda t: sub1(r'<a href="index\.html">All pages</a>', '<a href="indexx.html">All pages</a>', t)),
     ('a sister site named in the lede', lambda t: sub1(r'(<p class="lede">)', r'\1Khuddaka ', t)),
+    ('a letter changed in the search index', None),       # planted in the page's book's index file, not the page
 ]
 
 def run(book, n, bjt):
@@ -51,11 +52,19 @@ def run(book, n, bjt):
         if name == 'a footnote dropped' and '<p class="fn">' not in t:
             print('skipped ' + name + ' (the page has no footnote in its Sinhala)'); total -= 1; shutil.rmtree(tmp); continue
         try:
-            u = f(t)
+            u = f(t) if f else t + ' '
         except (AssertionError, IndexError):
             print('skipped ' + name + ' (the page has no place for it)'); total -= 1; shutil.rmtree(tmp); continue
         assert u != t, name
-        open(p, 'w', encoding='utf-8').write(u)
+        if f is None:                                  # the index: a Sinhala letter of the book's file changed
+            ix = os.path.join(site, 'search', f'{book}.json')
+            s = open(ix, encoding='utf-8').read()
+            m = re.search(r'[\u0D9A-\u0DC6]', s[len(s) // 2:])
+            i = len(s) // 2 + m.start()
+            open(ix, 'w', encoding='utf-8').write(s[:i] + ('ග' if s[i] == 'ක' else 'ක') + s[i + 1:])
+        else:
+            open(p, 'w', encoding='utf-8').write(u)
+            gen_search.write(site)    # the index rebuilt from the planted page, as build_site would: the page's own checks must catch it
         bad, _ = check_site.check_all(site, bjt)
         print(('caught ' if bad else 'MISSED ') + name + (': ' + bad[0][:110] if bad else ''))
         caught += bool(bad)

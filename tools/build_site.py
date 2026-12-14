@@ -295,6 +295,10 @@ HOME_CSS = """.books{display:flex;flex-direction:column;gap:28px}
 .continue[hidden]{display:none}
 .continue b{font-family:var(--f-si);font-size:18px;font-weight:600}
 .continue:hover{background:#7C2A0E}
+.hsearch{display:flex;gap:10px;flex-wrap:wrap}
+.hsearch input{flex:1 1 260px;min-width:0;font:inherit;font-size:18px;padding:11px 14px;border:1px solid var(--rule);border-radius:6px;background:var(--surface);color:var(--ink)}
+.hsearch input:focus{outline:2px solid var(--accent);outline-offset:1px}
+.hsearch button{font:inherit;font-family:var(--f-latin);font-size:17px;padding:10px 18px;border-radius:6px;border:1px solid var(--accent);background:var(--accent);color:#fff;cursor:pointer;min-height:44px}
 """
 
 def home():
@@ -320,6 +324,7 @@ def home():
   <p class="sub"><span lang="pi">{HOME_PA}</span> · the Basket of Discipline</p></div>
   <p class="lede">The books of the Vinaya Piṭaka: the Pāli of the Chaṭṭha Saṅgāyana edition with the Buddha Jayanthi Sinhala translation, lined up paragraph by paragraph.</p></div>
 </header>
+<form class="hsearch" role="search" action="search.html"><input name="q" type="search" autocomplete="off" spellcheck="false" aria-label="Search the Vinaya Piṭaka · සෙවීම" placeholder="සෙවීම · Search: පාරාජික · pārājika · Mahāvagga 5"><button type="submit">Search</button></form>
 <div class="books">
 {chr(10).join(blocks)}
 </div>
@@ -349,3 +354,5 @@ if __name__ == '__main__':
                 text_page(book, n)
             book_index(book)
     home()
+    import gen_search                       # the search index is read back from the pages just written (2026-12-14)
+    gen_search.main()

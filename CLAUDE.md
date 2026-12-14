@@ -726,6 +726,17 @@ below).
   All 284 logged errors' check texts found again (CST-013's check text corrected to the XML as it stands). The prompt
   for a monthly sync task is in `AUTOPILOT_LOG.md` (2026-12-14, extras part 1): the owner creates the task if he wants
   it. Next: extras part 2, search.
+- **Extras, part 2 done 2026-12-14: search** (autopilot): `tools/gen_search.py` (the Khuddaka site's, for this site's one
+  translation): records read back from the built pages, split by book (`site/search/<book>.json`, 30 MB in all, the
+  largest the Mahāvagga's 7.2 MB; `site/search-index.json` the books and pages): per page its titles and lede, per row
+  the Pāli as shown with CST's Roman Pāli from the page's data as a sixth field (bold marks left out), the Buddha
+  Jayanthi Sinhala, the closing lines, the guides (740) and the band blocks (465). `site/search.html` searches all books
+  or one and goes straight to “Mahāvagga 5”, “mv 5”, “මහාවග්ගපාළි 5”, “Pārājika 2 §39” or “§656” (every book where CST
+  numbers a row so). `build_site` runs it (so the monthly sync rebuilds it); the home page has a search box and every
+  bar the search button (`ux_nav`); `check_site` runs `gen_search.check(site)` (each index file what the pages give,
+  every built page listed once, every record's page and anchor there); `plant_test` rebuilds the index after each
+  plant (so a page's own checks must catch it) and plants a changed letter in an index file (caught). **The whole
+  plan is done** (`data/autopilot.json` status `done`): the two scheduled tasks can be switched off.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -890,7 +901,7 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
   After a change to guides, bands or part names rerun it; it applies `credit_link` and `ux_nav` itself.
 - Briefs: `docs/BRIEF.md`, `docs/GUIDE_BRIEF.md`, `docs/REVIEW_BRIEF.md`.
 - `source_errors.py` (the logs of source errors) and `sync_sources.py` (the monthly source sync), ported 2026-12-14:
-  see their docstrings. Not ported yet: search (`AUTOPILOT.md`, Extras).
+  see their docstrings. `gen_search.py` (the search index and `site/search.html`, 2026-12-14; rerun by `build_site`).
 
 ## Next
 
@@ -900,5 +911,5 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
    Mahāvagga: 12 pages, 144 guides, three maps, and the Parivāra: 20 pages, 103 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
    all 12 pages with guides and maps (finished 2026-12-08); the Pārājikapāḷi (`prj`) is finished (2026-12-09); the Cūḷavagga (`cv`) is finished (2026-12-09); the
-   Mahāvagga (`mv`) is finished (2026-12-14); the Parivāra (`pv`): text of all 20 pages done (2026-12-14), hand-written parts of all 20 pages done (2026-12-14), guides of all 20 pages done (2026-12-14, 103 guides), maps done: the Parivāra is finished (2026-12-14), so all six books are built; the Extras: source-error and sync tools done (2026-12-14), next search.
+   Mahāvagga (`mv`) is finished (2026-12-14); the Parivāra (`pv`): text of all 20 pages done (2026-12-14), hand-written parts of all 20 pages done (2026-12-14), guides of all 20 pages done (2026-12-14, 103 guides), maps done: the Parivāra is finished (2026-12-14), so all six books are built; the Extras: source-error and sync tools and search done (2026-12-14): **the autopilot's plan is done**; its two scheduled tasks (“Vinaya Piṭaka: autopilot”, “… (second, :11)”) can be switched off.
 3. Source errors waiting: CST-001–275, TLK-001–009.
