@@ -1099,4 +1099,32 @@ SPEC = {
         # likeness 0.86, lowest edge 0.93); every row's first and last Buddha Jayanthi unit read against CST's in both
         # Pāli texts all the same: one to one, no vagga closing line out of place
     },
+    ('pv', 5): {
+        # read 2026-12-14 (autopilot, pv text part 2): the Antarapeyyāla with its Samathabheda, 49 rows, nothing flagged
+        # (lowest likeness 0.87, §319, both edges 1.0: the same text, Buddha Jayanthi numbering the questions); every
+        # row's first unit checked by script: none opens with a closing line of the section before
+    },
+    ('pv', 8): {
+        # read 2026-12-14 (autopilot, pv text part 2) with tools/align_view.py, in both Pāli texts
+        'read': {
+            '332': 'The questions on the beginning, middle and end of each act and agreement, the same list in the same order in both from “Uposathakammassa ko ādi …” to “… daṇḍasikkāsammutiyā ko ādi, kiṃ majjhe, kiṃ pariyosānaṃ?”; CST writes out the frame of many questions, Buddha Jayanthi gives most in short (“-පෙ-”), and closes with “පුච්ඡා නිට්ඨිතා”, which CST has not. Hence the likeness. Read 2026-12-14.',
+            '333': 'Ending only (0.78): the answers, the same in both to “… kammavācā pariyosānaṃ.” and “Uposathādipucchāvissajjanā niṭṭhitā.”; Buddha Jayanthi adds “විස්සජ්ජනා නිට්ඨිතා.” before that line. Read 2026-12-14.',
+        },
+    },
+    ('pv', 9): {
+        # read 2026-12-14 (autopilot, pv text part 2): nothing flagged; §339's ending (0.68 by the score, not flagged)
+        # read: the same verses to “… nibbānaṃ arahato gatīti.”; CST closes the row with “Gāthāsaṅgaṇikaṃ.”, which
+        # Buddha Jayanthi gives among its closing entries
+    },
+    ('pv', 10): {
+        # read 2026-12-14 (autopilot, pv text part 2) with tools/align_view.py, in both Pāli texts
+        'bjt_shift': {
+            # the Adhikaraṇādhippāya (§348) ends with the fourth case, “කිච්චාධිකරණං න හොති විවාදාධිකරණං … එවං
+            #   කිච්චාධිකරණපච්චයා හොති … ආපත්තාධිකරණං.” (BJT unit 54), which the aligner had given to the Pucchāvāra
+            #   (§349); the Pucchāvāra's questions “1. යත්ථ සතිවිනයො තත්ථ සම්මුඛාවිනයො, … තත්ථ තිණවත්ථාරකො.” (unit 55)
+            #   it had given to the Vissajjanāvāra (§350). Buddha Jayanthi has no heading for either vāra here. Applied
+            #   in this order: unit 55 to §349, then unit 54 to §348
+            '350': 1, '349': 1,
+        },
+    },
 }

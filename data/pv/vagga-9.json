@@ -1,0 +1,2453 @@
+{
+ "book": "pv",
+ "n": 9,
+ "cst": "vin02m4",
+ "cst_head": "Gāthāsaṅgaṇikaṃ",
+ "name": "Gāthāsaṅgaṇikaṃ",
+ "labels": [
+  "335",
+  "336",
+  "337",
+  "338",
+  "339"
+ ],
+ "plk_file": null,
+ "bjt_file": [
+  "vp-pv-5.json"
+ ],
+ "bjt_pali_title": "ගාථාසඞ්ගණිකං",
+ "bjt_si_title": "ගාථාසඞ්ගණිකය",
+ "bjt_page": 92,
+ "khandhaka": true,
+ "rows": [
+  {
+   "labels": [
+    "335"
+   ],
+   "likeness": [
+    0.98
+   ],
+   "edges": [
+    0.93,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "335",
+     "stanzas": [
+      [
+       [
+        "gatha1",
+        "Ekaṃsaṃ cīvaraṃ katvā, paggaṇhitvāna añjaliṃ;"
+       ],
+       [
+        "gathalast",
+        "Āsīsamānarūpova (āsiṃsamānarūpova (sī. syā.)), kissa tvaṃ idha māgato."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Dvīsu vinayesu ye paññattā;"
+       ],
+       [
+        "gatha2",
+        "Uddesaṃ āgacchanti uposathesu;"
+       ],
+       [
+        "gatha3",
+        "Kati te sikkhāpadā honti;"
+       ],
+       [
+        "gathalast",
+        "Katisu nagaresu paññattā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Bhaddako te ummaṅgo, yoniso paripucchasi;"
+       ],
+       [
+        "gathalast",
+        "Taggha te ahamakkhissaṃ, yathāsi kusalo tathā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Dvīsu vinayesu ye paññattā;"
+       ],
+       [
+        "gatha2",
+        "Uddesaṃ āgacchanti uposathesu;"
+       ],
+       [
+        "gatha3",
+        "Aḍḍhuḍḍhasatāni te honti;"
+       ],
+       [
+        "gathalast",
+        "Sattasu nagaresu paññattā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Katamesu sattasu nagaresu paññattā;"
+       ],
+       [
+        "gatha2",
+        "Iṅgha me tvaṃ byākara naṃ (iṅgha me taṃ byākara (ka.));"
+       ],
+       [
+        "gatha3",
+        "Taṃ vacanapathaṃ (tava vacanapathaṃ (syā.)) nisāmayitvā;"
+       ],
+       [
+        "gathalast",
+        "Paṭipajjema hitāya no siyā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Vesāliyaṃ rājagahe, sāvatthiyañca āḷaviyaṃ;"
+       ],
+       [
+        "gathalast",
+        "Kosambiyañca sakkesu, bhaggesu ceva paññattā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Kati vesāliyaṃ paññattā, kati rājagahe katā;"
+       ],
+       [
+        "gathalast",
+        "Sāvatthiyaṃ kati honti, kati āḷaviyaṃ katā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Kati kosambiyaṃ paññattā, kati sakkesu vuccanti;"
+       ],
+       [
+        "gathalast",
+        "Kati bhaggesu paññattā, taṃ me akkhāhi pucchito."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Dasa vesāliyaṃ paññattā, ekavīsa rājagahe katā;"
+       ],
+       [
+        "gathalast",
+        "Chaūna tīṇisatāni, sabbe sāvatthiyaṃ katā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Cha āḷaviyaṃ paññattā, aṭṭha kosambiyaṃ katā;"
+       ],
+       [
+        "gathalast",
+        "Aṭṭha sakkesu vuccanti, tayo bhaggesu paññattā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Ye vesāliyaṃ paññattā, te suṇohi yathātathaṃ (yathākathaṃ (sī. syā. evamuparipi));"
+       ],
+       [
+        "gathalast",
+        "Methunaviggahuttari, atirekañca kāḷakaṃ."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Bhūtaṃ paramparabhattaṃ, dantaponena (dantapoṇena (ka.)) acelako;"
+       ],
+       [
+        "gathalast",
+        "Bhikkhunīsu ca akkoso, dasete vesāliyaṃ katā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Ye rājagahe paññattā, te suṇohi yathātathaṃ;"
+       ],
+       [
+        "gathalast",
+        "Adinnādānaṃ rājagahe, dve anuddhaṃsanā dvepi ca bhedā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Antaravāsakaṃ rūpiyaṃ suttaṃ, ujjhāpanena ca pācitapiṇḍaṃ;"
+       ],
+       [
+        "gathalast",
+        "Gaṇabhojanaṃ vikāle ca, cārittaṃ nahānaṃ ūnavīsati."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Cīvaraṃ datvā vosāsanti, ete rājagahe katā;"
+       ],
+       [
+        "gathalast",
+        "Giraggacariyā tattheva, chandadānena ekavīsati."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Ye sāvatthiyaṃ paññattā, te suṇohi yathātathaṃ;"
+       ],
+       [
+        "gathalast",
+        "Pārājikāni cattāri, saṅghādisesā bhavanti soḷasa."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Aniyatā ca dve honti, nissaggiyā catuvīsati;"
+       ],
+       [
+        "gathalast",
+        "Chapaññāsasatañceva, khuddakāni pavuccanti."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Dasayeva ca gārayhā, dvesattati ca sekhiyā;"
+       ],
+       [
+        "gathalast",
+        "Chaūna tīṇisatāni, sabbe sāvatthiyaṃ katā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Ye āḷaviyaṃ paññattā, te suṇohi yathātathaṃ;"
+       ],
+       [
+        "gatha2",
+        "Kuṭikosiyaseyyā ca, khaṇane gaccha devate;"
+       ],
+       [
+        "gathalast",
+        "Sappāṇakañca siñcanti, cha ete āḷaviyaṃ katā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Ye kosambiyaṃ paññattā, te suṇohi yathātathaṃ;"
+       ],
+       [
+        "gatha2",
+        "Mahāvihāro dovacassaṃ, aññaṃ dvāraṃ surāya ca;"
+       ],
+       [
+        "gathalast",
+        "Anādariyaṃ sahadhammo, payopānena aṭṭhamaṃ."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Ye sakkesu paññattā, te suṇohi yathātathaṃ;"
+       ],
+       [
+        "gathalast",
+        "Eḷakalomāni patto ca, ovādo ceva bhesajjaṃ."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Sūci āraññiko ceva, aṭṭhete (cha ete (sabbattha)) kāpilavatthave;"
+       ],
+       [
+        "gathalast",
+        "Udakasuddhiyā ovādo, bhikkhunīsu pavuccanti."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Ye bhaggesu paññattā, te suṇohi yathātathaṃ;"
+       ],
+       [
+        "gathalast",
+        "Samādahitvā visibbenti, sāmisena sasitthakaṃ."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Pārājikāni cattāri, saṅghādisesāni bhavanti;"
+       ],
+       [
+        "gathalast",
+        "Satta ca nissaggiyāni, aṭṭha dvattiṃsa khuddakā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Dve gārayhā tayo sekkhā, chappaññāsa sikkhāpadā;"
+       ],
+       [
+        "gathalast",
+        "Chasu nagaresu paññattā, buddhenādiccabandhunā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Chaūna tīṇisatāni, sabbe sāvatthiyaṃ katā;"
+       ],
+       [
+        "gathalast",
+        "Kāruṇikena buddhena, gotamena yasassinā."
+       ]
+      ]
+     ],
+     "pts": [
+      "5.0144",
+      "5.0145"
+     ],
+     "title": "1. Sattanagaresu paññattasikkhāpadaṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "1. එකංසං චීවරං කත්වා, පග්ගහෙත්වාන{1} අඤ්ජලිං,\nආසිංසමානරූපො ව{2} කිස්ස ත්වං ඉධ මාගතො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. සිවුර එකස් කොට පෙරැ වැ ඇඳිලි බැඳ ගෙණ කිසිවක් පතන්නකු සේ තෙපි කුමට මෙහි අවු ද?"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "2. ද්වීසු විනයෙසු පඤ්ඤත්තා යෙ උද්දෙසං ආගච්ඡන්ති උපොසථෙසු,\nකති තෙ සික්ඛාපදානි හොන්ති කතිසු නගරෙසු පඤ්ඤත්තා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. (භික්‍ෂු-භික්‍ෂුණී) උභය විනයයෙහි පණවන ලද යම් සිකපද කෙනෙක් පෙහෙවස් දිනයන්හි උදෙසීමට එත් ද, ඒ සිකපදයෝ කෙතෙක-කෙතෙක් නගරයන්හි පණවන ලදහු වෙත් ද?"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "3",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "3. භද්දකො තෙ උම්මග්ගො{3} යොනිසො පරිපුච්ඡසි,\nතග්ඝ තෙ අහමක්ඛිස්සං යථාසි කුසලො තථා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "3. තොපගේ උන්මාර්‍ගය (ප්‍රඥාව) අවිද්‍යාන්‍ධකාරයෙන් ඉල්පී සිටි බැවින් සුන්‍දර යැ. නුවණින් විචාරහු, එහෙයින් මම තොපට දක්‍ෂයකු සෙයින් පවසන්නෙමි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "4",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "4. ද්වීසු විනයෙසු පඤ්ඤත්තා යෙ උද්දෙසං ආගච්ඡන්ති උපොසථෙසු,\nඅඩ්ඪුඩ්ඪසතානි තෙ හොන්ති සත්තසු නගරෙසු පඤ්ඤත්තා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "4. යම් සිකපද කෙනෙක් උභය විනයයෙහි පණවන ලද්දාහු පෙහෙවස් දිනයන්හි උදෙසීමට පැමිණෙත් ද, ඔහු තුන් සිය පනසෙක් වෙති. නගර සතෙකැ පණවන ලද්දාහ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "5",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "5. කතමෙසු සත්තසු නගරෙසු පඤ්ඤත්තා ඉඞ්ඝ මෙ ත්වං බ්යාකර{4},\nතං වචනපථං{5} නිසාමයිත්වා පටිපජ්ජෙම හිතාය නො සියාති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "5. කවර නගර සතෙක දී පණවන ලදහු දැයි ඔබ මට විසඳා පවසනු මැනවි, ඒ වදන් මග අසා පිළිපදිමු. එය අපට හිත පිණිස වන්නේ යැ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "6",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "6. වෙසාලියං රාජගහෙ සාවත්ථියං ච ආළවියං,\nකොසම්බියං ච සක්කෙසු භග්ගෙසු චෙව පඤ්ඤත්තා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "6. විසල් පුරයෙහි දී ද රජගහ නුවර දී ද සැවැත් නුවර දී ද අළව් පුරයෙහි දී ද කොසඹෑ නුවර දී ද ශාක්‍ය දනවුහි ද භගු දනවුහි ද පණවන ලදහු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "7",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "7. කති වෙසාලියං පඤ්ඤත්තා කති රාජගහෙ කතා,\nසාවත්ථියං කති හොන්ති කති ආළවියං කතා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "7. විසල් පුරයෙහි දී කෙතෙක් සිකපදයෝ පණවන ලදහු ද? රජගහ නුවරදී කෙතෙක් පණවන ලදහු ද? සැවැත් නුවර දී පණවන ලද ශික්‍ෂාවෝ කෙතෙක් වෙද්ද, අළව් පුරයෙහි දී කෙතෙක් පණවන ලදහු ද?"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "8",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "8. කති කොසම්බියං පඤ්ඤත්තා, කති සක්කෙසු වුච්චන්ති,\nකති භග්ගෙසු පඤ්ඤත්තා තං මෙ අක්ඛාහි පුච්ඡිතො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "8. කොසඹෑ නුවර දී කෙතෙක් පණවන ලදහු ද? ශාක්‍ය දනවුහි කෙතෙකැ යි කියනු ලැබෙත් ද? භගු දනවුහි කෙතෙක් පණවන ලදහු ද? මා විසින් විචාරණ ලද ඔබ එය මට වදාළ මැනැව."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "9",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "9. දස වෙසාලියං පඤ්ඤත්තා එකවීස රාජගහෙ කතා,\nඡ ඌන තීණි සතානි සබ්බෙ සාවත්ථියං කතා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "9. විසල් පුරයෙහිදී සිකපද දසයෙක් පණවන ලදි. රජගහ නුවර දී එක්විස්සෙක් පණවන ලදි. සයකින් අඩු තුන්සියක් හැම ශික්‍ෂාවෝ සැවැත් නුවර දී පණවන ලදහ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "10",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "10. ඡ ආළවියං පඤ්ඤත්තා අට්ඨ කොසම්බියං කතා,\nඅට්ඨ සක්කෙසු වුච්චන්ති තයො භග්ගෙසු පඤ්ඤත්තා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "10. අළව් පුරයෙහි දී සයෙක් පණවන ලදි. කොසඹෑ නුවර දී අටෙක් පණවන ලදි. ශාක්‍ය දනවුහි අටෙකැ යි කියනු ලැබෙයි, භගු දනවුහි තුනෙක් පණවන ලදි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "11",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "11. යෙ වෙසාලියං පඤ්ඤත්තා, තෙ සුණොහි යථා කථං,{6}\nමෙථුන විග්ගහුත්තරි අතිරෙකඤ්ච කාළකං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "11. විසල් පුරයෙහි දී යම් සිකපද කෙනෙක් පණවන ලදහු ද, ඔවුන් මෙසේ අසව: මෛථුන යැ මනුෂ්‍යවිග්‍රහ යැ උත්තරිමනුෂ්‍යධර්‍ම යැ අතිරේකපාත්‍ර යැ ශුද්ධකාළක යැ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "12",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "12. භූතං පරම්පරභත්තං දන්තපොනෙන අචෙලකො,\nභික්ඛුනීසු ච අක්කොසො දසෙතෙ වෙසාලියං කතා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "12. භූතාරෝචන යැ පරම්පරභෝජන යැ දන්තපොන ය සමග අචේලක යැ භික්‍ෂුණීන් කෙරෙහි ආක්‍රොශය දැයි යන මේ දස සිඛය විසල්පුර දී පණවන ලදි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "13",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "13. යෙ රාජගහෙ පඤ්ඤත්තා තෙ සුණොහි යථා කථං,{1}\nඅදින්නාදානං රාජගහෙ ද්වෙ අනුද්ධංසනාපි ච."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "13. රජගහ නුවර දී යම් සිකපද කෙනෙක් පණවන ලදහු ද, ඔවුන් අසව, කෙසේ යැ යත්: රජගහ නුවර දී අදින්නාදාන යැ අනුද්ධංසනා දෙක යැ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "14",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "14. ද්වෙ පිච භෙදා අන්තරවාසකං රූපියං සුත්තං උජ්ඣාපනෙන ච\nපාචිතපිණ්ඩං ගණභොජනං විකාලෙ ච චාරිත්තං නහානං ඌනවීසති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "14. සඞ්ඝභේදකභේදානුවත්තක දෙක යැ අන්තරවාසක යැ රුපියසංවෝහාර යැ (සාමං) සුත්ත යැ උජ්ඣාපනකය සමග (භික්ඛුණි) පරිපාචිත පිණ්ඩ යැ ගණභෝජන යැ විකාලභොජන යැ ගාමචාරිත්ත යැ නහාන යැ ඌනවිසතිවස්ස යැ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "15",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "15. චීවරං දත්වා වොසාසන්තී එතෙ රාජගහෙ කතා,\nගිරග්ගචරියා තත්ථෙව ඡන්දදානෙන එකවීසති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "15. චීවර දත්වා යැ චොසාසනක යැ එහි ම ගිරග්ග යැ චාරිකා යැ අපක්කමන යැ ඡන්‍දදානය සමඟ එක් විස්සක් වූ මේ සිකපදයෝ රජගහ නුවර දී පණවන ලදහ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "16",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "16. යෙ සාවත්ථියං පඤ්ඤත්තා තෙ සුණොහි යථා කථං,\nපාරාජිකානි චත්තාරි සඞ්ඝාදිසෙසා භවන්ති සොළස."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "16. යම් සිකපද කෙනෙක් සැවැත් නුවර දී පණවන ලදහු ද, ඔවුන් අසව. කෙසේ යැ යත්: මෙහෙණන් පිළිබඳ වූ සිවු පරිජි ද සොළොස් සඟවෙසෙස්හු ද වෙති."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "17",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "17. අනියතා ච ද්වෙ හොන්ති නිස්සග්ගියා චතුතිංසති,{2}\nඡ පඤ්ඤාසසතඤ්චෙව ඛුද්දකානි පවුච්චන්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "17. අනියත දෙක ද නිසගි සූතිසෙක් ද වෙයි, එක් සිය සපණස් පචිතීහු ද කියනු ලැබෙත්."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "18",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "18. දසයෙව ච ගාරය්හා ද්වෙ සත්තති ච සෙඛියා,\nඡ ඌන තීණි සතානි සබ්බෙ සාවත්ථියං කතා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "18. දස ගාරයහ (පාටිදේසනීය) සිඛ ද, දෙ සැත්තෑ සේඛියා දැයි සැවැතෙහි දී පණවන ලද සියලු සිකපද සයෙකින් අඩු තුන්සියයෙකි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "19",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "19. යෙ ආළවියා පඤ්ඤත්තා තෙ සුණොහි යථා කථං,\nකුටි කොසිය සෙය්යා ච ඛනනෙ ගච්ඡ දෙවතෙ;\nසප්පාණකඤ්ච සිඤ්චන්ති ඡ එතෙ ආළවියං කතා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "19. යම් සිකපද කෙනෙක් අළව්පුර දී පණවන ලදහු ද, ඔවුන් අසව. කෙසේ යැ යත්: සඤ්ඤාචිතකුටි යැ, කෝසිය යැ සහසෙය්‍ය යැ, පඨවඛණන යැ, භූතගාම යැ, සප්පාණකසිඤ්චන යැයි තෙල ස සිඛයෝ අළව් පුර දී පණවන ලදහ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "20",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "20. යෙ කොසම්බියං පඤ්ඤත්තා තෙ සුණොහි යථා කථං,\nමහාවිහාරො දොවචස්සං අඤ්ඤං ද්වාරං සුරාය ච,\nඅනාදරියං සහධම්මො පයො පානෙන අට්ඨමං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "20. යම් සිකපද කෙනෙක් කොසඹෑ නුවර දී පණවන ලදහු ද, ඔවුන් අසව. කෙසේ යැ යත්: මහල්ලකවිහාර යැ, දෝවචස්ස යැ, අඤ්ඤවාදක යැ, යාවද්වාරකෝස යැ, සුරාපාන යැ, අනාදරිය යැ, සහධම්මික යැ, සුරුසුරුකාරකයෙන් අටවැනි වූ සිකපද යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "21",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "21. යෙ ච සක්කෙසු පඤ්ඤත්තා තෙ සුණොහි යථා කථං,{3}\nඑළකලොමානි පත්තො ච, ඔවාදො චෙව භෙසජ්ජං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "21. යම් සිකපද කෙනෙක් ශාක්‍ය ජනපදයෙහි දී පණවන ලදහු ද, ඔවුන් අසව. කෙසේ යැ යත්: එළකලෝම ධෝවන යැ, ඌනපංචබන්‍ධන යැ, භික්ඛුනෝවාද යැ, භේසජ්ජ විඤ්ඤපන යැ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "22",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "22. සූචි ආරඤ්ඤිකො චෙව ඡ එතෙ{4} කාපිලවත්ථවෙ,\nඋදකසුද්ධියා ඔවාදො, භික්ඛුනීසු පවුච්චන්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "22. සුචිඝර යැ, ආරඤ්ඤක යැ, මෙහෙණන් කෙරෙහි වූ උදකශුද්ධිකය සමඟ ඕවාද යැ යි යන තෙල අට සිඛය කිඹුල්වත් නුවර දී පණවන ලදැයි කියනු ලැබේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "23",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "23. යෙ ච භග්ගෙසු පඤ්ඤත්තා තෙ සුණොහි යථා කථං,{5}\nසමාදහිත්වා විසිබ්බෙන්ති සාමිසෙන සසිත්ථකං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "23. යම් සිකපද කෙනෙක් භගුදනවුහි දී පණවන ලදහු ද, ඔවුන් අසව. කෙසේ යැ යත්: ජෝතිසමාදහන යැ. සාමිසය සමග සසිත්‍ථකසිඛ යැයි (යන තුන් සිඛය භගුදනවුහි දී පනවන ලදී.)"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "24",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "24. පාරාජිකානි චත්තාරි සඞ්ඝාදිසෙසානි භවන්ති,\nසත්ත ච නිස්සග්ගියා අට්ඨ ද්වත්තිංසති ච ඛුද්දකා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "24. පරිජි සතරෙක් ද සඟවෙසෙස් සතෙක් ද නිසඟි අටෙක් ද පචිති දෙතිසෙක් ද"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "25",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "25. ද්වෙ ගාරය්හා තයො සෙක්ඛා{6} ඡ පඤ්ඤාස සික්ඛාපදා,\nඡසු නගරෙසු පඤ්ඤත්තා බුද්ධෙනාදිච්චබන්ධුනා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "25. ගාරය්හ දෙකෙක් ද සේඛිය තුණෙක් දැයි සපණස් සිකපද කෙනෙක් සූර්‍ය්‍යබන්‍ධු වූ බුදුන් විසින් නගර සයෙක දී පණවන ලදහ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "26",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "26. ඡ ඌන තීණි සතානි සබ්බෙ සාවත්ථියං කතා,\nකාරුණිකෙන බුද්ධෙන ගොතමෙන යසස්සිනා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "26. කාරුණික වූ යශස්වී වූ ගෞතම ගෝත්‍ර ඇති බුදුරජුන් විසින් සයකින් අඩු සෙසු සියලු තෙසිය සිකපදයෝ සැවැතෙහි දී පණවන ලදහු යි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "336"
+   ],
+   "likeness": [
+    0.96
+   ],
+   "edges": [
+    0.95,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "336",
+     "stanzas": [
+      [
+       [
+        "gatha1",
+        "Yaṃ taṃ (yaṃ yaṃ (ka.)) pucchimha akittayi no;"
+       ],
+       [
+        "gatha2",
+        "Taṃ taṃ byākataṃ anaññathā;"
+       ],
+       [
+        "gatha3",
+        "Aññaṃ taṃ pucchāmi tadiṅgha brūhi;"
+       ],
+       [
+        "gatha2",
+        "Garuka lahukañcāpi sāvasesaṃ;"
+       ],
+       [
+        "gatha3",
+        "Anavasesaṃ duṭṭhullañca aduṭṭhullaṃ;"
+       ],
+       [
+        "gathalast",
+        "Ye ca yāvatatiyakā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Sādhāraṇaṃ asādhāraṇaṃ;"
+       ],
+       [
+        "gatha2",
+        "Vibhattiyo ca (vipattiyo ca (sī. syā.)) yehi samathehi sammanti;"
+       ],
+       [
+        "gatha3",
+        "Sabbānipetāni viyākarohi;"
+       ],
+       [
+        "gathalast",
+        "Handa vākyaṃ suṇoma te."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Ekatiṃsā ye garukā, aṭṭhettha anavasesā;"
+       ],
+       [
+        "gatha2",
+        "Ye garukā te duṭṭhullā, ye duṭṭhullā sā sīlavipatti;"
+       ],
+       [
+        "gathalast",
+        "Pārājikaṃ saṅghādiseso, ‘‘sīlavipattī’’ti vuccati."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Thullaccayaṃ pācittiyā, pāṭidesanīyaṃ dukkaṭaṃ;"
+       ],
+       [
+        "gatha2",
+        "Dubbhāsitaṃ yo cāyaṃ, akkosati hasādhippāyo;"
+       ],
+       [
+        "gathalast",
+        "Ayaṃ sā ācāravipattisammatā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Viparītadiṭṭhiṃ gaṇhanti, asaddhammehi purakkhatā;"
+       ],
+       [
+        "gatha2",
+        "Abbhācikkhanti sambuddhaṃ, duppaññā mohapārutā;"
+       ],
+       [
+        "gathalast",
+        "Ayaṃ sā diṭṭhivipattisammatā."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Ājīvahetu ājīvakāraṇā pāpiccho icchāpakato asantaṃ abhūtaṃ uttarimanussadhammaṃ ullapati, ājīvahetu ājīvakāraṇā sañcarittaṃ samāpajjati, ājīvahetu ājīvakāraṇā – ‘‘yo te vihāre vasati, so bhikkhu arahā’’ti bhaṇati, ājīvahetu ājīvakāraṇā bhikkhu paṇītabhojanāni attano atthāya viññāpetvā bhuñjati, ājīvahetu ājīvakāraṇā bhikkhunī paṇītabhojanāni attano atthāya viññāpetvā bhuñjati, ājīvahetu ājīvakāraṇā sūpaṃ vā odanaṃ vā agilāno attano atthāya viññāpetvā bhuñjati. Ayaṃ sā ājīvavipatti sammatā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Ekādasa yāvatatiyakā, te suṇohi yathātathaṃ;"
+       ],
+       [
+        "gatha2",
+        "Ukkhittānuvattikā, aṭṭha yāvatatiyakā;"
+       ],
+       [
+        "gathalast",
+        "Ariṭṭho caṇḍakāḷī ca, ime te yāvatatiyakā."
+       ]
+      ]
+     ],
+     "pts": [
+      "5.0146"
+     ],
+     "title": "2. Catuvipattiṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "1. යං තං අපුච්ඡිම්හ අකිත්තයී නො,\nතං තං බ්යාකතං අනඤ්ඤථා;\nඅඤ්ඤං තං පුච්ඡාමි තදිඞ්ඝ බ්රූහි."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. යම් ඒ (ශික්‍ෂාපද භේදයක්) විචාළෙමු ද, ඒ භේදය අපට වදාළ සේක. ඒ ඒ සිඛ නො වෙනස් ව පවසන ලදී. ඔබගෙන් අනෙකක් පුළුවුස්මි. එබැවින් එය වදාළ මැනැවැ."
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "චතුවිපත්ති",
+     "si_title": "චතු විපත්තීහු",
+     "si_title_notes": []
+    },
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "2. ගරුක ලහුකඤ්චාපි සාවසෙසං නාවසෙසං.\nදුට්ඨුල්ලඤ්ච අදුට්ඨුල්ලං යෙ ච යාවතතියකා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. ගරුලහු ඇවැත් ද සාවසේස අනවසේස ඇවැත් ද තුළුල් නොතුළුල් ඇවැත් ද යාවතතියක ඇවැත් ද,"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "3",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "3. සාධාරණාසාධාරණං විපත්තියො{1} යෙහි සමථෙහි සම්මන්ති,\nසබ්බානිපෙතානි වියාකරොහි හන්ද වාක්යං සුණොම තෙ."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "3. සාධාරණ අසාධාරණ ඇවැත් ද විපත්ති භේදය ද ශමථ භේදය ද මේ සියල්ල වදාළ මැනැවි. දැන් ඔබගේ වචනය අසමු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "4",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "4. එකතිංසා යෙ ගරුකා අට්ඨෙත්ථ අනවසෙසා,\nයෙ ගරුකා තෙ දුට්ඨුල්ලා යෙ දුට්ඨුල්ලා සා සීලවිපත්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "4. (මහණ මෙහෙණන් පිළිබඳ පැණ වූ) යම් ගරු ඇවැත් එක්තිසෙක් වේ ද ඔවුනතුරෙහි අටදෙනෙක් සාවසේස වෙති, යම් ඇවැත් කෙනෙක් ගරුක වෙත් ද ඔහු දුට්ඨුල්ල නම් වෙති, යම් ඇවැත් කෙනෙක් දුට්ඨුල්ල වෙත් ද ඒ සීලවිපත්ති නමු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "5",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "5. පාරාජිකං සඞ්ඝාදිසෙසො සීලවිපත්තීති වුච්චති,\nථුල්ලච්චයං පාචිත්තියං පාටිදෙසනීයං තථා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "5. පරිජි සඟවෙසෙස් සීලවිපත්ති යයි කියනු ලැබේ. ථුලැසි යැ පචිති යැ එසේ ම පිළිදෙස්නි යැ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "6",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "6. දුක්කටං දුබ්භාසිතං යො චායං අක්කොසති,\nහස්සාධිප්පායො අයං සා ආචාරවිපත්ති සම්මතා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "6. දුකුළා යැ කෙළි සිනා අදහස් ඇති වැ යම් මේ පුද්ගලයෙක් ගටයා බෙණේ ද මේ දුබැසිය දැයි යන මේ ඇවැත් ආචාරවිපත්ති යි සම්මත යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "7",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "7. විපරීතදිට්ඨිං ගණ්හන්ති අසද්ධම්මෙහි පුරක්ඛතා,\nඅබ්භාචික්ඛන්ති සම්බුද්ධං දුප්පඤ්ඤා මොහපාරුතා\nඅයං සා දිට්ඨි විපත්තිසම්මතා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "7. අසද්ධර්‍මයන් විසින් පෙරටු කරණ ලද නුවණ නැත්තා වූ මෝහයෙන් වැසී සිටියෝ මිසදිටුව ගණිත් ද, බුදුරජුන්ට නැතිදොස් පහළ කෙරෙත් ද, මේ දිට්ඨිවිපත්ති යි සම්මත යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "8",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "8. ආජීවහෙතු ආජීවකාරණා පාපිච්ඡො ඉච්ඡාපකතො අසන්තං අභූතං උත්තරිමනුස්සධම්මං උල්ලපති, ආජීවහෙතු ආජීවකාරණා සඤ්චරිත්තං සමාපජ්ජති, ආජීවහෙතු ආජීවකාරණා ‘යො තෙ විහාරෙ වසති සො භික්ඛු අරහා’ති භණති, ආජීවහෙතු ආජීවකාරණා භික්ඛු පණීතභොජනානි අත්තනො අත්ථාය විඤ්ඤාපෙත්වා භුඤ්ජති, ආජීවහෙතු ආජීවකාරණා භික්ඛු සූපං වා ඔදනං වා අගිලානො අත්තනො අත්ථාය විඤ්ඤාපෙත්වා භුඤ්ජති. අයං සා ආජීවවිපත්ති සම්මතා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "8. ආජීව හේතුයෙන් ආජීව කාරණයෙන් ලාමක අදහස් ඇත්තේ ලාමක අදහසින් මඩනා ලදුයේ තමා කෙරෙහි නැති තමා කෙරෙහි නොවූ උතුරුමිනිස්ධර්‍ම පවසා ද, ආජීව හේතුයෙන් ආජීව කාරණයෙන් සඤ්චරිත්තයට පැමිණේ ද, ආජීව හේතුයෙන් ආජීව කාරණයෙන් “තොපගේ වෙහෙරැ යමෙක් වෙසේ ද ඒ මහණ රහත්”යි කියා ද, ආජීව හේතුයෙන් ආජීවකාරණයෙන් මහණ තමා පිණිස පිණිබොජුන් විනවා ගෙණ වළඳා ද, ආජීව හේතුයෙන් - ආජීව කාරණයෙන් මහණෙක් සූප හෝ ඕදන හෝ නොගිලන් වැ තමා පිණිස විනවා ගෙණ වළඳා ද, මේ ආජීවවිපත්ති යි සම්මත යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "9",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "9. එකාදස යාවතතියකා තෙ සුණොහි යථා කථං,\nඋක්ඛිත්තානුවත්තිකා අට්ඨ යාවතතියකා ;\nඅරිට්ඨො චණ්ඩකාළී ච ඉමෙ තෙ යාවතතියකා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "9. යාවතතියක සිඛ එකොළොසෙකැ, ඒ කිසේ යැයි අසව: උක්ඛිත්තානුවත්ත යැ. යාවතතියක අට යැ, අරිට්ඨ යැ, චණ්ඩකාළියැ යන මොහු යාවතතියක සිඛයෝ යි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "337"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    0.97
+   ],
+   "cst": [
+    {
+     "label": "337",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Kati chedanakāni? Kati bhedanakāni? Kati uddālanakāni? Kati anaññapācittiyāni? Kati bhikkhusammutiyo? Kati sāmīciyo? Kati paramāni?"
+       ]
+      ],
+      [
+       [
+        "gathalast",
+        "Kati jānanti paññattā, buddhenādiccabandhunā."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Cha chedanakāni. Ekaṃ bhedanakaṃ. Ekaṃ uddālanakaṃ. Cattāri anaññapācittiyāni. Catasso bhikkhusammutiyo. Satta sāmīciyo. Cuddasa paramāni."
+       ]
+      ],
+      [
+       [
+        "gathalast",
+        "Sodasa (soḷasa (sī. syā.) aṭṭhakathā oloketabbā) jānanti paññattā, buddhenādiccabandhunā."
+       ]
+      ]
+     ],
+     "pts": [],
+     "title": "3. Chedanakādi"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "1. කති ඡෙදනකානි කති භෙදනකානි,\nකති උද්දාලනකානි කති අනඤ්ඤපාචිත්තියානි."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් පණවන ලද ඡේදනක සිඛ කෙතෙක් ද, භේදනක සිඛ කෙතෙක් ද, උද්දාලනක සිඛ කෙතෙක් ද, අනේඤපචිතිසිඛ කෙතෙක් ද,"
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "ඡෙදනකාදි",
+     "si_title": "ඡේදනකාදීහු",
+     "si_title_notes": []
+    },
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "2. කති භික්ඛුසම්මුතියො කති සාමීචියො කති පරමානි,\nකති ජානන්ති පඤ්ඤත්තා බුද්ධෙනාදිච්චබන්ධුනා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. භික්‍ෂු සම්මුතිසිඛ කෙතෙක් ද, සාමීචිසිඛ කෙතෙක් ද, පරමසිඛ කෙතෙක් ද, ජානන්තිසිඛ කෙතෙක් ද යත්:"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "3",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "3. ඡ ඡෙදනකානි එකං භෙදනකං,\nඑකං උද්දාලනකං චත්තාරි අනඤ්ඤපාචිත්තියානි."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "3. සූර්‍ය්‍යබන්‍ධු වූ බුදුරජුන් විසින් පණවනලද ඡේදනකසිඛ සදෙනෙකැ, එක් භේදනක සිඛයෙකැ, එක් උද්දාලනක සිඛයෙකැ, අනඤ්ඤපචිතිසිඛ සතරෙකැ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "4",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "4. චතස්සො භික්ඛුසම්මුතියො සත්ත සාමීචියො චුද්දස පරමානි,\nසොළස{1} ජානන්ති පඤ්ඤත්තා බුද්ධෙනාදිච්චබන්ධුනා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "4. භික්‍ෂුසම්මුතිසිඛ සතරෙකැ, සාමීචිසිඛ සතෙකැ, පරමසිඛ තුදුසෙකැ, ජානන්තිසිඛ සොළසෙකි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "338"
+   ],
+   "likeness": [
+    0.98
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "338",
+     "stanzas": [
+      [
+       [
+        "gatha1",
+        "Vīsaṃ dve satāni bhikkhūnaṃ sikkhāpadāni;"
+       ],
+       [
+        "gatha2",
+        "Uddesaṃ āgacchanti uposathesu;"
+       ],
+       [
+        "gatha3",
+        "Tīṇi satāni cattāri bhikkhunīnaṃ sikkhāpadāni;"
+       ],
+       [
+        "gathalast",
+        "Uddesaṃ āgacchanti uposathesu."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Chacattārīsā bhikkhūnaṃ, bhikkhunīhi asādhāraṇā;"
+       ],
+       [
+        "gathalast",
+        "Sataṃ tiṃsā ca bhikkhunīnaṃ, bhikkhūhi asādhāraṇā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Sataṃ sattati chacceva, ubhinnaṃ asādhāraṇā;"
+       ],
+       [
+        "gathalast",
+        "Sataṃ sattati cattāri, ubhinnaṃ samasikkhatā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Vīsaṃ dve satāni bhikkhūnaṃ sikkhāpadāni;"
+       ],
+       [
+        "gatha2",
+        "Uddesaṃ āgacchanti uposathesu;"
+       ],
+       [
+        "gathalast",
+        "Te suṇohi yathātathaṃ."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Pārājikāni cattāri, saṅghādisesāni bhavanti terasa;"
+       ],
+       [
+        "gathalast",
+        "Aniyatā dve honti."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Nissaggiyāni tiṃseva, dvenavuti ca khuddakā;"
+       ],
+       [
+        "gathalast",
+        "Cattāro pāṭidesanīyā, pañcasattati sekhiyā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Vīsaṃ dve satāni cime honti bhikkhūnaṃ sikkhāpadāni;"
+       ],
+       [
+        "gathalast",
+        "Uddesaṃ āgacchanti uposathesu."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Tīṇi satāni cattāri, bhikkhunīnaṃ sikkhāpadāni;"
+       ],
+       [
+        "gathalast",
+        "Uddesaṃ āgacchanti uposathesu, te suṇohi yathātathaṃ."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Pārājikāni aṭṭha, saṅghādisesāni bhavanti sattarasa;"
+       ],
+       [
+        "gathalast",
+        "Nissaggiyāni tiṃseva, sataṃ saṭṭhi cha ceva khuddakāni pavuccanti."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Aṭṭha pāṭidesanīyā, pañcasattati sekhiyā;"
+       ],
+       [
+        "gatha2",
+        "Tīṇi satāni cattāri cime honti bhikkhunīnaṃ sikkhāpadāni;"
+       ],
+       [
+        "gathalast",
+        "Uddesaṃ āgacchanti uposathesu."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Chacattārīsā bhikkhūnaṃ, bhikkhunīhi asādhāraṇā;"
+       ],
+       [
+        "gathalast",
+        "Te suṇohi yathātathaṃ."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Saṅghādisesā, dve aniyatehi aṭṭha;"
+       ],
+       [
+        "gathalast",
+        "Nissaggiyāni dvādasa, tehi te honti vīsati."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Dvevīsati khuddakā, caturo pāṭidesanīyā;"
+       ],
+       [
+        "gathalast",
+        "Chacattārīsā cime honti, bhikkhūnaṃ bhikkhunīhi asādhāraṇā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Sataṃ tiṃsā ca bhikkhunīnaṃ, bhikkhūhi asādhāraṇā;"
+       ],
+       [
+        "gathalast",
+        "Te suṇohi yathātathaṃ."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Pārājikāni cattāri, saṅghamhā dasa nissare;"
+       ],
+       [
+        "gatha2",
+        "Nissaggiyāni dvādasa, channavuti ca khuddakā;"
+       ],
+       [
+        "gathalast",
+        "Aṭṭha pāṭidesanīyā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Sataṃ tiṃsā cime honti bhikkhunīnaṃ, bhikkhūhi asādhāraṇā;"
+       ],
+       [
+        "gatha2",
+        "Sataṃ sattati chacceva, ubhinnaṃ asādhāraṇā;"
+       ],
+       [
+        "gathalast",
+        "Te suṇohi yathātathaṃ."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Pārājikāni cattāri, saṅghādisesāni bhavanti soḷasa;"
+       ],
+       [
+        "gatha2",
+        "Aniyatā dve honti, nissaggiyāni catuvīsati;"
+       ],
+       [
+        "gatha3",
+        "Sataṃ aṭṭhārasā ceva, khuddakāni pavuccanti;"
+       ],
+       [
+        "gathalast",
+        "Dvādasa pāṭidesanīyā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Sataṃ sattati chaccevime honti, ubhinnaṃ asādhāraṇā;"
+       ],
+       [
+        "gatha2",
+        "Sataṃ sattati cattāri, ubhinnaṃ samasikkhatā;"
+       ],
+       [
+        "gathalast",
+        "Te suṇohi yathātathaṃ."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Pārājikāni cattāri, saṅghādisesāni bhavanti satta;"
+       ],
+       [
+        "gatha2",
+        "Nissaggiyāni aṭṭhārasa, samasattati khuddakā;"
+       ],
+       [
+        "gathalast",
+        "Pañcasattati sekhiyāni."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Sataṃ sattati cattāri cime honti, ubhinnaṃ samasikkhatā;"
+       ],
+       [
+        "gathalast",
+        "Aṭṭhe pārājikā ye durāsadā, tālavatthusamūpamā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Paṇḍupalāso puthusilā, sīsacchinnova so naro;"
+       ],
+       [
+        "gathalast",
+        "Tālova matthakacchinno, aviruḷhī bhavanti te."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Tevīsati saṅghādisesā, dve aniyatā;"
+       ],
+       [
+        "gatha2",
+        "Dve cattārīsa nissaggiyā;"
+       ],
+       [
+        "gathalast",
+        "Aṭṭhāsītisataṃ pācittiyā, dvādasa pāṭidesanīyā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Pañcasattati sekhiyā, tīhi samathehi sammanti;"
+       ],
+       [
+        "gathalast",
+        "Sammukhā ca paṭiññāya, tiṇavatthārakena ca."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Dve uposathā dve pavāraṇā;"
+       ],
+       [
+        "gatha2",
+        "Cattāri kammāni jinena desitā;"
+       ],
+       [
+        "gatha3",
+        "Pañceva uddesā caturo bhavanti;"
+       ],
+       [
+        "gathalast",
+        "Anaññathā āpattikkhandhā ca bhavanti satta."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Adhikaraṇāni cattāri sattahi samathehi sammanti;"
+       ],
+       [
+        "gathalast",
+        "Dvīhi catūhi tīhi kiccaṃ ekena sammati."
+       ]
+      ]
+     ],
+     "pts": [
+      "5.0147",
+      "5.0148"
+     ],
+     "title": "4. Asādhāraṇādi"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "1. වීසං ද්වෙ සතානි භික්ඛූනං සික්ඛාපදානි,\nඋද්දෙසං ආගච්ඡන්ති උපොසථෙසු,"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. මහණුන් පිළිබඳ දෙසිය විස්සෙක් සිකපදයෝ පෙහෙවස්හි උදෙසීමට පැමිණෙති."
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "අසාධාරණකාදි",
+     "si_title": "අසාධාරණකාදිහු",
+     "si_title_notes": []
+    },
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "2. තීණි සතානි චත්තාරි භික්ඛුනීනං සික්ඛාපදානි,\nඋද්දෙසං ආගච්ඡන්ති උපොසථෙසු."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. මෙහෙණන් පිළිබඳ තුන්සිය සතරෙක් සිකපදයෝ පෙහෙවස්හි උදෙසීමට පැමිණෙත්."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "3",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "3. ඡ චත්තාලීසා භික්ඛූනං භික්ඛුනීහි අසාධාරණා,\nසතං තිංසා ච භික්ඛුනීනං භික්ඛූහි අසාධාරණා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "3. මහණුන් පිළිබඳ සසාළිස් සිකපද කෙනෙක් මෙහෙණන් හා අසාධාරණ වෙති. මෙහෙණන් පිළිබඳ එක්සියතිස් සිකපද කෙනෙක් මහණුන් හා අසාධාරණ වෙත්."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "4",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "4. සතං සත්තති ඡච්චෙව උභින්නං අසාධාරණා,\nසතං සත්තති චත්තාරි උභින්නං සමසික්ඛතා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "4. එක්සිය සසැත්තෑ සිකපද කෙනෙක් දෙපසට අසාධාරණ වෙති. එක්සිය සූසැත්තෑ සිකපද කෙනෙක් දෙපසට සම සිඛයෝ වෙත්."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "5",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "5. වීසං ද්වෙ සතානි භික්ඛූනං සික්ඛාපදානි,\nඋද්දෙසං ආගච්ඡන්ති උපොසථෙසු තෙ සුණොහි යථා කථං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "5. මහණුන් පිළිබඳ දෙසිය විස්සෙක් සිකපදයෝ පෙහෙවස්හි උදෙසීමට පැමිණෙත්. ඔවුන් අසව, කිසේ යැ යත්:"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "6",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "6. පාරාජිකානි චත්තාරි සඞ්ඝාදිසෙසානි භවන්ති තෙරස,\nඅනියතා ද්වෙ හොන්ති නිස්සග්ගියානි තිංසෙව;\nද්වෙ නවුති ච ඛුද්දකා චත්තාරො පාටිදෙසනීයා,\nපඤ්චසත්තති සෙඛියා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "6. සිවු පරිජි ද තෙළෙස් සඟවෙසෙස් ද දෙ අනියත ද තිස් නිසඟි ද, දෙ අනූ පචිති ද, සිවු පිළිදෙස්නීහු ද පන්සැත්තෑ සිඛ කරණීහු ද වෙත්."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "7",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "7. වීසං ද්වෙ සතානි චිමෙ{2} හොන්ති භික්ඛූනං,\nසික්ඛාපදානි උද්දෙසං ආගච්ඡන්ති උපොසථෙසු."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "7. මහණුන් පිළිබඳ මේ දෙසිය විස්සක් වූ සිකපදයෝ පෙහෙවස්හි උදෙසීමට පැමිණෙත්."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "8",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "8. තීණි සතානි චත්තාරි භික්ඛුනීනං සික්ඛාපදානි,\nඋද්දෙසං ආගච්ඡන්ති උපොසථෙසු තෙ සුණොහි යථා කථං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "8. මෙහෙණන් පිළිබඳ තුන්සිය සතරක් සිකපදයෝ පෙහෙවස්හි උදෙසීමට පැමිණෙත්. ඔවුන් අසව, කිසේ යැ යත්:"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "9",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "9. පාරාජිකානි අට්ඨ සඞ්ඝාදිසෙසානි භවන්ති සත්තරස,\nනිස්සග්ගියානි තිංසෙව සතං සට්ඨි ඡ ච්චෙව ඛුද්දකානි පවුච්චන්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "9. අට පරිජි ද සතළොස් සඟවෙසෙස්හු ද වෙති. නිසඟි තිසෙක් මැ යි. පචිතිහු එක්සිය සසැටෙකැයි කියනු ලැබෙත්,"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "10",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "10. අට්ඨ පාටිදෙසනීයා පඤ්ච සත්තති සෙඛියා,\nතීණි සතානි චත්තාරිමෙ හොන්ති භික්ඛුනීනං;\nසික්ඛාපදානි උද්දෙසං ආගච්ඡන්ති උපොසථෙසු."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "10. අට පිළිදෙස්නීහු ද පන්සැත්තෑ සිඛකරණීහු දැයි මෙහෙණන් පිළිබඳ මේ තුන්සිය සතරක් වූ සිකපදයෝ වෙති. ඔහු පෙහෙවස්හි උදෙසීමට පැමිණෙත්."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "11",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "11. ඡ චත්තාලීස භික්ඛූනං භික්ඛුනීහි අසාධාරණා,\nතෙ සුණොහි යථා කථං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "11. මහණුන් පිළිබඳ සසාළිස් සිකපද කෙනෙක් මෙහෙණන් හා අසාධාරණ වෙති. ඔවුන් අසව, කිසේ යැ යත්:"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "12",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "12. ඡ සඞ්ඝාදිසෙසා ද්වීහි අනියතෙහි{1} අට්ඨ,\nනිස්සග්ගියානි ද්වාදස තෙ තෙහි හොන්ති වීසති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "12. සඟවෙසෙස් සදෙන දෙ අනියතය සමග අටෙකි. නිසඟි දොළොස යැ, ඔහු යථෝක්තයන් හා විස්සක් වෙති."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "13",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "13. ද්වාවීසති ඛුද්දකා චත්තාරො පාටිදෙසනීයා,\nඡ චත්තාලීසාපිමෙ හොන්ති භික්ඛූනං භික්ඛුනීහි අසාධාරණා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "13. පචිති දෙවිස්සෙකි. පිළිදෙස්නී සතරෙකි. මහණුන් පිළිබඳ මේ සසාළිස් සිඛයෝ මෙහෙණන් හා අසාධාරණ වෙත්."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "14",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "14. සතං තිංසා ච භික්ඛුනීනං භික්ඛූහි අසාධාරණා,\nතෙ සුණොහි යථා කථං.{2}"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "14. මෙහෙණන් පිළිබඳ එක්සියතිසක් සිකපදයෝ මහණුන් හා අසාධාරණ වෙති. ඔවුන් අසව කිසේ යැ යත්:"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "15",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "15. පාරාජිකානි චත්තාරි සඞ්ඝම්හා දස නිස්සරෙ,\nනිස්සග්ගියානි ද්වාදස ඡන්නවුති ච ඛුද්දකා අට්ඨ පාටිදෙසනීයා;\nසතං තිංසාපිමෙ හොන්ති භික්ඛුනීනං භික්ඛූහි අසාධාරණා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "15. සතර පරිජි ද සඞ්ඝයා කෙරෙන් බැහැර කටයුතු නිස්සාරණීය නම් වූ දස සඟවෙසෙස් ද දොළොස් නිසඟීහු ද සයානූ සුද්ධ පචිති ද අට පිළිදෙස්නීහු දැයි මෙහෙණන් පිළිබඳ මහණුන් හා අසාධාරණ වූ මොහු එක්සියතිස් සිඛයෝ වෙත්."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "16",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "16. සතං සත්තති ඡච්චෙව උභින්නං අසාධාරණා,\nතෙ සුණොහි යථා කථං.{3}"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "16. මහණ මෙහෙණ දෙපසට අසාධාරණ වූ සිඛ එක්සිය සසැත්තෑවෙක් මැ යි ඔවුන් අසව, කිසේ යැ යත්:"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "17",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "17. පාරාජිකානි චත්තාරි සඞ්ඝාදිසෙසානි භවන්ති සොළස,\nඅනියතානි ච ද්වෙ හොන්ති නිස්සග්ගියානි චතුවීසති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "17. පරිජි සතරෙක් ද සඟවෙසෙස් සොළසෙක් ද වෙයි. දෙ අනියත ද සූවිසි නිසඟි ද වෙයි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "18",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "18. සතං අට්ඨාරසා චෙව ඛුද්දකානි පවුච්චන්ති ද්වාදස පාටිදෙසනීයා\nසතං සත්තති ඡ චෙවපිමෙ හොන්ති උභින්නං අසාධාරණා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "18. එක්සිය අටළොස් පචිතිහු ද දොළොස් පිළිදෙස්නීහු ද කියනු ලැබෙත්. (මහණ-මෙහෙණ) දෙපසට අසාධාරණ වූ මේ එක්සිය සසැත්තෑ ශික්‍ෂාවෝ වෙති."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "19",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "19. සතං සත්තති චත්තාරි උභින්නං සමසික්ඛතා,\nතෙ සුණොහි යථා කථං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "19. මහණ-මෙහෙණ උභය සාධාරණ ශික්‍ෂාවෝ එක්සියසිවුසැත්තෑ කෙනෙකි. ඔවුන් මෙසේ අසව: කිසේ යැ යත්:"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "20",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "20. පාරාජිකානි චත්තාරි සඞ්ඝාදිසෙසානි භවන්ති සත්ත,\nනිස්සග්ගියානි අට්ඨාරස සමසත්තති ඛුද්දකා පඤ්චසත්තති සෙඛියා;\nසතං සත්තති චත්තාරිපිමෙ හොන්ති උභින්නං සමසික්ඛතා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "20. සතර පරිජි ද සත් සඟවෙසෙස් ද අටළොස් නිසඟිපචිති ද සම සැත්තෑ සුද්ධ පචිති ද පන්සැත්තෑ සිඛකරණීහු ද යන මේ එක්සිය සිවු සැත්තෑ ශික්‍ෂාවෝ. මහණ මෙහෙණ දෙපසට සම වෙත්."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "21",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "21. අට්ඨෙව පාරාජිකා යෙ දුරාසදා තාලවත්ථුසමූපමා,\nපණ්ඩුපලාසො පුථුසිලා සීසච්ඡින්නොව සො නරො.\nතාලොව මත්ථකා ඡින්නො අවිරූළ්හී භවන්ති තෙ."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "21. (සප්‍රතිභය හෙයින්) දුරාසද වූ (මූලෝච්ඡින්න) තාලවාස්තුවක් වැනි වූ පාරාජිකාපත්තීහු අට දෙනෙක් මැ වෙති. පරිජි අවන් පුඟුල් තෙම පඬුවන්පතක් සේ බිඳුණු ගලක් සේ හිස්සුන් එකක්හු සේ මුදුන් සුන් තලක් සේ වටාලා පියවිබවට නො එයි. එසෙයින් මැ ඒ පාරාජිකාපත්තීහු වටාලා ප්‍රකෘති භාවයට නො එත්."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "22",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "22. තෙවීසති සඞ්ඝාදිසෙසා ද්වෙ අනියතා ද්වෙ චත්තාලීස නිස්සග්ගියා\nඅට්ඨාසීති සතං පාචිත්තියා ද්වාදස පාටිදෙසනීයා,"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "22-23. තෙවිසි සඟවෙසෙස් ද අනියත දෙක ද දෙසාළිස් නිසඟි ද, එක්සිය අසූඅටක් පචිති ද දොළොස් පිළිදෙස්නීහු ද, පන්සැත්තෑ සිඛකරණීහු ද යන මොහු සම්මුඛාවිනයෙන් ද පටිඤ්ඤාතකරණයෙන් ද තිණවත්‍ථාරකයෙන් දැයි තුන් ශමථයෙන් සන්හිඳෙත්."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "23",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "23. පඤ්ච සත්තති සෙඛියා තීහි සමථෙහි සම්මන්ති.\nසම්මුඛා ච පටිඤ්ඤාය, තිණවත්ථාරකෙන ච."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": ""
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "24",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "24. ද්වෙ උපොසථා ද්වෙ පවාරණා චත්තාරි කම්මානි ජිනෙන දෙසිතා,\nපඤ්චෙව උද්දෙසා චත්තාරො භවන්ති අනඤ්ඤථා,\nආපත්තික්ඛන්ධා ච භවන්ති සත්ත."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "24. ජිනරාජයන් වහන්සේ විසින් දෙසන ලද (භික්‍ෂු-භික්‍ෂුණි) උපෝසථ දෙක ද පවුරුණු දෙක ද (අධර්‍මවර්‍ගාදී) කර්‍ම සතර ද පාමොක් උදෙසීම් පස ද (භික්‍ෂුණීන්ගේ වශයෙන්) සතර ද ඇවත් කඳු සතදැයි මොහු අන් පරිද්දකින් නො වෙත්."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "25",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "25. අධිකරණානි චත්තාරි සත්තහි සමථෙහි සම්මන්ති,\nද්වීහි චතූහි තීහි කිච්චං එකෙන සම්මති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "25. සතර අධිකරණයෝ සප්ත ශමථයෙන් සන්හිඳෙත්. දෙශමථයෙන් ද සිවු ශමථයෙන් ද තුන් ශමථයෙන් ද සන්හිඳෙත්. කිච්චාධිකරණය එක් ශමථයකින් සන් හිඳෙයි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "339"
+   ],
+   "likeness": [
+    0.98
+   ],
+   "edges": [
+    0.97,
+    0.68
+   ],
+   "cst": [
+    {
+     "label": "339",
+     "stanzas": [
+      [
+       [
+        "gatha1",
+        "‘Pārājika’nti yaṃ vuttaṃ, taṃ suṇohi yathātathaṃ;"
+       ],
+       [
+        "gatha2",
+        "Cuto paraddho bhaṭṭho ca, saddhammā hi niraṅkato;"
+       ],
+       [
+        "gathalast",
+        "Saṃvāsopi tahiṃ natthi, tenetaṃ iti vuccati."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "‘Saṅghādiseso’ti yaṃ vuttaṃ, taṃ suṇohi yathātathaṃ;"
+       ],
+       [
+        "gatha2",
+        "Saṅghova deti parivāsaṃ, mūlāya paṭikassati;"
+       ],
+       [
+        "gathalast",
+        "Mānattaṃ deti abbheti, tenetaṃ iti vuccati."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "‘Aniyato’ti yaṃ vuttaṃ, taṃ suṇohi yathātathaṃ;"
+       ],
+       [
+        "gatha2",
+        "Aniyato na niyato, anekaṃsikataṃ padaṃ;"
+       ],
+       [
+        "gathalast",
+        "Tiṇṇamaññataraṃ ṭhānaṃ, ‘aniyato’ti pavuccati."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "‘Thullaccaya’nti yaṃ vuttaṃ, taṃ suṇohi yathātathaṃ;"
+       ],
+       [
+        "gatha2",
+        "Ekassa mūle yo deseti, yo ca taṃ paṭigaṇhati;"
+       ],
+       [
+        "gathalast",
+        "Accayo tena samo natthi, tenetaṃ iti vuccati."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "‘Nissaggiya’nti yaṃ vuttaṃ, taṃ suṇohi yathātathaṃ;"
+       ],
+       [
+        "gatha2",
+        "Saṅghamajjhe gaṇamajjhe, ekasseva ca ekato;"
+       ],
+       [
+        "gathalast",
+        "Nissajjitvāna deseti, tenetaṃ iti vuccati."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "‘Pācittiya’nti yaṃ vuttaṃ, taṃ suṇohi yathātathaṃ;"
+       ],
+       [
+        "gatha2",
+        "Pāteti kusalaṃ dhammaṃ, ariyamaggaṃ aparajjhati;"
+       ],
+       [
+        "gathalast",
+        "Cittasaṃmohanaṭṭhānaṃ, tenetaṃ iti vuccati."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "‘Pāṭidesanīya’nti yaṃ vuttaṃ, taṃ suṇohi yathātathaṃ;"
+       ],
+       [
+        "gatha2",
+        "Bhikkhu aññātako santo, kicchā laddhāya bhojanaṃ;"
+       ],
+       [
+        "gathalast",
+        "Sāmaṃ gahetvā bhuñjeyya, ‘gārayha’nti pavuccati."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Nimantanāsu bhuñjantā chandāya, vosāsati tattha bhikkhuniṃ;"
+       ],
+       [
+        "gathalast",
+        "Anivāretvā tahiṃ bhuñje, gārayhanti pavuccati."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Saddhācittaṃ kulaṃ gantvā, appabhogaṃ anāḷiyaṃ (anāḷhiyaṃ (sī. syā.));"
+       ],
+       [
+        "gathalast",
+        "Agilāno tahiṃ bhuñje, gārayhanti pavuccati."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Yo ce araññe viharanto, sāsaṅke sabhayānake;"
+       ],
+       [
+        "gathalast",
+        "Aviditaṃ tahiṃ bhuñje, gārayhanti pavuccati."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Bhikkhunī aññātikā santā, yaṃ paresaṃ mamāyitaṃ;"
+       ],
+       [
+        "gatha2",
+        "Sappi telaṃ madhuṃ phāṇitaṃ, macchamaṃsaṃ atho khīraṃ;"
+       ],
+       [
+        "gathalast",
+        "Dadhiṃ sayaṃ viññāpeyya bhikkhunī, gārayhapattā sugatassa sāsane."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "‘Dukkaṭa’nti yaṃ vuttaṃ, taṃ suṇohi yathātathaṃ;"
+       ],
+       [
+        "gathalast",
+        "Aparaddhaṃ viraddhañca, khalitaṃ yañca dukkaṭaṃ."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Yaṃ manusso kare pāpaṃ, āvi vā yadi vā raho;"
+       ],
+       [
+        "gathalast",
+        "‘Dukkaṭa’nti pavedenti, tenetaṃ iti vuccati."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "‘Dubbhāsita’nti yaṃ vuttaṃ, taṃ suṇohi yathātathaṃ;"
+       ],
+       [
+        "gatha2",
+        "Dubbhāsitaṃ durābhaṭṭhaṃ, saṃkiliṭṭhañca yaṃ padaṃ;"
+       ],
+       [
+        "gathalast",
+        "Yañca viññū garahanti, tenetaṃ iti vuccati."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "‘Sekhiya’nti yaṃ vuttaṃ, taṃ suṇohi yathātathaṃ;"
+       ],
+       [
+        "gathalast",
+        "Sekkhassa sikkhamānassa, ujumaggānusārino."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Ādi cetaṃ caraṇañca, mukhaṃ saññamasaṃvaro;"
+       ],
+       [
+        "gathalast",
+        "Sikkhā etādisī natthi, tenetaṃ iti vuccati."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "(udā. 45 udānepi) Channamativassati, vivaṭaṃ nātivassati;"
+       ],
+       [
+        "gathalast",
+        "Tasmā channaṃ vivaretha, evaṃ taṃ nātivassati."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Gati migānaṃ pavanaṃ, ākāso pakkhinaṃ gati;"
+       ],
+       [
+        "gathalast",
+        "Vibhavo gati dhammānaṃ, nibbānaṃ arahato gatīti."
+       ]
+      ],
+      [
+       [
+        "centre",
+        "Gāthāsaṅgaṇikaṃ."
+       ]
+      ]
+     ],
+     "pts": [
+      "5.0149"
+     ],
+     "title": "5. Pārājikādiāpatti"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "1. පාරාජිකන්ති යං වුත්තං තං සුණොහි යථා කථං,\nචුතො පරද්ධො භට්ඨො ච සද්ධම්මා හි නිරංකතො{1}\nසංවාසොපි තහිං නත්ථි, තෙනෙතං ඉති වුච්චති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. පාරාජික යැ යි යමක් කියන ලද ද, එය අසව. කිසේ යැ යත්: ශාසනයෙන් ච්‍යුත වී ද පැරැදුනේ ද, ගිලිහුණේ ද, දුරුකරණ ලද්දේ ද, ඔහු කෙරෙහි (උපෝසථ පවාරණාදී විසින්) සමග විසීමෙක් ද නැති. එහෙයින් මෙය පරිජි යැ යි කියනු ලැබේ."
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "පාරාජිකාදි ආපත්ති",
+     "si_title": "පාරාජීකාදී ආපත්ති",
+     "si_title_notes": []
+    },
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "2. සඞ්ඝාදිසෙසොති යං වුත්තං තං සුණොහි යථා කථං{2},\nසඞ්ඝොව දෙති පරිවාසං, මූලාය පටිකස්සති,\nමානත්තං දෙති අබ්භෙති තෙනෙතං ඉති වුච්චති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. සඞ්ඝාදිසේස යැ යි යමක් කියන ලද ද, එය අසව. කිසේ යැ යත්: සඞ්ඝයා ම පිරිවෙස් දෙයි. මූලායපටිකස්සන කර්‍මය කෙරෙයි. මානත දෙයි. අබ්භාන කර්‍මය කෙරේ. (සඞ්ඝයා මුල මැද අග යන තුන් තැන ම කැමති විය යුතු ය යන) ඒ අර්‍ත්‍ථයෙන් තෙල ඇවැත සඞ්ඝාදිසේස යැ යි කියනු ලැබේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "3",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "3. අනියතොති යං වුත්තං තං සුණොහි යථා කථං,2\nඅනියතො න නියතො අනෙකංසිකතං පදං;\nතිණ්ණමඤ්ඤතරං ඨානං අනියතොති පවුච්චති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "3. අනියත යැ යි යමක් කියනලද ද, එය අසව. කිසේ යැ යත්: නියත නැත්තේ අනියත නමි. නියම නො කරණ ලද සිකපද යයි. (පරිජි-සඟවෙසෙස්-පචිති යන) තුන් ඇවතින් එක්තරා ඇවැතකට පැමිණේ ද, (එහෙයින්) අනියත යැ යි කියනු ලැබේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "4",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "4. ථුල්ලච්චයන්ති යං වුත්තං තං සුණොහි යථා කථං,\nඑකස්ස මූලෙ යො දෙසෙති යො ච තං පතිගණ්හති;\nඅච්චයො තෙන සමො නත්ථි තෙනෙතං ඉති වුච්චති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "4. ථුල්ලච්චය යැ යි යමක් කියන ලද ද, එය අසව. කිසේ යැ යත්: යමෙක් එකක්හුගේ සමීපයෙහි ඇවැත් දෙසයි ද, යමෙකුත් එය පිළිගණී ද එය හා සම වූ (අන් දේසනාගාමිනී) ඇවැතෙක් නැත් ද, එහෙයින් තෙල ථුල්ලච්චය යි කියනු ලැබේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "5",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "5. නිස්සග්ගියන්ති යං වුත්තං තං සුණොහි යථා කථං,2\nසඞ්ඝමජ්ඣෙ ගණමජ්ඣෙ, එකස්සෙව එකතො;\nනිස්සජ්ජිත්වාන දෙසෙති තෙනෙතං ඉති වුච්චති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "5. නිස්සග්ගිය යැ යි යමක් කියන ලද ද, එය අසව. කිසේ යැ යත්: සඟමැද හෝ ගණමැද හෝ එකක්හු වෙතැ හෝ එක් වැ නිසදා ඇවැත් දෙසා ද, එබැවින් තෙල නිස්සග්ගියැ යි කියනු ලැබේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "6",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "6. පාචිත්තියන්ති යං වුත්තං තං සුණොහි යථා කථං,2\nපාතෙති කුසලං ධම්මං අරියමග්ගපරජ්ඣති;\nචිත්තසම්මොහනට්ඨානං තෙනෙතං ඉති වුච්චති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "6. පාචිත්තිය යි යමක් කියන ලද ද, එය අසව. කිසේ යැ යත්: කුසලචිත්තය හෙළා ද ආර්‍ය්‍යමාර්‍ගය වරදවා ද සිත මුළාකිරීමට කරුණු වේ ද, එබැවින් තෙල පාචිත්තිය යි කියනු ලැබේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "7",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "7. පාටිදෙසනීයන්ති යං වුත්තං තං සුණොහි යථා කථං,\nභික්ඛු අඤ්ඤාතකො සන්තො කිච්ඡා ලද්ධාය භොජනං.\nසාමං ගහෙත්වා භුඤ්ජෙය්ය ගාරය්හන්ති පවුච්චති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "7. පාටිදේසනීය යැ යි යමක් කියන ලද ද, එය අසව. කිසේ යැ යත්: භික්‍ෂු තෙම නොනෑ වූයේ දුකසේ ලද තැනැත්තියගේ බොජුනක් තෙමේ ගෙණ වළඳනේ ද ඒ ගර්‍හා කටයුතු යැ යි කියනු ලැබේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "8",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "8. නිමන්තනාසු භුඤ්ජන්තං{3} ඡන්දාය, වොසාසති තත්ථ භික්ඛුනී,{4}\nඅනිවාරෙත්වා තහිං භුඤ්ජෙ ගාරය්හන්ති පවුච්චති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "8. නිමන්ත්‍රණයන්හි වළඳන්නහු එහි දී මෙහෙණක් තොමෝ රුචියෙන් (“ඉධ ඕදනං දෙථ” යනාදීන්) විධාන කෙරේ නම් එහි දී (“අපසක්ක තාව භගිනී” යනාදීන්) නො වළකා වළඳන්නේ වේ ද ඒ ගර්‍හා කටයුතු යයි කියනු ලැබේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "9",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "9. සද්ධාචිත්තං කුලං ගන්ත්වා අප්පභොගං අනාළ්හියං,{5}\nඅගිලානො තහිං භුඤ්ජෙ ගාරය්හන්ති පවුච්චති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "9. ස්වල්ප සම්පත් ඇති නැළියකට වඩා වී නැති දිළිඳු වූ සැදැහැසිත් ඇති සේඛ කුලයකට ගොස් නො ගිලන් වැ එහි වළඳා නම් ගර්‍හා කටයුතු යයි කියනු ලැබේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "10",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "10. යො චෙ අරඤ්ඤෙ විහරන්තො සාසඞ්කෙ සභයානකෙ,\nඅවිදිතං තහිං භුඤ්ජෙ ගාරය්හන්ති පවුච්චති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "10. යම් මහණෙක් සැකසහිත වූ බියසහිත වූ වනයෙහි ඉදින් වසන්නේ එහි දී පෙරැ නො දන්වන ලද භෝජනය අනුභව කෙරේ නම් ගර්‍හා කටයුතු යයි කියනු ලැබේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "11",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "11. භික්ඛුනී අඤ්ඤාතිකා සන්තා යං පරෙසං මමායිතං,\nසප්පි තෙලං මධුං ඵාණිතං මච්ඡමංසං අථොපි ඛීරං;\nදධිං සයං විඤ්ඤාපෙය්ය භික්ඛුනී ගාරය්හපත්තා සුගතස්ස සාසනෙ."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "11. මෙහෙණක් තොමෝ නොනෑ වූවා අනුන් විසින් මමත්‍වය කරණලද ගිතෙල් තෙල් මී පැණි දියමස් ගොඩමස් කිරි දිහි තොමෝ විනවා පරිභෝග කෙරේ නම් බුදුසසුන්හි ගැරහියයුතු බවට පැමිණියා වෙයි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "12",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "12. දුක්කටන්ති යං වුත්තං තං සුණොහි යථා කථං,\nඅපරද්ධං විරද්ධඤ්ච ඛලිතං යඤ්ච දුක්කටං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "12. දුක්කට යැ යි යමක් වදාරණ ලද ද, එය අසව කිසේ යැ යත්: නපුරු කොට කරණලද්දෙක් වරදවා කරණලද්දෙක් පමාදොසෙක් යම් (එබඳුවූ) දුෂ්කෘතයෙක් වේ ද,"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "13",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "13. යං මනුස්සො කරෙ පාපං ආවි වා යදි වා රහො,\nදුක්කටන්ති පවෙදෙන්ති තෙනෙතං ඉති වුච්චති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "13. මිනිස් තෙම එළියෙහි හෝ රහස්හි හෝ යම් පවක් කරන්නේ (එය) දුක්කට යැ යි (නුවණැත්තෝ) පවසත් ද, එහෙයින් මෙය දුක්කට යැ යි කියනු ලැබේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "14",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "14. දුබ්භාසිතන්ති යං වුත්තං තං සුණොහි යථා කථං,\nදුබ්භාසිතං දුරාභට්ඨං සංකිලිට්ඨඤ්ච යං පදං;\nයඤ්ච විඤ්ඤූ ගරහන්ති තෙනෙතං ඉති වුච්චති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "14. දුබ්භාසිත යැ යි යමක් කියන ලද ද, එය අසව, කිසේ යැ යත්: යම් හෙයකින් නපුරු කොට කියනලද සකිළිටු වූ යම්බඳු වචනයකට දුඛභාසිත යැ යි නුවණැත්තෝ ගරහත් ද, එහෙයින් මෙයද දුබ්භාසිත යැ යි කියනු ලැබේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "15",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "15. සෙඛියන්ති යං වුත්තං තං සුණොහි යථා කථං,\nසෙඛස්ස සික්ඛමානස්ස උජුමග්ගානුසාරිනො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "15. සේඛියා යැ යි යමක් කියනලද ද, එය අසව, කිසේ යැ යත්: ඍජුමාර්‍ගය අනුව හැසිරෙණසුලු වූ (උපරිගුණාධිගමය සඳහා) හික්මෙන්නා වූ ශෛක්‍ෂ පුද්ගලයාහට."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "16",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "16. ආදිපෙතං චරණඤ්ච මුඛං සංයමසංවරො,\nසික්ඛා එතාදිසී නත්ථි තෙනෙතං ඉති වුච්චති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "16. තෙල සේඛියාව මුල් වෙයි, යළි පාදය ද වෙයි, ප්‍රමුඛද්වාරය වෙයි, සන්හිඳීම වෙයි, සංවරය වේ. එහෙයින් ම මේ හා සමාන වූ සිඛයෙක් නැති. මෙකරුණෙන් මෙය සේඛියා යි කියනු ලැබේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "17",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "17. ඡන්නමතිවස්සති , විවටං නාතිවස්සති,\nතස්මා ඡන්නං විවරෙථ එවං තං නාතිවස්සති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "17. ඇවැත් (සඞ්ඛ්‍යාත ගෙය) සොයන ලදුයේ අතිශයින් කෙලෙස් වැසි වසියි, විවෘත වූයේ කෙලෙස් වැසි නො වසියි, එහෙයින් පිළිසන් ඇවැත විවෘත කරන්නේ යැ. එසේ ඇති කල්හි කෙලෙස් වැසි නො වසී."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "18",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "18. ගති මිගානං පවනං, ආකාසො පක්ඛිනං ගති,\nවිභවො ගති ධම්මානං නිබ්බානං අරහතො ගති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "18. මෘගයනට වනලැහැබ පිළිසරණ වෙයි, පක්‍ෂීනට අහස පිළිසරණ වෙයි, සියලු සඞ්ඛත ධර්‍මයනට (ඔවුනතර) නොවීම පිළිසරණ (අස්වැසීම) වෙයි, රහත්හට (අනුපාදිශේෂ) නිර්‍වාණධාතුව එකැතින් පිළිසරණ වේ."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  }
+ ],
+ "end": {
+  "pali": [
+   "Tassuddānaṃ –",
+   "Sattanagaresu paññattā, vipatti caturopi ca;",
+   "Bhikkhūnaṃ bhikkhunīnañca, sādhāraṇā asādhāraṇā;",
+   "Sāsanaṃ anuggahāya, gāthāsaṅgaṇikaṃ idanti.",
+   "Gāthāsaṅgaṇikaṃ niṭṭhitaṃ."
+  ],
+  "apz": [],
+  "bjt": [
+   {
+    "type": "centered",
+    "text": "ගාථාසඩ්ගණිකය නිමි."
+   },
+   {
+    "type": "unindented",
+    "text": "**එහි නාමාවලිය:**"
+   },
+   {
+    "type": "paragraph",
+    "text": "1. සප්ත නගරයෙහි පැණවූ සිකපද ද විපත්ති සතර ද භික්‍ෂු - භික්‍ෂුණීන් පිළිබඳ වූ සාධාරණ අසාධාරණ සිකපද ද ඇතුළත් මේ ගාථා සඞ්ඝණිකය ශාසනානුග්‍රහය පිණිස වේ."
+   }
+  ],
+  "bjt_notes": []
+ },
+ "report": {
+  "joined": [],
+  "low": []
+ }
+}

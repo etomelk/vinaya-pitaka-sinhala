@@ -1,0 +1,2460 @@
+{
+ "book": "pv",
+ "n": 10,
+ "cst": "vin02m4",
+ "cst_head": "Adhikaraṇabhedo",
+ "name": "Adhikaraṇabhedo",
+ "labels": [
+  "340",
+  "341",
+  "342",
+  "343",
+  "344",
+  "345",
+  "346",
+  "347",
+  "348",
+  "349",
+  "350",
+  "351",
+  "352",
+  "353",
+  "354",
+  "355",
+  "356",
+  "357",
+  "358"
+ ],
+ "plk_file": null,
+ "bjt_file": [
+  "vp-pv-5.json"
+ ],
+ "bjt_pali_title": "අධිකරණභෙදො",
+ "bjt_si_title": "අධිකරණ භේද",
+ "bjt_page": 106,
+ "khandhaka": true,
+ "rows": [
+  {
+   "labels": [
+    "340"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "340",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "(cūḷava. 215; pari. 275) Cattāri adhikaraṇāni. Vivādādhikaraṇaṃ, anuvādādhikaraṇaṃ, āpattādhikaraṇaṃ, kiccādhikaraṇaṃ – imāni cattāri adhikaraṇāni."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Imesaṃ catunnaṃ adhikaraṇānaṃ kati ukkoṭā? Imesaṃ catunnaṃ adhikaraṇānaṃ dasa ukkoṭā. Vivādādhikaraṇassa dve ukkoṭā, anuvādādhikaraṇassa cattāro ukkoṭā, āpattādhikaraṇassa tayo ukkoṭā, kiccādhikaraṇassa eko ukkoṭo – imesaṃ catunnaṃ adhikaraṇānaṃ ime dasa ukkoṭā."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Vivādādhikaraṇaṃ ukkoṭento kati samathe ukkoṭeti? Anuvādādhikaraṇaṃ ukkoṭento kati samathe ukkoṭeti? Āpattādhikaraṇaṃ ukkoṭento kati samathe ukkoṭeti? Kiccādhikaraṇaṃ ukkoṭento kati samathe ukkoṭeti?"
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Vivādādhikaraṇaṃ ukkoṭento dve samathe ukkoṭeti. Anuvādādhikaraṇaṃ ukkoṭento cattāro samathe ukkoṭeti. Āpattādhikaraṇaṃ ukkoṭento tayo samathe ukkoṭeti. Kiccādhikaraṇaṃ ukkoṭento ekaṃ samathaṃ ukkoṭeti."
+       ]
+      ]
+     ],
+     "pts": [
+      "5.0150"
+     ],
+     "title": "1. Ukkoṭanabhedādi"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "1. චත්තාරි අධිකරණානි : විවාදාධිකරණං, අනුවාදාධිකරණං, ආපත්තාධිකරණං, කිච්චාධිකරණං : ඉමානි චත්තාරි අධිකරණානි."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. අධිකරණ සතරෙකි: විවාදාධිකරණ යැ අනුවාදාධිකරණ යැ ආපත්තාධිකරණ යැ කිච්චාධිකරණ යි. මේ අධිකරණ සතර යැ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "ඉමෙසං චතුන්නං අධිකරණානං කති උක්කොටා : ඉමෙසං චතුන්නං අධිකරණානං දස උක්කොටා : විවාදාධිකරණස්ස ද්වෙ උක්කොටා, අනුවාදාධිකරණස්ස චත්තාරො උක්කොටා, ආපත්තාධිකරණස්ස තයො උක්කොටා, කිච්චාධිකරණස්ස එකො උක්කොටො, ඉමෙසං චතුන්නං අධිකරණානං ඉමෙ දස උක්කොටා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "මේ සතර අධිකරණයන්ගේ උක්කෝටන (යලි විසඳුම් පිණිස ඉදිරියට ඇදීම්) කෙතෙක් ද යත්: මේ සතර අධිකරණයන්ගේ උක්කෝටන දශයෙකි: විවාදාධිකරණය පිළිබඳ උක්කෝටන දෙකෙකැ, අනුවාදාධිකරණය පිළිබඳ උක්කෝටන සතරෙකැ, ආපත්තාධිකරණය පිළිබඳ උක්කෝටන තුණෙකැ, කිච්චාධිකරණය පිළිබඳ උක්කෝටන එකෙකි. මේ සතර අධිකරණයන්ගේ මේ දස උක්කෝටන යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "2. විවාදාධිකරණං උක්කොටෙන්තො කති සමථෙ උක්කොටෙති, අනුවාදාධිකරණං උක්කොටෙන්තො කති සමථෙ උක්කොටෙති, ආපත්තාධිකරණං උක්කොටෙන්තො කති සමථෙ උක්කොටෙති, කිච්චාධිකරණං උක්කොටෙන්තො කති සමථෙ උක්කොටෙති :"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. විවාදාධිකරණය උක්කෝටනය කරන්නේ කෙතෙක් ශමථයන් උක්කෝටනය කෙරේ ද, අනුවාදාධිකරණය උක්කෝටනය කරන්නේ කෙතෙක් ශමථයන් උක්කෝටනය කෙරේද, ආපත්තාධිකරණය උක්කෝටනය කරන්නේ කෙතෙක් ශමථයන් උක්කෝටනය කෙරේ ද, කිච්චාධිකරණය උක්කෝටනය කරන්නේ කෙතෙක් ශමථයන් උක්කෝටනය කෙරේ ද යත්:"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "විවාදාධිකරණං උක්කොටෙන්තො ද්වෙ සමථෙ උක්කොටෙති. අනුවාදාධිකරණං උක්කොටෙන්තො චත්තාරො සමථෙ උක්කොටෙති. ආපත්තාධිකරණං උක්කොටෙන්තො තයො සමථෙ උක්කොටෙති. කිච්චාධිකරණං උක්කොටෙන්තො එකං සමථං උක්කොටෙති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "විවාදාධිකරණය උක්කෝටනය කරන්නේ ශමථ දෙකක් උක්කෝටනය කෙරෙයි, අනුවාදාධිකරණය උක්කෝටනය කරන්නේ ශමථ සතරක් උක්කෝටනය කෙරෙයි, ආපත්තාධිකරණය උක්කෝටනය කරන්නේ ශමථ තුණක් උක්කෝටනය කෙරෙයි, කිච්චාධිකරණය උක්කෝටනය කරන්නේ එක් ශමථයක් උක්කෝටනය කෙරේ."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "341"
+   ],
+   "likeness": [
+    0.98
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "341",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Kati ukkoṭā? Katihākārehi ukkoṭanaṃ pasavati? Katihaṅgehi samannāgato puggalo adhikaraṇaṃ ukkoṭeti? Kati puggalā adhikaraṇaṃ ukkoṭentā āpattiṃ āpajjanti?"
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Dvādasa ukkoṭā. Dasahākārehi ukkoṭanaṃ pasavati. Catūhaṅgehi samannāgato puggalo adhikaraṇaṃ ukkoṭeti. Cattāro puggalā adhikaraṇaṃ ukkoṭentā āpattiṃ āpajjanti?"
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Katame dvādasa ukkoṭā? Akataṃ kammaṃ, dukkaṭaṃ kammaṃ, puna kātabbaṃ kammaṃ, anihataṃ, dunnihataṃ, puna nihanitabbaṃ, avinicchitaṃ, duvinicchitaṃ, puna vinicchitabbaṃ, avūpasantaṃ, duvūpasantaṃ, puna vūpasametabbanti – ime dvādasa ukkoṭā."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Katamehi dasahākārehi ukkoṭanaṃ pasavati? Tattha jātakaṃ adhikaraṇaṃ ukkoṭeti, tattha jātakaṃ vūpasantaṃ adhikaraṇaṃ ukkoṭeti, antarāmagge adhikaraṇaṃ ukkoṭeti, antarāmagge vūpasantaṃ adhikaraṇaṃ ukkoṭeti, tattha gataṃ adhikaraṇaṃ ukkoṭeti, tattha gataṃ vūpasantaṃ adhikaraṇaṃ ukkoṭeti, sativinayaṃ ukkoṭeti, amūḷhavinayaṃ ukkoṭeti, tassapāpiyasikaṃ ukkoṭeti, tiṇavatthārakaṃ ukkoṭeti – imehi dasahākārehi ukkoṭanaṃ pasavati."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Katamehi catūhaṅgehi samannāgato puggalo adhikaraṇaṃ ukkoṭeti? Chandāgatiṃ gacchanto adhikaraṇaṃ ukkoṭeti, dosāgatiṃ gacchanto adhikaraṇaṃ ukkoṭeti, mohāgatiṃ gacchanto adhikaraṇaṃ ukkoṭeti, bhayāgatiṃ gacchanto adhikaraṇaṃ ukkoṭeti – imehi catūhaṅgehi samannāgato puggalo adhikaraṇaṃ ukkoṭeti."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Katame cattāro puggalā adhikaraṇaṃ ukkoṭentā āpattiṃ āpajjanti? Tadahupasampanno ukkoṭeti ukkoṭanakaṃ pācittiyaṃ, āgantuko ukkoṭeti ukkoṭanakaṃ pācittiyaṃ, kārako ukkoṭeti ukkoṭanakaṃ pācittiyaṃ, chandadāyako ukkoṭeti ukkoṭanakaṃ pācittiyaṃ – ime cattāro puggalā adhikaraṇaṃ ukkoṭentā āpattiṃ āpajjanti."
+       ]
+      ]
+     ],
+     "pts": [
+      "5.0151"
+     ]
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "3",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "3. කති උක්කොටා, කතිහාකාරෙහි උක්කොටනං පසවති, කතිහඞ්ගෙහි සමන්නාගතො පුග්ගලො අධිකරණං උක්කොටෙති, කති පුග්ගලා අධිකරණං උක්කොටෙන්තා ආපත්තිං ආපජ්ජන්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "3. උක්කෝටනයෝ කෙතෙක් ද, කෙතෙක් අයුරෙකින් උක්කෝටනය දනවයි ද, කෙතෙක් අඞ්ගයෙන් යුක්ත පුද්ගල තෙමේ අධිකරණය උක්කෝටනය කෙරේ ද, කෙතෙක් පුද්ගලයෝ අධිකරණය උක්කෝටනය කරන්නාහු ඇවැත් අවදිත් ද යත්:"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "ද්වාදස උක්කොටා, දසහාකාරෙහි උක්කොටනං පසවති. චතූහඞ්ගෙහි සමන්නාගතො පුග්ගලො අධිකරණං උක්කොටෙති, චත්තාරො පුග්ගලා අධිකරණං උක්කොටෙන්තා ආපත්තිං ආපජ්ජන්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "උක්කෝටන දොළොසෙකි, දශ අයුරෙකින් උක්කෝටනය දනවයි, සිවු අඟෙකින් යුත් පුද්ගල තෙමේ අධිකරණය උක්කෝටනය කෙරෙයි, පුඟුලෝ සතරදෙනෙක් අධිකරණය උක්කෝටනය කරන්නාහු ඇවැත් අවදිත්."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "4",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "4. කතමෙ ද්වාදස උක්කොටා : අකතං කම්මං, දුක්කටං කම්මං, පුන කාතබ්බං කම්මං, අනිහතං, දුන්නිහතං, පුන නිහනිතබ්බං, අවිනිච්ඡිතං, දුවිනිච්ඡිතං, පුන විනිච්ඡිතබ්බං, අවූපසන්තං, දුවූපසන්තං, පුන උපසමෙතබ්බන්ති ඉමෙ ද්වාදස උක්කොටා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "4. දොළොස් උක්කෝටනයෝ කවරහු ද යත්: නොකරණලද කර්‍ම යැ, වරදවා කරණ ලද කර්‍ම යැ, නැවැත කටයුතු කර්‍ම යැ, නො සන්හිඳුවන ලද්ද යැ, වරදවා සන්හිඳු වන ලද්ද යැ, නැවැත සන්හිඳවියයුත්ත යැ, නො විසඳනලද්ද යැ, වරදවා විසඳනලද්ද යැ, නැවැත විසඳියයුත්ත යැ, ව්‍යුපශමනය නො කරණ ලද්ද යැ, වරදවා ව්‍යුපශමනය කරණ ලද්ද යැ, නැවත ව්‍යුපශමනය කටයුත්ත යැ යි. මේ දොළොස් උක්කෝටනයෝ යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "5",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "5. කතමෙහි දසහාකාරෙහි උක්කොටනං පසවති : තත්ථ ජාතකං අධිකරණං උක්කොටෙති, තත්ථ ජාතකං වූපසන්තං අධිකරණං උක්කොටෙති, අන්තරාමග්ගෙ අධිකරණං උක්කොටෙති, අන්තරාමග්ගෙ වූපසන්තං අධිකරණං උක්කොටෙති, තත්ථ ගතං අධිකරණං උක්කොටෙති, තත්ථ ගතං වූපසන්තං අධිකරණං උක්කොටෙති, සතිවිනයං උක්කොටෙති, අමූළ්හවිනයං උක්කොටෙති, තස්සපාපිය්යසිකං උක්කොටෙති, තිණවත්ථාරකං උක්කොටෙති. ඉමෙහි දසහාකාරෙහි උක්කොටනං පසවති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "5. කවර දශ අයුරෙකින් උක්කෝටනය දනවා ද යත්: ඒ විහාරයෙහි හටගත් අධිකරණය උක්කෝටනය කෙරෙයි, එහි හටගත් සන්හිඳුවන ලද අධිකරණ උක්කෝටනය කෙරෙයි, අතරමඟැ අධිකරණය උක්කෝටනය කෙරෙයි, අතරමඟ සන්හිඳුවනලද අධිකරණය උක්කෝටනය කෙරෙයි, එහි ගියහු එහි ම හිඳුවා විනිශ්චය කළ අධිකරණය උක්කෝටනය කෙරෙයි, එහි ගියහු එහි ම හිඳුවා සන්හිඳුවනලද අධිකරණය උක්කෝටනය කෙරෙයි, සතිවිනය උක්කෝටනය කෙරෙයි, අමූළ්හවිනය උක්කෝටනය කෙරෙයි, තස්සපාපිය්‍යසිකාව උක්කෝටනය කෙරෙයි, තිණවත්‍ථාරකය උක්කෝටනය කෙරේ. මේ දශ අයුරින් උක්කෝටනය දනවයි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "6",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "6. කතමෙහි චතුහඞ්ගෙහි සමන්නාගතො පුග්ගලො අධිකරණං උක්කොටෙති : ඡන්දාගතිං ගච්ඡන්තො අධිකරණං උක්කොටෙති, දොසාගතිං -පෙ- මොහාගතිං -පෙ- භයාගතිං ගච්ඡන්තො අධිකරණං උක්කොටෙති : ඉමෙහි චතුහඞ්ගෙහි සමන්නාගතො පුග්ගලො අධිකරණං උක්කොටෙති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "6. කවර සිවු අඟෙකින් යුත් පුද්ගල තෙමේ අධිකරණය උක්කෝටනය කෙරේ ද යත්: ඡන්‍දයෙන් අගතියට යන්නේ අධිකරණය උක්කෝටනය කෙරෙයි, ද්වේෂයෙන් අගතියට යන්නේ ... මෝහයෙන් අගතියට යන්නේ ... බියෙන් අගතියට යන්නේ අධිකරණය උක්කෝටනය කෙරේ. මේ සිවුඅඟින් යුත් පුද්ගල තෙමේ අධිකරණය උක්කෝටනය කෙරේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "7",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "7. කතමෙ චත්තාරො පුග්ගලා අධිකරණං උක්කොටෙන්තා ආපත්තිං ආපජ්ජන්ති : තදහුපසම්පන්නො උක්කොටෙති උක්කොටනකං පාචිත්තියං, ආගන්තුකො උක්කොටෙති උක්කොටනකං පාචිත්තියං, කාරකො උක්කොටෙති උක්කොටනකං පාචිත්තියං, ඡන්දදායකො උක්කොටෙති උක්කොටනකං පාචිත්තියං. ඉමෙ චත්තාරො පුග්ගලා අධිකරණං උක්කොටෙන්තා ආපත්තිං ආපජ්ජන්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "7. කවර පුද්ගලයෝ සතර දෙනෙක් අධිකරණය උක්කෝටනය කරන්නාහු ඇවැත් අවදිත් ද යත්: එදවස උපසපන් වූයේ උක්කෝටනය කෙරේ නම් උක්කෝටනක පචිතිය වෙයි, ආගන්තුක තෙමේ උක්කෝටනය කෙරේ නම් උක්කෝටනක පචිතිය වෙයි, කාරක තෙමේ උක්කෝටනය කෙරේ නම් උක්කෝටනක පචිතිය වෙයි, ඡන්‍දදායක තෙමේ උක්කෝටනය කෙරේ නම් උක්කෝටනක පචිතිය වේ. මේ පුද්ගලයෝ සතර දෙන අධිකරණය උක්කෝටනය කරන්නාහු ඇවැත් අවදිත්."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "342"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "342",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Vivādādhikaraṇaṃ kiṃnidānaṃ, kiṃsamudayaṃ, kiṃjātikaṃ, kiṃpabhavaṃ, kiṃsambhāraṃ, kiṃsamuṭṭhānaṃ? Anuvādādhikaraṇaṃ kiṃnidānaṃ, kiṃsamudayaṃ, kiṃjātikaṃ, kiṃpabhavaṃ, kiṃsambhāraṃ, kiṃsamuṭṭhānaṃ? Āpattādhikaraṇaṃ kiṃnidānaṃ, kiṃsamudayaṃ, kiṃjātikaṃ, kiṃpabhavaṃ, kiṃsambhāraṃ, kiṃsamuṭṭhānaṃ? Kiccādhikaraṇaṃ kiṃnidānaṃ, kiṃsamudayaṃ, kiṃjātikaṃ, kiṃpabhavaṃ, kiṃsambhāraṃ, kiṃsamuṭṭhānaṃ?"
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Vivādādhikaraṇaṃ vivādanidānaṃ vivādasamudayaṃ vivādajātikaṃ vivādapabhavaṃ vivādasambhāraṃ vivādasamuṭṭhānaṃ. Anuvādādhikaraṇaṃ anuvādanidānaṃ anuvādasamudayaṃ anuvādajātikaṃ anuvādapabhavaṃ anuvādasambhāraṃ anuvādasamuṭṭhānaṃ. Āpattādhikaraṇaṃ āpattinidānaṃ āpattisamudayaṃ āpattijātikaṃ āpattipabhavaṃ āpattisambhāraṃ āpattisamuṭṭhānaṃ. Kiccādhikaraṇaṃ kiccayanidānaṃ kiccayasamudayaṃ kiccayajātikaṃ kiccayapabhavaṃ kiccayasambhāraṃ kiccayasamuṭṭhānaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Vivādādhikaraṇaṃ kiṃnidānaṃ, kiṃsamudayaṃ, kiṃjātikaṃ, kiṃpabhavaṃ, kiṃsambhāraṃ, kiṃsamuṭṭhānaṃ? Anuvādādhikaraṇaṃ…pe… āpattādhikaraṇaṃ…pe… kiccādhikaraṇaṃ kiṃnidānaṃ, kiṃsamudayaṃ, kiṃjātikaṃ, kiṃpabhavaṃ, kiṃsambhāraṃ, kiṃsamuṭṭhānaṃ?"
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Vivādādhikaraṇaṃ hetunidānaṃ, hetusamudayaṃ, hetujātikaṃ, hetupabhavaṃ, hetusambhāraṃ, hetusamuṭṭhānaṃ. Anuvādādhikaraṇaṃ…pe… āpattādhikaraṇaṃ…pe… kiccādhikaraṇaṃ hetunidānaṃ, hetusamudayaṃ, hetujātikaṃ, hetupabhavaṃ, hetusambhāraṃ, hetusamuṭṭhānaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Vivādādhikaraṇaṃ kiṃnidānaṃ, kiṃsamudayaṃ, kiṃjātikaṃ, kiṃpabhavaṃ, kiṃsambhāraṃ, kiṃsamuṭṭhānaṃ? Anuvādādhikaraṇaṃ …pe… āpattādhikaraṇaṃ…pe… kiccādhikaraṇaṃ kiṃnidānaṃ, kiṃsamudayaṃ, kiṃjātikaṃ, kiṃpabhavaṃ, kiṃsambhāraṃ, kiṃsamuṭṭhānaṃ?"
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Vivādādhikaraṇaṃ paccayanidānaṃ, paccayasamudayaṃ, paccayajātikaṃ, paccayapabhavaṃ, paccayasambhāraṃ, paccayasamuṭṭhānaṃ. Anuvādādhikaraṇaṃ…pe… āpattādhikaraṇaṃ…pe… kiccādhikaraṇaṃ paccayanidānaṃ, paccayasamudayaṃ, paccayajātikaṃ, paccayapabhavaṃ, paccayasambhāraṃ, paccayasamuṭṭhānaṃ."
+       ]
+      ]
+     ],
+     "pts": [],
+     "title": "2. Adhikaraṇanidānādi"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "1. විවාදාධිකරණං කිංනිදානං, කිංසමුදයං, කිංජාතිකං, කිංපභවං, කිංසම්භාරං, කිංසමුට්ඨානං : අනුවාදාධිකරණං කිංනිදානං, කිංසමුදයං, කිංජාතිකං, කිංපභවං, කිංසම්භාරං, කිංසමුට්ඨානං : ආපත්තාධිකරණං කිංනිදානං, කිංසමුදයං, කිංජාතිකං, කිංපභවං, කිංසම්භාරං, කිංසමුට්ඨානං : කිච්චාධිකරණං කිංනිදානං, කිංසමුදයං, කිංජාතිකං, කිංපභවං, කිංසම්භාරං, කිංසමුට්ඨානං :"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. විවාදාධිකරණය කුමක් නිදාන කොට ඇත්තේ ද, කුමක් සමුදය කොට ඇත්තේ ද, කුමක් ජාති කොට ඇත්තේ ද, කුමක් ප්‍රභව කොට ඇත්තේ ද, කුමක් සම්භාර (රැස්) කොට ඇත්තේ ද, කුමක් සමුට්ඨාන කොට ඇත්තේ ද යත්: අනුවාදාධිකරණය කුමක් නිදාන කොට ඇත්තේ ද, කුමක් සමුදය කොට ඇත්තේ ද, කුමක් ජාති කොට ඇත්තේ ද, කුමක් ප්‍රභව කොට ඇත්තේ ද, කුමක් සම්භාර කොට ඇත්තේ ද, කුමක් සමුට්ඨාන කොට ඇත්තේ ද යත්: ආපත්තාධිකරණය කුමක් නිදාන කොට ඇත්තේ ද, කුමක් සමුදය කොට ඇත්තේ ද, කුමක් ජාති කොට ඇත්තේ ද, කුමක් ප්‍රභව කොට ඇත්තේ ද, කුමක් සම්භාර කොට ඇත්තේ ද, කුමක් සමුට්ඨාන කොට ඇත්තේ ද යත්: කිච්චාධිකරණය කුමක් නිදාන කොට ඇත්තේ ද, කුමක් සමුදය කොට ඇත්තේ ද, කුමක් ජාති කොට ඇත්තේ ද, කුමක් ප්‍රභව කොට ඇත්තේ ද, කුමක් සම්භාර කොට ඇත්තේ ද, කුමක් සමුට්ඨාන කොට ඇත්තේ ද යත්:"
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "අධිකරණනිදානාදයො",
+     "si_title": "අධිකරණනිදානාදිය",
+     "si_title_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "විවාදාධිකරණං විවාදනිදානං විවාදසමුදයං විවාදජාතිකං විවාදප්පභවං, විවාදසම්භාරං, විවාදසමුට්ඨානං. අනුවාදාධිකරණං අනුවාදනිදානං, අනුවාදසමුදයං, අනුවාදජාතිකං, අනුවාදප්පභවං, අනුවාදසම්භාරං, අනුවාදසමුට්ඨානං. ආපත්තාධිකරණං ආපත්තිනිදානං, ආපත්තිසමුදයං, ආපත්තිජාතිකං, ආපත්තිප්පභවං, ආපත්තිසම්භාරං, ආපත්තිසමුට්ඨානං. කිච්චාධිකරණං කිච්චයනිදානං, කිච්චයසමුදයං, කිච්චයජාතිකං, කිච්චයපභවං, කිච්චයසම්භාරං, කිච්චයසමුට්ඨානං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "විවාදාධිකරණය (අටළොස් භේදකර වස්තු සඞ්ඛ්‍යාත) විවාදය නිදාන කොට ඇත්තේ යැ, විවාදය සමුදය කොට ඇත්තේ යැ, විවාදය ජාති කොට ඇත්තේ යැ, විවාදය ප්‍රභවය කොට ඇත්තේ යැ, විවාදය සම්භාර කොට ඇත්තේ යැ, විවාදය සමුට්ඨාන කොට ඇත්තේ යි. අනුවාදාධිකරණය චෝදනාව නිදාන කොට ඇත්තේ යැ, චෝදනාව සමුදය කොට ඇත්තේ යැ, චෝදනාව ජාති කොට ඇත්තේ යැ, චෝදනාව ප්‍රභව කොට ඇත්තේ යැ, චෝදනාව සම්භාර කොට ඇත්තේ යැ, චෝදනාව සමුට්ඨාන කොට ඇත්තේ යි. ආපත්තාධිකරණය ආපත්ති නිදාන කොට ඇත්තේ යැ, ආපත්ති සමුදය කොට ඇත්තේ යැ, ආපත්ති ජාති කොට ඇත්තේ යැ, ආපත්ති ප්‍රභව කොට ඇත්තේ යැ, ආපත්ති සම්භාර කොට ඇත්තේ යැ, ආපත්ති සමුට්ඨාන කොට ඇත්තේ යි. කිච්චාධිකරණය (සිවුවැදෑරුම්) සඞ්ඝකර්‍ම නිදාන කොට ඇත්තේ යැ, සඞ්ඝකර්‍ම සමුදය කොට ඇත්තේ යැ, සඞ්ඝකර්‍ම ජාති කොට ඇත්තේ යැ, සඞ්ඝකර්‍ම ප්‍රභව කොට ඇත්තේ යැ, සඞ්ඝකර්‍ම සම්භාර කොට ඇත්තේ යැ, සඞ්ඝකර්‍ම සමුට්ඨාන කොට ඇත්තේ යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "2. විවාදාධිකරණං කිංනිදානං කිංසමුදයං, කිංජාතිකං, කිංපභවං, කිංසම්භාරං, කිංසමුට්ඨානං : අනුවාදාධිකරණං -පෙ- ආපත්තාධිකරණං -පෙ- කිච්චාධිකරණං කිංනිදානං, කිංසමුදයං, කිංජාතිකං, කිංපභවං, කිංසම්භාරං, කිංසමුට්ඨානං :"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. විවාදාධිකරණය කුමක් නිදාන කොට ඇත්තේ ද, කුමක් සමුදය කොට ඇත්තේ ද, කුමක් ජාති කොට ඇත්තේ ද, කුමක් ප්‍රභව කොට ඇත්තේ ද, කුමක් සම්භාර කොට ඇත්තේ ද, කුමක් සමුට්ඨාන කොට ඇත්තේ ද යත්: අනුවාදාධිකරණය ... ආපත්තාධිකරණය ... කිච්චාධිකරණය කුමක් නිදාන කොට ඇත්තේ ද, කුමක් සමුදය කොට ඇත්තේ ද, කුමක් ජාති කොට ඇත්තේ ද, කුමක් ප්‍රභව කොට ඇත්තේ ද, කුමක් සම්භාර කොට ඇත්තේ ද, කුමක් සමුට්ඨාන කොට ඇත්තේ ද යත්:"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "විවාදාධිකරණං හෙතුනිදානං, හෙතුසමුදයං, හෙතුජාතිකං, හෙතුප්පභවං, හෙතුසම්භාරං, හෙතුසමුට්ඨානං. අනුවාදාධිකරණං -පෙ- ආපත්තාධිකරණං -පෙ- කිච්චාධිකරණං හෙතුනිදානං, හෙතුසමුදයං, හෙතුජාතිකං, හෙතුප්පභවං, හෙතුසම්භාරං, හෙතුසමුට්ඨානං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "විවාදාධිකරණය (කුසලාකුසල අව්‍යාකත) හේතු නිදාන කොට ඇත්තේ යැ. හේතු සමුදය කොට ඇත්තේ යැ. හේතු ජාති කොට ඇත්තේ යැ, හේතු ප්‍රභව කොට ඇත්තේ යැ, හේතු සම්භාර කොට ඇත්තේ යැ, හේතු සමුට්ඨාන කොට ඇත්තේ යි. අනුවාදාධිකරණය ... ආපත්තාධිකරණය ... කිච්චාධිකරණය හේතු නිදාන කොට ඇත්තේ යැ. හේතු සමුදය කොට ඇත්තේ යැ, හේතු ජාති කොට ඇත්තේ යැ, හේතු ප්‍රභව කොට ඇත්තේ යැ, හේතු සම්භාර කොට ඇත්තේ යැ. හේතු සමුට්ඨාන කොට ඇත්තේ යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "3",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "3. විවාදාධිකරණං කිංනිදානං, කිංසමුදයං, කිංජාතිකං, කිංපභවං, කිංසම්භාරං, කිංසමුට්ඨානං : අනුවාදාධිකරණං -පෙ- ආපත්තාධිකරණං -පෙ- කිච්චාධිකරණං කිංනිදානං, කිංසමුදයං, කිංජාතිකං, කිංපභවං, කිංසම්භාරං, කිංසමුට්ඨානං :"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "3. විවාදාධිකරණය කුමක් නිදාන කොට ඇත්තේ ද, කුමක් සමුදය කොට ඇත්තේ ද, කුමක් ජාති කොට ඇත්තේ ද, කුමක් ප්‍රභව කොට ඇත්තේ ද, කුමක් සම්භාර කොට ඇත්තේ ද, කුමක් සමුට්ඨාන කොට ඇත්තේ ද යත්: අනුවාදාධිකරණය ... ආපත්තාධිකරණය ... කිච්චාධිකරණය කුමක් නිදාන කොට ඇත්තේ ද, කුමක් සමුදය කොට ඇත්තේ ද, කුමක් ජාති කොට ඇත්තේ ද, කුමක් ප්‍රභව කොට ඇත්තේ ද, කුමක් සම්භාර කොට ඇත්තේ ද, කුමක් සමුට්ඨාන කොට ඇත්තේ ද යත්:"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "විවාදාධිකරණං, පච්චයනිදානං, පච්චයසමුදයං, පච්චයජාතිකං, පච්චයපභවං, පච්චයසම්භාරං, පච්චයසමුට්ඨානං. අනුවාදාධිකරණං -පෙ- ආපත්තාධිකරණං -පෙ- කිච්චාධිකරණං පච්චයනිදානං, පච්චයසමුදයං, පච්චයජාතිකං, පච්චයපභවං, පච්චයසම්භාරං, පච්චයසමුට්ඨානං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "විවාදාධිකරණය ප්‍රත්‍යය නිදාන කොට ඇත්තේ යැ, ප්‍රත්‍යය සමුදය කොට ඇත්තේ යැ, ප්‍රත්‍යය ජාති කොට ඇත්තේ යැ, ප්‍රත්‍යය ප්‍රභව කොට ඇත්තේ යැ, ප්‍රත්‍යය සම්භාර කොට ඇත්තේ යැ, ප්‍රත්‍යය සමුට්ඨාන කොට ඇත්තේ යි. අනුවාදාධිකරණය ... ආපත්තාධිකරණය ... කිච්චාධිකරණය ප්‍රත්‍යය නිදාන කොට ඇත්තේ යැ, ප්‍රත්‍යය සමුදය කොට ඇත්තේ යැ, ප්‍රත්‍යය ජාති කොට ඇත්තේ යැ, ප්‍රත්‍යය ප්‍රභව කොට ඇත්තේ යැ, ප්‍රත්‍යය, සම්භාර කොට ඇත්තේ යැ, ප්‍රත්‍යය සමුට්ඨාන කොට ඇත්තේ යි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "343"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "343",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Catunnaṃ adhikaraṇānaṃ kati mūlāni, kati samuṭṭhānā? Catunnaṃ adhikaraṇānaṃ tettiṃsa mūlāni, tettiṃsa samuṭṭhānā."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Catunnaṃ adhikaraṇānaṃ katamāni tettiṃsa mūlāni? Vivādādhikaraṇassa dvādasa mūlāni, anuvādādhikaraṇassa cuddasa mūlāni, āpattādhikaraṇassa cha mūlāni, kiccādhikaraṇassa ekaṃ mūlaṃ, saṅgho – catunnaṃ adhikaraṇānaṃ imāni tettiṃsa mūlāni."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Catunnaṃ adhikaraṇānaṃ katame tettiṃsa samuṭṭhānā? Vivādādhikaraṇassa aṭṭhārasabhedakaravatthūni samuṭṭhānā, anuvādādhikaraṇassa catasso vipattiyo samuṭṭhānā, āpattādhikaraṇassa sattāpattikkhandhā samuṭṭhānā, kiccādhikaraṇassa cattāri kammāni samuṭṭhānā – catunnaṃ adhikaraṇānaṃ ime tettiṃsa samuṭṭhānā."
+       ]
+      ]
+     ],
+     "pts": [
+      "5.0152"
+     ],
+     "title": "3. Adhikaraṇamūlādi"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "අධිකරණමූලාදයො"
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "අධිකරණමූලාදිය"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "1. චතුන්නං අධිකරණානං කති මූලානි, කති සමුට්ඨානා :"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. සතර අධිකරණයන්ගේ මුල් කෙතෙක් ද, සමුට්ඨාන කෙතෙක් ද යත්:"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "චතුන්නං අධිකරණානං තෙත්තිංස මූලානි, තෙත්තිංස සමුට්ඨානා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "සතර අධිකරණයන්ගේ මුල් තෙතිසෙක, සමුට්ඨාන තෙතිසෙකි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "2. චතුන්නං අධිකරණානං කතමානි තෙත්තිංස මූලානි :"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. සතර අධිකරණයන්ගේ මුල් තෙතිස කවර යත්:"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "විවාදාධිකරණස්ස ද්වාදස මූලානි, අනුවාදාධිකරණස්ස චුද්දස මූලානි, ආපත්තාධිකරණස්ස ඡ මූලානි, කිච්චාධිකරණස්ස එකං මූලං, සඞ්ඝො. චතුන්නං අධිකරණානං ඉමානි තෙත්තිංස මූලානි."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "විවාදාධිකරණයාගේ මුල් දොළොසෙකැ, අනුවාදාධිකරණයාගේ මුල් තුදුසෙකැ, ආපත්තාධිකරණයාගේ මුල් සයෙකැ, කිච්චාධිකරණයාගේ මුල් එකෙකි, සඞ්ඝ තෙමේ යි. සතර අධිකරණයන්ගේ මේ මුල් තෙතිස යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "3",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "3. චතුන්නං අධිකරණානං කතමෙ තෙත්තිංස සමුට්ඨානා :"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "3. සතර අධිකරණයන්ගේ සමුට්ඨාන තෙතිස කවර යත්:"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "විවාදාධිකරණස්ස අට්ඨාරසභෙදකරවත්ථූනි සමුට්ඨානා, අනුවාදාධිකරණස්ස චතස්සො විපත්තියො සමුට්ඨානා, ආපත්තාධිකරණස්ස සත්ත ආපත්තික්ඛන්ධා{1} සමුට්ඨානා, කිච්චාධිකරණස්ස චත්තාරි කම්මානි සමුට්ඨානා. චතුන්නං අධිකරණානං ඉමෙ තෙත්තිංස සමුට්ඨානා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "විවාදාධිකරණයට අටළොස් භේදකර වස්තු සමුට්ඨානයෝ යැ, අනුවාදාධිකරණයට සතර විපත්තීහු සමුට්ඨානයෝ යැ, ආපත්තාධිකරණයට සත්තාපත්තිස්කන්‍ධයෝ සමුට්ඨානයෝ යැ, කිච්චාධිකරණයට සතර කර්‍මයෝ සමුට්ඨානයෝ යි. මේ තෙතිස සතර අධිකරණයන්ගේ සමුට්ඨාන යි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "344"
+   ],
+   "likeness": [
+    0.99
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "344",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Vivādādhikaraṇaṃ āpattānāpattīti? Vivādādhikaraṇaṃ na āpatti. Kiṃ pana vivādādhikaraṇapaccayā āpattiṃ āpajjeyyāti? Āma, vivādādhikaraṇapaccayā āpattiṃ āpajjeyya. Vivādādhikaraṇapaccayā kati āpattiyo āpajjati? Vivādādhikaraṇapaccayā dve āpattiyo āpajjati. Upasampannaṃ omasati, āpatti pācittiyassa; anupasampannaṃ omasati, āpatti dukkaṭassa – vivādādhikaraṇapaccayā imā dve āpattiyo āpajjati."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Tā āpattiyo catunnaṃ vipattīnaṃ kati vipattiyo bhajanti? Catunnaṃ adhikaraṇānaṃ katamaṃ adhikaraṇaṃ? Sattannaṃ āpattikkhandhānaṃ katihi āpattikkhandhehi saṅgahitā? Channaṃ āpattisamuṭṭhānānaṃ katihi samuṭṭhānehi samuṭṭhanti? Katihi adhikaraṇehi katisu ṭhānesu katihi samathehi sammanti?"
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Tā āpattiyo catunnaṃ vipattīnaṃ ekaṃ vipattiṃ bhajanti – ācāravipattiṃ. Catunnaṃ adhikaraṇānaṃ, āpattādhikaraṇaṃ. Sattannaṃ āpattikkhandhānaṃ dvīhi āpattikkhandhehi saṅgahitā – siyā pācittiyāpattikkhandhena, siyā dukkaṭāpattikkhandhena. Channaṃ āpattisamuṭṭhānānaṃ tīhi samuṭṭhānehi samuṭṭhanti. Ekena adhikaraṇena – kiccādhikaraṇena; tīsu ṭhānesu – saṅghamajjhe, gaṇamajjhe, puggalassa santike; tīhi samathehi sammanti – siyā sammukhāvinayena ca paṭiññātakaraṇena ca, siyā sammukhāvinayena ca tiṇavatthārakena ca."
+       ]
+      ]
+     ],
+     "pts": [
+      "5.0153"
+     ],
+     "title": "4. Adhikaraṇapaccayāpatti"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "centered",
+       "text": "අධිකරණපච්චයාපත්ති"
+      }
+     ],
+     "si": [
+      {
+       "type": "centered",
+       "text": "අධිකරණප්‍රත්‍යයාපත්ති"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "1. විවාදාධිකරණං ආපත්තානාපත්තීති : විවාදාධිකරණං න ආපත්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. විවාදාධිකරණය ආපත්ති ද අනාපත්ති ද යත්: විවාදාධිකරණය ආපත්ති නො වේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "කිං පන විවාදාධිකරණපච්චයා ආපත්තිං ආපජ්ජෙය්යාති : ආම, විවාදාධිකරණපච්චයා ආපත්තිං ආපජ්ජෙය්ය."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "කිම, විවාදාධිකරණ හේතුයෙන් ඇවැත් අවදනේ ද යත්: එසේ යැ, විවාදාධිකරණ හේතුයෙන් ඇවැත් අවදනේ යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "විවාදාධිකරණපච්චයා කති ආපත්තියො ආපජ්ජති : විවාදාධිකරණපච්චයා ද්වෙ ආපත්තියො ආපජ්ජති : උපසම්පන්නං ඔමසති ආපත්ති පාචිත්තියස්ස, අනුපසම්පන්නං ඔමසති ආපත්ති දුක්කටස්ස : විවාදාධිකරණපච්චයා ඉමා ද්වෙ ආපත්තියො ආපජ්ජති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "විවාදාධිකරණ හේතුයෙන් කෙතෙක් ඇවැත් අවදනේ ද යත්: විවාදාධිකරණ හේතුයෙන් දෙඇවැත් අවදනේ යැ: උපසපනක්හට (ජාත්‍යාදියෙන්) ගටා බෙණේ නම් පචිති ඇවැත් වෙයි, අනුපසපනක්හට (ජාත්‍යාදියෙන්) ගටා බෙණේ නම් දුකුළා ඇවැත් වේ. විවාදාධිකරණ හේතුයෙන් මේ දෙඇවැත් අවදනේ යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "2. තා ආපත්තියො චතුන්නං විපත්තීනං කති විපත්තියො භජන්ති, චතුන්නං අධිකරණානං කතමං අධිකරණං, සත්තන්නං ආපත්තික්ඛන්ධානං කතීහි ආපත්තික්ඛන්ධෙහි සඞ්ගහිතා, ඡන්නං ආපත්තිසමුට්ඨානානං කතීහි සමුට්ඨානෙහි සමුට්ඨන්ති, කතීහි අධිකරණෙහි කතීසු ඨානෙසු කතීහි සමථෙහි සම්මන්ති :"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. ඒ ඇවැත්හු සතර විපත් අතුරෙන් කෙතෙක් විපත් බෙජෙත් ද යත්: සතර අධිකරණ අතුරෙන් කිනම් අධිකරණයෙක් ද, සත්වැදෑරුම් ආපත්තිස්කන්‍ධ අතුරෙන් කෙතෙක් ආපත්තිස්කන්‍ධයෙන් සඞ්ග්‍රහ කරණ ලදහු ද, සවැදැරුම් ආපත්තිසමුට්ඨාන අතුරෙන් කෙතෙක් සමුට්ඨානයෙන් නගිත් ද, කෙතෙක් අධිකරණයෙන් කෙතෙක් තන්හි කෙතෙක් ශමථයෙන් සන්හිඳෙත් ද යත්:"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "තා ආපත්තියො චතුන්නං විපත්තීනං එකං විපත්තිං භජන්ති : ආචාරවිපත්තිං. චතුන්නං අධිකරණානං, ආපත්තාධිකරණං. සත්තන්නං ආපත්තික්ඛන්ධානං ද්වීහි ආපත්තික්ඛන්ධෙහි සඞ්ගහිතා : සියා පාචිත්තියාපත්තික්ඛන්ධෙන, සියා දුක්කටාපත්තික්ඛන්ධෙන. ඡන්නං ආපත්තිසමුට්ඨානානං තීහි සමුට්ඨානෙහි සමුට්ඨන්ති. එකෙන අධිකරණෙන : කිච්චාධිකරණෙන. තීසු ඨානෙසු : සඞ්ඝමජ්ඣෙ, ගණමජ්ඣෙ, පුග්ගලස්ස සන්තිකෙ, තීහි සමථෙහි සම්මන්ති : සියා සම්මුඛාවිනයෙන ච පටිඤ්ඤාතකරණෙන ච, සියා සම්මුඛාවිනයෙන ච තිණවත්ථාරකෙන ච."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "ඒ ඇවැත්හු සතර විපත් අතුරෙන් එක් ම ආචාරවිපත්තිය බෙජෙත්. සතර අධිකරණ අතුරෙන් ආපත්තාධිකරණ යි. සත් වැදැරුම් ආපත්ති ස්කන්‍ධ අතුරෙන් කිසි විටෙක පාචිත්තියාපත්තිස්කන්‍ධයෙන් ද කිසිවිටෙක දුක්කටාපත්තිස්කන්‍ධයෙන් දැයි දෙආපත්තිස්කන්‍ධයෙන් සඞ්ග්‍රහ කරණ ලදහු යැ. සවැදැරුම් ආපත්තිසමුට්ඨාන අතුරෙන් තුන් සමුට්ඨානයෙකින් නගිත්. කිච්චාධිකරණය වූ එක් අධිකරණයෙන් සන්හිඳෙත්. සඟ මැද යැ ගණමැද යැ පුඟුලක්හු වෙතැ යි තුන් තන්හි යැ. කිසිවිටෙක සම්මුඛාවිනයෙන් ද පටිඤ්ඤාතකරණයෙන් ද කිසිවිටෙක සම්මුඛාවිනයෙන් ද තිණවත්‍ථාරකයෙන් දැයි තුන් ශමථයෙන් සන්හිඳෙත්."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "345"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "345",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Anuvādādhikaraṇaṃ āpattānāpattīti? Anuvādādhikaraṇaṃ na āpatti. Kiṃ pana anuvādādhikaraṇapaccayā āpattiṃ āpajjeyyāti? Āma, anuvādādhikaraṇapaccayā āpattiṃ āpajjeyya. Anuvādādhikaraṇapaccayā, kati āpattiyo āpajjati? Anuvādādhikaraṇapaccayā tisso āpattiyo āpajjati. Bhikkhuṃ amūlakena pārājikena dhammena anuddhaṃseti, āpatti saṅghādisesassa; amūlakena saṅghādisesena anuddhaṃseti, āpatti pācittiyassa; amūlikāya ācāravipattiyā anuddhaṃseti, āpatti dukkaṭassa – anuvādādhikaraṇapaccayā imā tisso āpattiyo āpajjati."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Tā āpattiyo catunnaṃ vipattīnaṃ kati vipattiyo bhajanti? Catunnaṃ adhikaraṇānaṃ katamaṃ adhikaraṇaṃ? Sattannaṃ āpattikkhandhānaṃ katihi āpattikkhandhehi saṅgahitā? Channaṃ āpattisamuṭṭhānānaṃ katihi samuṭṭhānehi samuṭṭhanti? Katihi adhikaraṇehi katisu ṭhānesu katihi samathehi sammanti?"
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Tā āpattiyo catunnaṃ vipattīnaṃ dve vipattiyo bhajanti – siyā sīlavipattiṃ, siyā ācāravipattiṃ. Catunnaṃ adhikaraṇānaṃ, āpattādhikaraṇaṃ. Sattannaṃ āpattikkhandhānaṃ tīhi āpattikkhandhehi saṅgahitā – siyā saṅghādisesāpattikkhandhena, siyā pācittiyāpattikkhandhena, siyā dukkaṭāpattikkhandhena. Channaṃ āpattisamuṭṭhānānaṃ tīhi samuṭṭhānehi samuṭṭhanti. Yā tā āpattiyo garukā tā āpattiyo ekena adhikaraṇena – kiccādhikaraṇena; ekamhi ṭhāne – saṅghamajjhe; dvīhi samathehi sammanti – sammukhāvinayena ca paṭiññātakaraṇena ca. Yā tā āpattiyo lahukā tā āpattiyo ekena adhikaraṇena – kiccādhikaraṇena; tīsu ṭhānesu – saṅghamajjhe gaṇamajjhe puggalassa santike; tīhi samathehi sammanti – siyā sammukhāvinayena ca paṭiññātakaraṇena ca, siyā sammukhāvinayena ca tiṇavatthārakena ca."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "3",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "3. අනුවාදාධිකරණං ආපත්තානාපත්තීති : අනුවාදාධිකරණං න ආපත්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "3. අනුවාදාධිකරණය ආපත්ති ද අනාපත්ති ද යත්: අනුවාදාධිකරණය ආපත්ති නො වේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "කිම්පන අනුවාදාධිකරණපච්චයා ආපත්තිං ආපජ්ජෙය්යාති : ආම, අනුවාදාධිකරණපච්චයා ආපත්තිං ආපජ්ජෙය්ය."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "කිම, අනුවාදාධිකරණ හේතුයෙන් ඇවැත් අවදනේ ද යත්: එසේ යැ, අනුවාදාධිකරණ හේතුයෙන් ඇවැත් අවදනේ යැ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "අනුවාදාධිකරණපච්චයා, කති ආපත්තියො ආපජ්ජති : අනුවාදාධිකරණපච්චයා තිස්සො ආපත්තියො ආපජ්ජති : භික්ඛුං අමූලකෙන පාරාජිකෙනධම්මෙන අනුද්ධංසෙති ආපත්ති සඞ්ඝාදිසෙසස්ස, අමූලකෙන සඞ්ඝාදිසෙසෙන අනුද්ධංසෙති ආපත්ති පාචිත්තියස්ස, අමූලිකාය ආචාරවිපත්තියා අනුද්ධංසෙති ආපත්ති දුක්කටස්ස. අනුවාදාධිකරණපච්චයා ඉමා තිස්සො ආපත්තියො ආපජ්ජති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "අනුවාදාධිකරණ හේතුයෙන් කෙතෙක් ඇවැත් අවදනේ ද යත්: අනුවාදාධිකරණ හේතුයෙන් තුන් ඇවැත් අවදනේ යි: මහණක්හට අමූලක පාරාජිකාපත්තියෙන් චෝදනා කෙරේ නම් සඟවෙසෙස් ඇවැත් වෙයි, අමූලකසඞ්ඝාදිසේසාපත්තියෙන් චෝදනා කෙරේ නම් පචිති ඇවැත් වෙයි, අමූලක ආචාරවිපත්තියෙන් චෝදනා කෙරේ නම් දුකුළා ඇවැත් වේ. අනුවාදාධිකරණ හේතුයෙන් මේ තුන් ඇවැත් අවදනේ යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "4",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "4. තා ආපත්තියො චතුන්නං විපත්තීනං කති විපත්තියො භජන්ති, චතුන්නං අධිකරණානං කතමං අධිකරණං, සත්තන්නං ආපත්තික්ඛන්ධානං කතීහි ආපත්තික්ඛන්ධෙහි සඞ්ගහිතා, ඡන්නං ආපත්තිසමුට්ඨානානං කතීහි සමුට්ඨානෙහි සමුට්ඨන්ති, කතීහි අධිකරණෙහි කතීසු ඨානෙසු කතීහි සමථෙහි සම්මන්ති :"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "4. ඒ ඇවැත්හු සතර විපත් අතුරෙන් කෙතෙක් විපත් බෙජෙත් ද, සතර අධිකරණ අතුරෙන් කිනම් අධිකරණයෙක් ද, සත්වැදෑරුම් ආපත්තිස්කන්‍ධ අතුරෙන් කෙතෙක් ආපත්තිස්කන්‍ධයෙන් සඞ්ග්‍රහ කරණ ලදහා ද, සවැදැරුම් ආපත්තිසමුට්ඨාන අතුරෙන් කෙතෙක් සමුට්ඨානයෙන් නගිත් ද, කෙතෙක් අධිකරණයෙන් කෙතෙක් තන්හි කෙතෙක් ශමථයෙන් සන්හිඳෙත් ද යත්:"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "තා ආපත්තියො චතුන්නං විපත්තීනං ද්වෙ විපත්තියො භජන්ති : සියා සීලවිපත්තිං, සියා ආචාරවිපත්තිං. චතුන්නං අධිකරණානං, ආපත්තාධිකරණං. සත්තන්නං ආපත්තික්ඛන්ධානං තීහි ආපත්තික්ඛන්ධෙහි සඞ්ගහිතා : සියා සඞ්ඝාදිසෙසාපත්තික්ඛන්ධෙන, සියා පාචිත්තියාපත්තික්ඛන්ධෙන, සියා දුක්කටාපත්තික්ඛන්ධෙන. ඡන්නං ආපත්තිසමුට්ඨානානං තීහි සමුට්ඨානෙහි සමුට්ඨන්ති. යා තා ආපත්තියො ගරුකා තා ආපත්තියො එකෙන අධිකරණෙන, කිච්චාධිකරණෙන."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "ඒ ඇවැත්හු සතර විපත් අතුරෙන් කිසිවිටෙක ශීලවිපත්තිය ද කිසිවිටෙක ආචාර විපත්තිය දැ යි විපත් දෙකක් බෙජෙත්. සතර අධිකරණ අතුරෙන් ආපත්තාධිකරණ යි. සත්වැදෑරුම් ආපත්තිස්කන්‍ධ අතුරෙන් කිසිවිටෙක සඞ්ඝාදිසේසාපත්තිස්කන්‍ධයෙන් ද කිසිවිටෙක පාචිත්තියාපත්තිස්කන්‍ධයෙන් ද කිසිවිටෙක දුක්කටාපත්තිස්කන්‍ධයෙන් දැ යි තුන් ආපත්තිස්කන්‍ධයෙන් සඞ්ග්‍රහ කරණ ලදහ. සවැදෑරුම් ආපත්ති සමුට්ඨාන අතුරෙන් තුන් සමුට්ඨානයෙකින් නගිත්. යම් ඒ ගරු ඇවැත්හු වෙත් ද, ඒ ඇවැත්හු කිච්චාධිකරණ නම් වූ එක් මැ අධිකරණයෙන්"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "එකම්හි ඨානෙ සඞ්ඝමජ්ඣෙ. ද්වීහි සමථෙහි සම්මන්ති : සම්මුඛාවිනයෙන ච, පටිඤ්ඤාතකරණෙන ච. යා තා ආපත්තියො ලහුකා, තා ආපත්තියො එකෙන අධිකරණෙන කිච්චාධිකරණෙන. තීසු ඨානෙසු : සඞ්ඝමජ්ඣෙ ගණමජ්ඣෙ පුග්ගලස්ස සන්තිකෙ. තීහි සමථෙහි සම්මන්ති : සියා සම්මුඛාවිනයෙන ච පටිඤ්ඤාතකරණෙන ච, සියා සම්මුඛාවිනයෙන ච තිණවත්ථාරකෙන ච."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "සඟමැද යැ යන එක් තැනෙක්හි ﻿﻿සම්මුඛාවිනයෙන් ද පටිඤ්ඤාතකරණයෙන් දැ යි දෙ ශමථයෙන් සන්හිඳෙති. යම් ඒ ලුහු ඇවැත්හු වෙත් ද, ඒ ඇවැත්හු කිච්චාධිකරණ නම් වූ එක් අධිකරණයෙකින්, සඟමැද යැ ගණමැද යැ පුඟුල්හු වෙතැ යි යන තුන් තන්හි කිසිවිටෙක සම්මුඛාවිනයෙන් ද පටිඤ්ඤාතකරණයෙන් ද, කිසිවිටෙක සම්මුඛාවිනයෙන් ද තිණවත්‍ථාරකයෙන් දැයි යන තුන් ශමථයෙන් සන්හිඳෙත්."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "346"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "346",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Āpattādhikaraṇaṃ āpattānāpattīti? Āpattādhikaraṇaṃ āpatti. Kiṃ pana āpattādhikaraṇapaccayā āpattiṃ āpajjeyyāti? Āma, āpattādhikaraṇapaccayā āpattiṃ āpajjeyya. Āpattādhikaraṇapaccayā kati āpattiyo āpajjati? Āpattādhikaraṇapaccayā catasso āpattiyo āpajjati. Bhikkhunī jānaṃ pārājikaṃ dhammaṃ (pārājikaṃ dhammaṃ ajjhāpannaṃ (syā.)) paṭicchādeti, āpatti pārājikassa; vematikā paṭicchādeti, āpatti thullaccayassa; bhikkhu saṅghādisesaṃ paṭicchādeti, āpatti pācittiyassa; ācāravipattiṃ paṭicchādeti, āpatti dukkaṭassa – āpattādhikaraṇapaccayā imā catasso āpattiyo āpajjati."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Tā āpattiyo catunnaṃ vipattīnaṃ kati vipattiyo bhajanti? Catunnaṃ adhikaraṇānaṃ katamaṃ adhikaraṇaṃ? Sattannaṃ āpattikkhandhānaṃ katihi āpattikkhandhehi saṅgahitā? Channaṃ āpattisamuṭṭhānānaṃ katihi samuṭṭhānehi samuṭṭhanti? Katihi adhikaraṇehi katisu ṭhānesu katihi samathehi sammanti?"
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Tā āpattiyo catunnaṃ vipattīnaṃ dve vipattiyo bhajanti – siyā sīlavipattiṃ siyā ācāravipattiṃ. Catunnaṃ adhikaraṇānaṃ – āpattādhikaraṇaṃ. Sattannaṃ āpattikkhandhānaṃ catūhi āpattikkhandhehi saṅgahitā – siyā pārājikāpattikkhandhena, siyā thullaccayāpattikkhandhena, siyā pācittiyāpattikkhandhena, siyā dukkaṭāpattikkhandhena. Channaṃ āpattisamuṭṭhānānaṃ ekena samuṭṭhānena samuṭṭhanti – kāyato ca vācato ca cittato ca samuṭṭhanti. Yā sā āpatti anavasesā sā āpatti na katamena adhikaraṇena, na katamamhi ṭhāne, na katamena samathena sammati. Yā tā āpattiyo lahukā tā āpattiyo ekena adhikaraṇena – kiccādhikaraṇena; tīsu ṭhānesu – saṅghamajjhe, gaṇamajjhe, puggalassa santike; tīhi samathehi sammanti – siyā sammukhāvinayena ca paṭiññātakaraṇena ca, siyā sammukhāvinayena ca tiṇavatthārakena ca."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "5",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "5. ආපත්තාධිකරණං ආපත්තානාපත්තීති : ආපත්තාධිකරණං ආපත්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "5. ආපත්තාධිකරණය ආපත්ති ද අනාපත්ති ද යත්: ආපත්තාධිකරණය ආපත්ති වේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "කිම්පන ආපත්තාධිකරණපච්චයා ආපත්තිං ආපජ්ජෙය්යාති : ආම, ආපත්තාධිකරණපච්චයා ආපත්තිං ආපජ්ජෙය්ය."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "කිම ආපත්තාධිකරණ හේතුයෙන් ඇවැත් අවදනේ ද යත්: එසේ යැ, ආපත්තාධිකරණ හේතුයෙන් ඇවැත් අවදනේ යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "ආපත්තාධිකරණපච්චයා කති ආපත්තියො ආපජ්ජති : ආපත්තාධිකරණපච්චයා චතස්සො ආපත්තියො ආපජ්ජති : භික්ඛුනී ජානං පාරාජිකං ධම්මං{1} පටිච්ඡාදෙති ආපත්ති පාරාජිකස්ස, වෙමතිකා පටිච්ඡාදෙති ආපත්ති ථුල්ලච්චයස්ස, භික්ඛු සඞ්ඝාදිසෙසං පටිච්ඡාදෙති ආපත්ති පාචිත්තියස්ස, ආචාරවිපත්තිං පටිච්ඡාදෙති ආපත්ති දුක්කටස්ස ආපත්තාධිකරණපච්චයා ඉමා චතස්සො ආපත්තියො ආපජ්ජති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "ආපත්තාධිකරණ හේතුයෙන් කෙතෙක් ඇවැත් අවදනේ ද යත්: ආපත්තාධිකරණ හේතුයෙන් සතර ඇවැත් අවදනේ යැ: මෙහෙණක් තොමෝ දැන දැන පරිජි ඇවැත සඟවා නම් පරිජි ඇවැත් වෙයි, විමති ඇත්තී සඟවා නම් ථුලැසි ඇවැත් වෙයි, මහණෙක් තෙමේ සඟවෙසෙස් ඇවැත සඟවා නම් පචිති ඇවැත් වෙයි, ආචාරවිපත්තිය සඟවා නම් දුකුළා ඇවැත් වේ. ආපත්තාධිකරණ හේතුයෙන් මේ සතර ඇවැත් අවදනේ යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "6",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "6. තා ආපත්තියො චතුන්නං විපත්තීනං කති විපත්තියො භජන්ති, චතුන්නං අධිකරණානං කතමං අධිකරණං, සත්තන්නං ආපත්තික්ඛන්ධානං කතීහි ආපත්තික්ඛන්ධෙහි සඞ්ගහිතා, ඡන්නං ආපත්තිසමුට්ඨානානං කතීහි සමුට්ඨානෙහි සමුට්ඨන්ති, කතීහි අධිකරණෙහි කතීසු ඨානෙසු කතීහි සමථෙහි සම්මන්ති :"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "6. ඒ ඇවැත්හු සිවු වැදෑරුම් විපත් අතුරෙන් කෙතෙක් විපත් බෙජෙත් ද, සිවු වැදෑරුම් අධිකරණ අතුරෙන් කිනම් අධිකරණයෙක් ද, සත්වැදෑරුම් ආපත්තිස්කන්‍ධ අතුරෙන් කෙතෙක් ආපත්තිස්කන්‍ධයෙන් සඞ්ග්‍රහ කරණ ලදහු ද, සවැදෑරුම් ආපත්තිසමුට්ඨාන අතුරෙන් කෙතෙක් සමුට්ඨානයෙන් නගිත් ද, කෙතෙක් අධිකරණයෙන් කෙතෙක් තන්හි කෙතෙක් ශමථයෙන් සන්හිඳෙත් ද යත්:"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "තා ආපත්තියො චතුන්නං විපත්තීනං ද්වෙ විපත්තියො භජන්ති : සියා සීලවිපත්තිං, සියා ආචාරවිපත්තිං. චතුන්නං අධිකරණානං ආපත්තාධිකරණං. සත්තන්නං ආපත්තික්ඛන්ධානං චතූහි ආපත්තික්ඛන්ධෙහි සඞ්ගහිතා : සියා පාරාජිකාපත්තික්ඛන්ධෙන, සියා ථුල්ලච්චයාපත්තික්ඛන්ධෙන, සියා පාචිත්තියාපත්තික්ඛන්ධෙන, සියා දුක්කටාපත්තික්ඛන්ධෙන. ඡන්නං ආපත්තිසමුට්ඨානානං එකෙන සමුට්ඨානෙන සමුට්ඨන්ති : කායතො ච වාචතො ච චිත්තතො ච සමුට්ඨන්ති. යා සා ආපත්ති අනවසෙසා සා ආපත්ති න කතමෙන අධිකරණෙන න කතමම්හි ඨානෙ, න කතමෙන සමථෙන සම්මති, යා තා ආපත්තියො. ලහුකා තා ආපත්තියො එකෙන අධිකරණෙන කිච්චාධිකරණෙන තීසු ඨානෙසු සඞ්ඝමජ්ඣෙ ගණමජ්ඣෙ පුග්ගලස්ස සන්තිකෙ. තීහි සමථෙහි සම්මන්ති : සියා සම්මුඛා විනයෙන ච පටිඤ්ඤාතකරණෙන ච, සියා සම්මුඛාවිනයෙන ච තිණවත්ථාරකෙන ච."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "ඒ ඇවැත්හු සතර විපත් අතුරෙන් කිසිවිටෙක ශීලවිපත්තිය ද කිසිවිටෙක ආචාරවිපත්තිය දැ යි විපත් දෙකක් බෙජෙත්. සතර අධිකරණ අතුරෙන් ආපත්තාධිකරණ යි. සත් වැදෑරුම් ආපත්තිස්කන්‍ධ අතුරෙන් කිසිවිටෙක පාරාජිකාපත්තිස්කන්‍ධයෙන් ද, කිසිවිටෙක ථුල්ලච්චයාපත්තිස්කන්‍ධයෙන් ද, කිසිවිටෙක පාචිත්තියාපත්තිස්කන්‍ධයෙන් ද කිසිවිටෙක දුක්කටාපත්තිස්කන්‍ධයෙන් දැ යි සතර ආපත්තිස්කන්‍ධයෙන් සඞ්ග්‍රහකරණ ලදහු යැ. සවැදෑරුම් ආපත්තිසමුට්ඨාන අතුරෙන් කයින් ද වචනයෙන් ද සිතින් දැයි එක් සමුට්ඨානයෙකින් නගිත්. යම් ඒ පරිජි ඇවැතෙක් වේ ද, ඒ ඇවැත කවර අධිකරණයෙනුදු නො සන්හිඳෙයි, කවර තැනෙක්හිදු නො සන්හිඳෙයි කවර ශමථයෙකිනුදු නො සන්හිඳේ. යම් ඒ ලුහු ඇවැත්හු වෙත් ද, ඒ ඇවැත්හු කිච්චාධිකරණ නම් වූ එක් මැ අධිකරණයෙකින් සඟමැද ගණමැද පුඟුලක්හු වෙතැයන තුන් තන්හි කිසිවිටෙක සම්මුඛාවිනයෙන් ද පටිඤ්ඤාතකරණයෙන් ද, කිසිවිටෙක සම්මුඛාවිනයෙන් ද තිණවත්‍ථාරකයෙන් දැ යි තුන් ශමථයෙන් සන්හිඳෙත්."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "347"
+   ],
+   "likeness": [
+    0.99
+   ],
+   "edges": [
+    0.97,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "347",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Kiccādhikaraṇaṃ āpattānāpattīti? Kiccādhikaraṇaṃ na āpatti. Kiṃ pana kiccādhikaraṇapaccayā āpattiṃ āpajjeyyāti? Āma, kiccādhikaraṇapaccayā āpattiṃ āpajjeyya. Kiccādhikaraṇapaccayā kati āpattiyo āpajjati? Kiccādhikaraṇapaccayā pañca āpattiyo āpajjati. Ukkhittānuvattikā bhikkhunī yāvatatiyaṃ samanubhāsanāya na paṭinissajjati, ñattiyā dukkaṭaṃ; dvīhi kammavācāhi thullaccayā; kammavācāpariyosāne āpatti pārājikassa; bhedakānuvattakā bhikkhū yāvatatiyaṃ samanubhāsanāya na paṭinissajjanti, āpatti saṅghādisesassa; pāpikāya diṭṭhiyā yāvatatiyaṃ samanubhāsanāya na paṭinissajjanti, āpatti pācittiyassa – kiccādhikaraṇapaccayā imā pañca āpattiyo āpajjati."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Tā āpattiyo catunnaṃ vipattīnaṃ kati vipattiyo bhajanti? Catunnaṃ adhikaraṇānaṃ katamaṃ adhikaraṇaṃ? Sattannaṃ āpattikkhandhānaṃ katihi āpattikkhandhehi saṅgahitā? Channaṃ āpattisamuṭṭhānānaṃ katihi samuṭṭhānehi samuṭṭhanti? Katihi adhikaraṇehi katisu ṭhānesu katihi samathehi sammanti?"
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Tā āpattiyo catunnaṃ vipattīnaṃ dve vipattiyo bhajanti – siyā sīlavipattiṃ siyā ācāravipattiṃ. Catunnaṃ adhikaraṇānaṃ – āpattādhikaraṇaṃ. Sattannaṃ āpattikkhandhānaṃ pañcahi āpattikkhandhehi saṅgahitā – siyā pārājikāpattikkhandhena, siyā saṅghādisesāpattikkhandhena, siyā thullaccayāpattikkhandhena, siyā pācittiyāpattikkhandhena, siyā dukkaṭāpattikkhandhena. Channaṃ āpattisamuṭṭhānānaṃ ekena samuṭṭhānena samuṭṭhanti – kāyato ca vācato ca cittato ca samuṭṭhanti. Yā sā āpatti anavasesā sā āpatti na katamena adhikaraṇena, na katamamhi ṭhāne, na katamena samathena sammati. Yā sā āpatti garukā sā āpatti ekena adhikaraṇena – kiccādhikaraṇena; ekamhi ṭhāne – saṅghamajjhe; dvīhi samathehi sammati – sammukhāvinayena ca paṭiññātakaraṇena ca. Yā tā āpattiyo lahukā tā āpattiyo ekena adhikaraṇena – kiccādhikaraṇena; tīsu ṭhānesu – saṅghamajjhe, gaṇamajjhe, puggalassa santike; tīhi samathehi sammanti – siyā sammukhāvinayena ca paṭiññātakaraṇena ca, siyā sammukhāvinayena ca tiṇavatthārakena ca."
+       ]
+      ]
+     ],
+     "pts": [
+      "5.0154"
+     ]
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "7",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "7. කිච්චාධිකරණං ආපත්තානාපත්තීති : කිච්චාධිකරණං නාපත්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "7. කිච්චාධිකරණය ආපත්ති ද අනාපත්ති ද යත්: කිච්චාධිකරණය ආපත්ති නොවේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "කිම්පන කිච්චාධිකරණපච්චයා ආපත්තිං ආපජ්ජෙය්යාති : ආම, කිච්චාධිකරණපච්චයා ආපත්තිං ආපජ්ජෙය්ය."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "කිම, කිච්චාධිකරණ හේතුයෙන් ඇවැත් අවදනේ ද යත්: එසේ යැ, කිච්චාධිකරණ හේතුයෙන් ඇවැත් අවදනේ යැ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "කිච්චාධිකරණපච්චයා කති ආපත්තියො ආපජ්ජති : කිච්චාධිකරණපච්චයා පඤ්ච ආපත්තියො ආපජ්ජති : උක්ඛිත්තානුවත්තිකා භික්ඛුනී යාව තතියං සමනුභාසනාය නප්පටිනිස්සජ්ජති ඤත්තියා දුක්කටං, ද්වීහි කම්මවාචාහි ථුල්ලච්චයා, කම්මවාචාපරියොසානෙ ආපත්ති පාරාජිකස්ස. භෙදකානුවත්තකා භික්ඛූ යාවතතියං සමනුභාසනාය නප්පටිනිස්සජ්ජන්ති ආපත්ති සඞ්ඝාදිසෙසස්ස, පාපිකාය දිට්ඨියා යාවතතියං සමනුභාසනාය නප්පටිනිස්සජ්ජන්ති, ආපත්ති පාචිත්තියස්ස. කිච්චාධිකරණපච්චයා ඉමා පඤ්ච ආපත්තියො ආපජ්ජති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "කිච්චාධිකරණ හේතුයෙන් කෙතෙක් ඇවැත් අවදනේ ද යත්: කිච්චාධිකරණ හේතුයෙන් පස් ඇවැත් අවදනේ යැ: උඛෙව්නීකම් අනුව වැටෙන මෙහෙණ තුන් යළ තෙක් සමනුභාසනකම් කරණ කල්හි එය නො හරී නම් ඤත්තියෙහි දුකුළා වෙයි, දෙකම්වදනින් ථුලසීහු වෙති, කම්වදන් පිරියතැ පරිජි ඇවැත් වේ. භේදානුවර්‍තක භික්‍ෂූහු තුන්යළ තෙක් සමනුභාසනකම් කරණ කල්හි එය නො හරිත් නම් සඟවෙසෙස් ඇවැත් වෙයි, ලාමකදෘෂ්ටියෙහි තුන් යළ තෙක් සමනුභාසනකම් කරණ කල්හි එය නො හරිත් නම් පචිති ඇවැත් වේ. කිච්චාධිකරණ හේතුයෙන් මේ පස් ඇවැත් අවදනේ යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "8",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "8. තා ආපත්තියො චතුන්නං විපත්තීනං කති විපත්තියො භජන්ති. චතුන්නං අධිකරණානං කතමං අධිකරණං, සත්තන්නං ආපත්තික්ඛන්ධානං කතීහි ආපත්තික්ඛන්ධෙහි සඞ්ගහිතා, ඡන්නං ආපත්තිසමුට්ඨානානං කතීහි සමුට්ඨානෙහි සමුට්ඨන්ති, කතීහි අධිකරණෙහි කතිසු ඨානෙසු කතීහි සමථෙහි සම්මන්ති :"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "8. ඒ ඇවැත් සතර විපත් අතුරෙන් කෙතෙක් විපත් බෙජෙත් ද, සතර අධිකරණ අතුරෙන් කිනම් අධිකරණයෙක් ද, සත්වැදෑරුම් ආපත්තිස්කන්‍ධ අතුරෙන් කෙතෙක් ආපත්තිස්කන්‍ධයෙන් සඞ්ග්‍රහ කරණ ලදහු ද, සවැදෑරුම් ආපත්තිසමුට්ඨාන අතුරෙන් කෙතෙක් සමුට්ඨානයෙන් නගිත් ද, කෙතෙක් අධිකරණයෙන් කෙතෙක් තන්හි කෙතෙක් ශමථයෙන් සන්හිඳෙත් ද යත්:"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "තා ආපත්තියො චතුන්නං විපත්තීනං ද්වෙ විපත්තියො භජන්ති : සියා සීලවිපත්තිං, සියා ආචාරවිපත්තිං. චතුන්නං අධිකරණානං : ආපත්තාධිකරණං. සත්තන්නං ආපත්තික්ඛන්ධානං පඤ්චහි ආපත්තික්ඛන්ධෙහි සඞ්ගහිතා : සියා පාරාජිකාපත්තික්ඛන්ධෙන, සියා සඞ්ඝාදිසෙසාපත්තික්ඛන්ධෙන, සියා ථුල්ලච්චයාපත්තික්ඛන්ධෙන, සියා පාචිත්තියාපත්තික්ඛන්ධෙන, සියා දුක්කටාපත්තික්ඛන්ධෙන. ඡන්නං ආපත්තිසමුට්ඨානානං එකෙන සමුට්ඨානෙන සමුට්ඨන්ති : කායතො ච වාචතො ච චිත්තතො ච සමුට්ඨන්ති. යා සා ආපත්ති අනවසෙසා, සා ආපත්ති න කතමෙන අධිකරණෙන න කතමම්හි ඨානෙ න කතමෙන සමථෙන සම්මති. යා සා ආපත්ති ගරුකා, සා ආපත්ති එකෙන අධිකරණෙන කිච්චාධිකරණෙන. එකම්හි ඨානෙ සඞ්ඝමජ්ඣෙ. ද්වීහි සමථෙහි සම්මති : සම්මුඛාවිනයෙන ච පටිඤ්ඤාතකරණෙන ච. යා තා ආපත්තියො ලහුකා, තා ආපත්තියො එකෙන අධිකරණෙන කිච්චාධිකරණෙන. තීසු ඨානෙසු සඞ්ඝමජ්ඣෙ ගණමජ්ඣෙ පුග්ගලස්ස සන්තිකෙ. තීහි සමථෙහි සම්මන්ති : සියා සම්මුඛාවිනයෙන ච පටිඤ්ඤාතකරණෙන ච, සියා සම්මුඛාවිනයෙන ච තිණවත්ථාරකෙන ච."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "ඒ ඇවැත්හු සතර විපත්ති අතුරෙන් කිසිවිටෙක ශීලවිපත්තිය ද කිසිවිටෙක ආචාරවිපත්තිය දැ යි විපත් දෙකක් බෙජෙත්. සතර අධිකරණ අතුරෙන් ආපත්තාධිකරණ යි. සත්වැදෑරුම් ආපත්තිස්කන්‍ධ අතුරෙන් කිසිවිටෙක පාරාජිකාපත්තිස්කන්‍ධයෙන් ද, කිසිවිටෙක සඞ්ඝාදිසේසාපත්තිස්කන්‍ධයෙන් ද, කිසිවිටෙක ථුල්ලච්චයාපත්තිස්කන්‍ධයෙන් ද, කිසිවිටෙක පාචිත්තියාපත්තිස්කන්‍ධයෙන් ද, කිසිවිටෙක දුක්කටාපත්තිස්කන්‍ධයෙන් දැ යි පස් ආපත්තිස්කන්‍ධයෙන් සඞ්ග්‍රහ කරණ ලදහු යැ. සවැදෑරුම් ආපත්තිසමුට්ඨාන අතුරෙන් එක් සමුට්ඨානයෙකින් නගිත්: කයින් ද වචනයෙන් ද සිතින් ද නගිත්. යම් ඒ පරිජි ඇවැතෙක් වේ ද, ඒ ඇවැත කවර අධිකරණයෙනුදු නො සන්හිඳෙයි, කවර තැනෙක්හිදු නො සන්හිඳෙයි, කවර ශමථයෙනුදු නො සන්හිඳේ. යම් ඒ ගරු ඇවැතෙක් වේ ද, ඒ ඇවැත කිච්චාධිකරණ නම් වූ එක් මැ අධිකරණයෙන් ද සඟමැද නම් වූ එක් තැනෙක්හි ද සම්මුඛාවිනයෙන් හා පටිඤ්ඤාතකරණයෙන් දැ යි දෙ ශමථයෙන් ද සන්හිඳෙයි. යම් ඒ ලුහු ඇවැත්හු වෙත් ද, ඒ ඇවැත්හු කිච්චාධිකරණ නම් වූ එක් ම අධිකරණයෙන් ද සඟමැද ගණමැද පුඟුලක්හු වෙතැ යන තුන් තන්හි ද කිසිවිටෙක සම්මුඛාවිනයෙන් ද පටිඤ්ඤාතකරණයෙන් ද, කිසිවිටෙක සම්මුඛාවිනයෙන් ද තිණවත්‍ථාරකයෙන් දැයි තුන් ශමථයෙන් සන්හිඳෙත්."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "348"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "348",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Vivādādhikaraṇaṃ hoti anuvādādhikaraṇaṃ, hoti āpattādhikaraṇaṃ, hoti kiccādhikaraṇaṃ. Vivādādhikaraṇaṃ na hoti anuvādādhikaraṇaṃ, na hoti āpattādhikaraṇaṃ, na hoti kiccādhikaraṇaṃ; api ca, vivādādhikaraṇapaccayā hoti anuvādādhikaraṇaṃ, hoti āpattādhikaraṇaṃ, hoti kiccādhikaraṇaṃ. Yathā kathaṃ viya? (cūḷava. 215; pari. 314) Idha bhikkhū vivadanti – dhammoti vā adhammoti vā duṭṭhullāpattīti vā aduṭṭhullāpattīti vā. Yaṃ tattha bhaṇḍanaṃ kalaho viggaho vivādo nānāvādo aññathāvādo vipaccatāya vohāro medhakaṃ, idaṃ vuccati vivādādhikaraṇaṃ. Vivādādhikaraṇe saṅgho vivadati vivādādhikaraṇaṃ. Vivadamāno anuvadati anuvādādhikaraṇaṃ. Anuvadamāno āpattiṃ āpajjati āpattādhikaraṇaṃ. Tāya āpattiyā saṅgho kammaṃ karoti kiccādhikaraṇaṃ. Evaṃ vivādādhikaraṇapaccayā hoti anuvādādhikaraṇaṃ, hoti āpattādhikaraṇaṃ, hoti kiccādhikaraṇaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Anuvādādhikaraṇaṃ hoti āpattādhikaraṇaṃ, hoti kiccādhikaraṇaṃ, hoti vivādādhikaraṇaṃ. Anuvādādhikaraṇaṃ na hoti āpattādhikaraṇaṃ, na hoti kiccādhikaraṇaṃ, na hoti vivādādhikaraṇaṃ; api ca, anuvādādhikaraṇapaccayā hoti āpattādhikaraṇaṃ, hoti kiccādhikaraṇaṃ, hoti vivādādhikaraṇaṃ. Yathā kathaṃ viya? Idha bhikkhū bhikkhuṃ anuvadanti sīlavipattiyā vā ācāravipattiyā vā diṭṭhivipattiyā vā ājīvavipattiyā vā. Yo tattha anuvādo anuvadanā anullapanā anubhaṇanā anusampavaṅkatā abbhussahanatā anubalappadānaṃ, idaṃ vuccati anuvādādhikaraṇaṃ. Anuvādādhikaraṇe saṅgho vivadati, vivādādhikaraṇaṃ. Vivadamāno anuvadati, anuvādādhikaraṇaṃ. Anuvadamāno āpattiṃ āpajjati, āpattādhikaraṇaṃ. Tāya āpattiyā saṅgho kammaṃ karoti, kiccādhikaraṇaṃ. Evaṃ anuvādādhikaraṇapaccayā hoti āpattādhikaraṇaṃ, hoti kiccādhikaraṇaṃ, hoti vivādādhikaraṇaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Āpattādhikaraṇaṃ hoti kiccādhikaraṇaṃ, hoti vivādādhikaraṇaṃ, hoti anuvādādhikaraṇaṃ. Āpattādhikaraṇaṃ na hoti kiccādhikaraṇaṃ, na hoti vivādādhikaraṇaṃ, na hoti anuvādādhikaraṇaṃ; api ca, āpattādhikaraṇapaccayā hoti kiccādhikaraṇaṃ, hoti vivādādhikaraṇaṃ, hoti anuvādādhikaraṇaṃ. Yathā kathaṃ viya? (cūḷava. 215; pari. 348) Pañcapi āpattikkhandhā āpattādhikaraṇaṃ, sattapi āpattikkhandhā āpattādhikaraṇaṃ, idaṃ vuccati āpattādhikaraṇaṃ. Āpattādhikaraṇe saṅgho vivadati vivādādhikaraṇaṃ. Vivadamāno anuvadati anuvādādhikaraṇaṃ. Anuvadamāno āpattiṃ āpajjati āpattādhikaraṇaṃ. Tāya āpattiyā saṅgho kammaṃ karoti kiccādhikaraṇaṃ. Evaṃ āpattādhikaraṇapaccayā hoti kiccādhikaraṇaṃ, hoti vivādādhikaraṇaṃ, hoti anuvādādhikaraṇaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Kiccādhikaraṇaṃ hoti vivādādhikaraṇaṃ, hoti anuvādādhikaraṇaṃ, hoti āpattādhikaraṇaṃ. Kiccādhikaraṇaṃ na hoti vivādādhikaraṇaṃ, na hoti anuvādādhikaraṇaṃ, na hoti āpattādhikaraṇaṃ; api ca, kiccādhikaraṇapaccayā hoti vivādādhikaraṇaṃ, hoti anuvādādhikaraṇaṃ, hoti āpattādhikaraṇaṃ. Yathā kathaṃ viya? Yā saṅghassa kiccayatā karaṇīyatā apalokanakammaṃ ñattikammaṃ ñattidutiyakammaṃ ñatticatutthakammaṃ, idaṃ vuccati kiccādhikaraṇaṃ. Kiccādhikaraṇe saṅgho vivadati vivādādhikaraṇaṃ. Vivadamāno anuvadati anuvādādhikaraṇaṃ. Anuvadamāno āpattiṃ āpajjati āpattādhikaraṇaṃ. Tāya āpattiyā saṅgho kammaṃ karoti kiccādhikaraṇaṃ. Evaṃ kiccādhikaraṇapaccayā hoti vivādādhikaraṇaṃ, hoti anuvādādhikaraṇaṃ, hoti āpattādhikaraṇaṃ."
+       ]
+      ]
+     ],
+     "pts": [],
+     "title": "5. Adhikaraṇādhippāyo"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "1. විවාදාධිකරණං හොති අනුවාදාධිකරණං, හොති ආපත්තාධිකරණං, හොති කිච්චාධිකරණං :"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. විවාදාධිකරණය අනුවාදාධිකරණය වේ ද, ආපත්තාධිකරණය වේ ද, කිච්චාධිකරණය වේ ද යත්:"
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "අධිකරණාධිප්පායො",
+     "si_title": "අධිකරණාභිප්‍රාය",
+     "si_title_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "විවාදාධිකරණං න හොති අනුවාදාධිකරණං, න හොති ආපත්තාධිකරණං, න හොති කිච්චාධිකරණං. අපිච විවාදාධිකරණපච්චයා හොති අනුවාදාධිකරණං, හොති ආපත්තාධිකරණං, හොති කිච්චාධිකරණං. යථා කථං විය : ඉධ භික්ඛූ විවදන්ති ධම්මොති වා අධම්මොති වා දුට්ඨුල්ලාපත්තීති වා -පෙ- දුට්ඨුල්ලාපත්තීති වා, අදුට්ඨුල්ලාපත්තීති වා, යං තත්ථ භණ්ඩනං කලහො විග්ගහො විවාදො නානාවාදො අඤ්ඤථාවාදො විපච්චතාය වොහාරො මෙධගං ඉදං වුච්චති විවාදාධිකරණං, විවාදාධිකරණෙ සඞ්ඝො විවදති විවාදාධිකරණං,"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "විවාදාධිකරණය අනුවාදාධිකරණය නො වෙයි, ආපත්තාධිකරණය නො වෙයි, කිච්චාධිකරණය නො වේ. එහෙත් විවාදාධිකරණ හේතුයෙන් අනුවාදාධිකරණය වෙයි, ආපත්තාධිකරණය වෙයි, කිච්චාධිකරණය වේ. කෙබඳු යැ යත්: මේ ශාසනයෙහි භික්‍ෂූහු ධර්‍මය කියා හෝ අධර්‍මය කියා හෝ ... තුළුල් ඇවැත් කියා හෝ නො තුළුල් ඇවැත් කියා හෝ විවාද කරත් නම් එහි යම් අරගලයෙක් කලහයෙක් විරුද්ධග්‍රහණයෙක් විරුද්ධවාදයෙක් නානාවාදයෙක් අන්‍යථාවාදයෙක් සිතෙහි දුක් ඇති කිරීම පිණිස වූ පරුෂ වචනයෙක් ඩබරයෙක් වේ ද, මෙය විවාදාධිකරණ යයි කියනු ලැබේ. විවාදාධිකරණයෙහි සඞ්ඝ තෙමේ විවාද කෙරේ නම් විවාදාධිකරණය යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "විවදමානො අනුවදති අනුවාදාධිකරණං, අනුවදමානො ආපත්තිං ආපජ්ජති ආපත්තාධිකරණං, තාය ආපත්තියා සඞ්ඝො කම්මං කරොති කිච්චාධිකරණං. එවං විවාදාධිකරණපච්චයා හොති අනුවාදාධිකරණං, හොති ආපත්තාධිකරණං, හොති කිච්චාධිකරණං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "විවාද කරමින් චෝදනා කෙරේ නම් අනුවාදාධිකරණ යි. චෝදනා කරමින් ඇවැතට පැමිණේ නම් ආපත්තාධිකරණය යි. ඒ ඇවැතින් සඞ්ඝ තෙමේ කර්‍ම කෙරේ නම් කිච්චාධිකරණ යි. මෙසේ විවාදාධිකරණ හේතුයෙන් අනුවාදාධිකරණය වෙයි, ආපත්තාධිකරණය වෙයි, කිච්චාධිකරණය වේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "2. අනුවාදාධිකරණං හොති ආපත්තාධිකරණං, හොති කිච්චාධිකරණං, හොති විවාදාධිකරණං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. අනුවාදාධිකරණය ආපත්තාධිකරණය වේ ද, කිච්චාධිකරණය වේ ද, විවාදාධිකරණය වේ ද යත්:"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "අනුවාදාධිකරණං න හොති ආපත්තාධිකරණං, න හොති කිච්චාධිකරණං, න හොති විවාදාධිකරණං, අපි ච අනුවාදාධිකරණපච්චයා හොති ආපත්තාධිකරණං, හොති කිච්චාධිකරණං, හොති විවාදාධිකරණං, යථා කථං විය : ඉධ භික්ඛූ භික්ඛුං අනුවදන්ති සීලවිපත්තියා වා ආචාරවිපත්තියා වා දිට්ඨිවිපත්තියා වා ආජීවවිපත්තියා වා, යො තත්ථ අනුවාදො අනුවදනා අනුල්ලපනා අනුභණනා අනුසම්පවඞ්කතා අබ්භුස්සහනතා අනුබලප්පදානං, ඉදං වුච්චති අනුවාදාධිකරණං, අනුවාදාධිකරණෙ සඞ්ඝො විවදති විවාදාධිකරණං. විවදමානො අනුවදති අනුවාදාධිකරණං. අනුවදමානො ආපත්තිං ආපජ්ජති ආපත්තාධිකරණං. තාය ආපත්තියා සඞ්ඝො කම්මං කරොති කිච්චාධිකරණං. එවං අනුවාදාධිකරණපච්චයා හොති ආපත්තාධිකරණං, හොති කිච්චාධිකරණං, හොති විවාදාධිකරණං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "අනුවාදාධිකරණය ආපත්තාධිකරණය නො වෙයි, කිච්චාධිකරණය නො වෙයි, විවාදාධිකරණය නො වේ. එහෙත් අනුවාදාධිකරණ හේතුයෙන් ආපත්තාධිකරණය වෙයි, කිච්චාධිකරණය වෙයි, විවාදාධිකරණය වේ. කෙබඳු යැ යත්: මේ ශාසනයෙහි භික්‍ෂූහු ශීලවිපත්තියෙන් හෝ ආචාරවිපත්තියෙන් හෝ දෘෂ්ටි විපත්තියෙන් හෝ ආජීව විපත්තියෙන් හෝ මහණක්හට චෝදනා කරත් නම් එහි යම් චෝදනා කිරීමෙක් පුනපුනා කීමෙක් පුනපුනා තෙපලීමෙක් පුනපුනා බිණුමෙක් පුනපුනා තිදෙරින් අවනතවීමෙක් දැඩි නැඟී සිටීමෙක් අනුබල දීමෙක් වේ ද, මෙය අනුවාදාධිකරණය යි කියනු ලැබේ. අනුවාදාධිකරණයෙහි සඞ්ඝ තෙමේ විවාද කෙරේ නම් විවාදාධිකරණයි, විවාද කරමින් චෝදනා කෙරේ නම් අනුවාදාධිකරණ යි, චෝදනා කරමින් ඇවැතට පැමිණේ නම් ආපත්තාධිකරණ යි, ඒ ඇවැතින් සඞ්ඝ තෙමේ කර්‍ම කෙරේ නම් කිච්චාධිකරණ යි. මෙසේ අනුවාදාධිකරණ හේතුයෙන් ආපත්තාධිකරණය වෙයි, කිච්චාධිකරණය වෙයි, විවාදාධිකරණය වේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "3",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "3. ආපත්තාධිකරණං හොති කිච්චාධිකරණං, හොති විවාදාධිකරණං, හොති අනුවාදාධිකරණං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "3. ආපත්තාධිකරණය කිච්චාධිකරණය වේ ද, විවාදාධිකරණය වේ ද, අනුවාදාධිකරණය වේ ද යත්:"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "ආපත්තාධිකරණං න හොති කිච්චාධිකරණං, න හොති විවාදාධිකරණං, න හොති අනුවාදාධිකරණං, අපි ච ආපත්තාධිකරණපච්චයා හොති කිච්චාධිකරණං, හොති විවාදාධිකරණං, හොති අනුවාදාධිකරණං. යථා කථං විය : පඤ්චපි ආපත්තික්ඛන්ධා ආපත්තාධිකරණං, සත්තපි ආපත්තික්ඛන්ධා ආපත්තාධිකරණං, ඉදං වුච්චති ආපත්තාධිකරණං. ආපත්තාධිකරණෙ සඞ්ඝො විවදති විවාදාධිකරණං. විවදමානො අනුවදති අනුවාදාධිකරණං. අනුවදමානො ආපත්තිං ආපජ්ජති ආපත්තාධිකරණං. තාය ආපත්තියා සඞ්ඝො කම්මං කරොති කිච්චාධිකරණං. එවං ආපත්තාධිකරණපච්චයා හොති කිච්චාධිකරණං, හොති විවාදාධිකරණං, හොති අනුවාදාධිකරණං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "ආපත්තාධිකරණය කිච්චාධිකරණය නො වෙයි, විවාදාධිකරණය නො වෙයි, අනුවාදාධිකරණය නො වේ. එහෙත් ආපත්තාධිකරණ හේතුයෙන් කිච්චාධිකරණය වෙයි, විවාදාධිකරණය වෙයි, අනුවාදාධිකරණය වේ. කෙබඳු යැ යත්: ඇවැත්කඳු පස ම ආපත්තාධිකරණ යි, ඇවැත් කඳු සත ම ආපත්තාධිකරණ යි, මෙය ආපත්තාධිකරණ යි කියනු ලැබේ. ආපත්තාධිකරණයෙහි සඞ්ඝ තෙමේ විවාදා කෙරේ නම් විවාදාධිකරණ යි, විවාද කරමින් චෝදනා කෙරේ නම් අනුවාදාධිකරණ යි, චෝදනා කරමින් ඇවැතට පැමිණේ නම් ආපත්තාධිකරණ යි, ඒ ඇවැතින් සඞ්ඝ තෙමේ කර්‍ම කෙරේ නම් කිච්චාධිකරණ යි. මෙසේ ආපත්තාධිකරණ හේතුයෙන් කිච්චාධිකරණය වෙයි, විවාදාධිකරණය වෙයි, අනුවාදාධිකරණය වේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "4",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "4. කිච්චාධිකරණං හොති විවාදාධිකරණං, හොති අනුවාදාධිකරණං, හොති ආපත්තාධිකරණං :"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "4. කිච්චාධිකරණය විවාදාධිකරණය වේ ද, අනුවාදාධිකරණය වේ ද, ආපත්තාධිකරණය වේ ද යත්:"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "කිච්චාධිකරණං න හොති විවාදාධිකරණං, න හොති අනුවාදාධිකරණං, න හොති ආපත්තාධිකරණං, අපි ච කිච්චාධිකරණපච්චයා හොති විවාදාධිකරණං, හොති අනුවාදාධිකරණං, හොති ආපත්තාධිකරණං. යථා කථං විය : යා සඞ්ඝස්ස කිච්චයතා කරණීයතා අපලොකනකම්මං ඤත්තිකම්මං ඤත්තිදුතියකම්මං ඤත්තිචතුත්ථකම්මං. ඉදං වුච්චති කිච්චාධිකරණං. කිච්චාධිකරණෙ සඞ්ඝො විවදති විවාදාධිකරණං. විවදමානො අනුවදති අනුවාදාධිකරණං, අනුවදමානො ආපත්තිං ආපජ්ජති ආපත්තාධිකරණං. තාය ආපත්තියා සඞ්ඝො කම්මං කරොති කිච්චාධිකරණං. එවං කිච්චාධිකරණපච්චයා හොති විවාදාධිකරණං, හොති අනුවාදාධිකරණං, හොති ආපත්තාධිකරණං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "කිච්චාධිකරණය විවාදාධිකරණය නො වෙයි, අනුවාදාධිකරණය නො වෙයි, ආපත්තාධිකරණය නො වේ. එහෙත් කිච්චාධිකරණ හේතුයෙන් විවාදාධිකරණය වෙයි, අනුවාදාධිකරණය වෙයි, ආපත්තාධිකරණය වේ. කෙබඳු යැ යත්: සඞ්ඝයාගේ අපලෝකන කර්‍ම යැ ඤත්ති කර්‍ම යැ ඤත්තිදුතිය කර්‍ම යැ ඤත්තිචතුත්‍ථ කර්‍ම යැ යි යම් කෘත්‍යභාවයක් කටයුතු බවෙක් වේ ද, මෙය කිච්චාධිකරණ යැ යි කියනු ලැබේ. කිව්වාධිකරණයෙහි සඞ්ඝ තෙමේ විවාද කෙරේ නම් විවාදාධිකරණ යි, විවාද කරමින් චෝදනා කෙරේ නම් අනුවාදාධිකරණ යි, චෝදනා කරමින් ඇවැතට පැමිණේ නම් ආපත්තාධිකරණ යි, ඒ ඇවතින් සඞ්ඝ තෙමේ කර්‍ම කෙරේ නම් කිච්චාධිකරණ යි. මෙසේ කිච්චාධිකරණ හේතුයෙන් විවාදාධිකරණ වෙයි, අනුවාදාධිකරණ වෙයි, ආපත්තාධිකරණ වේ."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "349"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "349",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Yattha sativinayo tattha sammukhāvinayo? Yattha sammukhāvinayo tattha sativinayo? Yattha amūḷhavinayo tattha sammukhāvinayo? Yattha sammukhāvinayo tattha amūḷhavinayo? Yattha paṭiññātakaraṇaṃ tattha sammukhāvinayo? Yattha sammukhāvinayo tattha paṭiññātakaraṇaṃ? Yattha yebhuyyasikā tattha sammukhāvinayo? Yattha sammukhāvinayo tattha yebhuyyasikā? Yattha tassapāpiyasikā tattha sammukhāvinayo? Yattha sammukhāvinayo tattha tassapāpiyasikā? Yattha tiṇavatthārako tattha sammukhāvinayo? Yattha sammukhāvinayo tattha tiṇavatthārako?"
+       ]
+      ]
+     ],
+     "pts": [
+      "5.0155"
+     ],
+     "title": "6. Pucchāvāro"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "1. යත්ථ සතිවිනයො තත්ථ සම්මුඛාවිනයො, යත්ථ සම්මුඛාවිනයො තත්ථ සතිවිනයො, යත්ථ අමූළ්හවිනයො තත්ථ සම්මුඛාවිනයො, යත්ථ සම්මුඛාවිනයො තත්ථ අමූළ්හවිනයො, යත්ථ පටිඤ්ඤාතකරණං තත්ථ සම්මුඛාවිනයො, යත්ථ සම්මුඛාවිනයො තත්ථ පටිඤ්ඤාතකරණං, යත්ථ යෙභුය්යසිකා තත්ථ සම්මුඛාවිනයො, යත්ථ සම්මුඛාවිනයො තත්ථ යෙභුය්යසිකා, යත්ථ තස්සපාපිය්යසිකා තත්ථ සම්මුඛාවිනයො, යත්ථ සම්මුඛාවිනයො තත්ථ තස්සපාපිය්යසිකා, යත්ථ තිණවත්ථාරකො තත්ථ සම්මුඛාවිනයො, යත්ථ සම්මුඛාවිනයො තත්ථ තිණවත්ථාරකො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. යම් තැනෙක්හි සතිවිනය වේ නම් එහි සම්මුඛාවිනය වේ ද, යම් තැනෙක්හි සම්මුඛාවිනය වේ නම් එහි සතිවිනය වේ ද, යම් තැනෙක්හි අමූළ්හවිනය වේ නම් එහි සම්මුඛාවිනය වේ ද, යම් තැනෙක්හි සම්මුඛාවිනය වේ නම් එහි අමූළ්හවිනය වේ ද, යම් තැනෙක්හි පටිඤ්ඤාතකරණය වේ නම් එහි සම්මුඛාවිනය වේ ද, යම් තැනෙක්හි සම්මුඛාවිනය වේ නම් එහි පටිඤ්ඤාතකරණය වේ ද, යම් තැනෙක්හි යේභුය්‍යපසිකාව වේ නම් එහි සම්මුඛාවිනය වේ ද යම් තැනෙක්හි සම්මුඛාවිනය වේ නම් එහි යේභුය්‍යපසිකාව වේ ද යම් තැනෙක්හි තස්සපාපිය්‍යසිකාව වේ නම් එහි සම්මුඛාවිනය වේ ද, යම් තැනෙක්හි සම්මුඛාවිනය වේ නම් එහි තස්සපාපිය්‍යසිකාව වේ ද, යම් තැනෙක්හි තිණවත්‍ථාරකය වේ නම් එහි සම්මුඛාවිනය වේ ද, යම් තැනෙක්හි සම්මුඛාවිනය වේ නම් එහි තිණවත්‍ථාරකය වේ ද යත්:"
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "පුච්ඡාවිස්සජ්ජනවාරො",
+     "si_title": "පෘච්ඡා විසර්‍ජනවාරය",
+     "si_title_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "350"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    0.97
+   ],
+   "cst": [
+    {
+     "label": "350",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Yasmiṃ samaye sammukhāvinayena ca sativinayena ca adhikaraṇaṃ vūpasammati – yattha sativinayo tattha sammukhāvinayo, yattha sammukhāvinayo tattha sativinayo, na tattha amūḷhavinayo, na tattha paṭiññātakaraṇaṃ, na tattha yebhuyyasikā, na tattha tassapāpiyasikā, na tattha tiṇavatthārako. Yasmiṃ samaye sammukhāvinayena ca amūḷhavinayena ca…pe… sammukhāvinayena ca paṭiññātakaraṇena ca…pe… sammukhāvinayena ca yebhuyyasikāya ca…pe… sammukhāvinayena ca tassapāpiyasikāya ca…pe… sammukhāvinayena ca tiṇavatthārakena ca adhikaraṇaṃ vūpasammati – yattha tiṇavatthārako tattha sammukhāvinayo, yattha sammukhāvinayo tattha tiṇavatthārako, na tattha sativinayo, na tattha amūḷhavinayo, na tattha paṭiññātakaraṇaṃ, na tattha yebhuyyasikā, na tattha tassapāpiyasikā."
+       ]
+      ]
+     ],
+     "pts": [],
+     "title": "7. Vissajjanāvāro"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "2. යස්මිං සමයෙ සම්මුඛාවිනයෙන ච සතිවිනයෙන ච අධිකරණං වූපසම්මති, යත්ථ සතිවිනයො තත්ථ සම්මුඛාවිනයො, යත්ථ සම්මුඛාවිනයො තත්ථ සතිවිනයො. න තත්ථ අමූළ්හවිනයො, න තත්ථපටිඤ්ඤාතකරණං, න තත්ථ යෙභුය්යසිකා, න තත්ථ තස්සපාපිය්යසිකා, න තත්ථ තිණවත්ථාරකො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. යම් කලෙක්හි සම්මුඛාවිනයෙන් ද සතිවිනයෙන් ද අධිකරණය සන්හිඳේ ද, යම් තැනෙක්හි සතිවිනය වේ නම් එහි සම්මුඛාවිනය වෙයි. යම් තැනෙක්හි සම්මුඛාවිනය වේ නම් එහි සතිවිනය වෙයි. එහි අමූළ්හවිනය නො වෙයි, එහි පටිඤ්ඤාතකරණය නො වෙයි, එහි යේභුය්‍යපසිකාව නො වෙයි, එහි තස්සපාපිය්‍යසිකාව නො වෙයි, එහි තිණවත්‍ථාරකය නො වේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "3",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "3. යස්මිං සමයෙ සම්මුඛාවිනයෙන ච අමූළ්හවිනයෙන ච -පෙ- සම්මුඛාවිනයෙන ච පටිඤ්ඤාතකරණෙන ච -පෙ- සම්මුඛාවිනයෙන ච යෙභුය්යසිකාය ච -පෙ- සම්මුඛාවිනයෙන ච තස්සපාපිය්යසිකාය ච -පෙ- සම්මුඛාවිනයෙන ච තිණවත්ථාරකෙන ච අධිකරණං වූපසම්මති, යත්ථ තිණවත්ථාරකො තත්ථ සම්මුඛාවිනයො, යත්ථ සම්මුඛාවිනයො තත්ථ තිණවත්ථාරකො. න තත්ථ සතිවිනයො, න තත්ථ අමූළ්හවිනයො, න තත්ථ පටිඤ්ඤාතකරණං, න තත්ථ යෙභුය්යසිකා, න තත්ථ තස්සපාපිය්යසිකා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "3. යම් කලෙක්හි සම්මුඛාවිනයෙන් ද අමූළ්හවිනයෙන් ද ... සම්මුඛාවිනයෙන් ද පටිඤ්ඤාතකරණයෙන් ද ... සම්මුඛාවිනයෙන් ද යේභුය්‍යපසිකාවෙන් ද ... සම්මුඛාවිනයෙන් ද තස්සපාපිය්‍යසිකාවෙන් ද ... සම්මුඛාවිනයෙන් ද තිණවත්‍ථාරකයෙන් ද අධිකරණය සන්හිඳේ ද, යම් තැනෙක්හි තිණවත්‍ථාරකය වේ නම් එහි සම්මුඛාවිනය වෙයි, යම් තැනෙක්හි සම්මුඛාවිනය වේ නම් එහි තිණවත්‍ථාරකය වෙයි, එහි සතිවිනය නො වෙයි, එහි අමූළ්හවිනය නො වෙයි, එහි පටිඤ්ඤාතකරණය නො වෙයි, එහි යේභුය්‍යපසිකාව නො වෙයි, එහි තස්සපාපිය්‍යසිකාව නො වේ."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "351"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "351",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Sammukhāvinayoti vā sativinayoti vā – ime dhammā saṃsaṭṭhā udāhu visaṃsaṭṭhā? Labbhā ca panimesaṃ dhammānaṃ vinibbhujitvā vinibbhujitvā nānākaraṇaṃ paññāpetuṃ? Sammukhāvinayoti vā amūḷhavinayoti vā…pe… sammukhāvinayoti vā paṭiññātakaraṇanti vā… sammukhāvinayoti vā yebhuyyasikāti vā… sammukhāvinayoti vā tassapāpiyasikāti vā… sammukhāvinayoti vā tiṇavatthārakoti – ime dhammā saṃsaṭṭhā udāhu visaṃsaṭṭhā? Labbhā ca panimesaṃ dhammānaṃ vinibbhujitvā vinibbhujitvā nānākaraṇaṃ paññāpetuṃ?"
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Sammukhāvinayoti vā sativinayoti vā – ime dhammā saṃsaṭṭhā, no visaṃsaṭṭhā; na ca labbhā imesaṃ dhammānaṃ vinibbhujitvā vinibbhujitvā nānākaraṇaṃ paññāpetuṃ. Sammukhāvinayoti vā amūḷhavinayoti vā…pe… sammukhāvinayoti vā paṭiññātakaraṇanti vā… sammukhāvinayoti vā yebhuyyasikāti vā… sammukhāvinayoti vā tassapāpiyasikāti vā… sammukhāvinayoti vā tiṇavatthārakoti vā – ime dhammā saṃsaṭṭhā, no visaṃsaṭṭhā; na ca labbhā imesaṃ dhammānaṃ vinibbhujitvā vinibbhujitvā nānākaraṇaṃ paññāpetuṃ."
+       ]
+      ]
+     ],
+     "pts": [],
+     "title": "8. Saṃsaṭṭhavāro"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "1. සම්මුඛාවිනයොති වා සතිවිනයොති වා ඉමෙ ධම්මා සංසට්ඨා උදාහු විසංසට්ඨා : ලබ්භා ච පනිමෙසං ධම්මානං විනිබ්භුජිත්වා විනිබ්භුජිත්වා නානාකරණං පඤ්ඤාපෙතුං : සම්මුඛාවිනයොති වා අමූළ්හවිනයොති වා -පෙ- සම්මුඛාවිනයොති වා පටිඤ්ඤාතකරණන්ති වා -පෙ- සම්මුඛාවිනයොති වා යෙභුය්යසිකාති වා -පෙ- සම්මුඛාවිනයොති වා තස්සපාපිය්යසිකාති වා -පෙ- සම්මුඛාවිනයොති වා තිණවත්ථාරකොති වා ඉමෙ ධම්මා සංසට්ඨා උදාහු විසංසට්ඨා, ලබ්භා ච පනිමෙසං ධම්මානං විනිබ්භුජිත්වා විනිබ්භුජිත්වා නානාකරණං පඤ්ඤාපෙතුං :"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. සම්මුඛාවිනයැ යි හෝ සතිවිනයැ යි හෝ මේ ධර්‍මයෝ මිශ්‍රයෝ ද නැතහොත් අමිශ්‍රයෝ ද, මේ ධර්‍මයන් වෙන් වෙන් කොට වෙනස දක්වන්නට ලැබේ ද යත්: සම්මුඛාවිනයැ යි හෝ අමූළ්හවිනයැ යි හෝ ... සම්මුඛාවිනයැ යි හෝ පටිඤ්ඤාතකරණය යි හෝ ... සම්මුඛාවිනයැ යි හෝ යේභුය්‍යසිකායැ යි හෝ ... සම්මුඛාවිනයැ යි හෝ තස්සපාපිය්‍යාසිකා යැ යි හෝ ... සම්මුඛාවිනයැ යි හෝ තිණවත්‍ථාරක යැ යි හෝ මේ ධර්‍මයෝ මිශ්‍රයෝ ද නැතහොත් අමිශ්‍රයෝ ද, මේ ධර්‍මයන් වෙන් වෙන් කොට වෙනස දක්වන්නට ලැබේ ද යත්:"
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "සංසට්ඨවාරො",
+     "si_title": "සංසෘෂ්ටවාරය",
+     "si_title_notes": []
+    },
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "2. සම්මුඛාවිනයොති වා සතිවිනයොති වා : ඉමෙ ධම්මා සංසට්ඨා, නො විසංසට්ඨා, න ච ලබ්භා ඉමෙසං ධම්මානං විනිබ්භුජිත්වා විනිබ්භුජිත්වා නානාකරණං පඤ්ඤාපෙතුං සම්මුඛාවිනයොති වා අමූළ්හවිනයොති වා -පෙ- සම්මුඛාවිනයොති වා පටිඤ්ඤාතකරණන්ති වා -පෙ- සම්මුඛාවිනයොති වා යෙභුය්යසිකාති වා -පෙ- සම්මුඛාවිනයොති වා තස්ස පාපිය්යසිකාති වා -පෙ- සම්මුඛාවිනයොති වා තිණවත්ථාරකොති වා ඉමෙ ධම්මා සංසට්ඨා, නො විසංසට්ඨා, න ච ලබ්භා ඉමෙසං ධම්මානං විනිබ්භුජිත්වා විනිබ්භුජිත්වා නානාකරණං පඤ්ඤාපෙතුං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. සම්මුඛාවිනයැ යි හෝ සතිවිනයැ යි හෝ මේ ධර්‍මයෝ මිශ්‍රයහ, අමිශ්‍රයෝ නො වෙත්. මේ ධර්‍මයන් වෙන් වෙන් කොට වෙනස දක්වන්නට නො ලැබිය හැක්කැ. සම්මුඛාවිනයැ යි හෝ අමූළ්හවිනයැ යි හෝ ... සම්මුඛාවිනයැ යි හෝ පටිඤ්ඤාතකරණයැ යි හෝ ... සම්මුඛාවිනයැ හෝ යෙභූය්‍යසිකායැ යි හෝ ... සම්මුඛාවිනයැ යි හෝ තස්සපාපිය්‍යසිකායැ යි හෝ ... සම්මුඛාවිනයැ යි හෝ තිණවත්‍ථාරකයැ යි හෝ මේ ධර්‍මයෝ මිශ්‍රයහ, අමිශ්‍රයෝ නො වෙත්. මේ ධර්‍මයන් වෙන් වෙන් කොට වෙනස දක්වන්නට නො ලැබිය හැකියි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "352"
+   ],
+   "likeness": [
+    0.89
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "352",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Sammukhāvinayo kiṃnidāno, kiṃsamudayo, kiṃjātiko, kiṃpabhavo, kiṃsambhāro kiṃsamuṭṭhāno? Sativinayo kiṃnidāno, kiṃsamudayo, kiṃjātiko, kiṃpabhavo, kiṃsambhāro, kiṃsamuṭṭhāno? Amūḷhavinayo kiṃnidāno, kiṃsamudayo, kiṃjātiko, kiṃpabhavo, kiṃsambhāro, kiṃsamuṭṭhāno? Paṭiññātakaraṇaṃ kiṃnidānaṃ, kiṃsamudayaṃ, kiṃjātikaṃ, kiṃpabhavaṃ, kiṃsambhāraṃ, kiṃsamuṭṭhānaṃ? Yebhuyyasikā kiṃnidānā, kiṃsamudayā, kiṃjātikā, kiṃpabhavā, kiṃsambhārā, kiṃsamuṭṭhānā? Tassapāpiyasikā kiṃnidānā, kiṃsamudayā, kiṃjātikā, kiṃpabhavā, kiṃsambhārā, kiṃsamuṭṭhānā tiṇavatthārako kiṃnidāno, kiṃsamudayo, kiṃjātiko, kiṃpabhavo, kiṃsambhāro, kiṃsamuṭṭhāno?"
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Sammukhāvinayo nidānanidāno, nidānasamudayo, nidānajātiko, nidānapabhavo, nidānasambhāro, nidānasamuṭṭhāno. Sativinayo…pe… amūḷhavinayo…pe… paṭiññātakaraṇaṃ nidānanidānaṃ, nidānasamudayaṃ, nidānajātikaṃ, nidānapabhavaṃ, nidānasambhāraṃ, nidānasamuṭṭhānaṃ. Yebhuyyasikā…pe… tassapāpiyasikā nidānanidānā, nidānasamudayā, nidānajātikā, nidānapabhavā, nidānasambhārā, nidānasamuṭṭhānā. Tiṇavatthārako nidānanidāno, nidānasamudayo, nidānajātiko, nidānapabhavo, nidānasambhāro, nidānasamuṭṭhāno."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Sammukhāvinayo kiṃnidāno, kiṃsamudayo, kiṃjātiko, kiṃpabhavo, kiṃsambhāro, kiṃsamuṭṭhāno? Sativinayo…pe… amūḷhavinayo…pe… paṭiññātakaraṇaṃ…pe… yebhuyyasikā…pe… tassapāpiyasikā…pe… tiṇavatthārako kiṃnidāno, kiṃsamudayo, kiṃjātiko, kiṃpabhavo, kiṃsambhāro, kiṃsamuṭṭhāno?"
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Sammukhāvinayo hetunidāno, hetusamudayo, hetujātiko, hetupabhavo, hetusambhāro, hetusamuṭṭhāno. Sativinayo…pe… amūḷhavinayo…pe… paṭiññātakaraṇaṃ hetunidānaṃ, hetusamudayaṃ, hetujātikaṃ, hetupabhavaṃ, hetusambhāraṃ, hetusamuṭṭhānaṃ. Yebhuyyasikā…pe… tassapāpiyasikā hetunidānā, hetusamudayā, hetujātikā, hetupabhavā, hetusambhārā, hetusamuṭṭhānā. Tiṇavatthārako hetunidāno, hetusamudayo, hetujātiko, hetupabhavo, hetusambhāro, hetusamuṭṭhāno."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Sammukhāvinayo kiṃnidāno, kiṃsamudayo, kiṃjātiko, kiṃpabhavo, kiṃsambhāro, kiṃsamuṭṭhāno? Sativinayo…pe… amūḷhavinayo…pe… paṭiññātakaraṇaṃ…pe… yebhuyyasikā…pe… tassapāpiyasikā…pe… tiṇavatthārako kiṃnidāno, kiṃsamudayo, kiṃjātiko, kiṃpabhavo, kiṃsambhāro, kiṃsamuṭṭhāno? Sammukhāvinayo paccayanidāno, paccayasamudayo, paccayajātiko, paccayapabhavo, paccayasambhāro, paccayasamuṭṭhāno. Sativinayo…pe… amūḷhavinayo…pe… paṭiññātakaraṇaṃ paccayanidānaṃ, paccayasamudayaṃ, paccayajātikaṃ, paccayapabhavaṃ, paccayasambhāraṃ, paccayasamuṭṭhānaṃ. Yebhuyyasikā…pe… tassapāpiyasikā paccayanidānā, paccayasamudayā, paccayajātikā, paccayapabhavā, paccayasambhārā, paccayasamuṭṭhānā. Tiṇavatthārako paccayanidāno, paccayasamudayo, paccayajātiko, paccayapabhavo, paccayasambhāro, paccayasamuṭṭhāno."
+       ]
+      ]
+     ],
+     "pts": [
+      "5.0156"
+     ],
+     "title": "9. Sattasamathanidānaṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "1. සම්මුඛාවිනයො කිංනිදානො, කිංසමුදයො, කිංජාතිකො, කිංපභවො, කිංසම්භාරො කිංසමුට්ඨානො : සතිවිනයො -පෙ- අමූළ්හවිනයො -පෙ- පටිඤ්ඤාතකරණං -පෙ- යෙභුය්යසිකා -පෙ- තස්සපාපිය්යසිකා -පෙ- තිණවත්ථාරකො කිංනිදානො, කිංසමුදයො, කිංජාතිකො, කිංපභවො, කිංසම්භාරො, කිංසමුට්ඨානො :"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. සම්මුඛාවිනය කුමක් නිදාන කොට ඇද්ද, කුමක් සමුදය කොට ඇද්ද, කුමක් ජාති කොට ඇද්ද, කුමක් ප්‍රභව කොට ඇද්ද, කුමක් සම්භාර කොට ඇද්ද, කුමක් සමුට්ඨාන කොට ඇද්ද යත්: සතිවිනය ... අමූළ්හවිනය ... පටිඤ්ඤාතකරණය ... යේභුය්‍යසිකාව ... තස්සපාපිය්‍යසිකාව ... තිණවත්‍ථාරකය කුමක් නිදාන කොට ඇද්ද, කුමක් සමුදය කොට ඇද්ද, කුමක් ජාති කොට ඇද්ද, කුමක් ප්‍රභව කොට ඇද්ද, කුමක් සම්භාර කොට ඇද්ද, කුමක් සමුට්ඨාන කොට ඇද්ද යත්:"
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "සමථනිදානාදයො",
+     "si_title": "සමථනිදානාදිය",
+     "si_title_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "සම්මුඛාවිනයො නිදානනිදානො, නිදානසමුදයො, නිදානජාතිකො, නිදානපභවො, නිදානසම්භාරො, නිදානසමුට්ඨානො. සතිවිනයො -පෙ- අමූළ්හවිනයො -පෙ- පටිඤ්ඤාතකරණං නිදානනිදානං, නිදානසමුදයං, නිදානජාතිකං, නිදානපභවං, නිදානසම්භාරං, නිදානසමුට්ඨානං. යෙභුය්යසිකා නිදානනිදානා, නිදානසමුදයා, නිදානජාතිකා, නිදානපභවා, නිදානසම්භාරා, නිදානසමුට්ඨානා. තස්සපාපිය්යසිකා -පෙ- තිණවත්ථාරකො නිදානනිදානො, නිදානසමුදයො, නිදානජාතිකො, නිදානපභවො, නිදානසම්භාරො, නිදානසමුට්ඨානො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "සම්මුඛාවිනය නිදානනිදාන කොට ඇත, නිදානසමුදය කොට ඇත, නිදානජාති කොට ඇත, නිදානප්‍රභව කොට ඇත, නිදානසම්භාර කොට ඇත, නිදානසමුට්ඨාන කොට කොට ඇති. සතිවිනය අමූළ්හවිනය පටිඤ්ඤාතකරණය නිදානනිදාන කොට ඇත, නිදානසමුදය කොට ඇත, නිදාන ජාති කොට ඇත, නිදාන ප්‍රභව කොට ඇත, නිදානසම්භාර කොට ඇත, නිදානසමුට්ඨාන කොට ඇති. යේභුය්‍යසිකාව නිදාන නිදාන කොට ඇත, නිදාන සමුදය කොට ඇත, නිදාන ජාති කොට ඇත, නිදාන ප්‍රභව කොට ඇත. නිදාන සම්භාර කොට ඇත, නිදාන සමුට්ඨාන කොට ඇති. තස්සපාපිය්‍යසිකාව ... තිණවත්‍ථාරකය නිදාන නිදාන කොට ඇත, නිදාන සමුදය කොට ඇත, නිදාන ජාති කොට ඇත, නිදාන ප්‍රභව කොට ඇත, නිදාන සම්භාර කොට ඇත, නිදාන සමුට්ඨාන කොට ඇති."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "2. සම්මුඛාවිනයො කිංනිදානො, කිංසමුදයො, කිංජාතිකො, කිංපභවො, කිංසම්භාරො, කිංසමුට්ඨානො : සතිවිනයො -පෙ- අමූළ්හවිනයො -පෙ- පටිඤ්ඤාතකරණං -පෙ- යෙභුය්යසිකා -පෙ- තස්සපාපිය්යසිකා -පෙ- තිණවත්ථාරකො කිංනිදානො, කිංසමුදයො, කිංජාතිකො, කිංපභවො, කිංසම්භාරො, කිංසමුට්ඨානො :"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. සම්මුඛාවිනය කුමක් නිදාන කොට ඇද්ද, කුමක් සමුදය කොට ඇද්ද, කුමක් ජාති කොට ඇද්ද, කුමක් ප්‍රභව කොට ඇද්ද, කුමක් සම්භාර කොට ඇද්ද, කුමක් සමුට්ඨාන කොට ඇද්ද යත්: සතිවිනය ... අමූළ්හවිනය ... පටිඤ්ඤාතකරණය ... යේභුය්‍යපසිකාව ... තස්සපාපිය්‍යසිකාව ... තිණවත්‍ථාරකය කුමක් නිදාන කොට ඇද්ද, කුමක් සමුදය කොට ඇද්ද, කුමක් ජාති කොට ඇද්ද, කුමක් ප්‍රභව කොට ඇද්ද, කුමක් සම්භාර කොට ඇද්ද, කුමක් සමුට්ඨාන කොට ඇද්ද යත්:"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "සම්මුඛාවිනයො හෙතුනිදානො, හෙතුසමුදයො, හෙතුජාතිකො, හෙතුපභවො, හෙතුසම්භාරො, හෙතුසමුට්ඨානො. සතිවිනයො -පෙ- අමූළ්හවිනයො -පෙ- පටිඤ්ඤාතකරණං හෙතුනිදානං, හෙතුසමුදයං, හෙතුජාතිකං, හෙතුපභවං, හෙතුසම්භාරා, හෙතුසමුට්ඨානං. යෙභුය්යසිකා හෙතුනිදානා, හෙතුසමුදයා, හෙතුජාතිකා, හෙතුපභවා, හෙතුසම්භාරා, හෙතුසමුට්ඨානා. තස්සපාපිය්යසිකා -පෙ- තිණවත්ථාරකො හෙතුනිදානො, හෙතුසමුදයො, හෙතුජාතිකො, හෙතුපභවො, හෙතුසම්භාරො, හෙතුසමුට්ඨානො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "සම්මුඛාවිනය හේතු නිදාන කොට ඇත, හේතු සමුදය කොට ඇත, හේතු ජාති කොට ඇත, හේතු ප්‍රභව කොට ඇත, හේතු සම්භාර කොට ඇත, හේතු සමුට්ඨාන කොට ඇති. සතිවිනය ... අමූළ්හවිනය ... පටිඤ්ඤාතකරණය හේතු නිදාන කොට ඇත, හේතු සමුදය කොට ඇත, හේතු ජාති කොට ඇත, හේතු ප්‍රභව කොට ඇත, හේතු සම්භාරකොට ඇත, හේතු සමුට්ඨාන කොට ඇති. යේභුය්‍යසිකාව හේතු නිදාන කොට ඇත, හේතු සමුදය කොට ඇත, හේතු ජාති කොට ඇත, හේතු ප්‍රභව කොට ඇත, හේතු සම්භාර කොට ඇත, හේතු සමුට්ඨාන කොට ඇති. තස්සපාපිය්‍යසිකාව ... තිණවත්‍ථාරකය හේතු නිදාන කොට ඇත, හේතු සමුදය කොට ඇත, හේතු ජාති කොට ඇත, හේතු ප්‍රභව කොට ඇත, හේතු සම්භාර කොට ඇත, හේතු සමුට්ඨාන කොට ඇති."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "3",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "3. සම්මුඛාවිනයො කිංනිදානො, කිංසමුදයො, කිංජාතිකො, කිංපභවො, කිංසම්භාරො, කිංසමුට්ඨානො : සතිවිනයො -පෙ- අමූළ්හවිනයො -පෙ- පටිඤ්ඤාතකරණං -පෙ- යෙභුය්යසිකා -පෙ- තස්සපාපිය්යසිකා -පෙ- තිණවත්ථාරකො කිංනිදානො, කිංසමුදයො, කිංජාතිකො, කිංපභවො, කිංසම්භාරො, කිංසමුට්ඨානො :"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "3. සම්මුඛාවිනය කුමක් නිදාන කොට ඇද්ද, කුමක් සමුදය කොට ඇද්ද, කුමක් ජාති කොට ඇද්ද, කුමක් ප්‍රභව කොට ඇද්ද, කුමක් සම්භාර කොට ඇද්ද, කුමක් සමුට්ඨාන කොට ඇද්ද යත්: සතිවිනය ... අමූළ්හවිනය ... පටිඤ්ඤාතකරණය ... යේභුය්‍යසිකාව ... තස්සපාපිය්‍යසිකාව ... තිණවත්‍ථාරකය කුමක් නිදාන කොට ඇද්ද, කුමක් සමුදය කොට ඇද්ද, කුමක් ජාති කොට ඇද්ද, කුමක් ප්‍රභව කොට ඇද්ද, කුමක් සම්භාර කොට ඇද්ද, කුමක් සමුට්ඨාන කොට ඇද්ද යත්:"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "සම්මුඛාවිනයො පච්චයනිදානො, පච්චයසමුදයො, පච්චයජාතිකො, පච්චයපභවො, පච්චයසම්භාරො, පච්චයසමුට්ඨානො. සතිවිනයො -පෙ- අමූළ්හවිනයො -පෙ- පටිඤ්ඤාතකරණං පච්චයනිදානං, පච්චයසමුදයං, පච්චයජාතිකං, පච්චයපභවං, පච්චයසම්භාරං, පච්චයසමුට්ඨානං. යෙභුය්යසිකා පච්චයනිදානා, පච්චයසමුදයා, පච්චයජාතිකා, පච්චයපභවා, පච්චයසම්භාරා, පච්චයසමුට්ඨානා. තස්සපාපිය්යසිකා -පෙ- තිණවත්ථාරකො පච්චයනිදානො, පච්චයසමුදයො, පච්චයජාතිකො, පච්චයපභවො, පච්චයසම්භාරො, පච්චයසමුට්ඨානො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "සම්මුඛාවිනය ප්‍රත්‍යය නිදාන කොට ඇත, ප්‍රත්‍යය සමුදය කොට ඇත, ප්‍රත්‍යය ජාති කොට ඇත, ප්‍රත්‍යය ප්‍රභව කොට ඇත, ප්‍රත්‍යය සම්භාර කොට ඇත, ප්‍රත්‍යය සමුට්ඨාන කොට ඇති, සතිවිනය ... අමූළ්හවිනය ... පටිඤ්ඤාතකරණය ප්‍රත්‍යය නිදාන කොට ඇත, ප්‍රත්‍යය සමුදය කොට ඇත, ප්‍රත්‍යය ජාති කොට ඇත, ප්‍රත්‍යය ප්‍රභව කොට ඇත, ප්‍රත්‍යය සම්භාර කොට ඇත, ප්‍රත්‍යය සමුට්ඨාන කොට ඇති. යේභුය්‍යසිකාව ප්‍රත්‍යය නිදාන කොට ඇත, ප්‍රත්‍යය සමුදය කොට ඇත, ප්‍රත්‍යය ජාති කොට ඇත, ප්‍රත්‍යය ප්‍රභව කොට ඇත, ප්‍රත්‍යය සම්භාර කොට ඇත, ප්‍රත්‍යය සමුට්ඨාන කොට ඇති. තස්සපාපිය්‍යසිකාව ... තිණවත්‍ථාරකය ප්‍රත්‍යය නිදාන කොට ඇත, ප්‍රත්‍යය සමුදය කොට ඇති. ප්‍රත්‍යය ජාති කොට ඇත, ප්‍රත්‍යය ප්‍රභව කොට ඇත, ප්‍රත්‍යය සම්භාර කොට ඇත, ප්‍රත්‍යය සමුට්ඨාන කොට ඇති."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "353"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    0.97
+   ],
+   "cst": [
+    {
+     "label": "353",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Sattannaṃ samathānaṃ kati mūlāni, kati samuṭṭhānā? Sattannaṃ samathānaṃ chabbīsa mūlāni, chattiṃsa samuṭṭhānā. Sattannaṃ samathānaṃ katamāni chabbī mūlāni? Sammukhāvinayassa cattāri mūlāni. Saṅghasammukhatā, dhammasammukhatā, vinayasammukhatā, puggalasammukhatā; sativinayassa cattāri mūlāni; amūḷhavinayassa cattāri mūlāni; paṭiññātakaraṇassa dve mūlāni – yo ca deseti yassa ca deseti; yebhuyyasikāya cattāri mūlāni; tassapāpiyasikāya cattāri mūlāni; tiṇavatthārakassa cattāri mūlāni – saṅghasammukhatā, dhammasammukhatā, vinayasammukhatā, puggalasammukhatā – sattannaṃ samathānaṃ imāni chabbīsa mūlāni."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Sattannaṃ samathānaṃ katame chattiṃsa samuṭṭhānā? Sativinayassa kammassa kiriyā, karaṇaṃ, upagamanaṃ, ajjhupagamanaṃ, adhivāsanā, appaṭikkosanā. Amūḷhavinayassa kammassa…pe… paṭiññātakaraṇassa kammassa… yebhuyyasikāya kammassa… tassapāpiyasikāya kammassa… tiṇavatthārakassa kammassa kiriyā, karaṇaṃ, upagamanaṃ, ajjhupagamanaṃ, adhivāsanā, appaṭikkosanā – sattannaṃ samathānaṃ ime chattiṃsa samuṭṭhānā."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "4",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "4. සත්තන්නං සමථානං කති මූලානි, කති සමුට්ඨානා : සත්තන්නං සමථානං ඡබ්බීස මූලානි, ඡත්තිංස සමුට්ඨානා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "4. සප්ත ශමථයන් පිළිබඳ මුල් කෙතෙක් ද, සමුට්ඨාන කෙතෙක් ද යත්: සප්ත ශමථයන් පිළිබඳ මුල් සවිස්සෙකැ. සමුට්ඨාන සතිසෙකි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "සත්තන්නං සමථානං කතමානි ඡබ්බීස මූලානි : සම්මුඛාවිනයස්ස චත්තාරි මූලානි : සඞ්ඝසම්මුඛතා, ධම්මසම්මුඛතා, විනයසම්මුඛතා, පුග්ගලසම්මුඛතා, සතිවිනයස්ස චත්තාරි මූලානි -පෙ- අමූළ්හවිනයස්ස චත්තාරි මූලානි -පෙ- පටිඤ්ඤාතකරණස්ස ද්වෙ මූලානි : යො ච දෙසෙති, යස්ස ච දෙසෙති. යෙභුය්යසිකාය චත්තාරි මූලානි -පෙ- තස්සපාපිය්යසිකාය චත්තාරි මූලානි -පෙ- තිණවත්ථාරකස්ස චත්තාරි මූලානි : සඞ්ඝසම්මුඛතා, ධම්මසම්මුඛතා, විනයසම්මුඛතා, පුග්ගලසම්මුඛතා. සත්තන්නං සමථානං ඉමානි ඡබ්බීස මූලානි."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "සප්ත ශමථයන් පිළිබඳ මුල් සවිස්ස කවරේ ද යත්: සඞ්ඝසම්මුඛතා යැ, ධම්මසම්මුඛතා යැ, විනයසම්මුඛතා යැ, පුග්ගලසම්මුඛතා යි සම්මුඛාවිනය පිළිබඳ මුල් සතරෙකි. සතිවිනය පිළිබඳ මුල් සතරෙකි ... අමූළ්හවිනය පිළිබඳ මුල් සතරෙකි ... යමෙක් තෙමේත් දෙසා ද යමකුහටත් දෙසා ද යන පටිඤ්ඤාතකරණය පිළිබඳ මුල් දෙකෙකි. යේභුය්‍යසිකාව පිළිබඳ මුල් සතරෙකි ... තස්සපාපිය්‍යසිකාව පිළිබඳ මුල් සතරෙකි ... සඞ්ඝසම්මුඛතා යැ, ධම්මසම්මුඛතා යැ, විනයසම්මුඛතා යැ, පුග්ගලසම්මුඛතා යි තිණවත්‍ථාරකය පිළිබඳ මුල් සතරෙකැ යි මේ සප්ත ශමථයන් පිළිබඳ මුල් සවිස්ස යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "සත්තන්නං සමථානං කතමෙ ඡත්තිංස සමුට්ඨානා : සතිවිනයස්ස කම්මස්ස කිරියා, කරණං, උපගමනං, අජ්ඣුපගමනං, අධිවාසනා, අප්පටික්කොසනා. අමූළ්හවිනයස්ස කම්මස්ස -පෙ- පටිඤ්ඤාතකරණස්ස කම්මස්ස -පෙ- යෙභුය්යසිකාය කම්මස්ස -පෙ- තස්ස පාපිය්යසිකාය කම්මස්ස -පෙ- තිණවත්ථාරකස්ස කම්මස්ස කිරියා, කරණං, උපගමනං, අජ්ඣුපගමනං, අධිවාසනා, අපටික්කොසනා. සත්තන්නං සමථානං ඉමෙ ඡත්තිංස සමුට්ඨානා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "සප්තශමථයන් පිළිබඳ සතිස් සමුට්ඨානයෝ කවරහු ද යත්: සතිවිනය කර්‍මය පිළිබඳ ක්‍රියා යැ, කරණ යැ, උපගමන යැ, අද්ධ්‍යුපගමන යැ, අධිවාසනා යැ, අප්‍රතික්‍රෝශ පිළිබඳ ක්‍රියා යැ, කරණ යැ, උපගමන යැ, අද්ධ්‍යුපගමන යැ, අධිවාසනා යැ, අප්‍රතික්‍රෝශන යයි. අමූළ්හවිනය කර්‍මය පිළිබඳ ... පටිඤ්ඤාතකරණ කර්‍මය පිළිබඳ ... යෙභූය්‍යසිකා කර්‍මය පිළිබඳ ... තස්සපාපිය්‍යසිකා කර්‍මය පිළිබඳ ... තිණවත්‍ථාරක කර්‍මය පිළිබඳ ක්‍රියා යැ, කරණ යැ, උපගමන යැ, අද්ධ්‍යුගමන යැ, අධිවාසනා යැ, අප්‍රතික්‍රෝශන යැ යි මොහු සප්ත ශමථයන් පිළිබඳ සතිස් සමුට්ඨානයෝ වෙත්."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "354"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "354",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Sammukhāvinayoti vā sativinayoti vā – ime dhammā nānatthā nānābyañjanā udāhu ekatthā byañjanameva nānaṃ? Sammukhāvinayoti vā amūḷhavinayoti vā…pe… sammukhāvinayoti vā paṭiññātakaraṇanti vā… sammukhāvinayoti vā yebhuyyasikāti vā… sammukhāvinayoti vā tassapāpiyasikāti vā… sammukhāvinayoti vā tiṇavatthārakoti vā – ime dhammā nānatthā nānābyañjanā udāhu ekatthā byañjanameva nānaṃ? Sammukhāvinayoti vā sativinayoti vā – ime dhammā nānatthā ceva nānābyañjanā ca. Sammukhāvinayoti vā amūḷhavinayoti vā…pe… sammukhāvinayoti vā paṭiññātakaraṇanti vā… sammukhāvinayoti vā yebhuyyasikāti vā… sammukhāvinayoti vā tassapāpiyasikāti vā… sammukhāvinayoti vā tiṇavatthārakoti vā – ime dhammā nānatthā ceva nānā byañjanā ca."
+       ]
+      ]
+     ],
+     "pts": [],
+     "title": "10. Sattasamathanānatthādi"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "1. සම්මුඛාවිනයොති වා සතිවිනයොති වා ඉමෙ ධම්මා නානත්ථා නානාබ්යඤ්ජනා, උදාහු එකත්ථා බ්යඤ්ජනමෙව නානං : සම්මුඛාවිනයොති වා අමූළ්හවිනයොති වා -පෙ- සම්මුඛාවිනයොති වා පටිඤ්ඤාතකරණන්ති වා -පෙ- සම්මුඛාවිනයොති වා යෙභුය්යසිකාති වා -පෙ- සම්මුඛාවිනයොති වා තස්සපාපිය්යසිකාති වා -පෙ- සම්මුඛාවිනයොති වා තිණවත්ථාරකොති වා ඉමෙ ධම්මා නානත්ථා නානාබ්යඤ්ජනා උදාහු එකත්ථා බ්යඤ්ජනමෙව නානං :"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. සම්මුඛාවිනයැ යි හෝ සතිවිනයැ යි හෝ මේ ධර්‍මයෝ නානාර්‍ත්‍ථයෝ ද, නානාඛ්‍යඤ්ජනයෝ ද, නොහොත් ඒකාර්‍ත්‍ථතා ඇත්තෝ ද, ඛ්‍යඤ්ජන මතුයෙක් වෙනස් වූවාහු ද යත්: සම්මුඛාවිනය යි හෝ අමූළ්හවිනයැ යි හෝ ... සම්මුඛාවිනයැ යි හෝ පටිඤ්ඤාතකරණ යැ යි හෝ ... සම්මුඛාවිනයැ යි හෝ යෙභූය්‍යපසිකා යැ යි හෝ ... සම්මුඛාවිනයැ යි හෝ තස්සපාපිය්‍යසිකා යැ යි හෝ ... සම්මුඛාවිනයැ යි හෝ තිණවත්‍ථාරක යැ යි හෝ මේ ධර්‍මයෝ නානාර්‍ත්‍ථයෝ ද, නානාඛ්‍යඤ්ජන යෝ ද, නොහොත් ඒකාර්‍ත්‍ථයෝ ද, ඛ්‍යඤ්ජන මතුයෙක් වෙනස් ද යත්:"
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "සමථ නානත්ථාදයො",
+     "si_title": "ශමථ නානාර්‍ත්‍ථාදිය",
+     "si_title_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "සම්මුඛාවිනයොති වා සතිවිනයොති වා ඉමෙ ධම්මා නානත්ථා චෙව නානාබ්යඤ්ජනා ච. සම්මුඛාවිනයොති වා අමූළ්හවිනයොති වා -පෙ- සම්මුඛාවිනයොති වා පටිඤ්ඤාතකරණන්ති වා -පෙ- සම්මුඛාවිනයොති වා යෙභුය්යසිකාති වා -පෙ- සම්මුඛාවිනයොති වා තස්සපාපිය්යසිකාති වා -පෙ- සම්මුඛාවිනයොති වා තිණවත්ථාරකොති වා ඉමෙ ධම්මා නානත්ථා චෙව නානා බ්යඤ්ජනා ච."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "සම්මුඛාවිනයැ යි හෝ සතිවිනයැ යි හෝ මේ ධර්‍මයෝ නානාර්‍ත්‍ථ ද නානාඛ්‍යඤ්ජන ද වෙති. සම්මුඛාවිනයැ යි හෝ අමූළ්හවිනයැ යි හෝ .... සම්මුඛාවිනයැ යි හෝ පටිඤ්ඤාතකරණ යැ යි හෝ ... සම්මුඛාවිනයැ යි හෝ යෙභූය්‍යසිකා යැයි හෝ ... සම්මුඛාවිනයැ යි හෝ තස්සපාපිය්‍යසිකා යැ යි හෝ ... සම්මුඛාවිනයැ යි හෝ තිණවත්‍ථාරක යැ යි හෝ මේ ධර්‍මයෝ නානාර්‍ත්‍ථ ද නානාඛ්‍යඤ්ජන ද වෙත්,"
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "355"
+   ],
+   "likeness": [
+    0.99
+   ],
+   "edges": [
+    1.0,
+    0.97
+   ],
+   "cst": [
+    {
+     "label": "355",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "(cūḷava. 224) Vivādo vivādādhikaraṇaṃ, vivādo no adhikaraṇaṃ, adhikaraṇaṃ no vivādo, adhikaraṇañceva vivādo ca? Siyā vivādo vivādādhikaraṇaṃ, siyā vivādo no adhikaraṇaṃ, siyā adhikaraṇaṃ no vivādo, siyā adhikaraṇañceva vivādo ca."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Tattha katamo vivādo vivādādhikaraṇaṃ? Idha bhikkhū vivadanti dhammoti vā adhammoti vā…pe… duṭṭhullā āpattīti vā aduṭṭhullā āpattīti vā. Yaṃ tattha bhaṇḍanaṃ, kalaho, viggaho, vivādo, nānāvādo, aññathāvādo, vipaccatāya vohāro, medhakaṃ – ayaṃ vivādo vivādādhikaraṇaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Tattha katamo vivādo no adhikaraṇaṃ? Mātāpi puttena vivadati, puttopi mātarā vivadati, pitāpi puttena vivadati, puttopi pitarā vivadati, bhātāpi bhātarā vivadati, bhātāpi bhaginiyā vivadati, bhaginīpi bhātarā vivadati, sahāyopi sahāyena vivadati – ayaṃ vivādo no adhikaraṇaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Tattha katamaṃ adhikaraṇaṃ no vivādo? Anuvādādhikaraṇaṃ, āpattādhikaraṇaṃ, kiccādhikaraṇaṃ – idaṃ adhikaraṇaṃ no vivādo."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Tattha katamaṃ adhikaraṇañceva vivādo ca? Vivādādhikaraṇaṃ adhikaraṇañceva vivādo ca."
+       ]
+      ]
+     ],
+     "pts": [
+      "5.0157"
+     ]
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "2. විවාදො විවාදාධිකරණං, විවාදො නො අධිකරණං, අධිකරණං නො විවාදො, අධිකරණංචෙව විවාදො ච."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. විවාදය විවාදාධිකරණ වේ ද, විවාදය අධිකරණ නො වේ ද, අධිකරණය විවාද නො වේ ද, අධිකරණ වූයේ ම විවාද වේ ද යත්:"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "සියා විවාදො විවාදාධිකරණං, සියා විවාදො නො අධිකරණං, සියා අධිකරණං නො විවාදො, සියා අධිකරණංචෙව විවාදො ච."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "විවාදය විවාදාධිකරණ විය හෙයි, විවාදය අධිකරණ නො විය හෙයි, අධිකරණය විවාද නො විය හෙයි, අධිකරණ ද වූයේ ම විවාදත් විය හෙයි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "තත්ථ කතමො විවාදො විවාදාධිකරණං : ඉධ භික්ඛූ විවදන්ති ධම්මොති වා අධම්මොති වා -පෙ- දුට්ඨුල්ලාපත්තීති වා අදුට්ඨුල්ලා ආපත්තීති වා, යං තත්ථ භණ්ඩනං කලහො විග්ගහො විවාදො නානාවාදො අඤ්ඤථාවාදො විපච්චයතා වොහාරො මෙධගං, අයං විවාදො විවාදාධිකරණං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "එහි කවර විවාදයෙක් විවාදාධිකරණ වේ ද යත්: මෙ සස්නෙහි මහණහු ධර්‍ම යැ යි හෝ අධර්‍ම යැ යි හෝ විවාද කෙරෙත් ද ... තුළුල් ඇවැතැයි හෝ නො තුළුල් ඇවැතැයි හෝ විවාද කෙරෙත් ද, එහි යම් අරගලයෙක් කලහයෙක් විරුද්ධග්‍රහණයෙක් විරුද්ධවාදයෙක් නානාවාදයෙක් අන්‍යථාවාදයෙක් සිතෙහි දුක් ඇති කිරීම පිණිස වූ පරුෂ වචනයෙක් හිංසායෙක් වේ ද, මේ විවාදය විවාදාධිකරණ වේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "තත්ථ කතමො විවාදො නො අධිකරණං : මාතාපි පුත්තෙන විවදති, පුත්තොපි මාතරා විවදති, පිතාපි පුත්තෙන විවදති, පුත්තොපි පිතරා විවදති, භාතාපි භාතරා විවදති, භාතාපි භගිනියා විවදති, භගිනීපි භාතරා විවදති, සහායොපි සහායෙන විවදති, අයං විවාදො නො අධිකරණං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "එහි කවර විවාදයෙක් අධිකරණ නො වේ ද යත්: පුතු හා මවු ද විවාද කෙරෙයි, මව හා පුත් ද විවාද කෙරෙයි, පුතු හා පියා ද විවාද කෙරෙයි, පියා හා පුත් ද විවාද කෙරෙයි, බෑයා හා බෑයා ද විවාද කෙරෙයි, බුහුන හා බෑයා ද විවාද කෙරෙයි. බෑයා හා බුහුන ද විවාද කෙරෙයි. යහළු හා යහළුවා විවාද කෙරේ. මේ විවාද යි අධිකරණ නො වේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "තත්ථ කතමං අධිකරණං නො විවාදො : අනුවාදාධිකරණං ආපත්තාධිකරණං, කිච්චාධිකරණං, ඉදං අධිකරණං නො විවාදො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "එහි විවාද නොවූ අධිකරණ කවර යැ යත්: අනුවාදාධිකරණ යැ ආපත්තාධිකරණ යැ කිච්චාධිකරණ යැ යන මේ විවාද නො වූ අධිකරණ යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "තත්ථ කතමං අධිකරණං චෙව විවාදො ච : විවාදාධිකරණං අධිකරණඤ්චෙව විවාදො ච."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "එහි කුමක් අධිකරණ වූයේ ම විවාදත් වෙයි යත්: විවාදාධිකරණය අධිකරණ වූයේ ම විවාද ද වේ."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "356"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "356",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "(cūḷava. 224 ādayo) Anuvādo anuvādādhikaraṇaṃ, anuvādo no adhikaraṇaṃ, adhikaraṇaṃ no anuvādo, adhikaraṇañceva anuvādo ca? Siyā anuvādo anuvādādhikaraṇaṃ, siyā anuvādo no adhikaraṇaṃ, siyā adhikaraṇaṃ no anuvādo, siyā adhikaraṇañceva anuvādo ca."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Tattha katamo anuvādo anuvādādhikaraṇaṃ? Idha bhikkhū bhikkhuṃ anuvadanti sīlavipattiyā vā ācāravipattiyā vā diṭṭhivipattiyā vā ājīvavipattiyā vā. Yo tattha anuvādo, anuvadanā anullapanā anubhaṇanā anusampavaṅkatā abbhussahanatā anubalappadānaṃ – ayaṃ anuvādo anuvādādhikaraṇaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Tattha katamo anuvādo no adhikaraṇaṃ? Mātāpi puttaṃ anuvadati, puttopi mātaraṃ anuvadati, pitāpi puttaṃ anuvadati, puttopi pitaraṃ anuvadati, bhātāpi bhātaraṃ anuvadati, bhātāpi bhaginiṃ anuvadati, bhaginīpi bhātaraṃ anuvadati, sahāyopi sahāyaṃ anuvadati – ayaṃ anuvādo no adhikaraṇaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Tattha katamaṃ adhikaraṇaṃ no anuvādo? Āpattādhikaraṇaṃ kiccādhikaraṇaṃ vivādādhikaraṇaṃ – idaṃ adhikaraṇaṃ no anuvādo."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Tattha katamaṃ adhikaraṇañceva anuvādo ca? Anuvādādhikaraṇaṃ adhikaraṇañceva anuvādo ca."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "3",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "3. අනුවාදො අනුවාදාධිකරණං, අනුවාදො නො අධිකරණං, අධිකරණං නො අනුවාදො, අධිකරණඤ්චෙව අනුවාදො ච."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "3. අනුවාදය අනුවාදාධිකරණ වේ ද, අනුවාදය අධිකරණ නො වේ ද, අධිකරණය අනුවාද නො වේ ද, අධිකරණ වූයේ ම අනුවාදත් වේ ද යත්:"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "සියා අනුවාදො අනුවාදාධිකරණං, සියා අනුවාදො නො අධිකරණං, සියා අධිකරණං නො අනුවාදො, සියා අධිකරණඤ්චෙව අනුවාදො ච."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "අනුවාදය අනුවාදාධිකරණ විය හෙයි, අනුවාදය අධිකරණ නො විය හෙයි, අධිකරණය අනුවාද නො විය හෙයි. අධිකරණ වූයේ ම අනුවාදත් විය හෙයි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "තත්ථ කතමො අනුවාදො අනුවාදාධිකරණං : ඉධ භික්ඛූ භික්ඛුං අනුවදන්ති සීලවිපත්තියා වා ආචාරවිපත්තියා වා දිට්ඨිවිපත්තියා වා ආජීවවිපත්තියා වා, යො තත්ථ අනුවාදො අනුවදනා අනුල්ලපනා අනුභණනා අනුසම්පවඞ්කතා අබ්භුස්සහනතා අනුබලප්පදානං : අයං අනුවාදො අනුවාදාධිකරණං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "එහි කවර අනුවාදයෙක් අනුවාදාධිකරණ වේ යැ යත්: මෙ සස්නෙහි මහණහු මහණක්හට ශීලවිපත්තියෙන් හෝ ආචාරවිපත්තියෙන් හෝ දෘෂ්ටිවිපත්තියෙන් හෝ ආජීව විපත්තියෙන් හෝ චෝදනා කෙරෙති. එහි යම් චෝදනා කිරීමෙක් පුනපුනා කීමෙක් පුනපුනා තෙපලීමෙක් පුනපුනා බිණීමෙක් පුනපුනා තිදොරින් අවනත වීමෙක් දැඩි වැ නැඟී සිටීමෙක් අනුබල දීමෙක් වේ ද, මේ අනුවාදය අනුවාදාධිකරණ වේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "තත්ථ කතමො අනුවාදො නො අධිකරණං : මාතාපි පුත්තං අනුවදති, පුත්තොපි මාතරං අනුවදති, පිතාපි පුත්තං අනුවදති, පුත්තොපි පිතරං අනුවදති, භාතාපි භාතරං අනුවදති, භාතාපි භගිනිං අනුවදති, භගිනීපි භාතරං අනුවදති, සහායොපි සහායං අනුවදති, අයං අනුවාදො නො අධිකරණං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "එහි කවර අනුවාදයෙක් අධිකරණ නො වේ ය යත්: මව ද පුතුට චෝදනා කෙරෙයි, පුත් ද මවට චෝදනා කෙරෙයි, පියා ද පුතුට චෝදනා කෙරෙයි, පුත් ද පියාට චෝදනා කෙරෙයි, බෑයා ද බෑයාට චෝදනා කෙරෙයි, බෑයා ද බුහුනට චෝදනා කෙරෙයි, බුහුන ද බෑයාට චෝදනා කෙරෙයි, යහළුවා ද යහළුවාට චෝදනා කෙරේ. මේ අනුවාද යි, අධිකරණ නො වේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "තත්ථ කතමං අධිකරණං නො අනුවාදො : ආපත්තාධිකරණං කිච්චාධිකරණං විවාදාධිකරණං : ඉදං අධිකරණං නො අනුවාදො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "එහි කවර අධිකරණයෙක් අනුවාද නො වේ යැ යත්: ආපත්තාධිකරණ යැ කිච්චාධිකරණ යැ විවාදාධිකරණ යැ යන මේ අධිකරණ වෙයි, අනුවාද නො වේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "තත්ථ කතමං අධිකරණඤ්චෙව අනුවාදො ච : අනුවාදාධිකරණං අධිකරණඤ්චෙව අනුවාදො ච."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "එහි කවරෙක් අධිකරණ වූයේ ම අනුවාදත් වේ යැ යත්: අනුවාදාධිකරණය අධිකරණ වූයේ ම අනුවාදත් වේ."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "357"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "357",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Āpatti āpattādhikaraṇaṃ, āpatti no adhikaraṇaṃ, adhikaraṇaṃ no āpatti, adhikaraṇañceva āpatti ca? Siyā āpatti āpattādhikaraṇaṃ, siyā āpatti no adhikaraṇaṃ, siyā adhikaraṇaṃ no āpatti, siyā adhikaraṇañceva āpatti ca."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Tattha katamā āpatti āpattādhikaraṇaṃ? Pañcapi āpattikkhandhā āpattādhikaraṇaṃ. Sattapi āpattikkhandhā āpattādhikaraṇaṃ. Ayaṃ āpatti āpattādhikaraṇaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Tattha katamā āpatti no adhikaraṇaṃ? Sotāpatti samāpatti – ayaṃ āpatti no adhikaraṇaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Tattha katamaṃ adhikaraṇaṃ no āpatti? Kiccādhikaraṇaṃ vivādādhikaraṇaṃ anuvādādhikaraṇaṃ – idaṃ adhikaraṇaṃ no āpatti."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Tattha katamaṃ adhikaraṇañceva āpatti ca? Āpattādhikaraṇaṃ adhikaraṇañceva āpatti ca."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "4",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "4. ආපත්ති ආපත්තාධිකරණං. ආපත්ති නො අධිකරණං. අධිකරණං නො ආපත්ති අධිකරණඤ්චෙව ආපත්ති ච."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "4. ආපත්තිය ආපත්තාධිකරණ වේ ද, ආපත්තිය අධිකරණ නො වේ ද, අධිකරණය ආපත්ති නො වේ ද, අධිකරණ වූයේ ම ආපත්තිත් වේ ද යත්:"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "සියා ආපත්ති ආපත්තාධිකරණං, සියා ආපත්ති නො අධිකරණං, සියා අධිකරණං නො ආපත්ති, සියා අධිකරණඤ්චෙව ආපත්ති ච."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "ආපත්තිය ආපත්තාධිකරණ විය හෙයි, ආපත්තිය අධිකරණ නො විය හෙයි, අධිකරණය ආපත්ති නො විය හෙයි, අධිකරණ වූයේ ම ආපත්ති ද විය හෙයි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "තත්ථ කතමා ආපත්ති ආපත්තාධිකරණං : පඤ්චපි ආපත්තික්ඛන්ධා ආපත්තාධිකරණං, සත්තපි ආපත්තික්ඛන්ධා ආපත්තාධිකරණං. අයං ආපත්ති ආපත්තාධිකරණං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "එහි කවර ආපත්තියෙක් ආපත්තාධිකරණ වේ යැ යත්: පඤ්චාපත්තිස්කන්‍ධයෝ ද ආපත්තාධිකරණ යැ, සප්තාපත්තිස්කන්‍ධයෝ ද ආපත්තාධිකරණ යි, මේ ආපත්ති ආපත්තාධිකරණ වේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "තත්ථ කතමා ආපත්ති නො අධිකරණං : සොතාපත්ති සමාපත්ති : අයං ආපත්ති නො අධිකරණං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "එහි කවර ආපත්තියෙක් අධිකරණය නො වේ යැ යත්: සෝතාපත්ති යැ සමාපත්ති යැ යන මේ ආපත්ති යැ, අධිකරණ නො වේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "තත්ථ කතමං අධිකරණං නො ආපත්ති : කිච්චාධිකරණං, විවාදාධිකරණං, අනුවාදාධිකරණං, ඉදං අධිකරණං නො ආපත්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "එහි කවර අධිකරණයෙක් ආපත්ති නො වේ යැ යත්: කිච්චාධිකරණ යැ විවාදාධිකරණ යැ අනුවාදාධිකරණ යැ යන මේ, අධිකරණ වෙයි, ආපත්ති නො වේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "තත්ථ කතමං අධිකරණඤ්චෙව ආපත්ති ච : ආපත්තාධිකරණං අධිකරණඤ්චෙව ආපත්ති ච."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "එහි කවරෙක් අධිකරණ වූයේ ම ආපත්ති ද වේ යැ යත්: ආපත්තාධිකරණය අධිකරණ වූයේ ම ආපත්ති ද වේ."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "358"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "358",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "(cūḷava. 223) Kiccaṃ kiccādhikaraṇaṃ, kiccaṃ no adhikaraṇaṃ, adhikaraṇaṃ no kiccaṃ, adhikaraṇañceva kiccañca? Siyā kiccaṃ kiccādhikaraṇaṃ, siyā kiccaṃ no adhikaraṇaṃ, siyā adhikaraṇaṃ no kiccaṃ, siyā adhikaraṇañceva kiccañca."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Tattha katamaṃ kiccaṃ kiccādhikaraṇaṃ? Yā saṅghassa kiccayatā karaṇīyatā apalokanakammaṃ ñattikammaṃ ñattidutiyakammaṃ ñatticatutthakammaṃ – idaṃ kiccaṃ kiccādhikaraṇaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Tattha katamaṃ kiccaṃ no adhikaraṇaṃ? Ācariyakiccaṃ upajjhāyakiccaṃ (upajjhāyakiccaṃ sakiccaṃ (ka.)) samānupajjhāyakiccaṃ samānācariyakiccaṃ – idaṃ kiccaṃ no adhikaraṇaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Tattha katamaṃ adhikaraṇaṃ no kiccaṃ? Vivādādhikaraṇaṃ anuvādādhikaraṇaṃ āpattādhikaraṇaṃ – idaṃ adhikaraṇaṃ no kiccaṃ."
+       ]
+      ],
+      [
+       [
+        "bodytext",
+        "Tattha katamaṃ adhikaraṇañceva kiccañca? Kiccādhikaraṇaṃ adhikaraṇañceva kiccaṃ cāti."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "5",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "5. කිච්චං කිච්චාධිකරණං, කිච්චං නො අධිකරණං, අධිකරණං නො කිච්චං, අධිකරණඤ්චෙව කිච්චඤ්ච :"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "5. කෘත්‍යය කිච්චාධිකරණ වේ ද, කෘත්‍යය අධිකරණ නො වේ ද, අධිකරණය කෘත්‍ය නො වේ ද, අධිකරණ වූයේ ම කෘත්‍යයත් වේ ද යත්:"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "සියා කිච්චං කිච්චාධිකරණං, සියා කිච්චං නො අධිකරණං, සියා අධිකරණං නො කිච්චං, සියා අධිකරණඤ්චෙව කිච්චඤ්ච."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "කෘත්‍යය කිච්චාධිකරණ විය හෙයි, කෘත්‍යය අධිකරණ නො විය හෙයි, අධිකරණය කෘත්‍ය නො විය හෙයි, අධිකරණ වූයේ ම කෘත්‍යයත් විය හෙයි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "තත්ථ කතමං කිච්චං කිච්චාධිකරණං : යා සඞ්ඝස්ස කිච්චයතා කරණීයතා අපලොකනකම්මං ඤත්තිකම්මං ඤත්තිදුතියකම්මං ඤත්තිචතුත්ථකම්මං, ඉදං කිච්චං කිච්චාධිකරණං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "එහි කවර කෘත්‍යයෙක් කිච්චාධිකරණ වේ යැ යත්: සඞ්ඝයාගේ අපලෝකන කර්‍ම යැ, ඤත්තිකර්‍ම යැ, ඤත්තිදුතියකර්‍ම යැ, ඤත්තිචතුත්‍ථකර්‍මයැ, යම් කෘත්‍යභාවයෙක් කටයුතු බවෙක් වේ ද, මේ කෘත්‍යය කිච්චාධිකරණ වේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "තත්ථ කතමං කිච්චං නො අධිකරණං : ආචරියකිච්චං උපජ්ඣායකිච්චං{1} සමානුපජ්ඣායකිච්චං සමානාචරියකිච්චං : ඉදං කිච්චං නො අධිකරණං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "එහි කවර කෘත්‍යයෙක් අධිකරණ නො වේ යැ යත්: ආචාර්‍ය්‍ය කෘත්‍යයෙක් උපාධ්‍යාය කෘත්‍යයෙක් සමානෝපාධ්‍යාය කෘත්‍යයෙක් සමානාචාර්‍ය්‍ය කෘත්‍යයෙක් වේ ද, මේ කෘත්‍ය වෙයි. අධිකරණ නො වේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "තත්ථ කතමං අධිකරණං නො කිච්චං : විවාදාධිකරණං අනුවාදාධිකරණං ආපත්තාධිකරණං: ඉදං අධිකරණං නො කිච්චං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "එහි කවර අධිකරණයෙක් කෘත්‍ය නො වේ යැ යත්: විවාදාධිකරණයෙක් අනුවාදාධිකරණයෙක් ආපත්තාධිකරණයෙක් වේ ද, මේ අධිකරණ වෙයි. කෘත්‍ය නො වේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "තත්ථ කතමං අධිකරණඤ්චෙව කිච්චඤ්ච : කිච්චාධිකරණං අධිකරණඤ්චෙව කිච්චං චාති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "එහි කුමක් අධිකරණ වූයේ ම කෘත්‍යයත් වේ යැ යත්: කිච්චාධිකරණය අධිකරණ වූයේ ම කෘත්‍යයත් වේ."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  }
+ ],
+ "end": {
+  "pali": [
+   "Adhikaraṇabhedo niṭṭhito.",
+   "Tassuddānaṃ –",
+   "Adhikaraṇaṃ ukkoṭā, ākārā puggalena ca;",
+   "Nidānahetupaccayā, mūlaṃ samuṭṭhānena ca.",
+   "Āpatti hoti yattha ca, saṃsaṭṭhā nidānena ca (saṃsaṭṭhā nidānapabhavā (sī.));",
+   "Hetupaccayamūlāni, samuṭṭhānena byañjanā;",
+   "Vivādo adhikaraṇanti, bhedādhikaraṇe idanti."
+  ],
+  "apz": [],
+  "bjt": [
+   {
+    "type": "centered",
+    "text": "අධිකරණභේද නිමි."
+   },
+   {
+    "type": "unindented",
+    "text": "**එහි නාමාවලිය:**"
+   },
+   {
+    "type": "paragraph",
+    "text": "1. අධිකරණ භේද යැ උක්කොට යැ උක්කෝටනාකාර යැ පුද්ගල භේදය සමඟ අධිකරණ නිදාන යැ හේතු යැ පච්ච යැ සමුට්ඨානය සමඟ මූල යැ ආපත්තිහොති යැ යත්‍ථ යැ සංසට්ඨ යැ නිදාන යැ පහව යැ,"
+   },
+   {
+    "type": "paragraph",
+    "text": "2. හේතු යැ පච්ච යැ මූල යැ සමුට්ඨානය සමඟ ඛ්‍යඤ්ජන යැ විවාද යැ අධිකරණ යැ යන මෙය අධිකරණ භේදයෙහි උද්දානය වේ."
+   }
+  ],
+  "bjt_notes": []
+ },
+ "report": {
+  "joined": [],
+  "low": []
+ }
+}

@@ -1,0 +1,828 @@
+{
+ "book": "pv",
+ "n": 6,
+ "cst": "vin02m4",
+ "cst_head": "Khandhakapucchāvāro",
+ "name": "Khandhakapucchāvāro",
+ "labels": [
+  "320"
+ ],
+ "plk_file": null,
+ "bjt_file": [
+  "vp-pv-5.json"
+ ],
+ "bjt_pali_title": "ඛන්ධකපුච්ඡා",
+ "bjt_si_title": "ඛන්‍ධකපුච්ඡා",
+ "bjt_page": 2,
+ "khandhaka": true,
+ "rows": [
+  {
+   "labels": [
+    "320"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "320",
+     "stanzas": [
+      [
+       [
+        "gatha1",
+        "Upasampadaṃ pucchissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gatha2",
+        "Samukkaṭṭhapadānaṃ kati āpattiyo;"
+       ],
+       [
+        "gatha3",
+        "Upasampadaṃ vissajjissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gathalast",
+        "Samukkaṭṭhapadānaṃ dve āpattiyo."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Uposathaṃ pucchissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gatha2",
+        "Samukkaṭṭhapadānaṃ kati āpattiyo;"
+       ],
+       [
+        "gatha3",
+        "Uposathaṃ vissajjissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gathalast",
+        "Samukkaṭṭhapadānaṃ tisso āpattiyo."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Vassūpanāyikaṃ pucchissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gatha2",
+        "Samukkaṭṭhapadānaṃ kati āpattiyo;"
+       ],
+       [
+        "gatha3",
+        "Vassūpanāyikaṃ vissajjissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gathalast",
+        "Samukkaṭṭhapadānaṃ ekā āpatti."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Pavāraṇaṃ pucchissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gatha2",
+        "Samukkaṭṭhapadānaṃ kati āpattiyo;"
+       ],
+       [
+        "gatha3",
+        "Pavāraṇaṃ vissajjissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gathalast",
+        "Samukkaṭṭhapadānaṃ tisso āpattiyo."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Cammasaññuttaṃ pucchissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gatha2",
+        "Samukkaṭṭhapadānaṃ kati āpattiyo;"
+       ],
+       [
+        "gatha3",
+        "Cammasaññuttaṃ vissajjissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gathalast",
+        "Samukkaṭṭhapadānaṃ tisso āpattiyo."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Bhesajjaṃ pucchissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gatha2",
+        "Samukkaṭṭhapadānaṃ kati āpattiyo;"
+       ],
+       [
+        "gatha3",
+        "Bhesajjaṃ vissajjissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gathalast",
+        "Samukkaṭṭhapadānaṃ tisso āpattiyo."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Kathinakaṃ pucchissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gatha2",
+        "Samukkaṭṭhapadānaṃ kati āpattiyo;"
+       ],
+       [
+        "gatha3",
+        "Kathinakaṃ vissajjissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gathalast",
+        "Samukkaṭṭhapadānaṃ natthi tattha āpatti (na katamā āpattiyo (ka.))."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Cīvarasaññuttaṃ pucchissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gatha2",
+        "Samukkaṭṭhapadānaṃ kati āpattiyo;"
+       ],
+       [
+        "gatha3",
+        "Cīvarasaññuttaṃ vissajjissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gathalast",
+        "Samukkaṭṭhapadānaṃ tisso āpattiyo."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Campeyyakaṃ pucchissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gatha2",
+        "Samukkaṭṭhapadānaṃ kati āpattiyo;"
+       ],
+       [
+        "gatha3",
+        "Campeyyakaṃ vissajjissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gathalast",
+        "Samukkaṭṭhapadānaṃ ekā āpatti."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Kosambakaṃ pucchissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gatha2",
+        "Samukkaṭṭhapadānaṃ kati āpattiyo;"
+       ],
+       [
+        "gatha3",
+        "Kosambakaṃ vissajjissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gathalast",
+        "Samukkaṭṭhapadānaṃ ekā āpatti."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Kammakkhandhakaṃ pucchissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gatha2",
+        "Samukkaṭṭhapadānaṃ kati āpattiyo;"
+       ],
+       [
+        "gatha3",
+        "Kammakkhandhakaṃ vissajjissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gathalast",
+        "Samukkaṭṭhapadānaṃ ekā āpatti."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Pārivāsikaṃ pucchissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gatha2",
+        "Samukkaṭṭhapadānaṃ kati āpattiyo;"
+       ],
+       [
+        "gatha3",
+        "Pārivāsikaṃ vissajjissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gathalast",
+        "Samukkaṭṭhapadānaṃ ekā āpatti."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Samuccayaṃ pucchissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gatha2",
+        "Samukkaṭṭhapadānaṃ kati āpattiyo;"
+       ],
+       [
+        "gatha3",
+        "Samuccayaṃ vissajjissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gathalast",
+        "Samukkaṭṭhapadānaṃ ekā āpatti."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Samathaṃ pucchissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gatha2",
+        "Samukkaṭṭhapadānaṃ kati āpattiyo;"
+       ],
+       [
+        "gatha3",
+        "Samathaṃ vissajjissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gathalast",
+        "Samukkaṭṭhapadānaṃ dve āpattiyo."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Khuddakavatthukaṃ pucchissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gatha2",
+        "Samukkaṭṭhapadānaṃ kati āpattiyo;"
+       ],
+       [
+        "gatha3",
+        "Khuddakavatthukaṃ vissajjissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gathalast",
+        "Samukkaṭṭhapadānaṃ tisso āpattiyo."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Senāsanaṃ pucchissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gatha2",
+        "Samukkaṭṭhapadānaṃ kati āpattiyo;"
+       ],
+       [
+        "gatha3",
+        "Senāsanaṃ vissajjissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gathalast",
+        "Samukkaṭṭhapadānaṃ tisso āpattiyo."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Saṅghabhedaṃ pucchissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gatha2",
+        "Samukkaṭṭhapadānaṃ kati āpattiyo;"
+       ],
+       [
+        "gatha3",
+        "Saṅghabhedaṃ vissajjissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gathalast",
+        "Samukkaṭṭhapadānaṃ dve āpattiyo."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Samācāraṃ pucchissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gatha2",
+        "Samukkaṭṭhapadānaṃ kati āpattiyo;"
+       ],
+       [
+        "gatha3",
+        "Samācāraṃ vissajjissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gathalast",
+        "Samukkaṭṭhapadānaṃ ekā āpatti."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Ṭhapanaṃ pucchissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gatha2",
+        "Samukkaṭṭhapadānaṃ kati āpattiyo;"
+       ],
+       [
+        "gatha3",
+        "Ṭhapanaṃ vissajjissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gathalast",
+        "Samukkaṭṭhapadānaṃ ekā āpatti."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Bhikkhunikkhandhakaṃ pucchissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gatha2",
+        "Samukkaṭṭhapadānaṃ kati āpattiyo;"
+       ],
+       [
+        "gatha3",
+        "Bhikkhunikkhandhakaṃ vissajjissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gathalast",
+        "Samukkaṭṭhapadānaṃ dve āpattiyo."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Pañcasatikaṃ pucchissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gatha2",
+        "Samukkaṭṭhapadānaṃ kati āpattiyo;"
+       ],
+       [
+        "gatha3",
+        "Pañcasatikaṃ vissajjissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gathalast",
+        "Samukkaṭṭhapadānaṃ natthi tattha āpatti."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Sattasatikaṃ pucchissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gatha2",
+        "Samukkaṭṭhapadānaṃ kati āpattiyo;"
+       ],
+       [
+        "gatha3",
+        "Sattasatikaṃ vissajjissaṃ sanidānaṃ saniddesaṃ;"
+       ],
+       [
+        "gathalast",
+        "Samukkaṭṭhapadānaṃ natthi tattha āpattīti."
+       ]
+      ]
+     ],
+     "pts": [
+      "5.0114"
+     ]
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "1. උපසම්පදං පුච්ඡිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං කති ආපත්තියො : උපසම්පදං විස්සජ්ජිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං ද්වෙ ආපත්තියො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. නිදාන සහිත නිර්දේශ සහිත උපසම්පදාඛන්‍ධකය පුළුවුස්මි, උත්කෘෂ්ටපදයන්ගේ (ඇවැත් පැණ වූ පදයන්ගේ) ඇවැත් කෙතෙක යත්: නිදාන සහිත නිර්දේශ සහිත උපසම්පදාඛන්‍ධකය විසඳමි, උත්කෘෂ්ටපදයන්ගේ (පචිති - දුකුළා) ඇවැත් දෙකෙකි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "2. උපොසථං පුච්ඡිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං කති ආපත්තියො : උපොසථං විස්සජ්ජිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං තිස්සො ආපත්තියො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. නිදාන සහිත නිර්දේශ සහිත උපෝසථක්ඛන්‍ධකය පුළුවුස්මි, උත්කෘෂ්ටපදයන් ගේ ඇවැත් කෙතෙක යත්: නිදාන සහිත නිර්දේශ සහිත උපෝසථක්ඛන්‍ධකය විසඳමි. උත්කෘෂ්ටපදයන්ගේ (ථුලැසි - පචිති - දුකුළා) ඇවැත් තුණෙකි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "3",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "3. වස්සූපනායිකං පුච්ඡිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං කති ආපත්තියො : වස්සූපනායිකං විස්සජ්ජිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං එකා ආපත්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "3. නිදාන සහිත නිර්දේශ සහිත වස්සූපනායිකක්ඛන්‍ධකය පුළුවුස්මි, උත්කෘෂ්ට පදයන්ගේ ඇවැත් කෙතෙක යත්: නිදාන සහිත නිර්දේශ සහිත වස්සූපනායිකක්ඛන්‍ධකය විසඳමි. උත්කෘෂ්ටපදයන්ගේ එක් (දුකුළා) ඇවැතෙකි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "4",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "4. පවාරණං පුච්ඡිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං කති ආපත්තියො : පවාරණං විස්සජ්ජිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං තිස්සො ආපත්තියො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "4. නිදාන සහිත නිර්දේශ සහිත පවාරණක්ඛන්‍ධකය පුළුවුස්මි, උත්කෘෂ්ටපදයන්ගේ ඇවැත් කෙතෙක යත්: නිදාන සහිත නිර්දේශ සහිත පවාරණක්ඛන්‍ධකය විසඳමි. උත්කෘෂ්ටපදයන්ගේ (ථුලැසි - පචිති - දුකුළා) ඇවැත් තුණෙකි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "5",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "5. චම්මසඤ්ඤුත්තං පුච්ඡිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං කති ආපත්තියො : චම්මසඤ්ඤුත්තං විස්සජ්ජිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං තිස්සො ආපත්තියො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "5. නිදාන සහිත නිර්දේශ සහිත චම්මක්ඛන්‍ධකය පුළුවුස්මි, උත්කෘෂ්ටපදයන්ගේ ඇවැත් කෙනෙක යත්: නිදාන සහිත නිර්දේශ සහිත චම්මක්ඛන්‍ධකය විසඳමි. උත්කෘෂ්ටපදයන්ගේ (ථුලැසි - පචිති - දුකුළා) ඇවැත් තුණෙකි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "6",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "6. භෙසජ්ජං පුච්ඡිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං කති ආපත්තියො : භෙසජ්ජං විස්සජ්ජිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං තිස්සො ආපත්තියො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "6. නිදාන සහිත නිර්දේශ සහිත භෙසජ්ජඛන්‍ධකය පුළුවුස්මි, උත්කෘෂ්ටපදයන්ගේ ඇවැත් කෙතෙක යත්: නිදාන සහිත නිර්දේශ සහිත භෙසජ්ජඛන්‍ධකය විසඳමි. උත්කෘෂ්ටපදයන්ගේ (ථුලැසි - පචිති - දුකුළා) ඇවැත් තුණෙකි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "7",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "7. කඨිනකං පුච්ඡිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං කති ආපත්තියො : කඨිනකං විස්සජ්ජිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං නත්ථි තත්ථ ආපත්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "7. නිදාන සහිත නිර්දේශ සහිත කඨිනක්ඛන්‍ධකය පුළුවුස්මි, උත්කෘෂ්ටපදයන්ගේ ඇවැත් කෙතෙක යත්: නිදාන සහිත නිර්දේශ සහිත කඨිනක්ඛන්‍ධකය විසඳමි. එහි උත්කෘෂ්ටපදයන්ගේ ඇවැත් නැති."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "8",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "8. චීවරසඤ්ඤුත්තං පුච්ඡිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං කති ආපත්තියො : චීවරසඤ්ඤුත්තං විස්සජ්ජිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං තිස්සො ආපත්තියො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "8. නිදාන සහිත නිර්දේශ සහිත චීවරක්ඛන්‍ධකය පුළුවුස්මි, උත්කෘෂ්ටපදයන්ගේ ඇවැත් කෙතෙක යත්: නිදාන සහිත නිර්දේශ සහිත චීවරක්ඛන්‍ධකය විසඳමි. උත්කෘෂ්ටපදයන්ගේ (ථුලැසි - නිසඟි පචිති - දුකුළා) ඇවැත් තුණෙකි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "9",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "9. චම්පෙය්යකං පුච්ඡිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං කති ආපත්තියො : චම්පෙය්යකං විස්සජ්ජිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං එකා ආපත්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "9. නිදාන සහිත නිර්දේශ සහිත චම්පෙය්‍යක්ඛන්‍ධකය පුළුවුස්මි, උත්කෘෂ්ටපදයන් ගේ ඇවැත් කෙතෙක යත්: නිදාන සහිත නිර්දේශ සහිත චම්පෙය්‍යක්ඛන්‍ධකය විසඳමි. උත්කෘෂ්ටපදයන්ගේ එක් (දුකුළා) ඇවැතෙකි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "10",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "10. කොසම්බකං පුච්ඡිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං කති ආපත්තියො : කොසම්බකං විස්සජ්ජිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං එකා ආපත්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "10. නිදාන සහිත නිර්දේශ සහිත කෝසම්බකක්ඛන්‍ධකය පුළුවුස්මි, උත්කෘෂ්ට පදයන්ගේ ඇවැත් කෙතෙක යත්: නිදාන සහිත නිර්දේශ සහිත කෝසම්බකක්ඛන්‍ධකය විසඳමි. උත්කෘෂ්ටපදයන්ගේ එක් (දුකුළා) ඇවැතෙකි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "11",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "11. කම්මක්ඛන්ධකං පුච්ඡිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං කති ආපත්තියො : කම්මක්ඛන්ධකං විස්සජ්ජිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං එකා ආපත්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "11. නිදාන සහිත නිර්දේශ සහිත කම්මක්ඛන්‍ධකය පුළුවුස්මි, උත්කෘෂ්ටපදයන්ගේ ඇවැත් කෙතෙක යත්: නිදාන සහිත නිර්දේශ සහිත කම්මක්ඛන්‍ධකය විසඳමි. උත්කෘෂ්ටපදයන්ගේ එක් (දුකුළා) ඇවැතෙකි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "12",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "12. පාරිවාසිකං පුච්ඡිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං කති ආපත්තියො : පාරිවාසිකං විස්සජ්ජිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං එකා ආපත්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "12. නිදාන සහිත නිර්දේශ සහිත පාරිවාසිකක්ඛන්‍ධකය පුළුවුස්මි, උත්කෘෂ්ට පදයන්ගේ ඇවැත් කෙතෙක යත්: නිදාන සහිත නිර්දේශ සහිත පාරිවාසිකක්ඛන්‍ධකය විසඳමි. උත්කෘෂ්ටපදයන්ගේ එක් (දුකුළා) ඇවැතෙකි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "13",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "13. සමුච්චයං පුච්ඡිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං කති ආපත්තියො : සමුච්චයං විස්සජ්ජිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං එකා ආපත්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "13. නිදාන සහිත නිර්දේශ සහිත සමුච්චයක්ඛන්‍ධකය පුළුවුස්මි, උත්කෘෂ්ට පදයන්ගේ ඇවැත් කෙතෙක යත්: නිදාන සහිත නිර්දේශ සහිත සමුච්චයක්ඛන්‍ධකය විසඳමි. උත්කෘෂ්ටපදයන්ගේ එක් (දුකුළා) ඇවැතෙකි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "14",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "14. සමථං පුච්ඡිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං කති ආපත්තියො : සමථං විස්සජ්ජිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං ද්වෙ ආපත්තියො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "14. නිදාන සහිත නිර්දේශ සහිත සමථක්ඛන්‍ධකය පුළුවුස්මි, උත්කෘෂ්ටපදයන්ගේ ඇවැත් කෙතෙක යත්: නිදාන සහිත නිර්දේශ සහිත සමථක්ඛන්‍ධකය විසඳමි. උත්කෘෂ්ට පදයන්ගේ (පචිති - දුකුළා) ඇවැත් දෙකෙකි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "15",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "15. ඛුද්දකවත්ථුකං පුච්ඡිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං කති ආපත්තියො : ඛුද්දකවත්ථුකං විස්සජ්ජිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං තිස්සො ආපත්තියො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "15. නිදාන සහිත නිර්දේශ සහිත ඛුද්දකවත්‍ථුකක්ඛන්‍ධකය පුළුවුස්මි, උත්කෘෂ්ට පදයන්ගේ ඇවැත් කෙතෙක යත්: නිදාන සහිත නිර්දේශ සහිත ඛුද්දකවත්‍ථුකක්ඛන්‍ධකය විසඳමි. උත්කෘෂ්ටපදයන්ගේ (ථුලැසි - පචිති - දුකුළා) ඇවැත් තුණෙකි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "16",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "16. සෙනාසනං පුච්ඡිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං කති ආපත්තියො : සෙනාසනං විස්සජ්ජිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං තිස්සො ආපත්තියො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "16. නිදාන සහිත නිර්දේශ සහිත සේනාසනක්ඛන්‍ධකය පුළුවුස්මි, උත්කෘෂ්ට පදයන්ගේ ඇවැත් කෙතෙක යත්: නිදාන සහිත නිර්දේශ සහිත සේනාසනක්ඛන්‍ධකය විසඳමි. උත්කෘෂ්ටපදයන්ගේ (ථුලැසි - පචිති - දුකුළා) ඇවැත් තුණෙකි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "17",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "17. සඞ්ඝභෙදං පුච්ඡිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං කති ආපත්තියො : සඞ්ඝභෙදං විස්සජ්ජිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං ද්වෙ ආපත්තියො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "17. නිදාන සහිත නිර්දේශ සහිත සඞ්ඝභේදකක්ඛන්‍ධකය පුළුවුස්මි, උත්කෘෂ්ට පදයන්ගේ ඇවැත් කෙතෙක යත්: නිදාන සහිත නිර්දේශ සහිත සඞ්ඝභේදකක්ඛන්‍ධකය විසඳමි. උත්කෘෂ්ටපදයන්ගේ (ථුලැසි - පචිති) ඇවැත් දෙකෙකි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "18",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "18. සමාචාරං පුච්ඡිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං කති ආපත්තියො : සමාචාරං විස්සජ්ජිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං එකා ආපත්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "18. නිදාන සහිත නිර්දේශ සහිත වත්තක්ඛන්‍ධකය පුළුවුස්මි, උත්කෘෂ්ටපදයන්ගේ ඇවැත් කෙතෙක යත්: නිදාන සහිත නිර්දේශ සහිත වත්තක්ඛන්‍ධකය විසඳමි. උත්කෘෂ්ටපදයන්ගේ එක් (දුකුළා) ඇවැතෙකි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "19",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "19. ඨපනං පුච්ඡිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං කති ආපත්තියො : ඨපනං විස්සජ්ජිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං එකා ආපත්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "19. නිදාන සහිත නිර්දේශ සහිත පාතිමොක්ඛඨපනක්ඛන්‍ධකය පුළුවුස්මි. උත්කෘෂ්ටපදයන්ගේ ඇවැත් කෙතෙක යත්: නිදාන සහිත නිර්දේශ සහිත පාතිමොක්ඛඨපනක්ඛන්‍ධකය විසඳමි. උත්කෘෂ්ටපදයන්ගේ එක් (දුකුළා) ඇවැතෙකි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "20",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "20. භික්ඛුනීඛන්ධකං පුච්ඡිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං කති ආපත්තියො : භික්ඛුනීඛන්ධකං විස්සජ්ජිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං ද්වෙ ආපත්තියො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "20. නිදාන සහිත නිර්දේශ සහිත භික්බුනීක්ඛන්‍ධකය පුළුවුස්මි, උත්කෘෂ්ටපදයන් ගේ ඇවැත් කෙතෙක යත්: නිදාන සහිත නිර්දේශ සහිත භික්බුනීක්ඛන්‍ධකය විසඳමි. උත්කෘෂ්ටපදයන්ගේ (පචිති - දුකුළා) ඇවැත් දෙකෙකි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "21",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "21. පඤ්චසතිකං පුච්ඡිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං කති ආපත්තියො : පඤ්චසතිකං විස්සජ්ජිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං නත්ථි තත්ථ ආපත්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "21. නිදාන සහිත නිර්දේශ සහිත පඤ්චසතිකක්ඛන්‍ධකය පුළුවුස්මි, උත්කෘෂ්ට පදයන්ගේ ඇවැත් කෙතෙක යත්: නිදාන සහිත නිර්දේශ සහිත පඤ්චසතිකක්ඛන්‍ධකය විසඳමි. එහි උත්කෘෂ්ටපදයන්ගේ ඇවැත් නැති."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "22",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "22. සත්තසතිකං පුච්ඡිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං කති ආපත්තියො : සත්තසතිකං විස්සජ්ජිස්සං සනිදානං සනිද්දෙසං, සමුක්කට්ඨපදානං නත්ථි තත්ථ ආපත්තීති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "22. නිදාන සහිත නිර්දේශ සහිත සත්තසතිකක්ඛන්‍ධකය පුළුවුස්මි, උත්කෘෂ්ට පදයන්ගේ ඇවැත් කෙතෙක යත්: නිදාන සහිත නිර්දේශ සහිත සත්තසතිකක්ඛන්‍ධකය විසඳමි. එහි උත්කෘෂ්ටපදයන්ගේ ඇවැත් නැති යි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  }
+ ],
+ "end": {
+  "pali": [
+   "Khandhakapucchāvāro niṭṭhito paṭhamo.",
+   "Tassuddānaṃ –",
+   "Upasampadūposatho, vassūpanāyikapavāraṇā;",
+   "Cammabhesajjakathinā, cīvaraṃ campeyyakena ca.",
+   "Kosambakkhandhakaṃ kammaṃ, pārivāsisamuccayā;",
+   "Samathakhuddakā senā, saṅghabhedaṃ samācāro;",
+   "Ṭhapanaṃ bhikkhunikkhandhaṃ, pañcasattasatena cāti."
+  ],
+  "apz": [],
+  "bjt": [
+   {
+    "type": "centered",
+    "text": "පළමුවන ඛන්‍ධකපුච්ඡා නිමි."
+   },
+   {
+    "type": "unindented",
+    "text": "**එහි නාමාවලිය:**"
+   },
+   {
+    "type": "paragraph",
+    "text": "උපසම්පදා යැ උපෝසථ යැ වස්සුපනායික යැ පවාරණ යැ චම්ම යැ භේසජ්ජ යැ කඨින යැ චම්පෙය්‍යය සමග චීවර යැ."
+   },
+   {
+    "type": "paragraph",
+    "text": "කෝසම්බක යැ කම්ම යැ පාරිවාසික යැ සමුච්චය යැ සමථ යැ ඛුද්දකවත්‍ථුක යැ සේනාසන යැ සඞ්ඝභේදක යැ වත්ත යැ පාතිමොක්ඛඨපන යැ භික්ඛුණී යැ පඤ්චසතික යැ සත්තසතිකයෙනැ යි ඛන්‍ධකපුච්ඡා යි."
+   }
+  ],
+  "bjt_notes": []
+ },
+ "report": {
+  "joined": [],
+  "low": []
+ }
+}
