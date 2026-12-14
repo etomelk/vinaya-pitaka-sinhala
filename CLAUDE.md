@@ -636,6 +636,12 @@ below).
   moved back (`bjt_shift` +1, 40 rows on pages 1–3); page 1 §22 (−11, the first aniyata's answers) and the Sekhiya's
   seven vaggas §151–156, read rule by rule. `check_site` BAD 0 (102 pages), `plant_test` 30 of 30 on pages 1, 3, 4;
   no overflow. CST-239 logged. Next: the text of pages 5–10.
+- **Parivāra (`pv`): text, pages 5–10 done 2026-12-14** (autopilot): the Antarapeyyāla, Khandhakapucchāvāra,
+  Ekuttarikanaya, Uposathādipucchāvissajjanā, Gāthāsaṅgaṇika and Adhikaraṇabheda (§271–358), every CST paragraph a row
+  of its own, every flagged row read in both Pāli texts. Page 10 §349–350: Buddha Jayanthi has no heading for the
+  Pucchā- and Vissajjanāvāra, and the aligner had put each one unit late (`bjt_shift` '350' +1, then '349' +1). Page 8
+  §332–333 read and right (Buddha Jayanthi gives the questions in short). `check_site` BAD 0 (108 pages), `plant_test`
+  39 of 39 on pages 5, 7, 8, 10; no overflow. No new source errors. Next: the text of pages 11–15.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.

@@ -3865,3 +3865,36 @@ no horizontal overflow.
 **For the owner.** Nothing to decide.
 
 **Next.** `pv`, text part 2: pages 5–10.
+
+## 2026-12-14 — Parivāra (`pv`): text, part 2 (pages 5–10)
+
+**Sources.** `bash tools/setup.sh --dpd`: tipitaka-xml 0e45bf8, tipitaka.lk aa811db, pitaka.lk-archive 59271ad (as the
+last run); the text data of bhi, pct, prj, cv, mv and pv 1–4 regenerated: `git diff data/` empty, nothing changed
+upstream.
+
+**Built.** Pages 5–10: the Antarapeyyāla with its Samathabheda (§271–319), the Khandhakapucchāvāra (§320), the
+Ekuttarikanaya (§321–331), the Uposathādipucchāvissajjanā (§332–334), the Gāthāsaṅgaṇika (§335–339) and the
+Adhikaraṇabheda (§340–358); none above 8,000 words. Every CST paragraph a row of its own (no `bjt_join`).
+
+**Line-up read by hand** (`tools/tr_spec.py` ('pv', 5, 8, 9, 10)):
+- **Page 10 §348–350**: Buddha Jayanthi has no heading for the Pucchā- and Vissajjanāvāra; the aligner had put the
+  Adhikaraṇādhippāya's last case (“කිච්චාධිකරණං න හොති විවාදාධිකරණං … එවං කිච්චාධිකරණපච්චයා …”, unit 54) in the
+  Pucchāvāra's row and the Pucchāvāra's questions (“1. යත්ථ සතිවිනයො තත්ථ සම්මුඛාවිනයො …”, unit 55) in the
+  Vissajjanāvāra's: `bjt_shift` '350' +1, then '349' +1; both rows now 1.0.
+- **Page 8 §332** (0.79): the same questions in the same order; CST writes out the frame of many, Buddha Jayanthi gives
+  most in short and adds “පුච්ඡා නිට්ඨිතා”. §333's ending (0.78): Buddha Jayanthi adds “විස්සජ්ජනා නිට්ඨිතා.”. Right
+  as lined up (`read`).
+- Read and right as lined up, not flagged: page 9 §339's ending (CST's “Gāthāsaṅgaṇikaṃ.” in the row, Buddha
+  Jayanthi's among the closing entries); page 5 §319 (0.87, both edges 1.0). Every row of pages 5–10 listed by script
+  where the likeness is below 0.9 or an edge below 0.8, or where the first unit is a closing line of the section
+  before: only these.
+
+**Checked.** `gen_text` pv 5–10: every CST paragraph and every Buddha Jayanthi unit used once, in order. `check_site`
+BAD 0 (108 pages). `plant_test --pages=pv:5,pv:7,pv:8,pv:10`: **39 of 39** planted errors caught (the footnote and bold plants skipped on every page: the Parivāra’s Sinhala has no footnote and these pages no bold). Playwright, pages 5, 7, 10 and the contents
+page at 1280 and 390 px: no horizontal overflow. (The commit of the pages says “§271–369”: the range is §271–358.)
+
+**New source errors.** None.
+
+**For the owner.** Nothing to decide.
+
+**Next.** `pv`, text part 3: pages 11–15 (page 16, the Upālipañcaka, 8,392 words, counts as two, so it goes with the next part).
