@@ -4198,6 +4198,23 @@
    "status": "waiting",
    "found": "2026-12-14",
    "reported": null
+  },
+  {
+   "id": "CST-248",
+   "book": "pv",
+   "cst": "476",
+   "file": "vin02m4.mul.xml",
+   "where": "Parivāra, Dutiyagāthāsaṅgaṇika §476 (page 18), the answer to the second “Kati pācittiyāni …” question",
+   "given": "Na pācittiyāni, sabbāni nānāvatthukāni;",
+   "expected": "“Nava pācittiyāni, …”: the commentary glosses it “Nava pācittiyānīti yo bhikkhu nava paṇītabhojanāni viññāpetvā …”, and the parallel answer later in §476 reads “Nava pācittiyāni, sabbāni nānāvatthukāni;”. No variant note at this place.",
+   "note": "Shown as given; the page's lede says only that nine are confessed in one utterance.",
+   "check": {
+    "text": "Na <pb ed=\"P\" n=\"5.0212\" /> pācittiyāni",
+    "count": 1
+   },
+   "status": "waiting",
+   "found": "2026-12-14",
+   "reported": null
   }
  ]
 }

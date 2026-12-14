@@ -4057,3 +4057,51 @@ question without “?” after “kiṃsamuṭṭhānā”.
 **For the owner.** Nothing to decide.
 
 **Next.** `pv`, hand-written parts, part 3: pages 13–18.
+
+## 2026-12-14 — Parivāra (`pv`): hand-written parts, part 3 (pages 13–18)
+
+**Sources.** `bash tools/setup.sh --dpd`: tipitaka-xml 0e45bf8, tipitaka.lk aa811db, pitaka.lk-archive 59271ad (as the
+last run); the text data of bhi, pct, prj, cv, mv and pv regenerated at the start: `git status` clean, no change.
+
+**Built.** Titles, ledes, summaries and notes bands of pages 13–18 (`src/pv/vagga-13…18.json`, `band-13…18.html`;
+quotes `tools/q/pv13.py` … `pv18.py`, 54 quotes, copied by `add_sources_vin.py --only`; 883 in `sources.json`): “The
+Lesser Battle (Cūḷasaṅgāma)”, “The Great Battle (Mahāsaṅgāma)”, “The Analysis of the Kathina (Kathinabheda)”, “The
+Fives of Upāli (Upālipañcaka)”, “There Is an Offence: How Offences Originate (Atthāpattisamuṭṭhāna)”, “The Second
+Collection of Verses (Dutiyagāthāsaṅgaṇika)”. Ledes 149–150 words, summaries 24–30. Four blocks a page, all **close**,
+page 17's third with one sentence marked **reading** (the commentary's “ukkaṭṭhaparicchedato” applied to the four
+pārājikas: the class gets the second pārājika's three originations). Other books quoted with their own citations:
+Mahāvagga §308, §310 and its commentary on §308 (page 15: the twenty-four ways not spread, the same items in the same
+order, checked by script by the reviewer; §309's seventeen likewise), Pācittiyapāḷi §654 (page 17: the last sekhiya; the
+Parivāra's question has no “agilāno”). Page ranges as the data have them: page 16 §417–469, page 17 §470–473, page 18
+§474–478.
+
+**Drafting and review.** Drafted by four agents (pages 13–14; 15; 16; 17–18); reviewed by three fresh agents
+(`docs/REVIEW_BRIEF.md`, two pages each; 14 changes), every changed point read by the lead:
+- page 13 lede: the forbidden questions in full (preceptor, teacher, co-resident, pupil, fellow pupils, birth …, §365).
+- page 14 band: “passing from failure to failure and from offence to offence is understood in the same way” (was “failure
+  and offence are the same”).
+- page 15 band: the intro says the commentary links the lists with the Mahāvagga's chapter (not where they come from);
+  “the same twenty-four ways in the same order (§308)”.
+- page 16: an unsupported sentence on the commentary's thinness removed; “for the sake of those who live in dependence
+  and the others”; “having had tickets taken” (gāhetvā); the lede's §425–435 items in the text's order.
+- page 17: lede “the two pārājika charges” (only §471's first is amūlaka); summary narrowed (§472 gives the rules in
+  short and asks only of the last sekhiya); block 3 relabelled **close** with the applied sentence **reading** (the lead
+  set the two labels as on page 7).
+- page 18: lede and band no longer say the one thing settled without the settlements is a class of offence (the
+  commentaries' view is the verdict in the presence, its own the pārājika class; the band gives both); “for it comes
+  about even without another settlement”.
+- the lead: page 13 band 2, the commentary's example of “learning” said without naming the collections (`check_site`
+  refuses the word).
+Left doubtful, read and kept: page 13 §366 the Vinaya as the implied subject of “upanissayo hoti”; page 14 omits
+§394–395 in the lede; page 16 block 4's “first fifteen” (25 − the commentary's ten); page 18 “two grave” for “vinayagarukā
+dve”. The commentary's “apaṭikkho” (on §367, twice) against the mūla's “appaṭikkho”: a spelling, not logged.
+
+**Checks.** `add_sources_vin.py --only` for the six files. `check_site` BAD 0 (118 pages). `plant_test
+--pages=pv:13,pv:18`: **18 of 18** caught. Playwright, page 16 at 1280 and 390 px: no horizontal overflow; its band at 390 px looked at.
+
+**New source errors.** CST-248 (vin02m4 §476 “Na <pb …/> pācittiyāni” for “Nava pācittiyāni”: the commentary glosses
+“Nava pācittiyānīti …”, the parallel answer later in §476 reads “Nava”). The page builds nothing on that line.
+
+**For the owner.** Nothing to decide.
+
+**Next.** `pv`, hand-written parts, part 4: pages 19–20.
