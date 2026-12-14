@@ -1,0 +1,666 @@
+{
+ "book": "pv",
+ "n": 11,
+ "cst": "vin02m4",
+ "cst_head": "Aparagāthāsaṅgaṇikaṃ",
+ "name": "Aparagāthāsaṅgaṇikaṃ",
+ "labels": [
+  "359"
+ ],
+ "plk_file": null,
+ "bjt_file": [
+  "vp-pv-5.json"
+ ],
+ "bjt_pali_title": "අපරගාථාසඞ්ගණිකං",
+ "bjt_si_title": "අපරගාථාසඞ්ගණිකය",
+ "bjt_page": 130,
+ "khandhaka": true,
+ "rows": [
+  {
+   "labels": [
+    "359"
+   ],
+   "likeness": [
+    0.99
+   ],
+   "edges": [
+    1.0,
+    0.95
+   ],
+   "cst": [
+    {
+     "label": "359",
+     "stanzas": [
+      [
+       [
+        "gatha1",
+        "Codanā kimatthāya, sāraṇā kissa kāraṇā;"
+       ],
+       [
+        "gathalast",
+        "Saṅgho kimatthāya, matikammaṃ pana kissa kāraṇā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Codanā sāraṇatthāya, niggahatthāya sāraṇā;"
+       ],
+       [
+        "gathalast",
+        "Saṅgho pariggahatthāya, matikammaṃ pana pāṭiyekkaṃ."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Mā kho turito abhaṇi, mā kho caṇḍikato bhaṇi;"
+       ],
+       [
+        "gathalast",
+        "Mā kho paṭighaṃ janayi, sace anuvijjako tuvaṃ."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Mā kho sahasā abhaṇi, kathaṃ viggāhikaṃ anatthasaṃhitaṃ;"
+       ],
+       [
+        "gathalast",
+        "Sutte vinaye anulome, paññatte anulomike."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Anuyogavattaṃ nisāmaya, kusalena buddhimatā kataṃ;"
+       ],
+       [
+        "gatha2",
+        "Suvuttaṃ sikkhāpadānulomikaṃ, gatiṃ na nāsento samparāyikaṃ;"
+       ],
+       [
+        "gathalast",
+        "Hitesī anuyuñjassu, kālenatthūpasaṃhitaṃ."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Cuditassa ca codakassa ca;"
+       ],
+       [
+        "gatha2",
+        "Sahasā vohāraṃ mā padhāresi;"
+       ],
+       [
+        "gatha3",
+        "Codako āha āpannoti;"
+       ],
+       [
+        "gathalast",
+        "Cuditako āha anāpannoti."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Ubho anukkhipanto, paṭiññānusandhitena kāraye;"
+       ],
+       [
+        "gatha2",
+        "Paṭiññā lajjīsu katā, alajjīsu evaṃ na vijjati;"
+       ],
+       [
+        "gathalast",
+        "Bahumpi alajjī bhāseyya, vattānusandhitena (vuttānusandhitena (sī. syā. ka.)) kāraye."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Alajjī kīdiso hoti, paṭiññā yassa na rūhati;"
+       ],
+       [
+        "gathalast",
+        "Etañca (evañca (ka.)) tāhaṃ pucchāmi, kīdiso vuccati alajjī puggalo."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Sañcicca āpattiṃ āpajjati, āpattiṃ parigūhati;"
+       ],
+       [
+        "gathalast",
+        "Agatigamanañca gacchati, ediso vuccati alajjīpuggalo."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Saccaṃ ahampi jānāmi, ediso vuccati alajjīpuggalo;"
+       ],
+       [
+        "gathalast",
+        "Aññañca tāhaṃ pucchāmi, kīdiso vuccati lajjīpuggalo."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Sañcicca āpattiṃ nāpajjati, āpattiṃ na parigūhati;"
+       ],
+       [
+        "gathalast",
+        "Agatigamanaṃ na gacchati, ediso vuccati lajjīpuggalo."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Saccaṃ ahampi jānāmi, ediso vuccati lajjīpuggalo;"
+       ],
+       [
+        "gathalast",
+        "Aññañca tāhaṃ pucchāmi, kīdiso vuccati adhammacodako."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Akāle codeti abhūtena;"
+       ],
+       [
+        "gatha2",
+        "Pharusena anatthasaṃhitena;"
+       ],
+       [
+        "gatha3",
+        "Dosantaro codeti no mettācitto;"
+       ],
+       [
+        "gathalast",
+        "Ediso vuccati adhammacodako."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Saccaṃ ahampi jānāmi, ediso vuccati adhammacodako;"
+       ],
+       [
+        "gathalast",
+        "Aññañca tāhaṃ pucchāmi, kīdiso vuccati dhammacodako."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Kālena codeti bhūtena, saṇhena atthasaṃhitena;"
+       ],
+       [
+        "gatha2",
+        "Mettācitto codeti no dosantaro;"
+       ],
+       [
+        "gathalast",
+        "Ediso vuccati dhammacodako."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Saccaṃ ahampi jānāmi, ediso vuccati dhammacodako;"
+       ],
+       [
+        "gathalast",
+        "Aññañca tāhaṃ pucchāmi, kīdiso vuccati bālacodako."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Pubbāparaṃ na jānāti, pubbāparassa akovido;"
+       ],
+       [
+        "gatha2",
+        "Anusandhivacanapathaṃ na jānāti;"
+       ],
+       [
+        "gatha3",
+        "Anusandhivacanapathassa akovido;"
+       ],
+       [
+        "gathalast",
+        "Ediso vuccati bālacodako."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Saccaṃ ahampi jānāmi, ediso vuccati bālacodako;"
+       ],
+       [
+        "gathalast",
+        "Aññañca tāhaṃ pucchāmi, kīdiso vuccati paṇḍitacodako."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Pubbāparampi jānāti, pubbāparassa kovido;"
+       ],
+       [
+        "gatha2",
+        "Anusandhivacanapathaṃ jānāti, anusandhivacanapathassa kovido;"
+       ],
+       [
+        "gathalast",
+        "Ediso vuccati paṇḍitacodako."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Saccaṃ ahampi jānāmi, ediso vuccati paṇḍitacodako;"
+       ],
+       [
+        "gathalast",
+        "Aññañca tāhaṃ pucchāmi, codanā kinti vuccati."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Sīlavipattiyā codeti, atho ācāradiṭṭhiyā;"
+       ],
+       [
+        "gathalast",
+        "Ājīvenapi codeti, codanā tena vuccatīti."
+       ]
+      ]
+     ],
+     "pts": [
+      "5.0158",
+      "5.0159"
+     ],
+     "title": "1. Codanādipucchāvissajjanā"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "1. චොදනා කිමත්ථාය, සාරණා කිස්ස කාරණා.\nසඞ්ඝො කිමත්ථාය මතිකම්මං පන කිස්ස කාරණා :"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. චෝදනාව කුමක් පිණිස යැ, වරද සිහිකරවීම කුමක් සඳහා යැ, සඞ්ඝ සන්නිපාතය කුමක් පිණිස යැ, යළි මතිකර්‍මය (විනයධරයන්ගේ විනය නය සංසන්‍දනය) කුමක් පිණිස යැ යත්:"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "2. චොදනා සාරණත්ථාය නිග්ගහත්ථාය සාරණා,\nසඞ්ඝො පරිග්ගහත්ථාය මතිකම්මං පන පාටියෙක්කං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. චෝදනාව කළ වරද සිහිපත් කරවනු පිණිස යැ, කළ වරද සිහිපත් කරවීම නිග්‍රහ පිණිස යැ, සඞ්ඝසන්නිපාතය (විනිශ්චයෙහි දැහැමි නො දැහැමි බව) දැනගන්නා පිණිස යැ, යළි මතිකර්‍මය වනාහි වෙන් වෙන් වැ විනිශ්චය මොනවට නිමවීම පිණිස යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "3",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "3. මා ඛො තුරිතො අභණි මා ඛො චණ්ඩික්කතො භණී,\nමා ඛො පටිඝං ජනයි සචෙ අනුවිජ්ජකො තුවං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "3. ඉදින් තෙපි අනුවිජ්ජක වවු නම් යුහු වැ බස් නො කියව, සැඩ වැ බස් නො කියව, කෝපය නූපදව."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "4",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "4. මා ඛො සහසා අභණි කථං විග්ගාහිකං අනත්ථසංහිතං,\nසුත්තෙ විනයෙ අනුලොමෙ පඤ්ඤත්තෙ අනුලොමිකෙ."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "4. (පිරිස් කැළඹීම් ආදී) අවැඩින් යුත් කලහ උපදවන කථාවක් වහා නො කියව, උභතෝ විභඞ්ගයෙහි ද ඛන්‍ධකයෙහි ද පරිවාරයෙහි ද සියලු විනය පිටකයෙහි ද සතර මහාපදේසයෙහි ද,"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "5",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "5. අනුයොගවත්තං නිසාමය කුසලෙන බුද්ධිමතා කතං,\nසුවුත්තං සික්ඛාපදානුලොමිකං ගතිං න නාසෙන්තො සම්පරායිකං,"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "5. දක්‍ෂ වූ බුදුරජුන් විසින් එළවා තබන ලද මොනවට පනවන ලද සියලු සිකපදයන්ට අනුලොම් වූ අනුයෝගවත පරලොව ඉපැත්ම (පිහිට) නො නසමින් සලකා බලව."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "6",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "6. හිතෙසී අනුයුඤ්ජස්සු කාලෙනත්ථූපසංහිතං,\nචුදිතස්ස ච චොදකස්ස ච සහසා වොහාරං මා පධාරෙහි{1}"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "6. චුදිතකයාහට ද චෝදකයාහට ද මෙත් සිත් පෙරදැරි වැ සුදුසු කාලයෙහි අර්‍ත්‍ථසංහිත කොට විනිශ්චය කරව. ඔවුන් ලාහෙලා කියන ලද වචනය නො ගණුව."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "7",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "7. චොදකො ආහ ආපන්නොති චුදිතකො ආහ අනාපන්නොති.\nඋභො අනුක්ඛිපන්තො පටිඤ්ඤානුසන්ධිතෙන කාරයෙ."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "7. චෝදක ඇවැතට අවන්නේ යයි කියා නම් චුදිතක නො අවන්මියි කියා නම් (එකල්හි) දෙපක්‍ෂයෙහි තෙපුල් බැහැර නො කරමින් කථානුසන්‍ධිය හා ප්‍රතිඥාව සලකා විනිශ්චය කරන්නේ යැ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "8",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "8. පටිඤ්ඤා ලජ්ජීසු කතා අලජ්ජීසු එවං න විජ්ජති,\nබහුම්පි අලජ්ජී භාසෙය්ය වත්තානුසන්ධිතෙන{2} කාරයෙ."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "8. ප්‍රතිඥාව ලජ්ජී භික්‍ෂූන් කෙරෙහි කරන ලද්දී යැ. අලජ්ජීන් කෙරෙහි මේ පිළින විද්‍යමාන නො වෙයි. අලජ්ජි තෙමේ බොහෝ කොටත් කියන්නේ යැ. (එබැවින්) ඔහුගේ වත සමඟ යම් පිළිනෙක් ගැළපේ ද ඒ පිළිනෙන් විනිශ්චය කරන්නේ යැ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "9",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "9. අලජ්ජී කීදිසො හොති පටිඤ්ඤා යස්ස න රූහති,\nඑවඤ්ච{3} තාහං පුච්ඡාමි, කීදිසො වුච්චති අලජ්ජී පුග්ගලො :"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "9. අලජ්ජි පුද්ගල කෙබඳු වේ ද, යමක්හුගේ පිළින නො නගී ද, කෙබඳු වූයේ ‘අලජ්ජී පුද්ගල’යි කියනු ලැබේ දැයි මෙසේත් මම ඔබ විචාරමි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "10",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "10. සංචිච්ච ආපත්තිං ආපජ්ජති ආපත්තිං පරිගූහති,\nඅගතිගමනඤ්ච ගච්ඡති එදිසො වුච්චති අලජ්ජීපුග්ගලො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "10. දැන දැන ඇවැතට පැමිණෙ යි, ඇවැත සඟවයි, (ඡන්‍දාදීන් අගතියට ද යෙයි, මෙබඳු වූයේ ‘අලජ්ජි පුද්ගල’ යි කියනු ලැබේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "11",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "11. සච්චං අහම්පි ජානාමි එදිසො වුච්චති අලජ්ජීපුග්ගලො,\nඅඤ්ඤඤ්ච තාහං පුච්ඡාමි කීදිසො වුච්චති ලජ්ජීපුග්ගලො :"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "11. සැබැවැ, මම ද එය දනිමි. එබඳු වූයේ ‘අලජ්ජි පුද්ගල’යි කියනු ලැබේ. මම අනෙකක් ද ඔබ විචාරමි. කෙබඳු වූයේ ‘ලජ්ජි පුද්ගල’යි කියනු ලැබේ ද?"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "12",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "12. සංචිච්ච ආපත්තිං නාපජ්ජති ආපත්තිං න පරිගූහති,\nඅගතිගමනං න ගච්ඡති එදිසො වුච්චති ලජ්ජීපුග්ගලො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "12. දැන දැන ඇවැතට නො පැමිණෙයි, ඇවැත නො සඟවයි, අගතියට නො යෙයි, මෙබඳු වූයේ “ලජ්ජි පුද්ගල’ යි කියනු ලැබේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "13",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "13. සච්චං අහම්පි ජානාමි, එදිසො වුච්චති ලජ්ජීපුග්ගලො,\nඅඤ්ඤඤ්ච තාහං පුච්ඡාමි කීදිසො වුච්චති අධම්මචොදකො :"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "13. සැබැවැ, මම ද එය දනිමි. එබඳු වූයේ “ලජ්ජි පුද්ගල’ යි කියනු ලැබේ. මම අනෙකක් ද ඔබ විචාරමි. “අධර්‍මචෝදක’ කෙබඳු යැ යි කියනු ලැබේ ද?"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "14",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "14. අකාලෙන චොදෙති අභූතෙන ඵරුසෙන අනත්ථසංහිතෙන,\nදොසන්තරො චොදෙති නො මෙත්තචිත්තො{1} එදිසො වුච්චති අධම්මචොදකො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "14. නො කල්හි චෝදනා කෙරෙයි, අභූතයෙන්, පරුෂවචනයෙන් අනර්‍ත්‍ථ සංහිතයෙන් චෝදනා කෙරෙයි, ඇතුළත හටගත් ද්වේෂ ඇති වැ මෙත්සිත් නැති වැ චෝදනා කෙරෙයි. මෙබඳු පුද්ගල ‘අධර්‍මචෝදක’ යි කියනු ලැබේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "15",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "15. සච්චං අහම්පි ජානාමි එදිසො වුච්චති අධම්මචොදකො,\nඅඤ්ඤඤ්ච තාහං පුච්ඡාමි කීදිසො වුච්චති ධම්මචොදකො :"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "15. සැබැවැ, මම ද එය දනිමි. මෙබඳු පුද්ගල ‘අධර්‍මචෝදක’ යි කියනු ලැබේ. මම අනෙකකුදු ඔබ විචාරමි. කෙබඳු පුද්ගල ‘ධර්‍මචොදක’යි කියනු ලැබේ ද?"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "16",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "16. කාලෙන චොදෙති භූතෙන, සණ්හෙන අත්ථසංහිතෙන,\nමෙත්තාචිත්තො චොදෙති නො දොසන්තරො එදිසො වුච්චති ධම්මචොදකො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "16. නිසි කල්හි චෝදනා කෙරෙයි, භූතයෙන් සිලිටි බසින් අර්‍ත්‍ථ සංහිතයෙන් චෝදනා කෙරෙයි. මෙත්සිත් ඇති වැ ඇතුළත හටගත් ද්වේෂ නැති වැ චෝදනා කෙරෙයි. මෙබඳු පුද්ගල ‘ධර්‍මචොදක’ යි කියනු ලැබේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "17",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "17. සච්චං අහම්පි ජානාමි එදිසො වුච්චති ධම්මචොදකො,\nඅඤ්ඤඤ්ච තාහං පුච්ඡාමි කීදිසො වුච්චති බාලචොදකො :"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "17. සැබැව, මම ද එය දනිමි. මෙබඳු පුද්ගල ‘ධර්‍මචොදක’යි කියනු ලැබේ. මම අනෙකකුදු ඔබ විචාරමි. කෙබඳු පුද්ගල ‘බාලචොදක’ යි කියනු ලැබේ ද?"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "18",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "18. පුබ්බාපරං න ජානාති පුබ්බාපරස්ස අකොවිදො,\nඅනුසන්ධිවචනපථං න ජානාති අනුසන්ධිවචනපථස්ස අකොවිදො එදිසො වුච්චති බාලචොදකො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "18. පෙර පසු කථාව නො දනියි, පෙර පසු කථාවෙහි අදක්‍ෂ වෙයි, අනුසන්‍ධි වචන මාර්‍ගය නො දනියි, අනුසන්‍ධි වචන මාර්‍ගයෙහි අදක්‍ෂ වෙයි, මෙබඳු පුද්ගල ‘බාලචොදක’ යි කියනු ලැබේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "19",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "19. සච්චං අහම්පි ජානාමි එදිසො වුච්චති බාලචොදකො,\nඅඤ්ඤඤ්ච තාහං පුච්ඡාමි කීදිසො වුච්චති පණ්ඩිතචොදකො :"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "19. සැබැවැ, මම ද එය දනිමි. මෙබඳු පුද්ගල “බාලචොදක’ යි කියනු ලැබේ. මම අනෙකකුදු ඔබ විචාරමි. කෙබඳු පුද්ගල ‘පණ්ඩිත චෝදක’ යි කියනු ලැබේ ද?"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "20",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "20. පුබ්බාපරං විජානාති{2} පුබ්බාපරස්ස කොවිදො,\nඅනුසන්ධිවචනපථං ජානාති අනුසන්ධිවචනපථස්ස කොවිදො ;\nඑදිසො වුච්චති පණ්ඩිතචොදකො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "20. පෙර පසු කථාව වෙසෙසින් දනියි, පෙර පසු කථාවෙහි දක්‍ෂ වෙයි. අනු සන්‍ධි වචන මාර්‍ගය දනියි, අනුසන්‍ධි වචන මාර්‍ගයෙහි දක්‍ෂ වෙයි, මෙබඳු පුද්ගල ‘පණ්ඩිත චෝදක’ යි කියනු ලැබේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "21",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "21. සච්චං අහම්පි ජානාමි එදිසො වුච්චති පණ්ඩිතචොදකො,\nඅඤ්ඤඤ්ච තාහං පුච්ඡාමි චොදනා කින්ති වුච්චති :"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "21. සැබැවැ, මම ද එය දනිමි. එබඳු පුද්ගල ‘පණ්ඩිත චෝදක’ යි කියනු ලැබේ. මම අනෙකකුදු ඔබ විචාරමි. චෝදනා කිමැ යි කියනු ලැබේ ද?"
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "22",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "22. සීලවිපත්තියා චොදෙති අථො ආචාරදිට්ඨියා,\nආජීවෙනපි චොදෙති චොදනා තෙන වුච්චති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "22. ශීල විපත්තියෙන් චෝදනා කෙරෙයි, යළි ආචාර විපත්තියෙන් හා දෘෂ්ටි විපත්තියෙන් චෝදනා කෙරෙයි, ආජීව විපත්තියෙනුදු චෝදනා කෙරෙයි, එයින් ‘චෝදනා’යි කියනු ලැබේ."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  }
+ ],
+ "end": {
+  "pali": [
+   "Aparaṃ gāthāsaṅgaṇikaṃ niṭṭhitaṃ."
+  ],
+  "apz": [],
+  "bjt": [
+   {
+    "type": "centered",
+    "text": "අපරගාථාසඞ්ගණිකය නිමි."
+   }
+  ],
+  "bjt_notes": []
+ },
+ "report": {
+  "joined": [],
+  "low": []
+ }
+}

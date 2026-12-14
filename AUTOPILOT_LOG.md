@@ -3898,3 +3898,29 @@ page at 1280 and 390 px: no horizontal overflow. (The commit of the pages says �
 **For the owner.** Nothing to decide.
 
 **Next.** `pv`, text part 3: pages 11–15 (page 16, the Upālipañcaka, 8,392 words, counts as two, so it goes with the next part).
+
+## 2026-12-14 — Parivāra (`pv`): text, part 3 (pages 11–15)
+
+**Sources.** `bash tools/setup.sh --dpd`: tipitaka-xml 0e45bf8, tipitaka.lk aa811db, pitaka.lk-archive 59271ad (as the
+last run); the text data of bhi, pct, prj, cv, mv and pv 1–10 regenerated: `git status` clean, nothing changed upstream.
+
+**Built.** Pages 11–15: the Aparagāthāsaṅgaṇika (§359), the Codanākaṇḍa (§360–364), the Cūḷasaṅgāma (§365–367), the
+Mahāsaṅgāma (§368–402) and the Kathinabheda (§403–416); none above 8,000 words. Every CST paragraph a row of its own
+(no `bjt_join`, no `bjt_shift`).
+
+**Line-up read by hand** (`tools/tr_spec.py` ('pv', 11)–('pv', 15), comments only: nothing was flagged). Every row
+listed by script where the likeness is below 0.9, an edge below 0.8, or the first unit a closing line of the section
+before; only three, each read in both Pāli texts with `align_view.py` and right as lined up: page 12 §360's ending
+(0.78: Buddha Jayanthi gives the list of offences and persons in short, CST writes it out); page 14 §389 (0.88, ending
+0.65) and §390 (0.81, ending 0.70): CST writes out the last two cases, Buddha Jayanthi gives them in short. The first and
+last units of every row of pages 11, 13 and 15, and the closing blocks, read against CST's: one to one.
+
+**Checked.** `gen_text` pv 11–15: every CST paragraph and every Buddha Jayanthi unit used once, in order. `check_site`
+BAD 0 (113 pages). `plant_test --pages=pv:11,pv:12,pv:14,pv:15`: **39 of 39** planted errors caught (skipped: the footnote plant on every page, the Parivāra’s Sinhala having no footnote; the bold plant where a page has no bold; page 11’s one row leaves no place for the dropped-paragraph, renamed-anchor and row-order plants). Playwright, pages 12 and 14 at 1280 and
+390 px: no horizontal overflow.
+
+**New source errors.** None.
+
+**For the owner.** Nothing to decide.
+
+**Next.** `pv`, text part 4: pages 16–20 (page 16, the Upālipañcaka, 8,392 words, counts as two).

@@ -1127,4 +1127,29 @@ SPEC = {
             '350': 1, '349': 1,
         },
     },
+    ('pv', 11): {
+        # read 2026-12-14 (autopilot, pv text part 3): the Aparagāthāsaṅgaṇika, one row (§359, 22 Buddha Jayanthi
+        # units), nothing flagged (likeness 0.99, edges 0.95 or more); its first and last units read against CST's
+        # in both Pāli texts: the same verses
+    },
+    ('pv', 12): {
+        # read 2026-12-14 (autopilot, pv text part 3): the Codanākaṇḍa, 5 rows, nothing flagged; §360's ending (0.78,
+        # not flagged) read: the same questions to “… titthiyasāvakānaṃ sutvā parisaṅkasī’’ti?”; Buddha Jayanthi gives
+        # the list of offences and persons in short (“-පෙ-”), CST writes them out. Every other row's edges 0.95 or more
+    },
+    ('pv', 13): {
+        # read 2026-12-14 (autopilot, pv text part 3): the Cūḷasaṅgāma, 3 rows, nothing flagged (likeness 0.97 or
+        # more, edges 0.95 or more); every row's first and last unit read all the same: one to one
+    },
+    ('pv', 14): {
+        # read 2026-12-14 (autopilot, pv text part 3): the Mahāsaṅgāma, 35 rows, nothing flagged. §389 (0.88, ending
+        # 0.65) and §390 (0.81, ending 0.70) read in both Pāli texts: “Kathaṃ pekkhanīye ṭhāne pekkhati? …” and “Kathaṃ
+        # pasādanīye ṭhāne pasādeti? …”, the same text to “Evaṃ pekkhanīye ṭhāne pekkhati.” / “Evaṃ pasādanīye ṭhāne
+        # pasādeti.”; CST writes the last two cases out, Buddha Jayanthi gives them in short (“-පෙ-”). Right as lined
+        # up. No row opens with a closing line of the section before (checked by script)
+    },
+    ('pv', 15): {
+        # read 2026-12-14 (autopilot, pv text part 3): the Kathinabheda, 14 rows, nothing flagged (likeness 0.93 or
+        # more, edges 0.90 or more); every row's first and last unit read all the same: one to one
+    },
 }

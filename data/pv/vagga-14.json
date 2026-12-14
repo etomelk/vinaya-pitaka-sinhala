@@ -1,0 +1,2486 @@
+{
+ "book": "pv",
+ "n": 14,
+ "cst": "vin02m4",
+ "cst_head": "Mahāsaṅgāmo",
+ "name": "Mahāsaṅgāmo",
+ "labels": [
+  "368",
+  "369",
+  "370",
+  "371",
+  "372",
+  "373",
+  "374",
+  "375",
+  "376",
+  "377",
+  "378",
+  "379",
+  "380",
+  "381",
+  "382",
+  "383",
+  "384",
+  "385",
+  "386",
+  "387",
+  "388",
+  "389",
+  "390",
+  "391",
+  "392",
+  "393",
+  "394",
+  "395",
+  "396",
+  "397",
+  "398",
+  "399",
+  "400",
+  "401",
+  "402"
+ ],
+ "plk_file": null,
+ "bjt_file": [
+  "vp-pv-14.json"
+ ],
+ "bjt_pali_title": "මහාසඞ්ගාමො",
+ "bjt_si_title": "මහාසඞ්ග්‍රාමය",
+ "bjt_page": 150,
+ "khandhaka": true,
+ "rows": [
+  {
+   "labels": [
+    "368"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "368",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Saṅgāmāvacare bhikkhunā saṅghe voharantena vatthu jānitabbaṃ, vipatti jānitabbā, āpatti jānitabbā, nidānaṃ jānitabbaṃ, ākāro jānitabbo, pubbāparaṃ jānitabbaṃ, katākataṃ jānitabbaṃ, kammaṃ jānitabbaṃ, adhikaraṇaṃ jānitabbaṃ, samatho jānitabbo, na chandāgati gantabbā, na dosāgati gantabbā, na mohāgati gantabbā, na bhayāgati gantabbā, saññāpanīye ṭhāne saññāpetabbaṃ, nijjhāpanīye ṭhāne nijjhāpetabbaṃ, pekkhanīye ṭhāne pekkhitabbaṃ, pasādanīye ṭhāne pasādetabbaṃ, laddhapakkhomhīti parapakkho nāvajānitabbo, bahussutomhīti appassuto nāvajānitabbo, therataromhīti navakataro nāvajānitabbo, asampattaṃ na byāhātabbaṃ, sampattaṃ dhammato vinayato na parihāpetabbaṃ, yena dhammena yena vinayena yena satthusāsanena taṃ adhikaraṇaṃ vūpasammati, tathā taṃ adhikaraṇaṃ vūpasametabbaṃ."
+       ]
+      ]
+     ],
+     "pts": [
+      "5.0166"
+     ],
+     "title": "1. Voharantena jānitabbādi"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "1. සඞ්ගාමාවචරෙ භික්ඛුනා සඞ්ඝෙ වොහරන්තෙන වත්ථු ජානිතබ්බං, විපත්ති ජානිතබ්බා, ආපත්ති ජානිතබ්බා, නිදානං ජානිතබ්බං, ආකාරො ජානිතබ්බො, පුබ්බාපරං ජානිතබ්බං, කතාකතං ජානිතබ්බං, කම්මං ජානිතබ්බං, අධිකරණං ජානිතබ්බං, සමථො ජානිතබ්බො, න ඡන්දාගති ගන්තබ්බා, න දොසාගති ගන්තබ්බා, න මොහාගති ගන්තබ්බා, න භයාගති ගන්තබ්බා, සඤ්ඤාපනීයෙ ඨානෙ සඤ්ඤාපෙතබ්බං, නිජ්ඣාපනීයෙ ඨානෙ නිජ්ඣාපෙතබ්බං, පෙක්ඛනීයෙ ඨානෙ පෙක්ඛිතබ්බං, පසාදනීයෙ ඨානෙ පසාදෙතබ්බං, “ලද්ධපක්ඛොම්හී”ති පරපක්ඛො නාවජානිතබ්බො, “බහුස්සුතොම්හී”ති අප්පස්සුතො නාවජානිතබ්බො, “ථෙරතරොම්හී”ති නවකතරො නාවජානිතබ්බො, අසම්පත්තං න ව්යාහාතබ්බං, සම්පත්තං ධම්මතො විනයතො න පරිහාපෙතබ්බං, යෙන ධම්මෙන යෙන විනයෙන යෙන සත්ථුසාසනෙන තං අධිකරණං වූපසම්මති, තථා තං අධිකරණං වූපසමෙතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. සඞ්ගාමාවචර (අධිකරණ පිණිස සඟමැදට පැමිණි) සඟමැද විනිශ්චය කරණ විනයධර මහණහු විසින් වස්තුව දතයුතු යැ. විපත්තිය දතයුතු යැ. ආපත්තිය දතයුතු යැ. නිදානය දතයුතු යැ. ආකාරය දතයුතු යැ. පූර්‍වාපර වචනය දතයුතු යැ. (මේ කරණ ලද යැ මේ නො කරණ ලදැයි) කතා කතය දතයුතු යැ. කර්‍මය දතයුතු යැ. අධිකරණය දතයුතු යැ. ශමථය දතයුතු යැ. ඡන්‍දයෙන් අගතියට නොයා යුතු යැ. ද්වේෂයෙන් අගතියට නො යා යුතු ය. මෝහයෙන් අගතියට නො යා යුතු යැ. බියෙන් අගතියට නො යා යුතු යැ. හැඳින්විය යුතු තැන්හි හැඳින්විය යුතු යැ. මෙනෙහි කරවිය යුතු තැන්හි මෙනෙහි කරවිය යුතු යැ. බැලිය යුතු තැන්හි බලවාලියැ යුතු යැ. පැහැදිය යුතු තැන්හි පැහැදවිය යුතුය. පක්‍ෂ ලදිමී පරපක්‍ෂය අවමන් නො කටයුතු යැ. බහු ශ්‍රැතයෙමී අල්පශ්‍රැතයා අවමන් නො කටයුතු යැ. තෙමේ මහාස්ථවිරයෙමී නවකතරයා අවමන් නො කටයුතු යැ. නො පැමිණිදැය නො කියයුතු යැ. පැමිණිදැය ධර්‍මයෙන් විනයයෙන් නො පිරිහෙළිය යුතු යැ. යම් ධර්‍මයෙකින් යම් විනයයෙකින් යම් ශාස්තෘ ශාසනයෙකින් ඒ අධිකරණය සන්හිඳේ නම් එසේ ඒ අධිකරණය සන්හිඳුවිය යුතු යි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "369"
+   ],
+   "likeness": [
+    0.99
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "369",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Vatthu ⟦jānitabba⟧nti aṭṭhapārājikānaṃ (aṭṭhannaṃ pārājikānaṃ (sī. ka.)) vatthu jānitabbaṃ, tevīsasaṅghādisesānaṃ vatthu jānitabbaṃ, dveaniyatānaṃ vatthu jānitabbaṃ, dvecattārīsanissaggiyānaṃ vatthu jānitabbaṃ, aṭṭhāsītisatapācittiyānaṃ vatthu jānitabbaṃ, dvādasapāṭidesanīyānaṃ vatthu jānitabbaṃ, dukkaṭānaṃ vatthu jānitabbaṃ, dubbhāsitānaṃ vatthu jānitabbaṃ."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "2. වත්ථු ජානිතබ්බන්ති : අට්ඨපාරාජිකානං{1} වත්ථු ජානිතබ්බං, තෙවීසති සඞ්ඝාදිසෙසානං වත්ථු ජානිතබ්බං, ද්වෙ අනියතානං වත්ථු ජානිතබ්බං, ද්වෙ චත්තාලීසනිස්සග්ගියානං වත්ථු ජානිතබ්බං, අට්ඨාසීතිසතපාචිත්තියානං වත්ථු ජානිතබ්බං, ද්වාදසපාටිදෙසනීයානං වත්ථු ජානිතබ්බං, දුක්කටානං වත්ථු ජානිතබ්බං, දුබ්භාසිතානං වත්ථු ජානිතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. වත්‍ථු ජාතිතබ්බං යනු: අට පරිජි පිළිබඳ වස්තු දතයුතු යැ. තෙවිසි සඟවෙසෙස් පිළිබඳ වස්තු දතයුතු යැ. දෙ අනියත පිළිබඳ වස්තු දතයුතු යැ. දෙසාළිස් නිසගි පිළිබඳ වස්තු දතයුතු යැ. එක්සිය අටඅසූ පචිති පිළිබඳ වස්තු දතයුතු යැ. දොළොස් පිළිදෙස්නී පිළිබඳ වස්තු දතයුතු යැ. දුකුළා පිළිබඳ වස්තු දතයුතු යැ. දුබැසි පිළිබඳ වස්තු දතයුතු යි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "370"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "370",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Vipatti jānitabbā⟧ti sīlavipatti jānitabbā, ācāravipatti jānitabbā, diṭṭhivipatti jānitabbā, ājīvavipatti jānitabbā."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "3",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "3. විපත්ති ජානිතබ්බාති : සීලවිපත්ති ජානිතබ්බා, ආචාරවිපත්ති ජානිතබ්බා, දිට්ඨිවිපත්ති ජානිතබ්බා, ආජීවවිපත්ති ජානිතබ්බා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "3. විපත්ති ජාතිතබ්බා යනු: ශීලවිපත්ති දතයුතු යැ. ආචාරවිපත්ති දතයුතු යැ. දෘෂ්ටිවිපත්ති දතයුතු යැ. ආජීවවිපත්ති දතයුතු යි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "371"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "371",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Āpatti jānitabbā⟧ti pārājikāpatti jānitabbā, saṅghādisesāpatti jānitabbā, thullaccayāpatti jānitabbā, pācittiyāpatti jānitabbā, pāṭidesanīyāpatti jānitabbā, dukkaṭāpatti jānitabbā, dubbhāsitāpatti jānitabbā."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "4",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "4. ආපත්ති ජානිතබ්බාති : පාරාජිකාපත්ති ජානිතබ්බා, සඞ්ඝාදිසෙසාපත්ති ජානිතබ්බා, ථුල්ලච්චයාපත්ති ජානිතබ්බා, පාචිත්තියාපත්ති ජානිතබ්බා, පාටිදෙසනීයාපත්ති ජානිතබ්බා, දුක්කටාපත්ති ජානිතබ්බා, දුබ්භාසිතාපත්ති ජානිතබ්බා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "4. ආපත්ති ජතිතබ්බා යනු: පාරාජිකාපත්ති දතයුතු යැ. සඞ්ඝාදිසේසාපත්ති දත යුතු යැ. ථුල්ලච්චයාපත්ති දතයුතු යැ. පාචිත්තියාපත්ති දතයුතු යැ. පාටිදේසනීයාපත්ති දතයුතු යැ. දුක්කටාපත්ති දතයුතු යැ. දුබ්භාසිතාපත්ති දතයුතු යි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "372"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "372",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Nidānaṃ⟧ ⟦jānitabba⟧nti aṭṭhapārājikānaṃ nidānaṃ jānitabbaṃ, tevīsasaṅghādisesānaṃ nidānaṃ jānitabbaṃ, dveaniyatānaṃ nidānaṃ jānitabbaṃ, dvecattārīsanissaggiyānaṃ nidānaṃ jānitabbaṃ, aṭṭhāsītisatapācittiyānaṃ nidānaṃ jānitabbaṃ, dvādasapāṭidesanīyānaṃ nidānaṃ jānitabbaṃ, dukkaṭānaṃ nidānaṃ jānitabbaṃ, dubbhāsitānaṃ nidānaṃ jānitabbaṃ."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "5",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "5. නිදානං ජානිතබ්බන්ති : අට්ඨපාරාජිකානං නිදානං ජානිතබ්බං, තෙවීසසඞ්ඝාදිසෙසානං නිදානං ජානිතබ්බං, ද්වෙඅනියතානං නිදානං ජානිතබ්බං, ද්වෙචත්තාලීසනිස්සග්ගියානං නිදානං ජානිතබ්බං, අට්ඨාසීතිසතපාචිත්තියානං නිදානං ජානිතබ්බං, ද්වාදස පාටිදෙසනීයානං නිදානං ජානිතබ්බං, දුක්කටානං නිදානං ජානිතබ්බං, දුබ්භාසිතානං නිදානං ජානිතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "5. නිදානං ජාතිතබ්බං යනු: අට පරිජි පිළිබඳ නිදාන දතයුතු යැ. තෙවීසි සඟවෙසෙස් පිළිබඳ නිදාන දතයුතු යැ. දෙඅනියතය පිළිබඳ නිදාන දතයුතු යැ. දෙසාළිස් නිසගි පිළිබඳ නිදාන දතයුතු යැ. එක්සිය අට අසූ පචිති පිළිබඳ නිදාන දතයුතු යැ. දොළොස් පිළිදෙස්නී පිළිබඳ නිදාන දතයුතු යැ. දුකුළා පිළිබඳ නිදාන දතයුතු යැ. දුබැසි පිළිබඳ නිදාන දතයුතු යි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "373"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "373",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Ākāro jānitabbo⟧ti saṅgho ākārato jānitabbo, gaṇo ākārato jānitabbo, puggalo ākārato jānitabbo, codako ākārato jānitabbo, cuditako ākārato jānitabbo. ⟦Saṅgho ākārato jānitabbo⟧ti paṭibalo nu kho ayaṃ saṅgho imaṃ adhikaraṇaṃ vūpasametuṃ dhammena vinayena satthusāsanena udāhu noti, evaṃ saṅgho ākārato jānitabbo. ⟦Gaṇo ākārato jānitabbo⟧ti paṭibalo nu kho ayaṃ gaṇo imaṃ adhikaraṇaṃ vūpasametuṃ dhammena vinayena satthusāsanena udāhu noti, evaṃ gaṇo ākārato jānitabbo. ⟦Puggalo ākārato jānitabbo⟧ti paṭibalo nu kho ayaṃ puggalo imaṃ adhikaraṇaṃ vūpasametuṃ dhammena vinayena satthusāsanena udāhu noti, evaṃ puggalo ākārato jānitabbo. ⟦Codako ākārato jānitabbo⟧ti kacci nu kho ayamāyasmā pañcasu dhammesu patiṭṭhāya paraṃ codeti udāhu noti, evaṃ codako ākārato jānitabbo. ⟦Cuditako ākārato jānitabbo⟧ti kacci nu kho ayamāyasmā dvīsu dhammesu patiṭṭhito sacce ca akuppe ca udāhu noti, evaṃ cuditako ākārato jānitabbo."
+       ]
+      ]
+     ],
+     "pts": [
+      "5.0167"
+     ]
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "6",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "6. ආකාරො ජානිතබ්බොති : සඞ්ඝො ආකාරතො ජානිතබ්බො, ගණො ආකාරතො ජානිතබ්බො, පුග්ගලො ආකාරතො ජානිතබ්බො, චොදකො ආකාරතො ජානිතබ්බො, චුදිතකො ආකාරතො ජානිතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "6. ආකාරො ජානිතබ්බො යනු: සඞ්ඝයා ආකාර විසින් දතයුතු යැ. ගණයා ආකාර විසින් දතයුතු යැ. පුද්ගල ආකාර විසින් දතයුතු යැ. චෝදක ආකාර විසින් දතයුතු යැ. චූදිතක ආකාර විසින් දතයුතු යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "සඞ්ඝො ආකාරතො ජානිතබ්බොති : පටිබලො නු ඛො අයං සඞ්ඝො ඉමං අධිකරණං වූපසමෙතුං ධම්මෙන විනයෙන සත්ථුසාසනෙන උදාහු නොති එවං සඞ්ඝො ආකාරතො ජානිතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "“සඞ්ඝො ආකාරතො ජානිතබ්බො” යනු: මේ සඞ්ඝයා මේ අධිකරණය ධර්‍මයෙන් විනයයෙන් ශාස්තෘශාසනයෙන් සන්හිඳුවන්නට සමත් හෝ වේ ද, නොහොත් නො වේ දැයි මෙසේ සඞ්ඝයා ආකාර විසින් දතයුතු යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "ගණො ආකාරතො ජානිතබ්බොති පටිබලො නු ඛො අයං ගණො ඉමං අධිකරණං වූපසමෙතුං ධම්මෙන විනයෙන සත්ථුසාසනෙන උදාහු නොති, එවං ගණො ආකාරතො ජානිතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "“ගණො ආකාරතො ජානිතබ්බො” යනු: මේ ගණයා මේ අධිකරණය ධර්‍මයෙන් විනයයෙන් ශාස්තෘශාසනයෙන් සන්හිඳුවන්නට සමත් හෝ වේ ද, නොහොත් නො වේ දැයි මෙසේ ගණයා ආකාරයෙන් දතයුතු යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "පුග්ගලො ආකාරතො ජානිතබ්බොති : පටිබලො නු ඛො අයං පුග්ගලො ඉමං අධිකරණං වූපසමෙතුං ධම්මෙන විනයෙන සත්ථුසාසනෙන උදාහු නොති. එවං පුග්ගලො ආකාරතො ජානිතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "“පුග්ගලො ආකාරතො ජානිතබ්බො” යනු: මේ පුද්ගල මේ අධිකරණය ධර්‍මයෙන් විනයයෙන් ශාස්තෘ ශාසනයෙන් සන්හිඳුවන්නට සමත් හෝ වේ ද, නොහොත් නො වේ දැයි මෙසේ පුද්ගල ආකාර විසින් දතයුතු යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "චොදකො ආකාරතො ජානිතබ්බොති : කච්චි නු ඛො අයමායස්මා පඤ්චසු ධම්මෙසු පතිට්ඨාය පරං චොදෙති උදාහු නොති. එවං චොදකො ආකාරතො ජානිතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "“චෝදකො ආකාරතො ජානිතබ්බො” යනු: “කිම, මේ ආයුෂ්මත් පස්වැදෑරුම් දහම්හි පිහිටා අන්හට චෝදනා කෙරේ ද, නොහොත් නො කෙරේදැ” යි මෙසේ චෝදක ආකාර විසින් දතයුතු යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "චුදිතකො ආකාරතො ජානිතබ්බොති : කච්චි නු ඛො අයමායස්මා ද්වීසු ධම්මෙසු පතිට්ඨිතො සච්චෙ ච අකුප්පෙ ච උදාහු නොති. එවං චුදිතකො ආකාරතො ජානිතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "“චුදිතකො ආකාරතො ජානිතබ්බො” යනු: “කිම, මේ ආයුෂ්මත් සත්‍යයෙහි ද අකෝප්‍යයෙහි දැයි දෙවැදෑරුම් දහම්හි පිහිටියේ ද, නොහොත් නො පිහිටියේ දැ” යි මෙසේ චුදිතක ආකාර විසින් දතයුතු යි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "374"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "374",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Pubbāparaṃ jānitabba⟧nti kacci nu kho ayamāyasmā vatthuto vā vatthuṃ saṅkamati, vipattito vā vipattiṃ saṅkamati, āpattito vā āpattiṃ saṅkamati, avajānitvā vā paṭijānāti, paṭijānitvā vā avajānāti, aññena vā aññaṃ paṭicarati, udāhu noti, evaṃ pubbāparaṃ jānitabbaṃ."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "7",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "7. පුබ්බාපරං ජානිතබ්බන්ති කච්චි නු ඛො අයමායස්මා වත්ථුතො වා වත්ථුං සඞ්කමති, විපත්තිතො වා විපත්තිං සඞ්කමති, ආපත්තිතො වා ආපත්තිං සඞ්කමති, අවජානිත්වා වා පටිජානාති, පටිජානිත්වා වා අවජානාති, අඤ්ඤෙන වා අඤ්ඤං පටිචරති, උදාහු නො’ති එවං පුබ්බාපරං ජානිතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "7. පුබ්බාපරං ජාතිතබ්බං යනු: කිම, මේ ආයුෂ්මත් වස්තුවෙන් වස්තුවට හෝ (එක් වස්තුයෙකින් අන් වස්තුවකට) සඞ්ක්‍රමණය කෙරේ ද, විපත්තියෙන් විපත්තියට හෝ සඞ්ක්‍රමණය කෙරේ ද, ආපත්තියෙන් ආපත්තියට හෝ සඩ්ක්‍රමණය කෙරේ ද, පළමු වළහා පසුව පිළින හෝ කෙරේ ද, පිළින කොට හෝ වළහා ද, අනෙකෙකින් හෝ අනෙකක් වසා ද, නොහොත් නො වසා දැයි මෙසේ පූර්‍වාපරවචනය දතයුතු ය."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "375"
+   ],
+   "likeness": [
+    0.99
+   ],
+   "edges": [
+    1.0,
+    0.97
+   ],
+   "cst": [
+    {
+     "label": "375",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Katākataṃ jānitabba⟧nti methunadhammo jānitabbo, methunadhammassa anulomaṃ jānitabbaṃ, methunadhammassa pubbabhāgo jānitabbo. ⟦Methunadhammo jānitabbo⟧ti dvayaṃdvayasamāpatti jānitabbā. ⟦Methunadhammassa anulomaṃ⟧ ⟦jānitabba⟧nti bhikkhu attano mukhena parassa aṅgajātaṃ gaṇhāti. ⟦Methunadhammassa pubbabhāgo jānitabbo⟧ti vaṇṇāvaṇṇo (vaṇṇo avaṇṇo (syā.)), kāyasaṃsaggo, duṭṭhullavācā, attakāmapāricariyā, vacanamanuppadānaṃ (dhanamanuppadānaṃ (ka.))."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "8",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "8. කතාකතං ජානිතබ්බන්ති : මෙථුනධම්මො ජානිතබ්බො, මෙථුනධම්මස්ස අනුලොමං ජානිතබ්බං, මෙථුනධම්මස්ස පුබ්බභාගො ජානිතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "8. කතාකතං ජාතිතබ්බං යනු: මෛථුනධර්‍මය දතයුතු යැ. මෛථුනධර්‍මය පිළිබඳ අනුලෝමය දතයුතු යැ. මෛථුනධර්‍මය පිළිබඳ පූර්‍වභාගය දතයුතු යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "මෙථුනධම්මො ජානිතබ්බොති ද්වයංද්වයසමාපත්ති ජානිතබ්බා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "“මෙථූනධම්මෝ ජාතිතබ්බො” යනු: ද්වයං ද්වය සමාපත්ති දතුයුතු යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "මෙථුනධම්මස්ස අනුලොමං ජානිතබ්බන්ති : භික්ඛු අත්තනො මුඛෙන පරස්ස අඞ්ගජාතං ගණ්හාති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "“මෙථුනධම්මස්ස අනුලෝමං ජානිතබ්බං” යනු මහණ සිය මුවෙන් මෙරමා රහසඟ ගණි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "මෙථුනධම්මස්ස පුබ්බභාගො ජානිතබ්බොති : වණ්ණාවණ්ණං කායසංසග්ගො දුට්ඨුල්ලා වාචා, අත්තකාමපාරිචරියා, වචනමනුප්පදානං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "“මෙථුනධම්මස්ස පුබ්බභාගො ජානිතබ්බො” යනු නීලාදි වර්‍ණාවර්‍ණ යැ. කායසංසර්‍ග යැ දුට්ඨුල්ල වචන යැ අත්තකාමපාරිචරියා යැ ඔවුනොවුන්ගේ බස් දීම යැ යන මේ යැ."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "376"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "376",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Kammaṃ jānitabba⟧nti soḷasakammāni jānitabbāni – cattāri apalokanakammāni jānitabbāni, cattāri ñattikammāni jānitabbāni, cattāri ñattidutiyakammāni jānitabbāni, cattāri ñatticatutthakammāni jānitabbāni."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "9",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "9. කම්මං ජානිතබ්බන්ති : සොළසකම්මානි ජානිතබ්බානි : චත්තාරි අපලොකනකම්මානි ජානිතබ්බානි, චත්තාරි ඤත්තිකම්මානි ජානිතබ්බානි, චත්තාරි ඤත්තිදුතියකම්මානි ජානිතබ්බානි, චත්තාරි ඤත්තිචතුත්ථකම්මානි ජානිතබ්බානි."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "9. කම්මං ජාතිතබ්බං යනු: ෂෝඩශ කර්‍ම දතයුතු යි: චතුර්විධ අපලෝකනකර්‍ම දතයුතු යැ. චතුර්විධ ඤත්තිකර්‍ම දතයුතු යැ. චතුර්විධ ඤත්තිදුතියකර්‍ම දතයුතු යැ. චතුර්විධ ඤත්තිචතුත්‍ථ කර්‍ම දතයුතු යි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "377"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "377",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Adhikaraṇaṃ jānitabba⟧nti cattāri adhikaraṇāni jānitabbāni – vivādādhikaraṇaṃ jānitabbaṃ, anuvādādhikaraṇaṃ jānitabbaṃ, āpattādhikaraṇaṃ jānitabbaṃ, kiccādhikaraṇaṃ jānitabbaṃ."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "10",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "10. අධිකරණං ජානිතබ්බන්ති : චත්තාරි අධිකරණානි ජානිතබ්බානි, විවාදාධිකරණං ජානිතබ්බං, අනුවාදාධිකරණං ජානිතබ්බං, ආපත්තාධිකරණං ජානිතබ්බං, කිච්චාධිකරණං ජානිතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "10. අධිකරණං ජානිතබ්බං යනු: චතුර්විධ අධිකරණ දතයුතු යි; විවාදාධිකරණ දතයුතු යැ. අනුවාදාධිකරණ දතයුතු යැ. ආපත්තාධිකරණ දතයුතු යැ. කිච්චාධිකරණ දතයුතු යි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "378"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    0.97
+   ],
+   "cst": [
+    {
+     "label": "378",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Samatho jānitabbo⟧ti satta samathā jānitabbā – sammukhāvinayo jānitabbo, sativinayo jānitabbo, amūḷhavinayo jānitabbo, paṭiññātakaraṇaṃ jānitabbaṃ, yebhuyyasikā jānitabbā, tassapāpiyasikā jānitabbā, tiṇavatthārako jānitabbo."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "11",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "11. සමථො ජානිතබ්බොති : සත්ත සමථා ජානිතබ්බා : සම්මුඛාවිනයො ජානිතබ්බො, සතිවිනයො ජානිතබ්බො, අමූළ්හවිනයො ජානිතබ්බො, පටිඤ්ඤාතකරණං ජානිතබ්බං, යෙභුය්යසිකා ජානිතබ්බා, තස්ස පාපිය්යසිකා ජානිතබ්බා, තිණවත්ථාරකො ජානිතබ්බො."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "11. සමථො ජානිතබ්බො යනු: සප්තශමථයෝ දතයුතු වෙති: සම්මුඛාවිනය දතයුතු යැ. සතිවිනය දතයුතු යැ. අමූළ්හවිනය දතයුතුය. පටිඤ්ඤාතකරණ දතයුතු යැ. යෙභූය්‍යසිකා දතයුතු යැ. තස්සපාපිය්‍යසිකා දතයුතු යැ. තිණවත්‍ථාරකය දතයුතු යි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "379"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "379",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Na chandāgati gantabbā⟧ti chandāgatiṃ gacchanto kathaṃ chandāgatiṃ gacchati? Idhekacco – ‘‘ayaṃ me upajjhāyo vā ācariyo vā saddhivihāriko vā antevāsiko vā samānupajjhāyako vā samānācariyako vā sandiṭṭho vā sambhatto vā ñātisālohito vā’’ti, tassānukampāya tassānurakkhāya adhammaṃ dhammoti dīpeti, dhammaṃ adhammoti dīpeti, avinayaṃ vinayoti dīpeti, vinayaṃ avinayoti dīpeti, abhāsitaṃ alapitaṃ tathāgatena bhāsitaṃ lapitaṃ tathāgatenāti dīpeti, bhāsitaṃ lapitaṃ tathāgatena abhāsitaṃ alapitaṃ tathāgatenāti dīpeti, anāciṇṇaṃ tathāgatena āciṇṇaṃ tathāgatenāti dīpeti, āciṇṇaṃ tathāgatena anāciṇṇaṃ tathāgatenāti dīpeti, apaññattaṃ tathāgatena paññattaṃ tathāgatenāti dīpeti, paññattaṃ tathāgatena apaññattaṃ tathāgatenāti dīpeti, anāpattiṃ āpattīti dīpeti, āpattiṃ anāpattīti dīpeti, lahukaṃ āpattiṃ garukā āpattīti dīpeti, garukaṃ āpattiṃ lahukā āpattīti dīpeti, sāvasesaṃ āpattiṃ anavasesā āpattīti dīpeti, anavasesaṃ āpattiṃ sāvasesā āpattīti dīpeti, duṭṭhullaṃ āpattiṃ aduṭṭhullā āpattīti dīpeti, aduṭṭhullaṃ āpattiṃ duṭṭhullā āpattīti dīpeti. Imehi aṭṭhārasahi vatthūhi chandāgatiṃ gacchanto bahujanāhitāya paṭipanno hoti bahujanāsukhāya bahuno janassa anatthāya ahitāya dukkhāya devamanussānaṃ. Imehi aṭṭhārasahi vatthūhi chandāgatiṃ gacchanto khataṃ upahataṃ attānaṃ pariharati, sāvajjo ca hoti sānuvajjo ca viññūnaṃ, bahuñca apuññaṃ pasavati. Chandāgatiṃ gacchanto evaṃ chandāgatiṃ gacchati."
+       ]
+      ]
+     ],
+     "pts": [
+      "5.0168"
+     ],
+     "title": "2. Agatiagantabbo"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "12",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "12. න ඡන්දාගති ගන්තබ්බාති{1} ඡන්දාගතිං ගච්ඡන්තො කථං ඡන්දාගතිං ගච්ඡති : ඉධෙකච්චො “අයං මෙ උපජ්ඣායො වා ආචරියො වා සද්ධිවිහාරිකො වා අන්තෙවාසිකො වා සමානුපජ්ඣායකො වා සමානාචරියකො වා සන්දිට්ඨො වා සම්භත්තො වා ඤාතිසාලොහිතො වා”ති තස්සානුකම්පකාය තස්සානුරක්ඛාය අධම්මං ධම්මොති දීපෙති, ධම්මං අධම්මොති දීපෙති, අවිනයං විනයොති දීපෙති, විනයං අවිනයොති දීපෙති, අභාසිතං අලපිතං තථාගතෙන භාසිතං ලපිතං තථාගතෙනාති දීපෙති, භාසිතං ලපිතං තථාගතෙන අභාසිතං අලපිතං තථාගතෙනාති දීපෙති, අනාචිණ්ණං තථාගතෙන ආචිණ්ණං තථාගතෙනාති දීපෙති, ආචිණ්ණං තථාගතෙන අනාචිණ්ණං තථාගතෙනාති දීපෙති, අපඤ්ඤත්තං තථාගතෙන පඤ්ඤත්තං තථාගතෙනාති දීපෙති, පඤ්ඤත්තං තථාගතෙන අපඤ්ඤත්තං තථාගතෙනාති දීපෙති, අනාපත්තිං ආපත්තීති දීපෙති, ආපත්තිං අනාපත්තීති දීපෙති, ලහුකං ආපත්තිං ගරුකා ආපත්තීති දීපෙති, ගරුකං ආපත්තිං ලහුකා ආපත්තීති දීපෙති, සාවසෙසං ආපත්තිං අනවසෙසා ආපත්තීති දීපෙති, අනවසෙසං ආපත්තිං සාවසෙසා ආපත්තීති දීපෙති, දුට්ඨුල්ලං ආපත්තිං අදුට්ඨුල්ලා ආපත්තීති දීපෙති, අදුට්ඨුල්ලං ආපත්තිං දුට්ඨුල්ලා ආපත්තීති දීපෙති. ඉමෙහි අට්ඨාරසහි වත්ථූහි ඡන්දාගතිං ගච්ඡන්තො බහුජනඅහිතාය පටිපන්නො හොති බහුජනඅසුඛාය බහුනො ජනස්ස අනත්ථාය අහිතාය දුක්ඛාය දෙවමනුස්සානං. ඉමෙහි අට්ඨාරසහි වත්ථූහි ඡන්දාගතිං ගච්ඡන්තො ඛතං උපහතං අත්තානං පරිහරති, සාවජ්ජො ච හොති සානුවජ්ජො ච විඤ්ඤූනං, බහුඤ්ච අපුඤ්ඤං පසවති. ඡන්දාගතිං ගච්ඡන්තො එවං ඡන්දාගතිං ගච්ඡති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "12. “න ඡන්‍දාගති ගන්තබ්බා” යනු ඡන්‍දයෙන් අගතියට යන්නේ කෙසේ ඡන්‍දයෙන් අගතියට යේ ද යත්: මේ ශාසනයෙහි ඇතැම් මහණෙක් “මේ තෙමේ මාගේ උපාධ්‍යාය යි හෝ ආචාර්‍ය්‍ය යි හෝ සද්ධිවිහාරික යැ යි හෝ අන්තේවාසික යැ යි හෝ සමානෝපාධ්‍යයැ යි හෝ සමානාචාර්‍ය්‍ය යැ යි හෝ සන්දෘෂ්ට මිත්‍ර යැ යි හෝ සම්භක්ත මිත්‍ර යැ යි හෝ ඤාතිසාලෝහිතයැ යි හෝ ඔහුට අනුකම්පා පිණිස ඔහු රැක්ම පිණිස අධර්‍මය ධර්‍මයැ යි දක්වා ද, ධර්‍මය අධර්‍මයැ යි දක්වා ද, අවිනය විනයැ යි දක්වා ද, විනය අවිනයැ යි දක්වා ද, තථාගතයන් විසින් නො වදාරණ ලද්ද ප්‍රකාශ නො කරණ ලද්ද තථාගතයන් විසින් වදාරණ ලදැ යි ප්‍රකාශ කරණ ලදැ යි දක්වා ද, තථාගතයන් විසින් වදාරණ ලද්ද ප්‍රකාශ කරණ ලද්ද තථාගතයන් විසින් නො වදාරණ ලදැ යි ප්‍රකාශ නො කරණ ලදැ යි දක්වා ද, තථාගතයන් විසින් නො පුරුදු කරණ ලද්ද තථාගතයන් විසින් පුරුදු කරණ ලදැ යි දක්වා ද, තථාගතයන් විසින් පුරුදු කරණ ලද්ද තථාගතයන් විසින් නො පුරුදු කරණ ලදැ යි දක්වා ද, තථාගතයන් විසින් නො පණවන ලද්ද තථාගතයන් විසින් පණවන ලදැ යි දක්වා ද, තථාගතයන් විසින් පණවන ලද්ද තථාගතයන් විසින් නො පණවන ලදැ යි දක්වා ද, අනාපත්තිය ආපත්තියැ යි දක්වා ද, , ආපත්තිය අනාපත්තියැ යි දක්වා ද, ලහුකාපත්තිය ගරුකාපත්තියැ යි දක්වා ද, ගරුකාපත්තිය ලහුකාපත්ති යැ යි දක්වා ද, සාවසේසාපත්තිය අනවසේසාපත්තියැ යි දක්වා ද, අනවසේසාපත්තිය සාවසේසාපත්ති යැ යි දක්වා ද, දුට්ඨුල්ලාපත්තිය අදුට්ඨුල්ලාපත්ති යැ යි දක්වා ද, අදුට්ඨුල්ලාපත්තිය දුට්ඨුල්ලාපත්තියැ යි දක්වා ද, මේ අටළොස් වැදැරුම් කරුණින් ඡන්‍දයෙන් අගතියට යන්නේ බොහෝ දෙනාට අහිත පිණිස බොහෝ දෙනාට නො සුව පිණිස බොහෝ දෙනාට අනර්‍ත්‍ථ පිණිස දෙවි මිනිසුන්ට අහිත පිණිස දුක් පිණිස පිළිපන්නේ වෙයි. මේ අටළොස් කරුණින් ඡන්‍දයෙන් අගතියට යන්නේ සාරාදැමූ කුසල් මුල් ඇති වැ නසන ලද තමා පරිහරණය කෙරෙයි. (හේ) වරද සහිත වූයේ ද වෙයි. නුවණැත්තන් විසින් චෝදනා කටයුතු ද වෙයි. බොහෝ අකුසල් ද රැස් කෙරෙයි. ඡන්‍දයෙන් අගතියට යන්නේ මෙසේ ඡන්‍දයෙන් අගතියට යේ."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "380"
+   ],
+   "likeness": [
+    0.99
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "380",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Na dosāgati gantabbā⟧ti dosāgatiṃ gacchanto kathaṃ dosāgatiṃ gacchati? Idhekacco anatthaṃ me acarīti āghātaṃ bandhati, anatthaṃ me caratīti āghātaṃ bandhati, anatthaṃ me carissatīti āghātaṃ bandhati, piyassa me manāpassa anatthaṃ acari… anatthaṃ carati… anatthaṃ carissatīti āghātaṃ bandhati, appiyassa me amanāpassa atthaṃ acari… atthaṃ carati… atthaṃ carissatīti āghātaṃ bandhati. Imehi navahi āghātavatthūhi āghāto paṭighāto kuddho kodhābhibhūto adhammaṃ dhammoti dīpeti, dhammaṃ adhammoti dīpeti…pe… duṭṭhullaṃ āpattiṃ aduṭṭhullā āpattīti dīpeti, aduṭṭhullaṃ āpattiṃ duṭṭhullā āpattīti dīpeti. Imehi aṭṭhārasahi vatthūhi dosāgatiṃ gacchanto bahujanāhitāya paṭipanno hoti bahujanāsukhāya bahuno janassa anatthāya ahitāya dukkhāya devamanussānaṃ. Imehi aṭṭhārasahi vatthūhi dosāgatiṃ gacchanto khataṃ upahataṃ attānaṃ pariharati, sāvajjo ca hoti sānuvajjo ca viññūnaṃ bahuñca apuññaṃ pasavati. Dosāgatiṃ gacchanto evaṃ dosāgatiṃ gacchati."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "13",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "13. න දොසාගති ගන්තබ්බාති : දොසාගතිං ගච්ඡන්තො කථං දොසාගතිං ගච්ඡති : ඉධෙකච්චො අනත්ථං මෙ අචරීති ආඝාතං බන්ධති, අනත්ථං මෙ චරතීති ආඝාතං බන්ධති, අනත්ථං මෙ චරිස්සතීති ආඝාතං බන්ධති, පියස්ස මෙ මනාපස්ස අනත්ථං අචරි, අනත්ථං චරති, අනත්ථං චරිස්සතීති ආඝාතං බන්ධති, අප්පියස්ස මෙ අමනාපස්ස අත්ථං අචරි, අත්ථං චරති, අත්ථං චරිස්සතීති ආඝාතං බන්ධති. ඉමෙහි නවහි ආඝාතවත්ථූහි ආඝාතිතො පටිඝාතිතො{2} කුද්ධො කොධාභිභූතො අධම්මං ධම්මොති දීපෙති, ධම්මං අධම්මොති දීපෙති -පෙ- දුට්ඨුල්ලං ආපත්තිං අදුට්ඨුල්ලා ආපත්තීති දීපෙති, අදුට්ඨුල්ලං ආපත්තිං දුට්ඨුල්ලා ආපත්තීති දීපෙති. ඉමෙහි අට්ඨාරසහි වත්ථූහි දොසාගතිං ගච්ඡන්තො බහුජනඅහිතාය පටිපන්නො හොති බහුජනඅසුඛාය බහුනො ජනස්ස අනත්ථාය අහිතාය දුක්ඛාය දෙවමනුස්සානං, ඉමෙහි අට්ඨාරසහි වත්ථූහි දොසාගතිං ගච්ඡන්තො ඛතං උපහතං අත්තානං පරිහරති, සාවජ්ජො ච හොති සානුවජ්ජො ච විඤ්ඤූනං, බහුඤ්ච අපුඤ්ඤං පසවති, දොසාගතිං ගච්ඡන්තො එවං දොසාගතිං ගච්ඡති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "13. “න දෝසාගති ගත්තබ්බා” යනු: ද්වේෂයෙන් අගතියට යන්නේ කෙසේ ද්වේෂයෙන් අගතියට යේ ද යත්: මේ ශාසනයෙහි ඇතැම් මහණෙක් මට (පෙරැ) අවැඩ කෙළේ යැයි වෛර බඳී ද, මට (දැන්) අවැඩ කෙරේ යැයි වෛර බඳී ද, මට (මතු) අවැඩ කරන්නේ යැ යි වෛර බඳී ද, මාගේ ප්‍රිය මනාපයාහට අවැඩ කෙළේ යැ අවැඩ කෙරෙයි අවැඩ කරන්නේ යැ යි වෛර බඳී ද, මාගේ අප්‍රිය අමනාපයාහට වැඩකෙළේ යැ වැඩ කරයි වැඩ කරන්නේ යැයි වෛර බඳී ද, මේ නව ආඝාත වස්තූන් ගෙන් පහරණ ලද්දේ පුන පුනා පහරණ ලද්දේ කිපියේ ක්‍රෝධයෙන් මඩනා ලද්දේ අධර්‍මය ධර්‍ම යැ යි දක්වා ද ධර්‍මය අධර්‍ම යැයි දක්වා ද ... තුළුල් ඇවැත නො තුළුල් ඇවැතැ යි දක්වා ද නො තුළුල් ඇවැත තුළුල් ඇවැතැ යි දක්වා ද, මේ අටළොස් කරුණෙන් ද්වේෂයෙන් අගතියට යන්නේ බොහෝ දෙනාට අහිත පිණිස බොහෝ දෙනාට නො සුව පිණිස බොහෝ දෙනාට අනර්‍ත්‍ථ පිණිස දෙවි මිනිසුන්ට අහිත පිණිස දුක් පිණිස පිළිපන්නේ වෙයි. මේ අටළොස් කරුණෙන් ද්වේෂයෙන් අගතියට යන්නේ සාරාදැමූ කුසල්මුල් ඇති වැ නසන ලද තමා පරිහරණය කෙරෙයි. (හේ) වරද සහිත වූයේ ද වෙයි. නුවණැත්තන් විසින් චෝදනා කටයුතු ද වෙයි. බොහෝ අකුසල් ද රැස් කෙරෙයි. ද්වේෂයෙන් අගතියට යන්නේ මෙසේ ද්වේෂයෙන් අගතියට යේ."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "381"
+   ],
+   "likeness": [
+    0.99
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "381",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Na mohāgati gantabbā⟧ti mohāgatiṃ gacchanto kathaṃ mohāgatiṃ gacchati? Ratto rāgavasena gacchati, duṭṭho dosavasena gacchati, mūḷho mohavasena gacchati, parāmaṭṭho diṭṭhivasena gacchati, mūḷho saṃmūḷho mohābhibhūto adhammaṃ dhammoti dīpeti, dhammaṃ adhammoti dīpeti…pe… duṭṭhullaṃ āpattiṃ aduṭṭhullā āpattīti dīpeti, aduṭṭhullaṃ āpattiṃ duṭṭhullā āpattīti dīpeti. Imehi aṭṭhārasahi vatthūhi mohāgatiṃ gacchanto bahujanāhitāya paṭipanno hoti bahujanāsukhāya bahuno janassa anatthāya ahitāya dukkhāya devamanussānaṃ. Imehi aṭṭhārasahi vatthūhi mohāgatiṃ gacchanto khataṃ upahataṃ attānaṃ pariharati, sāvajjo ca hoti sānuvajjo ca viññūnaṃ, bahuñca apuññaṃ pasavati. Mohāgatiṃ gacchanto evaṃ mohāgatiṃ gacchati."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "14",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "14. න මොහාගති ගන්තබ්බාති : මොහාගතිං ගච්ඡන්තො කථං මොහාගතිං ගච්ඡති : රත්තො රාගවසෙන ගච්ඡති, දුට්ඨො දොසවසෙන ගච්ඡති, මූළ්හො මොහවසෙන ගච්ඡති, පරාමට්ඨො දිට්ඨිවසෙන ගච්ඡති, මූළ්හො සම්මූළ්හො මොහාභිභූතො අධම්මං ධම්මොති දීපෙති, ධම්මං අධම්මොති දීපෙති, -පෙ- දුට්ඨුල්ලං ආපත්තිං අදුට්ඨුල්ලා ආපත්තීති දීපෙති, අදුට්ඨුල්ලං ආපත්තිං දුට්ඨුල්ලා ආපත්තීති දීපෙති. ඉමෙහි අට්ඨාරසහි වත්ථූහි මොහාගතිං ගච්ඡන්තො බහුජනඅහිතාය පටිපන්නො හොති බහුජනඅසුඛාය බහුනො ජනස්ස අනත්ථාය අහිතාය දුක්ඛාය දෙවමනුස්සානං, ඉමෙහි අට්ඨාරසහි වත්ථූහි මොහාගතිං ගච්ඡන්තො ඛතං උපහතං අත්තානං පරිහරති, සාවජ්ජො ච හොති සානුවජ්ජො ච විඤ්ඤූනං, බහුඤ්ච අපුඤ්ඤං පසවති. මොහාගතිං ගච්ඡන්තො එවං මොහාගතිං ගච්ඡති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "14. “න මෝහාගති ගත්තබ්බා” යනු: මෝහයෙන් අගතියට යන්නේ කෙසේ මෝහයෙන් අගතියට යේ ද යත්: සංරක්ත වූයේ රාගවශයෙන් මෝහාගතියට යෙයි. දුෂ්ට වූයේ ද්වේෂවශයෙන් මෝහාගතියට යෙයි. මුළා වූයේ මොහවශයෙන් මෝහාගතියට යෙයි. පරාමෘෂ්ට වූයේ දෘෂ්ටිවශයෙන් මෝහාගතියට යෙයි. මුළා වූයේ අතිශයින් මුළා වූයේ මෝහයෙන් මඬනාලද්දේ අධර්‍මය ධර්‍ම යැ යි දක්වා ද, ධර්‍මය අධර්‍ම යැ යි දක්වා ද, ... තුළුල් ඇවැත නො තුළුල් ඇවැතැ යි දක්වා ද, නො තුළුල් ඇවැත තුළුල් ඇවැතැ යි දක්වා ද, මේ අටළොස් කරුණෙන් මෝහයෙන් අගතියට යන්නේ බොහෝ දෙනාට අහිත පිණිස බොහෝ දෙනාට නො සුව පිණිස බොහෝ දෙනාට අනර්‍ත්‍ථ පිණිස දෙවිමිනිසුන්ට අහිත පිණිස දුක් පිණිස පිළිපන්නේ වෙයි. මේ අටළොස් කරුණෙන් මෝහයෙන් අගතියට යන්නේ සාරාදැමූ කුසල්මුල් ඇති නසන ලද තමා පරිහරණය කෙරෙයි. (හේ) වරද සහිත වූයේ ද වෙයි. නුවණැත්තන් විසින් චෝදනා කටයුතු වෙයි. බොහෝ අකුසල් ද රැස් කෙරෙයි. මෝහයෙන් අගතියට යන්නේ මෙසේ මෝහයෙන් අගතියට යේ."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "382"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "382",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Na bhayāgati gantabbā⟧ti bhayāgatiṃ gacchanto kathaṃ bhayāgatiṃ gacchati? Idhekacco – ‘‘ayaṃ visamanissito vā gahananissito vā balavanissito vā kakkhaḷo pharuso jīvitantarāyaṃ vā brahmacariyantarāyaṃ vā karissatī’’ti, tassa bhayā bhīto adhammaṃ dhammoti dīpeti, dhammaṃ adhammoti dīpeti, avinayaṃ vinayoti dīpeti, vinayaṃ avinayoti dīpeti, abhāsitaṃ alapitaṃ tathāgatena bhāsitaṃ lapitaṃ tathāgatenāti dīpeti, bhāsitaṃ lapitaṃ tathāgatena abhāsitaṃ alapitaṃ tathāgatenāti dīpeti, anāciṇṇaṃ tathāgatena āciṇṇaṃ tathāgatenāti dīpeti, āciṇṇaṃ tathāgatena anāciṇṇaṃ tathāgatenāti dīpeti, apaññattaṃ tathāgatena paññattaṃ tathāgatenāti dīpeti, paññattaṃ tathāgatena apaññattaṃ tathāgatenāti dīpeti, anāpattiṃ āpattīti dīpeti, āpattiṃ anāpattīti dīpeti, lahukaṃ āpattiṃ garukā āpattīti dīpeti, garukaṃ āpattiṃ lahukā āpattīti dīpeti, sāvasesaṃ āpattiṃ anavasesā āpattīti dīpeti, anavasesaṃ āpattiṃ sāvasesā āpattīti dīpeti, duṭṭhullaṃ āpattiṃ aduṭṭhullā āpattīti dīpeti, aduṭṭhullaṃ āpattiṃ duṭṭhullā āpattīti dīpeti. Imehi aṭṭhārasahi vatthūhi bhayāgatiṃ gacchanto bahujanāhitāya paṭipanno hoti bahujanāsukhāya bahuno janassa anatthāya ahitāya dukkhāya devamanussānaṃ. Imehi aṭṭhārasahi vatthūhi bhayāgatiṃ gacchanto khataṃ upahataṃ attānaṃ pariharati, sāvajjo ca hoti sānuvajjo ca viññūnaṃ, bahuñca apuññaṃ pasavati. Bhayāgatiṃ gacchanto evaṃ bhayāgatiṃ gacchati."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Chandā dosā bhayā mohā, yo dhammaṃ ativattati;"
+       ],
+       [
+        "gathalast",
+        "Nihīyati tassa yaso, kāḷapakkheva candimāti."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "15",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "15. න භයාගති ගන්තබ්බාති භයාගතිං ගච්ඡන්තො කථං භයාගතිං ගච්ඡති : ඉධෙකච්චො “අයං විසමනිස්සිතො වා ගහනනිස්සිතො වා බලවනිස්සිතො වා කක්ඛළො ඵරුසො ජීවිතන්තරායං වා බ්රහ්මචරියන්තරායං වා කරිස්සතීති තස්ස භයා භීතො අධම්මං ධම්මොති දීපෙති, ධම්මං අධම්මොති දීපෙති, අවිනයං විනයොති දීපෙති, විනයං අවිනයොති දීපෙති, අභාසිතං අලපිතං තථාගතෙන භාසිතං ලපිතං තථාගතෙනාති දීපෙති, භාසිතං ලපිතං තථාගතෙන අභාසිතං අලපිතං තථාගතෙනාති දීපෙති, අනාචිණ්ණං තථාගතෙන ආචිණ්ණං තථාගතෙනාති දීපෙති, ආචිණ්ණං තථාගතෙන අනාචිණ්ණං තථාගතෙනාති දීපෙති, අපඤ්ඤත්තං තථාගතෙන පඤ්ඤත්තං තථාගතෙනාති දීපෙති, පඤ්ඤත්තං තථාගතෙන අපඤ්ඤත්තං තථාගතෙනාති දීපෙති, අනාපත්තිං ආපත්තීති දීපෙති, ආපත්තිං අනාපත්තීති දීපෙති, ලහුකං ආපත්තිං ගරුකා ආපත්තීති දීපෙති, ගරුකං ආපත්තිං ලහුකා ආපත්තීති දීපෙති, සාවසෙසං ආපත්තිං අනවසෙසා ආපත්තීති දීපෙති, අනවසෙසං ආපත්තිං සාවසෙසා ආපත්තීති දීපෙති, දුට්ඨුල්ලං ආපත්තිං අදුට්ඨුල්ලා ආපත්තීති දීපෙති, අදුට්ඨුල්ලං ආපත්තිං දුට්ඨුල්ලා ආපත්තීති දීපෙති. ඉමෙහි අට්ඨාරසහි වත්ථූහි භයාගතිං ගච්ඡන්තො බහුජන අහිතාය පටිපන්නො හොති බහුජනඅසුඛාය බහුනො ජනස්ස අනත්ථාය අහිතාය දුක්ඛාය දෙවමනුස්සානං, ඉමෙහි අට්ඨාරසහි වත්ථූහි භයාගතිං ගච්ඡන්තො ඛතං උපහතං අත්තානං පරිහරති සාවජ්ජො ච හොති සානුවජ්ජො ච විඤ්ඤූනං බහුඤ්ච අපුඤ්ඤං පසවති. භයාගතිං ගච්ඡන්තො එවං භයාගතිං ගච්ඡති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "15. “න භයාගති ගත්තබ්බා” යනු: බියෙන් අගතියට යන්නේ කෙසේ බියෙන් අගතියට යේ ද යත්: මෙ සස්නෙහි ඇතැම් මහණෙක් මේ තෙමේ විෂම වූ කාය කර්‍මාදියෙන් යුක්ත යැ යි හෝ (අන්තග්‍රාහික මිථ්‍යා දෘෂ්ටි සඞ්ඛ්‍යාත) ගහණයන් ඇසුරු කරණ ලදැ යි හෝ බලවතුන් ඇසුරුකරණ ලදැ යි හෝ කර්‍කශ රළු වූයේ ජීවිතයට උවදුරක් හෝ බඹසරට උවදුරක් හෝ කරන්නේ යැ යි හෝ ඔහු කෙරෙන් බියපත් වූයේ අධර්‍මය ධර්‍ම යැ යි දක්වා ද, ධර්‍මය අධර්‍ම යැ යි දක්වා ද, අවිනය විනයැ යි දක්වා ද, විනය අවිනයැ යි දක්වා ද, තථාගතයන් විසින් නො වදාරණ ලද්ද ප්‍රකාශ නො කරණ ලද්ද තථාගතයන් විසින් වදාරණ ලදැ යි ප්‍රකාශ කරණ ලදැ යි දක්වා ද, තථාගතයන් විසින් වදාරණ ලද්ද ප්‍රකාශ කරණ ලද්ද තථාගතයන් විසින් නො වදාරණ ලදැ යි ප්‍රකාශ නො කරණ ලදැ යි දක්වා ද, තථාගතයන් විසින් පුරුදු නො කරණ ලද්ද තථාගතයන් විසින් පුරුදු කරණ ලදැ යි දක්වාද, තථාගතයන් විසින් පුරුදු කරණ ලද්ද තථාගතයන් විසින් පුරුදු නො කරණ ලදැ යි දක්වා ද, තථාගතයන් විසින් නො පණවන ලද්ද තථාගතයන් විසින් පණවන ලදැ යි දක්වා ද, තථාගතයන් විසින් පණවන ලද්ද තථාගතයන් විසින් නො පණවන ලදැ යි දක්වා ද, නො ඇවැත ඇවැතැයි දක්වා ද, ඇවැත නොඇවැතැ යි දක්වා ද, ලුහු ඇවැත ගරු ඇවැතැ යි දක්වා ද, ගරු ඇවැත ලුහු ඇවැතැයි දක්වා ද, සාවසේස ඇවැත අනවසේස ඇවැතැ යි දක්වා ද, අනවසේස ඇවැත සාවසේස ඇවැතැ යි දක්වා ද, තුළුල් ඇවැත නො තුළුල් ඇවැතැ යි දක්වා ද, නො තුළුල් ඇවැත තුළුල් ඇවැතැ යි දක්වා ද, මේ අටළොස් කරුණෙන් බියෙන් අගතියට යන්නේ බොහෝ දෙනාට අහිත පිණිස බොහෝ දෙනාට නො සුව පිණිස බොහෝ දෙනාට අනර්‍ත්‍ථ පිණිස දෙවිමිනිසුන්ට අහිත පිණිස දුක් පිණිස පිළිපන්නේ වෙයි. මේ අටළොස් කරුණෙන් බියෙන් අගතියට යන්නේ සාරා දැමූ කුසල්මුල් ඇති වැ නසන ලදැ තමා පරිහරණය කෙරෙයි. වරද සහිත වූයේ ද වෙයි. නුවණැත්තන් විසින් චෝදනා කටයුතු ද වෙයි. බොහෝ අකුසල් ද රැස් කෙරෙයි. බියෙන් අගතියට යන්නේ මෙසේ බියෙන් අගතියට යේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "16",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "16. ඡන්දා දොසා භයා මොහා යො ධම්මං අතිවත්තති,\nනිහීයති තස්ස යසො කාළපක්ඛෙව චන්දිමාති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "16. යමෙක් ඡන්‍දයෙන් හෝ ද්වේෂයෙන් හෝ බියෙන් හෝ මෝහයෙන් හෝ ධර්‍මය ඉක්මවා ද, ඔහුගේ කීර්තිය කෘෂ්ණපක්‍ෂයෙහි චන්‍ද්‍රයා මෙන් වෙසෙසින් පිරිහේ."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "383"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "383",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Kathaṃ⟧ ⟦na chandāgatiṃ gacchati⟧? Adhammaṃ adhammoti dīpento na chandāgatiṃ gacchati, dhammaṃ dhammoti dīpento na chandāgatiṃ gacchati, avinayaṃ avinayoti dīpento na chandāgatiṃ gacchati, vinayaṃ vinayoti dīpento na chandāgatiṃ gacchati, abhāsitaṃ alapitaṃ tathāgatena abhāsitaṃ alapitaṃ tathāgatenāti dīpento na chandāgatiṃ gacchati, bhāsitaṃ lapitaṃ tathāgatena bhāsitaṃ lapitaṃ tathāgatenāti dīpento na chandāgatiṃ gacchati, anāciṇṇaṃ tathāgatena anāciṇṇaṃ tathāgatenāti dīpento na chandāgatiṃ gacchati, āciṇṇaṃ tathāgatena āciṇṇaṃ tathāgatenāti dīpento na chandāgatiṃ gacchati, apaññattaṃ tathāgatena apaññattaṃ tathāgatenāti dīpento na chandāgatiṃ gacchati, paññattaṃ tathāgatena paññattaṃ tathāgatenāti dīpento na chandāgatiṃ gacchati, anāpattiṃ anāpattīti dīpento na chandāgatiṃ gacchati, āpattiṃ āpattīti dīpento na chandāgatiṃ gacchati, lahukaṃ āpattiṃ lahukā āpattīti dīpento na chandāgatiṃ gacchati, garukaṃ āpattiṃ garukā āpattīti dīpento na chandāgatiṃ gacchati, sāvasesaṃ āpattiṃ sāvasesā āpattīti dīpento na chandāgatiṃ gacchati, anavasesaṃ āpattiṃ anavasesā āpattīti dīpento na chandāgatiṃ gacchati, duṭṭhullaṃ āpattiṃ duṭṭhullā āpattīti dīpento na chandāgatiṃ gacchati, aduṭṭhullaṃ āpattiṃ aduṭṭhullā āpattīti dīpento na chandāgatiṃ gacchati. Evaṃ na chandāgatiṃ gacchati."
+       ]
+      ]
+     ],
+     "pts": [
+      "5.0169"
+     ],
+     "title": "3. Agatiagamanaṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "17",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "17. කථං න ඡන්දාගතිං ගච්ඡති : අධම්මං අධම්මොති දීපෙන්තො න ඡන්දාගතිං ගච්ඡති, ධම්මං ධම්මොති දීපෙන්තො න ඡන්දාගතිං ගච්ඡති, අවිනයං අවිනයොති දීපෙන්තො න ඡන්දාගතිං ගච්ඡති, විනයං විනයොති දීපෙන්තො න ඡන්දාගතිං ගච්ඡති, අභාසිතං අලපිතං තථාගතෙන අභාසිතං අලපිතං තථාගතෙනාති දීපෙන්තො න ඡන්දාගතිං ගච්ඡති, භාසිතං ලපිතං තථාගතෙන භාසිතං ලපිතං තථාගතෙනාති දීපෙන්තො න ඡන්දාගතිං ගච්ඡති,"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "17. කෙසේ නම් ඡන්‍දයෙන් අගතියට නො යේ ද යත්: අධර්‍මය අධර්‍ම යැ යි දක්වන්නේ ඡන්‍දයෙන් අගතියට නො යෙයි. ධර්‍මය ධර්‍ම යැයි දක්වන්නේ ඡන්‍දයෙන් අගතියට නො යෙයි. අවිනය අවිනය යැයි දක්වන්නේ ඡන්‍දයෙන් අගතියට නො යෙයි. විනය විනය යැ යි දක්වන්නේ ඡන්‍දයෙන් අගතියට නො යෙයි. තථාගතයන් විසින් නො වදාරණ ලද්ද ප්‍රකාශ නො කරණලද්ද තථාගතයන් විසින් නො වදාරණ ලදැ යි ප්‍රකාශ නො කරණලදැ යි දක්වන්නේ ඡන්‍දයෙන් අගතියට නො යෙයි. තථාගතයන් විසින් වදාරණ ලද්ද ප්‍රකාශ කරණ ලද්ද තථාගතයන් විසින් වදාරණලදැ යි ප්‍රකාශ කරණලදැ යි දක්වන්නේ ඡන්‍දයෙන් අගතියට නො යෙයි. තථාගතයන් විසින් නො පුරුදු කරණ ලද්ද තථාගතයන් විසින් නො පුරුදු කරණලදැ යි දක්වන්නේ ඡන්‍දයෙන් අගතියට නො යෙයි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "අනාචිණ්ණං තථාගතෙන අනාචිණ්ණං තථාගතෙනාති දීපෙන්තො න ඡන්දාගතිං ගච්ඡති, ආචිණ්ණං තථාගතෙන ආචිණ්ණං තථාගතෙනාති දීපෙන්තො න ඡන්දාගතිං ගච්ඡති, අපඤ්ඤත්තං තථාගතෙන අපඤ්ඤත්තං තථාගතෙනාති දීපෙන්තො න ඡන්දාගතිං ගච්ඡති, පඤ්ඤත්තං තථාගතෙන පඤ්ඤත්තං තථාගතෙනාති දීපෙන්තො න ඡන්දාගතිං ගච්ඡති, අනාපත්තිං අනාපත්තීති දීපෙන්තො න ඡන්දාගතිං ගච්ඡති, ආපත්තිං ආපත්තීති දීපෙන්තො න ඡන්දාගතිං ගච්ඡති, ලහුකං ආපත්තිං ලහුකා ආපත්තීති දීපෙන්තො න ඡන්දාගතිං ගච්ඡති, ගරුකං ආපත්තිං ගරුකා ආපත්තීති දීපෙන්තො න ඡන්දාගතිං ගච්ඡති, සාවසෙසං ආපත්තිං සාවසෙසා ආපත්තීති දීපෙන්තො න ඡන්දාගතිං ගච්ඡති, අනවසෙසං ආපත්තිං අනවසෙසා ආපත්තීති දීපෙන්තො න ඡන්දාගතිං ගච්ඡති, දුට්ඨුල්ලං ආපත්තිං දුට්ඨුල්ලා ආපත්තීති දීපෙන්තො න ඡන්දාගතිං ගච්ඡති, අදුට්ඨුල්ලං ආපත්තිං අදුට්ඨුල්ලා ආපත්තීති දීපෙන්තො න ඡන්දාගතිං ගච්ඡති. එවං න ඡන්දාගතිං ගච්ඡති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "තථාගතයන් විසින් පුරුදු කරණලද්ද තථාගතයන් විසින් පුරුදු කරණලදැයි දක්වන්නේ ඡන්‍දයෙන් අගතියට නො යෙයි. තථාගතයන් විසින් නො පණවන ලද්ද තථාගතයන් විසින් නො පණවන ලදැ යි දක්වන්නේ ඡන්‍දයෙන් අගතියට නො යෙයි. තථාගතයන් විසින් පණවනලද්ද තථාගතයන් විසින් පණවනලදැයි දක්වන්නේ ඡන්‍දයෙන් අගතියට නො යෙයි. අනාපත්තිය අනාපත්ති යැ යි දක්වන්නේ ඡන්‍දයෙන් අගතියට නොයෙයි. ඇවැත ඇවැතැ යි දක්වන්නේ ඡන්‍දයෙන් අගතියට නො යෙයි. ලුහු ඇවැත ලුහු ඇවැතැයි දක්වන්නේ ඡන්‍දයෙන් අගතියට නො යෙයි. ගරු ඇවැත ගරු ඇවැතැ යි දක්වන්නේ ඡන්‍දයෙන් අගතියට නො යෙයි. සාවසේස ඇවැත සාවසේස ඇවැතැ යි දක්වන්නේ ඡන්‍දයෙන් අගතියට නො යෙයි. අනවසේස ඇවැත අනවසේස ඇවැතැ යි දක්වන්නේ ඡන්‍දයෙන් අගතියට නො යෙයි. තුළුල් ඇවැත තුළුල් ඇවැතැ යි දක්වන්නේ ඡන්‍දයෙන් අගතියට නො යෙයි. නො තුළුල් ඇවැත නො තුළුල් ඇවැතැ යි දක්වන්නේ ඡන්‍දයෙන් අගතියට නො යෙයි. මෙසේ ඡන්‍දයෙන් අගතියට නො යේ."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "384"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "384",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Kathaṃ na dosāgatiṃ gacchati⟧? Adhammaṃ adhammoti dīpento na dosāgatiṃ gacchati, dhammaṃ dhammoti dīpento na dosāgatiṃ gacchati…pe… duṭṭhullaṃ āpattiṃ duṭṭhullā āpattīti dīpento na dosāgatiṃ gacchati, aduṭṭhullaṃ āpattiṃ aduṭṭhullā āpattīti dīpento na dosāgatiṃ gacchati. Evaṃ na dosāgatiṃ gacchati."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "18",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "18. කථං න දොසාගතිං ගච්ඡති : අධම්මං අධම්මොති දීපෙන්තො න දොසාගතිං ගච්ඡති, ධම්මං ධම්මොති දීපෙන්තො න දොසාගතිං ගච්ඡති -පෙ- දුට්ඨුල්ලං ආපත්තිං දුට්ඨුල්ලා ආපත්තීති දීපෙන්තො න දොසාගතිං ගච්ඡති, අදුට්ඨුල්ලං ආපත්තිං අදුට්ඨුල්ලා ආපත්තීති දීපෙන්තො න දොසාගතිං ගච්ඡති. එවං න දොසාගතිං ගච්ඡති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "18. කෙසේ නම් ද්වේෂයෙන් අගතියට නො යේ ද යත්: අධර්‍මය අධර්‍ම යැ යි දක්වන්නේ ද්වේෂයෙන් අගතියට නො යෙයි. ධර්‍මය ධර්‍ම යැයි දක්වන්නේ ද්වේෂයෙන් අගතියට නො යෙයි. ... තුළුල් ඇවැත තුළුල් ඇවැතැ යි දක්වන්නේ ද්වේෂයෙන් අගතියට නො යෙයි. නො තුළුල් ඇවැත නො තුළුල් ඇවැතැ යි දක්වන්නේ ද්වේෂයෙන් අගතියට නො යෙයි. මෙසේ ද්වේෂයෙන් අගතියට නො යේ."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "385"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "385",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Kathaṃ na mohāgatiṃ gacchati⟧? Adhammaṃ adhammoti dīpento na mohāgatiṃ gacchati, dhammaṃ dhammoti dīpento na mohāgatiṃ gacchati…pe… duṭṭhullaṃ āpattiṃ duṭṭhullā āpattīti dīpento na mohāgatiṃ gacchati, aduṭṭhullaṃ āpattiṃ aduṭṭhullā āpattīti dīpento na mohāgatiṃ gacchati. Evaṃ na mohāgatiṃ gacchati."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "19",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "19. කථං න මොහාගතිං ගච්ඡති : අධම්මං අධම්මොති දීපෙන්තො න මොහාගතිං ගච්ඡති, ධම්මං ධම්මොති දීපෙන්තො න මොහාගතිං ගච්ඡති -පෙ- දුට්ඨුල්ලං ආපත්තිං දුට්ඨුල්ලා ආපත්තීති දීපෙන්තො න මොහාගතිං ගච්ඡති, අදුට්ඨුල්ලං ආපත්තිං අදුට්ඨුල්ලා ආපත්තීති දීපෙන්තො න මොහාගතිං ගච්ඡති. එවං න මොහාගතිං ගච්ඡති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "19. කෙසේ නම් මෝහයෙන් අගතියට නො යේ ද යත්: අධර්‍මය අධර්‍ම යැ යි දක්වන්නේ මෝහයෙන් අගතියට නො යෙයි. ධර්‍මය ධර්‍මය යි දක්වන්නේ මෝහයෙන් අගතියට නො යෙයි. ... තුළුල් ඇවැත තුළුල් ඇවැතැ යි දක්වන්නේ මෝහයෙන් අගතියට නො යෙයි. නො තුළුල් ඇවැත නො තුළුල් ඇවැතැ යි දක්වන්නේ මෝහයෙන් අගතියට නො යෙයි. මෙසේ මෝහයෙන් අගතියට නො යේ."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "386"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "386",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Kathaṃ na bhayāgatiṃ gacchati⟧? Adhammaṃ adhammoti dīpento na bhayāgatiṃ gacchati, dhammaṃ dhammoti dīpento na bhayāgatiṃ gacchati, avinayaṃ avinayoti dīpento na bhayāgatiṃ gacchati, vinayaṃ vinayoti dīpento na bhayāgatiṃ gacchati, abhāsitaṃ alapitaṃ tathāgatena abhāsitaṃ alapitaṃ tathāgatenāti dīpento na bhayāgatiṃ gacchati, bhāsitaṃ lapitaṃ tathāgatena bhāsitaṃ lapitaṃ tathāgatenāti dīpento na bhayāgatiṃ gacchati, anāciṇṇaṃ tathāgatena anāciṇṇaṃ tathāgatenāti dīpento na bhayāgatiṃ gacchati, āciṇṇaṃ tathāgatena āciṇṇaṃ tathāgatenāti dīpento na bhayāgatiṃ gacchati, apaññattaṃ tathāgatena apaññattaṃ tathāgatenāti dīpento na bhayāgatiṃ gacchati, paññattaṃ tathāgatena paññattaṃ tathāgatenāti dīpento na bhayāgatiṃ gacchati, anāpattiṃ anāpattīti dīpento na bhayāgatiṃ gacchati, āpattiṃ āpattīti dīpento na bhayāgatiṃ gacchati, lahukaṃ āpattiṃ lahukā āpattīti dīpento na bhayāgatiṃ gacchati, garukaṃ āpattiṃ garukā āpattīti dīpento na bhayāgatiṃ gacchati, sāvasesaṃ āpattiṃ sāvasesā āpattīti dīpento na bhayāgatiṃ gacchati, anavasesaṃ āpattiṃ anavasesā āpattīti dīpento na bhayāgatiṃ gacchati, duṭṭhullaṃ āpattiṃ duṭṭhullā āpattīti dīpento na bhayāgatiṃ gacchati, aduṭṭhullaṃ āpattiṃ aduṭṭhullā āpattīti dīpento na bhayāgatiṃ gacchati. Evaṃ na bhayāgatiṃ gacchati."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Chandā dosā bhayā mohā, yo dhammaṃ nātivattati;"
+       ],
+       [
+        "gathalast",
+        "Āpūrati tassa yaso, sukkapakkheva candimāti."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "20",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "20. කථං න භයාගතිං ගච්ඡති : අධම්මං අධම්මොති දීපෙන්තො න භයාගතිං ගච්ඡති, ධම්මං ධම්මොති දීපෙන්තො න භයාගතිං ගච්ඡති, අවිනයං අවිනයොති දීපෙන්තො න භයාගතිං ගච්ඡති, විනයං විනයොති දීපෙන්තො න භයාගතිං ගච්ඡති, අභාසිතං අලපිතං තථාගතෙන අභාසිතං අලපිතං තථාගතෙනාති දීපෙන්තො න භයාගතිං ගච්ඡති, භාසිතං ලපිතං තථාගතෙන භාසිතං ලපිතං තථාගතෙනාති දීපෙන්තො න භයාගතිං ගච්ඡති, අනාචිණ්ණං තථාගතෙන අනාචිණ්ණං තථාගතෙනාති දීපෙන්තො න භයාගතිං ගච්ඡති, ආචිණ්ණං තථාගතෙන ආචිණ්ණං තථාගතෙනාති දීපෙන්තො න භයාගතිං ගච්ඡති, අපඤ්ඤත්තං තථාගතෙන අපඤ්ඤත්තං තථාගතෙනාති දීපෙන්තො න භයාගතිං ගච්ඡති, පඤ්ඤත්තං තථාගතෙන පඤ්ඤත්තං තථාගතෙනාති දීපෙන්තො න භයාගතිං ගච්ඡති, අනාපත්තිං අනාපත්තීති දීපෙන්තො න භයාගතිං ගච්ඡති, ආපත්තිං ආපත්තීති දීපෙන්තො න භයාගතිං ගච්ඡති, ලහුකං ආපත්තිං ලහුකා ආපත්තීති දීපෙන්තො න භයාගතිං ගච්ඡති, ගරුකං ආපත්තිං ගරුකා ආපත්තීති දීපෙන්තො න භයාගතිං ගච්ඡති,"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "20. කෙසේ නම් බියෙන් අගතියට නො යේ ද යත්: අධර්‍මය අධර්‍ම යැ යි දක්වන්නේ බියෙන් අගතියට නො යෙයි. ධර්‍මය ධර්‍ම යැයි දක්වන්නේ බියෙන් අගතියට නො යෙයි. අවිනය අවිනයැ යි දක්වන්නේ බියෙන් අගතියට නො යෙයි. විනය විනයැ යි දක්වන්නේ බියෙන් අගතියට නො යෙයි. තථාගතයන් විසින් නො වදාරණ ලද්ද ප්‍රකාශ නො කරණ ලද්ද තථාගතයන් විසින් නො වදාරණ ලදැ යි ප්‍රකාශ නො කරණ ලදැ යි දක්වන්නේ බියෙන් අගතියට නො යෙයි. තථාගතයන් විසින් වදාරණ ලද්ද ප්‍රකාශ කරණ ලද්ද තථාගතයන් විසින් වදාරණ ලදැ යි ප්‍රකාශ කරණ ලදැ යි දක්වන්නේ බියෙන් අගතියට නො යෙයි. තථාගතයන් විසින් නො පුරුදු කරණ ලද්ද තථාගතයන් විසින් නො පුරුදු කරණ ලදැ යි දක්වන්නේ බියෙන් අගතියට නො යෙයි. තථාගතයන් විසින් පුරුදු කරණ ලද්ද තථාගතයන් විසින් පුරුදු කරණ ලදැයි දක්වන්නේ බියෙන් අගතියට නොයෙයි. තථාගතයන් විසින් නො පණවන ලද්ද තථාගතයන් විසින් නො පණවන ලදැ යි දක්වන්නේ බියෙන් අගතියට නො යෙයි. තථාගතයන් විසින් පණවන ලද්ද තථාගතයන් විසින් පණවන ලදැ යි දක්වන්නේ බියෙන් අගතියට නො යෙයි. අනාපත්තිය අනාපත්ති යැ යි දක්වන්නේ බියෙන් අගතියට නො යෙයි. ඇවැත ඇවැතැ යි දක්වන්නේ බියෙන් අගතියට නො යෙයි. ලුහු ඇවැත ලුහු ඇවැතැයි දක්වන්නේ බියෙන් අගතියට නො යෙයි. ගුරු ඇවැත ගුරු ඇවැතැ යි දක්වන්නේ බියෙන් අගතියට නො යෙයි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "සාවසෙසං ආපත්තිං සාවසෙසා ආපත්තීති දීපෙන්තො න භයාගතිං ගච්ඡති, අනවසෙසං ආපත්තිං අනවසෙසා ආපත්තීති දීපෙන්තො න භයාගතිං ගච්ඡති, දුට්ඨුල්ලං ආපත්තිං දුට්ඨුල්ලා ආපත්තීති දීපෙන්තො න භයාගතිං ගච්ඡති, අදුට්ඨුල්ලං ආපත්තිං අදුට්ඨුල්ලා ආපත්තීති දීපෙන්තො න භයාගතිං ගච්ඡති. එවං න භයාගතිං ගච්ඡති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "සාවසේස ඇවැත සාවසේස ඇවැතැ යි දක්වන්නේ බියෙන් අගතියට නො යෙයි. අනවසේස ඇවැත අනවසේස ඇවැතැ යි දක්වන්නේ බියෙන් අගතියට නො යෙයි. තුළුල් ඇවැත තුළුල් ඇවැතැ යි දක්වන්නේ බියෙන් අගතියට නො යෙයි. නො තුළුල් ඇවැත නො තුළුල් ඇවැතැ යි දක්වන්නේ බියෙන් අගතියට නො යෙයි. මෙසේ බියෙන් අගතියට නො යේ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "21",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "21. ඡන්දා දොසා භයා මොහා යො ධම්මං නාතිවත්තති,\nආපූරති තස්ස යසො සුක්කපක්ඛෙව චන්දිමාති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "21. යමෙක් තෙමේ ඡන්‍දයෙන් හෝ ද්වේෂයෙන් හෝ බියෙන් හෝ මෝහයෙන් හෝ යුක්තිධර්‍මය නො ඉක්මවා ද, ඔහුගේ කීර්තිය ශුක්ලපක්‍ෂයෙහි චන්‍ද්‍රයා මෙන් ක්‍රමයෙන් පිරෙන්නේ යි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "387"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "387",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Kathaṃ saññāpanīye ṭhāne saññāpeti⟧? Adhammaṃ adhammoti dīpento saññāpanīye ṭhāne saññāpeti, dhammaṃ dhammoti dīpento saññāpanīye ṭhāne saññāpeti…pe… duṭṭhullaṃ āpattiṃ duṭṭhullā āpattīti dīpento saññāpanīye ṭhāne saññāpeti, aduṭṭhullaṃ āpattiṃ aduṭṭhullā āpattīti dīpento saññāpanīye ṭhāne saññāpeti. Evaṃ saññāpanīye ṭhāne saññāpeti."
+       ]
+      ]
+     ],
+     "pts": [],
+     "title": "4. Saññāpanīyādi"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "22",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "22. කථං සඤ්ඤාපනීයෙ ඨානෙ සඤ්ඤාපෙති : අධම්මං අධම්මොති දීපෙන්තො සඤ්ඤාපනීයෙ ඨානෙ සඤ්ඤාපෙති, ධම්මං ධම්මොති දීපෙන්තො සඤ්ඤාපනීයෙ ඨානෙ සඤ්ඤාපෙති -පෙ- දුට්ඨුල්ලං ආපත්තිං දුට්ඨුල්ලා ආපත්තීති දීපෙන්තො සඤ්ඤාපනීයෙ ඨානෙ සඤ්ඤාපෙති, අදුට්ඨුල්ලං ආපත්තිං අදුට්ඨුල්ලා ආපත්තීති දීපෙන්තො සඤ්ඤාපනීයෙ ඨානෙ සඤ්ඤාපෙති, එවං සඤ්ඤාපනීයෙ ඨානෙ සඤ්ඤාපෙති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "22. කිසෙයින් හැඳින්වියයුතු තන්හි හඳුන්වා ද යත්: අධර්‍මය අධර්‍ම යැ යි දක්වන්නේ හැඳින්විය යුතු තන්හි හඳුන්වයි. ධර්‍මය ධර්‍ම යැයි දක්වන්නේ හැඳින්විය යුතු තන්හි හඳුන්වයි. ... තුළුල් ඇවැත තුළුල් ඇවැතැ යි දක්වන්නේ හැඳින්විය යුතු තන්හි හඳුන්වයි. නො තුළුල් ඇවැත නො තුළුල් ඇවැතැ යි දක්වන්නේ හැඳින්විය යුතු තන්හි හඳුන්වයි. මෙසෙයින් හැඳින්විය යුතු තන්හි හඳුන්වයි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "388"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "388",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Kathaṃ nijjhāpanīye ṭhāne nijjhāpeti⟧? Adhammaṃ adhammoti dīpento nijjhāpanīye ṭhāne nijjhāpeti, dhammaṃ dhammoti dīpento nijjhāpanīye ṭhāne nijjhāpeti…pe… duṭṭhullaṃ āpattiṃ duṭṭhullā āpattīti dīpento nijjhāpanīye ṭhāne nijjhāpeti, aduṭṭhullaṃ āpattiṃ aduṭṭhullā āpattīti dīpento nijjhāpanīye ṭhāne nijjhāpeti. Evaṃ nijjhāpanīye ṭhāne nijjhāpeti."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "23",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "23. කථං නිජ්ඣාපනීයෙ ඨානෙ නිජ්ඣාපෙති : අධම්මං අධම්මොති දීපෙන්තො නිජ්ඣාපනීයෙ ඨානෙ නිජ්ඣාපෙති, ධම්මං ධම්මොති දීපෙන්තො නිජ්ඣාපනීයෙ ඨානෙ නිජ්ඣාපෙති, -පෙ- දුට්ඨුල්ලං ආපත්තිං දුට්ඨුල්ලා ආපත්තීති දීපෙන්තො නිජ්ඣාපනීයෙ ඨානෙ නිජ්ඣාපෙති, අදුට්ඨුල්ලං ආපත්තිං අදුට්ඨුල්ලා ආපත්තීති දීපෙන්තො නිජ්ඣාපනීයෙ ඨානෙ නිජ්ඣාපෙති, එවං නිජ්ඣාපනීයෙ ඨානෙ නිජ්ඣාපෙති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "23. කිසෙයින් මෙනෙහිකරවියයුතු තන්හි මෙනෙහි කරවා ද යත්: අධර්‍මය අධර්‍ම යැයි දක්වන්නේ මෙනෙහි කරවියයුතු තන්හි මෙනෙහි කරවයි. ධර්‍මය ධර්‍ම යැ යි දක්වන්නේ මෙනෙහි කරවියයුතු තන්හි මෙනෙහි කරවයි. ... තුළුල් ඇවැත තුළුල් ඇවැතැ යි දක්වන්නේ මෙනෙහි කරවියයුතු තන්හි මෙනෙහි කරවයි. නො තුළුල් ඇවැත නො තුළුල් ඇවැතැ යි දක්වන්නේ මෙනෙහි කරවියයුතු තන්හි මෙනෙහි කරවයි. මෙසෙයින් මෙනෙහි කරවියයුතු තන්හි මෙනෙහි කරවයි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "389"
+   ],
+   "likeness": [
+    0.88
+   ],
+   "edges": [
+    1.0,
+    0.65
+   ],
+   "cst": [
+    {
+     "label": "389",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Kathaṃ pekkhanīye ṭhāne pekkhati⟧? Adhammaṃ adhammoti dīpento pekkhanīye ṭhāne pekkhati, dhammaṃ dhammoti dīpento pekkhanīye ṭhāne pekkhati…pe… duṭṭhullaṃ āpattiṃ duṭṭhullā āpattīti dīpento pekkhanīye ṭhāne pekkhati, aduṭṭhullaṃ āpattiṃ aduṭṭhullā āpattīti dīpento pekkhanīye ṭhāne pekkhati. Evaṃ pekkhanīye ṭhāne pekkhati."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "24",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "24. කථං පෙක්ඛනීයෙ ඨානෙ පෙක්ඛති : අධම්මං අධම්මොති දීපෙන්තො පෙක්ඛනීයෙ ඨානෙ පෙක්ඛති, ධම්මං ධම්මොති දීපෙන්තො, -පෙ- දුට්ඨුල්ලං ආපත්තිං දුට්ඨුල්ලා ආපත්තීති දීපෙන්තො -පෙ- අදුට්ඨුල්ලං ආපත්තිං අදුට්ඨුල්ලා ආපත්තීති දීපෙන්තො -පෙ- එවං පෙක්ඛනීයෙ ඨානෙ පෙක්ඛති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "24. කිසෙයින් දැක්විය යුතු තන්හි දක්වා ද යත්: අධර්‍මය අධර්‍ම යැ යි දක්වන්නේ දැක්වියයුතු තන්හි දක්වයි. ධර්‍මය ධර්‍ම යැ යි දක්වන්නේ දැක්වියයුතු තන්හි දක්වයි. ... තුළුල් ඇවැත තුළුල් ඇවැතැ යි දක්වන්නේ දැක්විය යුතුතන්හි දක්වයි. නො තුළුල් ඇවැත නො තුළුල් ඇවැතැ යි දක්වන්නේ දැක්වියයුතු තන්හි දක්වයි. මෙසෙයින් දැක්විය යුතුතන්හි දක්වයි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "390"
+   ],
+   "likeness": [
+    0.81
+   ],
+   "edges": [
+    1.0,
+    0.7
+   ],
+   "cst": [
+    {
+     "label": "390",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Kathaṃ pasādanīye ṭhāne pasādeti⟧? Adhammaṃ adhammoti dīpento pasādanīye ṭhāne pasādeti, dhammaṃ dhammoti dīpento pasādanīye ṭhāne pasādeti…pe… duṭṭhullaṃ āpattiṃ duṭṭhullā āpattīti dīpento pasādanīye ṭhāne pasādeti, aduṭṭhullaṃ āpattiṃ aduṭṭhullā āpattīti dīpento pasādanīye ṭhāne pasādeti. Evaṃ pasādanīye ṭhāne pasādeti."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "25",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "25. කථං පසාදනීයෙ ඨානෙ පසාදෙති : අධම්මං අධම්මොති දීපෙන්තො පසාදනීයෙ ඨානෙ පසාදෙති, ධම්මං ධම්මොති -පෙ- දුට්ඨුල්ලං ආපත්තිං දුට්ඨුල්ලා ආපත්තීති -පෙ- අදුට්ඨුල්ලං ආපත්තිං අදුට්ඨුල්ලා ආපත්තීති -පෙ- එවං පසාදනීයෙ ඨානෙ පසාදෙති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "25. කිසෙයින් පැහැදවිය යුතු තන්හි පහදවා ද යත්; අධර්‍මය අධර්‍ම යැ යි දක්වන්නේ පැහැදවිය යුතු තන්හි පහදවයි. ධර්‍මය ධර්‍ම යැ යි ... තුළුල් ඇවැත තුළුල් ඇවැතැ යි දක්වන්නේ පැහැදවිය යුතු තන්හි පහදවයි. නො තුළුල් ඇවැත නො තුළුල් ඇවැතැ යි දක්වන්නේ පැහැදවිය යුතු තන්හි පහදවයි. මෙසෙයින් පැහැදවිය යුතු තන්හි පහදවයි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "391"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "391",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Kathaṃ laddhapakkhomhīti parapakkhaṃ avajānāti⟧? Idhekacco laddhapakkho hoti laddhaparivāro pakkhavā ñātimā. ‘‘Ayaṃ aladdhapakkho aladdhaparivāro na pakkhavā na ñātimā’’ti tassa avajānanto adhammaṃ dhammoti dīpeti, dhammaṃ adhammoti dīpeti…pe… duṭṭhullaṃ āpattiṃ aduṭṭhullā āpattīti dīpeti, aduṭṭhullaṃ āpattiṃ duṭṭhullā āpattīti dīpeti. Evaṃ laddhapakkhomhīti parapakkhaṃ avajānāti."
+       ]
+      ]
+     ],
+     "pts": [],
+     "title": "5. Parapakkhādiavajānanaṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "26",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "26. කථං ලද්ධපක්ඛොම්හීති පරපක්ඛං අවජානාති : ඉධෙකච්චො ලද්ධපක්ඛො හොති ලද්ධපරිවාරො පක්ඛවා ඤාතිමා, ‘අයං අලද්ධපක්ඛො අලද්ධපරිවාරො න පක්ඛවා න ඤාතිමා’ති තස්ස අවජානන්තො අධම්මං ධම්මොති දීපෙති, ධම්මං අධම්මොති දීපෙති -පෙ- දුට්ඨුල්ලං ආපත්තිං අදුට්ඨුල්ලා ආපත්තීති දීපෙති, අදුට්ඨුල්ලං ආපත්තිං දුට්ඨුල්ලා ආපත්තීති දීපෙති, එවං ලද්ධපක්ඛොම්හීති පරපක්ඛං අවජානාති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "26. “කිසෙයින් ලැබූ පක්‍ෂ ඇත්තෙමි” යි පරපක්‍ෂයට අවමන් කෙරේ ද යත්: මෙ සස්නෙහි ඇතැම් මහණෙක් ලැබූ පක්‍ෂ ඇත්තේ ලැබූ පිරිවර ඇත්තේ පක්‍ෂ ඇත්තේ නෑයන් ඇත්තේ වෙයි. (හේ) මේ පුද්ගල නො ලද පක්‍ෂ ඇත්තෙක, නො ලද පිරිවර ඇත්තෙක, දක්‍ෂ නැත්තෙක නෑයන් නැත්තෙක” යි. ඔහුට අවමන් කරන්නේ අධර්‍මය ධර්‍ම යැ යි දක්වයි. ධර්‍මය අධර්‍ම යැ යි දක්වයි. ... තුළුල් ඇවැත නො තුළුල් ඇවැතැ යි දක්වයි. නො තුළුල් ඇවැත තුළුල් ඇවැතැ යි දක්වයි. “මෙසෙයින් ලැබූ පක්‍ෂ ඇත්තෙමි” යි පරපක්‍ෂයට අවමන් කෙරේ."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "392"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "392",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Kathaṃ bahussutomhīti appassutaṃ avajānāti⟧? Idhekacco bahussuto hoti sutadharo sutasannicayo. ‘‘Ayaṃ appassuto appāgamo appadharo’’ti tassa avajānanto adhammaṃ dhammoti dīpeti, dhammaṃ adhammoti dīpeti…pe… duṭṭhullaṃ āpattiṃ aduṭṭhullā āpattīti dīpeti, aduṭṭhullaṃ āpattiṃ duṭṭhullā āpattīti dīpeti. Evaṃ bahussutomhīti appassutaṃ avajānāti."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "27",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "27. කථං බහුස්සුතොම්හීති අප්පස්සුතං අවජානාති : ඉධෙකච්චො බහුස්සුතො හොති සුතධරො සුතසන්නිචයො, අයං අප්පස්සුතො අප්පාගමො අප්පධරොති තස්ස අවජානන්තො අධම්මං ධම්මොති දීපෙති,"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "27. “කිසෙයින් බහුශ්‍රැතයෙමි” යි අල්පශ්‍රැතයාහට අවමන් කෙරේ ද යත්: මෙ සස්නෙහි ඇතැම් මහණෙක් බහුශ්‍රුත වෙයි, ශ්‍රැතධර වෙයි, ශ්‍රැත සන්නිචය (ඇසූ පිරූ දැ රැස්කොට තබන්නේ) වෙයි, හේ පුද්ගල අල්පශ්‍රැතයෙක, නො පුහුණු වූ ආගම ඇත්තෙක, බණදහම් නො දරන්නෙකැ” යි ඔහුට අවමන් කරන්නේ අධර්‍මය ධර්‍ම යැ යි දක්වයි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "ධම්මං අධම්මොති දීපෙති -පෙ- දුට්ඨුල්ලං ආපත්තිං අදුට්ඨුල්ලා ආපත්තී’ති දීපෙති, අදුට්ඨුල්ලං ආපත්තිං දුට්ඨුල්ලා ආපත්තීති දීපෙති, එවං බහුස්සුතොම්හීති අප්පස්සුතං අවජානාති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "ධර්‍මය අධර්‍මය යි දක්වයි ... තුළුල් ඇවැත නො තුළුල් ඇවැතැයි දක්වයි. නො තුළුල් ඇවැත තුළුල් ඇවැතැයි දක්වයි. “මෙසෙයින් බහුශ්‍රැතයෙමි” යි අල්පශ්‍රැතයාහට අවමන් කෙරේ."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "393"
+   ],
+   "likeness": [
+    0.98
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "393",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Kathaṃ therataromhīti navakataraṃ avajānāti⟧? Idhekacco thero hoti rattaññū cirapabbajito ayaṃ navako appaññāto appakataññū imassa vacanaṃ akataṃ bhavissatī’’ti tassa avajānanto adhammaṃ dhammoti dīpeti, dhammaṃ adhammoti dīpeti …pe… duṭṭhullaṃ āpattiṃ aduṭṭhullā āpattīti dīpeti, aduṭṭhullaṃ āpattiṃ duṭṭhullā āpattīti dīpeti. Evaṃ therataromhīti navakataraṃ avajānāti."
+       ]
+      ]
+     ],
+     "pts": [
+      "5.0170"
+     ]
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "28",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "28. කථං ථෙරතරොම්හීති නවකතරං අවජානාති : ඉධෙකච්චො ථෙරො හොති රත්තඤ්ඤූ චිරපබ්බජිතො, ‘අයං නවකො අපඤ්ඤාතො{1} අප්පස්සුතො අප්පකතඤ්ඤූ ඉමස්ස වචනං අකතං භවිස්සතී’ති තස්ස අවජානන්තො අධම්මං ධම්මොති දීපෙති, ධම්මං අධම්මොති දීපෙති -පෙ- දුට්ඨුල්ලං ආපත්තිං අදුට්ඨුල්ලා ආපත්තීති දීපෙති, අදුට්ඨුල්ලං ආපත්තිං දුට්ඨුල්ලා ආපත්තීති දීපෙති. එවං ථෙරතරොම්හීති නවකතරං අවජානාති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "28. “කිසෙයින් ස්ථවිරතරයෙමි” යි නවකතරයාහට අවමන් කෙරේ ද යත්: මෙ සස්නෙහි ඇතැම් මහණෙක් රාත්‍රඥ වූයේ පැවිද්දෙන් බොහෝ කල් ඇත්තේ ස්ථවිර වෙයි. හේ මෙ පුද්ගල නවක යැ අප්‍රකට යැ විනයඥ නො වෙයි, තතු නො දනී, මොහුගේ වචනය නො කළයුතු වන්නේ යැ” යි ඔහුට අවමන් කරන්නේ අධර්‍මය ධර්‍ම යැ යි දක්වයි. ධර්‍මය අධර්‍ම යැ යි දක්වයි. ... තුළුල් ඇවැත නො තුළුල් ඇවැතැ යි දක්වයි. නො තුළුල් ඇවැත තුළුල් ඇවැතැ යි දක්වයි. “මෙසෙයින් ස්ථවිරතරයෙමි” යි නවකතරයාහට අවමන් කෙරේ."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "394"
+   ],
+   "likeness": [
+    0.98
+   ],
+   "edges": [
+    0.97,
+    0.97
+   ],
+   "cst": [
+    {
+     "label": "394",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Asampattaṃ na byāharitabba⟧nti anotiṇṇaṃ bhāraṃ (bhāsaṃ (syā.)) na otāretabbaṃ. ⟦Sampattaṃ dhammato vinayato na parihāpetabba⟧nti yaṃatthāya saṅgho sannipatito hoti taṃ atthaṃ dhammato vinayato na parihāpetabbaṃ."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "29",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "29. අසම්පත්තං න ව්යාහරිතබ්බන්ති : අනොතිණ්ණං භාරං න ඔතාරෙතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "29. අසම්පත්තං න ව්‍යාහරිතබ්බං යනු: අනවතීර්‍ණභාරය අවතරණය නොකට යුතු යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "30",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "30. සම්පත්තං ධම්මතො විනයතො න පරිහාපෙතබ්බන්ති : යමත්ථාය සඞ්ඝො සන්නිපතිතො හොති, තමත්ථං ධම්මතො විනයතො න පරිහාපෙතබ්බං."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "30. සම්පත්තං ධම්මතෝ විනයතෝ න පරිහාපේතබ්බං යනු: සඞ්ඝයා යම් කරුණක් සඳහා රැස් වූයේ වේ ද, එ කරුණ ධර්‍මයෙන් විනයයෙන් නො පිරිහෙළිය යුතු යි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "395"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "395",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Yena dhammenā⟧ti bhūtena vatthunā. ⟦Yena vinayenā⟧ti codetvā sāretvā. ⟦Yena satthusāsanenā⟧ti ñattisampadāya anussāvanasampadāya, yena dhammena yena vinayena yena satthusāsanena taṃ adhikaraṇaṃ vūpasammati, tathā taṃ adhikaraṇaṃ vūpasametabbanti."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "31",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "31. යෙන ධම්මෙනාති : භූතෙන වත්ථුනා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "31. යෙන ධම්මෙන යනු: විද්‍යමානවස්තුයෙනි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "යෙන විනයෙනාති : චොදෙත්වා සාරෙත්වා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "යෙන විනයෙන යනු: චෝදනා කොට (ඇවැත) සිහි කරවා."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "යෙන සත්ථුසාසනෙනාති : ඤත්තිසම්පදාය අනුසාවනසම්පදාය. යෙන ධම්මෙන යෙන විනයෙන යෙන සත්ථුසාසනෙන තං අධිකරණං වූපසම්මති, තථා තං අධිකරණං වූපසමෙතබ්බන්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "යෙන සත්‍ථු සාසනෙන යනු: ඤත්තිසම්පත්තියෙන් අනුසාවනසම්පත්තියෙන්, යම් ධර්‍මයෙකින් යම් විනයයෙකින් යම් ශාස්තෘශාසනයෙකින් ඒ අධිකරණය සන්හිඳේ නම් එසෙයින් ඒ අධිකරණය සන්හිඳවිය යුතු."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "396"
+   ],
+   "likeness": [
+    0.99
+   ],
+   "edges": [
+    0.95,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "396",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Anuvijjakena codako pucchitabbo – ‘‘yaṃ kho tvaṃ, āvuso, imassa bhikkhuno pavāraṇaṃ ṭhapesi, kimhi naṃ ṭhapesi, sīlavipattiyā vā ṭhapesi, ācāravipattiyā vā ṭhapesi, diṭṭhivipattiyā vā ṭhapesī’’ti? So ce evaṃ vadeyya – ‘‘sīlavipattiyā vā ṭhapemi ācāravipattiyā vā ṭhapemi diṭṭhivipattiyā vā ṭhapemī’’ti, so evamassa vacanīyo – ‘‘jānāti panāyasmā sīlavipattiṃ, jānāti ācāravipattiṃ, jānāti diṭṭhivipatti’’nti? So ce evaṃ vadeyya – ‘‘jānāmi kho ahaṃ, āvuso, sīlavipattiṃ, jānāmi ācāravipattiṃ, jānāmi diṭṭhivipatti’’nti, so evamassa vacanīyo – ‘‘katamā panāvuso, sīlavipatti katamā ācāravipatti katamā diṭṭhivipattī’’ti? So ce evaṃ vadeyya – ‘‘cattāri pārājikāni terasa saṅghādisesā – ayaṃ sīlavipatti. Thullaccayaṃ pācittiyaṃ pāṭidesanīyaṃ dukkaṭaṃ dubbhāsitaṃ – ayaṃ ācāravipatti. Micchādiṭṭhi antaggāhikādiṭṭhi – ayaṃ diṭṭhivipattī’’ti, so evamassa vacanīyo – ‘‘yaṃ kho tvaṃ, āvuso, imassa bhikkhuno pavāraṇaṃ ṭhapesi, diṭṭhena vā ṭhapesi, sutena vā ṭhapesi, parisaṅkāya vā ṭhapesī’’ti? So ce evaṃ vadeyya – ‘‘diṭṭhena vā ṭhapemi, sutena vā ṭhapemi, parisaṅkāya vā ṭhapemī’’ti, so evamassa vacanīyo – ‘‘yaṃ kho tvaṃ, āvuso, imassa bhikkhuno diṭṭhena pavāraṇaṃ ṭhapesi, kiṃ te diṭṭhaṃ, kinti te diṭṭhaṃ, kadā te diṭṭhaṃ, kattha te diṭṭhaṃ, pārājikaṃ ajjhāpajjanto diṭṭho, saṅghādisesaṃ ajjhāpajjanto diṭṭho, thullaccayaṃ… pācittiyaṃ… pāṭidesanīyaṃ… dukkaṭaṃ… dubbhāsitaṃ ajjhāpajjanto diṭṭho, kattha ca tvaṃ ahosi, kattha cāyaṃ bhikkhu ahosi, kiñca tvaṃ karosi, kiṃ cāyaṃ bhikkhu karotī’’ti? So ce evaṃ vadeyya – ‘‘na kho ahaṃ, āvuso, imassa bhikkhuno diṭṭhena pavāraṇaṃ ṭhapemi, api ca sutena pavāraṇaṃ ṭhapemī’’ti, so evamassa vacanīyo – ‘‘yaṃ kho tvaṃ, āvuso, imassa bhikkhuno sutena pavāraṇaṃ ṭhapesi kiṃ te sutaṃ, kinti te sutaṃ, kadā te sutaṃ, kattha te sutaṃ, pārājikaṃ ajjhāpannoti sutaṃ, saṅghādisesaṃ ajjhāpannoti sutaṃ, thullaccayaṃ… pācittiyaṃ… pāṭidesanīyaṃ… dukkaṭaṃ… dubbhāsitaṃ ajjhāpannoti sutaṃ, bhikkhussa sutaṃ, bhikkhuniyā sutaṃ, sikkhamānāya sutaṃ, sāmaṇerassa sutaṃ, sāmaṇeriyā sutaṃ, upāsakassa sutaṃ, upāsikāya sutaṃ, rājūnaṃ sutaṃ, rājamahāmattānaṃ sutaṃ, titthiyānaṃ sutaṃ, titthiyasāvakānaṃ suta’’nti? So ce evaṃ vadeyya – ‘‘na kho ahaṃ, āvuso, imassa bhikkhuno sutena pavāraṇaṃ ṭhapemi, api ca parisaṅkāya pavāraṇaṃ ṭhapemī’’ti, so evamassa vacanīyo – ‘‘yaṃ kho tvaṃ, āvuso, imassa bhikkhuno parisaṅkāya pavāraṇaṃ ṭhapesi, kiṃ parisaṅkasi, kinti parisaṅkasi, kadā parisaṅkasi, kattha parisaṅkasi, pārājikaṃ ajjhāpannoti parisaṅkasi, saṅghādisesaṃ ajjhāpannoti parisaṅkasi, thullaccayaṃ… pācittiyaṃ… pāṭidesanīyaṃ… dukkaṭaṃ… dubbhāsitaṃ ajjhāpannoti parisaṅkasi, bhikkhussa sutvā parisaṅkasi, bhikkhuniyā sutvā parisaṅkasi, sikkhamānāya sutvā parisaṅkasi, sāmaṇerassa sutvā parisaṅkasi, sāmaṇeriyā sutvā parisaṅkasi, upāsakassa sutvā parisaṅkasi, upāsikāya sutvā parisaṅkasi, rājūnaṃ sutvā parisaṅkasi rājamahāmattānaṃ sutvā parisaṅkasi, titthiyānaṃ sutvā parisaṅkasi, titthiyasāvakānaṃ sutvā parisaṅkasī’’ti?"
+       ]
+      ]
+     ],
+     "pts": [],
+     "title": "6. Anuvijjakassa anuyogaṃ"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "අනුවිජ්ජකෙන චොදකො පුච්ඡිතබ්බොති : යං ඛො ත්වං ආවුසො ඉමස්ස භික්ඛුනො පවාරණං ඨපෙසි, කිම්හි නං ඨපෙසි : සීලවිපත්තියා ඨපෙසි, ආචාරවිපත්තියා ඨපෙසි, දිට්ඨිවිපත්තියා ඨපෙසීති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "“අනුවිජ්ජකෙන චෝදකො පුච්ඡිතබ්බො” යනු: ඇවැත්නි, තෙපි යම්හෙයෙකින් මේ මහණහුගේ පවාරණය තබවු නම් එය කවර විපත්තියෙක ලා තබවු ද: “ශීලවිපත්තියෙහි ලා තබවු ද, ආචාරවිපත්තියෙහි ලා තබවු ද, දෘෂ්ටිවිපත්තියෙහි ලා තබවු දැ’ යි."
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "අනුවිජ්ජක අනුයොගො",
+     "si_title": "අනුවිජ්ජකානුයෝගය",
+     "si_title_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "සො චෙ එවං වදෙය්ය : “සීලවිපත්තියා වා ඨපෙමි, ආචාරවිපත්තියා වා ඨපෙමි දිට්ඨිවිපත්තියා වා ඨපෙමී”ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "ඉදින් ඒ චෝදක මහණ මෙසේ කියා නම්: “ශීලවිපත්තියෙන් හෝ තබමි, ආචාරවිපත්තියෙන් හෝ තබමි, දෘෂ්ටිවිපත්තියෙන් හෝ තබමි” යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "සො එවමස්ස වචනීයො : ‘ජානාති පනායස්මා සීලවිපත්තිං, ජානාති ආචාරවිපත්තිං, ජානාති දිට්ඨිවිපත්තින්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "ඒ චෝදක මහණ මෙසේ කියැයුතු වන්නේ යැ: “ආයුෂ්මත් තෙම ශීලවිපත්ති දනී ද, ආචාරවිපත්ති දනී ද, දෘෂ්ටිවිපත්ති දනී ද” යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "සො චෙ එවං වදෙය්ය : “ජානාමි ඛො අහං ආවුසො සීලවිපත්තිං, ජානාමි ආචාරවිපත්තිං, ජානාමි දිට්ඨිවිපත්ති”න්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "ඉදින් හෙ මෙසේ කියා නම්: “ඇවැත්නි, මම ශීලවිපත් දනිමි, ආචාරවිපත් දනිමි, දෘෂ්ටිවිපත් දනිමි” යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "සො එවමස්ස වචනීයො : “කතමා පනාවුසො සීලවිපත්ති, කතමා ආචාරවිපත්ති, කතමා දිට්ඨිවිපත්තී”ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "හෙ මෙසේ කියැයුතු වන්නේ යැ: “ඇවැත්නි, ශීලවිපත් නම් කවරැ ආචාරවිපත් කවරැ දෘෂ්ටිවිපත් කවරැ” යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "සො චෙ එවං වදෙය්ය : ‘චත්තාරි පාරාජිකානි තෙරස සඞ්ඝාදිසෙසා, අයං සීලවිපත්ති, ථුල්ලච්චයං පාචිත්තියං පාටිදෙසනීයං දුක්කටං දුබ්භාසිතං, අයං ආචාරවිපත්ති. මිච්ඡාදිට්ඨි අන්තග්ගාහිකා දිට්ඨි, අයං දිට්ඨිවිපත්තී”ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "ඉදින් හෙ මෙසේ කියා නම්: ‘ සතර පරිජි යැ තෙළෙස් සඟවෙසෙස් යැ යන මේ ශීලවිපත්ති යැ. ථුලැසි යැ පචිති යැ පිළිදෙස්නී යැ දුකුළා යැ දුබැසි යැ යන මේ ආචාරවිපත්ති යැ, මිථ්‍යාදෘෂ්ටි යැ අන්තග්‍රාහිකදෂ්ටි යැ යන මේ දෘෂ්ටිවිපත්ති” යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "සො එවමස්ස වචනීයො “යං ඛො ත්වං ආවුසො ඉමස්ස භික්ඛුනො පවාරණං ඨපෙසි, දිට්ඨෙන ඨපෙසි, සුතෙන ඨපෙසි, පරිසඞ්කාය ඨපෙසී”ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "ඒ චෝදක මහණ මෙසේ කියැයුතු වන්නේ යැ: “ඇවැත්නි තෙපි යම්හෙයෙකින් මෙ මහණහට පවාරණට්ඨපන කරන්නහු දෘෂ්ටයෙන් තබවු ද, ශ්‍රැතයෙන් තබවු ද, පරිශඞ්කායෙන් තබවු දැ” යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "සො චෙ එවං වදෙය්ය : “දිට්ඨෙන වා ඨපෙමි, සුතෙන වා ඨපෙමි, පරිසඞ්කාය වා ඨපෙමී”ති,"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "ඉදින් හෙ මෙසේ කියා නම්: “දෘෂ්ටයෙන් හෝ තබමි, ශ්‍රැතයෙන් හෝ තබමි, පරිශඞ්කායෙන් හෝ තබමි” යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "සො එවමස්ස වචනීයො : “යං ඛො ත්වං ආවුසො ඉමස්ස භික්ඛුනො දිට්ඨෙන පවාරණං ඨපෙසි, කිං තෙ දිට්ඨං, කින්ති තෙ දිට්ඨං, කදා තෙ දිට්ඨං, කත්ථ තෙ දිට්ඨං, පාරාජිකං අජ්ඣාපජ්ජන්තො දිට්ඨො, සඞ්ඝාදිසෙසං-ථුල්ලච්චයං-පාචිත්තියං-පාටිදෙසනීයං-දුක්කටං-දුබ්භාසිතං අජ්ඣාපජ්ජන්තො දිට්ඨො, කත්ථ ච ත්වං අහොසි, කත්ථ චායං භික්ඛු අහොසි, කිඤ්ච ත්වං කරොසි, කිඤ්චායං භික්ඛු කරොතී”ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "හේ මෙසේ කියැයුතු වන්නේ යැ: “ඇවැත්නි, යම්හෙයෙකින් තෙපි මේ මහණහට දෘෂ්ටයෙන් පවාරණට්ඨපන කරන්නහු නම් තොප විසින් කුමක් දක්නාලද ද, තොප විසින් කෙසේ දක්නාලද ද, තොප විසින් කවරදා දක්නාලද ද, තොප විසින් කොහි දී දක්නාලද ද, පරිජිඇවැත් අවදනේ දක්නාලද ද, සඟවෙසෙස් - ථුලැසි - පචිති - පිළිදෙස්නී - දුකුළා - දුබැසි ඇවැත් අවදනේ දක්නාලද ද, තෙපි කොහි වූවහු ද, යළි මෙ මහණ කොහි වී ද, තෙපි කුමක් කරවු ද, මෙ මහණ කුමක් කෙරේ දැ” යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "සො චෙ එවං වදෙය්ය : න ඛො අහං ආවුසො ඉමස්ස භික්ඛුනො දිට්ඨෙන පවාරණං ඨපෙමි, අපි ච සුතෙන පවාරණං ඨපෙමී”ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "ඉදින් හේ මෙසේ කියා නම්: “ඇවැත්නි මම් මේ මහණහට දෘෂ්ටයෙන් පවාරණට්ඨපන නො කෙරෙම් මැ යැ. එතෙකුදුවත් ශ්‍රැතයෙන් පවාරණට්ඨපන කෙරෙමි” යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "සො එවමස්ස වචනීයො : යං ඛො ත්වං ආවුසො ඉමස්ස භික්ඛුනො සුතෙන පවාරණං ඨපෙසි, කිං තෙ සුතං, කින්ති තෙ සුතං, කදා තෙ සුතං, කත්ථ තෙ සුතං, පාරාජිකං අජ්ඣාපන්නොති සුතං, සඞ්ඝාදිසෙසං අජ්ඣාපන්නොති සුතං, ථුල්ලච්චයං-පාචිත්තියං-පාටිදෙසනීයං-දුක්කටං-දුබ්භාසිතං-අජ්ඣාපන්නොති සුතං, භික්ඛුස්ස සුතං, භික්ඛුනියා සුතං, සික්ඛමානාය සුතං, සාමණෙරස්ස සුතං, සාමණෙරියා සුතං, උපාසකස්ස සුතං, උපාසිකාය සුතං, රාජූනං සුතං, රාජමහාමත්තානං සුතං, තිත්ථියානං සුතං, තිත්ථියසාවකානං සුත”න්ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "හෙ මෙසේ කියැයුතු වන්නේ යැ: “ඇවැත්නි, තෙපි යම්හෙයෙකින් මේ මහණහට ශ්‍රැතයෙන් පවාරණට්ඨපන කරවු නම් තොප විසින් කුමක් අසනලද ද, තොප විසින් කෙසේ අසනලද ද, තොප විසින් කවර කලෙක අසනලද ද, තොප විසින් කොතන්හි අසනලද ද, පරිජිඇවැත් අවනැයි අසනලද ද, සඟවෙසෙස් ඇවැත් අවනලැයි අසනලද ද, ථුලැසි - පචිති - පිළිදෙස්නී - දුකුළා - දුබැසි ඇවැත් අවනැයි අසනලද ද, මහණක්හු කියන්නා අසනලද ද, මෙහෙණක කියන්නා අසනලද ද, සික්ඛමානාවක කියන්නා අසනලද ද, හෙරණක්හු කියන්නා අසනලද ද, හෙරණක කියන්නා අසනලද ද, උවසුවක්හු කියන්නා අසනලද ද, උවැසියක කියන්නා අසනලද ද, රජුන් කියන්නා අසනලද ද, රජමහඇමැතියන් කියන්නා අසනලද ද, තීර්‍ත්‍ථකයන් කියන්නා අසනලද ද, තීර්‍ත්‍ථකශ්‍රාවකයන් කියන්නා අසනලද දැ” යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "සො චෙ එවං වදෙය්ය : න ඛො අහං ආවුසො ඉමස්ස භික්ඛුනො සුතෙන පවාරණං ඨපෙමි, අපි ච පරිසඞ්කාය පවාරණං ඨපෙමීති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "ඉදින් හේ මෙසේ කියා නම්: “ඇවැත්නි, මම් මේ මහණහට ශ්‍රැතයෙන් පවාරණට්ඨපන නො කෙරෙම් මැ යැ. එතෙකුදුවත් පරිශඞ්කායෙන් පවාරණට්ඨපන කෙරෙමි” යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "සො එවමස්ස වචනීයො “යං ඛො ත්වං ආවුසො ඉමස්ස භික්ඛුනො පරිසඞ්කාය පවාරණං ඨපෙසි, කිං පරිසඞ්කසි, කින්ති පරිසඞ්කසි, කදා පරිසඞ්කසි, කත්ථ පරිසඞ්කසි,{1} පාරාජිකං අජ්ඣාපන්නොති පරිසඞ්කසි, සඞ්ඝාදිසෙසං-ථුලපච්චයං-පාචිත්තියං-පාටිදෙසනීයං-දුක්කටං-දුබ්භාසිතං අජ්ඣාපන්නොති පරිසඞ්කසි, භික්ඛුස්ස සුත්වා පරිසඞ්කසි, භික්ඛුනියා සුත්වා පරිසඞ්කසි, සික්ඛමානාය සුත්වා පරිසඞ්කසි, සාමණෙරස්ස සුත්වා පරිසඞ්කසි, සාමණෙරියා සුත්වා පරිසඞ්කසි, උපාසකස්ස සුත්වා පරිසඞ්කසි, උපාසිකාය සුත්වා පරිසඞ්කසි, රාජූනං සුත්වා පරිසඞ්කසි රාජමහාමත්තානං සුත්වා පරිසඞ්කසි, තිත්ථියානං සුත්වා පරිසඞ්කසි, තිත්ථියසාවකානං සුත්වා පරිසඞ්කසී”ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "හෙ මෙසේ කියැයුතු වන්නේ යැ: ‘යම්හෙයෙකින් ඇවැත්නි, තෙපි මේ මහණහට සැකයෙන් පවාරණට්ඨපන කරවු නම්, කුමක් සැක කරවු ද, කෙසේ සැක කරවු ද, කවර කලෙක සැක කරවු ද, කොතන්හි සැක කරවු ද, පරිජි ඇවැත් අවනැයි සැක කරවු ද, සඟවෙසෙස් - ථුලැසි - පචිති - පාටිදේසනීය - දුකුළා - දුබැසි ඇවැත් අවනැයි සැක කරවු ද, මහණක්හු කියන්නා අසා සැක කරවු ද, මෙහෙණක කියන්නා අසා සැක කරවු ද, සික්ඛමානාවක කියන්නා අසා සැක කරවු ද, හෙරණක්හු කියන්නා අසා සැක කරවු ද, හෙරණක කියන්නා අසා සැක කරවු ද, උවසුවක්හු කියන්නා අසා සැක කරවු ද, උවැසියක කියන්නා අසා සැක කරවු ද, රජුන් කියන්නා අසා සැක කරවු ද, රජමහඇමැතියන් කියන්නා අසා සැක කරවු ද අන්තොටුවන් කියන්නා අසා සැක කරවු ද, අන්තොටුසව්වන් කියන්නා අසා සැක කරවු දැ” යි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "397"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "397",
+     "stanzas": [
+      [
+       [
+        "gatha1",
+        "Diṭṭhaṃ diṭṭhena sameti, diṭṭhena saṃsandate diṭṭhaṃ;"
+       ],
+       [
+        "gatha2",
+        "Diṭṭhaṃ paṭicca na upeti, asuddhaparisaṅkito;"
+       ],
+       [
+        "gathalast",
+        "So puggalo paṭiññāya, kātabbā tena pavāraṇā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Sutaṃ sutena sameti, sutena saṃsandate sutaṃ;"
+       ],
+       [
+        "gatha2",
+        "Sutaṃ paṭicca na upeti, asuddhaparisaṅkito;"
+       ],
+       [
+        "gathalast",
+        "So puggalo paṭiññāya, kātabbā tena pavāraṇā."
+       ]
+      ],
+      [
+       [
+        "gatha1",
+        "Mutaṃ mutena sameti, mutena saṃsandate mutaṃ;"
+       ],
+       [
+        "gatha2",
+        "Mutaṃ paṭicca na upeti, asuddhaparisaṅkito;"
+       ],
+       [
+        "gathalast",
+        "So puggalo paṭiññāya, kātabbā tena pavāraṇāti."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "1. දිට්ඨං දිට්ඨෙන සමෙති දිට්ඨෙන සංසන්දතෙ දිට්ඨං,\nදිට්ඨං පටිච්ච න උපෙති අසුද්ධපරිසඞ්කිතො ;\nසො පුග්ගලො පටිඤ්ඤාය කාතබ්බා තෙන පවාරණා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. දක්නාලද්ද දක්නාලද්ද හා සම වෙයි. දක්නාලද්ද දක්නාලද්ද හා සැසැඳෙයි. දක්නාලද්ද නිසා ඇවැතට නො පැමිණෙයි. ඒ පුද්ගල අශුද්ධ’ යයි සැක කරණලද්දේ වෙයි. (ඔහුගේ) ප්‍රතිඥායෙන් ඒ පුද්ගලයා හා සමග පවාරණ කටයුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "2. සුතං සුතෙන සමෙති සුතෙන සංසන්දතෙ සුතං,\nසුතං පටිච්ච න උපෙති අසුද්ධපරිසඞ්කිතො ;\nසො පුග්ගලො පටිඤ්ඤාය කාතබ්බා තෙන පවාරණා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. අසනලද්ද, අසනලද්ද හා සම වෙයි. අසනලද්ද අසනලද්ද හා සැසැඳෙයි. අසනලද්ද නිසා ඇවැතට නො පැමිණෙයි. ඒ පුද්ගල “අශුද්ධ” යයි සැක කරණලද්දේ වෙයි. (ඔහුගේ) ප්‍රතිඥායෙන් ඔහු හා සමග පවාරණ කටයුතු."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "3",
+     "pali": [
+      {
+       "type": "gatha",
+       "text": "3. මුතං මුතෙන සමෙති මුතෙන සංසන්දතෙ මුතං,\nමුතං පටිච්ච න උපෙති අසුද්ධපරිසඞ්කිතො ;\nසො පුග්ගලො පටිඤ්ඤාය කාතබ්බා තෙන පවාරණාති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "3. (ගන්‍ධ රස ස්ප්‍රෂ්ටවාස සඞ්ඛ්‍යාත) මුතය මුතය හා සම වෙයි. මුතය මුතය හා සැසැඳෙයි. මුතය නිසා ඇවැතට නො පැමිණෙයි. ඒ පුද්ගල “අශුද්ධ” යයි සැක කරණලද්දේ වෙයි. (ඔහුගේ) ප්‍රතිඥායෙන්, ඔහු හා සමග පවාරණ කටයුතු."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "398"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "398",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "Kiṃ te diṭṭhanti katamā pucchā? Kinti te diṭṭhanti katamā pucchā? Kadā te diṭṭhanti katamā pucchā? Kattha te diṭṭhanti katamā pucchā?"
+       ]
+      ]
+     ],
+     "pts": [],
+     "title": "7. Pucchāvibhāgo"
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "1",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "1. කිං තෙ දිට්ඨන්ති කතමා පුච්ඡා, කින්ති තෙ දිට්ඨන්ති කතමා පුච්ඡා, කදා තෙ දිට්ඨන්ති කතමා පුච්ඡා, කත්ථ තෙ දිට්ඨන්ති කතමා පුච්ඡා :"
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "1. “තොප විසින් කුමක් දක්නාලද ද” යනු කවර පිළිවිසීමෙක් ද, “තොප විසින් කෙසේ, දක්නා ලද ද” යනු කවර පිළිවිසීමෙක් ද, “තොප විසින් කවර දා දක්නා ලද ද” යනු කවර පිළිවිසීමෙක් ද “තොප විසින් කො තන්හි දක්නා ලද ද” යනු කවර පිළිවිසීමෙක් ද යත්:"
+      }
+     ],
+     "si_notes": [],
+     "pali_title": "පුච්ඡාවිභාගො",
+     "si_title": "පුච්ඡාවිභාගය",
+     "si_title_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "399"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "399",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Kiṃ te diṭṭha⟧nti vatthupucchā, vipattipucchā, āpattipucchā, ajjhācārapucchā. Vatthupucchāti – aṭṭhapārājikānaṃ vatthupucchā, tevīsasaṅghādisesānaṃ vatthupucchā, dveaniyatānaṃ vatthupucchā, dvecattārīsanissaggiyānaṃ vatthupucchā, aṭṭhāsītisatapācittiyānaṃ vatthupucchā, dvādasapāṭidesanīyānaṃ vatthupucchā, dukkaṭānaṃ vatthupucchā, dubbhāsitānaṃ vatthupucchā. Vipattipucchāti – sīlavipattipucchā, ācāravipattipucchā, diṭṭhivipattipucchā, ājīvavipattipucchā. Āpattipucchāti – pārājikāpattipucchā, saṅghādisesāpattipucchā, thullaccayāpattipucchā, pācittiyāpattipucchā, pāṭidesanīyāpattipucchā, dukkaṭāpattipucchā, dubbhāsitāpattipucchā. Ajjhācārapucchāti – dvayaṃdvayasamāpattipucchā."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "2",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "2. කිං තෙ දිට්ඨන්ති වත්ථුපුච්ඡා. විපත්තිපුච්ඡා. ආපත්තිපුච්ඡා. අජ්ඣාචාරපුච්ඡා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "2. “තොප විසින් කුමක් දක්නාලද ද” යනු: වස්තුපෘච්ඡා යැ වීපත්තිපෘච්ඡා යැ ආපත්තිපෘච්ඡා යැ අජ්ඣාචාරපෘච්ඡා යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "වත්ථුපුච්ඡාති : අට්ඨන්නං පාරාජිකානං වත්ථුපුච්ඡා. තෙවීසසඞ්ඝාදිසෙසානං වත්ථුපුච්ඡා, ද්වෙ අනියතානං වත්ථුපුච්ඡා, ද්වෙ චත්තාළීසනිස්සග්ගියානං වත්ථුපුච්ඡා, අට්ඨාසීතිසතපාචිත්තියානං වත්ථුපුච්ඡා, ද්වාදසපාටිදෙසනීයානං වත්ථුපුච්ඡා, දුක්කටානං වත්ථුපුච්ඡා, දුබ්භාසිතානං වත්ථුපුච්ඡා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "වස්තුපෘච්ඡා නම්; අට පරිජි පිළිබඳ (වරදට හේතු වූ) වස්තුපෘච්ඡා යැ, තෙවීසි සඟ වෙසෙසුන් පිළිබඳ වස්තුපෘච්ඡා යැ, දෙ අනියත පිළිබඳ වස්තුපෘච්ඡා යැ, දෙසාළිස් නිසඟි පිළිබඳ වස්තුපෘච්ඡා යැ, එක්සිය අටාසූවක් පචිති පිළිබඳ වස්තුපෘච්ඡා යැ, දොළොස් පිළිදෙස්නීන් පිළිබඳ වස්තුපෘච්ඡා යැ, දුකුළා පිළිබඳ වස්තුපෘච්ඡා යැ, දුබැසි පිළිබඳ වස්තුපෘච්ඡා යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "විපත්තිපුච්ඡාති : සීලවිපත්ති පුච්ඡා, ආචාරවිපත්තිපුච්ඡා, දිට්ඨිවිපත්තිපුච්ඡා, ආජීවවිපත්තිපුච්ඡා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "විපත්තිපෘච්ඡා නම්: ශීලවීපත්තිපෘච්ඡා යැ, ආචාරවිපත්තිපෘච්ඡා යැ, දෘෂ්ටිවීපත්තිපෘව්ඡා යැ, ආජීවවිපත්තිපෘච්ඡා යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "ආපත්ති පුච්ඡාති : පාරාජිකාපත්තිපුච්ඡා, සඞ්ඝාදිසෙසාපත්තිපුච්ඡා, ථුල්ලච්චයාපත්තිපුච්ඡා, පාචිත්තියාපත්තිපුච්ඡා, පාටිදෙසනීයාපත්තිපුච්ඡා, දුක්කටාපත්තිපුච්ඡා, දුබ්භාසිතාපත්තිපුච්ඡා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "ආපත්තිපෘච්ඡා නම් පාරාජිකාපත්තිපෘච්ඡා යැ, සඞ්ඝයාදිසේසාපත්තිපෘච්ඡා යැ. ථුල්ලච්චයාපත්තිපෘච්ඡා යැ, පාචිත්තියාපත්තිපෘච්ඡා යැ, පාටිදේසනීයාපත්තිපෘච්ඡා යැ. දුක්කටාපත්තිපෘච්ඡා යැ, දුඛභාසිතාපත්තිපෘච්ඡා යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "අජ්ඣාචාරපුච්ඡාති : ද්වයංද්වයසමාපත්තිපුච්ඡා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "අජ්ඣාචාරපෘච්ඡා නම් (මෙවුන්දම් සෙවීම පිණිස) ද්වයංද්වයසමාපත්තිපෘච්ඡා යි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "400"
+   ],
+   "likeness": [
+    1.0
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "400",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Kinti te diṭṭha⟧nti liṅgapucchā, iriyāpathapucchā, ākārapucchā, vippakārapucchā. Liṅgapucchāti – dīghaṃ vā rassaṃ vā kaṇhaṃ vā odātaṃ vā. Iriyāpathapucchāti gacchantaṃ vā ṭhitaṃ vā nisinnaṃ vā nipannaṃ vā. Ākārapucchāti gihiliṅge vā titthiyaliṅge vā pabbajitaliṅge vā. Vippakārapucchāti gacchantaṃ vā ṭhitaṃ vā nisinnaṃ vā nipannaṃ vā."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "3",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "3. කින්ති තෙ දිට්ඨන්ති : ලිඞ්ගපුච්ඡා, ඉරියාපථපුච්ඡා, ආකාරපුච්ඡා, විප්පකාරපුච්ඡා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "3. “තොප විසින් කෙසේ දක්නාලද ද” යනු: ලිඞ්ගපෘච්ඡා යැ, ඊර්‍ය්‍යාපථපෘච්ඡා යැ, ආකාරපෘච්ඡා යැ, විප්‍රකාරපෘච්ඡයා යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "ලිඞ්ගපුච්ඡාති : දීඝං වා රස්සං වා කණ්හං වා ඔදාතං වා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "ලිඞ්ගපෘච්ඡා නම්: දිගුබව හෝ ලුහුඬුබව හෝ කළුබව හෝ එළලුබව හෝ යැ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "ඉරියාපථපුච්ඡාති : ගච්ඡන්තං වා ඨිතං වා නිසින්නං වා නිපන්නං වා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "ඊර්‍ය්‍යාපථපෘච්ඡා නම්: යන්නහු හෝ සිටියහු හෝ හුන්නහු හෝ හොත්තහු හෝ යැ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "ආකාරපුච්ඡාති : ගිහීලිඞ්ගෙ වා තිත්ථියලිඞ්ගෙ වා පබ්බජිතලිඞ්ගෙ වා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "ආකාරපෘච්ඡා නම්: ගිහිලිඞ්ගයෙහි හෝ තිත්‍ථියලිඞ්ගයෙහි හෝ පබ්බජිත ලිඞ්ගයෙහි හෝ යැ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "විප්පකාරපුච්ඡාති : ගච්ඡන්තං වා ඨිතං වා නිසින්නං වා නිපන්නං වා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "විප්‍රකාරපෘච්ඡා නම්: යන්නහු හෝ සිටියහු හෝ හුන්නහු හෝ හොත්තහු හෝ යි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "401"
+   ],
+   "likeness": [
+    0.98
+   ],
+   "edges": [
+    1.0,
+    0.95
+   ],
+   "cst": [
+    {
+     "label": "401",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Kadā⟧ ⟦te diṭṭha⟧nti kālapucchā, samayapucchā, divasapucchā, utupucchā. Kālapucchāti pubbaṇhakāle vā majjhanhikakāle vā sāyanhakāle vā. Samayapucchāti pubbaṇhasamaye vā majjhanhikasamaye vā sāyanhasamaye vā. Divasapucchāti purebhattaṃ vā pacchābhattaṃ vā rattiṃ vā divā vā kāḷe vā juṇhe vā. Utupucchāti hemante vā gimhe vā vasse vā (vassāne vā (sī.))."
+       ]
+      ]
+     ],
+     "pts": [
+      "5.0171"
+     ]
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "4",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "4. කදා තෙ දිට්ඨන්ති : කාලපුච්ඡා, සමයපුච්ඡා, දිවසපුච්ඡා, උතුපුච්ඡා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "4. “තොප විසින් කවරදා දක්නා ලද ද” යනු: කාලපෘච්ඡා යැ, සමයපෘච්ඡා යැ, දිවසපෘච්ඡා යැ, ඍතුපෘච්ඡා යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "කාලපුච්ඡාති : පුබ්බන්හකාලෙ වා මජ්ඣන්තිකකාලෙ වා සායන්හකාලෙ වා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "කාලපෘච්ඡා නම්: පූර්‍වාහ්ණකාලයෙහි හෝ මද්ධ්‍යාහ්නකාලයෙහි හෝ සායාහ්නකාලයෙහි හෝ යැ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "සමයපුච්ඡාති : පුබ්බන්හසමයෙ වා මජ්ඣන්හිකසමයෙ වා සායන්හසමයෙ වා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "සමයපෘච්ඡා නම් පූර්‍වාහ්ණකාලයෙහි හෝ මද්ධ්‍යාහ්නසමයෙහි හෝ සායාහ්නසමයෙහි හෝ යැ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "දිවසපුච්ඡාති : පුරෙභත්තං වා පච්ඡාභත්තං වා රත්තිං වා දිවා වා කාළෙ වා ජුණ්හෙ වා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "දිවසපෘච්ඡා නම්: පෙරබතැ හෝ පසුබතැ හෝ රාත්‍රිය හෝ දාවල හෝ අවපස හෝ පුරපස හෝ යැ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "උතුපුච්ඡාති : හෙමන්තෙ වා ගිම්හෙ වා වස්සානෙ වා{1}."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "ඍතුපෘච්ඡා නම්: හේමන්තයෙහි හෝ ගිම්හානයෙහි හෝ වස්සානයෙහි හෝ යි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  },
+  {
+   "labels": [
+    "402"
+   ],
+   "likeness": [
+    0.99
+   ],
+   "edges": [
+    1.0,
+    1.0
+   ],
+   "cst": [
+    {
+     "label": "402",
+     "stanzas": [
+      [
+       [
+        "bodytext",
+        "⟦Kattha te diṭṭha⟧nti ṭhānapucchā, bhūmipucchā, okāsapucchā, padesapucchā. Ṭhānapucchāti bhūmiyā vā pathaviyā vā dharaṇiyā vā jagatiyā vā. Bhūmipucchāti bhūmiyā vā pathaviyā vā pabbate vā pāsāṇe vā pāsāde vā. Okāsapucchāti puratthime vā okāse pacchime vā okāse uttare vā okāse dakkhiṇe vā okāse. Padesapucchāti puratthime vā padese pacchime vā padese uttare vā padese dakkhiṇe vā padeseti."
+       ]
+      ]
+     ],
+     "pts": []
+    }
+   ],
+   "apz": [],
+   "bjt": [
+    {
+     "n": "5",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "5. කත්ථ තෙ දිට්ඨන්ති : ඨානපුච්ඡා, භූමිපුච්ඡා, ඔකාසපුච්ඡා, පදෙසපුච්ඡා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "5. “තොප විසින් කොතන්හි දක්නාලද ද” යනු: ස්ථානපෘච්ඡා යැ, භූමිපෘච්ඡා යැ, අවකාශපෘච්ඡා යැ, ප්‍රදේශපෘච්ඡා යි."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "ඨානපුච්ඡාති : භූමියා වා පඨවියා වා ධරණියා වා ජගතියා වා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "ස්ථානපෘච්ඡා නම් බිමැ හෝ පොළොවෙහි හෝ දෙරණෙහි හෝ මිහිපිට හෝ යැ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "භූමිපුච්ඡාති : භූමියා වා පඨවියා වා පබ්බතෙ වා පාසාණෙ වා පාසාදෙ වා."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "භූමිපෘච්ඡා නම්: බිමැ හෝ පොළොවෙහි හෝ පව්වෙහි හෝ පහණෙහි හෝ පහයෙහි හෝ යැ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "ඔකාසපුච්ඡාති : පුරත්ථිමෙ වා ඔකාසෙ පච්ඡිමෙ වා ඔකාසෙ උත්තරෙ වා ඔකාසෙ දක්ඛිණෙ වා ඔකාසෙ."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "අවකාශපෘච්ඡා නම්: පූර්‍වදිග අවකාශයෙහි හෝ පශ්චිමදිග අවකාශයෙහි හෝ උත්තරදිග අවකාශයෙහි හෝ දක්‍ෂිණදිග අවකාශයෙහි හෝ යැ."
+      }
+     ],
+     "si_notes": []
+    },
+    {
+     "n": "",
+     "pali": [
+      {
+       "type": "paragraph",
+       "text": "පදෙසපුච්ඡාති : පුරත්ථිමෙ වා පදෙසෙ පච්ඡිමෙ වා පදෙසෙ උත්තරෙ වා පදෙසෙ දක්ඛිණෙ වා පදෙසෙ‘ති."
+      }
+     ],
+     "si": [
+      {
+       "type": "paragraph",
+       "text": "ප්‍රදේශපෘච්ඡා නම්: පෙරදිග පෙදෙසැ හෝ පැසුළුදිග පෙදෙසැ හෝ උතුරුදිග පෙදෙසැ හෝ දකුණුදිග පෙදෙසැ හෝ යි."
+      }
+     ],
+     "si_notes": []
+    }
+   ]
+  }
+ ],
+ "end": {
+  "pali": [
+   "Mahāsaṅgāmo niṭṭhito.",
+   "Tassuddānaṃ –",
+   "Vatthu nidānaṃ ākāro, pubbāparaṃ katākataṃ;",
+   "Kammādhikaraṇañceva, samatho chandagāmi ca.",
+   "Dosā mohā bhayā ceva, saññā nijjhāpanena ca;",
+   "Pekkhā pasāde pakkhomhi, sutatheratarena ca.",
+   "Asampattañca sampattaṃ, dhammena vinayena ca;",
+   "Satthussa sāsanenāpi, mahāsaṅgāmañāpanāti."
+  ],
+  "apz": [],
+  "bjt": [
+   {
+    "type": "centered",
+    "text": "මහාසංග්‍රාමය නිමි."
+   },
+   {
+    "type": "unindented",
+    "text": "**එහි නාමාවලිය:**"
+   },
+   {
+    "type": "paragraph",
+    "text": "1. වස්තු යැ නිදාන යැ ආකාර යැ පුබ්බාපර යැ කතාකත යැ කම්ම යැ අධිකරණ යැ සමථ යැ ඡන්‍දගාමී යැ."
+   },
+   {
+    "type": "paragraph",
+    "text": "2. දෝසගාමී යැ මෝහගාමී යැ භයගාමී යැ සඤ්ඤාපනීය යැ නිජ්ඣාපනීය යැ පෙක්ඛනීය යැ පසාදනීය යැ ලද්ධපක්ඛ යැ බහුස්සුත යැ ථේරතර යැ."
+   },
+   {
+    "type": "paragraph",
+    "text": "3. අසම්පත්ත යැ සම්පත්ත යැ ධම්ම - විනය සත්‍ථුසාසන යැ යන මෙයින් ද මහාසඞ්ග්‍රාමය හැඳින් වේ."
+   }
+  ],
+  "bjt_notes": []
+ },
+ "report": {
+  "joined": [],
+  "low": []
+ }
+}

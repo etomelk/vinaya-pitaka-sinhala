@@ -642,6 +642,11 @@ below).
   Pucchā- and Vissajjanāvāra, and the aligner had put each one unit late (`bjt_shift` '350' +1, then '349' +1). Page 8
   §332–333 read and right (Buddha Jayanthi gives the questions in short). `check_site` BAD 0 (108 pages), `plant_test`
   39 of 39 on pages 5, 7, 8, 10; no overflow. No new source errors. Next: the text of pages 11–15.
+- **Parivāra (`pv`): text, pages 11–15 done 2026-12-14** (autopilot): the Aparagāthāsaṅgaṇika, Codanākaṇḍa,
+  Cūḷasaṅgāma, Mahāsaṅgāma and Kathinabheda (§359–416), every CST paragraph a row of its own; nothing flagged, the three
+  rows below 0.9 or with an edge below 0.8 (page 12 §360, page 14 §389–390: one edition gives in short what the other
+  writes out) read in both Pāli texts and right (comments in `tools/tr_spec.py`). `check_site` BAD 0 (113 pages),
+  `plant_test` 39 of 39 on pages 11, 12, 14, 15; no overflow. No new source errors. Next: the text of pages 16–20.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -815,5 +820,5 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
    Mahāvagga: 12 pages, 144 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
    all 12 pages with guides and maps (finished 2026-12-08); the Pārājikapāḷi (`prj`) is finished (2026-12-09); the Cūḷavagga (`cv`) is finished (2026-12-09); the
-   Mahāvagga (`mv`) is finished (2026-12-14); the Parivāra (`pv`): text of pages 1–4 done (2026-12-14), next the text of pages 5–10.
+   Mahāvagga (`mv`) is finished (2026-12-14); the Parivāra (`pv`): text of pages 1–15 done (2026-12-14), next the text of pages 16–20.
 3. Source errors waiting: CST-001–239, TLK-001–009.
