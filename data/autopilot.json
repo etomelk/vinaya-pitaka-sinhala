@@ -14,5 +14,7 @@
  "next_pages": [],
  "status": "running",
  "note": "2026-12-14: pv maps done; the Parivāra is finished, so all six books (bhi, pct, prj, cv, mv, pv) are built. Reading taken: AUTOPILOT.md's Extras chunks (after the last set, one per run) are still part of the plan, so the status stays running. Next: extras part 1, tools/source_errors.py and tools/sync_sources.py (the Khuddaka site's, for this site's sources; the monthly-sync task prompt into the log); then search (tools/gen_search.py, site/search.html); then status done.",
- "lock": null
+ "lock": {
+  "since": "2026-12-14T17:42:15Z"
+ }
 }
