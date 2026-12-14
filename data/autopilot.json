@@ -8,13 +8,11 @@
   "mv",
   "pv"
  ],
- "book": "mv",
- "step": "maps",
+ "book": "pv",
+ "step": "text-setup",
  "part": 1,
  "next_pages": [],
  "status": "running",
- "note": "2026-12-14: mv guides done: all 12 pages have their 144 guides (reviewed). Next: the maps (tools/maps_mv.py on maps_cv.py's pattern; mind map; map of the notes), then the Parivāra (pv).",
- "lock": {
-  "since": "2026-12-14T03:42:07Z"
- }
+ "note": "2026-12-14: mv finished (maps). Next: the Parivāra (pv), text setup (AUTOPILOT.md: a CST chapter per page, the Soḷasamahāvāra divided at its own titles).",
+ "lock": null
 }

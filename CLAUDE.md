@@ -590,6 +590,19 @@ below).
   Pālileyyaka”). In the guides sāmaggiṃ labhitvā is “having reached concord”, vera “enmity”, adhammika “not in
   accordance with the Dhamma” (not “invalid”), and unclear verse words (yamāmase, paggahāraha) stay in Pāli. CST-238
   logged. Next: the maps.
+- **Mahāvagga (`mv`): finished 2026-12-14** (autopilot): the maps. Master map (`tools/maps_mv.py`, on `maps_cv.py`'s
+  pattern: the 12 pages; the edition's numbered headings 1–280 through the book (four among a paragraph's lines, nine
+  over the summary verses in the closing blocks, two unnumbered); how each khandhaka closes (its ordinal line, the
+  Kathina's “… niṭṭhito sattamo.”; the Mahākhandhaka's inside §130, its summary verse the unit §131; the numbered
+  “N. Tassuddānaṃ” and its lines; the stated topics, `VATTHU`, read by hand, not counted against the text; the
+  Kosambaka states none); the centred section-closing lines and every line naming a recitation section, as printed;
+  the 35 sentences saying where the Blessed One stays; “anujānāmi, bhikkhave”, “na, bhikkhave,” and the offences;
+  33 names, every form asserted; the 144 guides one by one). Mind map: 12 branches, 144 leaves, no lines (four
+  headings on pages 4 and 6). **The offence counts now take the forms before a closing “ti”** (“āpatti dukkaṭassā”,
+  “…ssāti”), which the earlier maps' patterns left out: the Cūḷavagga's master map recounted (dukkaṭa 75 → 180, thullaccaya 12 →
+  15), the Pārājikapāḷi's one more row with dukkaṭa (44), the Bhikkhunīvibhaṅga's and
+  Pācittiyapāḷi's unchanged. Independent review: one count wrong (Moggallāna inside “sāriputtamoggallānā”), wordings
+  narrowed. Next: the Parivāra (`pv`), text setup.
 - **`main` exists** (2026-12-07, created from `bhikkhunivibhanga` at the owner's word, "create main"), and Netlify
   (vinaya-pitaka.netlify.app, production branch `main`, publish directory `site`) publishes it. After this, `main`
   changes only when the owner merges or says so.
@@ -759,8 +772,9 @@ its footnotes under the row). A rule's first row carries CST's heading and Buddh
 
 1. The owner merges `autopilot` into `main` when he wants its pages published (the whole Bhikkhunīvibhaṅga is
    ready: 15 pages, 125 guides, three maps; so are the Pācittiyapāḷi's bhikkhus' part: 12 pages, 109 guides, three maps,
-   the Pārājikapāḷi: 22 pages, 109 guides, three maps, and the Cūḷavagga: 14 pages, 150 guides, three maps).
+   the Pārājikapāḷi: 22 pages, 109 guides, three maps, the Cūḷavagga: 14 pages, 150 guides, three maps, and the
+   Mahāvagga: 12 pages, 144 guides, three maps).
 2. The autopilot: the Bhikkhunīvibhaṅga is finished (2026-12-08); the Pācittiyapāḷi's bhikkhus' part (`pct`) has
    all 12 pages with guides and maps (finished 2026-12-08); the Pārājikapāḷi (`prj`) is finished (2026-12-09); the Cūḷavagga (`cv`) is finished (2026-12-09); the
-   Mahāvagga (`mv`) has all 12 pages built with their hand-written parts (2026-12-14) and has all 144 guides (2026-12-14) and is in its maps, then the Parivāra (`pv`).
+   Mahāvagga (`mv`) is finished (2026-12-14); next the Parivāra (`pv`), text setup.
 3. Source errors waiting: CST-001–238, TLK-001–009.

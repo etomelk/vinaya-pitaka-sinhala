@@ -140,7 +140,7 @@ def survey(SU):
             m = OPEN.search(x['paras'][x['first']])
             x['place'] = (m.group(1), m.group(2)) if m else None
             assert bool(m) == bool(x['n_given']), (s['mn'], x['first'])
-            x['classes'] = [c for c in CLASSES if re.search(rf'āpatti {c}ssa\b', t)]
+            x['classes'] = [c for c in CLASSES if re.search(rf'āpatti {c}ss(?:a|ā|āti)\b', t)]
             x['names'] = []
             for stem, _, _ in NAMES:
                 found = set(re.findall(rf'\b{stem}\w*', x['occ']))

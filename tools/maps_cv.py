@@ -38,7 +38,7 @@ VATTHU = {1: ('satta', 7), 2: ('pañca', 5), 10: ('ekūnavīsati, vattā cuddasa
 SETTING = re.compile(r'(Tena samayena buddho bhagavā|Tatra sudaṃ bhagavā) (\S+?),? viharati,? ([^.]+)\.')
 CENTRE_END = re.compile(r'(niṭṭhit|samatt)\w*\.$')
 # offence classes assigned in the words "āpatti …ssa" (the book has no other class in these words: asserted)
-CLASSES = [('dukkaṭa', r'āpatti dukkaṭassa\b'), ('thullaccaya', r'āpatti thullaccayassa\b')]
+CLASSES = [('dukkaṭa', r'\b[Āā]patti dukkaṭass(?:a|ā|āti)\b'), ('thullaccaya', r'\b[Āā]patti thullaccayass(?:a|ā|āti)\b')]
 OTHER_CLASSES = r'āpatti (?:pārājikassa|saṅghādisesassa|pācittiyassa|pāṭidesanīyassa|dubbhāsitassa)\b'
 # words that a name's pattern finds but that are not the name (read 2026-12-09): (page, §, the words)
 NOT_NAMES = [(9, '343', 'yo channaṃ upagaccheyya'), (11, '385', 'Channamativassati'),
@@ -122,8 +122,8 @@ EXPECT = {
     'no_setting': [4, 5, 13, 14],
     'anujanami': [0, 14, 0, 0, 0, 7, 221, 153, 0, 5, 1, 77, 0, 0],
     'na_bhikkhave': [0, 69, 0, 0, 0, 2, 84, 25, 0, 4, 1, 54, 0, 0],
-    'classes': {'dukkaṭa': [0, 5, 0, 0, 0, 2, 25, 10, 0, 3, 2, 28, 0, 0],
-                'thullaccaya': [0, 0, 0, 0, 0, 0, 0, 12, 0, 0, 0, 0, 0, 0]},
+    'classes': {'dukkaṭa': [0, 5, 0, 0, 0, 2, 85, 26, 0, 4, 2, 56, 0, 0],
+                'thullaccaya': [0, 0, 0, 0, 0, 0, 1, 14, 0, 0, 0, 0, 0, 0]},
 }
 
 def plain_head(t):
@@ -231,7 +231,7 @@ def survey(SU):
         p['cl'] = {c: len(re.findall(pat, p['text'])) for c, pat in CLASSES}
         assert not re.search(OTHER_CLASSES, p['text']), p['mn']
     assert [p['anuj'] for p in P] == E['anujanami'] and [p['na'] for p in P] == E['na_bhikkhave']
-    assert {c: [p['cl'][c] for p in P] for c, _ in CLASSES} == E['classes']
+    assert {c: [p['cl'][c] for p in P] for c, _ in CLASSES} == E['classes'], {c: [p['cl'][c] for p in P] for c, _ in CLASSES}
     # ---- names
     for pg, lab, w in NOT_NAMES:
         assert w in P[pg - 1]['paras'][lab], (pg, lab, w)
@@ -399,7 +399,7 @@ def master(book, SU, G):
 <tbody>{"".join(wrow)}</tbody></table></div></section>
 
 <section aria-labelledby="a-title"><h2 id="a-title">Allowances, prohibitions and offences</h2>
-<p class="note">The words of the Blessed One’s rulings, counted page by page: “{esc(T("anujānāmi, bhikkhave"))}” (I allow, bhikkhus), “{esc(T("na, bhikkhave,"))}” (not, bhikkhus, …), and the offences assigned in the words “{esc(T("āpatti dukkaṭassa"))}” and “{esc(T("āpatti thullaccayassa"))}”; no other class is assigned in these words in the book. These count the words where they stand, not the rulings: one ruling may hold the words twice, and a ruling told in other words, or left out where the edition abridges (“…pe…”), is not counted.</p>
+<p class="note">The words of the Blessed One’s rulings, counted page by page: “{esc(T("anujānāmi, bhikkhave"))}” (I allow, bhikkhus), “{esc(T("na, bhikkhave,"))}” (not, bhikkhus, …), and the offences assigned in the words “{esc(T("āpatti dukkaṭassa"))}” and “{esc(T("āpatti thullaccayassa"))}” (also where the words run into a closing “{esc(T("ti"))}”, “{esc(T("āpatti dukkaṭassāti"))}”); no other class is assigned in these words in the book. These count the words where they stand, not the rulings: one ruling may hold the words twice, and a ruling told in other words, or left out where the edition abridges (“…pe…”), is not counted.</p>
 <div class="tw"><table class="kt"><thead><tr><th scope="col">Page</th><th scope="col">Name</th><th scope="col">“I allow”</th><th scope="col">“Not, bhikkhus”</th><th scope="col">Dukkaṭa</th><th scope="col">Thullaccaya</th></tr></thead>
 <tbody>{"".join(arow)}</tbody></table></div></section>
 

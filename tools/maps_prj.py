@@ -35,12 +35,12 @@ OPEN = re.compile(r'Ten[ae] samayena buddho bhagavā (\S+) viharati ([^.]+)\.') 
 GIVEN = re.compile(r'sikkhāpadaṃ,? uddiseyyātha')
 NUM = {'cattāro': 4, 'terasa': 13, 'dve': 2, 'tiṃsa': 30, 'nava': 9}          # read by hand
 # offence classes: (name, the words that assign it)
-CLASSES = [('pārājika', r'āpatti (?:vācāya, vācāya )?pārājikassa\b'),
-           ('saṅghādisesa', r'āpatti (?:vācāya, vācāya )?saṅghādisesassa\b'),
-           ('thullaccaya', r'āpatti (?:vācāya, vācāya )?thullaccayassa\b'),
+CLASSES = [('pārājika', r'āpatti (?:vācāya, vācāya )?pārājikass(?:a|ā|āti)\b'),
+           ('saṅghādisesa', r'āpatti (?:vācāya, vācāya )?saṅghādisesass(?:a|ā|āti)\b'),
+           ('thullaccaya', r'āpatti (?:vācāya, vācāya )?thullaccayass(?:a|ā|āti)\b'),
            ('nissaggiya pācittiya', r'nissaggiyaṃ pācittiyaṃ'),
-           ('pācittiya', r'āpatti (?:vācāya, vācāya )?pācittiyassa\b'),
-           ('dukkaṭa', r'āpatti (?:vācāya, vācāya )?dukkaṭassa\b')]
+           ('pācittiya', r'āpatti (?:vācāya, vācāya )?pācittiyass(?:a|ā|āti)\b'),
+           ('dukkaṭa', r'āpatti (?:vācāya, vācāya )?dukkaṭass(?:a|ā|āti)\b')]
 # (pattern searched in the occasion, the form shown: asserted to stand in an occasion, in English)
 NAMES = [(r'chabbaggiy', 'chabbaggiyā bhikkhū', 'the bhikkhus of the group of six'),
          (r'udāy', 'udāyī', 'Udāyī'),
@@ -115,7 +115,7 @@ EXPECT = {
     'multi': [(2, '24', 3), (3, '84', 2), (4, '162', 2), (5, '193', 2), (6, '234', 2), (10, '296', 2), (20, '459', 2),
               (20, '471', 2), (20, '508', 2), (20, '515', 2), (21, '557', 2), (22, '598', 2)],
     'classes': {'pārājika': 4, 'saṅghādisesa': 13, 'thullaccaya': 11, 'nissaggiya pācittiya': 30, 'pācittiya': 1,
-                'dukkaṭa': 43},
+                'dukkaṭa': 44},
 }
 
 def rules_of(s):
@@ -466,7 +466,7 @@ def master(book, SU, G):
 <p class="note">The {nr} rule headings and page 1 ({len(U)} rows), in the book’s order. The heading is the edition’s; the English name is the one the study guide gives it, and opens the guide (a rule in several guides has a name for each). “Offences” lists the classes of offence the text assigns in the words “{esc(T("āpatti …ssa"))}” (an offence of …; on pages 13 and 14 also “{esc(T("āpatti vācāya, vācāya saṅghādisesassa"))}”, for each utterance), and the nissaggiya pācittiya in the words “{esc(T("nissaggiyaṃ pācittiyaṃ"))}”: an offence told in other words, as in a ruling of the decided cases, is not listed. “Closing line” is the rule’s own last line. “Names” gives which of the names of the next table the rule’s occasion has.</p>
 <div class="tw"><table class="kt wide"><thead><tr><th scope="col">Page</th><th scope="col">Heading</th><th scope="col">In English</th><th scope="col">CST</th><th scope="col">Words</th><th scope="col">Offences</th><th scope="col">Closing line</th><th scope="col">Names</th></tr></thead>
 <tbody>{"".join(rows)}</tbody></table></div>
-<p class="note">Counted over the {len(U)} rows: “{esc(T("āpatti pārājikassa"))}” stands in {cl["pārājika"]} (the four pārājikas), “{esc(T("āpatti saṅghādisesassa"))}” in {cl["saṅghādisesa"]} (the thirteen saṅghādisesas), “{esc(T("āpatti thullaccayassa"))}” in {cl["thullaccaya"]}, “{esc(T("nissaggiyaṃ pācittiyaṃ"))}” in {cl["nissaggiya pācittiya"]} (the thirty nissaggiyas), “{esc(T("āpatti pācittiyassa"))}” in {cl["pācittiya"]} (the third pārājika: an animal falls into a pit dug for whoever may fall, and dies) and “{esc(T("āpatti dukkaṭassa"))}” in {cl["dukkaṭa"]}. The two aniyatas assign none in these words: they say how the bhikkhu is to be dealt with. The closing lines name the rule; in the Saṅghādisesa and the Nissaggiya they add its number in the chapter or vagga, but for “{esc(T("Tatiyakathinasikkhāpadaṃ niṭṭhitaṃ."))}”; the first nissaggiya, headed “{esc(T("1. Paṭhamakathinasikkhāpadaṃ"))}”, closes “{esc(T("Kathinasikkhāpadaṃ niṭṭhitaṃ paṭhamaṃ."))}”.</p>
+<p class="note">Counted over the {len(U)} rows (the words also where they run into a closing “{esc(T("ti"))}”, as in “{esc(T("āpatti dukkaṭassāti"))}”): “{esc(T("āpatti pārājikassa"))}” stands in {cl["pārājika"]} (the four pārājikas), “{esc(T("āpatti saṅghādisesassa"))}” in {cl["saṅghādisesa"]} (the thirteen saṅghādisesas), “{esc(T("āpatti thullaccayassa"))}” in {cl["thullaccaya"]}, “{esc(T("nissaggiyaṃ pācittiyaṃ"))}” in {cl["nissaggiya pācittiya"]} (the thirty nissaggiyas), “{esc(T("āpatti pācittiyassa"))}” in {cl["pācittiya"]} (the third pārājika: an animal falls into a pit dug for whoever may fall, and dies) and “{esc(T("āpatti dukkaṭassa"))}” in {cl["dukkaṭa"]}. The two aniyatas assign none in these words: they say how the bhikkhu is to be dealt with. The closing lines name the rule; in the Saṅghādisesa and the Nissaggiya they add its number in the chapter or vagga, but for “{esc(T("Tatiyakathinasikkhāpadaṃ niṭṭhitaṃ."))}”; the first nissaggiya, headed “{esc(T("1. Paṭhamakathinasikkhāpadaṃ"))}”, closes “{esc(T("Kathinasikkhāpadaṃ niṭṭhitaṃ paṭhamaṃ."))}”.</p>
 </section>
 
 <section aria-labelledby="n-title"><h2 id="n-title">Who the occasions name</h2>

@@ -76,6 +76,8 @@ BOOKS = {
     'mv': _b(4, 5, 'Mahāvagga', 'Mahāvaggapāḷi', 'vin02m2',
              ['vp-mv.json', 'vp-mv-2.json', 'vp-mv-4.json', 'vp-mv-6.json', 'vp-mv-7.json', 'vp-mv-9.json'], 12,
              cst_a='vin02a2', khandhaka=True, bjt_start=(4, 0), bjt_chapter=2, built=list(range(1, 13)),
+             maps=[('master-map.html', 'master map'), ('mind-map.html', 'mind map'),
+                   ('abhidhamma-map.html', 'map of the notes')],
              plan=[('heads', 1, 1, 14), ('heads', 1, 15, 24), ('heads', 1, 25, 67)]
                   + [('chapter', k) for k in range(2, 11)],
              # Buddha Jayanthi (read 2026-12-13): the book's heading "මහාවග්ගපාළියා" of level 4, the khandhakas of level 2

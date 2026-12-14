@@ -128,7 +128,7 @@ def survey(SU):
             x['occ'] = t[:m.start()].lower() if (m and s['mn'] <= 10) else ''
             m = OPEN.search(x['paras'][x['first']])
             x['place'] = (m.group(1), m.group(2)) if (m and s['mn'] <= 10) else None
-            x['classes'] = [c for c in CLASSES if re.search(rf'āpatti (?:vācāya, vācāya )?{c}ssa\b', t)]
+            x['classes'] = [c for c in CLASSES if re.search(rf'āpatti (?:vācāya, vācāya )?{c}ss(?:a|ā|āti)\b', t)]
             x['names'] = []
             for pat, _, _ in NAMES:
                 st = stem(pat)

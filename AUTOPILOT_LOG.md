@@ -3637,3 +3637,55 @@ horizontal overflow.
 **For the owner.** Nothing to decide.
 
 **Next.** `mv`, the maps (master map `tools/maps_mv.py` on `maps_cv.py`'s pattern, the mind map, the map of the notes).
+
+## 2026-12-14 — Mahāvagga (`mv`): maps; the book is finished
+
+**Sources.** tipitaka-xml 0e45bf8, tipitaka.lk aa811db, pitaka.lk-archive 59271ad (as the last run); the data of bhi
+1–15, pct 1–12, prj 1–22, cv 1–14 and mv 1–12 regenerated at the start: **no change**.
+
+**Built.** `tools/maps_mv.py` (new, on `maps_cv.py`'s pattern): the master map's tables are the 12 pages (khandhaka, §,
+section headings, guides, words); the edition's numbered headings, 1–280 once each through the book (267 before a
+paragraph, four among a paragraph's lines at 3 §108 ×2, 4 §144, 7 §257, nine over the summary verses in the closing
+blocks; two unnumbered, 1 §63, 7 §243), asserted; how each khandhaka closes (ordinal lines first to tenth, the Kathina's
+“Kathinakkhandhako niṭṭhito sattamo.”; the Mahākhandhaka's “Mahākhandhako paṭhamo.” closing §130 and its summary verse
+the unit §131, whose first 14 lines precede “Bodhi rājāyatanañca”; “N. Tassuddānaṃ” 67, 106, 119, 146, 159, 186, 201,
+233, 270, 280 and the verse lines; the topics lines `VATTHU`, exact lines read by hand: 172, 86, 52, 46, 63, 106, 118
+(“doḷasakapeyyālamukhāni” left in Pāli), 96, 36, none on page 12; “Mahāvaggapāḷi niṭṭhitā.”); centred section-closing
+lines per page and every centred line naming a bhāṇavāra, as printed (`EXPECT['bhana']`); the 35 setting sentences
+(the regex now also takes “Tatra sudaṃ bhagavā ajapālanigrodhamūle viharati.” and “… koṭigāme viharati.”, where the
+place stands only before viharati), places counted; “anujānāmi, bhikkhave” (331), “na, bhikkhave,” (236), dukkaṭa
+(245) and thullaccaya (44); 33 names, every form asserted (`FORMS`; Upaka not upakaṭṭha-/upakaṇṇa-, Soṇa not soṇḍā,
+Belaṭṭha not Belaṭṭhasīsa, the Jetavana place words taken out for Anāthapiṇḍika); the 144 guides one by one. Mind map:
+12 branches, 144 leaves; four headings (Anāpatti-, Vaggāvaggasaññī-, Bhedapurekkhārapannarasakaṃ,
+Āpattipaṭikammavidhi) name leaves on pages 4 and 6, each over its own khandhaka's text, no lines (`check_shared`).
+`books.py` mv `maps`; pages, contents and home page rebuilt.
+
+**A correction to the earlier maps.** The offence patterns (`āpatti dukkaṭassa\b` …) missed the words where they run
+into a closing “ti” (“āpatti dukkaṭassā’’ti”, “dukkaṭassāti”). All five maps now take `ss(?:a|ā|āti)\b`. Effect,
+counted again independently by substring: **the Cūḷavagga's table of offences was too low** (dukkaṭa 75 → 180 words in
+all: page 7 25 → 85, page 8 10 → 26, page 10 3 → 4, page 12 28 → 56; thullaccaya 12 → 15: page 7 0 → 1, page 8 12 →
+14; the cv pattern now also requires a word start, so “anāpatti …” is not counted); **the Pārājikapāḷi** counts one
+more row holding “āpatti dukkaṭassa” (43 → 44: page 6 §234, “āpatti dukkaṭassā’’ti”); a short clause in both maps'
+notes says the forms before “ti” are counted. The Bhikkhunīvibhaṅga's and Pācittiyapāḷi's maps are unchanged
+(rebuilt, identical).
+
+**Review.** A fresh agent read every statement of the three maps against the data and `cstall/vin02m2.txt` and
+recounted the rulings, offences, settings and several names: one count wrong and wordings narrowed, each read by the
+lead in the text: Moggallāna's name inside “sāriputtamoggallānā” (1 §60, 62, 63) now counted (4 → 6 paragraphs), as
+Sāriputta's is; the Upāli example names the boy (3 §99) and the venerable Upāli (3 §110–113, pages 11–12); the
+setting note says “often” and lists the six arrivals “… tadavasari” with no “Tatra sudaṃ” (1 §37, 4 §155, 8 §282, 285,
+300, 301; checked by script); the mind map says “four of the headings the leaves give”; “Niṭṭhitā ca pabbajjākathā.”
+(1 §31) counted among the section-closing lines; the recitation note names lines with only a name (“Ādāyabhāṇavāro.”)
+and the fifth and eighth named twice (2 §73, 3 §104); the words note says bracketed notes are not counted; the place
+column is “The place, and what follows to the full stop”. Kept: “Upananda the Sakyan” (as on the Cūḷavagga's map).
+
+**Checks.** `gen_maps.py` for all five books with every assertion; `check_site` BAD 0 (97 pages).
+`plant_test --pages=mv:4,mv:12`: **22 of 22** caught. Playwright: the three maps and page 1 at 1280 and 390 px, no
+horizontal overflow; the mind map's full-screen view.
+
+**New source errors.** None.
+
+**For the owner.** The Mahāvagga is finished (12 pages, 144 guides, three maps): `autopilot` can be merged into `main`.
+The Cūḷavagga's master map had too low offence counts (above); corrected here.
+
+**Next.** The Parivāra (`pv`), text setup.
